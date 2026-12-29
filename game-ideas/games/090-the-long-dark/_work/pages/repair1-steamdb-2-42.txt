@@ -1,0 +1,16 @@
+ADDRESS: https://steamdb.info/patchnotes/18590607
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page; long lines were cut there at 125 characters)
+"THE LONG DARK - VISUAL ENHANCEMENTS UPDATE - Now Live!", 2.42 (156298), Wintermute 2.13, 27 May 2025. Complete. Stored copy of 2026-12-16.
+- "Re-enabled (temporarily) the use of Ruined ingredients in Crafting and Cooking Recipes."
+- "we have reverted back to the previous behaviour -- which allowed Ruined food items to be used in Recipes"
+- "we have temporarily returned the Condition loss for several Canned items, making them last longer."
+- "Tuned several Canned food items to last much longer in the world."
+- "Tuned raw and cooked Meat types to last much longer in the world."
+- "Adjusted Tales From the Far Territory cooked fish to bring their decay rates in line with non-DLC cooked fish."
+- "Tuned Canned Dog Food, Condensed Milk, and Tomato Soup to bring outdoor decay rates into line with other canned items."
+- "Added Canned Peaches, Carrots, and Potatoes to Trader Requests."
+- "modified some of the Trader's costs to balance against the availability"
+- "Fixed an issue that resulted in the Trader's fifth Special Request becoming impossible to complete."
+- "if you lose your Travois, you should be able to find it" (Lost & Found box of the region)
+- Keeper's Pass: "The Lost and Found box is now located in front of the abandoned trailer on the road to Blackrock."
+- Planned after Episode Five, not in this patch: "overhauling various game systems related to food, Condition decay," (wildlife and raw meat, risks of low-Condition food)

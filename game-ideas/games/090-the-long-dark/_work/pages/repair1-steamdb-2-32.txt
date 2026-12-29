@@ -1,0 +1,10 @@
+ADDRESS: https://steamdb.info/patchnotes/15191629
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page; long lines were cut there at 125 characters)
+"THE LONG DARK Updated to version 2.32" (138698), 7 August 2024. Body complete. Stored copy of 2026-10-10.
+- "Adjusted the Cheat Death UI to only show the number of uses left after first Cheating Death."
+- "Fixed an issue where Skill Books could be lost permanently when Cheating Death." "Fixed an issue where the Survivor could spawn into a cabin awning when Cheating Death." "Fixed an issue that resulted in save files being renamed to the default "Sandbox" value after Cheating Death." "Fixed an issue where after Cheating Death, then quitting and loading, the player could" (fall and die in Hushed River Valley).
+- "Fixed an issue where players with the Settled Mind Feat active would gain skill progress after every scene transition."
+- "Adjusted the location of a Hacksaw spawn in Misery Mode so as not to be too close to one of the Survivor's spawn locations." "Fixed an issue where items which should not appear in Misery Mode would spawn into the world invisibly."
+- "Fixed an issue in Custom Sandboxes that resulted in no fish being available to catch."
+- "Adjusted item conditions for Tactical Jacket and Gloves in long-running playthroughs"
+- "Fixed an issue that resulted in the player taking no fall damage if they harvested an inventory item mid-fall." "Fixed an issue where buff timers would not properly count down during harvesting actions." "Fixed an issue which resulted in the Near Death state stagger being far too pronounced on higher frame rates."

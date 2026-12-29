@@ -1,6 +1,6 @@
 # The Long Dark: Gameplay
 
-**How to read this file.** The rules are those of Survival Mode in December 2026 (version 2.61); older states are named with their date. Story mode's own rules stand in section 17. Section 19 answers the first questions of a designer.
+**How to read this file.** The rules are those of Survival Mode in December 2026 (version 2.61), as far as the studio's change lists and the wikis tell; older states are named with their date. Many numbers were measured by players before the last changes, and the text says where a later change touches them. Story mode's own rules stand in section 17. Section 19 answers the first questions of a designer.
 
 **Short names of the sources:** *news* = the studio's posts on Steam, with date; *jp* = the Japanese player wiki wikiwiki.jp/tld-jp; *namu* = the Korean wiki en.namu.wiki; *blox* = the tables of bloxodes.com; *N…/P…* = our numbers of player reviews. All pages were read on 29 December 2026 and stand with full address in 12-sources.md. The studio itself hardly publishes numbers, so most figures below were measured or dug out by players. Where two sources differ, both are given.
 
@@ -136,10 +136,10 @@ Matches burn about 20 seconds as a light (gameplay.tips). A flare lasts 1 hour, 
 
 ## 9. Water, food, cooking
 
-- **Water** is made from snow: melt (about 20 game minutes for half a litre), then boil (about 20 more, jp beginner). Melted only, it is *unsafe* and can bring dysentery. Tablets purify one litre each. The water in toilet tanks can be drunk at once. It can't be scooped from holes in the ice.
+- **Water** is made from snow: melt (about 20 game minutes for half a litre), then boil (about 20 more, jp beginner); since 26 September 2023 one can drink straight from the pot or can (news). Melted only, it is *unsafe* and can bring dysentery. Tablets purify one litre each. The water in toilet tanks can be drunk at once. It can't be scooped from holes in the ice.
 - **Cooking happens in real time in the world** since 14 June 2018: put meat on a stone by the fire, or a pot or a can on the plate, and walk away. A ring over it shows the state (six plates in use: `images/037-cooking-on-six-plates.jpg`). Too early is undercooked and dangerous, too late is a black lump, water boils dry. Bigger pieces take longer. *Times:* a kilo of meat took players 1 h 30 to 1 h 45 in June 2018 (N306, N309); on 20 June 2018 half a kilo was cut to half the time, and on 27 August times went back near the old ones. A table of today's times was not found. A pot is 20 % faster than a can (jp tools), Cooking skill makes it 10 to 30 % faster.
-- **Spoiling.** Everything has a condition in percent. Raw meat loses 20 to 30 % a day indoors and 2 to 3 % outside in the snow (jp hints, hard level), so a pile of meat before the door is the larder. Cooking raises raw meat by about 50 points (yekbot). Smell of meat *on the ground* does not draw animals, that in the pack does (forum, June 2017).
-- **Food poisoning** by condition of the food: 75 % and more is safe except raw meat and fish; 20 to 75 % carries a small risk; below 20 % most is risky. Raw even at 100 %: fish 50 %, wolf 55, rabbit 60, bear 70, deer and moose 75 % (jp illness). With Cooking level 5 cooked and tinned food is safe in any state, but on Misery it isn't.
+- **Spoiling.** Everything has a condition in percent. Raw meat loses 20 to 30 % a day indoors and 2 to 3 % outside in the snow (jp hints, hard level, state not dated), so a pile of meat before the door is the larder. On 27 May 2025 the studio let raw and cooked meat and several tins "last much longer in the world", so today's loss may be smaller; new figures were not found. Cooking raises raw meat by about 50 points (yekbot). Smell of meat *on the ground* does not draw animals, that in the pack does (forum, June 2017).
+- **Food poisoning** by condition of the food: 75 % and more is safe except raw meat and fish; 20 to 75 % carries a small risk; below 20 % most is risky. Raw even at 100 %: fish 50 %, wolf 55, rabbit 60, bear 70, deer and moose 75 % (jp illness). With Cooking level 5 cooked and tinned food is safe in any state, but on Misery it isn't. Ruined food (0 %) may be used in recipes; the studio had stopped that early in 2025, allowed it again "temporarily" on 27 May 2025 and wants to rework food, decay and the smell of meat (news).
 - **Parasites** (Stalker and up): meat of wolf, bear and cougar, also cooked, until Cooking level 5.
 - **Cans** need an opener, knife or hatchet; smashing them spills part. Peaches, sodas and condensed milk give water too, crackers and dried meat take it.
 - **Recipes** (add-on since 21 June 2023) turn salt, flour, oats, oil and vegetables into dishes with a bonus for hours: more to carry, better sleep, more Condition (02, section 9).
@@ -163,12 +163,11 @@ The game shows a risk first, with a bar that climbs, then the illness. Each has 
 | Pain | after wounds | narrow sight, dull hearing, no reading | painkiller or rose hip tea | 4 h |
 | Headache | energy drink, some pies, caffeine pills | blurred edges | wait | 20 min to 3 h |
 | Cabin fever | more than about 18 of 24 hours indoors, counted over 6 days | no sleep, rest or reading indoors | live outside for a day; sleep in cars, open caves, snow shelters | 24 h |
-| Scurvy (new saves since December 2023) | no vitamin C: a store of 500 units that drains daily | about −0.5 % an hour, load −5 kg, tired half as fast again | 500 units: rose hips, fruit, tins, fish, fresh vegetables, pills | until refilled |
+| Scurvy (since December 2023; can be switched off except on Misery) | no vitamin C: a store of 500 units that drains daily | about −0.5 % an hour, load −5 kg, tired half as fast again | 500 units: rose hips, fruit, tins, fish, fresh vegetables, pills | until refilled |
 | Insomnia (add-on) | glimmer fog | sleep breaks off | herbal tea or a stew; leave the fog | 18 to 36 h |
 | Chemical poisoning (add-on) | green gas and runoff, poisoned wolves | each step −20 % max Condition, five are death | fresh air; respirator with canisters of 45 s prevents it | about 72 h |
 | Suffocation (add-on) | mine gas | a timer, then death | get out, respirator | - |
 | Serious laceration (add-on) | cougar | max Condition and stamina −50 %, bleeding and infection return about every 12 h | up to 8 each of bandage and antiseptic | 72 h |
-| Weak Ice | walking on marked ice | a timer; then you fall in: wet to the skin, hypothermia at once | step off, go back | seconds |
 
 (jp illness; namu status; news for dates.) Grace: cabin fever starts to count after day 50 on Voyageur, 25 on Stalker, from the start on Interloper and Misery, never on Pilgrim. Scurvy: about 50 days on Voyageur, 25 above (jp), never on Pilgrim. **State before May 2019:** sprains could come anywhere and were healed with painkillers; many old reviews complain of that rule. Today they threaten only on slopes marked by an icon (news 6 and 9 May 2019).
 
@@ -180,7 +179,7 @@ The game shows a risk first, with a bar that climbs, then the illness. Each has 
 - **Load.** 30 kg are free. More slows you: 5 kg over 90 % of the speed, 10 kg over 70 % and no more sprint, 15 kg 50 %, 20 kg 30 %, 25 kg 13 %, 30 kg over you stand still (jp hints; namu 3.3 % per kilo). Below half of the fatigue bar the limit sinks, down to 15 kg at zero (namu, gameplay.tips). Bonuses of +5 kg each: Well Fed, moose-hide satchel, technical backpack: 45 kg at best (N595). The *travois*, a sledge (add-on, December 2023), carries a camp.
 - **Slopes.** A warning icon says that the ground is steep: go straight up or down, slowly, or risk a sprain; more risk when overloaded, tired or sprinting. Off an edge one falls: laceration, −15 to −25 % Condition, torn clothes; from high up death (TV Tropes; news).
 - **Ropes** hang at fixed cliffs, some must be hung by the player (5 kg). A climb eats stamina; when it is empty you slip. Not possible overloaded (30 to 35 kg, P376, N738), with a sprain or broken ribs. Crampons make climbing cheaper and weak ice safer.
-- **Ice.** Rivers, lakes and the sea are roads. Near mouths, bridges and in the marsh the ice is weak: a sign and cracking, then seconds to get off.
+- **Ice.** Rivers, lakes and the sea are roads. Near mouths, bridges and in the marsh the ice is weak: a sign and cracking, then seconds to step back; else you fall in, wet to the skin and with hypothermia at once. Since 19 March 2025 a carcass on weak ice can't be harvested (news).
 - **Getting lost** is part of the design: no marker for the player on the map, no compass, footprints that new snow covers. Power lines, rails, roads and smoke are the guides.
 
 ## 12. Animals: what they notice and how they react
@@ -189,7 +188,7 @@ Exact distances are not published; players report being followed by wolves from 
 
 - **Sight:** crouching and cover make you smaller. **Sound:** walking and sprinting is heard farther than crouching. A thrown stone makes a noise that predators walk to and prey runs from (jp hints).
 - **Smell** is shown on the HUD as lines, in steps. Raw meat, guts, fresh hides, quarter bags and open wounds raise it; each piece counts, not its weight (namu difficulty). Wind carries it: upwind of a wolf you are found far earlier. Animals walk to the spot where they last smelled you.
-- **All animals** return after a time; how fast is a custom setting. A bear needs about 10 days (namu), wolves less. Hunted-out ground stays empty for a while, and on every level but Pilgrim the number shrinks as days pass.
+- **All animals** return after a time; how fast is a custom setting. On 2 December 2024 every place where animals live was set anew, so older maps and guides are out of date, and since 16 December 2024 timberwolves appear less often (news). A bear needs about 10 days (namu), wolves less. Hunted-out ground stays empty for a while, and on every level but Pilgrim the number shrinks as days pass.
 
 | Animal | Behaviour | What drives it off | Killing it |
 |---|---|---|---|
@@ -200,13 +199,13 @@ Exact distances are not published; players report being followed by wolves from 
 | **Wolf** | wanders fixed paths. Notices, growls, **stalks** at a walk, then **charges**. Hunts rabbits and deer | torch or flare held up (it circles and comes back), a fire only in part since 2019 (below), thrown stone, torch or flare, a shot, flare gun (sure), dropped meat as bait, a door. Marksmen near a fire often see it flee when aimed at | rifle in chest or head at once; revolver 1 to 2 hits; else it bleeds out |
 | **Timberwolf** | howls, gathers a pack of 2 to 5, circles and bites in turns. The pack has a **morale bar** | shots, stones, torches, marine flares lower the bar; empty means retreat; doors | like the wolf; no struggle, but a bite each time |
 | **Bear** | walks between den and food ground. Notices, comes slowly, then charges from close by | *not* fire. Flare gun, houses, cars, a ledge | 1 to 2 head or 4 to 5 body hits; bleeds out in 1 to 8 hours; you follow the blood |
-| **Moose** | rare, alone, among trees with stripped bark. Lowers its head and snorts first | distance; hardly anything else | 2 head or neck, 4 to 5 body hits; does not bleed out |
+| **Moose** | rare, alone, among trees with stripped bark. Lowers its head and snorts first | distance; at times the hit of a thrown torch or flare, or a shot | 2 head or neck, 4 to 5 body hits; does not bleed out |
 | **Cougar** (add-on) | holds a territory in rocky or wooded edges, marked by scratched trees and torn carcasses; stalks unseen, leaps | nothing lasting; get away | several hits; does not bleed out |
 | **Poisoned wolf** (add-on) | in the Zone of Contamination; attacks about 10 s after noticing | little | gives no meat |
 
-(blox wildlife, jp hunting, namu animals. Pictures: rabbit in the hands `images/040`, bear `041` and `042`, wolf `043`, wolves driven off by a flare `044`.) *Fire and wolves changed:* until 2019 a fire was nearly sure safety; since version 1.64 (December 2019) wolves no longer flee from it and may attack beside it. *Wolves at the door* leave after 1 to 2 hours.
+(blox wildlife, jp hunting, namu animals. Pictures: rabbit in the hands `images/040`, bear `041` and `042`, wolf `043`, wolves driven off by a flare `044`.) *Fire and wolves changed:* until 2019 a fire was nearly sure safety; since version 1.64 (December 2019) wolves no longer flee from it, and one that lingers may come in (jp). For a time they ignored fires altogether; that was mended as a fault on 26 September 2023 (news). So today a fire is a zone they avoid, not a wall. *Wolves at the door* leave after 1 to 2 hours.
 
-**The cougar.** *Today's form (since 2 December 2024):* it patrols a territory at the edge of a region. Who meets, hits or kills it makes that territory grow, up to several cougars in one region; left alone it draws back to its first ground (studio in the Steam thread of 8 December 2024). The studio took out much of the older play with "territory control and timers" and wanted signs in the world in place of "in-game HUD elements and map counters" (news 17 October 2024). *Numbers of players, perhaps of the first form (June 2024):* from a first day a chance of 50 % each day, sure on the last: days 30 to 33 on Voyageur, 20 to 23 on Stalker, 10 to 12 on Interloper, 5 to 7 on Misery, never on Pilgrim (jp Tales). The same page says that the map shows its ground, that there can be three cougars in one region, and that about five days without contact shrink the ground again. It can be switched off except on Misery, since 6 December 2024 also in games begun earlier; own rules set its chance in steps (news).
+**The cougar.** *Today's form (since 2 December 2024):* it patrols a territory at the edge of a region. Who meets, hits or kills it makes that territory grow, up to several cougars in one region; left alone it draws back to its first ground (studio in the Steam thread of 8 December 2024). The studio took out much of the older play with "territory control and timers" and wanted signs in the world in place of "in-game HUD elements and map counters" (news 17 October 2024). Players of December 2024 tell of a film scene at its first coming, one on about day 32, of a charge as soon as one aims at it, and of about four hits to kill it (two Steam threads). *Numbers of players, perhaps of the first form (June 2024):* from a first day a chance of 50 % each day, sure on the last: days 30 to 33 on Voyageur, 20 to 23 on Stalker, 10 to 12 on Interloper, 5 to 7 on Misery, never on Pilgrim (jp Tales). The same page says that the map shows its ground, that there can be three cougars in one region, and that about five days without contact shrink the ground again. It can be switched off except on Misery, since 6 December 2024 also in games begun earlier; own rules set its chance in steps (news).
 
 **The struggle.** A charging wolf that reaches you is on you. You choose from what you carry: fists, knife, hatchet, prybar, hammer, revolver (since 7 June 2017), then click fast to fill a bar, then strike (P529). Knife and hatchet make the wolf bleed: it runs and dies later. Hammer and prybar end the fight sooner and rarely kill at once. The revolver ends it with a shot. Tiredness weakens your blows, the level raises the harm, thick clothes and the ballistic vest lower it. You come out with bleeding, torn clothes, perhaps a sprain and infection risk. **Bear and moose** allow no such fight, and with the cougar it is far harder: a bear mauls you nearly to death (at full Condition you just survive, yekbot), a moose costs about half and breaks ribs, the cougar half of the *maximum* for three days.
 
@@ -214,7 +213,7 @@ Exact distances are not published; players report being followed by wolves from 
 
 - **Rifle:** 10 rounds, one shot at a time, iron sights; **revolver:** 6 rounds, close range; **bow:** silent, arrows are found again; **flare gun:** scares nearly all, can kill; **stones** for small game; **noisemaker:** a thrown charge. Tiredness, cold and shivering make the aim sway; crouching or a full sprint bar steadies it. Dirty guns jam.
 - **Location counts.** Head and neck can kill at once, chest soon, legs hardly. *Bleeding out* takes game time in which you wait warm and then follow drops of blood, unless snow covers them. Times for wolf, bear and deer by weapon stand in 02, section 4.
-- **Harvesting** costs time and warmth at a smelling carcass, by the amount you choose. Since 5 December 2023 a fresh or frozen kill must first be dressed with a tool; "No more bare-handed Harvesting of newly killed animals." Only then can hands do the rest. A frozen carcass must thaw by a fire or be cut with a tool. **Quartering** (deer or wolf about 1 hour, bear or moose about 2) packs the animal into bags of 5 or 10 kg that can be carried off and cut at home, but weigh about twice the meat and spoil by 10 % a day (jp hints).
+- **Harvesting** costs time and warmth at a smelling carcass, by the amount you choose. Since 5 December 2023 a fresh or frozen kill must first be dressed with a tool; "No more bare-handed Harvesting of newly killed animals." Only then can hands do the rest. Rabbits and ptarmigan are the exception since 24 January 2024: bare hands will do, "at the cost of a small percentage of meat." (news). A frozen carcass must thaw by a fire or be cut with a tool. **Quartering** (deer or wolf about 1 hour, bear or moose about 2) packs the animal into bags of 5 or 10 kg that can be carried off and cut at home, but weigh about twice the meat and spoil by 10 % a day (jp hints).
 - **Skins and guts** cure on the floor of a house, not in a box (a fault that allowed it was mended on 3 December 2025): 3 days for a rabbit pelt to 12 for a bear hide (02, section 8).
 - **Fishing:** break or drill a hole in the ice, in a hut or, since 21 June 2023, where you like over deep water, hold the line, wait for hours or leave a tip-up standing. A fishing hut has a stove.
 
@@ -307,7 +306,7 @@ Exact distances are not published; players report being followed by wolves from 
 | Struggle | Struggle Clothing Damage Modifier | Low | Low | Low | High | torn clothes |
 | Struggle | Struggle Damage Severity | Low | Medium | High | Very High | bleeding, sprains and the like |
 
-Added since: vitamin C drain (24 January 2024), cougar on or off and Cheat Death (24 June 2024 and later), *Endless Night* (7 December 2020). The meaning of "low" or "high" in numbers is known only where this file gives it.
+Added since: vitamin C drain (24 January 2024), cougar and scurvy on or off, also asked for older runs (24 and 25 June 2024), the trader on or off (studio's plan of October 2024; seen by a player in December), Cheat Death, *Endless Night* (7 December 2020). The meaning of "low" or "high" in numbers is known only where this file gives it.
 
 ## 16. Saving, death, second chance
 
@@ -359,19 +358,17 @@ WINTERMUTE uses the same body, cold and wolves, but other rules (news; jp EP1 to
 
 **First days:** day 1 roof, fire, water. Days 2 to 5 search the houses nearby for boots, coat, knife, bedroll; first wolf, driven off or fought. Days 5 to 10 first deer or rabbit, hides on the floor, first map piece. Days 10 to 30 tools, a rifle or a bow, a chosen home, the first long journey to another region. After that see 03, section 4.
 
-**Story, Episode One** (Redux of 2018; jp EP1): a hangar in a storm; light the stove, sleep, the telephone rings; Astrid stands there with a hard case and wants to be flown north; choose one of three kits (food, first aid, flare gun); the flight, the lights in the sky, the crash. Then alone in a gorge: bandage the hand, gather sticks, light a fire in a cave, melt snow, sleep, climb out, reach the town of Milton.
+**Story, Episode One** (Redux of 2018; jp EP1) teaches the same in a fixed order: stove and bed in the hangar, a choice of one of three kits (food, first aid, flare gun), the crash; then alone in a gorge bandage the hand, gather sticks, light a fire in a cave, melt snow, sleep, climb out to Milton. What happens in it: 05, section 3.
 
 ## 19. Questions a designer asks first
 
 | Question | Answer |
 |---|---|
-| Is there a target or a score? | No. Days lived, log and achievements only |
 | What kills most? | By the numbers of section 4 cold and bleeding; players' reviews name wolves first (09, point 10). The studio's own figures were not found |
 | Can one be fully safe? | In a house with fire, water and tins, for days. Cabin fever, hunger and the falling temperature push you out |
 | Does loot come back? | No. Sticks, coal, birch bark, fish, animals and driftwood on beaches do (jp FAQ); clothes, tins and most plants don't |
 | Is the world always the same? | Land, houses and roads yes. Things, some shelters, bunkers and animals' places differ from run to run |
 | Can animals enter houses? | No |
-| Can several play together? | No. Only with a player-made mod (P567) |
 | Are there people? | In survival only frozen dead and, in the add-on, a trader's voice on the radio. In the story yes |
 | Can one build a house? | No; a snow shelter, and since 2024 the inside of found houses |
 | Is there jumping, swimming, riding, driving? | No. The boat and the train of *Iron Road* are the first vehicles (October 2026) |
@@ -397,4 +394,4 @@ WINTERMUTE uses the same body, cold and wolves, but other rules (news; jp EP1 to
 
 ## 22. Not found
 
-Calories by activity; Condition of animals in points; ranges of sight and smell in metres; present cooking times; odds of the wolf fight; how much each "low" to "very high" of the own rules means. Places searched: see `_work/notes.md`, open points.
+The list of rules and numbers that no source gives stands in 12, "Not found".

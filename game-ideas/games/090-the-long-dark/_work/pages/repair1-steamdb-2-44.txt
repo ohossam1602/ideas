@@ -1,0 +1,7 @@
+ADDRESS: https://steamdb.info/patchnotes/18774559
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page; long lines were cut there at 125 characters)
+"The Long Dark Updated to version 2.44" (157357), WINTERMUTE 2.14, 10 June 2025. Complete. Stored copy of 2026-12-18.
+- "cases that would cause the Travois to disappear after transitioning to and from a scene"; "Fixed a subset of cases that could result in the Travois despawning and being placed in a nearby Lost and Found Box."
+- "Fixed an issue that resulted in quartered animal bags disappearing after Harvesting a portion of meat from them."
+- "Items lost this way should now appear in Lost and Found boxes."
+No lines on decay, food, recipes, trader, cougar, wildlife, afflictions or tools.

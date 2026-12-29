@@ -112,7 +112,7 @@ A window never lets one look in or out at the real land: inside and outside are 
 
 ## 7. People
 
-Figures are built like carved dolls: large head and hands, simple planes, painted wrinkles, one strong piece of clothing. **Father Thomas**: bald head, grey beard, round glasses, clerical collar, rust-red cardigan (`064`, `065`). **Grey Mother**: a cap pulled over blind eyes, wrapped jacket, rifle beside the chair (`067`). **Molly** (guess): short fair hair, red jumper, dungarees, half the face in the dark (`066`). **Mackenzie** is known by his hands: green sleeve with checked lining and a wedding ring (`036`, `040`). Painted film scenes and pictures for the episodes show whole persons in softer brush work (`068` to `071`).
+Figures are built like carved dolls: large head and hands, simple planes, painted wrinkles, one strong piece of clothing. So each is known at once: Father Thomas by collar and red cardigan (`064`, `065`), the Grey Mother by the cap over her eyes (`067`), Mackenzie by his sleeve and ring (`036`, `040`); all looks in 05, section 8. Painted film scenes and pictures for the episodes show whole persons in softer brush work (`068` to `071`).
 
 What works is light and pose: candles from below, a face turned away, folded hands. What does not is the movement of the face: stiff faces are blamed (N398), a Russian review speaks of an eerie feeling with Jace in Episode Five (N497, translated), GameSpot of "odd animation jitters" in 2017. The dead of survival mode are frozen, seated or lying, blue-grey, without wounds in view (guess from texts; no picture).
 
@@ -137,7 +137,7 @@ Close up the bear shows its age: flat fur, simple teeth (`042`). At thirty metre
 
 ## 10. Screens as part of the picture
 
-White line drawings on nothing. Four rings (thermometer, eye, drop, stomach) stand at the lower left with a thin bar and a heart below (`037`, `038`, `039`). The ring runs empty like a clock. When it is empty the sign turns into a **red smear**, so shape and colour change together (`039`). Small arrows under a ring say how fast it changes, upward in `038`, downward in `039`; a blue plus at the thermometer or the heart (`037`, `039`) presumably marks a bonus at work (guess). A **shield with a spiral** at the top centre means out of the wind (`001`, `038`). A small **weight** at the lower right turns red with too much load (`037`, `038`, `039`), above it stand cartridges and stock (ten strokes and "24" in `038`) or the bar of the burning torch (`037`). Everything else is empty: no frame, no map, no name of the place. The full list of signs stands in 07, section 2.
+White line drawings on nothing: four rings at the lower left that run empty like a clock, a thin bar with a heart below, single signs at the top centre and the lower right (`037`, `038`, `039`). A sign whose need is empty turns into a **red smear**, so shape and colour change together (`039`). Red is kept for that and for too much load, blue for a small plus. Everything else is empty: no frame, no map, no name of the place. What each sign means and where it stands: 07, section 2.
 
 ## 11. Weather and other effects
 
@@ -173,7 +173,7 @@ The style itself did not change in twelve years. It only gained depth: compare t
 
 ## 13. Performance
 
-It runs on old laptops, because forms are simple, regions separate and doors are loading screens (the reason is a guess) (figures and limits in 07, section 8; praise in 08, point 21). Costs of the style: one wood is one stamp, and inside and outside never meet. Frames sink where people stand close together (N990) and in the great mines (P760). On Switch the rate is "a bit low" (Cubed3, 27 December 2025).
+It runs on old laptops (08, point 21; figures and weak spots in 07, section 8). Costs of the style: one wood is one stamp, and inside and outside never meet. On Switch the rate is "a bit low" (Cubed3, 27 December 2025).
 
 ## 14. What looks dated
 

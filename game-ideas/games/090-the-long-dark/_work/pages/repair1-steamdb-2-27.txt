@@ -1,0 +1,24 @@
+ADDRESS: https://steamdb.info/patchnotes/13221996
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page; long lines were cut there at 125 characters)
+"THE LONG DARK Updated to v 2.27", build 127976, 24 January 2024. Complete. Stored copy of 2026-10-09.
+- "Players no longer need to complete SIGNAL VOID in the same run as they intend to attempt BURIED ECHOES."
+- "Players can now choose to play with or without Scurvy." New Custom option "'Scurvy - Vitamin-C Drain Rate'," with a high setting.
+- "Fixed an issue where some canned beverages could not be reached on the floor of a vehicle interior."
+- "Fixed an issue which could cause the player to rotate 90 degrees upon transitioning to a new location while hauling a Travois."
+- "Fixed an issue where the Travois could fall beneath the terrain if left on a steep slope when transitioning to and from an interior or Region."
+- "Fixed an issue where the Travois would become stuck in a 'Loaded' state if the player selected 'Drop All' while water was stored in the Travois."
+- "Fixed an issue where Wildlife could spawn or climb into a tree."
+- "Adjusted Harvesting of Rabbits and Ptarmigan to allow for Bare-handed Harvesting at the cost of a small percentage of meat."
+- "Added a message to better indicate when a Carcass cannot be Harvested with Bare Hands prior to being dressed."
+- "Fixed an issue which caused Carcasses to cease defrosting when being Harvested near a Campfire."
+- "Fixed an issue where Survivor-held light sources would not deteriorate when Harvesting a Carcass."
+- "Fixed an issue where Survivor Condition would not deteriorate when Harvesting a Carcass."
+- "Fixed an issue where the Survivor would teleport to the surface above them when crouching and Harvesting in specific locations."
+- "Reduced the damage dealt to Insulated Flasks from Survivor falls." "Increased the Condition of Chemical Boots."
+- "Fixed an issue where players would be unable to equip the Respirator from their Backpack after picking up a fresh Canister."
+- "Fixed an issue which could cause a 'Failed to Load Save' error after using the Respirator."
+- "Fixed an issue in Zone of Contamination where the Survivor was unable to pick up a Knife sticking out of a tree."
+- "Fixed an issue which could result in multiple Vaughn's Rifles spawning in Carter Hydro Dam."
+- "Fixed an issue which made it difficult to find a valid location to place a Rock Cache."
+- "Fixed an issue where players were unable to transfer stacks of items to a Container"
+- "Adjusted Chemical Hazard territory to better match the visual representation of their boundaries."

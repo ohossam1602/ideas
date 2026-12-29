@@ -1,0 +1,21 @@
+ADDRESS: https://steamdb.info/patchnotes/17697183
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page; long lines were cut there at 125 characters)
+"The Long Dark Updated to version 2.40", build 152417, 19 March 2025. Complete to END OF RELEASE NOTES. Stored copy of 2026-12-11.
+- "Adjusted Pemmican Bars so they deteriorate at a much slower rate."
+- "Fixed an issue where spawned Beachcombing items would appear 'ruined' even if the item Condition indicated otherwise."
+- "Fixed an issue with the Meat Curing Box that prevented players from removing its contents if the Box was full."
+- "Adjusted Recipes in the Recipe Book to better communicate the number of items produced when Cooking."
+- "Fixed an issue with certain Tool trades that could result in an incompletable trade."
+- "Fixed an issue where multiple Craftable Furniture items had no weight."
+- "Fixed an issue where some folding chairs could not be broken down for materials."
+- "Fixed multiple issues with Decorations and objects in the Airfield Hangar that could not be Broken Down, Placed, or Destroyed."
+- "Fixed an issue where Shower Curtains and Shower Curtain Bars had no time cost to Destroy."
+- "Fixed an issue for Xbox and PlayStation players that resulted in Safehouse Customization Decoration capacity incorrectly tabulating the number of items in a scene, severely limiting the number of items a player could place."
+- Known issue: "There are edge-cases where the Travois may fall beneath terrain." "Fixed an issue that could result in the Travois becoming stuck in the entryway to Blackrock Prison."
+- "Adjusted Carcass Harvesting to disallow players from attempting to Harvest Carcasses on Weak Ice."
+- "Fixed an issue that allowed players to exploit Ice Fishing Holes to obstruct Wildlife pathing."
+- "Fixed an issue in Keeper's Pass North that prevented Rabbits and Wolves from spawning in certain locations."
+- "Fixed an issue that resulted in Cougar music being triggered in games where the Cougar is turned off."
+- "Fixed an issue that resulted in both 'Infection Risk Healed' and 'Infection' notifications appearing when an Infection Risk progressed to a full-blown Infection."
+- "Fixed an issue with Cheat Death Recovery Campsites that resulted in item duplication each time the player transitioned to and from the Region in which the Campsite was located."
+- Known issue: "There are edge-cases where Safehouse Decorations can disappear from an interior, container, or the player's inventory."

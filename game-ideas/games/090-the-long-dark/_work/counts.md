@@ -390,99 +390,99 @@ Median hours of the N reviews that name a point: 09-1 96.9, 09-2 112.8, 09-3 126
 | 08-25 Challenges and feats | 1 (1 %) | 8 (10 %) | 1 (1 %) | 6 (4 %) | 9 (6 %) | 4 (2 %) | 4 (3 %) | 4 (5 %) |
 | 08-26 The paid add-on and new regions | 1 (1 %) | 0 (0 %) | 0 (0 %) | 1 (1 %) | 1 (1 %) | 4 (2 %) | 8 (5 %) | 4 (5 %) |
 
-## Written in early access (to 31 July 2017) against after
+## First written before 1 August 2017 (early access) against after
 
 
-| N | early access (161) | after (837) |
+| N | early access (240) | after (758) |
 |---|---|---|
-| 09-1 Waiting for the story | 65 (40 %) | 363 (43 %) |
-| 09-2 The story, its people and its talk | 12 (7 %) | 263 (31 %) |
-| 09-3 Bugs and lost progress | 19 (12 %) | 231 (28 %) |
-| 09-4 How the studio treats its players | 33 (20 %) | 200 (24 %) |
-| 09-5 Paid add-ons before the end was there | 8 (5 %) | 200 (24 %) |
-| 09-6 Boring and always the same | 60 (37 %) | 116 (14 %) |
-| 09-7 Episode Five and the ending | 10 (6 %) | 164 (20 %) |
-| 09-8 Not enough to do, nothing left later | 60 (37 %) | 85 (10 %) |
-| 09-9 Walking and carrying | 11 (7 %) | 113 (14 %) |
-| 09-10 Wolves and the fight with them | 32 (20 %) | 86 (10 %) |
-| 09-11 Errands in the story | 0 (0 %) | 102 (12 %) |
-| 09-12 Rules that forbid the obvious | 30 (19 %) | 72 (9 %) |
-| 09-13 The price | 30 (19 %) | 72 (9 %) |
-| 09-14 Changes for the worse | 14 (9 %) | 85 (10 %) |
-| 09-15 Too hard, too much luck, one death | 30 (19 %) | 59 (7 %) |
-| 09-16 A sequel before the end | 3 (2 %) | 83 (10 %) |
-| 09-17 Film scenes and forced fights | 1 (1 %) | 76 (9 %) |
-| 09-18 Hunger, thirst and tiredness | 23 (14 %) | 44 (5 %) |
-| 09-19 No jumping, caught on small edges | 9 (6 %) | 52 (6 %) |
-| 09-20 Every small job takes long | 17 (11 %) | 43 (5 %) |
-| 09-21 Too little to craft and build | 16 (10 %) | 43 (5 %) |
-| 09-22 Menus, keys and missing options | 8 (5 %) | 48 (6 %) |
-| 09-23 Politics and the notice on AI | 2 (1 %) | 47 (6 %) |
-| 09-24 Lost, and nothing explained | 6 (4 %) | 40 (5 %) |
-| 09-25 Runs wiped by updates | 3 (2 %) | 42 (5 %) |
-| 09-26 Sprains, cabin fever and other ills | 5 (3 %) | 38 (5 %) |
-| 09-27 Things wear out too fast | 12 (7 %) | 24 (3 %) |
-| 09-28 Alone without wanting it | 12 (7 %) | 22 (3 %) |
+| 09-1 Waiting for the story | 100 (42 %) | 328 (43 %) |
+| 09-2 The story, its people and its talk | 48 (20 %) | 227 (30 %) |
+| 09-3 Bugs and lost progress | 42 (18 %) | 208 (27 %) |
+| 09-4 How the studio treats its players | 58 (24 %) | 175 (23 %) |
+| 09-5 Paid add-ons before the end was there | 21 (9 %) | 187 (25 %) |
+| 09-6 Boring and always the same | 72 (30 %) | 104 (14 %) |
+| 09-7 Episode Five and the ending | 21 (9 %) | 153 (20 %) |
+| 09-8 Not enough to do, nothing left later | 72 (30 %) | 73 (10 %) |
+| 09-9 Walking and carrying | 17 (7 %) | 107 (14 %) |
+| 09-10 Wolves and the fight with them | 41 (17 %) | 77 (10 %) |
+| 09-11 Errands in the story | 9 (4 %) | 93 (12 %) |
+| 09-12 Rules that forbid the obvious | 43 (18 %) | 59 (8 %) |
+| 09-13 The price | 42 (18 %) | 60 (8 %) |
+| 09-14 Changes for the worse | 34 (14 %) | 65 (9 %) |
+| 09-15 Too hard, too much luck, one death | 37 (15 %) | 52 (7 %) |
+| 09-16 A sequel before the end | 7 (3 %) | 79 (10 %) |
+| 09-17 Film scenes and forced fights | 8 (3 %) | 69 (9 %) |
+| 09-18 Hunger, thirst and tiredness | 30 (12 %) | 37 (5 %) |
+| 09-19 No jumping, caught on small edges | 17 (7 %) | 44 (6 %) |
+| 09-20 Every small job takes long | 22 (9 %) | 38 (5 %) |
+| 09-21 Too little to craft and build | 22 (9 %) | 37 (5 %) |
+| 09-22 Menus, keys and missing options | 17 (7 %) | 39 (5 %) |
+| 09-23 Politics and the notice on AI | 11 (5 %) | 38 (5 %) |
+| 09-24 Lost, and nothing explained | 10 (4 %) | 36 (5 %) |
+| 09-25 Runs wiped by updates | 4 (2 %) | 41 (5 %) |
+| 09-26 Sprains, cabin fever and other ills | 9 (4 %) | 34 (4 %) |
+| 09-27 Things wear out too fast | 16 (7 %) | 20 (3 %) |
+| 09-28 Alone without wanting it | 16 (7 %) | 18 (2 %) |
 
-| P | early access (193) | after (803) |
+| P | early access (231) | after (765) |
 |---|---|---|
-| 09-1 Waiting for the story | 1 (1 %) | 50 (6 %) |
-| 09-2 The story, its people and its talk | 0 (0 %) | 38 (5 %) |
-| 09-3 Bugs and lost progress | 6 (3 %) | 34 (4 %) |
-| 09-4 How the studio treats its players | 1 (1 %) | 11 (1 %) |
+| 09-1 Waiting for the story | 3 (1 %) | 48 (6 %) |
+| 09-2 The story, its people and its talk | 2 (1 %) | 36 (5 %) |
+| 09-3 Bugs and lost progress | 10 (4 %) | 30 (4 %) |
+| 09-4 How the studio treats its players | 2 (1 %) | 10 (1 %) |
 | 09-5 Paid add-ons before the end was there | 0 (0 %) | 9 (1 %) |
-| 09-6 Boring and always the same | 11 (6 %) | 26 (3 %) |
+| 09-6 Boring and always the same | 15 (6 %) | 22 (3 %) |
 | 09-7 Episode Five and the ending | 0 (0 %) | 11 (1 %) |
-| 09-8 Not enough to do, nothing left later | 15 (8 %) | 27 (3 %) |
-| 09-9 Walking and carrying | 1 (1 %) | 39 (5 %) |
-| 09-10 Wolves and the fight with them | 4 (2 %) | 20 (2 %) |
-| 09-11 Errands in the story | 0 (0 %) | 20 (2 %) |
-| 09-12 Rules that forbid the obvious | 1 (1 %) | 17 (2 %) |
+| 09-8 Not enough to do, nothing left later | 18 (8 %) | 24 (3 %) |
+| 09-9 Walking and carrying | 4 (2 %) | 36 (5 %) |
+| 09-10 Wolves and the fight with them | 6 (3 %) | 18 (2 %) |
+| 09-11 Errands in the story | 2 (1 %) | 18 (2 %) |
+| 09-12 Rules that forbid the obvious | 4 (2 %) | 14 (2 %) |
 | 09-13 The price | 2 (1 %) | 3 (0 %) |
 | 09-14 Changes for the worse | 0 (0 %) | 5 (1 %) |
-| 09-15 Too hard, too much luck, one death | 6 (3 %) | 13 (2 %) |
-| 09-16 A sequel before the end | 0 (0 %) | 4 (0 %) |
+| 09-15 Too hard, too much luck, one death | 7 (3 %) | 12 (2 %) |
+| 09-16 A sequel before the end | 0 (0 %) | 4 (1 %) |
 | 09-17 Film scenes and forced fights | 0 (0 %) | 6 (1 %) |
-| 09-18 Hunger, thirst and tiredness | 4 (2 %) | 14 (2 %) |
-| 09-19 No jumping, caught on small edges | 3 (2 %) | 18 (2 %) |
-| 09-20 Every small job takes long | 2 (1 %) | 8 (1 %) |
-| 09-21 Too little to craft and build | 6 (3 %) | 17 (2 %) |
-| 09-22 Menus, keys and missing options | 4 (2 %) | 8 (1 %) |
+| 09-18 Hunger, thirst and tiredness | 8 (3 %) | 10 (1 %) |
+| 09-19 No jumping, caught on small edges | 6 (3 %) | 15 (2 %) |
+| 09-20 Every small job takes long | 3 (1 %) | 7 (1 %) |
+| 09-21 Too little to craft and build | 9 (4 %) | 14 (2 %) |
+| 09-22 Menus, keys and missing options | 3 (1 %) | 9 (1 %) |
 | 09-23 Politics and the notice on AI | 0 (0 %) | 1 (0 %) |
-| 09-24 Lost, and nothing explained | 7 (4 %) | 13 (2 %) |
+| 09-24 Lost, and nothing explained | 7 (3 %) | 13 (2 %) |
 | 09-25 Runs wiped by updates | 0 (0 %) | 7 (1 %) |
-| 09-26 Sprains, cabin fever and other ills | 0 (0 %) | 12 (1 %) |
-| 09-27 Things wear out too fast | 3 (2 %) | 6 (1 %) |
-| 09-28 Alone without wanting it | 14 (7 %) | 69 (9 %) |
+| 09-26 Sprains, cabin fever and other ills | 2 (1 %) | 10 (1 %) |
+| 09-27 Things wear out too fast | 3 (1 %) | 6 (1 %) |
+| 09-28 Alone without wanting it | 21 (9 %) | 62 (8 %) |
 
-| P | early access (193) | after (803) |
+| P | early access (231) | after (765) |
 |---|---|---|
-| 08-1 Atmosphere | 71 (37 %) | 240 (30 %) |
-| 08-2 The look | 74 (38 %) | 205 (26 %) |
-| 08-3 Hard and fair | 58 (30 %) | 179 (22 %) |
-| 08-4 Sound and music | 43 (22 %) | 153 (19 %) |
-| 08-5 Being alone | 29 (15 %) | 152 (19 %) |
-| 08-6 Makers who keep building | 45 (23 %) | 113 (14 %) |
-| 08-7 Every run a tale | 43 (22 %) | 105 (13 %) |
-| 08-8 A world to explore | 39 (20 %) | 106 (13 %) |
-| 08-9 The story mode | 0 (0 %) | 145 (18 %) |
-| 08-10 It feels true | 34 (18 %) | 108 (13 %) |
-| 08-11 Nature as the foe, no zombies | 64 (33 %) | 77 (10 %) |
-| 08-12 Long play, coming back | 28 (15 %) | 104 (13 %) |
-| 08-13 Fear and tension | 29 (15 %) | 100 (12 %) |
-| 08-14 Calm | 11 (6 %) | 112 (14 %) |
-| 08-15 Planning and scarce goods | 31 (16 %) | 87 (11 %) |
-| 08-16 Weather, cold and northern lights | 56 (29 %) | 60 (7 %) |
-| 08-17 Worth the price | 26 (13 %) | 60 (7 %) |
-| 08-18 Hunting, crafting and cooking | 27 (14 %) | 49 (6 %) |
-| 08-19 Levels and custom rules | 15 (8 %) | 54 (7 %) |
-| 08-20 Freedom, no hand-holding | 22 (11 %) | 36 (4 %) |
-| 08-21 Runs well on weak machines | 17 (9 %) | 31 (4 %) |
+| 08-1 Atmosphere | 89 (39 %) | 222 (29 %) |
+| 08-2 The look | 92 (40 %) | 187 (24 %) |
+| 08-3 Hard and fair | 66 (29 %) | 171 (22 %) |
+| 08-4 Sound and music | 54 (23 %) | 142 (19 %) |
+| 08-5 Being alone | 32 (14 %) | 149 (19 %) |
+| 08-6 Makers who keep building | 57 (25 %) | 101 (13 %) |
+| 08-7 Every run a tale | 51 (22 %) | 97 (13 %) |
+| 08-8 A world to explore | 47 (20 %) | 98 (13 %) |
+| 08-9 The story mode | 8 (3 %) | 137 (18 %) |
+| 08-10 It feels true | 38 (16 %) | 104 (14 %) |
+| 08-11 Nature as the foe, no zombies | 73 (32 %) | 68 (9 %) |
+| 08-12 Long play, coming back | 33 (14 %) | 99 (13 %) |
+| 08-13 Fear and tension | 35 (15 %) | 94 (12 %) |
+| 08-14 Calm | 11 (5 %) | 112 (15 %) |
+| 08-15 Planning and scarce goods | 34 (15 %) | 84 (11 %) |
+| 08-16 Weather, cold and northern lights | 62 (27 %) | 54 (7 %) |
+| 08-17 Worth the price | 32 (14 %) | 54 (7 %) |
+| 08-18 Hunting, crafting and cooking | 33 (14 %) | 43 (6 %) |
+| 08-19 Levels and custom rules | 20 (9 %) | 49 (6 %) |
+| 08-20 Freedom, no hand-holding | 29 (13 %) | 29 (4 %) |
+| 08-21 Runs well on weak machines | 22 (10 %) | 26 (3 %) |
 | 08-22 Survival mode above the story | 2 (1 %) | 45 (6 %) |
-| 08-23 It comforts and moves | 4 (2 %) | 42 (5 %) |
-| 08-24 Small details | 8 (4 %) | 31 (4 %) |
-| 08-25 Challenges and feats | 7 (4 %) | 30 (4 %) |
-| 08-26 The paid add-on and new regions | 0 (0 %) | 19 (2 %) |
+| 08-23 It comforts and moves | 5 (2 %) | 41 (5 %) |
+| 08-24 Small details | 12 (5 %) | 27 (4 %) |
+| 08-25 Challenges and feats | 10 (4 %) | 27 (4 %) |
+| 08-26 The paid add-on and new regions | 1 (0 %) | 18 (2 %) |
 
 ## By language (share of the reviews of that language)
 

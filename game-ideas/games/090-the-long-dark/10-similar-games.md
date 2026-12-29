@@ -24,19 +24,19 @@ Scores were read on 29 December 2026 on Metacritic or OpenCritic, or in the arti
 
 ### 2. Green Hell (Creepy Jar, 2019)
 **What.** An anthropologist in the Amazon looks for his wife. Alone or together, with or without story. 5 million sold by October 2023 (HandWiki).
-**Better.** The body is a place: one looks at arms and legs and treats what one finds there; food has kinds of nutrients, not only calories; the mind can break. One can build. The first story was in the game at release.
-**Worse.** Crowded, loud and hot, with armed enemies; hardly any calm. No threshold between storm and room.
+**Better.** The body is a place: one looks at arms and legs and treats what one finds there; food has kinds of nutrients, not only calories; the mind can break. One can build. The first story was in the game at release (not from the pages read).
+**Worse.** Crowded, loud and hot, with armed enemies; hardly any calm (not from the pages read). No threshold between storm and room.
 **Learn.** Illness as something seen on one's own body, not in a menu. The answer to 09, point 26.
 
 ### 3. Subnautica (Unknown Worlds, 2018)
 **What.** Alone on an ocean planet. Oxygen is what warmth is in TLD: a tank that says how far you may go. Over 5.23 million sold by January 2020 (Wikipedia).
 **Better.** A story that lies in the world and has an end; deeper zones as natural steps; vehicles that make the known way short; four modes from one-life to no hunger (Wikipedia). A TLD player who left puts it first of three to buy instead (N408).
-**Worse.** Crafting lists run long, some recipes feel arbitrary (Rock Paper Shotgun by Wikipedia). Once the big submarine is there, need is gone.
+**Worse.** Crafting lists run long, some recipes feel arbitrary (Rock Paper Shotgun by Wikipedia). Once the big submarine is there, need is gone (not from the pages read).
 **Learn.** Give the lonely world one question that can be answered, and let tools shorten old ways.
 
 ### 4. The Forest (Endnight, 2018)
 **What.** After a plane crash a father looks for his son on an island of cannibals.
-**Better.** Building; enemies that watch and try you out; an end and, as N214 and N622 say, a clear path of growth that TLD lacks. Game Informer: "a fantastic horror thrill ride."
+**Better.** Building; enemies that watch and try you out (not from the pages read); an end and, as N214 and N622 say, a clear path of growth that TLD lacks. Game Informer: "a fantastic horror thrill ride."
 **Worse.** Fear by monsters and gore; "janky" even for friends of it (N622).
 **Learn.** Growth that can be seen in the camp itself. A goal known from the first minute.
 
@@ -47,7 +47,7 @@ Scores were read on 29 December 2026 on Metacritic or OpenCritic, or in the arti
 **Learn.** Seasons are the cheapest cure for an empty late game. A drawn style ages well here too.
 
 ### 6. Frostpunk (11 bit, 2018)
-**What.** The last town round a great furnace; the cold falls in steps that are announced.
+**What.** The last town round a great furnace; the cold falls in steps that are announced (not from the pages read).
 **Better.** Cold is a plot: the player sees the next fall of temperature on a calendar and prepares. "a game of decisions, and what makes it so satisfying is they all matter." (games(TM)).
 **Worse.** No walking, no silence, no hands. After a win much repeats (Game World Navigator).
 **Learn.** Announce the great cold days ahead and let the whole play lean toward it. TLD's own challenge *Whiteout* does this and is a good seed.
@@ -82,11 +82,7 @@ Named by players, their pages were not read. *Project Zomboid*: N543 tells buyer
 
 ## What only The Long Dark has
 
-1. A whole land made by hand that stays the same for twelve years, so that memory becomes skill.
-2. Cold as the one rule that all others hang on.
-3. No foe with a will of its own, no other person, and still tension.
-4. A painted world in which light tells the danger.
-5. Jobs priced in time and calories before one says yes.
+The seven traits that 00 lists as special. In what we read of the others we met none that joins them: the same hand-made land for twelve years, cold as the one rule, tension without a foe that has a will, light that tells the danger, and work priced before one says yes.
 
 ## The gap for a new game
 

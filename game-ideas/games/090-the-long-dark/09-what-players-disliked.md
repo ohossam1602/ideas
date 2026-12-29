@@ -2,7 +2,7 @@
 
 **Basis** as in 08: 998 negative reviews (**N**) and 996 positive ones (**P**) from Steam, all read in full and coded one by one. **Both groups are samples**: 1,000 of the 14,180 negative and 1,000 of the 112,411 positive reviews, the most helpful of ten equal periods from September 2014 to December 2026. So a figure says how often a point stands in these reviews, not in all, and N and P are never added up. Steam as a whole is 89 % positive. "N88" and "P425" are our own numbers.
 
-**Two warnings about time.** A review carries the date of its first writing, but many were rewritten years later: 98 N reviews that blame Episode Five were first written before it came out on 31 March 2026. And 161 N reviews still carry Steam's mark "written in early access" (22 September 2014 to 31 July 2017), when the game was small and had no story; "early access" means these 161 in this file. Another 79 were first written before 1 August 2017 too but carry the mark no more, presumably because they were changed later (guess); they are counted under "after". Where a complaint belongs mainly to that time, the point says so.
+**Two warnings about time.** A review carries the date of its first writing, but many were rewritten years later: 98 N reviews that blame Episode Five were first written before it came out on 31 March 2026. "Early access" means here every review first written before 1 August 2017, when the game was small and had no story: 240 N. 161 of them still carry Steam's mark for it; the other 79 have lost it, presumably because they were changed later (guess). Where a complaint belongs mainly to that time, the point says so.
 
 "Mended?" compares the complaint with the 375 news posts the studio put on Steam up to 16 December 2026.
 
@@ -44,7 +44,7 @@
 ### 1. Waiting for the story
 **What.** N 428 (43 %), P 51 (5 %). 368 N reviews blame broken dates and the years between the episodes, 187 call the game unfinished or hold the long early access against it. Story mode was part of the promise when the game went on sale in September 2014. The studio's own posts show the slide: "starting this Spring" was said in December 2015, the first two of five episodes came on 1 August 2017, the other three were to follow "over the remainder of 2017, and into 2018". They came on 22 October 2019, 6 October 2021 and 31 March 2026. For the last one the studio named late 2024, then the end of 2025. Early buyers remember a promise of eight episodes and a second season (N92; not in the Steam news).
 
-**When.** The share stays at 34 to 43 % until 2019, sinks to 28 % in 2020-21 and climbs to about two thirds in 2024-25 and 2026. Of the 161 reviews from early access 65 already complain of it.
+**When.** The share stays at 34 to 43 % until 2019, sinks to 28 % in 2020-21 and climbs to about two thirds in 2024-25 and 2026. Of the 240 reviews first written in early access 100 complain of it.
 
 **Why.** People paid for a whole and got a part (N773, N836). Two modes were fed by one team; the studio itself wrote so in December 2016. In September 2016 it had admitted: "We know we’ve missed promised Story Mode dates." And each date that slipped cost more trust than no date would have (N902 lists seven posts).
 
@@ -53,12 +53,12 @@
 
 **Patches.** None could help but the episode itself: 31 March 2026.
 
-**For our game.** Sell only what is built. If the game has a story, ship it whole on the first day, or leave it out and say nothing of it. Never name a date before the thing is in testing.
+**For our game.** Ship the story whole or leave it out, and name no date before the thing is in testing (11, improvements 1 and 29).
 
 ### 2. The story, its people and its talk
 **What.** N 275 (28 %), P 38 (4 %). 264 N reviews find the story, its plot or the whole mode weak, 74 the people, their talk and their faces. A pilot, Will Mackenzie, and his former wife, the doctor Astrid Greenwood, crash in the Canadian north, are parted, and look for each other over five episodes. Players miss a reason to care: persons speak in riddles (P734, translated), the villain is only evil (N954), questions stay open.
 
-**When.** Seldom in early access (12 of 161), for the mode did not exist. In 2026 61 % name it.
+**When.** 48 of the 240 reviews from early access name it too, though the mode did not exist then: they were changed later. In 2026 61 % name it. Few players see much of the story: of those whom Exophase follows 27.3 % finished Episode One, 11.9 % Two and 1.6 % Five (03, section 5).
 
 **Why.** Survival and an urgent rescue pull against each other: nobody sews trousers while a friend is dying (N255). Much of the story is told in talks and films, little through what one does (N451).
 
@@ -67,7 +67,7 @@
 
 **Patches.** On 17 December 2018 the "Redux" gave Episodes One and Two new dialogue, full voices and freer order of tasks, and wiped running story games. 22 N reviews blame just that: work on the old instead of the new. Some miss the harsher old woman of the first version (P363).
 
-**For our game.** Let the winter tell the story: what lies in the huts, what a person asks for, whom one could not save. One clear wish that fits slow survival (wait for the thaw, bring the village through), not a rescue against the clock.
+**For our game.** Let the winter tell the story, with no rescue against the clock (11, improvement 18).
 
 ### 3. Bugs and lost progress
 **What.** N 250 (25 %), P 40 (4 %). 217 N reviews tell of bugs, 37 were blocked for good, 37 could not start or crashed, 26 lost a saved game or miss saving at will, 18 saw things or whole stocks vanish. The places stand in the table after the points.
@@ -81,7 +81,7 @@
 
 **Patches.** Crash with Turkish as language: 11 December 2020. Two blocks in Episodes Three and Four: 23 August and 7 September 2022. Failed saving after Part Six: 17 and 19 December 2024. Lost sledges turn up in a lost-and-found box since 19 March 2025. About 300 fixes for Episode Five on 8 April 2026, more on 23 April.
 
-**For our game.** Keep three rotating saves per run even where death is final, and an "I am stuck" button that puts the player on the last safe spot. A lost-and-found box from the first day. Test each release in every language of Windows.
+**For our game.** Three rotating saves, an "I am stuck" button, a box for lost things (11, improvement 16), and a test of each release in every language of Windows.
 
 ### 4. How the studio treats its players
 **What.** N 233 (23 %), P 12 (1 %). 200 N reviews speak of broken promises, arrogance or slow work, 81 of deleted threads and bans in the forums.
@@ -95,7 +95,7 @@
 
 **Patches.** On 13 December 2022 the studio apologized for the start of the add-on; on 27 June 2024 it took the badly received cougar out within three days. Both are the exceptions players remember well.
 
-**For our game.** Answer criticism in one public place, once a month, with a list: heard, will change, will not change and why. Ban for insults, never for a complaint.
+**For our game.** One open page a month, and bans for insults only (11, improvement 30).
 
 ### 5. Paid add-ons before the end was there
 **What.** N 208 (21 %), P 9 (1 %). 174 N reviews object that an add-on was sold at all while the story was open; 40 call it thin, late or faulty; 51 blame the split into separate products. "Tales from the Far Territory" started on 5 December 2022 as six parts within twelve months; the last came on 2 December 2024.
@@ -109,12 +109,12 @@
 
 **Patches.** Free parts came with each paid one, among them base decorating (December 2024). For 2027 the studio plans to put cooking, trader and handheld radio of the add-on into the base game (news of 8 December 2026). A second paid add-on, "Iron Road", started on 27 October 2026 as early access at 24.99 dollars; one review already counts it among the faults (N992).
 
-**For our game.** No paid add-on before everything sold is delivered. Then one add-on, finished on the day it is sold, that takes nothing from the base game.
+**For our game.** No paid part before everything sold is delivered (11, improvement 29).
 
 ### 6. Boring and always the same
 **What.** N 176 (18 %), P 37 (4 %). 136 N reviews call it boring, 81 the same again and again, 25 name maps and finds that never change. The round is wood, snow water, meat, sleep, and then the next hut.
 
-**When.** This is the complaint of the first evenings: 29 % under 5 hours, 31 % from 5 to 20, 8 % at 300 and more. In early access 37 % named it, afterwards 14 %.
+**When.** This is the complaint of the first evenings: 29 % under 5 hours, 31 % from 5 to 20, 8 % at 300 and more. In early access 30 % named it, afterwards 14 %.
 
 **Why.** After some days all needs are met and nothing new asks for a decision (N118, N294). The first part, when everything is missing, is the best one, and it cannot be had again without dying.
 
@@ -123,7 +123,7 @@
 
 **Patches.** Free: new regions until 2021, fishing anew (June 2023), a new spread of finds (December 2022) and of animals (December 2024). In the add-on: more regions, tales with notes to follow, recipes (June 2023), a trader and a camera (December 2024).
 
-**For our game.** Something must change the winter every ten days: a storm for a week, a stranger, a river that opens. Shorten daily chores as skill grows, so that day 40 is not day 4.
+**For our game.** A guest of winter every ten days, and dull days told in two minutes (11, improvements 3 and 2).
 
 ### 7. Episode Five and the ending
 **What.** N 174 (17 %), P 11 (1 %). 162 N reviews blame "The Light at the End of All Things", 80 the ending. What they list: hardly any survival is left, the kit is taken away between chapters, no bedroll and no rest, wolves in every bend, a stretch of sneaking, a chase on a cable car, a shotgun against convicts, talks of up to 20 minutes, and a last choice by Mackenzie that nobody understands.
@@ -137,12 +137,12 @@
 
 **Patches.** Hotfixes on 8 and 23 April 2026 mended blocks, sudden deaths and the shotgun. Nothing in the news speaks of changing the story.
 
-**For our game.** The last hour must be the hardest use of what the player has learned, with the kit they gathered themselves. No new weapon, no new rules at the end.
+**For our game.** The last week asks for what was learned, with the player's own kit (11, improvement 20).
 
 ### 8. Not enough to do, nothing left later
 **What.** N 145 (15 %), P 42 (4 %). 83 N reviews find too little to do, 48 nothing left once equipped, 37 miss an aim or a sense, 14 find the houses empty.
 
-**When.** Mostly early access: 60 of 161 (37 %) then, 85 of 837 (10 %) since. In the first winter there were one or two regions and few tools (N40). Of the 48 reviews on the empty late game 29 are from 2015 to 2017.
+**When.** Mostly early access: 72 of 240 (30 %) then, 73 of 758 (10 %) since. In the first winter there were one or two regions and few tools (N40). Of the 48 reviews on the empty late game 29 are from 2015 to 2017.
 
 **Why.** Survival has no end but death, so the player has to bring the aim along. Who plays for a goal runs dry between day 20 and day 100 (N193, N255, P791).
 
@@ -151,7 +151,7 @@
 
 **Patches.** Challenges with an end, feats that help in the next run (June 2016), three tales in the add-on (2023 and 2024).
 
-**For our game.** An aim one can reach: the thaw on day 60, 90 or 120, chosen at the start. After it an epilogue that shows whom and what one saved.
+**For our game.** An end one can reach (11, improvement 1).
 
 ### 9. Walking and carrying
 **What.** N 124 (12 %), P 40 (4 %). 103 N reviews blame the slow or long walk and the short breath, 39 the load. 30 kg are free; above that one gets slower and can't climb ropes, and N312 stands still at 60. Worn clothes and a rifle eat much of it (N384, N436).
@@ -165,7 +165,7 @@
 
 **Patches.** Five kilos more when well fed (December 2018). Walking by itself as an aid (19 May 2020). A sledge to pull, the travois, in the add-on (5 December 2023); it does not pass everywhere and used to vanish (P899, N878).
 
-**For our game.** A sledge from the first days, in the base game. On a path once trodden walk faster. Never send the player twice over the same empty road.
+**For our game.** Paths that grow under the feet, a sledge from day two (11, improvements 5 and 6).
 
 ### 10. Wolves and the fight with them
 **What.** N 118 (12 %), P 24 (2 %). 103 N reviews find the wolves unreal, too many or too fierce, 32 blame the fight: fast clicking, dodging animals, clumsy aiming.
@@ -179,12 +179,12 @@
 
 **Patches.** Choice of weapon in the struggle (7 June 2017), a revolver (6 May 2019), small softenings of the packs (November 2019 to January 2020). On the easiest level wolves keep away.
 
-**For our game.** One wolf that follows for three days frightens more than eight on a lake. Let it be read: tracks, a howl that comes closer, a kill. Decide the fight by what the player prepared, never by tapping speed.
+**For our game.** One wolf that can be read, and a fight decided by what was prepared (11, improvements 7 and 8).
 
 ### 11. Errands in the story
 **What.** N 102 (10 %), P 20 (2 %). Bring wood, bring five kilos of fish, bring medicine, carry three people from a plane wreck one after the other. The complaint is about the number, the way there and back, and the lack of any other kind of task.
 
-**When.** Since the story exists; 0 of 161 in early access, 102 of 837 after.
+**When.** Since the story exists: 93 of the 758 reviews from August 2017 on, and 9 older ones that were changed later.
 
 **Why.** The tasks take from the stock that the player needs, and pay back little (N255, N223). Episode Three does it again in a larger place (N408, N505).
 
@@ -193,7 +193,7 @@
 
 **Patches.** The Redux of December 2018 cut some ways and let most tasks of the first two episodes be done in any order.
 
-**For our game.** A person asks for something once. The second time they help. Each task changes the place: a stove that burns from now on, a door that opens, a neighbour who chops wood.
+**For our game.** Each task changes the place, and nobody asks for the same thing twice (11, improvement 17).
 
 ### 12. Rules that forbid the obvious
 **What.** N 102 (10 %), P 18 (2 %). 85 N reviews list things that anybody would do and the game forbids, 47 find it unreal as a whole: no fire on a house floor, no light made from newspaper, no sleep without bed or bedroll, no stick as a weapon, no tool from stone.
@@ -207,7 +207,7 @@
 
 **Patches.** A shelter of cloth and sticks (June 2016), stones to throw (June 2017). Most of the list stands.
 
-**For our game.** Collect the fifty first ideas of ten testers and allow the ten most frequent, even if they work badly: a fire on the floor that fills the room with smoke, a stick that breaks after two blows.
+**For our game.** The ten things testers try first are allowed, badly (11, improvement 9).
 
 ### 13. The price
 **What.** N 102 (10 %), P 5 (1 %). 83 N reviews say too dear, not worth it or only in a sale; 28 blame a price that was raised.
@@ -221,7 +221,7 @@
 
 **Patches.** 90 % off on 24 April 2025, called an experiment by the studio; the price in the store was 19.99 dollars in December 2026. In August 2026 the studio wrote of raising it again for later add-ons (as quoted by N984), and on 26 October 2026 of "some planned increases to general TLD product pricing across the board" (news).
 
-**For our game.** One price from the first day to the last. When more is added, the price stays; that itself is news.
+**For our game.** One price from the first day to the last (11, improvement 29).
 
 ### 14. Changes for the worse
 **What.** N 99 (10 %), P 5 (1 %). 83 N reviews say that an update took away what they liked, 22 that old episodes were remade instead of new ones finished. Named are the screens of June 2017, slow cooking by hand (June 2018), sharper wolves (autumn 2019), the remade cougar (December 2024).
@@ -235,12 +235,10 @@
 
 **Patches.** Since 23 September 2019 the "Time Capsule" starts older versions on Steam, without support. The cougar was withdrawn on 27 June 2024 and came back changed on 2 December 2024.
 
-**For our game.** Running games keep the rules they began with; new rules are a tick box for the next run.
+**For our game.** A running game keeps the rules it began with (11, improvement 28).
 
 ### 15. Too hard, too much luck, one death
 **What.** N 89 (9 %), P 19 (2 %). 60 N reviews find it too hard, 22 say that luck decides, 17 hate that one death wipes the run.
-
-**When.** 15 % under 5 hours, 6 % from 100 hours on; 30 of the 161 from early access.
 
 **Why.** The start place, the first finds and the weather can close a run before a choice was made (N664, N713). A death by a slip or a cut of power costs months (N391).
 
@@ -249,12 +247,10 @@
 
 **Patches.** Own rules since 7 December 2017; "Cheat Death", which lets one go on with lasting penalties, since 24 June 2024.
 
-**For our game.** Three lives by choice at the start, each death leaves a scar instead of an empty slot. The first hour never kills by chance.
+**For our game.** Three chances, each with a scar and a lesson; the first hour can't kill (11, improvement 15).
 
 ### 16. A sequel before the end
 **What.** N 86 (9 %), P 4 (0 %). "Blackfrost" was announced on 13 December 2024, fifteen months before the last episode of the first game.
-
-**When.** 22 % in 2024-25 and 19 % in 2026.
 
 **Why.** It is the proof, for these players, that the work had long gone elsewhere (N699, N902).
 
@@ -263,12 +259,10 @@
 
 **Patches.** None. On 16 December 2026 the studio showed the sequel being played for the first time.
 
-**For our game.** Not a word about a second game before the first is whole.
+**For our game.** Not a word about a second game before the first is whole (11, improvement 29).
 
 ### 17. Film scenes and forced fights
 **What.** N 77 (8 %), P 6 (1 %). 60 N reviews blame film scenes that are long, many and can't be skipped, 24 the bear that has to be met in one fixed way.
-
-**When.** 18 % in 2026.
 
 **Why.** In the first version the old bear had to be driven off several times at marked places and could not die before (N255, N264: 24 shots wasted). In the later one it needs the right moment with a spear. Who dies sees the scene again.
 
@@ -277,12 +271,10 @@
 
 **Patches.** The bear hunt was rebuilt in December 2018. The news names no way to skip films in the later episodes.
 
-**For our game.** Every scene can be stopped, skipped and seen again. No scene over ninety seconds; talk goes on while one works.
+**For our game.** No scene over ninety seconds, and each can be skipped (11, improvement 19).
 
 ### 18. Hunger, thirst and tiredness
 **What.** N 67 (7 %), P 18 (2 %). Needs run far faster than the game's own look of truth allows: a deer for a day, thirst after a walk, tired after sewing.
-
-**When.** 14 % under 5 hours, 1 % at 300 and more. In 2014-15 16 %.
 
 **Why.** One walks in real time but gets hungry in the far faster time of the game (N267).
 
@@ -291,12 +283,10 @@
 
 **Patches.** Who finds the needs too fast can set own rules since December 2017 (N831).
 
-**For our game.** Two meals a day and one warm drink, as in life, but each meal an event with a taste and an effect.
+**For our game.** Two meals and one warm drink a day, each an event (11, improvement 4).
 
 ### 19. No jumping, caught on small edges
 **What.** N 61 (6 %), P 21 (2 %). One can't jump, step over a log or climb back up a knee-high ledge. Some runs end in a hole without a way out (N86, N135, N294).
-
-**When.** In every period, 4 to 12 %.
 
 **Why.** The studio wanted paths to matter (guess). Players meet it as an invisible wall while a wolf is behind them.
 
@@ -305,12 +295,10 @@
 
 **Patches.** Many single holes were closed. No step or climb was added.
 
-**For our game.** One key that steps over, climbs up or lets oneself down, slower with a heavy pack.
+**For our game.** One key that steps over, climbs up and lets down (11, improvement 10).
 
 ### 20. Every small job takes long
 **What.** N 60 (6 %), P 10 (1 %). Bars that fill, hours that pass for a small job: 45 minutes for a branch, 10 for a T-shirt (N130, N266), a kilo of meat in an hour and more since June 2018 (N309).
-
-**When.** 10 to 15 % under 20 hours, 2 to 4 % above.
 
 **Why.** The player waits and does nothing, while hunger and cold go on.
 
@@ -319,12 +307,10 @@
 
 **Patches.** One press instead of holding (7 June 2017). Since cooking became a thing in the world one can do something else meanwhile, but pots burn dry.
 
-**For our game.** Time may pass, but in a picture: the hands at work, the light moving, a thought spoken. Under two seconds for anything under ten minutes.
+**For our game.** The hands at work for a few seconds instead of a ring (11, improvement 11).
 
 ### 21. Too little to craft and build
 **What.** N 59 (6 %), P 23 (2 %). Few things to make, few choices between them, and no shelter of one's own beyond a snow hut.
-
-**When.** 10 % in early access, 5 % after.
 
 **Why.** Tools need metal, a hammer and one of a few forges (N248, N491). Who comes from other survival games looks for a house to build. P511 and P892 praise that it is missing: it drives one out of the door.
 
@@ -333,7 +319,7 @@
 
 **Patches.** Ammunition (10 December 2019), recipes in the add-on (21 June 2023), furniture and decorating for all (2 December 2024).
 
-**For our game.** Repair instead of build: a found hut gets a door, a chimney, a bed, a window, and each is felt at night.
+**For our game.** Repair instead of build: each piece of the found house is felt (11, improvement 12).
 
 ### 22. Menus, keys and missing options
 **What.** N 56 (6 %), P 12 (1 %). 35 N reviews blame menus and the wheel, 14 keys and pad, 14 missing options.
@@ -347,7 +333,7 @@
 
 **Patches.** Changed many times; one place for all aids since 6 October 2021.
 
-**For our game.** Mouse and pad get screens of their own. Compass, map marks and hints are switches at the start of a run.
+**For our game.** Mouse and pad get screens of their own; compass and map marks are switches (11, improvements 24 and 23).
 
 ### 23. Politics and the notice on AI
 **What.** N 49 (5 %), P 1 (0 %). Mainly three things: the message in support of Black Lives Matter in June 2020, which could be seen in the game for a time; the full-screen notice against generative AI at the start of the 2026 version; and persons in Episode Five that some read as a checklist (N943).
@@ -361,12 +347,10 @@
 
 **Patches.** N454 reports that the message of 2020 was taken out of the game again.
 
-**For our game.** The first screen belongs to the game. How it was made goes into the credits.
+**For our game.** The first screen belongs to the game (11, improvement 30).
 
 ### 24. Lost, and nothing explained
 **What.** N 46 (5 %), P 20 (2 %). 23 N reviews are lost without a map, 27 find nothing explained.
-
-**When.** 10 % under 5 hours.
 
 **Why.** The map has to be drawn with charcoal, shows a small circle and not where one stands (N285, N384, N868). Survival mode has no lesson; the story is meant to be it (N859).
 
@@ -375,7 +359,7 @@
 
 **Patches.** Charcoal map (7 June 2017), a hint about raw and cooked meat (27 August 2018). For the other view: 08, point 20.
 
-**For our game.** A first day with one person who shows five things while walking, and a map that fills by itself, with a switch for those who want to draw.
+**For our game.** A first day with somebody, and a map that fills by itself (11, improvements 22 and 23).
 
 ### 25. Runs wiped by updates
 **What.** N 45 (5 %), P 7 (1 %). The running game of months was gone after an update.
@@ -389,12 +373,10 @@
 
 **Patches.** Old games can be played on in the "Time Capsule", without anything new. P668 let go of a run kept since the mother's death.
 
-**For our game.** A run is never wiped. If the format changes, the old version is kept inside the new one and offered in the menu.
+**For our game.** No run is ever wiped (11, improvement 28).
 
 ### 26. Sprains, cabin fever and other ills
 **What.** N 43 (4 %), P 12 (1 %). Sprained ankles on gentle slopes, cabin fever after a day inside, worms from well-cooked wolf.
-
-**When.** 7 % from 5 to 20 hours, 8 % in 2017 to 2019.
 
 **Why.** They punish what is sensible: staying in during a storm, eating what one has shot (N491, N265). They serve the balance, and one sees it. The rules behind them: cabin fever counts about 18 of 24 hours indoors over six days and spares the first 25 or 50 days on the middle levels, parasites exist only from Stalker up (01, section 10).
 
@@ -403,12 +385,10 @@
 
 **Patches.** Sprains got a warning sign on 6 May 2019; a bug that caused them on flat ground was mended three days later. A warning before cabin fever: 25 May 2016. N879 still finds sprains too frequent in June 2025.
 
-**For our game.** An illness has to come from a decision, be seen beforehand and tell something. Drive people out with a reason (a light in the valley), not with a fever.
+**For our game.** An illness comes from a decision and is seen beforehand; a light in the valley drives people out, not a fever (11, improvement 14).
 
 ### 27. Things wear out too fast
 **What.** N 36 (4 %), P 9 (1 %). Knives, tins, trousers and pry bars fall to pieces within days or weeks.
-
-**When.** 11 % in 2014-15; 12 of the 36 are from early access.
 
 **Why.** Decay is the game's clock: it forces one on (P903). But the look of a steel bar says otherwise.
 
@@ -417,7 +397,7 @@
 
 **Patches.** Decay in the world was stretched to more than a thousand days on 20 April 2016 and sharpened again with the hardest level in September 2016. Tins last longer again since 27 May 2025.
 
-**For our game.** Wear what really wears (blades go dull, cloth tears, matches get wet) and leave steel alone. Let the clock be the winter, not the tool.
+**For our game.** Only what wears, wears (11, improvement 13).
 
 ### 28. Alone without wanting it
 **What.** N 34 (3 %), P 83 (8 %). 19 N and 68 P reviews wish for two or more players; 15 N and 29 P find it too lonely or sad.
@@ -431,7 +411,7 @@
 
 **Patches.** None. The sequel is to have play for several (post of 13 December 2024).
 
-**For our game.** Loneliness is the first point others praise (08, point 5), so keep it, and offer one living being: a dog that warms, warns and must be fed. Several players ask for just that (P31, P187, P190, P193, P428, P616).
+**For our game.** Keep the loneliness that others praise (08, point 5) and add a dog (11, improvement 25). Six reviews ask for just that (P31, P187, P190, P193, P428, P616).
 
 ## Bugs and their places
 
@@ -475,14 +455,14 @@
 | Slow, stutter, heat | 17 | 12 | stutter in mines even on newer cards (P760) |
 | Mods broken, no support for them | 17 | 2 | support was announced on 7 December 2021 and is still missed (N984); first steps are planned for 2027 (bloxodes on the news of 8 December 2026) |
 | Sound and voices | 16 | 4 | voice actors sound bored (N243); the lines for cold and hunger repeat (P416) |
-| Achievements and challenges | 12 | 5 | don't fire on old saves (N902); own rules don't count (N432) |
+| Achievements and challenges | 12 | 5 | don't fire on old saves (N902); own rules don't count (N432; true of feats, not of Steam achievements: jp) |
 | Bears and moose | 6 | 2 | eight shots for a bear (N92) |
 | Overrated | 6 | 1 | |
 | Weather unfair | 6 | 0 | storm out of a clear sky (N284) |
-| Sickness, headache, flashing light | 6 | 3 | aurora and the add-on's fog can't be switched off for people with epilepsy or migraine (N247, N795); a warning came after a player wrote (P934) |
+| Sickness, headache, flashing light | 6 | 3 | the flicker of the aurora and the add-on's fog can't be switched off for people with epilepsy or migraine (N247, N795); a warning came after a player wrote (P934) |
 | Language | 5 | 5 | Russian survival notes not translated (P441), Korean mixes forms of address (P697) |
 
-**Not for ours.** Tins of pork and beans are among the common finds: ours holds beans with beef or lentil stew. The injections that lift the hero for an hour (Episode Five, and the emergency stim in survival) are shown as a help: hot broth, sugar and a short rest do the same. Old men's sayings and prayers over the dead can be left out without loss.
+**Not for ours:** the list stands in 00. Old men's sayings and prayers over the dead can be left out too, without loss.
 
 ## Why people stop
 
@@ -563,38 +543,38 @@ A review does not say for certain that somebody stopped, so this table shows wha
 
 Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2017 it lies on the game itself (boredom, little to do, wolves, price), from 2018 on the story and the bugs, from 2022 on the trade (add-ons, sequel), in 2026 on the end. Hunger, slow jobs, odd rules and wolves sank by more than half: partly mended, partly pushed aside by larger grievances, since a review names only what weighs most.
 
-## Early access against after
+## Early access against after (by the date of first writing)
 
-| Point | early access (161) | after (837) |
+| Point | before 1 August 2017 (240) | since (758) |
 |---|---|---|
-| 1. Waiting for the story | 40 % | 43 % |
-| 2. The story, its people and its talk | 7 % | 31 % |
-| 3. Bugs and lost progress | 12 % | 28 % |
-| 4. How the studio treats its players | 20 % | 24 % |
-| 5. Paid add-ons before the end was there | 5 % | 24 % |
-| 6. Boring and always the same | 37 % | 14 % |
-| 7. Episode Five and the ending | 6 % | 20 % |
-| 8. Not enough to do, nothing left later | 37 % | 10 % |
+| 1. Waiting for the story | 42 % | 43 % |
+| 2. The story, its people and its talk | 20 % | 30 % |
+| 3. Bugs and lost progress | 18 % | 27 % |
+| 4. How the studio treats its players | 24 % | 23 % |
+| 5. Paid add-ons before the end was there | 9 % | 25 % |
+| 6. Boring and always the same | 30 % | 14 % |
+| 7. Episode Five and the ending | 9 % | 20 % |
+| 8. Not enough to do, nothing left later | 30 % | 10 % |
 | 9. Walking and carrying | 7 % | 14 % |
-| 10. Wolves and the fight with them | 20 % | 10 % |
-| 11. Errands in the story | 0 % | 12 % |
-| 12. Rules that forbid the obvious | 19 % | 9 % |
-| 13. The price | 19 % | 9 % |
-| 14. Changes for the worse | 9 % | 10 % |
-| 15. Too hard, too much luck, one death | 19 % | 7 % |
-| 16. A sequel before the end | 2 % | 10 % |
-| 17. Film scenes and forced fights | 1 % | 9 % |
-| 18. Hunger, thirst and tiredness | 14 % | 5 % |
-| 19. No jumping, caught on small edges | 6 % | 6 % |
-| 20. Every small job takes long | 11 % | 5 % |
-| 21. Too little to craft and build | 10 % | 5 % |
-| 22. Menus, keys and missing options | 5 % | 6 % |
-| 23. Politics and the notice on AI | 1 % | 6 % |
+| 10. Wolves and the fight with them | 17 % | 10 % |
+| 11. Errands in the story | 4 % | 12 % |
+| 12. Rules that forbid the obvious | 18 % | 8 % |
+| 13. The price | 18 % | 8 % |
+| 14. Changes for the worse | 14 % | 9 % |
+| 15. Too hard, too much luck, one death | 15 % | 7 % |
+| 16. A sequel before the end | 3 % | 10 % |
+| 17. Film scenes and forced fights | 3 % | 9 % |
+| 18. Hunger, thirst and tiredness | 12 % | 5 % |
+| 19. No jumping, caught on small edges | 7 % | 6 % |
+| 20. Every small job takes long | 9 % | 5 % |
+| 21. Too little to craft and build | 9 % | 5 % |
+| 22. Menus, keys and missing options | 7 % | 5 % |
+| 23. Politics and the notice on AI | 5 % | 5 % |
 | 24. Lost, and nothing explained | 4 % | 5 % |
 | 25. Runs wiped by updates | 2 % | 5 % |
-| 26. Sprains, cabin fever and other ills | 3 % | 5 % |
+| 26. Sprains, cabin fever and other ills | 4 % | 4 % |
 | 27. Things wear out too fast | 7 % | 3 % |
-| 28. Alone without wanting it | 7 % | 3 % |
+| 28. Alone without wanting it | 7 % | 2 % |
 
 ## By language
 

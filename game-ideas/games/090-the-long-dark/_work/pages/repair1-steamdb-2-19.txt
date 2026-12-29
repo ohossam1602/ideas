@@ -1,0 +1,9 @@
+ADDRESS: https://steamdb.info/patchnotes/11583302
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page; long lines were cut there at 125 characters)
+"The Long Dark Updated to v2.19" (117518), 29 June 2023. Complete.
+- "Fixed an issue that caused Stamina to decrease at an accelerated rate when climbing a rope."
+- "Fixed an issue where animals appeared to switch back and forth between living and dead states after being killed." "Fixed an issue that allowed players to craft Tip Ups under Wolf corpses."
+- "Fixed an issue where the weight of a stack of items was incorrectly based on a single item's weight, and not the combined weight of the items."
+- "Fixed an issue that prevented players from catching Fish while utilizing any Lure."
+- "Decreased the decay time for Cooking Oil, Salt, and Flour."
+- "Fixed an issue that caused meat to revert to an uncooked state when dragged from a Cooking Slot to the ground." "Fixed an issue that caused Cooked Potatoes to revert to raw if the player transitioned to a new area."

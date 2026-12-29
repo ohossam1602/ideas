@@ -74,13 +74,13 @@ It runs at the same time as Episode Two.
 
 - *Wintermute* was a man, a sailor or researcher of the 19th century, whose expedition met such a storm about 150 years ago and went mad. He foresaw that it would return (N921, N957, P967; GIN: "starting from the 1800s").
 - The aurora is a magnetic change of the earth that harms technology and, over time, the mind.
-- It will not pass soon. People will have to live below ground "from 40 to 400 years" (N957, translated). The station has a bunker.
+- It will not pass soon. People will have to live below ground "from 40 to 400 years" (N957, translated). The station has food and a bunker. Atwood wants to gather the 10 to 20 people who are left there for good, not only until help comes (told by a player: N939, translated).
 
 **Do No Harm (Astrid).** Mathis has reached the town before Mackenzie and holds it. Donner is dying of his burns. Astrid lacks what she needs, and Mathis sends her, the only doctor, to a rescue helicopter far away. She wakes an old steam engine and drives it there and back. Donner dies all the same (N929). Old friends appear: Jeremiah and Molly have found each other. Two arrows hit Mathis, and he walks off (N921, N949).
 
 **Endgame (Mackenzie).** He reaches the town with empty pockets. Mathis burns it. Mackenzie creeps past his men to the burning house where he believes Astrid; Jeremiah pulls him out. The two former lovers meet at last. The people go to the bunker. Mackenzie will not come before he has warned the rest of the world. In DJ **Terry's** radio shack he records a message to other survivors and falls asleep at the table. Mathis finds him.
 
-**The end.** Before the bunker Mathis stands with a knife at Mackenzie's throat and wants medicine and a place inside. Astrid, Jace, Jeremiah and Molly stand in the door with weapons. Mackenzie tells them to close it. They do. Mathis, robbed of his lever, does not kill him but takes him along: he is one of us now. They go to Milton, and Mackenzie buries the Grey Mother. Astrid speaks the last words from inside (N335, N929, N949, N953, N973). In a last film the medicine is given to a patient; what it is and whether it helps is not said (P734, N965; N927 understood it as a drug for the mind). The end leaves both alive and apart, for the sequel.
+**The end.** Before the bunker Mathis stands with a knife at Mackenzie's throat and wants medicine and a place inside. Astrid, Jace, Jeremiah and Molly stand in the door with weapons. Mackenzie tells them to close it. They do. Convicts with torches run at the armed heroes and fall (told by players: two of them in N335; N929 counts six in the scene). Mathis, robbed of his lever, does not kill him but takes him along: he is one of us now. They go to Milton, and Mackenzie buries the Grey Mother. Astrid speaks the last words from inside (N335, N929, N949, N953, N973). In a last film the medicine is given to a patient; what it is and whether it helps is not said (P734, N965; N927 understood it as a drug for the mind). The end leaves both alive and apart, for the sequel.
 
 (jp EP5, GIN, ixbt, dtf and the reviews named. The heading of the third part on jp, "Save Donner and save the townspeople" (our translation), names the task, not its outcome. Some guides leave open who is played in the last two parts.)
 
@@ -106,14 +106,14 @@ About 80 % of the words were new. The large line of events stayed (news).
 |---|---|---|---|---|
 | **Will Mackenzie** | stubble and dark hair; green parka with checked lining, ring (`036`, `068`) | dry, tired, loyal; talks to himself; can't refuse anybody; guilt | hero of 1, 2, 4, half of 5; keeps promises to strangers | an ordinary man with a broken marriage, no soldier |
 | **Astrid Greenwood** | short hair, jacket, red cap (`068`, `069`) | sure of herself, keeps secrets, duty before people | heroine of 3 and half of 5; the reason of the journey | she never explains, and players resent it (N929, N927) |
-| **Grey Mother** | very old, cap over blind eyes, rifle at hand (`067`) | rude, proud, tests everyone; waits for death beside her child | teaches the first rules; ends the whole story by her grave | needs you and never says so |
+| **Grey Mother** | very old, cap pulled over blind eyes, wrapped jacket, rifle beside the chair (`067`) | rude, proud, tests everyone; waits for death beside her child | teaches the first rules; ends the whole story by her grave | needs you and never says so |
 | **Lily Barker** | only a photo, a trunk, a grave | climber without fear | the dead who equips the living | present by her things alone |
 | **Hobbs** | convict pinned by a knife | whining, dangerous | the choice of Episode One | 5 minutes, and still discussed (N929, N952, N954) |
 | **Methuselah** | old wanderer at a fire | speaks like a prophet of the forest, calm | voice of nature; comes and goes | ghost, dream or madman: never settled |
 | **Jeremiah** | old trapper, scarred, veteran | gruff, proud of his craft, hates one bear | teacher of the hunt; rescuer in 5 | his duel becomes yours |
 | **The Old Bear** | huge and dark, glowing eyes in the painting (`070`) | patient, always there | monster and mirror of Jeremiah | the only animal with a name |
-| **Molly** | lean, short fair hair, dungarees (`066`, guess) | friendly voice, lonely, a hunter of men | saviour and murderer | one likes her before one knows |
-| **Father Thomas** | bald, bearded, round glasses, red cardigan, collar (`064`) | gentle, at the end of his strength, full of doubt | the hall, the sick | his hands |
+| **Molly** | lean, short fair hair, red jumper, dungarees, half the face in the dark (`066`, guess) | friendly voice, lonely, a hunter of men | saviour and murderer | one likes her before one knows |
+| **Father Thomas** | bald, grey beard, round glasses, rust-red cardigan, clerical collar (`064`, `065`) | gentle, at the end of his strength, full of doubt | the hall, the sick | his hands |
 | **Gwen** and the plane's survivors | in blankets on mats | in shock | weight on Astrid's back, in the true sense | one feels what a life weighs (or curses it: 09, point 11) |
 | **Mathis** | big, axe, blood (Korean diary: repulsive) | mocking, cruel, a father | main foe of 4 and 5 | praised for the voice (ixbt), blamed as "only evil" (N949, N973) |
 | **Donner** | in the dark, a voice | colder than his father | a threat built up for a whole episode | and then dies in bed: the greatest waste (N497, N929) |

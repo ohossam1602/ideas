@@ -17,6 +17,7 @@ State of version 2.61, December 2026; Steam names full pad support, adjustable t
 | F, I, C, J, M | status and first aid, pack, clothes, journal, map |
 | 1, 2, 3, 4 | light, weapon, lure (drop meat), fire |
 | Mouse wheel | turn a thing while placing |
+| G | cooking screen (news 24 June 2024) |
 | T | state of the train (Iron Road, 8 December 2026) |
 
 **Pads** (Xbox names; the same places on others: gameaccess.info)
@@ -65,7 +66,7 @@ Full pad support since 15 June 2015, gyro and touch through Steam Input; one fix
 | **Fire** | three to four rows (starter, tinder, fuel, accelerant), chance in % | - |
 | **Cooking** | plates in the world; wheel or tap to put on; ring for raw, ready, burnt | a click may eat the meat raw (N304); since 27 August 2018 with a warning |
 | **Crafting** | list with filter, needed goods, place, tool, time; hours chosen in steps | no queue; several snares only one by one (N809) |
-| **Harvest** | sliders for meat, hides, guts; tool, or hand once the kill has been dressed with a tool; hours and calories | - |
+| **Harvest** | sliders for meat, hides, guts; tool, or hand once the kill has been dressed with a tool (rabbits and ptarmigan by hand at once); hours and calories | - |
 | **Map** | drawn by yourself (01, section 14); layers can be switched; names after a visit | not where one stands (N384, N868) |
 | **Journal** | days, statistics, notes, tasks of tales, album, own notes | - |
 | **Camera and album** (Tales) | frame, shutter, three films, pictures to hang up | - |
@@ -86,7 +87,7 @@ Any thing can be set on table, shelf or snow and turned (17 September 2015). Doo
 | Play | levels and own rules; animals that never attack first; time that can be slowed | 2014, 2017 |
 | Privacy | sending play data is off by default | 19 May 2020 |
 
-All aids stand in one menu, *Options → Accessibility*, since 6 October 2021. **Missing:** a colour-blind mode (none listed by PCGamingWiki), a switch for the flicker of the aurora and glimmer fog, about which people with migraine or epilepsy complain (N247, N795), a switch for camera sway (P870), skipping long scenes in the later episodes (09, point 17).
+All aids stand in one menu, *Options → Accessibility*, since 6 October 2021. **Missing:** a colour-blind mode (none listed by PCGamingWiki), a switch for flickering light (09, smaller complaints), a switch for camera sway (P870), skipping long scenes in the later episodes (09, point 17).
 
 **Languages:** 19 on Steam, full voices in English only.
 
@@ -116,11 +117,9 @@ Engine: Unity, version 6 since 3 December 2025. Players praise that it runs on o
 
 ## 9. What is clumsy, in short
 
-1. The world shows an edge of 30 cm that the body can't step over (09, point 19).
-2. Menus want many clicks for small things; repair is hidden in a side field (P974).
-3. The ring over every job: one waits and looks (09, point 20).
-4. The map does not say where one is, and the game does not say how to draw it.
-5. The struggle asks for fast clicking, not for thinking (09, point 10).
-6. Two or three programs for story and survival since December 2022; on a pad the way back between them failed at the start of April 2026 (news 31 March and 8 April 2026).
+The fight by fast clicking, the edge one can't step over, the ring over every job, the many clicks and the silent map: 09, points 10, 19, 20, 22 and 24. Besides:
+
+1. Repair is hidden in a side field (P974).
+2. Two or three programs for story and survival since December 2022; on a pad the way back between them failed at the start of April 2026 (news 31 March and 8 April 2026).
 
 **What works and should be kept as an idea:** four signs instead of numbers, arrows for *how fast*, percent before every risk, the voice instead of a message, the empty screen, light carried in the hand, one menu for all aids, filters for people who suffer from sounds.

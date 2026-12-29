@@ -1,0 +1,15 @@
+ADDRESS: https://steamdb.info/patchnotes/16548171
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page; long lines were cut there at 125 characters)
+"TALES FROM THE FAR TERRITORY, PART SIX: 'BROKEN SILENCE'", 2.33 (147890), 2 December 2024 (edited 3 December). Complete. No decay timers, food values or numeric spawn rates. Stored copy of 2026-12-25.
+- "The more you encounter it, the more its territory expands, ratcheting up your risk factors for travel and survival." "The Cougar is a crafty hunter and is best avoided"
+- "Expect to encounter predators like Bears, Wolves, and now Cougars, in new and dangerous places."
+- Known issue: "Players will be unable to Quarter Aurora Cougar Carcasses."
+- "He'll trade rare items that he scavenges off the coastline in exchange for things he needs from Great Bear Island."
+- "Every wildlife spawn region in the game has been refreshed." "Wildlife populations have been rebalanced across the entire game world." "Even Timberwolf spawns have been refreshed, so that they don't always appear where they used to."
+- "Use Woodworking Tools to craft a new Meat Curing box." "Gather salt from caves or the coastline, and preserve meat or fish for the long haul."
+- "crafting new items using the Furniture Bench and Woodworking Tools"; "Find the Instant Camera, along with colour, black & white, or sepia film stock."
+- Known issues: "Player-crafted Workbenches do not yield a Workbench Vice as expected when broken down." "Players will be unable to break down or destroy the Furniture Workbench."
+- "Fixed an issue where partially consuming a Venison Pie could result in it dropping into negative weight values." "Fixed an issue where dropping a partially consumed food item along with unconsumed food items of the same type resulted in it returning to an unconsumed state."
+- "Fixed an issue with the Major Bruising Affliction which resulted in it having no effect on the Survivor's Condition."
+- Known issue: "Only the first loaded Custom Survival save will provide players the option to toggle the Cougar feature on/off." "Loading subsequent Custom Survival saves will not provide this option, disabling Cougar by default."
+- "Fixed an issue that allowed the Survivor to quarter a carcass with no resources left." "Fixed an issue that displayed the incorrect crafting time of items when the Survivor doesn't have the associated crafting tool in their Backpack." "Fixed an issue where Beachcombing containers and items could duplicate when exiting and re-entering the Region."

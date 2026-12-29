@@ -12,7 +12,7 @@ Two different things grow here: the **person in the run**, who gets clothes, too
 | Damage: frostbite, lost Condition | mistakes | no |
 | Feats (14) | counted over *all* runs, earned once, 0 to 5 chosen at the start of a run (02, section 11) | **yes** |
 | Badges, achievements, the log of old runs | challenges, tales, days lived | yes, without effect |
-| The far regions as goals, tale two open to all runs | reached on foot; badge of tale one | yes |
+| The far regions, once found on foot, as places to start; tale two open to all runs | reached on foot; badge of tale one | yes |
 | Knowledge of the land, of wolves and wind | in the head | yes: perhaps the most important growth of all (guess) |
 
 Feats are built so that nothing can be hurried: 50 km sprinted, 1,000 km walked, 1,000 fires, 500 days. The bonus is small on purpose. They cannot be earned in games with own rules (news 7 December 2017), which some regret (P698), and harder levels allow fewer.
@@ -68,7 +68,7 @@ Shares of all owners on Steam, 25 December 2026. They show only the least one ca
 | three nights outside | 9.7 % | all skills at 5 | 1.7 % |
 | live 50 days | 7.4 % | all challenges | 1.5 % |
 
-Only 26 of 87 are in our copy; 74 of the 87 are "rare" (under 10 %). Exophase, which counts only the players it follows (so its shares lie higher, 63.0 % for one day), shows how the story thins out: out of the first ravine 72.6 %, Episode One finished 27.3 %, Two 11.9 %, Three 7.8 %, Four 5.2 %, Five 1.6 %. Players name 8.4 % for the story bear (N473, July 2020) and 1.5 % for the whole story (N975, July 2026). When and by what players usually die, the studio has not told in any post found.
+Only 26 of 87 are in our copy; 74 of the 87 are "rare" (under 10 %). Exophase, which counts only the players it follows (so its shares lie higher, 63.0 % for one day), shows how the story thins out: out of the first ravine 72.6 %, Episode One finished 27.3 %, Two 11.9 %, Three 7.8 %, Four 5.2 %, Five 1.6 % (out since 31 March 2026; the page carries no date). Any episode may be begun first since 22 October 2019, so each figure stands for itself. Players name 8.4 % for the story bear (N473, July 2020) and 1.5 % for the whole story (N975, July 2026). When and by what players usually die, the studio has not told in any post found.
 
 ## 6. How the money is made
 
@@ -140,11 +140,4 @@ About 375 posts in twelve years, over 150 updates by September 2019. The pattern
 
 P = of 996 satisfied reviews, N = of 998 disappointed ones; the two are samples and not to be added (08, 09). The play itself is held fair, even by many who are angry; what they call unfair is the order of selling: a finished half paid for an unfinished one, then new things for money before the old promise was kept.
 
-## 10. For a designer: what the curve needs
-
-- A reason to go on after the needs are solved, in the base game: 48 disappointed reviews name just that.
-- Small lasting gains that never make the next run easy: feats show how.
-- Decay as a cost must be told: a coat that rots in a house nobody entered feels like theft (P861).
-- One product with one price. Every split cost trust (09, points 5 and 13).
-
-The full proposals for our game stand in 11.
+What this means for the curve, the decay and the price of our game: 11, improvements 1, 12, 13 and 29.

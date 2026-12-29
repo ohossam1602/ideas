@@ -71,9 +71,9 @@ So a player has 31 minutes of survival music in 2017, "10+ more minutes" in 2019
 | Will Mackenzie | Mark Meer | MobyGames |
 | Astrid Greenwood | Jennifer Hale | MobyGames |
 | Jeremiah | David Hayter | MobyGames |
-| Grey Mother | Gwynth Walsh (so written there) | MobyGames |
+| Grey Mother | Gwynyth Walsh | IMDbPro ("Gwynth" on MobyGames) |
 | Methuselah | Gord Marriott | MobyGames |
-| Mathis | Gord Marriott in the first version of Episode Two; Elias Toufexis later | MobyGames; GameIndustry.com 2026 |
+| Mathis | Gord Marriott in the first version of Episode Two; Elias Toufexis later (he had been named for the cast in September 2013) | MobyGames; GameIndustry.com 2026; DualShockers 2013 |
 | Father Thomas; Franklin; Sutherland; Jane | Alec Willows; Laurie McGuinness; Angus Macleod; Rita Yee (as "Jane Yang"). Not found: Molly, Jace, Atwood, Donner | IMDbPro |
 
 **Three states.** 2017: only films had voices, talk was silent text; press and players found the change in the middle of a scene odd (Destructoid; N179, N275). December 2018: everything spoken and recorded anew (05, section 7). 2026: long spoken scenes that can't be skipped (09, point 17). Chan's rule from 2013 was natural speech, stronger at times, never like a cartoon.
@@ -119,11 +119,7 @@ So a player has 31 minutes of survival music in 2017, "10+ more minutes" in 2019
 
 ## 8. What players and press say
 
-| | Figure |
-|---|---|
-| Satisfied reviews that praise sound or music | 196 of 996 (20 %); English 24 %, Chinese 6 % (08, point 4) |
-| Disappointed reviews that praise it all the same | 52 of 998 (5 %) |
-| Disappointed reviews that blame sound or voices | 16; satisfied ones 4 (09, smaller complaints) |
+How many praise it stands in 08, point 4, how many blame it in 09, smaller complaints (16 N, 4 P).
 
 Praise names wind, snow, creaking wood, the wolf far off, seldom music. P138 sets it beside the best in games: "to my mind the best sound design since Battlefield: Bad Company 2's War Tapes." Press: "rich, nuanced sound design" (PC Gamer, 4 August 2017); "A howling wind and the distant wolf's growl embellish the world and make it feel real." (Game Informer, 14 August 2017); music that shifts to ominous in bad places (Destructoid).
 

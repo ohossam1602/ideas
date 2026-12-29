@@ -2,7 +2,7 @@
 
 ## How this was read
 
-- **Steam's own data** (store page, 375 news posts, achievements, reviews) were collected on 25 December 2026 and lie in `_work/steam/` and `_work/reviews/`. Long posts were cut there at about 3,500 characters, so some change lists are incomplete.
+- **Steam's own data** (store page, 375 news posts, achievements, reviews) were collected on 25 December 2026 and lie in `_work/steam/` and `_work/reviews/`. Long posts were cut there at about 3,500 characters; the most important change lists since December 2022 were therefore read again whole on SteamDB (below).
 - **Players:** 1,994 Steam reviews with text (996 positive, 998 negative), all read in full and coded by one reader on 29 December 2026; how, stands at the head of 08. Counts with review numbers: `_work/counts.md`. A fact that only players name carries their number in the text.
 - **Web pages** were read on 29 December 2026 with a reading tool that gives back what a small language model wrote from the page, not the page itself; some were stored copies of earlier weeks. So only passages that came back as word-for-word quotes stand in quotation marks, and numbers were compared across sources where a second one exists. What each page gave is kept in `_work/pages/`.
 - **The two wikis with most of the numbers** (Korean *namu*, Japanese *jp*) are measurements by players, read in machine translation. The studio publishes hardly any numbers.
@@ -19,10 +19,30 @@
 | https://steamcommunity.com/achievements/305620 | 2026-12-25 | 26 of the 87 achievements with shares of owners |
 | https://steamcommunity.com/app/305620 | 2026-12-25 | Players at that moment, screenshots |
 | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | 2,000 reviews from ten equal periods |
+| https://www.exophase.com/game/the-long-dark-steam/achievements/ | 2026-12-29 | All 87 achievements with aims, shares of the players it follows (02, 03, 09, 11) |
+
+**The studio's change lists, whole, as SteamDB keeps them** (read 29 December 2026; cited in the text as *news* with the date):
+
+| Address | Version, date | What came from it |
+|---|---|---|
+| https://steamdb.info/patchnotes/10143117 | 14 December 2022 | Finds spread anew, rifles rarer, does (02) |
+| https://steamdb.info/patchnotes/10888573 | 30 March 2023 | Bunkers, acorns, beach finds |
+| https://steamdb.info/patchnotes/11507796 | 2.17, 21 June 2023 | Fishing, recipes |
+| https://steamdb.info/patchnotes/11583302 | 2.19, 28 June 2023 | Decay of oil, salt, flour |
+| https://steamdb.info/patchnotes/12243327 | 2.23, 26 September 2023 | Wolves and fires, drinking from the pot (01) |
+| https://steamdb.info/patchnotes/13221996 | 2.27, 24 January 2024 | Rabbits and ptarmigan by bare hand, scurvy as a setting (01) |
+| https://steamdb.info/patchnotes/14750005 | 2.28, 24 June 2024 | Misery, Cheat Death, key G (01, 07) |
+| https://steamdb.info/patchnotes/14925473 | 2.31, 4 July 2024 | Misery's last stage |
+| https://steamdb.info/patchnotes/15191629 | 2.32, 7 August 2024 | Cheat Death |
+| https://steamdb.info/patchnotes/16548171 | 2.33, 2 December 2024 | Animals' places set anew, cougar (01) |
+| https://steamdb.info/patchnotes/16740202 | 2.36, 16 December 2024 | Timberwolves fewer, cheaper swaps (01, 02) |
+| https://steamdb.info/patchnotes/17697183 | 2.40, 19 March 2025 | Weak ice and carcasses, pemmican (01, 02) |
+| https://steamdb.info/patchnotes/18590607 | 2.42, 27 May 2025 | Meat and tins last longer, ruined food, swaps (01, 02) |
+| https://steamdb.info/patchnotes/18774559 | 2.44, 10 June 2025 | Lost sledges |
 
 ## Web pages
 
-114 addresses, all read on 29 December 2026. The number in brackets is the file they serve.
+123 addresses, all read on 29 December 2026. The number in brackets is the file they serve.
 
 ### Official pages of the studio
 
@@ -32,6 +52,9 @@
 | https://thelongdark.com/expansion/ | Contents of the six parts of *Tales from the Far Territory* (02, 03) |
 | https://www.thelongdark.com/news/dev-diary-october-2024/ | Plans for Episode Five (05) |
 | https://www.thelongdark.com/news/dev-diary-march-2026/ | Length and shape of Episode Five (02, 05) |
+| https://thelongdark.com/?p=4702 | Part Five of *Tales*: two feats (02) |
+| https://www.thelongdark.com/?p=4769 | Part Six: the cougar of today, trader, animals (01) |
+| https://www.thelongdark.com/?p=4737 | Diary of October 2024, second address: cougar and trader can be left out (01) |
 | https://www.thelongdark.com/?p=1194 | Post *Rugged Sentinel*, quartering a deer in 60 minutes (01) |
 | https://hinterland.com/creations/music-for-the-long-dark-volume-one | Pieces and length of the first album (06) |
 | https://hinterlandforums.com/forums/topic/15599-wolf-stalking-from-100-150-yards-away-new-scent-mechanic | Players on smell and distance of wolves, June 2017 (01) |
@@ -70,7 +93,7 @@
 | https://wikiwiki.jp/tld-jp/EP2 | Episode Two |
 | https://wikiwiki.jp/tld-jp/EP3 | Episode Three |
 | https://wikiwiki.jp/tld-jp/EP4 | Episode Four |
-| https://wikiwiki.jp/tld-jp/EP5 | Episode Five; read twice, for tasks and for the story |
+| https://wikiwiki.jp/tld-jp/EP5 | Episode Five; read three times, for tasks, story and names |
 | https://bloxodes.com/wiki/the-long-dark/regions | Regions and their neighbours (02) |
 | https://bloxodes.com/wiki/the-long-dark/clothing | Clothes, first half (02) |
 | https://bloxodes.com/wiki/the-long-dark/clothing/page/2 | Clothes, second half (02) |
@@ -101,6 +124,8 @@
 
 | Address | What came from it |
 |---|---|
+| https://steamcommunity.com/app/305620/discussions/16/599638390296574878 | Thread on the second cougar, with answers of the studio, December 2024 (01) |
+| https://steamcommunity.com/app/305620/discussions/4/599638172337498058 | Players on the cougar's first coming and on the settings at the start, December 2024 (01) |
 | https://steamcommunity.com/app/305620/discussions/16/599638390296650381 | Thread on the trader (02) |
 | https://steamcommunity.com/app/305620/discussions/16/4633737175312177652 | Thread on Wyatt: brother, bunkers (05) |
 | https://steamcommunity.com/app/305620/discussions/0/1636416951455360116 | Thread on starving on purpose, January 2019 (01) |
@@ -147,6 +172,10 @@
 | https://www.creativebloq.com/how-to/how-to-create-stylised-game-artwork | The studio's painting lesson, ImagineFX 157 (04) |
 | https://blog.playstation.com/?p=217753 | The studio on Episode Three, 18 October 2019 (05) |
 | https://kotaku.com/inside-the-long-dark-1840052958 | Report from the studio, 27 November 2019 (06) |
+| https://www.pcgamer.com/the-long-darks-european-rating-has-been-raised-to-pegi-16-wont-affect-pc-players | Age rating in Europe, 28 July 2017 (00) |
+| https://www.esrb.org/ratings/35633/the-long-dark/ | Age rating in North America (00) |
+| https://pro.imdb.com/title/tt4016952 | Cast; stored copy of unknown date (06) |
+| https://shacknews.com/article/142391/the-long-dark-raphael-van-lierop-interview-2024 | The director on cougar and trader, 30 November 2024 (01) |
 | https://www.pcgamesn.com/the-long-dark/update-visuals | Picture options of May 2025 (04) |
 | https://www.mobygames.com/game/82832/the-long-dark/credits/ | Credits of version 1.0 (04, 05, 06) |
 | https://www.sonicmayhem.com/new-page-1-2 | The composer's own words (06) |
@@ -175,17 +204,18 @@
 | https://aftermath.site/long-dark-wintermute-episode-5-review.md | Pay wall; only title, writer and date (10 April 2026) seen | A third critic on Episode Five |
 | https://magicgameworld.com/?p=8556 (clothes) | Error | A second table of clothes |
 | wikiwiki.jp, start page and page on the trader | Error | A second list of swaps beside namu |
+| https://www.theclick.gg/?p=108827 (notes on version 2.60) | Error | The change list of 5 November 2026 whole; our copy is cut |
 | nexusmods.com, page of a mod | Error | Details on mods, among them the one for several players |
 | psnprofiles.com, guide 15353 | Error | A second list of achievements with aims |
 | steamsolo.com, guide | Only a placeholder came back | - |
 | pcgameshardware.de | Its rules bar programs | Not known what it held |
 | invisibleculturejournal.com (from ivc.lib.rochester.edu) | The page that came back held no text on this game | An academic essay on the look of the land |
-| Fandom wiki of the game | Known to refuse programs and on our list of sites not to open. Its robots.txt was opened once all the same; it bars our reader. No page of the wiki was read | Perhaps exact distances, calories by activity, life points, map details (guess) |
+| Fandom wiki of the game, and a copy of it on another address | Known to refuse programs and on our list of sites not to open. Its robots.txt was opened once all the same; it bars our reader. No page of the wiki was read | Perhaps exact distances, calories by activity, life points, map details (guess) |
 | IGN, Eurogamer, GOG, StrategyWiki, YouTube, neoseeker | Known to refuse programs, not opened | Their reviews; all films, so also the sequel's film of play and anything heard with one's own ears |
 
 ## Not found in any source we could read
 
-- Calories burned by walking, sprinting, climbing, chopping; cooking times of today; odds of the wolf fight; ranges of sight, hearing and smell in metres; life points of animals and harm of weapons; what "low" to "very high" of the own rules means in numbers.
+- Calories burned by walking, sprinting, climbing, chopping; cooking times of today; how fast meat and tins spoil since May 2025; what the voyage to Cauldron Island costs since 8 December 2026; odds of the wolf fight; ranges of sight, hearing and smell in metres; life points of animals and harm of weapons; what "low" to "very high" of the own rules means in numbers.
 - Size of the single regions; frame rates on Switch.
 - The full list of the studio's plans for 2027 (our copy of the news of 8 December 2026 is cut).
 - Voices of Molly, Jace, Atwood and Donner; date and length of the second album.

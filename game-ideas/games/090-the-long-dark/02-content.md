@@ -40,7 +40,7 @@ The land is an invented island, **Great Bear**, off the coast of northern Canada
 | **Zone of Contamination** (Tales) | 5 December 2023 | open pit, green haze, rusty works | Langston Mine, the Concentrator, Enduring Waterfall | gas, toxic runoff that eats shoes, poisoned wolves | wolves can't be eaten; tins from the mine |
 | **Sundered Pass** (Tales) | 24 June 2024 | "a dramatically vertical region that reaches deeply into the spine of the Far Territory" (news) | weather station, Last Lonely House, mountain hamlet, barn near the top | avalanches, ropes, below −40 °C | camera, third tale |
 
-**Pictures** (in `images/`; *guess* = recognised by a landmark, not proven): Mystery Lake `011`, `012`, `013` (guess), its dam `014` (guess); coast `026` (guess); Pleasant Valley `028`, `029` (guess); Desolation Point `025`, `033` (guess); Timberwolf Mountain `017` (guess); Forlorn Muskeg `022`, `023`, `024` (guess); Mountain Town `001` to `004`, `006`, `009`, `010`, and `005`, `007` (guess); Blackrock `030`; Perseverance Mills `032` and the radio telescope `031` (guess). None of the other regions. How each looks is told in 04, section 5.
+How each region looks, with its pictures: 04, section 5.
 
 **Link zones:** the Ravine (Mystery Lake, Coastal Highway, Bleak Inlet), Winding River (dam to Pleasant Valley), Crumbling Highway (Coastal Highway to Desolation Point), Keeper's Pass North and South (Pleasant Valley to Blackrock), Far Range Branch Line (Broken Railroad to Transfer Pass).
 
@@ -112,7 +112,7 @@ Lengths by the studio unless marked. The plot, people and endings stand in 05.
 |---|---|---|---|---|---|---|
 | Rabbit | Base | fixed groves | 0.75-1.5 | 1 pelt, 1 gut | 450 | |
 | Ptarmigan | Tales | nests on higher ground, up to 5 | 0.8-1.5 | 4 down | 450 | plucking 30 min (namu) |
-| Deer, stag and doe | Base | most regions | 8-12.5; doe 7-9 (namu) | 1 hide, 2 guts, fat | 800 | quarters: stag 5 bags, doe 3, of 5 kg |
+| Deer, stag and doe | Base | most regions | 8-12.5; doe 7-9 (namu) | 1 hide, 2 guts, fat | 800 | quarters: stag 5 bags, doe 3, of 5 kg; most deer are does since December 2022 (news) |
 | Wolf | Base | nearly everywhere | 3-6 | 1 pelt, 2 guts | 700 | parasites |
 | Timberwolf | Base | Bleak Inlet, Blackrock, Sundered Pass, since 2024 elsewhere | 4-7 | 1 pelt, 2 guts | 700 | packs of 2 to 5 |
 | Bear | Base | dens, all older regions since April 2015 | 25-40 | 1 hide, 10 guts | 900 | 5 to 8 bags of 10 kg; parasites |
@@ -501,7 +501,9 @@ In more than 100 buildings one can move, take out and set up furniture (news 2 D
 
 **Storage, in kg** (namu): backpack found 15, corpse 10, drawer 5 to 10, glove box 5, first aid box 5, kitchen cabinet 15, plastic or metal box 15, cooler 20, fridge 20 to 40, wardrobe 40, locker 30 to 40, oven 40, washing machine 30, file cabinet 40, firewood barrel 30, coal barrel 60, safe 10, rock cache 30 (up to 5 a region, 50 stones), own chests up to 80 (jp). Ruined food put into a box is gone.
 
-**Places with a rule of their own:** *safes* open with a dial, by ear: left, right, left; *cars*: bed for a night, glove box, sun visor with notes; *prepper bunkers*: nine spots in the lower regions, three of them well stocked, different in each run (news 30 March 2023); *locked cabins* need a prybar; *trailers, caves, fishing huts, lookout towers*.
+**How rare things are.** The spread of finds was made anew on 5 December 2022: "rifles are much rarer so they are no longer guaranteed in every region."; revolvers and flare guns are found more often, basic tools and plants as before (news 14 December 2022). Older guides to places of finds no longer hold.
+
+**Places with a rule of their own:** *safes* open with a dial, by ear: left, right, left; *cars*: bed for a night, glove box, sun visor with notes; *prepper bunkers*: nine spots in the lower regions, three of them well stocked (on Interloper none), different in each run (news 30 March 2023); *locked cabins* need a prybar; *trailers, caves, fishing huts, lookout towers*.
 
 ## 9. Food and drink
 
@@ -612,6 +614,8 @@ kcal and weight per piece, or per kilogram for raw/cooked meat; "water" is the s
 
 **Not for ours:** *Pork and Beans* and *Canned Ham*. *Clean replacement:* a tin of beans with beef or smoked turkey, lentil stew, tuna. The owner's list does not name the meat of wolf, bear and cougar, but the same rule may well cover it (guess): better let predators give only skins and use deer, hare, grouse, fish and cheese as food.
 
+**Ruined food** (0 %) may go into recipes (01, section 9). Tins last longer since 27 May 2025, pemmican bars since 19 March 2025 (news).
+
 **Drops and quality of dishes.** Simple dishes need Cooking 1 to 3, the unique ones 4 to 5 (jp). Bonuses last up to 3 hours: load +3 kg, maximum stamina or Condition +10 to +15 %, better sleep. The cards for the unique dishes lie at named places (table) or come from the trader.
 
 ## 10. Skills
@@ -621,7 +625,7 @@ Points are totals. Skills rise by doing; a book gives 10 points once after some 
 | Skill | Points for levels 2 / 3 / 4 / 5 | What it gives at level 5 (steps between) | Book, hours |
 |---|---|---|---|
 | Fire Starting | 20 / 50 / 100 / 200 | 90 % base chance (from 40), fuel burns 50 % longer, lighting in half the time; from 3 no tinder | Survive the Outdoors!, 5 |
-| Carcass Harvesting | 15 / 30 / 50 / 100 | meat 50 % faster, hides and guts 30 %; wholly frozen carcasses by hand (3: half frozen), once the kill has been dressed with a tool | Field Dressing Your Kill, 10 |
+| Carcass Harvesting | 15 / 30 / 50 / 100 | meat 50 % faster, hides and guts 30 %; wholly frozen carcasses by hand (3: half frozen), once the kill has been dressed with a tool (01, section 13) | Field Dressing Your Kill, 10 |
 | Cooking | 25 / 75 / 150 / 350 | +25 % calories, 30 % faster, no poisoning or parasites from cooked food; burns later | Wilderness Kitchen, 5 |
 | Ice Fishing | 10 / 50 / 150 / 250 | fish 25 % heavier, 30 % faster, line breaks 1 % (level 2: 8 %) | The Frozen Angler, 5 |
 | Rifle | 10 / 25 / 50 / 100 | 40 % steadier, damage +20 %, critical +30 %, wear halved | Advanced Guns Guns Guns!, 25; Frontier Shooting Guide, 4 (5 points) |
@@ -634,7 +638,7 @@ One point is given for one fire, hit, fish, successful mend or cooked piece; har
 
 ## 11. Feats
 
-Lasting bonuses, earned over all runs and chosen at the start of a run: 5 on Pilgrim, 4 Voyageur, 3 Stalker, 2 Interloper, none on Misery.
+Lasting bonuses, earned over all runs and chosen at the start of a run (how many at once: 01, section 15).
 
 | Feat | Earned by | Gives |
 |---|---|---|
@@ -683,7 +687,7 @@ A talk gives +2, a special request +25; tiring him with talk costs 10 to 15. Gif
 
 **Special requests** begin at about 100 trust (after 5 to 7 swaps, Steam thread): fetch papers of a friend, Wyatt, from prepper bunkers whose kinds he describes by hints. They open manufactured arrows and a Mackinaw jacket, the wolfskin hat, aviator cap and survival knife, the bunker rifle and the bushcraft bow, one after the other.
 
-**All swaps found** (namu merchant, copy of 20 December 2026; "none" = no lower price). The studio changed prices twice, batteries on 16 December 2024, peaches, carrots and potatoes on 27 May 2025, so older guides differ; since 8 December 2026 goods under 50 % condition are refused in his requests (news):
+**All swaps found** (namu merchant, copy of 20 December 2026; "none" = no lower price). The studio made swaps that ask for batteries cheaper on 16 December 2024, and on 27 May 2025 it brought in peaches, carrots and potatoes and changed some costs, so older guides differ; since 8 December 2026 goods under 50 % condition are refused in his requests (news):
 
 | He gives | Trust | At most | For | Later for |
 |---|---|---|---|---|
@@ -802,7 +806,7 @@ A talk gives +2, a special request +25; tiring him with talk costs 10 to 15. Gif
 | Penitent Scholar; Skilled Survivor | read all books; all skills at 5 |
 | Timberwolf Mountain; Desolation Point | the summit; forge knife and hatchet |
 | Exploration Game; Faithful Cartographer; Thanks for the Memories; Down Below | every house in two regions; all places mapped; 12 mementos; 9 bunkers |
-| Challenge Mastery; Broken Body | the challenges without the two hardest; last stage of Misery |
+| Challenge Mastery; Broken Body | all challenges (Steam's text: "Complete every Challenge."; by jp without As the Dead Sleep and Darkwalker); last stage of Misery |
 
 | Add-on | Aim |
 |---|---|

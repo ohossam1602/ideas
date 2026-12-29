@@ -57,9 +57,9 @@ Y=[('2014-15',('2014','2015')),('2016',('2016',)),('2017',('2017',)),('2018-19',
 w('\n## By year of the first writing (share of the reviews of that year)\n')
 for nm,base,pts,a in(('N',N,P9,'09'),('N',N,[(c,t,c) for c,t in SUB if c in('wa','un','bu','sw','e5','en','dl','dd','sp','cd','pr','up','cg','wo','fb','dv','mo','jp','tm')],'part'),('P',P,P9,'09'),('P',P,P8,'08')):
     cut(nm,base,[[n for n in base if R[n]['date'][:4] in y[1]] for y in Y],[y[0] for y in Y],pts,a)
-w('\n## Written in early access (to 31 July 2017) against after\n')
+w('\n## First written before 1 August 2017 (early access) against after\n')
 for nm,base,pts,a in(('N',N,P9,'09'),('P',P,P9,'09'),('P',P,P8,'08')):
-    cut(nm,base,[[n for n in base if R[n]['early_access']],[n for n in base if not R[n]['early_access']]],['early access','after'],pts,a)
+    cut(nm,base,[[n for n in base if R[n]['date']<'2017-08-01'],[n for n in base if R[n]['date']>='2017-08-01']],['early access','after'],pts,a)
 LG=[('English',['english']),('Chinese',['schinese','tchinese']),('Russian',['russian']),('Turkish',['turkish']),('others',None)]
 known=set(x for _,v in LG if v for x in v)
 w('\n## By language (share of the reviews of that language)\n')

@@ -57,7 +57,7 @@ A flash in the sky has put out all electricity, and you stand alone in the snow 
 | Time Capsule | old versions to start on Steam | since 23 September 2019 |
 | Blackfrost: The Long Dark 2 | a separate game with co-op, announced 13 December 2024, first shown in play 16 December 2026 | not out |
 
-For 2027 the studio plans to move cooking, trader and handheld radio from the add-on into the base game, with a shotgun, a crank lamp and first steps toward mods (news 8 December 2026; the part on mods by bloxodes, since our copy of the post is cut).
+What the studio plans for the base game in 2027: 03, section 8.
 
 ## How it was received, in short
 
