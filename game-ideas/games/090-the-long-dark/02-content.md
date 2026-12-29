@@ -75,7 +75,7 @@ How each region looks, with its pictures: 04, section 5.
 | Whiteout | June 2016 | Quonset Garage, Coastal Highway | lay in stores before the great storm: 15 days of food (2,500 kcal each), 25 l water, 20 softwood, 20 hardwood (namu: 30 reclaimed wood), 50 sticks, 25 tinder (namu: coal), 25 matches, 10 bandages, rifle with 10 cartridges, hatchet, lantern, 5 l oil | 30 days | 4 |
 | Nomad | June 2016 | farmhouse, Pleasant Valley | live 3 days in each of 15 named places; players need 50 to 90 days | none | 3 |
 | Archivist | December 2018 | Milton | read the "buffer memory" of one computer at each of 14 places, only possible in an aurora | none | 3 |
-| As the Dead Sleep | December 2019 | fallen lighthouse, Bleak Inlet | visit five graves in five regions; no sleep and no tea gives Condition back | none | 6 |
+| As the Dead Sleep | December 2019 | fallen lighthouse, Bleak Inlet | visit five graves in five regions; no sleep and no tea gives Condition back; no rabbits, no deer | none | 6 |
 | Darkwalker | event October 2020, challenge December 2020 | free | an unseen hunter that walks through walls; find ten diary pages; toxic fog fills each region after a while | the fog | - |
 
 The store says 1 to 3 hours each; Nomad is far longer. Each gives a **badge** that has no effect.
@@ -104,7 +104,7 @@ Lengths by the studio unless marked. The plot, people and endings stand in 05.
 
 **Episode Four.** Out of a gorge with tied hands by a rusty saw; prison: medicine for the warden, power plant (steam valves, a jammed lock), mine (crank, elevator, gas, detonators), then the burning cell block, searchlights and steam tunnels. After the mine no way back to side tasks. **Side:** four bloodied reports, three rumours, lockers, two missing power workers, four convict caches, a riddle for the mine's safe (jp).
 
-**Episode Five.** Four parts (jp EP5): *Perseverance* (Astrid: town, three missing people, a labyrinth of thin ice to a flooded cargo ship), *Strange History* (Mackenzie with young Jace: logging camp, cable car, mine, telescope, three substations against the clock, tuning by dials), *Do No Harm* (rail yard, helicopter, a steam train with coal, throttle and switches), *Endgame* (burning town, sneaking, radio message). No side tasks, hardly any free roaming (N927, N930). The town's bar, *Cooper's Blind*, is **not for ours**; replace it by a tea house or canteen with the same role as the place where everybody met.
+**Episode Five.** Four parts (jp EP5): *Perseverance* (Astrid: town, three missing people, a labyrinth of thin ice to a flooded cargo ship), *Strange History* (Mackenzie with young Jace: logging camp, cable car, mine, telescope, three substations against the clock, on the hardest level two game hours for each (N939), tuning by dials), *Do No Harm* (rail yard, helicopter, a steam train with coal, throttle and switches), *Endgame* (burning town, sneaking, radio message). No side tasks, hardly any free roaming (N927, N930). The town's bar, *Cooper's Blind*, is **not for ours**; replace it by a tea house or canteen with the same role as the place where everybody met.
 
 ## 4. Animals
 
@@ -116,7 +116,7 @@ Lengths by the studio unless marked. The plot, people and endings stand in 05.
 | Wolf | Base | nearly everywhere | 3-6 | 1 pelt, 2 guts | 700 | parasites |
 | Timberwolf | Base | Bleak Inlet, Blackrock, Sundered Pass, since 2024 elsewhere | 4-7 | 1 pelt, 2 guts | 700 | packs of 2 to 5 |
 | Bear | Base | dens, all older regions since April 2015 | 25-40 | 1 hide, 10 guts | 900 | 5 to 8 bags of 10 kg; parasites |
-| Moose | Base | by stripped trees, not in the Zone | 30-45 | 1 hide, 12 guts | 900 | since 7 December 2017 |
+| Moose | Base | by stripped trees, not in the Zone | 30-45 | 1 hide, 12 guts | 900 | 6 to 9 bags of 10 kg (blox); since 7 December 2017 |
 | Cougar | Tales | rocky or wooded edges, 11 regions; not in Broken Railroad (namu) nor, since 16 December 2024 "temporarily", in Coastal Highway (news) | 4-5 | 1 hide, 2 guts, 1 claw | 800 | since 24 June 2024, new form 2 December 2024 |
 | Poisoned wolf | Tales | Zone of Contamination | 0 | 1 pelt, 2 guts | - | |
 | Crow | Base | over carcasses and the dead | - | feathers below | - | can't be hunted |
@@ -829,7 +829,7 @@ A talk gives +2, a special request +25; tiring him with talk costs 10 to 15. Gif
 | 20 April, 23 June, 22 September, 19 December 2016 | radial menu, challenges, cabin fever; skills, feats, snow shelter; Interloper; Forlorn Muskeg and layered clothes |
 | 7 June, 1 August, 7 December 2017 | mapping, quartering, stones; version 1.0 with story; moose, Milton, own rules |
 | 14 June, 17 December 2018 | Hushed River Valley, cooking in the world; Redux, Well Fed, Archivist |
-| 6 May, 22 October, 10 December 2019 | revolver, new sprains; Episode Three; Bleak Inlet, timberwolves, ammunition |
+| 6 May, 22 October, 10 December 2019 | revolver, new sprains; Episode Three, Pleasant Valley rebuilt; Bleak Inlet, timberwolves, ammunition |
 | 19 May, 17 September, 7 December 2020 | map vistas, spray paint, autowalk; Switch; Ash Canyon |
 | 6 October, 7 December 2021 | Episode Four; Blackrock |
 | 5 December 2022 to 2 December 2024 | the add-on in six parts, with free changes for all |

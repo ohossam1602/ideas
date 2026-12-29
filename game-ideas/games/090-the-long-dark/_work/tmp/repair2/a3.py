@@ -1,0 +1,4 @@
+exec(open('/home/claude/run/game-ideas/games/090-the-long-dark/_work/tmp/repair2/ws.py').read())
+ws('boring N','N','bo rp sm',r"\bbor(?:ing|ed|edom)\b|repetiti|tedious|monoton|dull|same thing|over and over|скучн|однообраз|нудн|надоед|无聊|無聊|枯燥|重复|乏味|sıkıcı|sıkıl|langweil|eintönig|ennuy|répétiti|aburrid|chato|tedioso|repetitiv|entediante|nud(?:na|no|ny)\b|지루|退屈|飽き",75,True,3)
+ws('boring P','P','bo rp sm',r"\bbor(?:ing|ed|edom)\b|repetiti|tedious|monoton|same thing|скучн|однообраз|нудн|надоед|无聊|無聊|枯燥|重复|乏味|sıkıcı|sıkıl|langweil|eintönig|ennuy|répétiti|aburrid|chato|tedioso|entediante|지루|退屈|飽き",60,False,2)
+ws('too little N','N','co lt ai ex',r"nothing (?:to do|else|left|new)|not (?:much|enough) (?:to do|content)|lack of content|no content|empty|pointless|no (?:real )?(?:point|purpose|goal|end ?game)|делать нечего|нечего делать|мало контент|пуст(?:ой|ая|ые|о)|нет цели|бессмысл|内容(?:太)?少|内容匮乏|没有目标|没意义|没什么(?:可|好|内容)|içerik|boş|leer|vide\b|vací|vazi|pust",70,True,3)

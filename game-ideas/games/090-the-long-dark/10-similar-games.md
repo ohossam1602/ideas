@@ -19,7 +19,7 @@ Scores were read on 29 December 2026 on Metacritic or OpenCritic, or in the arti
 ### 1. Blackfrost: The Long Dark 2 (Hinterland, not out)
 **What.** Announced on 13 December 2024 for 2026, first shown in play on 16 December 2026 in a film of about 21 minutes; early access is now planned for the end of 2027 (studio, diary of December 2026), PC only so far (bloxodes). It plays around the northern industrial city of Harmont, five years after the First Flare. The studio: it asks "not how far you will go to survive, but how far will you go to survive for others?" and "Live together, or die alone." (news 13 December 2024).
 **Better than TLD (as shown).** Trees can be felled and fall in a direction, and break others. **Fire has parts:** starter, tinder, kindling, fuel; pieces burn side by side in slots (a ring of stones has 8), with embers, warmth by distance and a small act of blowing. Dying need not end all: *Permalife* leaves the survivor with new risks and fears, one life stays as a choice. A state of mind beside the body. Company on line.
-**Worse (danger).** Radioactive frost, aurora storms and groups of people move away from the quiet foe that 14 % of satisfied players praise (08, point 11). The announcement before the last episode of TLD cost trust (09, point 16).
+**Worse (danger).** Radioactive frost, aurora storms and groups of people move away from the quiet foe that 16 % of satisfied players praise (08, point 11). The announcement before the last episode of TLD cost trust (09, point 16).
 **Learn.** Players ask for company, building and depth of the one thing they do each evening: fire. Make fire a craft of the hands. Our own fire must differ in form and rule (11).
 
 ### 2. Green Hell (Creepy Jar, 2019)

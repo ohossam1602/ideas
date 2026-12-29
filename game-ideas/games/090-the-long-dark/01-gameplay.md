@@ -197,10 +197,10 @@ Exact distances are not published; players report being followed by wolves from 
 | **Crow** | circles over carcasses and the dead | - | can't be hunted; feathers lie below: the player's signpost |
 | **Deer** | grazes, flees from you and from wolves | any noise | arrow or bullet; bleeds out in 45 minutes to hours; may be driven into a wolf |
 | **Wolf** | wanders fixed paths. Notices, growls, **stalks** at a walk, then **charges**. Hunts rabbits and deer | torch or flare held up (it circles and comes back), a fire only in part since 2019 (below), thrown stone, torch or flare, a shot, flare gun (sure), dropped meat as bait, a door. Marksmen near a fire often see it flee when aimed at | rifle in chest or head at once; revolver 1 to 2 hits; else it bleeds out |
-| **Timberwolf** | howls, gathers a pack of 2 to 5, circles and bites in turns. The pack has a **morale bar** | shots, stones, torches, marine flares lower the bar; empty means retreat; doors | like the wolf; it ignores bait. One that reaches you bites after a slowed moment in which you may strike: hammer or prybar drives it off for a while, knife, hatchet or revolver makes it bleed and lowers the bar; who fails is stunned and bitten again (namu) |
+| **Timberwolf** | howls, gathers a pack of 2 to 5, circles and bites in turns. The pack has a **morale bar** | shots, stones, marine flares and a thrown torch lower the bar (namu; in some versions torches do little, jp); empty means retreat; doors | like the wolf; it ignores bait. One that reaches you bites after a slowed moment in which you may strike: hammer or prybar drives it off for a while, knife, hatchet or revolver makes it bleed and lowers the bar; who fails is stunned and bitten again (namu) |
 | **Bear** | walks between den and food ground. Notices, comes slowly, then charges from close by | *not* fire. Flare gun, houses, cars, a ledge | 1 to 2 head or 4 to 5 body hits; bleeds out in 1 to 8 hours; you follow the blood |
 | **Moose** | rare, alone, among trees with stripped bark. Lowers its head and snorts first | distance; at times the hit of a thrown torch or flare, or a shot | 2 head or neck, 4 to 5 body hits; does not bleed out |
-| **Cougar** (add-on) | holds a territory in rocky or wooded edges, marked by scratched trees and torn carcasses; the music outside changes and a cougar sign appears at the lower left (namu); stalks unseen, leaps | houses and cars; it circles a camp fire and holds back while you see both (namu). Torch, flare and flare gun don't help | several hits; does not bleed out |
+| **Cougar** (add-on) | holds a territory (where: 02, section 4), marked by scratched trees and torn carcasses; the music outside changes and a cougar sign appears at the lower left (namu); stalks unseen, leaps | houses and cars; it circles a camp fire and holds back while you see both (namu). Torch, flare and flare gun don't help | several hits; does not bleed out |
 | **Poisoned wolf** (add-on) | in the Zone of Contamination; attacks about 10 s after noticing | little | gives no meat |
 
 (blox wildlife, jp hunting, namu animals. Pictures: rabbit in the hands `images/040`, bear `041` and `042`, wolf `043`, wolves driven off by a flare `044`.) *Fire and wolves changed:* until 2019 a fire was nearly sure safety; since version 1.64 (December 2019) wolves no longer flee from it, and one that lingers may come in (jp). For a time they ignored fires altogether; that was mended as a fault on 26 September 2023 (news). So today a fire is a zone they avoid, not a wall. *Wolves at the door* leave after 1 to 2 hours.
@@ -219,7 +219,7 @@ Exact distances are not published; players report being followed by wolves from 
 
 ## 14. Repair, crafting, light, mapping
 
-- **All things wear:** tools by use, clothes and food by the day, more slowly on easy levels (Pilgrim about a quarter, Voyageur about 80 % of Stalker, Interloper double; namu). Below 20 to 30 % a tool may break (jp, P198). Knives take the whetstone (loses 5 % per use), guns the cleaning kit, clothes cloth or leather and a sewing kit with a chance of 50 to 100 % by skill.
+- **All things wear:** tools by use, clothes and food by the day, more slowly on easy levels (Pilgrim about a quarter, Voyageur about 80 % of Stalker, Interloper double; namu). Below 20 to 30 % a tool may break (jp, P198). Knives take the whetstone (loses 5 % per use), guns the cleaning kit, clothes cloth or leather and a sewing kit with a chance of 50 to 100 % by skill. Nothing can be repaired in the dark (version 1.71, January 2020).
 - **Crafting** needs the materials, daylight or a lamp, sometimes a work bench, a tool, a forge or the ammunition bench, and game hours: 10 minutes for bandages, 5 to 10 hours for a bow, 30 to 60 for a bearskin coat. It can be broken off and gone on with.
 - **Breaking down.** Nearly all furniture gives reclaimed wood, cloth or metal in 10 to 60 minutes, faster with hatchet or hacksaw: the house you sleep in is also fuel.
 - **Rest of the house** (since 2 December 2024): in more than 100 places furniture can be moved, thrown out or built (02, section 8).
@@ -234,11 +234,10 @@ Exact distances are not published; players report being followed by wolves from 
 | Start | large kit, noon, clear, may be indoors | medium kit, may be indoors, no predators for 24 hours | small kit, worn clothes, outside | thin clothes only: no bedroll, no matches, no choice of the region | fixed, as Interloper |
 | Predators | attack only when provoked | normal | many | fewer but deadlier | many |
 | Missing things | none | none | some | rifles, revolvers, hunting knife, hatchet, the best clothes: tools must be forged | as Interloper, less still |
-| Cold with time | no | −5 °C | −10 | −20 | −20 in three days |
 | Feats at once | 5 | 4 | 3 | 2 | 0 |
 | Cheat Death | yes | yes | yes | yes | no |
 
-(jp difficulty; namu; thegamerhq; news 22 September 2016 and 24 June 2024.) **Misery** adds a lasting ailment about every stage, five stages up to day 46: *Diminished Form* (stamina, −5 kg), then in random order *Sour Stomach* (food gives 40 % less), *Rheumatic Joints* (slow sprint and aim), *Frigid Bones* (colder for ever), *Haunted Mind* (less sleep and rest), at last *Broken Body*: Condition never comes back.
+(jp difficulty; namu; thegamerhq; news 22 September 2016 and 24 June 2024; how much colder each level grows: section 5.) On Interloper the first place is given by chance and always outside: Pleasant Valley, Desolation Point, Timberwolf Mountain, Forlorn Muskeg or Hushed River Valley (jp Interloper). **Misery** adds a lasting ailment about every stage, five stages up to day 46: *Diminished Form* (stamina, −5 kg), then in random order *Sour Stomach* (food gives 40 % less), *Rheumatic Joints* (slow sprint and aim), *Frigid Bones* (colder for ever), *Haunted Mind* (less sleep and rest), at last *Broken Body*: Condition never comes back.
 
 **Own rules (Custom Mode, since 7 December 2017).** You start from a level and change single settings; the set can be passed on as a code. A custom game gives no progress for feats (by the news of that day "by design"; a later hidden setting allows it, namu). The list as of March 2020, with what each level uses (thegamerhq.com; newer settings after the table):
 
@@ -356,7 +355,7 @@ WINTERMUTE uses the same body, cold and wolves, but other rules (news; jp EP1 to
 | 14 | Bed: how many hours? Thirst and hunger are weighed against rest | time is the currency |
 | 15 | Morning, and no more food in the house | home can't feed you: go on |
 
-**First days:** day 1 roof, fire, water. Days 2 to 5 search the houses nearby for boots, coat, knife, bedroll; first wolf, driven off or fought. Days 5 to 10 first deer or rabbit, hides on the floor, first map piece. Days 10 to 30 tools, a rifle or a bow, a chosen home, the first long journey to another region. After that see 03, section 4.
+**The first days** and what follows: 03, section 2.
 
 **Story, Episode One** (Redux of 2018; jp EP1) teaches the same in a fixed order: stove and bed in the hangar, a choice of one of three kits (food, first aid, flare gun), the crash; then alone in a gorge bandage the hand, gather sticks, light a fire in a cave, melt snow, sleep, climb out to Milton. What happens in it: 05, section 3.
 
@@ -375,8 +374,8 @@ WINTERMUTE uses the same body, cold and wolves, but other rules (news; jp EP1 to
 
 ## 20. How the game teaches
 
-- **Survival teaches by letting you fail** (P390 "This game doesn't warn you. It just lets you fail."). There is no course to play through; six in a hundred satisfied reviews like the freedom (08, point 20), one in twenty of the disappointed miss an explanation (09, point 24).
-- What helps: the **voice** that speaks of cold, hunger, pain; **arrows** and icons; chances in percent before each fire and repair; a *risk* before each illness; signs in the world (crows, stripped bark, bones at a bear's den, silent birds); **tips on the loading screens**; a warning before raw meat is eaten (27 August 2018).
+- **Survival teaches by letting you fail** (P390, quoted in 08, point 3). There is no course to play through; six in a hundred satisfied reviews like the freedom (08, point 20), one in twenty of the disappointed miss an explanation (09, point 24).
+- What helps: the **voice** that speaks of cold, hunger, pain; **arrows** and icons; chances in percent before each fire and repair; a *risk* before each illness; signs in the world (crows, stripped bark, bones at a bear's den, which only show that a bear *can* live there (Steam thread, October 2026), silent birds); **tips on the loading screens**; a warning before raw meat is eaten (27 August 2018).
 - **Story mode is the course:** Episode One leads through fire, water, warmth, food, wolves; side tasks called *Survival Basics* and *Survival School* pay for each craft with a recipe.
 - **Pilgrim** lets one learn the land without being hunted. The levels are lessons too: Voyageur teaches wolves, Stalker cold fires, Interloper the forge.
 
@@ -385,7 +384,7 @@ WINTERMUTE uses the same body, cold and wolves, but other rules (news; jp EP1 to
 1. **The cost is known, the way is not.** All bars are honest. What one doesn't know is whether the next hut has a stove, whether the wind turns, what stands behind the bend.
 2. **Two or three needs pull in different directions.** Carry the deer (load, smell) or be fast? Sleep now (warmth) or walk in the last light? Burn the chair or keep the wood?
 3. **Slow danger, then a sudden one.** Long calm, a growl, five seconds, and afterwards an hour of care for the wounds. 13 % of the satisfied reviews praise the fear and tension, 12 % the calm of the same game (08, points 13 and 14).
-4. **Smallest finds become feasts.** A pair of wool socks, a match, a car to sit in. P130: "it feels extremely rewarding to find even the smallest of cabins".
+4. **Smallest finds become feasts.** A pair of wool socks, a match, a car to sit in. (P130)
 5. **Coming home.** Door, silence, the click of the lamp, steam from the can while the storm howls outside.
 6. **Blame lies with the player.** "Chances are if you die, you know full well the risk you took." (P573). A quarter of the satisfied praise just this (08, point 3).
 7. **Everything stays.** A carcass, a dropped coat, a burnt fire place lie where one left them; the map in the head is the real progress.

@@ -202,7 +202,7 @@ N201	ai rp bo wa
 N202	em co lt
 N203	co lt sm ui wg un +g
 N204	rl ur cf rn rd fr jp af tm lt lk
-N205	un af +g +G
+N205	un af +g +G rl
 N206	+S +x wa dl
 N207	un wa dv
 N208	wa ai un +g
@@ -292,7 +292,7 @@ N291	rn ur wo tm fr af
 N292	ft wa st +h
 N293	rp bo st
 N294	lt rp bo wo st bu sl wa ch jp +S
-N295	e5 s2 bu sl wa ft lo bo
+N295	e5 s2 bu sl wa ft lo bo wk
 N296	rl tm wf jp +a +g +u +s
 N297	wa dl s2 st ft ch +S +s dv
 N298	wk +a +g +u
@@ -417,7 +417,7 @@ N416	dv wa dl s2
 N417	up wo ac +G
 N418	fb wa po dv +G
 N419	up wo wf bu hd pd cf
-N420	rn rp hd
+N420	rn rp hd ur
 N421	e5 st wa rl dv
 N422	up wo st ft ch jp co wf rl
 N423	up bu af rd wf rl ez wx
@@ -454,7 +454,7 @@ N453	wo af rd po dv rl +g +u +n +c
 N454	po fb wa
 N455	po +G
 N456	po dv
-N457	dl dv up
+N457	dl dv up pr
 N458	po fb
 N459	xq
 N460	rd ur
@@ -571,7 +571,7 @@ N570	rl
 N571	cr
 N572	st sc ch +S pr
 N573	sc st ch
-N574	ft e5 bu +a +g +s
+N574	ft e5 bu +a +g +s wk
 N575	st cr
 N576	un ch gr wa
 N577	e5 st en ft wa
@@ -581,7 +581,7 @@ N580	st dk
 N581	st jp rd lt un dv
 N582	ft wk wo hd dk +s
 N583	st bu +s
-N584	ai wg +a +s
+N584	ai wg +a +s ft
 N585	un co
 N586	st wo bu ft +s +a
 N587	wo hd +s ob
@@ -806,7 +806,7 @@ N805	dl wa dd +s dv
 N806	wa dl
 N807	cr
 N808	un wa dl
-N809	sm lo dk lk wo rd wa bu nt pf +g +a dv
+N809	sm lo dk lk wo rd wa bu nt pf +g +a dv wg
 N810	dl dv
 N811	wa dl
 N812	cg dv
@@ -879,7 +879,7 @@ N878	bu sv lr cr +G
 N879	af up cf ex hd +G
 N880	un wk co
 N881	co ur pr +g +o
-N882	ft bo rp wk ez dv
+N882	ft bo rp wk ez
 N883	ft wk bu sv wa dv +l
 N884	wk ft dv
 N885	fb sp wa dv un
@@ -972,7 +972,7 @@ N971	e5 dl un bu st wa dv s2 +S
 N972	wa cp un s2 dv
 N973	e5 st en ch +S +g +u +c +x +h +m +a +s
 N974	jp nt ui wk af rl ur ex rd cf hd rn tm +a +u
-N975	e5 st ch en jp ft +a +g +c +s +u
+N975	e5 st ch en jp ft +a +g +c +s +u wk
 N976	st ch nt wk e5 +S +a
 N977	e5 en wa st
 N978	e5 en +G

@@ -1,0 +1,2 @@
+exec(open('/home/claude/run/game-ideas/games/090-the-long-dark/_work/tmp/repair2/ws.py').read())
+ws('explore','P','+x',r"explor|discover|\bvast\b|huge (?:map|world)|(?:big|large) (?:map|world|open)|исследова|изуч(?:а|и)|огромн\w+ (?:мир|карт|локац)|больш\w+ (?:мир|карт|локац)|探索|地图(?:很)?大|大地图|keşfe|keşif|harita(?:lar)?\w* (?:büyük|geniş)|erkund|entdeck|découv|\bodkry|eksplor|탐험|탐사|探検|探索",60,True,2)

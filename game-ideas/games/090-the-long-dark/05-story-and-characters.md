@@ -91,12 +91,12 @@ It runs at the same time as Episode Two.
 | 2017 | Since 17 December 2018 |
 |---|---|
 | begins after the crash, four days in the gorge | begins in the hangar with Astrid; the gorge shorter |
-| talk in silent text boxes, films as moving paintings | all talk spoken and acted, seen through Mackenzie's eyes |
+| films as moving paintings | films seen through Mackenzie's eyes; how speech changed: 06, section 5 |
 | **trust system:** gifts and errands raise a person's trust, stealing lowers it | removed, because it felt like fetching (news 31 July 2018) |
 | one task after the other | side tasks free, in any order |
 | the bear must be driven off about six times at marked places and can't die before | bear spear, den, one last fight |
 | a harsh, demanding Grey Mother | gentler; P363 misses the old one, P354 is glad |
-| one actor for Methuselah and Mathis (MobyGames; Steam thread) | Methuselah has more scenes (P354); Mathis is spoken by Elias Toufexis (GIN, ixbt) |
+| - | Methuselah has more scenes (P354) |
 
 About 80 % of the words were new. The large line of events stayed (news).
 

@@ -164,12 +164,11 @@ White line drawings on nothing: four rings at the lower left that run empty like
 | 7 June 2017 | light, fog colour, longer views, all screens |
 | 7 December 2017 | aurora lights in all regions |
 | 17 December 2018 | Redux: speaking 3D people in place of text boxes and still pictures |
-| 22 October 2019 | HDR light and 4K on stronger consoles; Pleasant Valley rebuilt |
+| 22 October 2019 | HDR light and 4K on stronger consoles |
 | 27 May 2025 | switches for strong PCs: coloured shadows, softer borders between ground and snow, better edges, longer sight, coloured fog |
-| 3 December 2025 | Unity 6 |
 | 8 December 2026 | the same switches for Iron Road, with ocean steam |
 
-The style itself did not change in twelve years. It only gained depth: compare the hard, dark forest of `043-wolf-crosses-the-ice.jpg` (older store picture) with the blue shadows of `058-ravine-with-blue-shadows.jpg` (with coloured shadows: guess).
+The style itself did not change in twelve years, it only gained depth (our judgement from the pictures): compare the hard, dark forest of `043-wolf-crosses-the-ice.jpg` (older store picture) with the blue shadows of `058-ravine-with-blue-shadows.jpg` (with coloured shadows: guess).
 
 ## 13. Performance
 
@@ -177,11 +176,11 @@ It runs on old laptops (08, point 21; figures and weak spots in 07, section 8). 
 
 ## 14. What looks dated
 
-1. Faces and hands of people, most of all in the later episodes where they are the centre (N398, N497).
+1. Faces and hands of people (section 7).
 2. Bare interiors: the same drawers, the same tins, black corners (N451).
 3. Things swim or float at the edges; branches cut into rocks.
 4. No picture for work (section 9).
-5. Close-up fur and textures (`042`; 20 disappointed reviews call the look dated or coarse, 09).
+5. Close-up fur (section 8) and textures (20 disappointed reviews call the look dated or coarse, 09).
 
 ## 15. What to learn, and what is not for ours
 

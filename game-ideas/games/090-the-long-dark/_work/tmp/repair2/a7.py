@@ -1,0 +1,2 @@
+exec(open('/home/claude/run/game-ideas/games/090-the-long-dark/_work/tmp/repair2/ws.py').read())
+ws('long play','P','+e',r"replay|come back|coming back|came back|return(?:ed|ing)? to|keep(?:s)? (?:playing|coming)|hundreds of hours|\d{3,4}\+? ?(?:hours|hrs|h\b|часов|小时|saat|stunden|heures|horas)|every (?:run|time|playthrough)|реиграб|возвраща|снова и снова|каждый раз|耐玩|重玩|百小时|千小时|tekrar|wiederspiel|rejouab|rejugab",60,True,2)

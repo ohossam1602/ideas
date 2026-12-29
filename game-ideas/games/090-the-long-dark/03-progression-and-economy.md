@@ -25,7 +25,7 @@ Feats are built so that nothing can be hurried: 50 km sprinted, 1,000 km walked,
 |---|---|---|---|
 | Hours 1 to 5 | street clothes, a few matches | cold | first roof, first fire |
 | Days 1 to 5 | hat, boots, bedroll, tins | water, first wolf | search the houses around |
-| Days 5 to 20 | hatchet, knife, coat, perhaps rifle or bow | load, wear, food | first deer, skins drying, second region |
+| Days 5 to 20 | hatchet, knife, coat, perhaps rifle or bow | load, wear, food | first deer, skins drying, first map piece, a chosen home, second region |
 | "Day 20" | on lower levels all that is needed (N193) | - | choose an aim or be bored |
 | Days 20 to 50 | furs, skills at 3 | matches, sewing kits, cabin fever (day 25 Stalker, 50 Voyageur), cougar (add-on, from day 20 or 30 by jp: 01, section 12), scurvy | forge, ammunition, tales, trader |
 | Days 50 to 100 | skills at 4 to 5, a decorated home | air already several degrees colder, fewer animals | mountain summit, far regions |
@@ -33,13 +33,13 @@ Feats are built so that nothing can be hurried: 50 km sprinted, 1,000 km walked,
 
 **Interloper turns it round.** There the first ten days are the hard ones: no matches, −10 °C, then colder each day until day 50. The way is a chain of aims: hammer → forge → knife and arrowheads → bow → wolf coat → bear coat. Who has it by day 30 has won what there is to win (N346). **Misery** has the opposite curve: each stage takes something for ever; the achievement for its last stage is day 46.
 
-**What the world itself does with time** (news 20 April 2016, 22 September 2016; namu; jp): the air sinks by 5, 10 or 20 °C (01, section 5); animals grow fewer; every found thing loses condition from day one, also in houses nobody has entered, so late regions hold worn goods (one player stopped at day 79 for that: P861); sticks, coal, birch bark, fish, animals and beach finds come back without end.
+**What the world itself does with time** (news 20 April 2016, 22 September 2016; namu; jp): the air grows colder (01, section 5); animals grow fewer; every found thing loses condition from day one, also in houses nobody has entered, so late regions hold worn goods (one player stopped at day 79 for that: P861); sticks, coal, birch bark, fish, animals and beach finds come back without end.
 
 **The balance behind it.** At first the world is full and you are poor. Later you are rich and the world is empty. Both times something is short: first goods, then reasons. The studio's answers over the years were always new *reasons*: challenges, feats, tales, trader, camera, furniture.
 
 ## 3. Money, prices and trade inside the game
 
-There is **no money, no shop, no level gate**. Bank notes are tinder. Value is weight, warmth and calories. The only exchange is with the trader of the add-on, who wants raw things (meat, fish, water, wood, skins, plants) and gives what no longer lies about: tins, flour, ammunition, medicine, clothes. Trust makes him cheaper and opens rows at 100, 200, 300, 400 and 500 (table in 02, section 13). His prices are felt as high at the beginning (N160). Decay is the game's real cost: a whetstone or sewing kit has 20 uses, a rifle about 75 shots per full condition, matches never come back.
+There is **no money, no shop, no level gate**. Bank notes are tinder. Value is weight, warmth and calories. The only exchange is with the trader of the add-on, who wants raw things (meat, fish, water, wood, skins, plants) and gives what no longer lies about: tins, flour, ammunition, medicine, clothes. Trust makes him cheaper and opens further goods (table in 02, section 13). His prices are felt as high at the beginning (N160). Decay is the game's real cost: a whetstone or sewing kit has 20 uses, a rifle about 75 shots per full condition, matches never come back.
 
 **Scarcity by level:** how much lies about is "very high" on Pilgrim, "high", "medium", "low" on Interloper; empty boxes more frequent from Stalker on (thegamerhq). On Interloper guns, knives and hatchets are not found at all.
 
@@ -50,9 +50,9 @@ There is **no money, no shop, no level gate**. Bank notes are tinder. Value is w
 3. **To the next number:** days lived, skill levels, feats.
 4. **To the last white spot on the map:** 16 regions, bunkers, vistas, notes.
 5. **To a rule of one's own:** no home, no guns, only one region, 1,000 days.
-6. **To a new beginning.** Death ends each story and gives a new one; 13 % of the satisfied praise coming back for years (08, point 12), the longest of them with 12,023 hours.
+6. **To a new beginning.** Death ends each story and gives a new one; 15 % of the satisfied praise coming back for years (08, point 12), the longest of them with 12,023 hours.
 
-**Grind.** Some 200 hours for all achievements is one player's figure (N249); howlongtobeat, as quoted by cheatbook, says 23.5 hours for the story, 55.5 with extras, 247.6 for everything. Long feats and "1,000 days" can be got by sleeping and starving in a hut (P123, N980), so they measure patience, not skill.
+**Grind.** Some 200 hours for all achievements is one player's figure (N249); howlongtobeat says 247.6 for everything (00). Long feats and "1,000 days" can be got by sleeping and starving in a hut (P123, N980), so they measure patience, not skill.
 
 ## 5. How far owners get
 
@@ -125,19 +125,10 @@ Team: 00, by the studio's posts; 40 is a player's figure for 2024 (N817). Layoff
 
 ## 8. Updates as a way of living
 
-About 375 posts in twelve years, over 150 updates by September 2019. The pattern: named survival updates every few months from 2014 to 2021, episodes every two to four years, paid parts since. Several times running games were lost or left behind: 26 November 2014, 7 June 2017, December 2018 (story), 5 December 2022; since 23 September 2019 old versions can be started as "Time Capsule". For Survival Mode in 2027 the studio names, free for owners: a shotgun, a crank lamp, frontier cooking, the trader, the handheld radio, Cheat Death as a setting at the start, a better main menu, finer own rules, work on the consoles, a clean-up of bugs and first steps toward mods (studio, diary of December 2026). The list is not final; the full plan is promised for late January.
+About 375 posts in twelve years, over 150 updates by September 2019. The pattern: named survival updates every few months from 2014 to 2021, episodes every two to four years, paid parts since. Several times running games were lost or left behind (09, point 25); since 23 September 2019 old versions can be started as "Time Capsule". For Survival Mode in 2027 the studio names, free for owners: a shotgun, a crank lamp, frontier cooking, the trader, the handheld radio, Cheat Death as a setting at the start, a better main menu, finer own rules, work on the consoles, a clean-up of bugs and first steps toward mods (studio, diary of December 2026). The list is not final; the full plan is promised for late January.
 
 ## 9. What players find fair or unfair
 
-| Fair | Share | Unfair | Share |
-|---|---|---|---|
-| one's own mistake kills, not the game | 237 P (24 %) | waiting years for a story already paid | 428 N (43 %) |
-| updates for years without paying again | 158 P (16 %) | paid add-ons before the story was finished | 208 N (21 %) |
-| planning with scarce goods | 117 P (12 %) | too dear, or the price raised | 102 N (10 %) |
-| worth the price (a quarter of them speak of a sale) | 86 P (9 %) | too hard, luck, one death | 89 N (9 %) |
-| levels and own rules | 69 P (7 %) | nothing left later | 145 N (15 %) |
-| feats and challenges | 37 P (4 %) | things wear out too fast | 36 N (4 %) |
-
-P = of 996 satisfied reviews, N = of 998 disappointed ones; the two are samples and not to be added (08, 09). The play itself is held fair, even by many who are angry; what they call unfair is the order of selling: a finished half paid for an unfinished one, then new things for money before the old promise was kept.
+Fair is, to the satisfied, that one's own mistake kills and not the game (08, point 3), that each match counts (point 15), that rules can be chosen (point 19), and that updates came for years without paying again (point 6). Unfair is, to the disappointed, above all the order of selling: a story paid for and awaited for years, then new things for money before the old promise was kept (09, points 1, 5 and 13). In the play itself they name that nothing is left later (09, point 8), too much luck and one death (point 15), and things that wear out too fast (point 27).
 
 What this means for the curve, the decay and the price of our game: 11, improvements 1, 12, 13 and 29.

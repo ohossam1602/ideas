@@ -24,7 +24,7 @@ A nomination for music and sound came from the Webby Awards 2018 (Wikipedia).
 
 **Style in survival.** The composer's own page calls it "ambient minimalism with melodic melancholy." and minimalism "not as emptiness, but as depth." Slow, thin, a few notes over a held sound. **In the story** piano and strings lead (Gamer Reverie, 2 January 2021). Chan had planned both kinds from the first day: film-like pieces, and a mixture of old and new instruments for the wide land (DualShockers).
 
-**When it plays.** Seldom. That is the point: "The music is not overdone, perfectly placed, so you don't lose that feeling of abandonment." (P66). Named occasions:
+**When it plays.** Seldom, and that is the point: more would take away the feeling of being abandoned (P66, quoted in 08, point 4). Named occasions:
 
 | Occasion | Source |
 |---|---|
@@ -52,7 +52,7 @@ So a player has 31 minutes of survival music in 2017, "10+ more minutes" in 2019
 
 **Wind** is the lead instrument. It differs by height, place, temperature and hour since 17 September 2015 (news); VICE lists coast, heights, open field and rocky ravine. In July 2015 the studio added 1,500 sounds for storms, so that one can find a building by ear: metal that rattles, wood that groans (news 31 July 2015). Indoors the wind is dulled, windows rattle, boards creak; in calm weather one hears only one's own stomach and steps (P508).
 
-**Snow and steps.** Each ground and each kind of footwear has its own sound (VICE). Players find their own words for it: "the muffled scrumpf of snow underfoot." (P138).
+**Snow and steps.** Each ground and each kind of footwear has its own sound (VICE). Players find their own words for it (P138, quoted in 08, point 4).
 
 **Room.** Since 21 May 2015 the echo of the place itself is laid on every sound, with true direction (news). A rifle in a valley, a wolf in a ravine and one on a lake sound different (VICE; PC Gamer 2016: footsteps echo in valleys).
 
@@ -121,7 +121,7 @@ So a player has 31 minutes of survival music in 2017, "10+ more minutes" in 2019
 
 How many praise it stands in 08, point 4, how many blame it in 09, smaller complaints (16 N, 4 P).
 
-Praise names wind, snow, creaking wood, the wolf far off, seldom music. P138 sets it beside the best in games: "to my mind the best sound design since Battlefield: Bad Company 2's War Tapes." Press: "rich, nuanced sound design" (PC Gamer, 4 August 2017); "A howling wind and the distant wolf's growl embellish the world and make it feel real." (Game Informer, 14 August 2017); music that shifts to ominous in bad places (Destructoid).
+Praise names wind, snow, creaking wood, the wolf far off, seldom music. P138 sets it beside the best in games: "to my mind the best sound design since Battlefield: Bad Company 2's War Tapes." Press: "rich, nuanced sound design" (PC Gamer, 4 August 2017); "A howling wind and the distant wolf's growl embellish the world and make it feel real." (Game Informer, 14 August 2017).
 
 **Blame, all of it small:** loops that come round too soon and animals that sound close though far (N817), actors who sound bored (N243) or off the situation (N868), the main theme changed since early access (N1), sound tracks laid over each other in Episode Five when one leaves the window (N887, translated).
 
@@ -134,5 +134,5 @@ The sliders, captions and filters stand in 07, section 5. Missing: a switch for 
 - **Spend on wind first.** One element, a hundred faces.
 - **Let the ear decide where to go:** each roof has its own voice in a storm.
 - **Music as an event:** sunrise, a find, the end. Not one second more.
-- **A voice that knows when to be quiet:** a line at most every ten minutes for the same need, and never twice the same within three hours (our proposal in 11).
+- **A voice that knows when to be quiet:** long pauses between two lines on the same need, and no sentence twice on one evening (numbers: 11, improvement 21).
 - **Silence is a sound to be built:** birds first, so that they can stop.

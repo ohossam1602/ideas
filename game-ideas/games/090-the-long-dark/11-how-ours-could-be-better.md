@@ -36,13 +36,12 @@
 | Punishing people for sitting inside in a storm | 09-26 |
 | Steel that breaks like glass | 09-27 |
 | Paid parts before the whole is there; a second game announced before the first is complete | 09-5, 09-16 |
-| Tins of pork, stimulant syringes and pills, the bar, cigar, magic signs, ghostly event | not for ours; clean replacements in 02 (sections 2, 3, 6, 9, 11) and 05 (section 12) |
 | Meat of wolf and bear as food | not for ours (guess, 02 section 9): these animals give no food here at all; deer, hare, grouse, fish, cheese and beans do |
 
 ## Improvements
 
 ### 1. A winter that ends
-At the start one chooses the length: the ice breaks on **day 60, 90 or 120**. A stake with notches in the river shows how thick it still is. From ten days before the end the ice groans at night. When it breaks, the first boat comes, and an epilogue of three minutes walks past all nine houses and shows what became of each. Then one may begin again: other weather, other finds, another worst week, on the same land. Who wants endless winter gets it as a switch *after* the first finished one. The whole story lies inside this one winter, since what stands far behind is hardly seen: of the players Exophase follows, 27.3 % finished TLD's first episode and 5.2 % the fourth (03, section 5).
+At the start one chooses the length: the ice breaks on **day 60, 90 or 120**. A stake with notches in the river shows how thick it still is. From ten days before the end the ice groans at night. When it breaks, the first boat comes, and an epilogue of three minutes walks past all nine houses and shows what became of each. Then one may begin again: other weather, other finds, another worst week, on the same land. Who wants endless winter gets it as a switch *after* the first finished one. The whole story lies inside this one winter, since what stands far behind is hardly seen: about a quarter of the players counted finished TLD's first episode, one in twenty the fourth (03, section 5).
 *Example:* a first winter of 60 days takes about eleven hours (reckoned in 2). (answers 09-8, 09-6, keeps 08-12)
 
 ### 2. House days and journey days

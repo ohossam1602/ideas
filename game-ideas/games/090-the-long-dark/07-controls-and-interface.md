@@ -50,6 +50,7 @@ Full pad support since 15 June 2015, gyro and touch through Steam Input; one fix
 | Place not seen in a picture | lines of smell, slope sign, weak ice, risk of an illness with its percent | when true |
 | Lower middle | sprint bar | while sprinting; it vanishes before it is full, which some regret (N145) |
 | During a pack fight | morale bar of the timberwolves | then only |
+| Lower left, over the needs | a cougar sign, while the music outside changes (namu; in none of our pictures) | in a cougar's ground |
 
 (jp hints and beginner; news 17 September 2015, 22 October 2019; places by the pictures in `images/` whose numbers stand in the table. Sprint bar and morale bar are in none of them.) No minimap, no compass, no arrow to a goal, no clock, no damage numbers. (Episode Five of the story is an exception: its map shows the player and marks tasks, news 8 April 2026.) The voice of the figure tells cold, hunger and pain so that one can play with an almost empty screen.
 
@@ -74,7 +75,7 @@ Full pad support since 15 June 2015, gyro and touch through Steam Input; one fix
 
 ## 4. Placing, handling, first person
 
-Any thing can be set on table, shelf or snow and turned (17 September 2015). Doors, drawers and cars open by a press. Hands with the gloves one wears are seen since 5 December 2023, also while skinning. Lanterns and matches light the room from the hand: one *carries* the light. Reading, sewing and crafting need light, else the screen refuses.
+Any thing can be set on table, shelf or snow and turned (17 September 2015). Doors, drawers and cars open by a press. Hands and gloves: 04, section 9. Lanterns and matches light the room from the hand: one *carries* the light. Reading, sewing and crafting need light, else the screen refuses.
 
 ## 5. Options, aids, comfort
 
@@ -93,7 +94,7 @@ All aids stand in one menu, *Options → Accessibility*, since 6 October 2021. *
 
 ## 6. Tutorials and hints
 
-How the game teaches: 01, section 20. There is no list of rules inside the game that explains, for instance, Well Fed or cabin fever before they strike (N307 "Game physically explains nothing, not even controls or mechanics.").
+How the game teaches: 01, section 20. There is no list of rules inside the game that explains, for instance, Well Fed or cabin fever before they strike (N307, quoted in 09, point 24).
 
 ## 7. Saving
 
@@ -117,7 +118,7 @@ Engine: Unity, version 6 since 3 December 2025. Players praise that it runs on o
 
 ## 9. What is clumsy, in short
 
-The fight by fast clicking, the edge one can't step over, the ring over every job, the many clicks and the silent map: 09, points 10, 19, 20, 22 and 24. Besides:
+What players blame in handling stands in 09, points 10, 19, 20, 22 and 24. Besides:
 
 1. Repair is hidden in a side field (P974).
 2. Two or three programs for story and survival since December 2022; on a pad the way back between them failed at the start of April 2026 (news 31 March and 8 April 2026).

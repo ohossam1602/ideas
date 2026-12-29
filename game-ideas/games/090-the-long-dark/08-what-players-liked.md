@@ -1,6 +1,6 @@
 # The Long Dark: What players liked
 
-**Basis.** 1,994 Steam reviews with text, all read in full, in every language, and coded one by one on 29 December 2026: 996 positive ones (**P**) and 998 negative ones (**N**). One more holds a single word (M1) and is counted apart. **Both groups are samples**: 1,000 of the 112,411 positive and 1,000 of the 14,180 negative reviews (89 % positive), the most helpful of ten equal periods from September 2014 to December 2026; five of the 2,000 had no text. A figure therefore says how often a point stands in these reviews, not in all. P and N are never added up. One review can stand in several points. One reader set the codes; word lists in many languages then checked the smaller points and brought in some 230 missed codes. The large points were not checked that way, so a share can be off by a few points in a hundred. Every count with its review numbers: `_work/counts.md`.
+**Basis.** 1,994 Steam reviews with text, all read in full, in every language, and coded one by one on 29 December 2026: 996 positive ones (**P**) and 998 negative ones (**N**). One more holds a single word (M1) and is counted apart. **Both groups are samples**: 1,000 of the 112,411 positive and 1,000 of the 14,180 negative reviews (89 % positive), the most helpful of ten equal periods from September 2014 to December 2026; five of the 2,000 had no text. A figure therefore says how often a point stands in these reviews, not in all. P and N are never added up. One review can stand in several points. One reader set the codes; word searches in many languages then brought in some 400 missed ones, first in the smaller points, later in 4, 6, 7, 8, 10, 11, 12 and 16. Points 1, 2, 3, 5, 9, 13, 14 and 15 were tested by samples only, so their share can still be off by a few points in a hundred. The numbers of the points are only addresses: point 16 has become the fourth by size and kept its number. Every count with its review numbers: `_work/counts.md`.
 
 "P340" and "N9" are our own review numbers. Hours are hours played as Steam gives them with the review. A review keeps the date of its first writing, though many were changed later, so an early date can go with many hours and with words on later things. "Helpful" is the number of votes, "(translated)" marks words from another language. **P963 is patched together from sentences of older reviews** (P123, P219, P337) and is quoted nowhere.
 
@@ -11,19 +11,19 @@
 | 1 | Atmosphere | 311 (31 %) | 104 (10 %) |
 | 2 | The look | 279 (28 %) | 105 (11 %) |
 | 3 | Hard and fair | 237 (24 %) | 23 (2 %) |
-| 4 | Sound and music | 196 (20 %) | 52 (5 %) |
+| 4 | Sound and music | 198 (20 %) | 52 (5 %) |
 | 5 | Being alone | 180 (18 %) | 26 (3 %) |
-| 6 | Makers who keep building | 158 (16 %) | 3 (0 %) |
-| 7 | Every run a tale | 148 (15 %) | 4 (0 %) |
-| 8 | A world to explore | 145 (15 %) | 24 (2 %) |
+| 6 | Makers who keep building | 164 (16 %) | 3 (0 %) |
+| 7 | Every run a tale | 151 (15 %) | 4 (0 %) |
+| 8 | A world to explore | 159 (16 %) | 24 (2 %) |
 | 9 | The story mode | 144 (14 %) | 61 (6 %) |
-| 10 | It feels true | 142 (14 %) | 9 (1 %) |
-| 11 | Nature as the foe, no zombies | 141 (14 %) | 20 (2 %) |
-| 12 | Long play, coming back | 132 (13 %) | 1 (0 %) |
+| 10 | It feels true | 151 (15 %) | 9 (1 %) |
+| 11 | Nature as the foe, no zombies | 164 (16 %) | 20 (2 %) |
+| 12 | Long play, coming back | 154 (15 %) | 1 (0 %) |
 | 13 | Fear and tension | 129 (13 %) | 14 (1 %) |
 | 14 | Calm | 123 (12 %) | 16 (2 %) |
 | 15 | Planning and scarce goods | 117 (12 %) | 11 (1 %) |
-| 16 | Weather, cold and northern lights | 116 (12 %) | 12 (1 %) |
+| 16 | Weather, cold and northern lights | 211 (21 %) | 12 (1 %) |
 | 17 | Worth the price | 86 (9 %) | 2 (0 %) |
 | 18 | Hunting, crafting and cooking | 76 (8 %) | 13 (1 %) |
 | 19 | Levels and custom rules | 69 (7 %) | 5 (1 %) |
@@ -71,7 +71,7 @@
 **For our game.** After each death show how it came (11, improvement 15).
 
 ### 4. Sound and music
-**What.** P 196 (20 %), N 52 (5 %). Wind, snow under the boots, creaking wood, a wolf far away, and music that comes for a moment and goes. Composers named are Cris Velasco for the story and Sascha Dikiciyan for survival.
+**What.** P 198 (20 %), N 52 (5 %). Wind, snow under the boots, creaking wood, a wolf far away, and music that comes for a moment and goes. Composers named are Cris Velasco for the story and Sascha Dikiciyan for survival.
 
 **Why.** Sound gives warning, so one listens for one's life. A house sounds different in each weather (P508). Silence makes the few notes strong (P66).
 
@@ -92,9 +92,9 @@
 **For our game.** Alone among traces that answer: a letter, the lamps of others, a dog (11, fresh idea 1 and improvement 25).
 
 ### 6. Makers who keep building
-**What.** P 158 (16 %), N 3 (0 %). Players thank the makers for years of free updates and for listening. 3 N reviews agree; the same studio is the fourth complaint in 09.
+**What.** P 164 (16 %), N 3 (0 %). Players thank the makers for years of free updates and for listening. 3 N reviews agree; yet the way the same studio treats its players is the second largest complaint of the others (09, point 4).
 
-**When.** 29 % of the P reviews of 2014-15, 8 to 10 % since 2022. The praise belongs to the years before the paid add-on.
+**When.** 30 % of the P reviews of 2014-15, 8 to 10 % since 2022. The praise belongs to the years before the paid add-on.
 
 **Why.** Each update brought a place or a tool, with a name and a film, and cost nothing (P423, P558, P823).
 
@@ -104,7 +104,7 @@
 **For our game.** Small finished additions, told only once they are there (11, improvement 29).
 
 ### 7. Every run a tale
-**What.** P 148 (15 %), N 4 (0 %). Instead of judging the game these reviews tell a run: the last match, the bear at the door, the ice that broke at sunrise. We count 148 of them, against 4 among N.
+**What.** P 151 (15 %), N 4 (0 %). Instead of judging the game these reviews tell a run: the last match, the bear at the door, the ice that broke at sunrise.
 
 **When.** 18 % under 100 hours, 8 % from 300 on. The first runs make the best tales.
 
@@ -116,7 +116,7 @@
 **For our game.** The diary writes itself (11, improvement 33).
 
 ### 8. A world to explore
-**What.** P 145 (15 %), N 24 (2 %). Wide regions joined by caves, dams and railway tunnels, learned by heart and walked without a map of one's own position. It grows with the hours: 6 % under 5, 22 % from 300 on.
+**What.** P 159 (16 %), N 24 (2 %). Wide regions joined by caves, dams and railway tunnels, learned by heart and walked without a map of one's own position. It grows with the hours: 7 % under 5, 24 % from 100 on.
 
 **Why.** The world stays the same, so knowledge is the true gain: one knows where the hut is when the snow comes (P522, P903). Each find is needed (P99).
 
@@ -138,7 +138,7 @@
 **For our game.** People with a house, a habit and a wound are worth more than a plot (11, improvement 18).
 
 ### 10. It feels true
-**What.** P 142 (14 %), N 9 (1 %). Players with a life outdoors say that it is right: clothes in layers, wind chill, meat that draws animals, ice at the edge.
+**What.** P 151 (15 %), N 9 (1 %). Players with a life outdoors say that it is right: clothes in layers, wind chill, meat that draws animals, ice at the edge.
 
 **Why.** The numbers bend, but the order of worries is true: first wind, then warmth, then water, then food. Those who grew up in the cold feel at home (P743, P540).
 
@@ -148,9 +148,9 @@
 **For our game.** Let two people who winter outdoors play the first version and strike what makes them laugh. Say openly that the game is no survival course.
 
 ### 11. Nature as the foe, no zombies
-**What.** P 141 (14 %), N 20 (2 %). No undead, no gangs, no monsters: only winter and hungry animals. An idea of its own.
+**What.** P 164 (16 %), N 20 (2 %). No undead, no gangs, no monsters: only winter and hungry animals. An idea of its own.
 
-**When.** 40 % in 2014-15, when players were tired of zombie games (P92, P220), 4 % in 2022-23. As a surprise it has worn off; as a character it stays.
+**When.** 43 % in 2014-15, when players were tired of zombie games (P92, P220), 6 % in 2022-23, 16 % in 2026. As a surprise it has worn off; as a character it stays.
 
 **Why.** Nature has no ill will and can't be talked to, tricked or beaten (P88, P740).
 
@@ -160,7 +160,7 @@
 **For our game.** Hold to it to the last hour (11, improvements 7 and 20). Episode Five gave it up for armed convicts and was punished for it (09, point 7).
 
 ### 12. Long play, coming back
-**What.** P 132 (13 %), N 1 (0 %). Hundreds and thousands of hours, and returns each winter. The highest among those who say so is P448 with 12,023 hours.
+**What.** P 154 (15 %), N 1 (0 %). Hundreds and thousands of hours, and returns each winter. The highest among those who say so is P448 with 12,023 hours.
 
 **Why.** Other starts, other levels, other rules of one's own, and a mood one misses (P346, P522).
 
@@ -202,7 +202,9 @@
 **For our game.** Few kinds of things, each needed for at least two purposes, and never enough for both.
 
 ### 16. Weather, cold and northern lights
-**What.** P 116 (12 %), N 12 (1 %). Storm, fog, thaw and the northern lights, as foe and as sight. 27 % until 2016, 2 % since 2024: newcomers take for granted what then was new.
+**What.** P 211 (21 %), N 12 (1 %). Storm, fog, thaw and the northern lights, as foe and as sight, and the cold where a review names it as the true opponent, not only as one need among four.
+
+**When.** One in three until 2016, 11 to 18 % since 2022. It is named twice as often from 20 hours on as before.
 
 **Why.** Weather changes the plan in the middle of the way, and the aurora wakes lamps, wires and computers for a night (P392). P116 fought through a blizzard to a train wreck that seemed endlessly far, and saw next morning that it stood right in front of the hut.
 
@@ -211,7 +213,7 @@
 **For our game.** Weather with signs one can learn (11, improvement 3 and fresh idea 5).
 
 ### 17. Worth the price
-**What.** P 86 (9 %), N 2 (0 %). Much time for the money; 24 of the 86 P reviews speak of a sale in the same text. In N only two say so; 102 blame the price (09, point 13).
+**What.** P 86 (9 %), N 2 (0 %). Much time for the money; 24 of the 86 P reviews speak of a sale in the same text. In N only two say so; 103 blame the price (09, point 13).
 
 - "for now I feel that I've definitely got my money's worth on the entrance fee." (P138, 26 h, April 2016, 195 helpful)
 - "it was already worth the cost when it was still barely out of Alpha mode" (P506, 137 h, November 2020, 490 helpful)
@@ -318,19 +320,19 @@
 | 1. Atmosphere | 28 % | 25 % | 36 % | 33 % | 29 % |
 | 2. The look | 27 % | 20 % | 28 % | 32 % | 35 % |
 | 3. Hard and fair | 14 % | 16 % | 23 % | 29 % | 34 % |
-| 4. Sound and music | 20 % | 11 % | 21 % | 24 % | 24 % |
+| 4. Sound and music | 20 % | 12 % | 21 % | 24 % | 24 % |
 | 5. Being alone | 14 % | 17 % | 18 % | 20 % | 21 % |
-| 6. Makers who keep building | 12 % | 7 % | 18 % | 19 % | 22 % |
-| 7. Every run a tale | 15 % | 18 % | 18 % | 12 % | 8 % |
-| 8. A world to explore | 6 % | 9 % | 13 % | 21 % | 22 % |
+| 6. Makers who keep building | 13 % | 7 % | 18 % | 20 % | 22 % |
+| 7. Every run a tale | 15 % | 19 % | 18 % | 12 % | 8 % |
+| 8. A world to explore | 7 % | 10 % | 14 % | 24 % | 24 % |
 | 9. The story mode | 8 % | 10 % | 18 % | 15 % | 16 % |
-| 10. It feels true | 8 % | 13 % | 19 % | 12 % | 12 % |
-| 11. Nature as the foe, no zombies | 17 % | 15 % | 15 % | 11 % | 14 % |
-| 12. Long play, coming back | 3 % | 5 % | 9 % | 14 % | 34 % |
+| 10. It feels true | 8 % | 15 % | 19 % | 13 % | 12 % |
+| 11. Nature as the foe, no zombies | 17 % | 17 % | 17 % | 14 % | 17 % |
+| 12. Long play, coming back | 3 % | 6 % | 11 % | 17 % | 39 % |
 | 13. Fear and tension | 6 % | 9 % | 12 % | 12 % | 22 % |
 | 14. Calm | 3 % | 6 % | 9 % | 17 % | 26 % |
 | 15. Planning and scarce goods | 1 % | 6 % | 16 % | 10 % | 17 % |
-| 16. Weather, cold and northern lights | 10 % | 7 % | 17 % | 11 % | 7 % |
+| 16. Weather, cold and northern lights | 12 % | 13 % | 27 % | 24 % | 22 % |
 | 17. Worth the price | 6 % | 8 % | 9 % | 5 % | 12 % |
 | 18. Hunting, crafting and cooking | 6 % | 4 % | 9 % | 9 % | 7 % |
 | 19. Levels and custom rules | 6 % | 3 % | 5 % | 9 % | 13 % |
@@ -342,7 +344,7 @@
 | 25. Challenges and feats | 3 % | 2 % | 3 % | 6 % | 4 % |
 | 26. The paid add-on and new regions | 0 % | 0 % | 1 % | 3 % | 7 % |
 
-Mood and look are praised at any time: they win people. Praise of the hard rules, the land, the calm and the long play grows with the hours: that is what keeps them. Tales of a run come mostly from the first hundred hours.
+Mood and look are praised at any time: they win people. Praise of the hard rules, the land, the calm and the long play grows with the hours, that of the weather rises after the first twenty: that is what keeps them. Tales of a run come mostly from the first hundred hours.
 
 ## By year of the first writing
 
@@ -351,19 +353,19 @@ Mood and look are praised at any time: they win people. Praise of the hard rules
 | 1. Atmosphere | 42 % | 36 % | 34 % | 32 % | 33 % | 23 % | 24 % | 34 % |
 | 2. The look | 42 % | 38 % | 32 % | 27 % | 30 % | 21 % | 21 % | 21 % |
 | 3. Hard and fair | 25 % | 36 % | 19 % | 20 % | 28 % | 14 % | 26 % | 28 % |
-| 4. Sound and music | 28 % | 23 % | 12 % | 18 % | 25 % | 16 % | 18 % | 15 % |
+| 4. Sound and music | 28 % | 24 % | 12 % | 19 % | 25 % | 16 % | 18 % | 15 % |
 | 5. Being alone | 15 % | 11 % | 22 % | 24 % | 16 % | 19 % | 14 % | 25 % |
-| 6. Makers who keep building | 29 % | 26 % | 12 % | 18 % | 18 % | 8 % | 10 % | 8 % |
-| 7. Every run a tale | 25 % | 23 % | 16 % | 20 % | 12 % | 10 % | 10 % | 8 % |
-| 8. A world to explore | 18 % | 24 % | 18 % | 13 % | 10 % | 11 % | 18 % | 11 % |
+| 6. Makers who keep building | 30 % | 26 % | 12 % | 19 % | 20 % | 9 % | 10 % | 8 % |
+| 7. Every run a tale | 26 % | 23 % | 16 % | 20 % | 12 % | 10 % | 10 % | 8 % |
+| 8. A world to explore | 19 % | 25 % | 20 % | 14 % | 12 % | 12 % | 18 % | 13 % |
 | 9. The story mode | 1 % | 7 % | 9 % | 22 % | 20 % | 15 % | 14 % | 20 % |
-| 10. It feels true | 18 % | 17 % | 12 % | 14 % | 18 % | 11 % | 11 % | 14 % |
-| 11. Nature as the foe, no zombies | 40 % | 25 % | 20 % | 10 % | 9 % | 4 % | 9 % | 12 % |
-| 12. Long play, coming back | 14 % | 14 % | 9 % | 10 % | 16 % | 13 % | 17 % | 12 % |
+| 10. It feels true | 21 % | 20 % | 14 % | 14 % | 18 % | 12 % | 11 % | 15 % |
+| 11. Nature as the foe, no zombies | 43 % | 25 % | 24 % | 13 % | 11 % | 6 % | 10 % | 16 % |
+| 12. Long play, coming back | 16 % | 17 % | 11 % | 11 % | 19 % | 16 % | 18 % | 14 % |
 | 13. Fear and tension | 20 % | 12 % | 12 % | 11 % | 17 % | 6 % | 12 % | 15 % |
 | 14. Calm | 0 % | 7 % | 10 % | 8 % | 18 % | 20 % | 16 % | 12 % |
 | 15. Planning and scarce goods | 18 % | 13 % | 10 % | 10 % | 14 % | 8 % | 10 % | 14 % |
-| 16. Weather, cold and northern lights | 27 % | 27 % | 14 % | 16 % | 10 % | 4 % | 2 % | 2 % |
+| 16. Weather, cold and northern lights | 32 % | 37 % | 19 % | 25 % | 21 % | 11 % | 16 % | 18 % |
 | 17. Worth the price | 17 % | 13 % | 7 % | 7 % | 11 % | 6 % | 4 % | 7 % |
 | 18. Hunting, crafting and cooking | 16 % | 14 % | 7 % | 11 % | 6 % | 2 % | 6 % | 2 % |
 | 19. Levels and custom rules | 8 % | 12 % | 7 % | 6 % | 7 % | 6 % | 8 % | 2 % |
@@ -375,7 +377,7 @@ Mood and look are praised at any time: they win people. Praise of the hard rules
 | 25. Challenges and feats | 1 % | 10 % | 1 % | 4 % | 6 % | 2 % | 3 % | 5 % |
 | 26. The paid add-on and new regions | 1 % | 0 % | 0 % | 1 % | 1 % | 2 % | 5 % | 5 % |
 
-The mood is named less in 2022 to 2025 and rises again in 2026. What was news in 2014 (no zombies, weather) is seldom said now; calm and comfort came in with the lockdown years and stayed.
+The mood is named less in 2022 to 2025 and rises again in 2026. What was news in 2014 (no zombies, the weather) is said far less now; calm and comfort came in with the lockdown years and stayed.
 
 ## Early access against after (by the date of first writing)
 
@@ -384,19 +386,19 @@ The mood is named less in 2022 to 2025 and rises again in 2026. What was news in
 | 1. Atmosphere | 39 % | 29 % |
 | 2. The look | 40 % | 24 % |
 | 3. Hard and fair | 29 % | 22 % |
-| 4. Sound and music | 23 % | 19 % |
+| 4. Sound and music | 24 % | 19 % |
 | 5. Being alone | 14 % | 19 % |
-| 6. Makers who keep building | 25 % | 13 % |
-| 7. Every run a tale | 22 % | 13 % |
-| 8. A world to explore | 20 % | 13 % |
+| 6. Makers who keep building | 25 % | 14 % |
+| 7. Every run a tale | 23 % | 13 % |
+| 8. A world to explore | 22 % | 14 % |
 | 9. The story mode | 3 % | 18 % |
-| 10. It feels true | 16 % | 14 % |
-| 11. Nature as the foe, no zombies | 32 % | 9 % |
-| 12. Long play, coming back | 14 % | 13 % |
+| 10. It feels true | 19 % | 14 % |
+| 11. Nature as the foe, no zombies | 34 % | 11 % |
+| 12. Long play, coming back | 16 % | 15 % |
 | 13. Fear and tension | 15 % | 12 % |
 | 14. Calm | 5 % | 15 % |
 | 15. Planning and scarce goods | 15 % | 11 % |
-| 16. Weather, cold and northern lights | 27 % | 7 % |
+| 16. Weather, cold and northern lights | 33 % | 18 % |
 | 17. Worth the price | 14 % | 7 % |
 | 18. Hunting, crafting and cooking | 14 % | 6 % |
 | 19. Levels and custom rules | 9 % | 6 % |
@@ -415,19 +417,19 @@ The mood is named less in 2022 to 2025 and rises again in 2026. What was news in
 | 1. Atmosphere | 32 % | 17 % | 41 % | 29 % | 37 % |
 | 2. The look | 40 % | 8 % | 30 % | 14 % | 34 % |
 | 3. Hard and fair | 34 % | 11 % | 18 % | 2 % | 34 % |
-| 4. Sound and music | 24 % | 6 % | 24 % | 12 % | 26 % |
+| 4. Sound and music | 25 % | 6 % | 25 % | 12 % | 26 % |
 | 5. Being alone | 13 % | 31 % | 13 % | 0 % | 20 % |
-| 6. Makers who keep building | 21 % | 5 % | 16 % | 14 % | 20 % |
-| 7. Every run a tale | 17 % | 12 % | 21 % | 2 % | 10 % |
-| 8. A world to explore | 19 % | 7 % | 15 % | 7 % | 18 % |
+| 6. Makers who keep building | 22 % | 5 % | 18 % | 14 % | 21 % |
+| 7. Every run a tale | 18 % | 12 % | 22 % | 2 % | 10 % |
+| 8. A world to explore | 22 % | 7 % | 17 % | 7 % | 19 % |
 | 9. The story mode | 17 % | 7 % | 18 % | 14 % | 17 % |
-| 10. It feels true | 14 % | 9 % | 16 % | 10 % | 20 % |
-| 11. Nature as the foe, no zombies | 18 % | 6 % | 12 % | 10 % | 21 % |
-| 12. Long play, coming back | 29 % | 2 % | 6 % | 2 % | 12 % |
+| 10. It feels true | 15 % | 10 % | 18 % | 10 % | 21 % |
+| 11. Nature as the foe, no zombies | 22 % | 6 % | 14 % | 12 % | 24 % |
+| 12. Long play, coming back | 32 % | 3 % | 11 % | 2 % | 12 % |
 | 13. Fear and tension | 22 % | 5 % | 9 % | 7 % | 13 % |
 | 14. Calm | 16 % | 6 % | 12 % | 14 % | 14 % |
 | 15. Planning and scarce goods | 16 % | 2 % | 9 % | 5 % | 21 % |
-| 16. Weather, cold and northern lights | 12 % | 8 % | 11 % | 12 % | 15 % |
+| 16. Weather, cold and northern lights | 25 % | 15 % | 21 % | 14 % | 25 % |
 | 17. Worth the price | 13 % | 3 % | 8 % | 14 % | 9 % |
 | 18. Hunting, crafting and cooking | 7 % | 2 % | 11 % | 5 % | 13 % |
 | 19. Levels and custom rules | 12 % | 1 % | 6 % | 7 % | 7 % |
@@ -456,7 +458,7 @@ Chinese reviews are short and turn on one thing, being alone. Russian ones name 
 
 ## The press
 
-Critics are counted apart from players here; none of these voices is in the figures above. The average on Metacritic is 77 for the PC version (16 critics) and on OpenCritic 77 (54 reviews, 69 % of the critics recommend the game; an earlier reading gave 78). Steam players stand at 89 %. Several critics wrote in August 2017, on two episodes and the survival mode together, and praise the second far more than the first.
+Critics are counted apart from players here; none of these voices is in the figures above. The average on Metacritic is 77 for the PC version (16 critics) and on OpenCritic 77 (54 reviews, 69 % of the critics recommend the game; an earlier reading gave 78). Several critics wrote in August 2017, on two episodes and the survival mode together, and praise the second far more than the first.
 
 | Magazine | Date and version | Score | What it praises |
 |---|---|---|---|

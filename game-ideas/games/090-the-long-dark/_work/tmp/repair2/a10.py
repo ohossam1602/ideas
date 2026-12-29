@@ -1,0 +1,3 @@
+exec(open('/home/claude/run/game-ideas/games/090-the-long-dark/_work/tmp/repair2/ws.py').read())
+ws('errand','N','ft',r"fetch|errand|chore|go (?:here|there)|bring (?:me|this|that|back|him|her)|quest|принес|поруч|квест|курьер|собира|跑腿|任务|快递|görev|getir|botengang|aufgabe|quête|misiones|missõ|busywork|padding",55,True,2)
+ws('rules','N','rl ur',r"unrealis|not realis|realis[tm]|makes? no sense|illogic|why can.?t|can.?t (?:even )?(?:burn|use|make|light|break|just)|cannot (?:even )?(?:burn|use|make|light|break)|нереал|нелогич|не реал|нельзя|почему нельзя|不能|为什么|不合理|反人类|saçma|mantık|unrealist|irréal|irreal|unlogisch",50,True,2)

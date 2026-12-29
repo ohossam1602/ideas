@@ -25,10 +25,13 @@
 
 | Address | Version, date | What came from it |
 |---|---|---|
+| https://steamdb.info/patchnotes/4477037 | 1.64, 10 December 2019 | Timberwolves, feats; nothing on wolves and fire (01) |
+| https://steamdb.info/patchnotes/4588650 | 1.71, 20 January 2020 | No repairing in the dark (01) |
 | https://steamdb.info/patchnotes/10143117 | 14 December 2022 | Finds spread anew, rifles rarer, does (02) |
 | https://steamdb.info/patchnotes/10888573 | 30 March 2023 | Bunkers, acorns, beach finds |
 | https://steamdb.info/patchnotes/11507796 | 2.17, 21 June 2023 | Fishing, recipes |
 | https://steamdb.info/patchnotes/11583302 | 2.19, 28 June 2023 | Decay of oil, salt, flour |
+| https://steamdb.info/patchnotes/11699494 | 2.21, 14 July 2023 | No rule changed |
 | https://steamdb.info/patchnotes/12243327 | 2.23, 26 September 2023 | Wolves and fires, drinking from the pot (01) |
 | https://steamdb.info/patchnotes/13221996 | 2.27, 24 January 2024 | Rabbits and ptarmigan by bare hand, scurvy as a setting (01) |
 | https://steamdb.info/patchnotes/14750005 | 2.28, 24 June 2024 | Misery, Cheat Death, key G (01, 07) |
@@ -55,6 +58,8 @@
 | https://thelongdark.com/?p=4702 | Part Five of *Tales*: two feats (02) |
 | https://www.thelongdark.com/?p=4769 | Part Six: the cougar of today, trader, animals (01) |
 | https://www.thelongdark.com/?p=4737 | Diary of October 2024, second address: cougar and trader can be left out (01) |
+| https://www.thelongdark.com/news/dev-diary-december-2026/ | Diary of December 2026: plans for 2027, season pass, Iron Road (03, 09, 10) |
+| https://www.thelongdark.com/?p=4956 | Diary of August 2026: prices, what comes after the story (09) |
 | https://www.thelongdark.com/?p=1194 | Post *Rugged Sentinel*, quartering a deer in 60 minutes (01) |
 | https://hinterland.com/creations/music-for-the-long-dark-volume-one | Pieces and length of the first album (06) |
 | https://hinterlandforums.com/forums/topic/15599-wolf-stalking-from-100-150-yards-away-new-scent-mechanic | Players on smell and distance of wolves, June 2017 (01) |
@@ -126,6 +131,8 @@
 |---|---|
 | https://steamcommunity.com/app/305620/discussions/16/599638390296574878 | Thread on the second cougar, with answers of the studio, December 2024 (01) |
 | https://steamcommunity.com/app/305620/discussions/4/599638172337498058 | Players on the cougar's first coming and on the settings at the start, December 2024 (01) |
+| https://steamcommunity.com/app/305620/discussions/16/560232608049399932 | Thread on several cougars, December 2024 (01) |
+| https://steamcommunity.com/app/305620/discussions/0/596262332765604267 | Thread on a bear that is not at its den, October 2026 (01) |
 | https://steamcommunity.com/app/305620/discussions/16/599638390296650381 | Thread on the trader (02) |
 | https://steamcommunity.com/app/305620/discussions/16/4633737175312177652 | Thread on Wyatt: brother, bunkers (05) |
 | https://steamcommunity.com/app/305620/discussions/0/1636416951455360116 | Thread on starving on purpose, January 2019 (01) |
@@ -202,6 +209,8 @@
 | Address or site | What happened | What is missing because of it |
 |---|---|---|
 | https://aftermath.site/long-dark-wintermute-episode-5-review.md | Pay wall; only title, writer and date (10 April 2026) seen | A third critic on Episode Five |
+| https://www.imdb.com/title/tt4016952/parentalguide/certificates | No rating entered; only a user's word for T | - (ESRB's own page was read) |
+| https://www.imdb.com/title/tt8495446/fullcredits | Another game, nothing used | - |
 | https://magicgameworld.com/?p=8556 (clothes) | Error | A second table of clothes |
 | wikiwiki.jp, start page and page on the trader | Error | A second list of swaps beside namu |
 | https://www.theclick.gg/?p=108827 (notes on version 2.60) | Error | The change list of 5 November 2026 whole; our copy is cut |
@@ -224,18 +233,4 @@
 
 ## Where sources differ
 
-| Matter | Versions | What we wrote |
-|---|---|---|
-| Price from May 2017 | 34.99 (studio, 5 May 2017), 29.99 since August 2017 (studio, 7 September 2021) | both, 03 section 6 |
-| Kickstarter | 256,217 Canadian dollars (cmf), 256,617 (Wikipedia) | both |
-| Average on OpenCritic | 78 (first reading), 77 (page of the critics) | both, 00 |
-| Hunger by level | jp gives Voyageur more kcal an hour than Stalker, thegamerhq says less | both, 01 section 4 |
-| Time until hypothermia | about 2 hours (namu, magicgameworld), 3 (gameplay.tips) | both |
-| Painkillers for broken ribs | 2 (jp), 4 (namu) | both |
-| Heat of fir wood | +8 °C (jp), +9 (namu) | both |
-| Bear skin bedroll | +10 to +12 °C | both |
-| Parasites | -2 % or -1 % of the limit a day | both, 01 section 10 |
-| *Bannock*, *Broth*, *Pancakes*, *Porridge* | base game (blox), part of the add-on (news) | both, 02 section 9 |
-| When the cougar comes and how it lets go | days by level, ground on the map (jp); other days (namu); no timers, signs in the world (studio, October 2024) | the studio's words first, jp's days as players' numbers, 01 section 12 |
-| Wyatt | a friend; a brother (one player) | both, 05 section 9 |
-| Who speaks Mathis | Gord Marriott (credits of 1.0), Elias Toufexis (reviews of 2026) | first version and later, 06 |
+Both versions stand in the text itself, each with its source: price of 2017 and sum of the Kickstarter (03, section 6), average on OpenCritic (00), hunger by level (01, section 4), bearskin bedroll (01, section 5), time until hypothermia (01, section 6), heat of fir wood (01, section 8), painkillers and parasites (01, section 10), the cougar's days (01, section 12), dishes of the base game (02, section 9), Wyatt (05, section 9), the voice of Mathis (06, section 5).

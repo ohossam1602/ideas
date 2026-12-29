@@ -1,0 +1,43 @@
+import sys; sys.path.insert(0,'/home/claude/run/game-ideas/games/090-the-long-dark/_work/tmp/repair2')
+from ed import ed
+ed('09-what-players-disliked.md',[
+('**Basis** as in 08: 998 negative reviews (**N**) and 996 positive ones (**P**) from Steam, all read in full and coded one by one. **Both groups are samples**: 1,000 of the 14,180 negative and 1,000 of the 112,411 positive reviews, the most helpful of ten equal periods from September 2014 to December 2026. So a figure says how often a point stands in these reviews, not in all, and N and P are never added up. Steam as a whole is 89 % positive. "N88" and "P425" are our own numbers.',
+ '**Basis**, samples, coding and review numbers as in 08: 998 negative Steam reviews (**N**) and 996 positive ones (**P**), all read in full. A figure says how often a point stands in these reviews, not in all, and N and P are never added up. Steam as a whole is 89 % positive.'),
+("The numbers of the points are only addresses: point 4 rose to the second place by size in the last check and kept its number.",
+ "The numbers of the points are only addresses: by size point 4 is the second, and it kept its number when a word search brought in the reviews missed at first."),
+("Satisfied players hardly blame the studio (12 of 996), the price (5) or the add-ons (9); disappointed ones do so in hundreds. What both name is the long wait, the same round of work, the slow walk and the bugs, each by about 4 to 5 in a hundred P reviews.",
+ "Satisfied players hardly blame the studio (26 of 996), the price (5) or the add-ons (9); of the disappointed 317, 103 and 208 do. What both name is the long wait, too little to do, the same round of work, the slow walk and the bugs, each by about 4 to 5 in a hundred P reviews."),
+("669 of the 996 P reviews name none","667 of the 996 P reviews name none"),
+# point 4
+("285 N reviews speak of broken promises, greed, arrogance or slow work, 81 of deleted threads and bans in the forums.",
+ "284 N reviews speak of broken promises, greed, arrogance or slow work, 81 of deleted threads and bans in the forums. By far the most frequent company of the first group is the wait: 168 of the 284 blame that too, 92 the add-on, 88 call the game unfinished. Counted is only who blames the makers themselves, not who merely regrets a delay. The 25 P reviews of the first group are mild; what they mostly mean is slow work (P799, P829, P844)."),
+("**When.** Only 9 % of those with under 5 hours, 54 % of those with 300 and more: it is the anger of regulars. Bans are named by 17 % in 2024-25.",
+ "**When.** Only 9 % of those with under 5 hours, 54 % of those with 300 and more: it is the anger of regulars. It was there from the first years (24 to 31 % until 2019) and stands at half of all N reviews since 2024. Bans are named by 17 % in 2024-25."),
+("Others lost their trust in every further promise and say that they will not buy the next game on one (N297, N363, N985).",
+ "Others trust no further promise and say that they will not buy the studio's next game on one (N297, N363, N985). A third group feels mocked: the studio says how well it treats its staff, and they are the ones who wait (N369, N690); or they take the last episode as contempt for those who had bought early (N441)."),
+(" Both are the exceptions players remember well.",""),
+# 9
+("Above all in the story, where one crosses the same map several times (N408, N882); the share is highest in 2020-23.","Above all in the story, where one crosses the same map several times (N408, N882)."),
+("103 N reviews blame the slow or long walk and the short breath, 39 the load.","106 N reviews blame the slow or long walk and the short breath, 40 the load."),
+("Since the story exists: 93 of the 758 reviews","Since the story exists: 94 of the 758 reviews"),
+("85 N reviews list things that anybody would do and the game forbids, 47 find it unreal as a whole:","86 N reviews list things that anybody would do and the game forbids, 48 find it unreal as a whole:"),
+("**When.** 24 % in 2014-15, falling to 4 to 7 % since 2020.\n\n",""),
+("83 N reviews say too dear, not worth it or only in a sale;","84 N reviews say too dear, not worth it or only in a sale;"),
+# press
+("As in 08, critics stand apart from players. Averages, magazines and dates of the good words are in 08; this table holds what they blame.",
+ "As in 08, critics stand apart from players. This table holds what they blame; date, version and score stand here only where 08 has none."),
+("| Magazine | Date and version | Score | What it blames |\n|---|---|---|---|\n","| Magazine | What it blames |\n|---|---|\n"),
+("| PC Gamer | 4 August 2017, PC | 85 of 100 | errands","| PC Gamer | errands"),
+("| Game Informer | 14 August 2017, PlayStation 4 | 7.25 of 10 | bugs","| Game Informer | bugs"),
+("| GameSpot | 16 August 2017 | 6 of 10 | jerky","| GameSpot | jerky"),
+("| NEOsite | 16 August 2017 | 6 of 10 | technical","| NEOsite (16 August 2017, 6 of 10) | technical"),
+("| Destructoid | 21 August 2017, PC | 7.5 of 10 | two","| Destructoid | two"),
+("| Unnamed on Metacritic | 25 August 2017, PC | 78 of 100 | advises","| Unnamed on Metacritic (25 August 2017, PC, 78 of 100) | advises"),
+("| PSX Brasil | 22 August 2017 | 82 of 100 | technical","| PSX Brasil (22 August 2017, 82 of 100) | technical"),
+("| KonsoliFIN | 7 September 2017 | none | clumsy","| KonsoliFIN (7 September 2017, no score) | clumsy"),
+("| CGMagazine | 7 October 2020, Switch | 6 of 10 | survival","| CGMagazine on the Switch version (7 October 2020, 6 of 10) | survival"),
+("| Cubed3 | 27 December 2025, Switch | 5 of 10 | low","| Cubed3 (27 December 2025, Switch, 5 of 10) | low"),
+("| GameIndustry.com | 27 April 2026, Episode Five | 4.5 of 5 | a long","| GameIndustry.com, on Episode Five | a long"),
+("| iXBT.games | early May 2026, the whole story | none | about","| iXBT.games | about"),
+('- "Bugs and a rough story weaken what is, at its core, a great survival game." (GameSpot)\n',""),
+])

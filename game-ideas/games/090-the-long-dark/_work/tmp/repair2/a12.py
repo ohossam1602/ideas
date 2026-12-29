@@ -1,0 +1,2 @@
+exec(open('/home/claude/run/game-ideas/games/090-the-long-dark/_work/tmp/repair2/ws.py').read())
+ws('tale','P','+E j',r"\bday (?:one|two|\d+)\b|день \d|\d+(?:-?й|ый)? день|第[一二三四五六七八九十\d]+天|\d+\. ?gün|\btag \d|\bi (?:was|had|died|found|woke|survived|killed|got|ran|saw|heard)\b[^.]{0,80}\b(?:wolf|wolves|bear|cabin|storm|blizzard|fire|died|frozen|cave|house|hut)|(?:меня|я) (?:загр|съел|убил|умер|замерз|нашел|нашёл|вышел|пошел|пошёл)|我(?:被|死|走|找到|看到)\w{0,20}(?:狼|熊|屋|雪)",60,True,2)

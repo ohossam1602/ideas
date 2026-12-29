@@ -1,26 +1,26 @@
 # The Long Dark: What players disliked
 
-**Basis** as in 08: 998 negative reviews (**N**) and 996 positive ones (**P**) from Steam, all read in full and coded one by one. **Both groups are samples**: 1,000 of the 14,180 negative and 1,000 of the 112,411 positive reviews, the most helpful of ten equal periods from September 2014 to December 2026. So a figure says how often a point stands in these reviews, not in all, and N and P are never added up. Steam as a whole is 89 % positive. "N88" and "P425" are our own numbers.
+**Basis**, samples, coding and review numbers as in 08: 998 negative Steam reviews (**N**) and 996 positive ones (**P**), all read in full. A figure says how often a point stands in these reviews, not in all, and N and P are never added up. Steam as a whole is 89 % positive.
 
 **Two warnings about time.** A review carries the date of its first writing, but many were rewritten years later: 98 N reviews that blame Episode Five were first written before it came out on 31 March 2026. "Early access" means here every review first written before 1 August 2017, when the game was small and had no story: 240 N. 161 of them still carry Steam's mark for it; the other 79 have lost it, presumably because they were changed later (guess). Where a complaint belongs mainly to that time, the point says so.
 
-"Mended?" compares the complaint with the 375 news posts the studio put on Steam up to 16 December 2026. The numbers of the points are only addresses: point 4 rose to the second place by size in the last check and kept its number.
+"Mended?" compares the complaint with the 375 news posts the studio put on Steam up to 16 December 2026. The numbers of the points are only addresses: by size point 4 is the second, and it kept its number when a word search brought in the reviews missed at first.
 
 | # | Point | N of 998 | P of 996 | Mended? |
 |---|---|---|---|---|
 | 1 | Waiting for the story | 428 (43 %) | 51 (5 %) | the last episode came on 31 March 2026, more than eight years after the first two |
 | 2 | The story, its people and its talk | 275 (28 %) | 38 (4 %) | Episodes One and Two were made anew (December 2018); the rest stands |
 | 3 | Bugs and lost progress | 250 (25 %) | 40 (4 %) | many fixes; vanishing sledges and one jammed door still reported in 2025 and 2026 |
-| 4 | How the studio treats its players | 318 (32 %) | 13 (1 %) | one apology (December 2022), one animal taken back (June 2024) |
+| 4 | How the studio treats its players | 317 (32 %) | 26 (3 %) | one apology (December 2022), one animal taken back (June 2024) |
 | 5 | Paid add-ons before the end was there | 208 (21 %) | 9 (1 %) | the add-on was completed on 2 December 2024, two years after its start |
 | 6 | Boring and always the same | 176 (18 %) | 37 (4 %) | partly: new regions, tales and tools |
 | 7 | Episode Five and the ending | 174 (17 %) | 11 (1 %) | bugs yes (April 2026), the story no |
 | 8 | Not enough to do, nothing left later | 145 (15 %) | 42 (4 %) | partly: base decorating, trader, camera (December 2024) |
-| 9 | Walking and carrying | 124 (12 %) | 40 (4 %) | walking by itself (May 2020), a sledge in the paid add-on (December 2023) |
+| 9 | Walking and carrying | 128 (13 %) | 40 (4 %) | walking by itself (May 2020), a sledge in the paid add-on (December 2023) |
 | 10 | Wolves and the fight with them | 118 (12 %) | 24 (2 %) | the choice of weapon in the fight (June 2017); wolves changed again and again |
-| 11 | Errands in the story | 102 (10 %) | 20 (2 %) | only in Episodes One and Two (December 2018) |
-| 12 | Rules that forbid the obvious | 102 (10 %) | 18 (2 %) | hardly |
-| 13 | The price | 102 (10 %) | 5 (1 %) | sales up to 90 % since April 2025 |
+| 11 | Errands in the story | 103 (10 %) | 20 (2 %) | only in Episodes One and Two (December 2018) |
+| 12 | Rules that forbid the obvious | 104 (10 %) | 18 (2 %) | hardly |
+| 13 | The price | 103 (10 %) | 5 (1 %) | sales up to 90 % since April 2025 |
 | 14 | Changes for the worse | 99 (10 %) | 5 (1 %) | old versions can be started on Steam (September 2019) |
 | 15 | Too hard, too much luck, one death | 89 (9 %) | 19 (2 %) | own rules (December 2017), a second chance after death (June 2024) |
 | 16 | A sequel before the end | 86 (9 %) | 4 (0 %) | - |
@@ -37,7 +37,7 @@
 | 27 | Things wear out too fast | 36 (4 %) | 9 (1 %) | partly (April 2016) |
 | 28 | Alone without wanting it | 34 (3 %) | 83 (8 %) | not in this game; planned for the sequel |
 
-**Where the two groups part.** Satisfied players hardly blame the studio (12 of 996), the price (5) or the add-ons (9); disappointed ones do so in hundreds. What both name is the long wait, the same round of work, the slow walk and the bugs, each by about 4 to 5 in a hundred P reviews. One point is named more often by P than by N: being alone. For most of those 83 it is a wish for company in a game they like. 669 of the 996 P reviews name none of the 28 points, and 417 of the 998 N reviews praise something (08).
+**Where the two groups part.** Satisfied players hardly blame the studio (26 of 996), the price (5) or the add-ons (9); of the disappointed 317, 103 and 208 do. What both name is the long wait, too little to do, the same round of work, the slow walk and the bugs, each by about 4 to 5 in a hundred P reviews. One point is named more often by P than by N: being alone. For most of those 83 it is a wish for company in a game they like. 667 of the 996 P reviews name none of the 28 points, and 417 of the 998 N reviews praise something (08).
 
 **Three waves of anger** stand behind the figures: spring and summer 2017 (countdown, price, first two episodes), December 2022 (paid add-on, split into two programs, survival games wiped) and April 2026 (Episode Five).
 
@@ -79,21 +79,21 @@
 - "Tried all the developer's troubleshooting tips and still couldn't pass the first disclaimer screen." (N857, under 1 h, April 2025, 13 helpful)
 - "Sat through an unskippable 20 min cutscene only to fall through world then get trapped in a room on a save load." (N928, 148 h, April 2026, 63 helpful)
 
-**Patches.** Crash with Turkish as language: 11 December 2020. Two blocks in Episodes Three and Four: 23 August and 7 September 2022. Failed saving after Part Six: 17 and 19 December 2024. Lost sledges turn up in a lost-and-found box since 19 March 2025. About 300 fixes for Episode Five on 8 April 2026, more on 23 April.
+**Patches.** What was mended and when stands in the table after the points. About 300 fixes for Episode Five came on 8 April 2026 alone.
 
 **For our game.** Three rotating saves, an "I am stuck" button, a box for lost things (11, improvement 16), and a test of each release in every language of Windows.
 
 ### 4. How the studio treats its players
-**What.** N 318 (32 %), P 13 (1 %). 285 N reviews speak of broken promises, greed, arrogance or slow work, 81 of deleted threads and bans in the forums.
+**What.** N 317 (32 %), P 26 (3 %). 284 N reviews speak of broken promises, greed, arrogance or slow work, 81 of deleted threads and bans in the forums. Of the 284, 168 also blame the wait, 92 the add-on, and 88 call the game unfinished. Counted is only who blames the makers themselves, not who merely regrets a delay. Among the 25 P reviews of this kind are mild ones that only find the work slow (P799, P829, P844).
 
-**When.** Only 9 % of those with under 5 hours, 54 % of those with 300 and more: it is the anger of regulars. Bans are named by 17 % in 2024-25.
+**When.** Only 9 % of those with under 5 hours, 54 % of those with 300 and more: it is the anger of regulars. It was there from the first years (24 to 31 % until 2019) and stands at half of all N reviews since 2024. Bans are named by 17 % in 2024-25.
 
-**Why.** Players who had waited for years asked about it and were shut out (N898, N908, N922). Others lost their trust in every further promise and say that they will not buy the next game on one (N297, N363, N985). Under N772, N773 and N774 (May 2024) the studio itself answers that the writer was caught up in "a clean-up of the community forums, where several chronically abusive and toxic members had to be removed" (answer under N774). N785 quotes the studio's founder on the last episode: some don't like it, he does, and there will be no second version.
+**Why.** Players who had waited for years asked about it and were shut out (N898, N908, N922). Others trust no further promise and say that they will not buy the studio's next game on one (N297, N363, N985). A third group feels mocked: the studio says how well it treats its staff, and they are the ones who wait (N369, N690); or they take the last episode as contempt for those who had bought early (N441). Under N772, N773 and N774 (May 2024) the studio itself answers that the writer was caught up in "a clean-up of the community forums, where several chronically abusive and toxic members had to be removed" (answer under N774). N785 quotes the studio's founder on the last episode: some don't like it, he does, and there will be no second version.
 
 - "Please stop banning and silencing people for making criticism of your game." (N912, 112 h, March 2026, 1,499 helpful)
 - "One can see from the pace of updates that they care for their staff. A pity I am not staff but a customer." (N690, translated from Chinese, 7 h, March 2023, 63 helpful)
 
-**Patches.** On 13 December 2022 the studio apologized for the start of the add-on; on 27 June 2024 it took the badly received cougar out within three days. Both are the exceptions players remember well.
+**Patches.** On 13 December 2022 the studio apologized for the start of the add-on; on 27 June 2024 it took the badly received cougar out within three days.
 
 **For our game.** One open page a month, and bans for insults only (11, improvement 30).
 
@@ -107,7 +107,7 @@
 - "The fact you've taken years to get the episodes out and then made paid dlc before releasing episode 5 is a joke." (N679, 71 h, January 2023, 257 helpful)
 - "Then they stopped work on the main game and moved onto DLC, leaving the main game unfinished." (N935, 246 h, April 2026, 222 helpful)
 
-**Patches.** Free parts came with each paid one, among them base decorating (December 2024). For 2027 the studio plans to put cooking, trader and handheld radio of the add-on into the base game (news of 8 December 2026). A second paid add-on, "Iron Road", started on 27 October 2026 as early access at 24.99 dollars; one review already counts it among the faults (N992).
+**Patches.** Something free came with each paid part (03, section 6), and in 2027 some of the add-on is to move into the base game (03, section 8). A second paid add-on, "Iron Road", started on 27 October 2026 as early access at 24.99 dollars; one review already counts it among the faults (N992).
 
 **For our game.** No paid part before everything sold is delivered (11, improvement 29).
 
@@ -128,7 +128,7 @@
 ### 7. Episode Five and the ending
 **What.** N 174 (17 %), P 11 (1 %). 162 N reviews blame "The Light at the End of All Things", 80 the ending. What they list: hardly any survival is left, the kit is taken away between chapters, no bedroll and no rest, wolves in every bend, a stretch of sneaking, a chase on a cable car, a shotgun against convicts, talks of up to 20 minutes, and a last choice by Mackenzie that nobody understands.
 
-**When.** From April 2026 on. The share for 2026 is 72 %; it is also behind older reviews that were rewritten. The other side exists: P957, P955 and P973 found it a worthy close, and P962 turned the thumb after the fixes.
+**When.** From April 2026 on. The share for 2026 is 72 %; it is also behind older reviews that were rewritten. The other side exists (08, point 9), and P962 turned the thumb after the fixes.
 
 **Why.** Players had learned for years to plan and weigh, and the end asks for neither (N958, N963, N941). And after such a wait the hopes were high (N925).
 
@@ -154,9 +154,9 @@
 **For our game.** An end one can reach (11, improvement 1).
 
 ### 9. Walking and carrying
-**What.** N 124 (12 %), P 40 (4 %). 103 N reviews blame the slow or long walk and the short breath, 39 the load. 30 kg are free; above that one gets slower and can't climb ropes, and N312 stands still at 60. Worn clothes and a rifle eat much of it (N384, N436).
+**What.** N 128 (13 %), P 40 (4 %). 106 N reviews blame the slow or long walk and the short breath, 40 the load. 30 kg are free; above that one gets slower and can't climb ropes, and N312 stands still at 60. Worn clothes and a rifle eat much of it (N384, N436).
 
-**When.** Above all in the story, where one crosses the same map several times (N408, N882); the share is highest in 2020-23.
+**When.** Above all in the story, where one crosses the same map several times (N408, N882).
 
 **Why.** Walking is the main act of the game, and on known ground nothing happens in it (N868: half an hour without an event).
 
@@ -182,9 +182,9 @@
 **For our game.** One wolf that can be read, and a fight decided by what was prepared (11, improvements 7 and 8).
 
 ### 11. Errands in the story
-**What.** N 102 (10 %), P 20 (2 %). Bring wood, bring five kilos of fish, bring medicine, carry three people from a plane wreck one after the other. The complaint is about the number, the way there and back, and the lack of any other kind of task.
+**What.** N 103 (10 %), P 20 (2 %). Bring wood, bring five kilos of fish, bring medicine, carry three people from a plane wreck one after the other. The complaint is about the number, the way there and back, and the lack of any other kind of task.
 
-**When.** Since the story exists: 93 of the 758 reviews from August 2017 on, and 9 older ones that were changed later.
+**When.** Since the story exists: 94 of the 758 reviews from August 2017 on, and 9 older ones that were changed later.
 
 **Why.** The tasks take from the stock that the player needs, and pay back little (N255, N223). Episode Three does it again in a larger place (N408, N505).
 
@@ -196,9 +196,7 @@
 **For our game.** Each task changes the place, and nobody asks for the same thing twice (11, improvement 17).
 
 ### 12. Rules that forbid the obvious
-**What.** N 102 (10 %), P 18 (2 %). 85 N reviews list things that anybody would do and the game forbids, 47 find it unreal as a whole: no fire on a house floor, no light made from newspaper, no sleep without bed or bedroll, no stick as a weapon, no tool from stone.
-
-**When.** 24 % in 2014-15, falling to 4 to 7 % since 2020.
+**What.** N 104 (10 %), P 18 (2 %). 86 N reviews list things that anybody would do and the game forbids, 48 find it unreal as a whole: no fire on a house floor, no light made from newspaper, no sleep without bed or bedroll, no stick as a weapon, no tool from stone.
 
 **Why.** The game calls itself a survival game for thinking people, so each "no" without a reason breaks the picture (N204, N193, N248).
 
@@ -210,7 +208,7 @@
 **For our game.** The ten things testers try first are allowed, badly (11, improvement 9).
 
 ### 13. The price
-**What.** N 102 (10 %), P 5 (1 %). 83 N reviews say too dear, not worth it or only in a sale; 28 blame a price that was raised.
+**What.** N 103 (10 %), P 5 (1 %). 84 N reviews say too dear, not worth it or only in a sale; 28 blame a price that was raised.
 
 **When.** 30 % in 2017. On 5 May 2017 the price went from 19.99 to 34.99 dollars, after a countdown of 22 days on the studio's page that ended in a date (N217, N219). (A later word of the studio differs: 03, section 6.) In 2024-25, with deep sales, only 3 % name the price.
 
@@ -219,7 +217,7 @@
 - "It's fun, but it ain't $35 fun." (N33, 94 h, January 2015)
 - "A big sale was had, roll up, roll up last chance to buy before launch they said" (N219, 230 h, May 2017, 40 helpful)
 
-**Patches.** 90 % off on 24 April 2025, called an experiment by the studio; the price in the store was 19.99 dollars in December 2026. On 28 August 2026 the studio wrote "we haven't been charging enough for our games" and that it was "considering increasing the price of Survival Mode", without a cost for those who own it (its diary), and on 26 October 2026 of "some planned increases to general TLD product pricing across the board" (news).
+**Patches.** 90 % off on 24 April 2025, called an experiment by the studio. On 28 August 2026 the studio wrote "we haven't been charging enough for our games" and that it was "considering increasing the price of Survival Mode", without a cost for those who own it (its diary); two months later it spoke of planned increases for all its products (03, section 6).
 
 **For our game.** One price from the first day to the last (11, improvement 29).
 
@@ -264,7 +262,7 @@
 ### 17. Film scenes and forced fights
 **What.** N 77 (8 %), P 6 (1 %). 60 N reviews blame film scenes that are long, many and can't be skipped, 24 the bear that has to be met in one fixed way.
 
-**Why.** In the first version the old bear had to be driven off several times at marked places and could not die before (N255, N264: 24 shots wasted). In the later one it needs the right moment with a spear. Who dies sees the scene again.
+**Why.** In the first version the old bear could not die before its time, whatever one shot (05, section 7; N255, N264: 24 shots wasted). In the later one it needs the right moment with a spear. Who dies sees the scene again.
 
 - "There is literally hours of cutscenes you can't skip with the most boring and plain generic writing and characters possible." (N354, 343 h, February 2019)
 - "I'm playing a game, not listening to an audio book." (N564, 238 h, August 2021, 28 helpful)
@@ -364,7 +362,7 @@
 ### 25. Runs wiped by updates
 **What.** N 45 (5 %), P 7 (1 %). The running game of months was gone after an update.
 
-**When.** 15 % in 2022-23; 22 of the 45 are Chinese reviews. On 5 December 2022 all survival games became invalid, also for those who did not buy the add-on. Earlier wipes: 7 June 2017 (sandbox) and 17 December 2018 (story).
+**When.** 15 % in 2022-23; 22 of the 45 are Chinese reviews. On 5 December 2022 all survival games became invalid, also for those who did not buy the add-on. Earlier wipes: 26 November 2014, 7 June 2017 (sandbox) and 17 December 2018 (story).
 
 **Why.** The studio had said so beforehand, but Steam updates by itself; who had not read the news lost the run (N656, N76, P738).
 
@@ -478,10 +476,10 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 6. Boring and always the same | 29 % | 31 % | 16 % | 13 % | 8 % |
 | 7. Episode Five and the ending | 0 % | 0 % | 12 % | 30 % | 36 % |
 | 8. Not enough to do, nothing left later | 22 % | 23 % | 12 % | 13 % | 9 % |
-| 9. Walking and carrying | 6 % | 24 % | 15 % | 8 % | 7 % |
+| 9. Walking and carrying | 6 % | 24 % | 16 % | 8 % | 7 % |
 | 10. Wolves and the fight with them | 11 % | 16 % | 13 % | 9 % | 10 % |
-| 11. Errands in the story | 2 % | 14 % | 14 % | 10 % | 6 % |
-| 12. Rules that forbid the obvious | 15 % | 18 % | 11 % | 8 % | 4 % |
+| 11. Errands in the story | 2 % | 15 % | 14 % | 10 % | 6 % |
+| 12. Rules that forbid the obvious | 16 % | 18 % | 11 % | 8 % | 4 % |
 | 13. The price | 12 % | 13 % | 8 % | 11 % | 10 % |
 | 14. Changes for the worse | 5 % | 1 % | 9 % | 12 % | 19 % |
 | 15. Too hard, too much luck, one death | 15 % | 13 % | 9 % | 6 % | 6 % |
@@ -515,15 +513,15 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 1. Waiting for the story | 34 % | 40 % | 43 % | 34 % | 28 % | 40 % | 66 % | 64 % |
 | 2. The story, its people and its talk | 21 % | 25 % | 27 % | 35 % | 35 % | 15 % | 12 % | 61 % |
 | 3. Bugs and lost progress | 17 % | 19 % | 24 % | 26 % | 34 % | 33 % | 14 % | 30 % |
-| 4. How the studio treats its players | 24 % | 31 % | 27 % | 26 % | 20 % | 30 % | 51 % | 51 % |
+| 4. How the studio treats its players | 24 % | 31 % | 27 % | 26 % | 20 % | 30 % | 50 % | 51 % |
 | 5. Paid add-ons before the end was there | 10 % | 9 % | 6 % | 9 % | 9 % | 42 % | 48 % | 18 % |
 | 6. Boring and always the same | 35 % | 28 % | 24 % | 25 % | 11 % | 7 % | 12 % | 9 % |
 | 7. Episode Five and the ending | 6 % | 18 % | 2 % | 21 % | 18 % | 8 % | 6 % | 72 % |
 | 8. Not enough to do, nothing left later | 34 % | 25 % | 24 % | 13 % | 8 % | 5 % | 12 % | 9 % |
-| 9. Walking and carrying | 7 % | 9 % | 6 % | 14 % | 18 % | 17 % | 12 % | 8 % |
+| 9. Walking and carrying | 7 % | 9 % | 6 % | 14 % | 18 % | 17 % | 12 % | 9 % |
 | 10. Wolves and the fight with them | 23 % | 16 % | 13 % | 14 % | 12 % | 9 % | 6 % | 7 % |
 | 11. Errands in the story | 3 % | 2 % | 17 % | 15 % | 14 % | 9 % | 6 % | 14 % |
-| 12. Rules that forbid the obvious | 24 % | 18 % | 12 % | 12 % | 7 % | 4 % | 6 % | 7 % |
+| 12. Rules that forbid the obvious | 24 % | 18 % | 13 % | 13 % | 7 % | 4 % | 6 % | 7 % |
 | 13. The price | 17 % | 11 % | 30 % | 9 % | 5 % | 11 % | 3 % | 8 % |
 | 14. Changes for the worse | 12 % | 9 % | 20 % | 17 % | 10 % | 6 % | 3 % | 3 % |
 | 15. Too hard, too much luck, one death | 19 % | 13 % | 12 % | 10 % | 6 % | 5 % | 8 % | 3 % |
@@ -541,7 +539,7 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 27. Things wear out too fast | 11 % | 5 % | 2 % | 3 % | 5 % | 1 % | 2 % | 1 % |
 | 28. Alone without wanting it | 3 % | 9 % | 6 % | 3 % | 4 % | 1 % | 2 % | 2 % |
 
-Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2017 it lies on the game itself (boredom, little to do, wolves, price), from 2018 on the story and the bugs, from 2022 on the trade (add-ons, sequel), in 2026 on the end. Hunger, slow jobs, odd rules and wolves sank by more than half: partly mended, partly pushed aside by larger grievances, since a review names only what weighs most.
+Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2017 it lies on the game itself (boredom, little to do, wolves, price), from 2018 on the story and the bugs, from 2022 on the trade (add-ons, sequel), since 2024 on the studio itself, in 2026 on the end. Hunger, slow jobs, odd rules and wolves sank by more than half: partly mended, partly pushed aside by larger grievances, since a review names only what weighs most.
 
 ## Early access against after (by the date of first writing)
 
@@ -555,7 +553,7 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 | 6. Boring and always the same | 30 % | 14 % |
 | 7. Episode Five and the ending | 9 % | 20 % |
 | 8. Not enough to do, nothing left later | 30 % | 10 % |
-| 9. Walking and carrying | 7 % | 14 % |
+| 9. Walking and carrying | 7 % | 15 % |
 | 10. Wolves and the fight with them | 17 % | 10 % |
 | 11. Errands in the story | 4 % | 12 % |
 | 12. Rules that forbid the obvious | 18 % | 8 % |
@@ -588,9 +586,9 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 | 6. Boring and always the same | 22 % | 11 % | 14 % | 4 % | 22 % |
 | 7. Episode Five and the ending | 13 % | 20 % | 33 % | 8 % | 17 % |
 | 8. Not enough to do, nothing left later | 19 % | 10 % | 14 % | 2 % | 12 % |
-| 9. Walking and carrying | 14 % | 9 % | 10 % | 10 % | 15 % |
+| 9. Walking and carrying | 14 % | 10 % | 10 % | 10 % | 16 % |
 | 10. Wolves and the fight with them | 14 % | 6 % | 11 % | 2 % | 15 % |
-| 11. Errands in the story | 9 % | 10 % | 16 % | 6 % | 10 % |
+| 11. Errands in the story | 9 % | 10 % | 17 % | 6 % | 10 % |
 | 12. Rules that forbid the obvious | 13 % | 7 % | 14 % | 2 % | 6 % |
 | 13. The price | 13 % | 4 % | 12 % | 6 % | 10 % |
 | 14. Changes for the worse | 10 % | 7 % | 14 % | 10 % | 11 % |
@@ -613,22 +611,22 @@ The Turkish group is small (49) and shaped by the fault of December 2020. Chines
 
 ## The press
 
-As in 08, critics stand apart from players. Averages, magazines and dates of the good words are in 08; this table holds what they blame.
+As in 08, critics stand apart from players. This table holds what they blame; date, version and score stand here only where 08 has none.
 
-| Magazine | Date and version | Score | What it blames |
-|---|---|---|---|
-| PC Gamer | 4 August 2017, PC | 85 of 100 | errands in the story (point 11), wolves (10), work shown only as a bar that fills (20) |
-| Game Informer | 14 August 2017, PlayStation 4 | 7.25 of 10 | bugs (3), a weak story, a wife one never gets to know (2) |
-| GameSpot | 16 August 2017 | 6 of 10 | jerky figures (17), equal things don't lie together in the pack (22), no jump (19), few things to make (21), a hero who only fetches (11) |
-| NEOsite | 16 August 2017 | 6 of 10 | technical state (3); advises to wait for a sale and patches |
-| Destructoid | 21 August 2017, PC | 7.5 of 10 | two episodes that are too long (11), film scenes that turn to silent text (17), stilted talk (2) |
-| Unnamed on Metacritic | 25 August 2017, PC | 78 of 100 | advises to leave the story aside |
-| PSX Brasil | 22 August 2017 | 82 of 100 | technical faults, trouble in the story |
-| KonsoliFIN | 7 September 2017 | none | clumsy lessons in the story |
-| CGMagazine | 7 October 2020, Switch | 6 of 10 | survival rules that have aged |
-| Cubed3 | 27 December 2025, Switch | 5 of 10 | low frame rate, tiny cursor, unclear menus (22), nothing explained (24), an add-on sold before the end (5) |
-| GameIndustry.com | 27 April 2026, Episode Five | 4.5 of 5 | a long film that explains everything (17), carrying coal by hand, a hurried last stretch (7) |
-| iXBT.games | early May 2026, the whole story | none | about ten hours lost to finding the way (24), rescues that repeat (11), gas and sneaking in Episode Five (7) |
+| Magazine | What it blames |
+|---|---|
+| PC Gamer | errands in the story (point 11), wolves (10), work shown only as a bar that fills (20) |
+| Game Informer | bugs (3), a weak story, a wife one never gets to know (2) |
+| GameSpot | jerky figures (17), equal things don't lie together in the pack (22), no jump (19), few things to make (21), a hero who only fetches (11) |
+| NEOsite (16 August 2017, 6 of 10) | technical state (3); advises to wait for a sale and patches |
+| Destructoid | two episodes that are too long (11), film scenes that turn to silent text (17), stilted talk (2) |
+| Unnamed on Metacritic (25 August 2017, PC, 78 of 100) | advises to leave the story aside |
+| PSX Brasil (22 August 2017, 82 of 100) | technical faults, trouble in the story |
+| KonsoliFIN (7 September 2017, no score) | clumsy lessons in the story |
+| CGMagazine on the Switch version (7 October 2020, 6 of 10) | survival rules that have aged |
+| Cubed3 (27 December 2025, Switch, 5 of 10) | low frame rate, tiny cursor, unclear menus (22), nothing explained (24), an add-on sold before the end (5) |
+| GameIndustry.com, on Episode Five | a long film that explains everything (17), carrying coal by hand, a hurried last stretch (7) |
+| iXBT.games | about ten hours lost to finding the way (24), rescues that repeat (11), gas and sneaking in Episode Five (7) |
 
 - "thinly-veiled fetch quests, which grind the story to a halt." (PC Gamer, on what survivors ask for)
 - "miserable to deal with, spoiling the pensive mood of the game." (PC Gamer, on the wolves)
