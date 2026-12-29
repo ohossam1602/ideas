@@ -11,6 +11,8 @@
 | Steam reviews by players, 1,000 negative and 1,090 positive with text, 20 languages, through https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | `_work/reviews/` | 2026-12-28 and 29; every one read whole | nearly everything on play, story, feeling, faults |
 | 61 pictures: 14 from the Steam store page, 47 screenshots by players from https://steamcommunity.com/app/239140/screenshots/ | `images/`, each with its address in `images/index.md` | 2026-12-29 | look, screen signs, some quest names |
 
+**Second search, 29 December 2026.** After the first check all saved reviews (all languages, Russian, Chinese, Japanese and Korean spellings included) and all Steam posts were searched again for each chapter, place, character, enemy, weapon kind, mode and add-on named in 02 and 05. It brought the jammers, the full last fight, New Game Plus, the numbers of versus play, the feats of the Bozak Horde, Hellraid's updates, about 20 more quests, the other people one can play, and a few keys. No web search was used for it.
+
 **How a source is named in the other files:** N12 is negative review 12, P34 is positive review 34 of the saved sample; names of the writers were not kept. Steam with the date 2020-08-13 is the post of that day in the news file.
 
 ## 2. How the reviews were read
@@ -40,7 +42,7 @@ Method: word search over the whole texts, then each hit read in its context, the
 | hook or gear taken away (09-10) | take/took away, remove, disable, lose near hook, gear, weapons, items; 没收, 禁用, ban, отбира, забира, 没収, 取り上げ | 27 | N63, N66, N69, N161, N260, N286, N343, N433, N457, N466, N531, N548, N554, N560, N585, N592, N597, N674, N712, N891, N919, N924, N932, N941, N960, N971, N982 |
 | weapons that break (09-6) | durab, break, repair, 耐久, 修理, 维修, прочност, ломает, чинит, 壊れ, kırıl | 48 | N4, N32, N37, N46, N50, N66, N133, N146, N149, N155, N161, N177, N195, N200, N207, N218, N230, N246, N284, N303, N314, N316, N362, N364, N366, N390, N392, N433, N468, N512, N523, N531, N536, N671, N672, N695, N699, N702, N722, N744, N747, N772, N837, N838, N947, N977, N982, N985 |
 | car and empty country of The Following (09-12) | buggy, car, the following, багги, машин, 信徒, 开车, 载具, バギー | 22 | N38, N80, N89, N91, N92, N130, N143, N167, N235, N265, N337, N341, N513, N532, N537, N752, N781, N818, N952, N953, N958, N983 |
-| repetition, errands, boredom, grind (09-1) | repetit, fetch, errand, boring, tedious, grind, monoton, однообраз, однотип, принеси, скучн, 重复, 跑腿, 无聊, 枯燥, 乏味, おつかい, お使い | about 140 | 149 hits read, 9 meant something else; no list kept |
+| repetition, errands, boredom, grind (09-1) | repetit, fetch, errand, boring, tedious, grind, monoton, однообраз, однотип, принеси, скучн, 重复, 跑腿, 无聊, 枯燥, 乏味, おつかい, お使い | about 98, of them about 55 errands | 149 hits read, 51 meant something else; errands: N3, N7, N10, N29, N37, N61, N64, N72, N125, N128, N149, N155, N167, N173, N181, N213, N217, N218, N276, N291, N298, N318, N337, N370, N372, N382, N383, N390, N431, N442, N457, N465, N512, N513, N528, N557, N647, N674, N678, N684, N693, N753, N768, N774, N806, N818, N821, N899, N924, N963, N967, N969, N979, N983, N985; repetition or boredom without errands: N16, N26, N27, N59, N63, N102, N134, N142, N174, N205, N231, N253, N256, N284, N285, N308, N351, N358, N366, N374, N458, N605, N651, N659, N662, N664, N672, N681, N682, N696, N700, N738, N755, N758, N794, N837, N863, N906, N915, N935, N973, N977, N986 |
 
 ### Word hits (not read as an opinion)
 A hit says only that the word stands there. The patterns are given as used, letter case ignored.
@@ -81,7 +83,7 @@ A hit says only that the word stands there. The patterns are given as used, lett
 | lock-picking | `lock.?pick\|взлом\|отмыч\|开锁\|撬锁\|ピッキング\|ロックピック` | 19 | 21 |
 | gore / dismember | `gore\|gory\|dismember\|расчлен\|кров\|血腥\|断肢\|ゴア\|欠損\|sangre\|sangue` | 20 | 50 |
 | Hellraid | `hellraid\|地狱突袭\|хеллрейд` | 10 | 25 |
-| Bozak | `bozak\|бозак\|波札克\|博扎克\|巴札克` | 9 | 34 |
+| Bozak | `bozak\|бозак\|波札克\|博扎克\|巴札克` | 9 (12 with ボザ and 波扎克) | 34 |
 | The Following | `the following\|信徒\|последовател` | 71 | 158 |
 
 ### Samples
@@ -120,13 +122,15 @@ The network settings of this computer refuse every outside page. So these weren'
 | Missing | Where was looked |
 |---|---|
 | Team size, cost, sales by the maker for this part alone | store page, all 294 posts, reviews |
-| PEGI age and content notes | store page, search 6 |
+| PEGI content notes (the age 18 rests on P30 alone) | store page, search 6 |
 | Full lists of weapons, abilities, blueprints, quests and their exact names | posts and reviews; names seen are in 02 |
 | 52 of the 78 achievements | the saved page shows 26 |
 | Pictures of menus, ability trees, bag, shop, map | 74 picture candidates |
 | Control list for each platform | store page, reviews; one title in search 3 |
-| Looks of Brecken, Zere, Camden, Lena, Troy and others | pictures and reviews |
-| Exact numbers inside the game (health, damage, speeds) | posts and reviews |
+| Looks of Brecken, Zere, Camden, Troy and others (for Lena only one player's comparison, P16) | pictures and reviews |
+| Conditions of the third ending of The Following | N143, P902, P294, P226, P526 name it, none says how it is reached |
+| What happens in "The Clinic", the doll house and the child with the dog | posts and reviews hold only the names |
+| Most exact numbers inside the game (health, damage, speeds); those of versus play stand in Steam, 2022-05-03 | posts and reviews |
 | Voice actors except one | reviews |
 | What the press said | search 1 and 5 give titles only |
 
@@ -135,4 +139,4 @@ The network settings of this computer refuse every outside page. So these weren'
 - **Good:** what several players tell in the same way, such as the story, the rules of night, the last fight.
 - **Weaker:** what one player tells. Then only one number stands behind it.
 - **Guess:** marked "(guess)" or "estimate".
-- Two players retold the whole story in Chinese (P900, P1011). They differ in small things: why Crane goes to the Old Town, and whether Rahim was alone at the nest.
+- Two players retold the whole story in Chinese (P900, P1011). They differ in small things: why Crane goes to the Old Town, and whether Rahim was alone at the nest. P1011 also calls Rahim the head of the survivors and Jade his younger sister; P900 and N761 have Jade as the older sister, and the manual follows them.

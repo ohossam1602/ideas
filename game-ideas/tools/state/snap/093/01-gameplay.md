@@ -30,7 +30,7 @@ There is no hunger and no thirst (N992). The survival part is scarcity: medicine
 | Move | From when | Notes |
 |---|---|---|
 | Run, jump, grab a ledge, climb | start | one looks at the ledge and holds the jump button (N36, P86) |
-| Landing in rubbish bags or on cars | start | saves the player from any height (P51, N16) |
+| Landing in rubbish bags or on cars | start | saves the player even from a great height (P51), but not reliably: N16 died on the bags again and again |
 | Zip lines, wires, beams | start | roads above the street (N59, picture 048) |
 | Roll after a fall | Agility skill | only up to a certain height (N367) |
 | Slide | Agility skill | also breaks up a group (P27, P126) |
@@ -46,7 +46,7 @@ There is no hunger and no thirst (N992). The survival part is scarcity: medicine
 
 **Breath.** Running has no bar on the screen. One hears Crane pant, and the edges of the picture go dark (P794, P418). Fighting has a bar of its own.
 
-**No quick travel** between safe zones (N201, P827). Only a poster on the ground floor of the Tower and one in a tower of the Old Town lead from one district to the other (P1011, N309).
+**No quick travel** between safe zones (N201, P827). In co-op one can jump to a friend (Steam, 2015-04-10; P270). Only a poster on the ground floor of the Tower and one in a tower of the Old Town lead from one district to the other (P1011, N309).
 
 ## 4. The clock
 - One player measured about 64 minutes of day and 7 minutes of night (P455); others say about 60 and 10 (P96) or 7 minutes (P23).
@@ -121,7 +121,7 @@ There is no hunger and no thirst (N992). The survival part is scarcity: medicine
 - The full lists are in `02-content.md`, prices in `03-progression-and-economy.md`.
 
 ## 8. Locks
-Most good chests and police vans are locked. The player turns the pick with the mouse, presses A to turn the lock, and the pick breaks if held wrong for long (P250). Locks come in degrees of difficulty; only "medium" is named (P250), the full list was not found. The world doesn't stop meanwhile (N982). Trick of a player: tap, move, tap, and leave the lock before the pick breaks (P250). An achievement counts ten opened locks; 58.2 % of players have it (Steam achievements, 2026-12-25).
+Most good chests and police vans are locked. The player turns the pick with the mouse, presses A to turn the lock, and the pick breaks if held wrong for long (P250). Locks run from easy to very hard (P57, P144); police cars have the hardest (N838, N724, P607). The world doesn't stop meanwhile (N982). Trick of a player: tap, move, tap, and leave the lock before the pick breaks (P250). An achievement counts ten opened locks; 58.2 % of players have it (Steam achievements, 2026-12-25).
 
 ## 9. Things that happen on the way
 - **Air drops:** a plane is heard, smoke rises, two crates land; Rais' men often get there first. Crates bring medicine, flares and packages that are handed to the quartermaster for Survivor points (N284, P1041).
@@ -134,8 +134,9 @@ Most good chests and police vans are locked. The player turns the pick with the 
 ## 10. Playing with others
 
 **Co-op, 2 to 4 players**
+- Voice chat is open to strangers at the start (P273).
 - Opens after the prologue; players must do that alone (N5, N100). The last mission of the main game and of The Following is also for one player (N51, N191, N498).
-- Everyone looks like Crane apart from outfits (P20, P49).
+- At first everyone looked like Crane apart from outfits (P20, P49). Since February 2018 three other characters can be chosen at the stash, the Harran Fighters (Steam, 2018-02-13); they have no part in the story and look much alike (P270). More followed: four masked figures in April 2018, four in May, and a hero of Left 4 Dead 2 in 2020 (list in 02, section 12).
 - Loot is separate for each player (P32). Experience in Agility and Power counts for all. If a guest hasn't reached the host's quest, the guest gets no story progress and no Survivor points for it (N237, N751, P788).
 - A fallen friend can be picked up within 25 seconds (P184).
 - Small races start by themselves: first to the marker, most kills, most damage, best loot (P5). They can be switched off (N150).
@@ -144,12 +145,57 @@ Most good chests and police vans are locked. The player turns the pick with the 
 - Since 2022 the network runs over Epic's service and all PC shops play together (Steam, 2022-02-28); players report more broken connections since (N636, N849).
 
 **Be the Zombie, one against up to four**
-- A stranger enters as Night Hunter, or one looks for a match. Survivors must destroy all nests; the hunter must kill them before that. The survivors share 10 lives, the hunter has endless ones until the nests are gone (N185).
-- The hunter leaps, pulls himself along with tendrils, screams to sense people, spits against lamps and pounds the ground. Kills open his own ability tree, three stages since May 2015 (P245; Steam, 2015-05-26).
-- Survivors live by the ultraviolet lamp: light takes away the hunter's leap (N34).
-- Reward: gold weapons and boosters (N185, P245).
-- Invasions can be off, only at night, or always (P902). They are on at the start, so beginners meet experts (P1011, N910).
+- A stranger enters as Night Hunter, or one looks for a match. The makers held "Zombiefest" events for this mode (Steam, 2016-12-21, 2017-03-31), and since January 2016 community maps can hold versus games too (Steam, 2016-01-12). Survivors must destroy all nests; the hunter must kill them before that. The survivors share 10 lives, the hunter has endless ones until the nests are gone (N185).
+- The hunter leaps, pulls himself along with tendrils, screams to sense people and pounds the ground. His spits come in four kinds: against the lamp, to call a horde, to take the sight, and poison; at the last stage he has a shield against ultraviolet light (P75, N228, P245). Kills open his own ability tree, three stages since May 2015 (P245; Steam, 2015-05-26).
+- He also rams, sends out a shock wave (P75), breaks single survivors with a finishing move on Q and, late in his tree, wins health back with a counter-blow (P274). The more survivors, the stronger the hunter (P245).
+- After spitting he waits about 40 seconds, while a survivor's empty lamp is full again after 9 (N228).
+- Survivors live by the ultraviolet lamp: light takes away the hunter's leap (N34). They see him on their round map (N6), time slows for them when he leaps (N228), and their weapons don't wear out in this mode (P75).
+- Reward: gold weapons and boosters (N185, P245). The chance of gold grows with the player's rank (P75), and losers get something as well (P276, P291).
+- Invasions can be off, only at night, or always, and their frequency can be set (P902, P245). They are on at the start, so beginners meet experts (P1011, N910).
 - State today: loved by a few, spoilt by cheats and tricks. A player with 5,661 hours calls it an "exploit war" (P1068). See 09, point 9.
+
+### Exact numbers of versus play
+From the last balance patch (Steam, 2022-05-03). "Before" is the value it replaced.
+
+| Hits to destroy a nest | Now | Before |
+|---|---|---|
+| Throwing knives | 9 | 200 |
+| Heavy weapon, charged blow | 10 | 5 |
+| Heavy weapon, one-handed or two-handed | 13 | 10 |
+| Dropkick | 14 | 7 |
+| Tackle | 18 | 13 |
+| One-handed weapon | 24 | 18 |
+| Knife | 25 | 30 |
+| Kick | 30 | 20 |
+| Arrow or bolt | 32 | 18 |
+| Fists | 33 | 20 |
+| Mine | 200 | 5.5 |
+| Buggy | 2.5 | 2 |
+
+| Other value | Now | Before |
+|---|---|---|
+| Hunter's ultraviolet shield | 2.5 s | 2.1 s |
+| Pause after his ground pound | 1 s | 1.5 s |
+| Spit goes off after | 1.1 s | 1 s |
+| Poison spit | 24 % damage a second within 4.5 m | 30 %, 6 m |
+| Tackle throws back by | 17 m | 12 m |
+| Shock wave of a leap reaches | 4.5 m | 5 m |
+| C4 lies for | 50 s | 25 s |
+| Special flares burn for | 20 s | 25 s |
+| Grace after getting up from a knockdown | 0.6 s | 1.5 s |
+
+Every booster now works as a Night Hunter booster there: 105 seconds, 10 % faster, 10 % more damage, 35 % less damage taken. The hunter can no longer climb ledges, only the outsides of houses. Some things were taken out of the mode; players name the shield and the revolver Last Wish and miss them (N527, N612, N639).
+
+**What to learn:** the makers balance by counting blows, not by feeling. The mine fell from the best tool against a nest to the worst because it made the rest useless (the reason is a guess).
+
+### New Game Plus
+After the main story one starts it again and keeps all levels, abilities and things (P31, P129, P236). It can be repeated as often as one likes (P215). Enemies grow somewhat stronger (P236).
+
+| Point | What players say |
+|---|---|
+| Harder | Demolishers wear huge armour; the one in Rais' pit takes very long, and the Bozak Horde within its time is nearly impossible (P193) |
+| Broken | after 290 hours N545 writes in 2021 that a game-breaking fault of the second round was never mended |
+| Worth it? | P269 played seven rounds; P696 sees no reason to begin again |
 
 ## 11. Difficulty
 
@@ -160,7 +206,7 @@ Most good chests and police vans are locked. The player turns the pick with the 
 | Hard (since 1.5) | a medkit takes time, lamp runs empty, the bag doesn't stop the game, traders sell no ammunition or parts, less marked on the map, tougher Volatiles | P57, P206 |
 | Nightmare (since 1.10) | the same, harsher: enemies missing on the minimap, no help for finding loot, whole level lost at death, more Legend points | N490, P740, P396 |
 
-The level can be changed in the main menu without losing progress (P493). Critics say that Hard and Nightmare only make enemies tougher and take help away (N250, N129, P740).
+The level can be changed in the main menu without losing progress (P493). Hidden joke weapons and weapons from orange or gold blueprints can't be used on Nightmare (P245, P493), but its traders do sell ammunition (P493). Critics say that Hard and Nightmare only make enemies tougher and take help away (N250, N129, P740).
 
 ## 12. The first 15 minutes
 1. **Flight and fall.** Crane jumps from a plane over Harran, his parachute catches, he lands badly (P640, P455).
@@ -186,11 +232,13 @@ The level can be changed in the main menu without losing progress (P493). Critic
 | Volatile nest with Rahim | Crane must place the last charges and set them off (P900) | the only fuse is already running (P1034) | place, then run |
 | Museum, Jade | hallucination, climbing over floating ruins, weapons gone | players feel robbed of the moment (N588, N260) | follow the path that forms (N730) |
 | Tahir | duel with machete, bar of health, helpers arrive | long and dull (P726, N621, N433) | dodge, then one or two blows |
+| Radio tower of the Old Town | the mast suddenly blows up and throws the player into fire, which goes on taking health; then he climbs without the hook (N960, N260, N932) | N960 came through only thanks to a medkit used just before | go in with full health (N960) |
 | Extraction, sewers | run, sometimes only walk, among Volatiles; at the end a giant breaks through a wall | players try to fight (N284); few places where the game saves; used items stay lost (N154, N916) | "not a fight, a run" (translated, N284); flares and firecrackers (P726); all Agility first (P86) |
 | Extraction, tower | climb over scaffold and cranes without hook | falls set one far back (N994, N9) | patience |
-| Rais on the roof | about seven key presses shown on the screen; one wrong puts the player back to the first (N999); the keys are W A S D and then F (N436, P694) | very short time for the last one (N891) | the order is always the same and can be learnt (P1042) |
+| Rais on the roof | about seven key presses shown on the screen; one wrong puts the player back to the first (N999); the keys are W A S D, then F many times (N436) or held twice (N139). The first sign comes without warning in the middle of a film, in answer to a thrown knife (N960) | a miss kills at once (N960); the last sign leaves about half a second and follows false moves (N891) | the order is always the same and can be learnt (P1042) |
 | The Following, last drive | solo, 6 minutes to the dam (N341) | used medkits and screws don't come back (N341); a co-op passenger has a bad car (N498) | bring a good car, learn the way first |
-| The Mother | fists only | no hints (N412) | dodge, strike |
+| The Mother | first a talk with two answers, then, if one refuses her, a fight with fists only | N958 only wanted to hear her out, and the bomb started at once; the fight gives no hints (N412) | the answer is the ending: read it as a decision. Dodge, strike |
+| Seeing the other ending | start the last chapter again and answer differently (N143) | P734 needed long to find the way back | look in the menu for the chapter, not for a save |
 
 ## 15. Where tension, laughter and satisfaction come from
 - **Tension:** the last minutes of daylight, when something still seems possible. P72 tells a whole evening: a fisherman's errand, a police van that was too tempting, the beep of the watch, a pipe to hide in.

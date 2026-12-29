@@ -76,8 +76,9 @@ Parts are found everywhere: gauze, alcohol, metal parts, nails, wire, tape, blad
 ## 7. After the story
 | Goal | Work | Verdict |
 |---|---|---|
-| Legend 250 | after about level 100 a player needs hundreds of relief packages for a few levels (P1034); another counted 6,333 packages for the whole way (N548) | too long for most (N367, N797, P694) |
+| Legend 250 | after about level 100 a player needs hundreds of relief packages for a few levels (P1034); another counted 6,333 packages for the whole way and 4 % more damage for a level (N548) | too long for most (N367, N797, P694) |
 | Trick | hoard packages, switch to Nightmare, hand in: 10 to 15 levels at once | P396 |
+| New Game Plus | the main story again with all levels and things, as often as one likes, against somewhat stronger enemies (P31, P129, P215, P236) | few speak of it: P269 played seven rounds, P696 sees no reason to |
 | Gold weapons | bounties, versus play, Prison, Bozak, events, website | liked |
 | Races and tables of times | | few, but faithful |
 | Pilgrim Outpost (website of the maker) | sign in daily, do bounties, trade points for gear | "takes work" (translated, P1034) |
@@ -104,7 +105,7 @@ Parts are found everywhere: gauze, alcohol, metal parts, nails, wire, tape, blad
 | Season pass and The Following | first year; the base game's improvements were free for all | Steam, 2015-12-10 |
 | Packs with outfit, paint and weapons | from April 2016 on, outside the season pass, which angered owners | Steam, 2016-04-26; N104 |
 | Hellraid | paid, with four free additions | Steam, 2020-08-13 to 2022-05-05 |
-| Complete editions | Platinum, Definitive, 10th Anniversary | Steam, 2022-06-09, 2025-01-30 |
+| Complete editions | Platinum, Definitive, 10th Anniversary; also the smaller Essentials Edition without The Following | Steam, 2022-06-09, 2025-01-30; store, 2026-12-25 |
 | Free weekends | several since February 2020 | Steam, 2020-02-20, 2021-02-25, 2025-08-22 |
 | Gifts | codes ("dockets") for gold weapons, event prizes, free packs | Steam, 2018-11-22 and others |
 
