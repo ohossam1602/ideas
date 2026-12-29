@@ -13,7 +13,7 @@ Sources: players' reviews (numbers), the studio's posts ("news"), and two pictur
 | Look closer (PEEP.R) | hold X | – | P498 |
 | Take the animal into the card file while looking | left click (P498); E since 1.0.1 | right bumper | news 2022-10-05 |
 | First or third person | U | – | P302, P611 |
-| Put all into chests near by | N | – | P636, P648 |
+| Put all into chests near by | N | – | P636, P649 |
 | Take all from a chest | Q and W in the open window (N995; N684 names W for the bag of a pet); a trap, since W is also "walk" | – | N684, N995 |
 | Mutation sets | T | cross right | news 2023-04-05 |
 | Unknown | V, shown at the left end of the bar (perhaps "look" or "other bar": guess) | – | picture 013 |

@@ -4,6 +4,7 @@
 - begun 2026-12-28 by duet-091-w
 
 ## Problems and blockers
+- **State at the end (2026-12-29): done.** Check 1: 15 gaps, check 2: 11 gaps, all mended; check 3: PASS, its six rows put in. No outside page could be opened, and the saved news posts are cut at about 4,000 characters. Whoever works with open web access can settle: recipe costs, weapon and armour values, tier 4 armour, the weight of the Antlion and Widow suits, full lists of mutations, suits, trinkets, chip goods and custom-game switches, numbers of BURG.L chips and Duper Discs, 19 achievement names, which robot bosses N836 and P938 mean, the wording of the tapes, composer, team size, sales, age ratings, press marks and the full key list.
 - Web pages can't be opened from this computer (network refuses); only saved Steam material and titles of WebSearch results.
 - news.md cuts every post after ~4,000 characters: full patch lists of 0.10 to 0.14 and 1.0 to 1.4 are missing, also costs of recipes, weapon values, full lists of mutations, suits, trinkets, landmarks.
 - achievements.md holds 26 of 45 names.

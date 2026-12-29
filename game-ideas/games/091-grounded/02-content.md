@@ -89,7 +89,7 @@ What drops from an animal is only written where a source says so; most give a "c
 | Red worker ant | neutral | everywhere, hill | carries food home, follows scents, takes from open stores; one that flees calls soldiers (P42) | parts for the carrying suit; eggs | P42, P607; 038 |
 | Red soldier ant | hunter near the hill; in EA only when hit (P151) | hill and surroundings | comes in groups, red eyes when angry | ? | news 2020-09-30, 2020-10-06; 035 |
 | Black worker and soldier ant | as the red ones, stronger | west, sandbox edge | pile up at the edge of the sand by an error (N630) | Black Ant suit | news 2021-10-20; 036, 037 |
-| Fire ant, worker and soldier | hunters (guess) | upper yard | acid (guess from the baby fire ant's acid damage); that it eats armour is a guess from their shield | club, shield, suit, staff; used for nothing else (P615) | news 2023-05-10, 2024-10-28; P615; 033, 034 (guess: red with a black abdomen) |
+| Fire ant, worker and soldier | hunters (N445, June 2023: "red army ants" by the porch attack at sight and run off when nearly dead; that these are meant is a guess) | upper yard | acid (guess from the baby fire ant's acid damage); that it eats armour is a guess from their shield | club, shield, suit, staff; used for nothing else (P615) | news 2023-05-10, 2024-10-28; P615; 033, 034 (guess: red with a black abdomen) |
 | Ladybug | neutral | grass | trots along; angry it kills in two hits (N2) and is a terror at night (P306) | Ladybug suit | P142, P427 |
 | Ladybird and its larva | adult: walks by (N227, 2022); larva: hunter | upper yard | cousin of the ladybug; the larvae come in numbers, are much hated, and one took a base apart (N230, N649) | in 2022 the same parts as the ladybug (N210) | news 2022-02-01; N210, N227, N230, N649 |
 | Bee | neutral, hunter at the hive | flowerbed, picnic table | flies, stings; mostly without a stinger to take (one in five: N541) | Bee suit, Stinger Spear | news 2021-01-28; 043 |
@@ -169,7 +169,7 @@ Insect Axe and Insect Hammer come from P55; that weed stems can also be won from
 | Bow | Sprig Bow, Insect Bow, Bard's Bow | arrows: normal, feather, gas, venom, bomb, spicy, mint and others; "Splinter" arrows are tier 3 |
 | Crossbow | two; one from the black ox | slow, very strong (N684) |
 | Staff | mint, spicy, fire ant, Blaster of the Moldy Matriarch | below |
-| Shield | Weevil Shield (first), Fire Ant Shield ("Block Corrosion": probably eats the attacker's armour, guess; news, 2023-05-10), others | can't be raised with glue (P340), no mutation for it (N592) |
+| Shield | Weevil Shield (first), Fire Ant Shield ("Block Corrosion": probably eats the attacker's armour, guess; news, 2023-05-10), others | can't be mended with repair glue, only with the parts of its own animal (P340, N592); by N592 (May 2024) it can't be raised in level either, and no mutation is for it |
 | Bone weapons | existed in January 2021 (news); names not given | – |
 | Bare hands | mutation Lil Fist; a mechanical arm for those who have held all MIX.Rs (P560) | – |
 | Thrown | pebbles, pollen, Bratburst bomb from fungus (P427), Splatburst bomb, a bomb from stolen ant brood (P290, June 2022) | open cracked walls |

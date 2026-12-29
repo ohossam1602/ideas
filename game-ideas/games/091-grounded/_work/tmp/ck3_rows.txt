@@ -1,0 +1,4 @@
+01-gameplay.md | P636, P648 | P636, P649 | P649 names the key N ("press N, one key stores things", translated); P648 names no key at all
+07-controls-and-interface.md | P636, P648 | P636, P649 | the same
+02-content.md | hunters (guess) | hunters (N445, June 2023: "red army ants" by the porch attack at sight and run off when nearly dead; that these are meant is a guess) | N445
+images/index.md | a green plastic toy soldier hangs in the wall | a plastic toy soldier with a rifle, golden in the light, hangs in the wall | picture 032

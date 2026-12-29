@@ -153,7 +153,7 @@ Kinds of play that players describe: shield and spear (P427), two-handed hammer 
 2. **At stations**: workbench, spinning wheel, oven and others (list in 02). Slow stations work alone and keep their own store.
 3. **Smithing station**: raises a weapon or armour up to level 9, in New Game+ 15 (03).
 4. **From stores**: making things draws from chests near by; since 1.1 building does the same (news, 2022-11-16). The best liked comfort of the game together with the next one (P375, P478, P579).
-5. **Hot deposit**: one key throws all things that a chest already knows into the chests around (since 1.0 all near chests; key N: P636, P648).
+5. **Hot deposit**: one key throws all things that a chest already knows into the chests around (since 1.0 all near chests; key N: P636, P649).
 6. **Wear**: tools and suits wear out; repair needs parts of the same animal, or at the highest steps repair glue (N113, N10). A new shield is mended with one piece of weevil meat (P427).
 
 ## 10. Building

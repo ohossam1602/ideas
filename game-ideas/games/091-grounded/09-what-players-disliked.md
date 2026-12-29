@@ -122,7 +122,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 ### 7. The game does not say where to go
 
-**How often:** about 56; about 28 good reviews name guides or the word "wiki".
+**How often:** about 56; a word for guide or wiki stands in 28 good reviews (word search), and about 16 of them say that one needs or uses one.
 
 **What they say:** "Want all the Milk Molars? Google." (N630). Which gear a place asks for (P625), which animal gives which part, which wall needs which axe, how to climb the picnic table, how to wake the Wasp Queen, that there is a good ending at all: nothing in the game says it (N750, P944). A switch in one lab opens a door in another without a word (N750). No compass (N137, N745).
 

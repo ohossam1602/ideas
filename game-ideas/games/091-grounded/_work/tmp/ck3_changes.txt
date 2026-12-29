@@ -1,0 +1,195 @@
+=== 00-overview.md
+line 34
+  - ...me Pass) | Early access 28 July 2020, version 1.0 on 27 September 2022 | One player tells how a save can be carried from Game Pass to Steam (P775). Runs well on Steam Deck for one player (P372, P472, P806)...
+  + ...me Pass) | Early access 28 July 2020, version 1.0 on 27 September 2022 | One player tells that progress and achievements came along from Game Pass to Steam (P775). Runs well on Steam Deck for one player (P372, P472, P806)...
+line 40
+  - ...tem asked for on PC:** at least Core i3-3225, 4 GB memory, GTX 650 Ti, Windows 10; better Core i7-7700K or Ryzen 5 1600, 8 GB, GTX 1060 6 GB or RX 470 (Steam). What players measure...
+  + ...tem asked for on PC:** at least Core i3-3225, 4 GB memory, GTX 650 Ti, Windows 10; better Windows 11, Core i7-7700K or Ryzen 5 1600, 8 GB, GTX 1060 6 GB or RX 470 (Steam). What players measure...
+line 52
+  - | Worst months | 82 to 84 % in July 2020, August and September 2021, April and October 2022 and December 2026 | review history, Steam |
+  + | Worst months | 82 to 84 % in July 2020, August and September 2021, April, May and October 2022 and December 2026 | review history, Steam |
+=== 01-gameplay.md
+line 87
+  - - **Detectors** for Raw Science and molars beep and point; they don't react to chips, discs and keys, which one player misses (P944), and in New Ga...
+  + - **Detectors** for Raw Science and molars: a flash and a beep that did not show the direction in January 2021 (P87; later not said); they don't react to chips, discs and keys, which one player misses (P944), and in New Ga...
+line 115
+  + | Second hand | holds a shield or a torch. A weapon for two hands needs both, so with it one has neither; since 0.6 the thing it pushed out comes back with the next one-handed weapon. Light beside a two-handed weapon comes only from a head lamp, and that costs the suit's bonus for three pieces (N828). In February 2026 one still complains that shield and torch keep falling out of the hand (N864) | N828, N864, P10; news, 2021-01-28, 2022-12-13 |
+line 138
+  + - Land animals drown: a ladybug that ran off a stone into the pond (P306), and wolf spiders, which one player lures into a small puddle as a trap (P302; both July 2022). In early access one wrote the reverse, that spiders dive after the swimmer (P95, February 2021).
+line 167
+  - 5. A part can be moved with all it holds, for example a full chest or a pallet (at the latest since December 2022; P474, P579), changed into another material in its place (P579), copied, turned over (since 0.10), an...
+  + 5. A part can be moved with all it holds, for example a full chest or a pallet (moving: at the latest since December 2022, P375; with its load: P579, P654, P703), changed into another material in its place (P579), copied, turned over (since 0.10), an...
+line 270
+  - ...ed weapons at "4", the word can mean either; loop 4 agrees with P600, P735, P781 and N684.
+  + ...ed weapons at "4", the word can mean either; loop 4 agrees with P600, P735, P781 and N684. N629 (July 2024) speaks of weapons and also armour of tier 4 after the second run of New Game+; a word search through all reviews and posts found nobody else who names such armour.
+=== 02-content.md
+line 9
+  - ...nd always. It has a lower yard (open from the first day of early access) and an upper yard behind the hill and the shed (added in 2022), plus water, tunnels, wood piles and the space below the shed. To cross it takes 8 ...
+  + ...nd always. It has a lower yard (open from the first day of early access) and an upper yard, where the shed stands (its first part added in February 2022), plus water, tunnels, wood piles and the space below the shed. To cross it takes 8 ...
+line 35
+  + P625 could get in only with clothes against heat, and nothing in the game said so beforehand; by P498 one can build stairs to nearly every place (03, section 3).
+line 43
+  - | Fire ant hill | third colony, its queen since 1.4 | fire ants with acid | 1.0 | news 2022-10-05; 033 |
+  + | Fire ant hill | third colony, its queen since 1.4 | fire ants (acid: guess, section 2) | 1.0 | news 2022-10-05; 033, 034 (guess) |
+line 44
+  - ... of jumping tests for one chip (P940); the door opens by a switch far away in the Pond Lab without any hint (N750) | falls | 1.0 | – |
+  + ... of jumping tests for one chip (P940); the door opens by a switch far away in the Pond Lab, behind a door that needs the manager's keycard, without any hint (N750) | falls | 1.0 | – |
+line 89
+  - ...s; one that flees calls soldiers (P42) | parts for the carrying suit; eggs | P42, P607; 034 |
+  + ...s; one that flees calls soldiers (P42) | parts for the carrying suit; eggs | P42, P607; 038 |
+line 92
+  - | Fire ant, worker and soldier | hunters (guess) | upper yard | acid eats armour | club, shield, suit, staff; used for nothing else (P615) | news 2023-05-10; P615; 033 |
+  + | Fire ant, worker and soldier | hunters (guess) | upper yard | acid (guess from the baby fire ant's acid damage); that it eats armour is a guess from their shield | club, shield, suit, staff; used for nothing else (P615) | news 2023-05-10, 2024-10-28; P615; 033, 034 (guess: red with a black abdomen) |
+line 102
+  - ...poison bite, chains of blows | Spider suit; killing many makes immune to its poison (P654) | news 2021-01-28; P55, P427; 021 |
+  + ...poison bite, chains of blows | Spider suit; killing many makes immune to its poison (P654); dies in a puddle (P302; other side in 01, section 8) | news 2021-01-28; P55, P427; 021 |
+line 103
+  - | Diving bell spider | hunter | under water | swims after divers | ? | news 2024-06-18; 057 |
+  + | Diving bell spider | hunter | under water | swims after divers | P649 hints in irony at three hundred killed for one golden card ("water spiders", translated; that this one is meant is our reading) | news 2024-06-18; 057 |
+line 105
+  - ...owlings | hunter | undershed and a few dens | long wind-up, chain of four, strong poison; calls young | Widow suit | P427, N897; 028 |
+  + ...owlings | hunter | undershed and a few dens | long wind-up, chain of four, strong poison; shoots web, throws out spiderlings without end and eats them, which heals her and makes her faster (N814, N828); N622 also speaks of blows that can't be blocked | Widow suit | P427, N897; 028 |
+line 136
+  - ...t Manager (robot) | Black Ant Lab | way of the story | turning lasers; siren lights | easy: 1 of 10 (P498) | keycard to ZIP.R and other doors; chip |
+  + ...t Manager (robot) | Black Ant Lab | way of the story | turning lasers; siren lights | easy, 1 of 10, the lasers are the danger (P498). Other side: P938's group died again and again at a robot in the middle of the game, most likely this one (guess) | keycard to ZIP.R and other doors; chip |
+line 142
+  - ...ector | north-east lab | find the lab | like the Assistant Manager, lasers go up and down | 0 of 10 (P498) | good ending; last defence far easier (N858) |
+  + ...ector | north-east lab | find the lab | like the Assistant Manager, lasers go up and down (P498); nothing but those to dodge (P940). Most likely he is also the "final boss" of N836 (guess; December 2025): ten bouncing balls of lightning at once, a blow all round, and two spiders that come again when killed | 0 of 10 (P498), a stronger Assistant Manager (P940); "absolutely ludicrous" for one alone (N836, if he is meant) | good ending; last defence far easier (N858) |
+line 143
+  - ...ck Widow (large) | undershed | on the way, can be passed | see above | easy to read (P427) | Widow suit |
+  + ...ck Widow (large) | undershed | on the way, can be passed | see above | easy to read (P427). Other side: N557, N622, N814, N828 and N897 complain of her; on the hardest step she is worse than Hedge Broodmother and Mantis, and three hits kill in a fully raised heavy suit of tier 3 (N814) | Widow suit |
+line 155
+  - ...he lower yard | weed stems, berries, candy, many molars (N554) | Insect Axe, Insect Hammer, bee and spider gear, Insect Bow |
+  + ...he lower yard | weed stems, berries, candy, many molars (N554) | Insect Axe, Insect Hammer (needs a spider's fang: P302, July 2022), bee and spider gear, Insect Bow |
+line 157
+  - | 4 | infused | New Game+, from loop 4 | boss weapons |
+  + | 4 | infused | New Game+, from loop 4 | boss weapons (N629 names armour too, alone with that) |
+line 172
+  - | Shield | Weevil Shield (first), Fire Ant Shield (blocking eats the attacker's armour), others | can't be raised with glue (P340), no mutation for it (N592) |
+  + | Shield | Weevil Shield (first), Fire Ant Shield ("Block Corrosion": probably eats the attacker's armour, guess; news, 2023-05-10), others | can't be raised with glue (P340), no mutation for it (N592) |
+line 175
+  - | Thrown | pebbles, pollen, Bratburst and Splatburst bombs from fungus | open cracked walls |
+  + | Thrown | pebbles, pollen, Bratburst bomb from fungus (P427), Splatburst bomb, a bomb from stolen ant brood (P290, June 2022) | open cracked walls |
+line 206
+  - | Antlion | no heat; faster reloading of bow and crossbow in a fight | ? | news 2021-10-20 |
+  + | Antlion | no heat; faster reloading of bow and crossbow in a fight | heavy (guess from N684) | news 2021-10-20 |
+line 210
+  - | Black widow | strong poison; one of four suits that still serve in New Game+ | heavy | N684 |
+  + | Black widow | strong poison; one of the four suits that N684 still used in New Game+ (list below) | heavy (guess from N684) | N684 |
+line 217
+  + **What still served in New Game+:** the list of one player after 338 hours (N684, December 2024, so before 1.4.7 let every armour rise to level 15):
+line 218
+  + | Kind | Names |
+line 219
+  + |---|---|
+line 220
+  + | Suits | Antlion and Black Widow with the Bulky upgrade, Ladybug and Roly Poly with the Sleek one. That all four are heavy is our conclusion: N684 says that only heavy suits of tier 3 hold out, and then names these |
+line 221
+  + | Hats | pupa, crow, bard |
+line 222
+  + | Close fight | Salt Morning Star and Sour Battle Axe up to loop 4, then infused weapons |
+line 223
+  + | From afar | Fire Ant Staff, Bard's Bow, spicy staff, crossbow |
+line 224
+  + Another view, from the time before New Game+ (January 2024): P560 calls the Broodmother suit, not the infected one, the best and a blessing for beginners.
+line 255
+  - | Smoothies | heal and strengthen; basic, "Beefy", with gum (lasts longer: P611); each also as "+" (0.5) | Smoothie Station |
+  + | Smoothies | heal and strengthen; basic, "Beefy", with gum (lasts longer: P611); "Worker's Comp" (carry two planks more, works once) and "Hedge Lord" ("useless", translated), both P55, September 2020; each also as "+" (0.5) | Smoothie Station |
+line 258
+  - | Healbasa (0.6), bandage | quick healing | not said |
+  + | Healbasa (0.6), bandage | Healbasa: healing (guess from the name; news, 2021-01-28). The bandage gives little: about 5 % of the health, so eight are needed (N144, July 2021); "barely heal" (N445, June 2023); a joke for N225, useless for N499 | not said |
+line 259
+  - | Muscle Sprouts | base of strong drinks; found in the pond, can be planted at home | news 2020-12-16; P427, N525 |
+  + | Muscle Sprouts | base of strong drinks; found in the pond, can be planted at home; a plant for healing drinks takes an hour to grow (N880, who calls it cabbage; probably this one) | news 2020-12-16; P427, N525 |
+line 295
+  - | Floors, bases | grass, stem, burr (since 0.12), pebble foundation, scaffold, blocks of ash° (P611), "cement" steps (P415) |
+  + | Floors, bases | grass, stem, burr (since 0.12), pebble and clay foundation (P26), clay ramps (P930), scaffold, blocks of ash° (P611), cement (P415, P490) |
+line 400
+  - ...report card should be earned before one starts it (P706). They are lost in a custom game. Some reported that they did not fire on Steam (N684, P973).
+  + ...report card should be earned before one starts it (P706). They are lost in a custom game. The one for all creature cards asks for the new cards of each loop as well (N814, N750). Some reported that they did not fire on Steam (N684, P973).
+=== 03-progression-and-economy.md
+line 17
+  - No experience level, no skill tree: what one does is what one becomes. Several players name that as the best part of the growth (P654, P433).
+  + No experience level, no skill tree: what one does is what one becomes. Two players like that part of the growth (P654, P703), though P703 finds the balance of the mutations not ideal.
+line 63
+  + | Door of the stump lab | a switch in the Pond Lab, behind a door for the manager's keycard; nothing says which door it has opened | N750 |
+line 71
+  + - The game does not say beforehand what bars a way (P625). What players name: diving gear for the Pond Lab and a gas mask for the haze (P625 finds these two easy to guess), a bomb for the stone before the Black Ant Lab, clothes against heat for the upper yard, an axe of tier 3 for the chip of the termites (all P625), the manager's keycard for the switch of the stump lab (N750), a tier 2 hammer for many molars (N554), a lure for three of the seven bosses (02, section 3). Other side: P498 finds such bars very few; who has enough material builds stairs to nearly every place.
+line 122
+  - | Antbassador | ants stay calm | news 2024-06-18 |
+  + | Antbassador | ants leave one alone (guess: the post only mends that water fleas and diving bell spiders did so too) | news 2024-06-18 |
+line 151
+  + | A plant for healing drinks in the garden | an hour; N880 calls it cabbage, probably Muscle Sprouts | N880 |
+line 166
+  - | Upper yard | jump up again: groups of large animals (N858, N629) |
+  + | Upper yard | P625 could get in only with clothes against heat (section 3); then a jump up again: groups of large animals (N858, N629) |
+line 170
+  - | New Game+ 2 and more | numbers grow faster than the player; few armours still counted before 1.4.7 (N684). After it, in June 2025, three or four blows still kill in heavy armour (P762) |
+  + | New Game+ 2 and more | numbers grow faster than the player; only four suits and a few single pieces still counted before 1.4.7 (N684, December 2024; list in 02, section 4). After it, in June 2025, three or four blows still kill in heavy armour (P762) |
+line 179
+  - ...t is the fifth playthrough (P600, P735, P781, N684; the "4" of N628 can mean either count) |
+  + ...t is the fifth playthrough (P600, P735, P781, N684; the "4" of N628 can mean either count). N629 names armour of tier 4 too, after the second run of New Game+, alone with that |
+line 225
+  - ...first days), August and September 2021 and April 2022 (83 %, long waits between updates), October 2022 (84 %, release, when many new players met the login fault: guess) and Decembe...
+  + ...first days), August and September 2021 and April 2022 (83 %, long waits between updates), May 2022 (84 %, the month of the raids and of weaker weapons: 09), October 2022 (84 %, release, when many new players met the login fault: guess) and Decembe...
+=== 06-sound-and-music.md
+line 7
+  - ...ss lets him see it. The music is a synthesizer score in the manner of the 1980s, soft and dreamy by day, uneasy in caves, hard in fights. Players praise both; 45 of our 1,993 reviews mention the music, about a hundred contain ...
+  + ...ss lets him see it. The music is a synthesizer score in the manner of the 1980s, soft and nostalgic (P951), calm at the base, tense in the fight with a spider (P703). Players praise both; 45 of our 1,993 reviews mention the music, about a hundred contain ...
+line 13
+  - | By day in the yard | gentle, nostalgic, thoughtful, "as if one had again the amazed eyes of the child in the garden" (translated, P951) | P951, P830 |
+  + | In the yard as a whole | gentle, nostalgic, thoughtful, "as if one had again the amazed eyes of the child in the garden" (translated, P951) | P951 |
+line 16
+  - | At the base by night | an own calm "night base music", plays from a certain size of base on | news 2022-10-17 |
+  + | At the base | calm and relaxing (P703); by night an own calm "night base music", plays from a certain size of base on | P703; news 2022-10-17 |
+line 18
+  - ...s | the music changes as soon as a fight starts; the ear knows before the eye | P260, P611 |
+  + ...s | the music changes as soon as a fight starts; the ear knows before the eye | P260, P611, P703 |
+line 35
+  - | Beep of the wrist device | Raw Science or a molar is near | P87, P95 |
+  + | Beep of the wrist device | Raw Science (P87) or a molar (N572) is near; in early access also that a danger was found (P95) | P87, N572, P95 |
+line 36
+  - | Fungus in the haze | hisses before it bursts (since 1.0.1) | news 2022-10-05 |
+  + | Fungus in the haze | gives a warning sound before it bursts (since 1.0.1) | news 2022-10-05 |
+=== 07-controls-and-interface.md
+line 56
+  + | Second hand: taking another weapon keeps throwing shield or torch out of it (rule in 01, section 8) | N864 |
+line 79
+  - - What is not explained: anger of insects and raids (P288), how to stun, weak points, what mutations ask for, set bonus, where the good axe comes from...
+  + - What is not explained: anger of insects and raids (P288), what gear a place asks for (P625), how to stun, weak points, what mutations ask for, set bonus, where the good axe comes from...
+=== 08-what-players-liked.md
+line 122
+  - ...sts, moving a full chest or a station without tearing down (P433, P474, P478, P579, P636, P742: the last one is a bad review that says others should steal it). "Grounded's biggest achievement is managing to streamline the actual crafting to the...
+  + ...sts, moving a full chest or a station without tearing down (P433, P474, P478, P579, P636, N742: the last one is a bad review that says every game of the kind should learn from it). "Grounded's biggest achievement is managing to streamline the actual crafting to the...
+=== 09-what-players-disliked.md
+line 127
+  - **What they say:** "Want all the Milk Molars? Google." (N630). Which animal gives which part, which wall needs which axe, how to climb the picnic table, how to...
+  + **What they say:** "Want all the Milk Molars? Google." (N630). Which gear a place asks for (P625), which animal gives which part, which wall needs which axe, how to climb the picnic table, how to...
+line 250
+  - | Wasps and drones | nearly always in the air, heal each other, poison | N557, N776, N831 |
+  + | Wasps and drones | nearly always in the air, heal each other, poison | N557, N776, N831, P762, P782 |
+line 251
+  - | Mosquitoes | fast, drink health, follow for ever | P270, P762, P782, P858 |
+  + | Black Widow | throws out spiderlings without end and eats them, which heals her and makes her faster; web; blows in quick chains (some of which can't be blocked, writes N622). P427 finds her easy to read | N557, N622, N814, N828, N897 |
+line 252
+  + | Mosquitoes | fast, drink health, follow for ever | P95, P270, P306, P858, N541, N642 |
+=== 12-sources.md
+line 101
+  - ... weapons | loop 4, the fifth playthrough: P600, P735, P781, N684 | "4", either count: N628 | loop 4, 01 and 03 |
+  + ... weapons | loop 4, the fifth playthrough: P600, P735, P781, N684 | "4", either count: N628; weapons and armour of tier 4 after the second run of New Game+: N629 | loop 4, 01 and 03 |
+line 106
+  + | Black Widow | easy to read: P427 | among the worst: N557, N622, N814, N828, N897 | both, 02 and 09 |
+line 107
+  + | Robots as bosses | easy: P498, P940 | hard: P938, N836 (which robot is our guess) | both, 02 |
+line 108
+  + | Do spiders drown? | yes: P302 (July 2022), a ladybug too: P306 | they dive after the swimmer: P95 (February 2021) | both, 01 |
+line 109
+  + | Is one barred without the right gear? | yes, and the game doesn't say so: P625, N750, N554 | seldom, stairs lead nearly everywhere: P498 | both, 03 |
+=== images/index.md
+line 7
+  - | 001-yard-at-sunrise-with-oak.jpg | place | The yard from a rock at low sun: grass like a forest, the orange oak, roses, the house with red shutters and a "Squirz" m...
+  + | 001-yard-at-sunrise-with-oak.jpg | place | The yard from a rock at low sun, a player in a hood of leaves at the left with the thumb up: grass like a forest, the orange oak, roses, the house with red shutters and a "Squirz" m...
+line 40
+  - | 034-ants-with-black-abdomen.jpg | character | Two red ants with raised black abdomens on lamp-lit earth, a player behind. | Colour split and body posture tell this colony apart...
+  + | 034-ants-with-black-abdomen.jpg | character | Two red ants with raised black abdomens (fire ants, by our guess) on lamp-lit earth, a player behind. | Colour split and body posture tell this colony apart...
+68 places changed since the copy of 29.12. 22:45
