@@ -1,0 +1,61 @@
+00-overview.md | with login trouble before 2024 (N407) | with trouble in a group from 2023 to 2026: login (N407, N718) and connection (N917, N923) | N407, N718, N917, N923
+00-overview.md | creatures grow stronger up to about the ninth loop (P680) | creatures grow stronger at least up to the ninth playthrough, that is loop 8 (P680, December 2024); since 1.4.7 the menu also shows levels past 10 (news, 2025-04-17) | P680, news 2025-04-17
+01-gameplay.md | and one eats something with it to bear it (P168) | but it costs a lot of the hunger bar (P690), so one takes food along (P168) | P690, P168
+01-gameplay.md | four seconds of delay since about 1.3 (N526) | four seconds of delay since about 1.3 (N526); in December 2025 one counts about 2.5 seconds, without any block in that time (N836) | N836
+01-gameplay.md | pebble and pollen turrets, exploding burr traps | pebble and pollen turrets that a player mans by hand (02), exploding burr traps | news 2022-10-28, 2025-04-09; N541
+01-gameplay.md | put turrets, bring friends. Seventeen negative reviews name it as unfair for one alone (09). | put turrets, bring repair tools and friends (N901). About seventeen negative reviews complain of it or of the short end (09-12). | 09, table, points 12 and 18; N901
+01-gameplay.md | about the ninth (P680), "up to 10?" (P978) | at least the ninth playthrough, that is loop 8 (P680, December 2024); "even up to 10 times" (P978, translated); since 1.4.7 the menu shows levels past 10 (news, 2025-04-17) | P680, P978, news 2025-04-17
+01-gameplay.md | poison and bleeding become useless; only heavy armour serves; the pool | poison and bleeding become useless; only heavy armour served (December 2024, before 1.4.7 let every armour rise to level 15); the pool | N684; news 2025-04-17
+01-gameplay.md | keep the bag at death; level of the remixed yard (news, 2023-04-05, 2023-11-13, 2025-04-17; N541, P222, P510). | keep the bag at death; stamina (N541, P930); damage by falling (P930); speed of time (N742); building at all (news, 2023-11-16); weight on buildings, "structure integrity", off at the start (N630, N939); level of the remixed yard (news, 2023-04-05, 2023-11-13, 2025-04-17; N541, P222, P510). | N541, P930, N742, N630, N939, news 2023-11-16
+02-content.md | gas mask; infected mites, larvae, ladybugs, gnats, wolf spiders. | gas mask; infected larvae, ladybugs, gnats, wolf spiders; mites in the lab (N895). | news 2021-10-20, 2022-05-18; N895
+02-content.md | Infected mite, larva, ladybug, gnat, wolf spider | Infected larva, ladybug, gnat, wolf spider | news 2021-10-20, 2022-05-18
+02-content.md | Earthworm, slug | Worms | P142
+02-content.md | named in one list (P142 "worms") | named in one list ("vers", P142); perhaps grubs (guess) | P142
+02-content.md | cousin of the ladybug | cousin of the ladybug, gave the same parts in 2022 (N210); the larvae attack, in numbers, and are much hated (N230, N649) | N210, N230, N649
+02-content.md | easy doors, buttons, robots (TAYZ.T) | doors; its test is not described in our sources | P427, news 2020-08-07
+02-content.md | lure of rare parts, recipe in a hidden note | lure that needs parts of the Hedge Broodmother (P693), recipe in a hidden note (P498) | P693, P498
+02-content.md | not named in our sources; 029 | a chest piece of mantis parts (P804), for which one must beat it several times (P693); 029 | P804, P693
+02-content.md | needs parts of the first three bosses (P693) | a lure that needs parts of the first three bosses (P693); perhaps the "Mouldy Hoagie" that P415 names as a boss lure (guess) | P693, P415
+02-content.md | in the third loop one met two mantises at once (P639) | in the third playthrough, that is loop 2, a second mantis joined the first (P639); a "Mini Mantis" gives 3,000 Raw Science and does not count for the REMIX.R (news, 2025-04-17) | P639, news 2025-04-17
+02-content.md | acid that eats armour | effect not named in our sources (the news speaks of the Fire Ant Shield) | news 2023-05-10
+02-content.md | endless bombs (P560) | effect not named in our sources; the "endless bomb" of P560 is a thing made from her parts, not the suit | P560
+02-content.md | Moth or feather suit for archers | A suit for archers, no name given | N684
+02-content.md | light bow shots stun flying foes with 75 % chance, "useless" (N684, translated) | light bow shots fill the stun bar with 75 % chance; made for flyers, and "useless" (N684, translated) | N684
+02-content.md | They lie in chests, drop rarely, or are given by bosses. | They lie in chests, drop rarely, or are given by bosses. Others not in the table: some mend weapons (news, 2022-10-05), one saves the dandelion tuft, one of later loops takes away the damage by falling (P930). | news 2022-10-05; P930, N895
+02-content.md | **Turrets:** shoot pebbles and other ammunition. | **Turrets** do not work by themselves: a player gets in, aims and shoots (news, 2022-10-28, 2025-04-09; "no automated defenses", N541), and in 2022 loaded them by hand (N297). | news 2022-10-28, 2025-04-09; N541, N297
+02-content.md | twice the range since then, also on walls and ceilings. | twice the range since then, also on walls and ceilings. **Lure trap:** since 1.4.7 it draws all land creatures except stinkbugs and green shield bugs. | news 2022-05-18, 2025-04-17
+02-content.md | befriend the queen | befriend the queen; since 1.4.2 she gives a new one when the old is dead or lost | news 2024-05-09
+03-progression-and-economy.md | some with a chip in the shop, | some with a chip in the shop (ladders: hedge chip; curved walls, floors and railings: pond chip; news, 2021-04-27), | news 2021-04-27
+03-progression-and-economy.md | The limits of the upgrades were raised in 1.2 (P429). | Each upgrade gives more since 1.2 (P429). | P429
+03-progression-and-economy.md | New Game+, Yoking Station: protection and wear rise from 90 % | New Game+, Yoking Station: weapons since 1.4, armour only since 1.4.7 (P615, P639 complain of that gap); protection and wear of armour rise from 90 % | news 2024-04-05, 2025-04-17; N572, P600, P615, P639
+03-progression-and-economy.md | (since 1.4.7, costs 40 % lower than in the test) | (costs 40 % lower than in the last test build of 1.4.7) | news 2025-04-17
+03-progression-and-economy.md | for one piece before the cut (N572) | for one weapon (N572, April 2024); whether that changed later is not known | N572, news 2025-04-17
+03-progression-and-economy.md | and armour lost value (N98), so that parrying counts more. | and armour without upgrades became weak (N98), so that parrying counts more; P288 says armour was raised, and on 18 May 2022 all base armour got 10 % more (news). | N98, P288, news 2022-05-18
+03-progression-and-economy.md | few armours still count (N684, P706) | few armours still counted before 1.4.7 (N684) | N684, news 2025-04-17
+03-progression-and-economy.md | from loop 2 (P735) or after loop 3 (P844): players differ | from loop 2, that is the third playthrough (P735, P844) | P735, P844
+03-progression-and-economy.md | the last recipes only in loop 4 (P706, N831) | the last goods only in the fourth playthrough, that is loop 3 (P706); N831 complains of the same | P706, N831
+03-progression-and-economy.md | robots and soldier ants stronger; blueprints need support | robots and soldier ants stronger; blueprints need support; the first Broodmother is taken out of the hedge until 0.10 | news 2020-09-30, 2020-11-10
+03-progression-and-economy.md | baby ants much stronger; damage growth per loop halved | baby ants much stronger; damage growth per loop halved; sour orbs of infused creatures weaker, can be parried | news 2024-10-28
+03-progression-and-economy.md | ZIP.R faster, mantis scream can be parried | ZIP.R faster, mantis scream can be parried, infused attacks hurt buildings much less (helps in the last defence and in raids) | news 2025-04-17
+03-progression-and-economy.md | Each spring to autumn brought free weekends; May has | About once a year came a free weekend (00); May has | news 2020-11-12, 2021-07-29, 2022-02-10, 2023-04-28, 2024-04-18
+03-progression-and-economy.md | Four loops had content; nine have numbers. | Four loops had content; the numbers go on past ten. | news 2025-04-17
+04-art-and-look.md | The perfect block is told by a flash and a ring of sound (guess for the flash; sound in 06). | The perfect block is told by sparks, very small ones in third person (N895); players find the sign too weak for eye and ear (N230; 06). | N895, N230
+05-story-and-characters.md | chips from the termite den, a stump, the wasps (P427) and other places | chips from the termite den (P625), a stump and the wasps (P940) and other places | P625, P940
+05-story-and-characters.md | drawn pictures and a newspaper; the teens are back, the doctor not healed, the firm free (P834 felt sorry for him; the last point is a guess) | not described in our sources; the doctor is not healed (P834 felt sorry for him); that the firm stays free is a guess | P834; nothing found in all reviews
+05-story-and-characters.md | marks up to S for story, finds, fights, building; days, deaths, creatures killed (picture | one mark up to S (N524, P706) with a per cent figure, for example "A" at 90 %; days in the yard, creatures killed, grass cut, perfect blocks, deaths and a hint for more points (picture | N524, P706, picture 014
+05-story-and-characters.md | one calls it the good taste of a happy end that he needed (P427) | another loves just this all too happy end (P427, own words), with the headline "a small adventure of a lifetime" in the town's paper (translated) | P427
+07-controls-and-interface.md | the pinned task (cut off after 70 letters since 1.4.3) | the pinned task (place: guess, picture 013 shows none; cut off after 70 letters since 1.4.3) | picture 013, news 2024-06-18
+07-controls-and-interface.md | good alone | good alone (in a group trouble with login and connection, still in 2026: N718, N917, N923) | N718, N917, N923
+08-what-players-liked.md | Russian and Chinese players add their own books and films (P142, P205) | a French and a Russian player add more books and films (P142, P205) | P142, P205
+08-what-players-liked.md | tears at the end (P290, P427) | tears at the end (P290) | P290, P427
+08-what-players-liked.md | one plays the seventh (P817: over 750 hours) | one is in loop 6 (P817: over 750 hours) | P817
+09-what-players-disliked.md | one hidden foot carries the whole house and nobody says which (N883, N939) | one odd foot, even a ladder, may carry the whole house (N883), and the warning comes late (N939) although the game does say at a part whether it is borne (P170) and whether the rest hangs on it (news, 2023-12-14, 2024-04-29) | N883, N939, P170, news 2023-12-14, 2024-04-29
+09-what-players-disliked.md | free placing and a rule of support that is invisible. | free placing, and a rule of support that is shown too little and too late. | same
+09-what-players-disliked.md | only heavy suits count; the pool | only heavy suits counted before 1.4.7 let all armour rise to level 15; the pool | N684, news 2025-04-17
+10-similar-games.md | riding and more creatures (N950) | more creatures (N950); riding is wished for in Grounded (09), that Ark has it is a guess here | N950
+12-sources.md | after loop 3: P844 | none: "after the third playthrough" (P844, translated) is the same loop 2 | P735, P844
+images/index.md | towers over a player with a bow in fog and falling petals | towers over a player with a glowing orange blade in fog and falling petals | picture 029
+01-gameplay.md | shovel for digging, each in tiers; | shovel for digging, each in tiers; a wrench (picture 013), to mend buildings (guess; N901 names repair tools for the last defence); | picture 013, N901
+01-gameplay.md | gets much Raw Science. | gets much Raw Science and a special help (P347, P560). | P347, P560
+02-content.md | drones heal the others (less since 1.2.2) and shout | drones heal the others (less since 1.2.2) and shout; wasps can be poisoned since 1.2.2 | news 2023-05-03
+02-content.md | raiders take three times the damage from turrets (since 0.13.1). | raiders take three times the damage from turrets and are stunned more easily and for longer (since 0.13.1). | news 2022-05-18
