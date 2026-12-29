@@ -1,4 +1,4 @@
-P1	+s +N +F +l +w +h cb rs +t un le wd
+P1	+s +N +F +l +w +h cb rs +t le wd fi
 P2	+n +w +s +N +F +h +m +in
 P3	+F +N +l +u +s +w +t in +d cb
 P4	+i +l +u +h +G
@@ -6,7 +6,7 @@ P5	+j +i +s +a +d
 P6	+i +h +r +$ +u
 P7	+l +a +u +s +w +m +n +N +t +v in +h +G +d bu op
 P8	+c +b +w +m +l +u pe
-P9	+h +s di
+P9	+h +s
 P10	+l +t tr cb
 P11	+T +d
 P12	+s +w +m +l +v +F tf nt +a ea +co +h +j
@@ -56,7 +56,7 @@ P55	+G +h
 P56	tf nt le re so bu wd
 P57	pe cb
 P58	+G +i +r +l +c +t an rs pe ea +v
-P59	+s +l lo +u +G fw cb
+P59	+s +l lo +u +G cb
 P60	mm
 P61	+h +R +T
 P62	+G +d +n +o +r +h +v +i
@@ -106,7 +106,7 @@ P105	+s +h +R ea fi sn tb +m
 P106	j +G
 P107	+a +i +h +t
 P108	+G fw fi mm
-P109	di tb j
+P109	tb j
 P110	+s +l +n +h +c +w +F +m +i +u +N
 P111	+c +s +n +w +m +l +v +d +b +G
 P112	+h +l bu +R +G
@@ -145,11 +145,11 @@ P144	+s +h +t +e +o +x di
 P145	mm
 P146	mm
 P147	mm
-P148	+t +s +b +x +l +v +i +m +w +d +k fw rs +o +r
+P148	+t +s +b +x +l +v +i +m +w +d +k fw rs +o +r cb
 P149	ui re +l +a +h +R +i +G
 P150	mm +i +G
 P151	+G +s +t +w +c +b +F +d +o +R +x
-P152	mm di op
+P152	mm op j
 P153	di
 P154	+s +w pe mm +h
 P155	+s bo fw
@@ -182,9 +182,9 @@ P181	+t +b +k
 P182	+l +a +t +s +h +u tu pe
 P183	pe +h ml +t +d bu +F
 P184	j +s
-P185	di j
+P185	j
 P186	ea bu +t fw +s +N +v
-P187	+a +u +c +s +w +T +f fw cb
+P187	+a +u +c +s +w +T +f cb
 P188	+a +N +t +e +l +v +x +G +i +s +d
 P189	+l +t +h bu
 P190	j +G
@@ -220,7 +220,7 @@ P219	+h +s +m j +G
 P220	+s +a +l +w +n +c +b +k ui ea mp an tb fw +$ +R +d +j cb
 P221	+G +l +x +s +i +t +c +in +j
 P222	+l +a +x +s +n +w +m +c +b +t +k +R di in gr re +i +G
-P223	tu bu +t cb fw +R lo cr sa
+P223	tu bu +t cb +R lo cr sa
 P224	+s j +G +w +j
 P225	+l +u +h +w +n +s cb ml m1 +k +$ +d +R +t
 P226	+s +t +l +e ea bu pe +in +w +n +u +d bo +F +i gr
@@ -228,7 +228,7 @@ P227	+G +c +s +t
 P228	+i +r +a
 P229	+G +s +l +a +u +t +e +n +h +o +c +y nt +d
 P230	+s +t +l ml bu fi hk pe
-P231	+t +e +s +a +u +h +o +c +l op fw rs +i +w
+P231	+t +e +s +a +u +h +o +c +l op rs +i +w cb
 P232	+s +h +i +G +l
 P233	+h +R +t +e +u +G +w +i +y
 P234	+h tu +G +i
@@ -279,7 +279,7 @@ P278	+i +t +l +d bu +G +s
 P279	+s +F
 P280	+t +e +l di le +a wd
 P281	+k
-P282	gr +t +i +l cb +R ml m1 m2 fw +G +x
+P282	gr +t +i +l cb +R ml m1 m2 fw +G
 P283	+$ +t +l +h +i sh
 P284	j +h +R +G
 P285	+h +t +d ml +R +G +b +s
@@ -289,7 +289,7 @@ P288	tr
 P289	+G +k +s +h +a +l +d ml m3 sa
 P290	+h +G am gr +d bu +F +R +s op sa +k
 P291	+s +R +h +$ +u +i +k +G +r
-P292	+t +e +h cb fw
+P292	+t +e +h cb
 P293	+k j
 P294	+h +t +F +s in fk +k +w le +c +x wd
 P295	+h +R +G tu
@@ -368,7 +368,7 @@ P367	+F +G +h +R +s
 P368	j
 P369	+h +k +F +s +R +i
 P370	di j
-P371	+h di
+P371	+h
 P372	j +h +k
 P373	j +z
 P374	di +l +G +k
@@ -381,7 +381,7 @@ P380	cb re +G
 P381	j +k
 P382	+s j
 P383	j
-P384	j di
+P384	j
 P385	+l +u +h +t +$ +G bu
 P386	j +G
 P387	j +k
@@ -413,7 +413,7 @@ P412	+h +l +t pr bu +u
 P413	+G +s +w +n +h +$ cr
 P414	+l +t +$ +h bu +u
 P415	+G
-P416	up fw +G
+P416	up +G cb
 P417	+k +h +s +F
 P418	+b +G
 P419	up co +G
@@ -482,7 +482,7 @@ P481	+G +s +t +k +y
 P482	+G +l +u +t +$ +h bu +i
 P483	+d +G +t +$ +b
 P484	+s +d +p +t +F +w +i +N
-P485	+s +l +t +R +c fw mp ea +i +x +G +N0
+P485	+s +l +t +R +c mp ea +i +x +G +N0 cb
 P486	+h +n +w +R +c bu cr sv tu lo +G
 P487	+t +l +u +w +m +x +o +h ui bu wd tu +R +i
 P488	0
@@ -572,7 +572,7 @@ P571	+h +k
 P572	+h +R +i
 P573	0
 P574	+l +a +u +s +w +m +i +t +x +h
-P575	+G +t fw tr
+P575	+G +t tr cb
 P576	+h sv an fw bo +$ +G tb
 P577	+G +s +t
 P578	+G +b +c +s +w +n +h +F
@@ -586,7 +586,7 @@ P585	+h +i +t +R +G
 P586	+h +i +R
 P587	0
 P588	j
-P589	+r cb fw
+P589	+r cb
 P590	+G +l +s +h +m +i +k
 P591	bo rs an +k
 P592	+G +s re
@@ -771,7 +771,7 @@ P770	+h +s
 P771	+G +F +s +h +c +i
 P772	j +G
 P773	+s +w +n +i +h +G +F
-P774	cb rn +s fw +h
+P774	cb rn +s +h
 P775	+s +N +h +G +i
 P776	+h +R +G
 P777	+t +h +x nt +r +G gr
@@ -864,7 +864,7 @@ P863	j
 P864	+k +t bu qu am in ui wd +h gr
 P865	+s +k cb fw gr +h bd +w tb
 P866	+t +e +h tu +R +n +m +c +f +G +$0 +j
-P867	+s +F +w cb fw +t +k +e +c +in +G +j +h
+P867	+s +F +w cb +t +k +e +c +in +G +j +h
 P868	co
 P869	+h +k +i +G an
 P870	j +G
@@ -894,7 +894,7 @@ P893	j
 P894	+h +G
 P895	+t +e +l +n +w +b +s +h cb
 P896	+v +l +k +t +y bu m1 ml +G +c +i sa
-P897	+G +s +t +i +F +h +R +u bu pe +r op +y +o +z +l cb
+P897	+G +s +t +i +F +h +R +u bu pe +r op +y +o +z +l cb di
 P898	j
 P899	qu lo di
 P900	+h j +G
@@ -977,12 +977,12 @@ P976	j +G
 P977	+t cb
 P978	+k bu
 P979	j ml m1 bu
-P980	+h +R +l +t +e +G +i +a +p
+P980	+h +R +l +t +e +G +i +a +p +x
 P981	+t +o +N +z
 P982	+k +G j
 P983	+a +u +i +s +n +w +m +t tu lo ms +p
 P984	+h +R +G +r ea
-P985	j di
+P985	j
 P986	+k +t +G +h
 P987	j tu lo
 MP1	0

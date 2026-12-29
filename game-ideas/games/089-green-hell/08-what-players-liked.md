@@ -33,7 +33,7 @@
 
 The numbers of the points were fixed before the last recount, because the other files name them. By the P figures points 10 and 13 would now stand one place higher, points 18 and 19 just before point 17.
 
-**What even the disappointed leave standing.** 247 of the 1,000 negative reviews praise something: above all the look of the jungle (107), then the story (65) and the idea of a survival game with depth (59). Hardly any praise the difficulty, which leads the P list. So the same thing, a jungle that kills quickly and explains little, is the first reason to love the game and one of the first to leave it (09, points 4 and 11). 420 P reviews also praise the game as a whole (best of its kind, 10 of 10) without that counting as a point here, and 240 tell a string of deaths as a joke, nearly always with a thumb up: dying is something players like to tell.
+**What even the disappointed leave standing.** 247 of the 1,000 negative reviews praise something: above all the look of the jungle (107), then the story (65) and the idea of a survival game with depth (59). Hardly any praise the difficulty, which leads the P list. So the same thing, a jungle that kills quickly and explains little, is the first reason to love the game and one of the first to leave it (09, points 4 and 11). 420 P reviews also praise the game as a whole (best of its kind, 10 of 10) without that counting as a point here, and 241 tell a string of deaths as a joke, nearly always with a thumb up: dying is something players like to tell.
 
 ### 1. Hard, but it can be learned
 **What.** P 442 (45 %), N 14 (1 %). 425 P reviews like that the game is hard; 132 say how it works: nothing is explained, you die, and next time you know. The knowledge stays with the player and not with the figure: which mushroom cures parasites, which sound means a snake, that a fire must be under a roof before it rains.
@@ -357,7 +357,7 @@ Fewer points per review are named later, because the texts became shorter (media
 | 11. Worth the money | 12 % | 5 % | 8 % | 16 % | 2 % |
 | 12. Crafting | 14 % | 2 % | 6 % | 8 % | 5 % |
 | 13. The makers, their updates and translations | 12 % | 6 % | 6 % | 6 % | 5 % |
-| 14. Exploring with map and compass | 8 % | 4 % | 4 % | 14 % | 5 % |
+| 14. Exploring with map and compass | 7 % | 4 % | 4 % | 14 % | 6 % |
 | 15. Building | 11 % | 4 % | 2 % | 2 % | 5 % |
 | 16. The mind that breaks | 5 % | 1 % | 4 % | 10 % | 8 % |
 | 17. Runs well | 6 % | 2 % | 2 % | 13 % | 1 % |

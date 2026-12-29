@@ -8,21 +8,21 @@
 |---|---|---|---|---|
 | 1 | Bugs and crashes | 337 (34 %) | 107 (11 %) | many hotfixes; frozen figure, broken saves and story items still reported in 2026 |
 | 2 | Co-op: first missing, then broken | 270 (27 %) | 60 (6 %) | came 7 April 2020; lost bags became rare, different worlds are still reported |
-| 3 | Clumsy crafting and building | 233 (23 %) | 78 (8 %) | largely (2021 to 2023) |
-| 4 | Too hard, unfair | 211 (21 %) | 54 (5 %) | own mix of dangers since 1.0 |
+| 3 | Clumsy crafting and building | 233 (23 %) | 83 (8 %) | largely (2021 to 2023) |
+| 4 | Too hard, unfair | 211 (21 %) | 47 (5 %) | own mix of dangers since 1.0 |
 | 5 | Needs that drain too fast | 205 (20 %) | 36 (4 %) | slider since 1.0 |
-| 6 | Wounds, leeches and sanity | 201 (20 %) | 37 (4 %) | can be switched off; treating itself unchanged |
-| 7 | Little to do, boring | 168 (17 %) | 81 (8 %) | 21 free additions |
+| 6 | Wounds, leeches and sanity | 200 (20 %) | 37 (4 %) | can be switched off; treating itself unchanged |
+| 7 | Little to do, boring | 167 (17 %) | 70 (7 %) | 21 free additions |
 | 8 | Grind and chores | 165 (16 %) | 42 (4 %) | partly (2020 to 2023) |
 | 9 | Saving and lost saved games | 155 (16 %) | 24 (2 %) | partly; no automatic save to rely on |
-| 10 | Jaguars, snakes and other animals | 153 (15 %) | 62 (6 %) | partly (2020, 2021) |
+| 10 | Jaguars, snakes and other animals | 154 (15 %) | 62 (6 %) | partly (2020, 2021) |
 | 11 | No explanation | 136 (14 %) | 62 (6 %) | partly (2020 to 2022) |
 | 12 | Unrealistic after all | 119 (12 %) | 21 (2 %) | no |
 | 13 | Bag, menus and notebook | 117 (12 %) | 46 (5 %) | partly (2021 to 2025) |
 | 14 | Another survival game does it better | 114 (11 %) | 6 (1 %) | - |
 | 15 | Low frame rate, heavy load | 101 (10 %) | 36 (4 %) | mostly; far plants jump since late 2023 |
 | 16 | The story disappoints | 101 (10 %) | 26 (3 %) | no |
-| 17 | Controls and fighting | 96 (10 %) | 33 (3 %) | pad reworked 2021; fighting hardly |
+| 17 | Controls and fighting | 96 (10 %) | 34 (3 %) | pad reworked 2021; fighting hardly |
 | 18 | Natives | 95 (10 %) | 28 (3 %) | walls and fences 2023; missing natives no |
 | 19 | Too easy once set up | 86 (9 %) | 58 (6 %) | partly (2021, 2024) |
 | 20 | Makers and updates | 114 (11 %) | 9 (1 %) | - |
@@ -34,7 +34,7 @@
 
 The numbers of the points were fixed before the last recount, because the other files name them. By the N figures point 20 now belongs beside point 14.
 
-**Two sorts of anger stand side by side.** One is about faults: bugs, co-op, lost saves. It grows with the hours and hits people who liked the game: 85 of the 337 N reviews with bugs or crashes also praise something. The other is about the idea itself: too hard, needs that fall too fast, wounds all the time. It is strongest between 2 and 10 hours, and it names the very things that lead the list in 08. 525 of the 987 positive reviews name none of the 25 points; those that do name bugs (107), little to do (81), and crafting and building (78) most often.
+**Two sorts of anger stand side by side.** One is about faults: bugs, co-op, lost saves. It grows with the hours and hits people who liked the game: 85 of the 337 N reviews with bugs or crashes also praise something. The other is about the idea itself: too hard, needs that fall too fast, wounds all the time. It is strongest between 2 and 10 hours, and it names the very things that lead the list in 08. 530 of the 987 positive reviews name none of the 25 points; those that do name bugs (107), crafting and building (83), and little to do (70) most often.
 
 ### 1. Bugs and crashes
 **What.** N 337 (34 %), P 107 (11 %). 327 N reviews name bugs, 44 crashes or a game that does not start. Things vanish from boxes or sink into the ground (55); Jake stands frozen, or an item sticks in his hand (42); a thing, a trigger or a person the story needs is missing (34); the word "saving" never goes away (17). 159 of the 327 N reviews with bugs also blame co-op. A table with places stands below the 25 points.
@@ -62,19 +62,19 @@ The numbers of the points were fixed before the last recount, because the other 
 **For our game.** Decide on co-op before the first line of code. The host's save must hold every guest's bag, place and skills, and the end of the story must play for all.
 
 ### 3. Clumsy crafting and building
-**What.** N 233 (23 %), P 78 (8 %). Building: pieces do not snap or stay red for no visible reason, the ground is never level, grass and stumps are in the way, and big trees could not be felled for years. Numbers do not fit: in 2020 and 2021 most buildings wanted logs by fours while you carry three (N239, N277, N366; by a guide of 2024 a frame takes six and a platform three, 02), a mud wall took nine bricks and the mixer gave eight (N366, 2021; a guide of 2024 says eight for both). Crafting: one arrow at a time, things roll off the stone, and a recipe is found only by trying. And many see no use in a house, because the story moves on and ready camps with beds and food stand everywhere (N456, N107).
+**What.** N 233 (23 %), P 83 (8 %). Building: pieces do not snap or stay red for no visible reason, the ground is never level, grass and stumps are in the way, and big trees could not be felled for years. Numbers do not fit: in 2020 and 2021 most buildings wanted logs by fours while you carry three (N239, N277, N366; by a guide of 2024 a frame takes six and a platform three, 02), a mud wall took nine bricks and the mixer gave eight (N366, 2021; a guide of 2024 says eight for both). Crafting: one arrow at a time, things roll off the stone, and a recipe is found only by trying. The P reviews often miss more kinds of parts, furniture and larger houses (P59, P416, P589, P637, P867). And many see no use in a house, because the story moves on and ready camps with beds and food stand everywhere (N456, N107).
 
 **Why.** Real handling was the aim (each stick is its own thing), but the hundredth stick is no longer interesting. The story leads away from the first valley, so what was built is left behind.
 
 - "So the base I was proud of and kept waiting to go back to? I never went back to it." (N456, 11 h, July 2022)
 - "most buildings require logs in stacks of 4 at a time but you can only carry 3, irritating." (N366, 7 h, August 2021)
 
-**Patches.** Several items at once with plus and minus (16 November 2021); Building Update with doors, triangles, tree and floating houses, felling of big palms, stumps and branches (23 January 2023); mud walls on uneven ground (21 February 2023); sledge, lift and shelves (28 August 2023); fences and gates (6 December 2023). Still named by 26 % of the N reviews in 2026.
+**Patches.** Several items at once with plus and minus (16 November 2021); Building Update with doors, triangles, tree and floating houses, felling of big palms, stumps and branches (23 January 2023); mud walls on uneven ground (21 February 2023); sledge, lift and shelves (28 August 2023); fences and gates (6 December 2023); furniture and trophies (3 September 2024). Still named by 26 % of the N reviews in 2026.
 
 **For our game.** Costs in multiples of what one can carry. Free placing with a soft snap, and pillars that fill uneven ground. A second house in a new region should start with what the first one taught or stored.
 
 ### 4. Too hard, unfair
-**What.** N 211 (21 %), P 54 (5 %). 198 say that the game is too hard or punishes everything, 32 that it cheats: a snake unseen in the grass, a cat that appears behind you, warriors out of the air. The first days are the worst, and one mistake draws the next.
+**What.** N 211 (21 %), P 47 (5 %). 198 say that the game is too hard or punishes everything, 32 that it cheats: a snake unseen in the grass, a cat that appears behind you, warriors out of the air. The first days are the worst, and one mistake draws the next.
 
 **Why.** The start gives no order to things, and the illnesses pile up: weaker, slower, thirstier, and so into the next bite. Players tell apart hard and hostile (N868, N616).
 
@@ -100,7 +100,7 @@ The numbers of the points were fixed before the last recount, because the other 
 **For our game.** One good meal should last a game day. Let hunger make the player plan the next trip, not break off the present one.
 
 ### 6. Wounds, leeches and sanity
-**What.** N 201 (20 %), P 37 (4 %). 188 N reviews find the endless treating tiresome, 48 of them name leeches and worms; 50 dislike the sanity rule. Every walk ends with turning arms and legs and plucking; each illness wants its own plant, and a dressing that runs out leaves the wound open again (N675). A leech costs sanity, and low sanity brings mocking voices and unreal warriors who really hurt.
+**What.** N 200 (20 %), P 37 (4 %). 187 N reviews find the endless treating tiresome, 49 of them name leeches and worms; 50 dislike the sanity rule. Every walk ends with turning arms and legs and plucking; each illness wants its own plant, and a dressing that runs out leaves the wound open again (N675). A leech costs sanity, and low sanity brings mocking voices and unreal warriors who really hurt.
 
 **Why.** The first time it is discovery, the fiftieth time it is a chore, and the way to do it does not get shorter. Leeches come from walking itself, so care does not help against them (P596).
 
@@ -112,7 +112,7 @@ The numbers of the points were fixed before the last recount, because the other 
 **For our game.** After the third time a treatment becomes one quick move, and good clothing or a plant oil prevents most bites. Then the player earns the peace.
 
 ### 7. Little to do, boring
-**What.** N 168 (17 %), P 81 (8 %). 121 N reviews say that there is too little in it, 73 that it bores. Once food and bed are safe, survival mode has no goal; the story can be finished with a spear, an axe and a fire. Among the P reviews it is the second complaint. In early access, when only the opening of the story was there, 27 % of the N reviews named it, since co-op 15 %.
+**What.** N 167 (17 %), P 70 (7 %). 120 N reviews say that there is too little in it, 73 that it bores. Once food and bed are safe, survival mode has no goal; the story can be finished with a spear, an axe and a fire. Among the P reviews it is the third complaint, after bugs and building. In early access, when only the opening of the story was there, 26 % of the N reviews named it, since co-op 15 %.
 
 **Why.** The hard part is learning. When it is learned, nothing new asks for it: the same three regions, the same animals, better tools without a use (N761, P452).
 
@@ -149,7 +149,7 @@ The numbers of the points were fixed before the last recount, because the other 
 **For our game.** Save by itself every few minutes into three rotating slots, and on every exit. Who wants the hard rule may switch it on. A file is written new beside the old one and only then takes its place.
 
 ### 10. Jaguars, snakes and other animals
-**What.** N 153 (15 %), P 62 (6 %). The cats come again and again, appear at one's back, heal while away (N698, N744) and can hardly be hit with a spear; snakes and spiders lie unseen; a killed cat's body is gone after seconds (N635). Others miss animals: the forest has too few kinds, and no hunting worth the name.
+**What.** N 154 (15 %), P 62 (6 %). The cats come again and again, appear at one's back, heal while away (N698, N744) and can hardly be hit with a spear; snakes and spiders lie unseen; a killed cat's body is gone after seconds (N635). Others miss animals: the forest has too few kinds, and no hunting worth the name.
 
 **Why.** The cats belong to 36 fixed places (PinDrop, from the game's files) and come back there after a pause, the "spawner cooldown" of the patch notes; they roam round them, and nothing on the way shows that such a place is near but the growl. So a cat that was driven off seems to come out of nothing (guess).
 
@@ -234,7 +234,7 @@ The numbers of the points were fixed before the last recount, because the other 
 **For our game.** Keep the last three clues in sight in the notebook, and let every scene be skipped from the second time on. Test the riddle's solution on people who know the subject.
 
 ### 17. Controls and fighting
-**What.** N 96 (10 %), P 33 (3 %). 63 N reviews name keys, pad and moving, 38 the fighting. Jake catches on small stones and cannot jump over them, the mouse runs at different speeds sideways and upwards (N272, N610), the spear goes through the enemy. Warriors lean aside and cannot be hit (N329), and one arrow to the head ends any fight.
+**What.** N 96 (10 %), P 34 (3 %). 63 N reviews name keys, pad and moving, 38 the fighting. Jake catches on small stones and cannot jump over them, the mouse runs at different speeds sideways and upwards (N272, N610), the spear goes through the enemy. Warriors lean aside and cannot be hit (N329), and one arrow to the head ends any fight.
 
 **Why.** Every weapon has its own long movement, and the enemy's body follows other rules than the player's.
 
@@ -387,7 +387,7 @@ The numbers of the points were fixed before the last recount, because the other 
 | 3. Clumsy crafting and building | 9 % | 17 % | 31 % | 31 % |
 | 4. Too hard, unfair | 16 % | 32 % | 19 % | 9 % |
 | 5. Needs that drain too fast | 8 % | 28 % | 23 % | 13 % |
-| 6. Wounds, leeches and sanity | 13 % | 26 % | 19 % | 16 % |
+| 6. Wounds, leeches and sanity | 12 % | 26 % | 20 % | 16 % |
 | 7. Little to do, boring | 7 % | 10 % | 26 % | 20 % |
 | 8. Grind and chores | 7 % | 13 % | 21 % | 22 % |
 | 9. Saving and lost saved games | 3 % | 10 % | 22 % | 23 % |
@@ -415,7 +415,7 @@ The numbers of the points were fixed before the last recount, because the other 
 
 **Moments at which players say they gave up:** no fire after two hours (N579, N437), no stones (N594, N762), the first look round in the tutorial tent (N732), everything lost to one leopard (N917), the save gone after seven or ten hours (N218, N789), the frog that is not accepted just before the end (N955), the waiting days in the second part of Spirits (N624, N692).
 
-**Refunded.** 54 of the 1,000 N reviews and 5 of the 987 P reviews come from people who got their money back; the N ones had played 1.0 hour in the median. They name: motion sickness 15 (28 %), too hard, unfair 13 (24 %), missing options 13 (24 %), no explanation 11 (20 %), wounds, leeches and sanity 10 (19 %), bag, menus and notebook 9 (17 %), another survival game does it better 8 (15 %), low frame rate, heavy load 8 (15 %), controls and fighting 8 (15 %).
+**Refunded.** 54 of the 1,000 N reviews and 5 of the 987 P reviews come from people who got their money back; the N ones had played 1.0 hour in the median. They name: motion sickness 15 (28 %), too hard, unfair 13 (24 %), missing options 13 (24 %), no explanation 11 (20 %), wounds, leeches and sanity 9 (17 %), bag, menus and notebook 9 (17 %), another survival game does it better 8 (15 %), low frame rate, heavy load 8 (15 %), controls and fighting 8 (15 %).
 
 ## By time
 
@@ -427,7 +427,7 @@ The numbers of the points were fixed before the last recount, because the other 
 | 4. Too hard, unfair | 21 % | 21 % | 21 % |
 | 5. Needs that drain too fast | 21 % | 24 % | 20 % |
 | 6. Wounds, leeches and sanity | 23 % | 14 % | 20 % |
-| 7. Little to do, boring | 27 % | 21 % | 15 % |
+| 7. Little to do, boring | 26 % | 21 % | 15 % |
 | 8. Grind and chores | 9 % | 14 % | 18 % |
 | 9. Saving and lost saved games | 7 % | 17 % | 17 % |
 | 10. Jaguars, snakes and other animals | 18 % | 14 % | 15 % |
@@ -458,11 +458,11 @@ The middle column holds only 29 reviews. Frame rate, "unrealistic" and "little t
 | 3. Clumsy crafting and building | 26 % | 24 % | 16 % | 24 % | 26 % | 25 % | 23 % | 22 % | 26 % |
 | 4. Too hard, unfair | 29 % | 13 % | 11 % | 25 % | 26 % | 18 % | 26 % | 20 % | 23 % |
 | 5. Needs that drain too fast | 23 % | 21 % | 18 % | 19 % | 23 % | 22 % | 17 % | 20 % | 22 % |
-| 6. Wounds, leeches and sanity | 26 % | 17 % | 10 % | 20 % | 20 % | 22 % | 21 % | 23 % | 24 % |
-| 7. Little to do, boring | 27 % | 24 % | 15 % | 22 % | 15 % | 18 % | 13 % | 9 % | 13 % |
+| 6. Wounds, leeches and sanity | 26 % | 17 % | 11 % | 19 % | 20 % | 22 % | 21 % | 23 % | 23 % |
+| 7. Little to do, boring | 26 % | 24 % | 15 % | 22 % | 15 % | 18 % | 13 % | 9 % | 13 % |
 | 8. Grind and chores | 8 % | 10 % | 15 % | 19 % | 15 % | 18 % | 19 % | 14 % | 23 % |
 | 9. Saving and lost saved games | 11 % | 7 % | 21 % | 16 % | 12 % | 14 % | 19 % | 16 % | 17 % |
-| 10. Jaguars, snakes and other animals | 19 % | 16 % | 7 % | 15 % | 16 % | 17 % | 16 % | 12 % | 22 % |
+| 10. Jaguars, snakes and other animals | 19 % | 16 % | 8 % | 15 % | 16 % | 17 % | 16 % | 12 % | 22 % |
 | 11. No explanation | 6 % | 6 % | 5 % | 15 % | 10 % | 14 % | 16 % | 22 % | 23 % |
 | 12. Unrealistic after all | 31 % | 20 % | 4 % | 8 % | 10 % | 10 % | 10 % | 13 % | 15 % |
 | 13. Bag, menus and notebook | 8 % | 11 % | 11 % | 12 % | 12 % | 13 % | 14 % | 13 % | 10 % |
@@ -490,11 +490,11 @@ Read this with care: the negative texts became shorter (median length 567 signs 
 | 3. Clumsy crafting and building | 30 % | 14 % | 12 % | 36 % | 21 % |
 | 4. Too hard, unfair | 21 % | 13 % | 54 % | 10 % | 26 % |
 | 5. Needs that drain too fast | 24 % | 7 % | 29 % | 38 % | 11 % |
-| 6. Wounds, leeches and sanity | 23 % | 9 % | 31 % | 19 % | 11 % |
+| 6. Wounds, leeches and sanity | 23 % | 9 % | 31 % | 21 % | 11 % |
 | 7. Little to do, boring | 19 % | 12 % | 2 % | 36 % | 16 % |
 | 8. Grind and chores | 24 % | 7 % | 6 % | 19 % | 11 % |
 | 9. Saving and lost saved games | 15 % | 19 % | 6 % | 14 % | 32 % |
-| 10. Jaguars, snakes and other animals | 16 % | 9 % | 25 % | 21 % | 5 % |
+| 10. Jaguars, snakes and other animals | 16 % | 9 % | 25 % | 24 % | 5 % |
 | 11. No explanation | 14 % | 15 % | 18 % | 5 % | 16 % |
 | 12. Unrealistic after all | 13 % | 8 % | 11 % | 24 % | 11 % |
 | 13. Bag, menus and notebook | 15 % | 6 % | 2 % | 14 % | 11 % |

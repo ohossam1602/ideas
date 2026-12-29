@@ -1,0 +1,4 @@
+ADDRESS: https://gamingpcguru.com/green-hell-on-linux-status/
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+The page says Green Hell is **Steam Deck Verified**. It states that "all four badge checks pass," but it never uses the word "Playable." The closest term is a separate SteamOS rating, "Compatible with game startup functional," which the page says sits a step lower and covers the wider SteamOS device family rather than the Deck.
+The page gives no date for the Verified rating itself. It was published November 20, 2026 and last updated November 21, 2026.

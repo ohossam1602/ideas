@@ -49,7 +49,7 @@ The aim was that "everything should be physical" (lead designer, Game Developer)
 ## The five "places" of the interface
 
 1. **Watch.** Glance at the wrist while walking. Coordinates, day, clock, four rings.
-2. **Notebook.** Spiral book with drawn pages and paper tabs on both edges: skills, plants, illnesses, traps, water, fire, food, houses, storage and more (`003-notebook-eternal-flame.jpg`, `008-notebook-platform-materials.jpg`, `014-notebook-venom-wound.jpg`). Since 23 January 2023 one page holds all materials of a building: one clicks on a small picture of wood, bamboo, mud or leaf. Unread pages are counted. No search (N436).
+2. **Notebook.** Spiral book with drawn pages and paper tabs on both edges: skills, plants, illnesses, traps, water, fire, food, houses, storage and more (`003-notebook-eternal-flame.jpg`, `008-notebook-platform-materials.jpg`, `014-notebook-venom-wound.jpg`). Since 23 January 2023 one page holds all materials of a building: one clicks on a small picture of wood, bamboo, mud or leaf. Unread pages are counted. No key and no wheel turns the pages, only the pointer (N436, 2022).
 3. **Bag.** Open from above, five parts, things fitted by hand and turned with the right button. A crafting stone and the body view lie beside it as buttons.
 4. **Body view.** One limb at a time is lifted and turned with mouse or stick; marks show where something is wrong; dressings are dragged on to the spot.
 5. **Map.** Paper sheets with a grid; hold the watch beside it to find oneself.

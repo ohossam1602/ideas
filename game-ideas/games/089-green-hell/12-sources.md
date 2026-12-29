@@ -151,6 +151,10 @@
 | https://steamcommunity.com/app/815370/discussions/0/603021818418212981 | 2026-12-29 | Two saves that spoil each other (2025) |
 | https://steamcommunity.com/app/815370/discussions/0/715612396503235356 | 2026-12-29 | A way through 50 waves |
 | https://steamcommunity.com/app/815370/discussions/1/2564160288806586073 | 2026-12-29 | Place of the raft challenge (2019) |
+| https://steamcommunity.com/app/815370/discussions/0/3542672490611287057 | 2026-12-29 | What penned animals eat, droppings, by players (November 2022) |
+| https://steamdeckhq.com/news/steam-deck-verified-highlights-2-2-26-2-8-26/ | 2026-12-29 | Steam Deck: verified again (February 2026) |
+| https://gamingpcguru.com/green-hell-on-linux-status/ | 2026-12-29 | Steam Deck: verified (November 2026) |
+| https://magicgameworld.com/?p=23647 | 2026-12-29 | Animals and pens; nothing new on food (June 2026) |
 | https://www.steaminputdb.com/app/815370 | 2026-12-29 | Players' pad layouts; not the game's own buttons |
 | https://store.steampowered.com/app/2564710 | 2026-12-29 | 39 pieces with lengths, players of the music |
 | https://techraptor.net/gaming/guides/green-hell-starter-guide | 2026-12-29 | Limits of the bag, strength, three pad buttons (2023) |

@@ -51,7 +51,7 @@ N50	mp an fw tb up di
 N51	bu cr sa
 N52	pe mm
 N53	sa cr +s +n +m
-N54	rs an nt cb fw
+N54	rs an nt cb
 N55	mp tb re
 N56	fw fe +l
 N57	fw
@@ -223,7 +223,7 @@ N222	bu b1 in
 N223	bu b5 sa ml
 N224	bu b1 +t cb +k
 N225	bu b2 sa ml m1 b7 b3 m2 +s +h
-N226	ml fi ea cb re fw gr +w +n +m +x +i li
+N226	ml fi ea cb re fw gr +w +n +m +x +i li wd le an
 N227	ea tb an fi pr +l +c +t +x
 N228	sv an
 N229	ml m1 bu
@@ -303,7 +303,7 @@ N302	tr
 N303	ml bu b3
 N304	fw pr +s
 N305	di
-N306	ho wd di
+N306	ho di
 N307	fw nt gr st bo ea
 N308	bo
 N309	bu b5 sa ml m1
@@ -989,7 +989,7 @@ N988	cb co tu
 N989	bu cb an ea fw dv pr gr
 N990	j
 N991	ml m3
-N992	di wd an rf +a +w
+N992	di an rf +a +w
 N993	bu gr op up
 N994	bu b4 sa
 N995	tu

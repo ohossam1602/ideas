@@ -1,0 +1,37 @@
+ADDRESS: https://steamcommunity.com/app/815370/discussions/0/3542672490611287057
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+**Animal, pen, and feeding mechanics mentioned in the thread** (player reports, not official documentation)
+**Nov 20, 2022, 11:21am (original post)**
+- Poop in the pen may be causing animal deaths. The poster suspects "cloths" (possibly leaves or cloth-like items) on Anaconda Island hide poop.
+- The poster believes animals eat anything placed in the feeding trough (manger).
+**Nov 20, 2022, 12:36pm (reply)**
+- Buzzing flies inside a pen indicate uncollected poop.
+- Poop can be hard to click, sometimes requiring crouching to target.
+- Hovering over the food trough shows which foods the animal accepts.
+- Reported accepted foods: palm leaves, bananas, nuts, monstera deliciosa fruit, and small round orange fruits. The reply notes there may be others.
+**Nov 22, 2022, 3:53pm**
+- Moving the fence did not fix tapirs getting sick and not recovering.
+**Nov 22, 2022, 9:05pm**
+- Tapirs and boars reach 50% trust, then get poisoned and die, even with no poop and healthy food.
+- Palm leaves are useful as food.
+- Capybaras reportedly eat anything without getting sick, including roots that can cause food poisoning.
+- Capybara breeding produced three cubs in different locations.
+- A mini pig was obtained, which took longer than capybara breeding.
+**Nov 23, 2022, 8:06pm**
+- A farming spot on the second map (a camp with a car) was reported as suitable for tapirs. Piggies died for unknown reasons.
+- Animals were kept on leaf piles with intensive care.
+- Poop removal was done every 8 hours.
+- A jaguar spawns every 48 hours in that area.
+**Nov 24, 2022, 2:56am**
+- Capybaras die the same way as other animals.
+**Nov 24, 2022, 8:15pm**
+- The poster suspects the ground surface is the cause. Objects fall through and palm leaves sink.
+- A second tapir cub disappeared, possibly eaten by boars or the jaguar.
+**Nov 25, 2022, 1:16am**
+- Developers said they are investigating.
+**Nov 25, 2022, 8:38am**
+- Another player reported no such problem, suggesting a bug.
+**Nov 25, 2022, 7:12pm**
+- Another player suspects dirty water. Animals stayed healthy until a water trough was added, and remaking the trough did not fix the dirty water.
+**Not specified in the thread:** food quantities, number of troughs per pen, and pen sizes.
+(stored copy of 2026-12-02)

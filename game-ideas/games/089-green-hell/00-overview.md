@@ -25,7 +25,7 @@ Read on 29 December 2026 unless another date stands beside a figure. "N9" and "P
 
 | Platform | Date | State in December 2026 |
 |---|---|---|
-| Windows | Early access 29 August 2018, version 1.0 on 5 September 2019 | 2.9.5; the only version with all additions (news, 15 December 2026). Steam Deck "verified" since 15 May 2025; also on the streaming service GeForce NOW (news, 11 February 2020) |
+| Windows | Early access 29 August 2018, version 1.0 on 5 September 2019 | 2.9.5; the only version with all additions (news, 15 December 2026). Steam Deck "verified" since 15 May 2025; by one player the shop took the mark back to "playable" at the start of 2026, because it could not be played properly with the pad (N877), and since the repair of 4 February 2026 it is verified again (SteamDeckHQ, February 2026; GamingPCGuru, November 2026); also on the streaming service GeForce NOW (news, 11 February 2020) |
 | Nintendo Switch | 8 October 2020 | By Forever Entertainment; one player, without Spirits of Amazonia |
 | PlayStation 4, Xbox One | 9 June 2021 | Spirits, animals, building update |
 | PlayStation 5, Xbox Series | 14 August 2024 | Up to the Ritual of Flame; anteater and decorations announced for 2027 |

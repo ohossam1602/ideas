@@ -130,7 +130,7 @@ The animals, says the same amateur botanist, are mostly right. **For our game:**
 
 ## Screens as design
 
-The rule was that "everything should be physical" (lead designer, Game Developer). So there are four objects in place of menus, each with its own material: black watch with white digits (`019-watch-with-coordinates-at-sunset.jpg`), spiral book with yellow paper, pencil drawings, handwriting and torn tabs (`003-notebook-eternal-flame.jpg`, `008-notebook-platform-materials.jpg`, `014-notebook-venom-wound.jpg`), bag, paper map (no picture of these two, nor of the wheel, the option menus and the screen at death). What lies over the picture is thin, white and in the corners (`048-airport-radio-room.jpg`). Finds are read as things floating before black: the poster (`038-poster-jake-higgins-assassino.jpg`), the book (`057-jakes-book-spirits-of-amazonia.jpg`). Details: 07.
+Four objects stand in place of menus (why: 07), each with its own material: black watch with white digits (`019-watch-with-coordinates-at-sunset.jpg`), spiral book with yellow paper, pencil drawings, handwriting and torn tabs (`003-notebook-eternal-flame.jpg`, `008-notebook-platform-materials.jpg`, `014-notebook-venom-wound.jpg`), bag, paper map (no picture of these two, nor of the wheel, the option menus and the screen at death). What lies over the picture is thin, white and in the corners (`048-airport-radio-room.jpg`). Finds are read as things floating before black: the poster (`038-poster-jake-higgins-assassino.jpg`), the book (`057-jakes-book-spirits-of-amazonia.jpg`). Details: 07.
 
 ## Effects
 

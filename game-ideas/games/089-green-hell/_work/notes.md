@@ -118,7 +118,7 @@ From the 1,988 Steam reviews read in full (N1 to N1000 negative, P1 to P987 posi
 
 ## 07 controls and options
 
-- No key to drop a thing directly, the notebook has no search or scrolling (N436, 2022). Alt = whole stack, hold Shift = dash (P506). Auto-sort hidden among the keys (P698).
+- No key to drop a thing directly, the notebook has no scrolling (N436, 2022). Alt = whole stack, hold Shift = dash (P506). Auto-sort hidden among the keys (P698).
 - Mouse faster sideways than upwards (N70, N272, N610); P908 sets the ratio to a third by hand.
 - Blur: no switch of its own; the slider for the width of view governs it, players say, quoting the makers (N515, N541, N549). Start option "-noblur" works (N487, 2022) or doesn't (N158, 2020; N952, 2026). Swinging head can be switched off since 2020-05-07 (news). N952 still sees no options at all in 2026.
 - V-sync forgot its setting (N244, N487; mended 2023-02-21). Key settings lost at updates (P419).
@@ -219,3 +219,5 @@ All from `_work/steam/news.md` (198 posts, read whole, oldest to newest, 2026-12
 - **Players' name:** 029 and 079 were dropped, 055 and 081 covered. Working copies in `_work/sheets/` and `_work/view/` (made before) may still show it.
 - Searches of the first repair brought nothing on: costs of buildings since 2022, warriors in each wave, a full pad list, ranges of the options. reddit.com can't be searched from here.
 - Not used: `rulespal.com`, a board game of the same name whose owner isn't named.
+
+Last check (29 December 2026, checks/089-3.md): 7 small gaps, all mended; codes of 27 reviews corrected (the P reviews of 09-4 and 09-7 were read whole); `counts.md` is the count that holds. The game is done. Still open, in no source we may read: costs of buildings added since 2022, men per wave of the Ritual of Flame, how an anteater is put to sleep, ranges of the options, the real length of a day (sources differ), whether caimans climb. The P reviews of the other points of 09 were not read whole a second time.
