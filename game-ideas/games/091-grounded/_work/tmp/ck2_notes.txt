@@ -1,0 +1,34 @@
+CHECK 2 NOTES (091) - read: order, brief, lead notes, 13 files whole, news whole, changes, ~25 big reviews
+- pictures sheet 1-3 seen: 001 002 004 012 026 028 029 030 031 033 036 044 048 051 071 all ok; 028,029,036,051 were in round 1 -> need 4 new ones
+- quotes: 17 to look at all titles ok. check: form complete
+FINDINGS
+1. 08:122 P742 -> N742 (P742 is good review, nothing on chests). ROW
+2. 00 worst months: May 2022 84.0% missing (0.13 raids!); 03 s11 too. ROW
+3. 06: fungus "hisses" -> news only says "audio cue". ROW
+4. 06 row "By day in the yard" P830 says nothing on music. ROW (check P951)
+5. 09-17 Mosquitoes cites P762,P782 are about wasps -> move. ROW
+6. 00:34 P775 tells THAT progress came over, not how. ROW
+7. 02 armour: N684 names four suits still good in NG+: antlion, widow (bulky), ladybug, roly-poly (sleek); + hats, weapons. Manual names only widow. "heavy" for widow is inference. ROW
+8. 02 black widow: eats own spiderlings -> faster + heals (N828). ROW
+9. 02 Schmector: N836 "final boss": lightning balls bounce, two spiders at once, respawn. check others
+10. gates: N->P625: upper yard needs heat protection; black ant lab bombs; termite chip tier3 axe. 03 has no gate line
+11. wolf spiders die in water P302. check in manual
+12. 02 P415 cement "steps" -> structures; P490 cement, feathers, mud
+- P827? stump lab door needs manager card (N750)
+13. rule missing: animals that can't swim DROWN: P306 (ladybug fell in pond, drowned), P302 (wolf spider dies in puddle) vs P95 Feb 2021 (spider dives after you). -> 01 "How animals fight"
+14. Assistant Manager: P938 group died again and again (other side of P498 "1 of 10"); P427 bring many arrows
+15. Bratburst: P290 ant eggs -> bombs; P427 fungus -> sausage bombs. 02 Thrown row
+16. P95 in 06 "beep Raw Science": P95 tells of a WARNING of danger from the wrist device - check P87
+17. N814+N828 black widow: web, spiderlings, eats them, then faster; 5 blows a second
+18. N814: achievement all cards changes with the loop
+19. 03:17 P433 says nothing of habits -> P703, P781?
+20. picture 034 = fire ants (index: apart from the plain red ants) but 02:87 cites it for RED worker ant. ROW
+21. N629: tier 4 weapons AND armour "after the second run of NG+" - other voice to loop 4; 12 table. ROW
+22. drinks named: Worker's Comp (+2 planks, once), Hedge Lord (P55) missing 02 s5
+23. clay ramps P930, P490 missing in building parts; ghosts
+24. 06:8 "uneasy in caves" no source; P938 "uneasy at the right moments", P703 calm at base, tense vs spider
+25. pictures 034 047 052 066 022 042 seen: all right
+26. bandage "quick healing" wrong: N144 5%, N225 joke, N445 barely heal
+27. P302 insect hammer needs spider fang; N880 cabbage 1 hour; N814 card achievement per loop
+28. store: recommended OS Windows 11 missing in 00
+DECISION: GAPS ~8, all with rows. Report: checks/091-2.md. rows file ck2_rows.md
