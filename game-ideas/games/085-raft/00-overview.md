@@ -1,6 +1,6 @@
 # Raft: overview
 
-How to read this manual: **N123** is a negative and **P123** a positive Steam review from the saved sample (all 999 negative and 993 positive ones were read). (news, date) is a post of the makers on Steam. (Steam, 2026-12-25) is the saved store, community or achievement page of that day. The mark **°** stands behind a name that I translated or made up as a short label, because the game's own name was not found in the saved material. Websites could not be opened from this computer, so wikis, press and the makers' own site are missing (see `12-sources.md`).
+How to read this manual: **N123** is a negative and **P123** a positive Steam review from the saved sample (all 999 negative and 993 positive ones were read). The date Steam shows for a review is the day it was begun; many were rewritten later (list in `12-sources.md`). (news, date) is a post of the makers on Steam. (Steam, 2026-12-25) is the saved store, community or achievement page of that day. The mark **°** stands behind a name that I translated or made up as a short label, because the game's own name was not found in the saved material. Websites could not be opened from this computer, so wikis, press and the makers' own site are missing (see `12-sources.md`).
 
 ## Facts at a glance
 
@@ -39,7 +39,7 @@ How to read this manual: **N123** is a negative and **P123** a positive Steam re
 | Players in the game at once | 6,851 on 2026-12-25 at 00:29 | Steam |
 | Players at once at the first launch | More than 100,000 (title only: *new steam survival hit raft smashes past 100000 concurrent players*, GamesRadar) | search result, page not opened |
 | Award | Steam Award 2022, "Better With Friends" | P547, P549, P924 |
-| Press scores | not found (no press page could be opened) | - |
+| Press scores | not found. PC Gamer and Shacknews wrote reviews, Metacritic and OpenCritic have pages (titles only), but none could be opened | search results |
 
 **Mood by month** (good reviews in per cent of all of that month, saved review history): 75 % in July 2018, 65 to 73 % in August and September 2018, when nothing new came; 91 % in November 2018 after large islands and new modes; 76 to 81 % in quiet months of 2019; 90 to 96 % from November 2019 to the end of 2021 with the first story chapters; 92 % in July 2022 with 10,986 good and 934 bad reviews after 1.0; 97 % in November 2022 with the award (22,212 good, 482 bad); then slowly down to 86 to 88 % from September to December 2026, with no new content since 2022, a higher price in some countries and online trouble.
 
