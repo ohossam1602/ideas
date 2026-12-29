@@ -1,0 +1,15 @@
+p='01-gameplay.md'; t=open(p,encoding='utf8').read()
+def r(a,b):
+    global t
+    assert t.count(a)==1,(t.count(a),a); t=t.replace(a,b)
+r("One can't light a fire in that state (PinDrop), and blocking fails.","One can't light a fire in that state (PinDrop).")
+r("| Warrior | 100 | 2 m | axe or club, throws stones, dodges |","| Warrior | 100 | 2 m | weapon in the hand, throws stones, dodges |")
+r("Guests who come back find their things only if they left properly.","A guest's bag is meant to be saved even when the line drops (repaired on 21 April 2020, news); players still lost things that way (N470, N822).")
+r("| One player | Back to the last save, or at the last bed; part of the bag may lie at the place of death (N286, P253) |","| One player, story | Load the last save, which only the player makes: hours can be gone (P2, P705, N434) |")
+r("| Together | as above; nothing is reloaded |","| Together | Nothing is loaded. Back at the last sleeping or saving place, with less health and the needs half full; things lie where one fell, part of them is gone (news, 7 April 2020; Gamepressure; P407, N432) |\n| Survival alone | Sources don't say it clearly. Players who seem to be alone tell of waking at the last bed, healthy, with tools missing (N365, N286) |")
+r("- **Dying:** back at the last sleeping place with less health; the things lie where one fell, some food is gone (P407); the others lose sanity.","- **Dying:** section 19; the others lose sanity.")
+r("Which things stay behind looks like chance (N675). A screen","Which things are lost looks like chance; fire tools and weapons are named most by those who complain (N675, N432, N470). A screen")
+open(p,'w',encoding='utf8').write(t)
+p='00-overview.md'; t=open(p,encoding='utf8').read()
+r("(a third of a day or more)","(between a quarter and nearly half of a day, by the two measures in 01, section 4)")
+open(p,'w',encoding='utf8').write(t)

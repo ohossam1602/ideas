@@ -1,0 +1,194 @@
+@@@ pindrop-story-locations https://pindrop.gg/green-hell/guides/story-locations
+(read twice; both answers. The list of links to other pages of the site is left out here.)
+FIRST ANSWER. Story locations (per the guide, game version 2.9.5)
+- Abandoned jeep (44W 17S): The Story's fuel can lies beside it. The fuel powers the generator for the elevator at 40W 18S.
+- Lambda-2 stone circle (41W 26S): It sits on a hill above the ropes at 42W 25S. You need the Grappling Hook to reach it.
+- Grappling Hook: The guide places it in the illegal gold mine, with the hook at 40W 14S in one place and the mine at 40W 15S in another.
+- Airport (29W 22S): The climbing equipment and Map B are here.
+- Cenote (27W 24S): The diving equipment is here.
+- Other maps: Map A is at 46W 26S, and Map C is at 26W 34S in the WHA camp.
+SECOND ANSWER.
+| Place | Coordinates | What is there (per page) |
+| Abandoned tribe village | 46W 26S | Map A |
+| Painted rock | 46W 24S | Not stated |
+| Ropes below Lambda-2 | 42W 25S | Ropes on the hill below Lambda-2 |
+| Cartel drug lab | 50W 27S | Not stated |
+| Cartel wharf | 51W 19S | Not stated |
+| Abandoned jeep | 44W 17S | Fuel can (Survival: Grappling Hook instead) |
+| Crashed plane | 40W 24S | Not stated |
+| Elevator | 40W 18S | Generator that needs fuel |
+| Illegal gold mine | 40W 15S | Grappling Hook (hook at 40W 14S) |
+| Collapsed bridge | 37W 20S | Not stated |
+| Lambda-2 (stone circle) | 41W 26S | Reached only with the Grappling Hook |
+| Refugee camp | 35W 26S | Not stated |
+| Airport | 29W 22S | Climbing equipment, Map B |
+| Cenote | 27W 24S | Diving equipment |
+| Ceremonial place | 23W 33S | Not stated |
+| WHA camp | 26W 34S | Map C |
+| Our tent | 28W 34S | Not stated |
+| The fungus | 33W 29S | Not stated |
+| The village Mia called from | 31W 53S | Not stated |
+Quest items: Grappling Hook, fuel can, climbing equipment, diving equipment, Map A, Map B, Map C.
+Objectives, in the order the page lists them:
+1. Jeep/elevator: "Find the way to start the generator"
+2. Lambda-2: "Check Lambda-2 location", then "Explore the jungle to find Grappling Hook", then "Use Grappling Hook to get to Lambda-2"
+3. Gold mine: "Examine illegal goldmine"
+4. Cenote: "Find a way to get down to the cenote."
+5. Airport: "Call for help from the airstrip radio", then "Get back to the airstrip"
+Which tool opens what: Fuel can: powers the generator at the elevator (40W 18S). Grappling Hook: gets you up to Lambda-2 (41W 26S). Diving equipment: found at the cenote (27W 24S), which the objective says you must get down to; the page does not state the exact unlock. Climbing equipment: found at the airport; the page does not say what it opens.
+@@@ gamepressure-diseases https://www.gamepressure.com/green-hell/diseases/z2c85b
+(list of links to the other pages of the guide left out)
+- Leeches: Picked up by walking through moist vegetation. Remove them from the body inspection panel.
+- Worm under the skin: Can happen after sleeping on the ground. Removing it requires a bone needle, which you make by processing a bone. Bandage the wound quickly afterward.
+- Parasites: Caused by drinking dirty water. Not directly lethal, but you need more food to replace lost nutrients. Eating The Unknown mushroom (orange, slightly curved cap, usually on fallen logs) cures it.
+- Food poisoning: Caused by eating unknown plants or undercooked meat. It causes vomiting, dehydration, and nutrient loss. Eating a Water Lily Flower, found on unsafe water, cures it.
+- Open wounds: Result from falls. Bandage them fast to prevent infection. Bandages are crafted from Molineria, a small plant with yellow flowers found across the map.
+- Rash: Caused by ant hills or hives. It lowers sanity but fades after a while.
+- Venom wound: Caused by rattlesnakes and poisonous spiders. Can be fatal. Eating the same mushroom used for parasites removes the venom.
+- Dirt: Not a disease, but it affects health. Eating with dirty hands can cause parasites, and dirt slows wound healing. Washing yourself removes it.
+@@@ gameplaytips-story-walkthrough https://gameplay.tips/guides/5222-green-hell.html
+1. Start: Craft basic tools, then travel upriver to a village.
+2. First brew: Use a bowl and the recipe in your notebook. Gather bark from a large tree near the bowl and find psychotria (red-green herb) nearby. Brew and drink it.
+3. A-2: Travel to coordinate A-2. It's unreachable without a grappling hook.
+4. Grappling hook: Get a jerrycan from the crashed jeep. At the elevator cave, fuel the generator and descend. Take the grappling hook there, then return to A-2.
+5. Second brew: Find the "stonehenge" near A-2, brew, and drink.
+6. Radio and climbing gear: Pass the snake camp and head east to the climbing spot at 32W 25S. Fix the radio by following the yellow cable, take the key, then follow the blue cable to the climbing gear.
+7. Diving: From the airstrip, go southeast to coordinate C-1 and slide down. Get the diving gear and swim the underwater cave. Head southeast to a small sinkhole, descend, and traverse the cave to a swamp.
+8. Optional (good ending): Follow the Omega coordinate to find a mossy tent and collect an infected blood sample, tobacco, bandages, and a poison dart frog. Treat the poisoning, rest in the nearby tent, then use the frog in the machine to get the cure.
+9. A-1: Go to coordinate A-1, brew the third potion, and pick up the grappling gun.
+10. Final stretch: Reach coordinate H, follow the trunk bridge downward to coordinate Psi, and brew the fourth potion to finish.
+Cave Shroom Sidequest: From the largest village, which has the fourth ritual bowl, travel to 34W 34S. Navigate the cave to 32W 32S and collect the cave mushroom. The source doesn't explain what the mushroom is used for.
+The source is a 2019 guide, and some comments say parts have changed since, such as iron tool upgrades and tribal spawning behavior.
+@@@ gameplaytips-crafting https://gameplay.tips/guides/7370-green-hell.html
+Crafting: Open Inventory (Tab), choose the crafting icon on the right, place materials on the cloth-covered rock, and confirm. You can also use the C menu wheel. Large items on the ground can be crafted via right-click.
+Armors: Leaf Armor: banana leaf, 2 rope. Stick Armor: banana leaf, 3 sticks, 2 rope. Bamboo Armor: banana leaf, 3 bamboo sticks, 2 rope. Bone Armor: banana leaf, 3 bones, 2 rope. Armadillo Armor: banana leaf, armadillo shell, 2 rope. Metal Armor: banana leaf, 3 metal armor casts, 2 rope.
+Bandages: Leaf Bandage: Molineria leaf. Ash Dressing: leaf bandage, ash. Tobacco Dressing: leaf bandage, tobacco leaf. Honey Dressing: leaf bandage, honeycomb. Lily Dressing: leaf bandage, plantain lily leaf. Goliath Dressing: leaf bandage, goliath birdeater ash.
+Axes: Stone Axe: stick, small stone. Stone Pickaxe: stick, stone blade, rope. Axe: stick, 2 small stones, rope. Blade Axe: stick, 3 stone blades. Bone Axe: stick, 2 bones, rope. Metal Axe: stick, metal axe cast, rope. Metal Pickaxe: stick, metal blade cast, rope. Obsidian Axe: stick, obsidian stone, rope.
+Blades: Stone Blade: 2 small stones. Stick Blade: small stone, 2 small sticks, rope. Bone Knife: bone, rope. Obsidian Blade: small stone, obsidian stone, rope. Metal Blade: metal blade cast, rope.
+Bows: Bow: long stick, rope. Bamboo Bow: long bamboo stick, rope. Arrow: small stick, 2 feathers. Metal Arrow: small stick, 2 feathers, metal arrowhead cast, rope.
+Fishing: Fishing Rod: long stick, 2 feathers, rope, Brazil nut shell. Bamboo Fishing Rod: long bamboo stick, 2 feathers, rope, Brazil nut shell. Fish Hook: fish bone. Bone Hook: bone needle.
+Tools: Coconut Bidon: coconut, rope. Hand Drill: stick, small stick. Hand Drill Plank: small stick, plank. Tribal Firestarter: stick, 2 rope. Fire Bow: small stick, small stone, plank, bow. Weak Torch: stick, rope. Torch: stick, rope, wood resin.
+Spears: Weak Spear: long stick. Four Pronged Spear: long stick, 2 small sticks, rope. Bamboo Spear: long bamboo stick. Four Pronged Bamboo Spear: 2 small sticks, long bamboo stick, rope. Stone Spear: long stick, stone blade, rope. Bone Spear: long stick, bone, rope. Metal Spear: long stick, metal blade cast, rope. Obsidian Spear: long stick, obsidian stone, rope.
+Molds: Armor Mold: empty mold, melted iron ore, stick. Arrow Mold: empty mold, melted iron ore, arrow. Axe Mold: empty mold, melted iron ore, stone axe. Blade Mold: empty mold, melted iron ore, stone blade.
+@@@ kosgames-soa-walkthrough https://kosgames.com/green-hell-spirits-of-amazonia-walkthrough-19856/
+The page doesn't include its coordinates as text. They appear only in screenshots.
+Map 1: Burn Pedro, your carrier, and check the radio. Get the map from the uppermost room of the steamer. Reach the village and gain 800 trust through these actions: Return children to the village: 30. Bandage wounded natives in the caves: 30. Burn corpses: 20. Free captives in large camps: 30. Destroy camps: 40 for large, 5 for small. Complete legends: 100. Take the herbs from the leader, brew them over a fire at the bowl, and pass the test by growing the correct plant with water drops for each injured native while keeping predators away. You receive a Trust Token piece.
+Map 2: Go to the cave's right side and collect the map and antenna, which may be in a basket or box. Reach the new village and gain 800 trust. Complete the bowl ritual: kill the 3 animals shown on the stones. Failing changes the animals. Receive another Token piece. Take the antenna from the pickup truck, install it on your boat, and use the radio.
+Maps 3 and 4: Climb down the rope, show the Tokens to the boy, and ride his rope to the next area. Climb up and get the 3rd and 4th maps at the airport. Drop down to the 3rd village and gain 800 trust. Complete the bowl ritual: catch 3 perch, then 3 small fish, then 3 aravana, while avoiding piranhas. Receive the final Token piece, then pick up the 5th map from the tent. Go to the marked spot on Map 4 and talk to the peaceful spear-carrying native.
+Map 5: Collect 3 tree resin from dead trees. Return to Map 1, jump into the hole, pass the mini cave, turn left, and cross Snake's Pass. At the yellow-circled face, a warrior says you must prove yourself by making improved Trust Tokens in the Moon Cave furnaces. Radio Mia and inspect the boat. Build a structure to tip the ship, patch the left-side holes with resin, then right the ship by cutting the rope. Find the 3 Moon Caves circled in blue. Place a small fire under each furnace and insert a unique Token piece. Return the improved Tokens to the totem next to the yellow-circled warrior. Use the new bowl to complete a ritual of defeating enemies without dying while fog closes in. Run to the opened passage when you hear Mia. Watch the party cutscene, meet the leader Kiwini, and take the mushrooms in the cave. Exit via the lowered rope to Map 2's right side, return to the ship, and interact with the steering wheel to reach the ending.
+@@@ pindrop-crafting-calculator https://pindrop.gg/green-hell/crafting/calculator
+The page doesn't contain the full data. It says the calculator covers 80 crafting recipes and 118 constructions, but only two entries include ingredients: Rope: 9 Liana -> 9 Rope. Small Shelter: 26 Palm Leaf, 9 Rope, 8 Long Stick, 2 Log. Raw-material version: 26 Palm Leaf, 9 Liana, 8 Long Stick, 2 Log.
+The page also names these items without listing their ingredients: Stone Spear, Stone Pickaxe, Fire Bow, Campfire, Fishing Rod, Bow, Arrow, and Water Filter.
+@@@ pindrop-weapons https://pindrop.gg/green-hell/weapons
+Data on the page (Green Hell 2.9.5). The item table of the game has a "Durability" field, but the page says the game code never reads it, so it isn't shown. 40 damaging weapons and tools, 35 in the ranked list.
+Weapons ranked by hits to kill a Jaguar (300 health, body hit, skill 0, melee). Damage is per hit against animals. "Uses" is the lifespan at full wear, counted from hits alone.
+| # | Weapon | Dmg/hit | Skill | Uses | Jaguar hits |
+| 1 | War Club | 75 | Two-handed | 200+ | 4 |
+| 2 | Heavy Stone Axe | 35 | Two-handed | 100+ | 9 |
+| 3 | Metal Spear | 35 | Spear | 100+ | 9 |
+| 4 | Modern Axe | 35 | Two-handed | 100+ | 9 |
+| 5 | Tribal Axe | 35 | Two-handed | 100+ | 9 |
+| 6 | Aztec Weapon | 28 | Axe | 200+ | 11 |
+| 7 | Machete | 28 | Machete and club | 200+ | 11 |
+| 8 | Professional Axe | 28 | Axe | 200+ | 11 |
+| 9 | Rusty Axe | 26 | Axe | 100+ | 12 |
+| 10 | Rusty Machete | 26 | Machete and club | 100+ | 12 |
+| 11 | Tribal Spear | 25 | Spear | 100+ | 12 |
+| 12 | Bone Spear | 24 | Spear | 100+ | 13 |
+| 13 | Metal Axe | 24 | Axe | 100+ | 13 |
+| 14 | Obsidian Spear | 24 | Spear | 200+ | 13 |
+| 15 | Bamboo Spear | 23 | Spear | 200+ | 14 |
+| 16 | Metal Pickaxe | 23 | Pickaxe | 100+ | 14 |
+| 17 | Axe | 21 | Axe | 100+ | 15 |
+| 18 | Blade Axe | 21 | Axe | 100+ | 15 |
+| 19 | Bone Axe | 21 | Axe | 100+ | 15 |
+| 20 | Obsidian Axe | 21 | Axe | 200+ | 15 |
+| 21 | Stone Pickaxe | 20 | Pickaxe | 100+ | 15 |
+| 22 | Stone Spear | 20 | Spear | 100+ | 15 |
+| 23 | Obsidian Bone Blade | 19 | Blade | 100+ | 16 |
+| 24 | Stone Axe | 19 | Axe | 100+ | 16 |
+| 25 | Bone Knife | 18 | Blade | 200+ | 17 |
+| 26 | Four Pronged Bamboo Spear | 18 | Spear | 100+ | 17 |
+| 27 | Four Pronged Spear | 18 | Spear | 100+ | 17 |
+| 28 | Stick Blade | 17 | Blade | 100+ | 18 |
+| 29 | Weak Spear | 17 | Spear | 100+ | 18 |
+| 30 | Metal Blade | 16 | Blade | 100+ | 19 |
+| 31 | Obsidian Blade | 16 | Blade | 200+ | 19 |
+| 32 | Stone Blade | 16 | Blade | 100+ | 19 |
+| 33 | Tobacco Torch | 10 | Torch | 100+ | 30 |
+| 34 | Torch | 10 | Torch | 100+ | 30 |
+| 35 | Weak Torch | 10 | Torch | 100+ | 30 |
+Side by side: War Club / Heavy Stone Axe. Jaguar hits 4 (75 each) / 9 (35 each). Animals 75 / 35. Waraha 117 / 35. Trees 15 / 45. Plants 15 / 76. Iron vein - / 7. Thrown or shot 35 / 32. Uses 200 / 100. Weight 5 kg / 5 kg. Both two-handed.
+Armour (against the Jaguar). One Jaguar hit does 7.5 damage with no armour (10 x 0.75). Each piece covers one arm or leg.
+| Armour | Absorbs new / worn | Health | Damage per hit taken | Lasts (hits) |
+| Leaf | 10% / 6% | 3 | 6.75 -> 7.05 | 4 |
+| Stick | 20% / 12% | 12 | 6 -> 6.6 | 8 |
+| Bamboo | 30% / 18% | 20 | 5.25 -> 6.15 | 9 |
+| Bone | 50% / 30% | 50 | 3.75 -> 5.25 | 13 |
+| Armadillo | 70% / 42% | 70 | 2.25 -> 4.35 | 13 |
+| Metal | 90% / 54% | 150 | 0.75 -> 3.45 | 22 |
+| Broken | 10% / 6% | 4 | 6.75 -> 7.05 | 5 |
+@@@ pindrop-food-planner https://pindrop.gg/green-hell/food-planner
+The page shows the top 10 of a filtered list ("Show 30 more (237 left)") plus a few other tables. The full dataset (about 301 food rows plus 64 drinks, brews and soups) is behind the interactive list.
+| Item | Fat | Carbs | Protein | Water | Spoils |
+| Meat soup (Tapir) | 26 | - | 90 | 30 | - |
+| Tapir Meat cooked | 24 | - | 80 | - | 2 game days |
+| Tapir Meat smoked | 22 | - | 75 | - | 4 game days |
+| Meat soup (Capybara) | 22 | - | 72 | 30 | - |
+| Tapir Meat dried | 21 | - | 70 | - | 5.2 game days |
+| Capybara Meat cooked | 20 | - | 68 | - | 2 game days |
+| Meat soup (Peccary) | 15 | - | 65 | 30 | - |
+| Capybara Meat smoked | 18 | - | 64 | - | 4 game days |
+| Capybara Meat dried | 17 | - | 60 | - | 5.2 game days |
+| Peccary Meat cooked | 16 | - | 60 | - | 2 game days |
+Other: Meat soup (Tortoise Meat) fat 5 carbs 5 protein 10 water 30. Cassava Soup carbs 50 water 30. Meat soup (Mud Turtle Meat) 52 fat, top fat food. Brazil Nut 35 fat per 0.1 kg. Bag of Nuts 32 fat. Cassava Bulb cooked 60 carbs, safe when cooked. Cassava Bulb dried 60 carbs. Water (Clean) 100 water. Bone Brew 30 water, cures fever -3, food poisoning -3. Brew (Albahaca Leaf) 30 water, cures food poisoning -3.
+Tapir Meat by preparation: Raw fat 30 protein 100 sanity -5 spoils after 20 game hours, 50% parasites. Cooked 24/80 sanity +5, 2 game days. Smoked 22/75 sanity +4, 4 game days. Dried 21/70 sanity +3, 5.2 game days. Burned 15/50 sanity -2, 2 game days. Spoiled 21/70 sanity -4, 100% food poisoning.
+Cures (levels removed): Food poisoning: Charcoal -1 (costs 5 Sanity), Water lily flower -2, Albahaca Leaf -2, Brew (Ficus Leaf) -3, Brew (Water lily flower) -5, Bone Brew -3, Brew (Albahaca Leaf) -3. Parasites: Indigo Blue Leptonia -2 (dried -2), Copa Hongo -1 (dried -1), Guanabana Fruit -2, Mushroom Soup (Copa Hongo) -1, Mushroom Soup (Indigo Blue Leptonia) -2, Brew (Guanabana Fruit) -2. Fever: Bone Brew -3, Painkillers -5, Marasmius Haematocephalus fresh or dried -1 each, Brew (Quassia Amara Flowers) -15, Mushroom Soup (Marasmius, fresh or dried) -1.
+Hazards and rules: Raw Cassava Bulb always causes food poisoning level 3. Cooked, it is safe. Psychotria, Geoglossum Viride, and spoiled food also cause food poisoning. Most raw meat and fish: 50% parasites. Raw Angelfish, Discus Fish, and Red Crab cause food poisoning instead. Unsafe water: 20% parasites. Dirty water: 80%. Boiling makes either clean. Food poisoning drops one level every 60 game minutes. Parasites do not fade on their own.
+Drain rates (per game day awake, Low / Normal / High): Fats 22.7 / 30.2 / 37.8. Carbohydrates 37.8 / 50.4 / 63. Proteins 30.2 / 40.3 / 50.4. Hydration 60.5 / 80.6 / 100.8. On Normal, a full bar lasts about 139 real minutes for Fats, 83 for Carbs, 104 for Proteins, and 52 for Hydration. Parasites multiply the three food bars by 1.8 per level.
+@@@ pindrop-animals https://pindrop.gg/green-hell/animals
+The page gives health, damage, reach, map spawn counts, and harvest drops. It does not give behaviour, habitat, tameability.
+| Animal | HP | Dmg | Reach | Map spawns | Harvest drops |
+| South American Rattlesnake | 10 | 5.05 | 1.3 m | 157 | Rattlesnake Meat x2 |
+| Scorpion | 5 | 5.05 | 1 m | 145 | - |
+| Brazilian Wandering Spider | 5 | 5.05 | 0.25 m | 119 | - |
+| Mouse | 5 | - | - | 98 | - |
+| Peccary | 60 | - | - | 98 | Peccary Meat x3, Bone x4 |
+| Poison Dart Frog | 5 | - | - | 85 | - |
+| Goliath Birdeater | 5 | 10 | 1 m | 81 | - |
+| Armadillo | 160 | - | - | 78 | Armadillo Meat x1, Shell x1 |
+| Green Iguana | 20 | - | - | 77 | Iguana Meat x2 |
+| Cane Toad | 5 | - | - | 72 | - |
+| Capybara | 60 | - | - | 72 | Capybara Meat x4, Bone x5 |
+| Caiman Lizard | 15 | - | - | 62 | - |
+| Tapir | 80 | - | - | 55 | Tapir Meat x6, Bone x4, Tapir Skull x1 |
+| Red Crab | 5 | - | - | 52 | - |
+| Red-Footed Tortoise | 1000 | - | - | 44 | Tortoise Meat x1 |
+| Three-banded Armadillo | 120 | - | - | 36 | Three-banded Armadillo Meat x1 |
+| Baby Tapir | 25 | - | - | 25 | Tapir Meat x3, Bone x2, Baby Tapir Skin x1, Tapir Skull x1 |
+| Puma | 300 | 8 | 2.4 m | 22 | Big Cat Meat x2, Bone x2 |
+| Black Caiman | 200 | 50 | 2.25 m | 14 | Caiman Meat x4, Bone x4 |
+| Jaguar | 300 | 10 | 2.4 m | 14 | Big Cat Meat x2, Bone x2, Cat Fangs x1 |
+| Albino Caiman | 450 | 50 | 2.25 m | 1 | Caiman Meat x4, Bone x4, Paw of Albino Caiman x1 |
+| Ha'kra | 300 | 55 | 2.4 m | 1 | Big Cat Meat x2, Bone x2, Cat Fangs x1, Ha'kra Tail x1 |
+| Giant Anteater | 120 | 20 | 2 m | - (anthills only) | Giant Anteater Meat x4, Bone x5 |
+Waraha (hit with their weapon's damage, which the page doesn't list):
+| Kid | 100 | weapon | 2 m | - |
+| Waraha Hunter | 80 | weapon | 2 m | Human Meat x3, Bone x4, Bird Feather x4 |
+| Waraha Spearman | 120 | weapon | 3 m | Human Meat x3, Bone x4 |
+| Waraha Thug | 350 | weapon | 3 m | Human Meat x4, Bone x4 |
+| Waraha Warrior | 100 | weapon | 2 m | Human Meat x3, Bone x4, Bird Feather x4 |
+Map spawns count pins on the animals and rare animals map layers. Giant Anteaters and Armadillos appear through anthills instead.
+@@@ pindrop-where-to-find https://pindrop.gg/green-hell/where-to-find
+Grappling Hook. Story: W40 S14, at the Gold mine. Height 61 m. Pick-up, one in the world. Survival: W44 S17, at the Jeep wreck. Height 125 m. Pick-up, one in the world. Spirits of Amazonia: no Grappling Hook in its scenes. Climbing ropes are used instead. Used at the 13 grapple points in Story mode.
+Grappling Hook Gun: W25 S31, in Story and Survival.
+Obsidian Stone: 6 always lie in the world. 46 are random slots in crates around the steamboat at W36 to W37, S42 (in each mode). Each slot has its own chance of holding the item.
+Items listed without locations: Fiber, Campfire Ash, Charcoal, Bone, Rope, Wood Resin, Compost (fertilizer).
+The page says plants, mushrooms, resin, Brazil nuts and many bones appear on spots the game chooses during play. They grow on dead trees, giant trees, or random plant spots, and the page gives no pins for them.
+Totals: 444 items have at least one source. 506 fixed items are placed in the scenes at the start of each new game. 1,237 slots belong to random loot (crates, bags, mounds, shelves) or bird nests.
+@@@ pindrop-map https://pindrop.gg/green-hell/map
+(also read: https://pindrop.gg/green-hell/map/landmarks and https://pindrop.gg/green-hell/map/villages ; both give only these counts, the pins themselves load as an interactive map)
+Total: 3,260 markers across 27 layers. Data source: Green Hell client files, version 2.9.5. Creator: PinDrop, an unofficial fan-made site not affiliated with Creepy Jar. Post dated Dec 23, 2026: 78 legend stones, 22 blueprint spots, and a mode switch (All, Story, Spirits of Amazonia, Survival).
+Landmarks 21. Villages 4. Waraha camps 58. Rituals and machines 12. Caves 102. Grapple points 13. Climbing ropes 13. Legend stones 78. Audio recorders 11. Notes and letters 64. Maps 12. Chests and mounds 85. Weapons and tools 41. Food and medicine 148. Materials 326. Blueprint spots 22. Camp structures 60. Beds and hammocks 18. Clean water 14. Unsafe and dirty water 103. Poisoned water 27. Fishing spots 182. Waterfalls 28. Water lilies 216. Anthills 194. Animals 1,381. Rare animals 27.
+@@@ pindrop-guides https://pindrop.gg/green-hell/guides
+Nine guides: Grappling Hook Location; How to Make a Spear (Stone Spear from 1 Long Stick, 1 Stone Blade, 1 Rope); How to Make Fire (Hand Drill from 1 Stick and 1 Small Stick); Campfire Ash (1 ash per Charcoal); How to Make a Fishing Rod (Long Stick, Rope, 2 Feathers, Bowl); Story Locations (Jeep 44W 17S); Best Axe (Heavy Stone Axe at 45 damage to trees); Best Armor (Metal Armor at 90%); Best Weapons (Heavy Stone Axe at 35 damage per hit).

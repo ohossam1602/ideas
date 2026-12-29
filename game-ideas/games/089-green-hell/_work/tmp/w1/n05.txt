@@ -1,0 +1,363 @@
+
+- A new hunting tribe, the Un’garaca, and new activities including healing and drums
+- A dangerous new enemy
+- Enemies beware! Jake can now equip a wicked 2-handed axe!
+- New animals - the black panther and small tapir
+### 2021-06-22 The Spirits Of Amazonia - Part 2 Update
+Hi Adventurers!
+In Part 1 of the Spirits of Amazonia expansion, you stepped back into the main protagonist Jake’s shoes as he befriended an Amazonian tribe for the first time. In Part 2, the journey that was started continues with more content from interesting new Tribal Legends to new animals and fully revised map areas.
+- New Area in The Spirits of Amazonia mode with new Village, Legends and activities
+- Hard mode is now available in The Spirits of Amazonia
+- New Enemy - Thug
+- New Threat - Tribesmen patrols
+- New Weapon - Tribe Axe
+- New Animals - Black Panther and Baby Tapir
+- New construction - Drums
+- Fixed - SoA singleplayer save converted to multiplayer is not usable
+- Fixed - No cooldown for Groups and Patrols in Challenges
+- Fixed - Turning off Tribes in custom mode turns off the puma and jaguar as well
+- Fixed - Tribes do not react on headshot of their partners
+- Fixed - Player can scroll to 5th Weapon using mouse wheel
+- Fixed - Gamepad icon is present in custom mode without plugged in controller
+- Fixed - Tribes in Village are immune to changing volume
+- Fixed - Many strings in Turkish appear small ingame
+- Fixed - Issues with terrain and collisions on map
+- Fixed - Various typos
+Thank you for your support!
+### 2021-06-22 Now broadcasting: Survive Green Hell - Spirits of Amazonia Part 2
+Survive Green Hell - Spirits of Amazonia Part 2 with FightingCowboy
+### 2021-06-25 Patch V.2.1.1 Hotfix Notes
+Hotfix Patch: V.2.1.1 is live now! We would like to thank you all for your support, bug reports and feedbacks. More fixes are being worked on!
+- Fever has a limit of 10 stacks now
+See you in Hell!
+### 2021-07-14 Patch V.2.1.2 Hotfix Notes
+Hotfix Patch: V.2.1.2 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Fixed - Fixed duplicating Tribes and Patrols
+- Fixed - Turning off Tribes in Custom Mode no longer turns off Pumas and Jaguars as well
+- Fixed - Player can no longer place ghosts inside pre-built structures
+- Fixed - No weird sound can be heard when pausing the game during a dialogue
+- Fixed - AIs no longer walk underwater in some places
+- Fixed - Tribesman from small camps are no longer standing when not being attacked
+- Fixed - Leeches no longer disappear from limbs while still reducing sanity
+- Fixed - Quassia Amara flowers are now visible in Dryers
+- Fixed - All slots in Dryer can now be usable after Quassia Amara is put there
+- Fixed - The kindling icon no longer stays on the weapon slot after starting the fire
+- Fixed - AI's can now reach all parts of Cartel and Harbor locations
+- Fixed - Fixed TPP animation for Tribal Axe when crouching
+- Fixed - Reputation for healing Wounded tribe is no longer doubled
+- Fixed - Fixed animation for Tribal Axe when jumping from the TPP
+- Fixed - Fixed animation for invisible radio when observing in TPP
+- Fixed - Fixed attack animation when hitting object above waist level
+- Fixed - Elder voice have now larger range for Co-op Players
+- Fixed - Tribal Axe has now smoother animation when hitting tree
+- Fixed - Radio no longer disappears from the Player’s hand during the first dialogue if Player holds any weapon/tool
+- Fixed - Fixed LODs of Fire from toxic wastes
+- Fixed - All AI camps have now proper structures
+- Fixed - Amount of Infolog messages for a joining player is reduced
+- Fixed - Drums respond quicker to players input
+- Fixed - Poisoned Water no longer deals damage to Player
+- Fixed - Fever has now limit of 10 stacks
+- Fixed - Fixed FPP idle animation when holding Tribal Axe
+- Fixed - Drums don’t have additional Triggers when built in co-op from Notebook
+- Fixed - New TPP Low stamina animation for tribal axe
+- Fixed - Drums no longer give the 'In use' prompt
+- Fixed - Tribal Axe draw distance is increased
+- Fixed - Hunter ranged attack fixed
+- Fixed - Blocking Thug's attacks with spear no longer causes hands to stay in a block position during knockback animation
+- Fixed - Player can now use the 'Harvest' option no matter where the animal corpse rolled
+- Fixed - Fixed low stamina state idle animation for Tribal Axe
+- Fixed - Player no longer receives double effects when moving in the Poisoned water
+- Fixed - Player can now repeatedly attack objects with continuous attacks
+- Fixed - Player should be able to collect all toxic wastes
+- Fixed - Tribesman no longer disappear and duplicate in Small Camps after reload
+- Fixed - Frame rate limit locked to 30FPS no longer causes knockback to push player twice the distance
+Thank you for your support!
+### 2021-07-28 Patch V.2.1.3 Hotfix Notes
+Hotfix Patch: V.2.1.3 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Fixed - Additional fixes for duplicating Tribes (also for existing save files)
+- Fixed - Fixed Tribe Weapons hanging in the air in co-op games
+- Fixed - Player's input no longer can get blocked when receiving damage while drinking
+- Fixed - Game no longer crashes when Player saves the game with a lot of unfinished construction ghosts
+- Fixed - Game no longer crashes when starting a game when using a Controller
+- Fixed - Fixed Weapon UI on Controller sometimes not loading in properly
+- Fixed - Credits can now be skipped using the Controller
+- Fixed - Fixed a stuck cursor appearing on screen when disconnecting Controller
+- Fixed - Bow can now be shot without pressing LT every time on Controller
+- Fixed - Fixed baby Tapir body not being visible to co-op Players in some situations
+- Fixed - Drink option is now gone from empty water containers
+- Fixed - Fish can no longer be caught using traps in poisoned water
+- Fixed - Player is no longer able to water plants using poisoned water
+- Fixed - Shaking off bees animation can no longer play during knockback animation
+Thank you for your support!
+### 2021-08-30 Hotfix v2.1.4(Release Candidate) available on public_test branch!
+We have prepared a special build with many fixes and HUD scaling for you to check out!
+Where to find it? On our PUBLIC TEST BRANCH!
+How to change the branch on steam?
+- Go to your library
+- Right-click Green Hell and choose properties
+- Go to the last Tab ‘Betas’
+- Now from the expand menu choose branch 'public_test'
+All the issues should be written in this part of the forum
+This is a developer’s build, there are no debugs BUT! there is a debug console!(left bottom corner) If you have anything pop up choose ‘OPEN LOG’, save the text file and send it over to support@creepyjar.com with the save file you were playing on and with an info what were you doing when it happened.
+- HUD can now be scaled up and down
+- Fixed - Potential performance improvements
+- Fixed - joining to a Player that was inside tent in WHA Camp was broken
+- Fixed - joining to a Player that was in a Dream was broken
+- Fixed - some missing SOA2 translations
+- Fixed - Inputs in menus did not reset resulting in sometimes entering wrong sub-menu
+- Fixed - Player couldn’t throw torches
+- Fixed - Sitting with Firestarting tool prevented stamina regeneration before inserting fiber
+- Fixed - Throwing a Spear at fish did not increase Spearfishing skill
+- Fixed - Knocking down Wasp Nest did not increase Archery/Spear/Throwing skill
+- Fixed - Cooking infusions did not increase Cooking skill
+- Fixed - Empty Bowls and Liquid Containers did not show UI in Backpack
+- Fixed - Small Tribe Shelter could not be destroyed with a Spear
+- Fixed - Items with no options in expand menu still show it
+- Fixed - Player got washed during rain when sleeping in beds that have roofs
+- Fixed - Sanity gain message was inconsistent with other stats
+- Fixed - Most variants of Discus Fish and Angelfish bodies did not have an outline
+- Fixed - Water collector worked under a roof the same as without it
+- Fixed - Player’s Armor did not hide during bandaging animation
+### 2021-09-21 Spirits of Amazonia 3 - Schedule Update
+### 2021-10-15 Green Hell VR - New Steam Page!
+Dear Adventurers!
+Check out Green Hell VR brand new Steam Page.
+Green Hell VR is not just a simple port of Green Hell or a mod for Green Hell to include VR mode. It is a separate game which contains many changes to provide better integration and playstyle for the VR systems, and the all-surround experience really resembles the one of being stranded in the Amazon jungle.
+Wishlist and follow the game to receive newest updates and behind the scenes content from our friends from Incuvo.
+See you in a new depth of Hell!
+### 2021-11-16 Patch V.2.1.4 Notes
+Hotfix Patch: V.2.1.4 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Multicrafting - Player can now craft multiple items by using the +/- buttons
+- HUD scaling - Player can now increase and decrease HUD size
+- Downward swing angle changed from 40° to 60°
+- Fixed - Controller input could not be set without using M&K
+- Fixed - Cooking infusions did not increase Cooking skill
+- Fixed - Confusing Campfire challenge goal
+- Fixed - Items with no options in expand menu still show it
+- Fixed - No skip button in cutscene on some resolutions when using a controller
+- Fixed - Several missing translations in SoA part2
+- Fixed - Some decorations did not spawn correctly
+- Fixed - Joining to a Player that was inside tent in WHA Camp was broken
+- Fixed - Joining to a Player that was in a Dream was broken
+- Fixed - Sometimes Brazil Nut could not be picked up
+- Fixed - Player couldn’t throw torches
+- Fixed - AI sometimes ignored construction collision
+- Fixed - Player was able to give poisoned water to wounded tribes
+Thank you for your support!
+### 2021-11-22 Patch V.2.1.5 Hotfix Notes
+Hotfix Patch: V.2.1.5 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Fixed - Keybinds reset after closing the game
+- Fixed - Space in Backpack is blocked after using the multicraft feature
+Thank you for your support!
+### 2021-11-24 Green Hell & Medieval Dynasty - Survival Instincts Bundle
+Together with Render Cube/Toplitz Production, we are bringing you the Survival Instincts Bundle!
+Blending life sim design with challenging survival aspects, Medieval Dynasty plunges players into the middle ages, where lives were hard, but a determined handful of villagers is all it takes to build a thriving home and start a dynasty that will endure for centuries. Hunt and farm for food, build a house, start a family and trade to attract more villagers to your growing hamlet. Players can explore, take on quests, interact with NPCs in a beautiful but harsh medieval world.
+Whether you’d like to conquer the
+### 2021-11-26 The 2021 Steam Award Nominations
+The Steam Awards are here once again and this year we would be thrilled to be nominated by you in the Labor of Love category. You can support us by clicking the vote button above!
+In our view, Green Hell is the labor of love, not only ours, but yours as well! You have supported us and helped us evolve the game to the state it is in right now. And we keep on rolling!
+Thank you so much for all the help, love and feedback!
+### 2021-12-09 Patch V2.1.6 is live now!
+Hi Adventurers!
+Patch V2.1.6 is live now!. We have looked into the widescreen user's issues and implemented a bunch of improvements.
+- Backpack and Interface should now scale appropriately to wider aspect ratios including 21:9 and 32:9
+- Enhanced FOV system and its maximum range
+- Game should now ask about controls change after entering any pad input
+- Added 'Save and Quit' option to pause menu
+- Hunting music keeps playing after wounding an animal with bow or thrown spear
+- Not every variant of small fish has a white outline
+- Bandage icons display incorrectly after using HUD scalling options
+- Hotkey for 'Reply' is too far from the icon in Story Mode
+Thank you for your support!
+### 2021-12-10 Patch v2.1.7 Hotfix Notes
+Hotfix Patch: V.2.1.7 is live now! We would like to thank you all for your support, bug reports and feedback.
+- Leeches are hard to take off
+- White outline appears around the treeline on lower graphics settings
+### 2021-12-15 2022 Road Map!
+The year is almost over and we are excited to give you a sneak peek into what's coming for Green Hell in 2022!
+- Spirits of Amazonia Part 3 : The third and final act of the thrilling Spirits of Amazonia story comes to a conclusion and will be free for all owners of Green Hell.
+- Building Update : The existing building system receives a hefty update that will be less restrictive than the current system. The ability to cut through thicker trees—removing obstacles such as stumps and logs—allows players maximum flexibility when placing their buildings. New items such as doors, bridges, treehouses, and more will be added.
+- Animal Husbandry : Become the master of your domain and farm animals for many of your needs. Players will be able to catch, breed, and feed some of the rainforest’s creatures; keep them in custom pens, and—when the time comes—harvest them for the resources needed most.
+More specific time frames for the arrival of updates will come at a later date, so stay tuned!
+### 2021-12-21 Patch v2.1.8 Hotfix Notes
+Hotfix Patch: v2.1.8 is live now! We would like to thank you all for your support, bug reports and feedback.
+- FOV value doesn't change properly for horizons in opened Inspection
+- Tooltips in some menus are too high when using a Controller
+- Game version is not at the bottom of the screen in 21:9 and 32:9
+- Pressing any key on the Keyboard does not prompt the change of input
+- 'Save & Quit' can be used in combat
+- Crash when Ladder is destroyed while it is used by another Player
+- Cooking progress icons are moving with the camera on higher FOVs
+- Notebook is displayed partially off-screen on smaller FOVs
+- Map's coordinates are off-screen after zooming on smaller FOVs
+- Respawn button is covered by warning hint and unresponsive
+Thank you for your support!
+### 2022-01-07 Green Hell & Medieval Dynasty - Survival Instincts Bundle
+Greetings, Survivalists!
+Late in 2021 we teamed up with Render Cube/Toplitz Productions to bring you the Survival Instincts Bundle. For those of you that missed it, we’re bringing it back for a limited time!
+A genre-bending mix of RPG and survival gameplay, Medieval Dynasty follows the journey of a young man determined to take control of his own destiny during the grueling Middle Ages. From a pauper with nothing to his name to a prosperous leader, he will become the master of his domain. Hunt and farm for food, build a house, start a family and trade to attract more villagers to your growing hamlet. Players can explore,
+### 2022-02-21 Green Hell VR Demo on Steam Next Fest!
+Our friends at Incuvo have something exciting to share with you!
+Green Hell VR is participating in this year’s Steam Next Fest and they are releasing a playable DEMO
+(21st February through 28th)
+Check out the demo page below:
+Stay up do date with the development of Green Hell VR :
+Join our Discord
+Follow Green Hell VR on our Twitter
+Like Green Hell VR Facebook Page
+And find Green Hell VR anywhere else!
+NOTICE : This early demo build has issues with optimization and requires a high-end PC. The final version will be significantly more optimized and improved!
+### 2022-03-09 Spirits of Amazonia Part 3 - Coming March 29
+We are pleased to reveal that the last part of the Spirits of Amazonia is coming soon!
+You will need to prove yourself worthy to join the Spirits of Amazonia.
+The mysterious journey reaches its conclusion in an all-new region featuring new Tribal Legends, a new village, rituals, and more.
+Find out how Jake's story prequel ends on March 29, 2022.
+### 2022-03-17 Green Hell & Medieval Dynasty - Survival Instincts Bundle
+Greetings, Survivalists!
+Early in the year we've teamed up with Render Cube/Toplitz Productions to bring you the Survival Instincts Bundle. For those of you that missed it, we’re bringing it back for a limited time!
+A genre-bending mix of RPG and survival gameplay, Medieval Dynasty follows the journey of a young man determined to take control of his own destiny during the grueling Middle Ages. From a pauper with nothing to his name to a prosperous leader, he will become the master of his domain. Hunt and farm for food, build a house, start a family and trade to attract more villagers to your growing hamlet. Players can
+### 2022-03-29 Spirits of Amazonia Part 3 - Available now!
+Dear Adventurers,
+The wait is finally over and we are proud to announce that you can explore the mysteries of Spirits of Amazonia 3 NOW!
+In Part 1 of the Spirits of Amazonia expansion, you’ve stepped back into Jake’s shoes as he befriended an Amazonian tribe for the first time. Part 2 continued the journey, introducing a new hunting tribe, new animals, and new weapons while propelling you even deeper into the epic Amazonian mystery. Looking ahead to part 3, Jake’s adventure comes to its thrilling conclusion. See below for more details:
+- Jake’s journey with the Spirits of Amazonia reaches its epic end
+- Introducing the Habukku, an Amazonian fishing tribe
+- Three ritual arenas—themed for each of the tribes
+- A new region with lots of locations to explore
+- 4 new legends
+- A brand new AI, the centipede
+- 2 new activities, 2 new weapons, a new pottery mechanic, and more
+- Items can be added to crafting by left clicking them while holding lCtrl
+- Small animation changes
+- And many fixes
+Thank you so much for your support. We can’t wait to hear what’s your favourite feature from Spirits of Amazonia 3!
+### 2022-03-31 Patch v2.2.1 Hotfix Notes
+Hotfix Patch: v2.2.1 is live now! We would like to thank you all for your support, bug reports and feedback.
+- Sometimes cannot give item to Fisherman after loading save
+- Player can die in multiplayer during dialog with Rope Kid
+- Iron Ore does not save on Pottery Table
+- Centipede model can stay on Player
+- Fisherman automatically finishes giving reputation on Tourist difficulty
+- Running Kids can duplicate in loaded coop games
+- Cannot finish constructions placed under Tribe camp buildings
+- Translation fixes
+- Big Clay Bowl now displays properly in multiplayer
+Thank you for your support!
+### 2022-04-13 Patch v2.2.2 Hotfix Notes
+Hotfix Patch: v2.2.2 is live now! We would like to thank you all for your support, bug reports and feedback.
+- Proper dialogue icon is now displayed when talking through the radio
+- Background of notes on stones are now properly displayed on ultrawide resolutions
+- Players should not be able to swim out of the fishing arena
+- Birds no longer land in the air at Airport location
+- Parrots, toucans and butterflies now work properly in new locations
+- Caimans no longer clip with the terrain while moving
+- The Yabahuaca guard is now louder
+- Added a sound when arena fish is picked
+- Added option to disable automatic input detection
+- Removed redundant sound when reading stones in the final area
+- Removed collision that blocked cave entrances
+- Crafting sound is now played properly when using pottery table
+- Drowning sound is no longer played when the player gets low oxygen in fishing arena
+- Arena progression HUD no longer displays on the final arena
+- Fades in and out work properly before and after arena waiting screen
+- Players are no longer able to die during dialogues
+- Removed redundant microscope model from the game world
+- Water drops longer fall out the mushroom in planting arena
+- Fixed Notebook Cage Trap recipe
+- Players are no longer stuck at the black screen if they join the game during the final arena
+- States of construction ghosts now replicate properly in multiplayer sessions
+- Items near the hot river are now spawn properly
+- Resolved the issue with game saves not loading properly
+- The gap between ritual furnace and the ground has been fixed
+- The tribal axe is now more responsive
+- Multiple graphical fixes in various locations and the new jungle area
+See you in Green Hell!
+### 2022-05-31 Green Hell PCVR is releasing on June 9th!
+Dear Adventurers,
+Together with our friends from Incuvo, we’re excited to let you know that the Green Hell VR version on Steam will launch on the 9th of June !
+Check out the newest trailer here:
+And if you’d like to discover Jake Higgins story in a new, immersive way - thanks to the VR version - wishlist the game now:
+Can't wait to see you in Green Hell VR!
+### 2022-06-09 Green Hell + Green Hell VR bundle is out now on 20% discount!
+Dear Adventurers,
+Today is a big day for us and our friends at Incuvo - their Green Hell VR port has been just released on Steam! Let’s see their newest release trailer:
+We heard from the players who've already spent time in Jake Higgins boots on PC, that they would like to rediscover his adventures in PCVR. For all of you, there's a special “Complete the set” bundle offer :
+Starting this exact minute - till 22th June - you can grab Green Hell + Green Hell VR bundle in a special 20% off discount . But wait, there is more! If you decide to get the bundle until 16th June, you can acquire Green Hell VR with an additional 10% launch discount .
+See you in the virtual reality, Adventurers!
+### 2022-07-10 Meet Tenebris, our real-life newly-adopted capybara!
+Have you ever wondered why capybaras are so cool? We have, for quite a long time.
+This is the reason for our special way of celebrating today’s #CapybaraAppreciationDay – by sponsoring Tenebris, a capybara living in Łódź-based Orientarium ZOO!
+This adoption put us in contact with ZOO staff. Now we can discover even more about the capybaras’ daily routine and expand our knowledge about our exotic friend.
+If you would like to know more about Tenebris , please visit our website .
+### 2022-07-18 Celebrate Steam VR Fest with the Green Hell + Green Hell VR bundle
+Dear Adventurers,
+Steam VR Fest has officially started and we wanted to celebrate it with our friends at Incuvo !
+They have exciting news to share with you about the Green Hell VR - a new Challenge Mode Update which adds to the game Challenges, Achievements and more!
+Check out their newest accolade trailer :
+Green Hell VR is not only on a 20% discount but now you can also buy it in a bundle with Green Hell itself! Starting now until 1st August, you can grab Green Hell + Green Hell VR bundle in a special 20% off discount . If you would like to hop in Jake Higgins shoes but in VR, then don’t wait and click down below
+See you in the virtual reality, Adventurers!
+### 2022-08-01 Animal Husbandry update is out now!
+Dear Adventurers,
+Today we’ve changed the rules of Green Hell - at least, a bit. From now on, Jake Higgins can build an animal pen and breed three animals: capybara , tapir and peccary !
+To capture those beautiful creatures a new weapon - the Blowpipe - will come in handy. With the use of the blow darts imbued with the Poison Dart Frog venom you can put your catch to sleep, unharmed.
+And as you’ve probably guessed, in order to become friends with the captured animal you’ll need to put some effort into it! As you put the animal into its pen and take care of it by feeding and cleaning the place, you’ll gain its trust. When your herd is happy, you can see it grow in numbers! Enjoy the company of both parents and their cute newborns. And the most important thing - the animals will respond to your whistle, and you’ll be able to PET THE ANIMAL .
+Animal Husbandry update also adds a beekeeping mechanic , so now, besides plants and meat, you’re able to harvest a premium snack of the Amazonian jungle: honey !
+- An entirely new mechanic: Player now can tame capybara, peccary and tapir
+- A new weapon: The Blowpipe - to catch a capybara, a peccary or a tapir, you gotta shoot 'em with poison darts that will put it to sleep. Other animals and threats will also fall asleep (forever…)
+- Taking care of your animals: supply them with fresh food and water, tidy up their pen so they won’t get sick. And if they trust you, they’ll let you PET THEM
+- Breed animals: If you’ll lead female and male animal feel good in their pen, you can be suprised with a newborn
+- Beekeeping: complete your farm with beehive, then colonize it with the queen bee and enjoy one of the rarest snacks of the jungle - honey
+- New constructions: Animal Pen, Beehive, Feeding Trough, Water Trough, Frog Stretcher
+Thank you so much for your support. We can’t wait to hear what’s your favourite feature from the Animal Husbandry Expansion!
+### 2022-08-08 New Hotfix v.2.3.1 is live now!
+Hotfix Patch: v.2.3.1 is live now! We would like to thank you all for your support, bug reports and feedback.
+- The Player should see the 'follow' icon on an animal from a greater distance
+- Animals will continue to follow the Player after being pet
+- All villagers in all SOA villages now hold and use proper items
+- Petting an animal should not cause blocking the Player's input
+- The Player can now obtain live animals from the Snare Trap
+- It is no longer possible to place the Animal Pen on the construction roofs
+- Petting an animal now increases Sanity and Trust
+- The Player is no longer able to harvest honey from a Beehive without getting stung
+- Animals should no longer stop eating/drinking in co-op sessions
+- Bees nests should now properly replicate in co-op sessions
+- Animals should no longer be able to escape from the Animal Pens
+- The 'Call' action key-bind can now be changed
+Have you pet your capybara yet? ;)
+### 2022-08-29 New Hotfix v.2.3.2 is live now!
+We’ve just released the newest Hotfix v.2.3.2, mostly focused on improving the game balance after the Animal Husbandry Update, plus some small fixes. Thank you for all the feedback concerning animal droppings, feeding, and gaining animals’ trust (and Jake’s sanity as well), both in single player and multiplayer sessions. Like through our whole journey through the jungle, your feedback served as a compass on how Green Hell should work! See the full patch notes below:
+- The animation of being stung doesn't loop while being close to multiple beehives
+- The weight of the Queen Bee item has been adjusted
+- All assets in the Story Mode 'good ending' final cutscene are now displayed properly
+- Animals should no longer escape or disappear from the Pen
+- HP of animals no longer resets after a reload
+- Right clicking on Expand Menu no longer causes Jake to aim with the Blowpipe
+- Changing weapons when holding a Kid no longer causes errors
+- Error occuring when approaching the Altar from 'Poisoned Water' legend has been fixed
+- Animals' trust no longer stops increasing in multiplayer sessions
+- Cooldown of gaining Trust by petting an animal no longer resets after a reload
+- Cooldown of gaining Sanity by petting an animal no longer resets after a reload
+- Controller inputs no longer get blocked after skipping the Tutorial
+- Animals no longer despawn from the Pen after a reload
+- Guanabana fruit can now be fed to animals
+- Tied Animals no longer duplicate after being killed in a multiplayer session
+- Animal droppings found in the jungle now spawn properly
+- Animals no longer randomly lose trust when walking in the Pen
+- The Queen Bee item no longer disappears when dragged out of inventory
+- The rate of Animal Droppings being spawned inside the Pen has been reduced
+- Animal are now able to escape the Pen when the door is open
+- It is no longer possible to endlessly increase Blowgun skill by shooting at a Honeycomb
+- The errors which occured on leaving the game while carrying an animal have been fixed
+- Animals should now require less food to survive
+We hope you’d be able to find some time to wander through the jungle with your improved and best jungle pet: the capybara!
+### 2022-09-05 A day to celebrate!
+Dear Adventurers!
+Today is the third anniversary of Green Hell 1.0 release !
+Thank you for your continuous support & feedback - improving Green Hell would not be as efficient as it is with your aid.
+Would you raise a coconut bowl with us?
+### 2022-09-12 The new Achievement Update 2.3.3 is available now!
+We’ve just released the Achievement Update to Green Hell, which will reward Players for completing the story of all three parts of Spirits of Amazonia. In a sum, there are 28 brand new achievements to be earned!
+It’s very unlikely to miss any of them if you’re planning to play all three parts for the first time. And if you’ve already finished all the parts of the Spirits of Amazonia series, you’ll get most of them by just loading your saved game. However, there are three achievements dedicated solely to the Animal Husbandry update, so if you haven’t groomed your capybara family, now it’s the best time to do so.
+We hope that hunting trophies in the jungle will be more fun now! Try to get them with your friends, since – starting today – Green Hell is 30% off!
+Creepy Jar
+### 2022-09-14 New Hotfix v.2.3.4 is live now!

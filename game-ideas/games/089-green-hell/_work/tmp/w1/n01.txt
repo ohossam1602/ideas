@@ -1,0 +1,585 @@
+
+### 2018-07-15 Green Hell - Language availability
+Hello everyone!
+We here at Creepy Jar truly appreciate everyone’s interest in the game from all around the world.
+With such a varied audience, we would like to address the topic of languages in which Green Hell will be released.
+At Early Access Launch the following languages will be available:
+English (Audio & Subtitles)
+French (Subtitles)
+Italian (Subtitles)
+German (Subtitles)
+Spanish (Subtitles)
+These languages will be available for the full launch:
+Czech (Subtitles)
+Dutch (Subtitles)
+Finnish (Subtitles)
+Japanese (Subtitles)
+Korean (Subtitles)
+Norwegian (Subtitles)
+Polish (Subtitles)
+Portuguese (Subtitles)
+Portuguese-Brazil (Subtitles)
+Russian (Subtitles)
+Simplified Chinese (Subtitles)
+Swedish (Subtitles)
+Traditional Chinese (Subtitles)
+Turkish (Subtitles)
+We can’t provide any exact dates yet, but some of these languages may even be added in the first few weeks of Early Access!
+Some of you may notice that even our native language of Polish won't be available for the Early Access launch day. As part of our dedication to releasing a game that we’re proud of and that you will enjoy, we need to take the time to ensure that we won't release an unpolished and buggy version of the game. We hope you’ll stay along for the ride and want to thank each and every one of you for your support thus far.
+Creepy Jar Dev Team
+### 2018-07-24 Green Hell Early Access Date Announcement
+We are excited to announce that their first-person, psychological survival simulator, Green Hell will be hitting Steam Early Access on August 29th, 2018! Set in the uncharted depths of the sweltering Amazon rainforest players will be challenged at every turn in a desperate quest for survival. From the harsh rainforest environment to its wild inhabitants, the player may never know friend from foe until it’s too late. Check out the all new Green Hell Early Access trailer!
+Upon the Early Access release, players will be able to dive into a full one half of the final map, encounter five dangerous and hostile creatures, and learn how to inspect their bodies for all kinds of wounds, infections, and parasitic nasties. Not only that, they can get a sneak peek into the Story Mode with a fully voiced over tutorial introduction.
+Beginning its journey with a huge amount of content, Green Hell players can also look forward to updates containing new tribal enemies, cool new death animations, a water update introducing diving and fishing, and even more languages beyond the initial offerings of English, French, Italian, German and Spanish. Stay tuned for more updates on Green Hell’s development roadmap!
+﻿Key Features
+Realistic Survival Simulator - Green Hell puts great focus on realism in both its world building and gameplay. Everything that is crafted or built is necessary for survival, and was consulted on with experts. The Amazon is not a typical forest; threats are literally crawling under your skin.
+Psychological Thriller - Waking up in the middle of the Amazon with no recollection of how you got there or how you’ll get out, the hardest battle you’ll face is the fight against yourself and your weaknesses and fears.
+Fully Alive Amazon Rainforest - Every effort has gone into recreating the lush world of the Amazon in painstaking detail. An exotic and dangerous place, this jungle is filled with many hazards beyond predators including toxic plants, illnesses and infections, all waiting to bring the player to their demise.
+Body Inspection - Dangers lurk around every bend but they also live under your very skin. Paramount to your survival is checking your body for parasites, infections, and wounds. Take care or suffer the consequences.
+---
+A big thank you to everyone who has shown their excitement for the game, we look forward to providing you with more updates leading up to the early access launch!
+### 2018-08-09 Green Hell Survival Guide - Water
+Hi everyone!
+It's hard to believe that there's a little under 3 weeks until the early access launch!
+As we count down, we want to share some small insights into the game, so we came up with our Survival Guide series.
+Check out the first one here:
+We know you have a lot of questions and we'll be answering them as best we can here leading up to, and post launch.
+Thank you all for your interest in Green Hell and we'll see you soon.
+### 2018-08-22 Green Hell Survival Guide - Hunger and Food
+Hi everyone!
+Only one week until the early access launch!!! Wow, how does the time fly by so fast?
+We're here today to share the 2nd Survival Guide which shows you some of the complexities of the hunger mechanics in the game.
+Check it out here:
+Also make sure to check out the first one about water if you missed it:
+----
+We know you have a lot of questions and we'll be answering them as best we can here leading up to, and post-launch.
+### 2018-08-31 Patch - V.0.1
+Hey everyone,
+New languages are now available:
+- Chinese traditional
+- Chinese simplified
+- Portuguese
+- Portuguese(Brazilian)
+- Russian
+HotFix changes:
+- Notebook text scale issue should be fixed
+- Sanity notifications are now displayed along with cause of loss
+- Worm under skin texture reworked, so it’s easier to spot
+- Random Tribe attacks are temporary disabled, as their where ruining the experience for many. They will be reworked in future updates. (Hallucinations will still occurs)
+- Fixed popup text when trying to load a game
+- Fixing missing letters in French,Italian,Spanish.
+Thank you for your bug reports and feedbacks.
+### 2018-09-07 Patch V.0.1.2
+Hey everyone,
+New patch V.0.1.2 is out!
+New language are now available:
+- Polish
+Below is the list of changes:
+- Crash after loading game with meat on smoker - fixed
+- Game save - difficulty change itself - fixed
+- Added options to invert mouse Y
+- Added mouse sensitivity options
+- Infinite wormhole healing time - fixed
+- Missing maggots on wound after loading game - fixed
+- Night time increased, time no longer speeds up
+- Leeches now occur less frequently but in larger numbers
+- Leeches sanity numbers reworked, giving player time to act
+- Message when drinking from coconut bowl - fixed
+- Squares in backpack display - fixed
+- Drinking from empty bowl - fixed
+- Invisible larvas on tree stump - fixed
+- Invisible eggs - fixed
+- Bird nest on tree - fixed
+- Jeep model - fixed
+- Disappearing Fruits - fixed
+- Outline on dry leaves - fixed
+- Bamboo long stick can now be chopped into bamboo sticks
+- Charcoal weight - fixed
+- Quassia amara infusion now heals fever properly
+- Fish no longer should disappear when backpack is full
+- Some of the items spawning in the air - fixed
+- Added new animation when player is out of stamina in combat
+- Heavy objects are now droped without delay
+- Blocking in starting fire animation - fixed
+- Now you cannot throw without stamina
+- Hallucination could take more than 1 hit - fixed
+- Picking up items with bow in hand - fixed
+- AI are now easier to hit through plants
+- Thrown weapons shouldn’t fly into space now
+- After killing “hallucination” with arrow it no longer remains in the air
+- Item dropping on the ground when crafting- fixed
+- Missing (words) font in chinese language - fixed
+- Text wrapping in chinese language - fixed
+- Small fixes in many languages
+- New audio options
+- Default game volume is now quieter
+- Sound sliders now set proper volume
+- Sounds that wasn't affected by sound volume - fixed
+- Parrots sounds are less aggressive
+- Many bugs with options volume
+- Black screen instead of loading screen - fixed
+- AI Attacks restored on hard difficulty
+- Less hallucination attacks on low sanity
+- Hallucination attacks now occurs on lower sanity level
+- Main menu buttons fixes
+- Game version added in main menu
+Thank you for your bug reports and feedbacks.
+### 2018-09-17 Patch: V.0.1.3
+Hey everyone.
+Patch: V.0.1.3 is live now!
+New stuff:
+- Wide screen support for (21:10,21:9)
+- Key bindings
+- Blocked places that allows to leave the map
+- Expand Menu systematized (always same order)
+- Improved hit reactions
+- Improved visuals of leeches
+- Hint reminding why firestarting failed
+- Speed of sanity drops now depends on difficulty
+- Player now starts with full stats on survival mode
+- Low nutritions no longer block healing process and drain condition
+- Worms, leeches and rash no longer block healing process
+- Decreased palm leaf numbers in raffia tree, it's easier to pick up dry leafs now.
+Fixed:
+- Food processors should work properly when you walk away
+- Fire should work properly when you walk away
+- Pink material of some soups.
+- Decay timer no longer resets after loading game
+- Cooking timer no longer resets after loading game
+- Sometime when sleeping time wasn't moving
+- Fire snapping to stone ring
+- Small fire should work under rack/smoker
+- Animation bugs, when attacked by insects
+- Blocking with spear animation
+- Egg spoiling time
+- No more stick blades in the air after loading the game
+- Rains stopped after new year
+- Bugs with cooking slots
+- Animation blocks in case when you get hit while crafting
+- Carrying Log position
+- Weapon disappearing when getting hit
+- Weapon icon not disappearing when weapon is destroyed
+- Items dropping on the ground when crafting
+- Lack of collision with metal grill
+- Fx position on bamboo filter
+- Bamboo bridge collisions
+- Feather material
+- Small localisation bugs
+- Maggots in soups no longer drop under terrain.
+- Heavy objects disappearing when crafting
+- Missing food poison tooltips
+- Spear block when fishing
+- Jaguar animations
+- Small UI fixes
+- Coconut bidon size
+- Sounds in case when you come back to main menu with low sanity.
+- Peacock bass position in backpack
+- Smaller UI adjustments
+- Other smaller bugs
+Thank you for your bug reports and feedbacks.
+### 2018-09-18 Patch: V.0.1.4HotFix & New Languages
+Hey everyone!
+Hotfix Patch: V.0.1.4 is live now!
+Fixed:
+- Backpack issue with widescreen (21:10,21:9)
+Also we added new Languages:
+- Japanese
+- Korean
+- Thai
+- Vietnamese
+- Czech
+- Swedish
+### 2018-09-19 Green Hell - Road Map
+Hello everyone!
+We understand that many Early Access games are left in limbo with updates that are few and far between. Inspired by our players and community, we are striving to make timely updates that matter, but never at the cost of quality to the game. Taking into account the massive amount of feedback and all the inspiration provided by the community, the full story mode is moving slightly forward to give us the time we need to implement as many suggestions as possible.
+From day one, Creepy Jar has endeavoured to make the best experience possible for our players with the focus being an engrossing, challenging single player game. True to our word, the push to 1.0 will see many requested features come to light but there was one constant request that we could no longer ignore. After polishing Green Hell to be a truly captivating single player game, we will work to deliver a properly instituted co-op mode.
+The Creepy Jar Development Team
+### 2018-10-04 Animal Update - Next Week
+Coming soon...
+### 2018-10-10 Patch: V.0.2.0 is live now!
+More animals, more plants, and more shelter options!
+Hey everyone.
+Patch: V.0.2.0 is live now!
+New stuff:
+- Modular shelters
+- New plants
+- New challenge - Hunter (Hunt down listed animals)
+- New constructions - Stands (Wood storage)
+New Animals:
+- Armadillo
+- Armadillo three banded
+- Bats
+- Brazilian Wandering Spider
+- Caiman Lizard
+- Puma
+- Toucan
+- Red Footed Tortoise
+Changes:
+- Constructions can be destroyed by player
+- Fire can be extinguished by spilling water on it
+- Scorpion no longer can be harvested, body can be cooked
+- Pass out, now correctly work as sleeping on the ground
+- Venom poison time indicator added on HUD
+- New Voice Over when starting fire
+- Harvesting animals now requires blade.
+- Kindling now can be used in fire tool via expand menu
+- Improved sounds of animals
+- Getting injury removes leeches
+- Different sounds for flies for carcass and wasp
+Fixed:
+- Weight of various items
+- Player stucks when crafting during starting fire
+- Some constructions on map not blocking rain
+- Water sources player was unable to drink from
+- After harvesting player crouching
+- Some dressing wasn’t working on wounds
+- Issues with loading saved games
+- Dialogs position on wide screen.
+- Backpack blinking while watch is active
+- AI spawn
+- Items position in hand corrected.
+- Fixed collisions with number of objects.
+- Road visuals
+- After reading a note in Tent text shows when pressing anywhere in game
+- Getting worms when sleeping on hammock
+- Missing panic sound when animal is in snare trap
+- Small fire snap to stone ring which is under construction
+- StoneRing does not increase the length of burning of Small Fire.
+- Few items position in backpack.
+- After respawning Player seems to find less items
+- Multiple construction ghosts can be placed on top of each other
+- starting fire cancel by pressing just before the end block animation
+- Items targeting under constructions
+- Fixed some sounds not reacting on options sliders.
+- Lod ranges fixed for number of models
+- Drop option added for fire in hands;
+- Throwing up animation doesn't work when backpack is opened
+- Performance fixes
+- Localization fixes
+- Number of crash fixed
+- Crash on exit game
+Thank you for your bug reports and feedbacks.
+### 2018-10-26 Patch: V.0.2.1 is live now!
+Hey everyone.
+Patch: V.0.2.1 is live now!
+New stuff:
+- New Sickness - Insomnia
+- Wet and Dry seasons
+- Notepad - Indicators reminding of new entries
+- Backpack - additional slot for blades.
+Changes:
+- Rain - different sound when player is in shelter.
+- Sleeping progress starts after fade out.
+- Mixed multiple sounds of cut leaves touching ground.
+- Information about how many items needs to be placed in ghost.
+- Changed VO when insects bite player.
+- Louder vomiting sound.
+- Load game no longer is present in challenge mode
+Fixes:
+- Cooking slots - adjusted position of lager items
+- Torches now deal damage to AI
+- Fog now affects animal's fur
+- Hitting hidden turtle now keep him scared
+- Multiple roofs now can’t be placed on each other
+- Disappearing spear while exhausted - fixed
+- Player can’t catch worm while sleeping on Log and Bamboo Log Bed
+- Proceed Meat can be eaten after decay time as fresh if eaten directly from construction - fixed.
+- Harvested Stone does not make FX when thrown to water - fixed.
+- Player had difficulties with walking under frame buildings during constructing - fixed.
+- Ropes in frame ghosts are too hard to insert - fixed.
+- Info about built construction overflows from the screen - fixed.
+- Palm roof on Bamboo Frame remains after destroying Frame - fixed.
+- Near-death state grunts are present in a new game - fixed.
+- Click on Resume in pause menu cause the Bow to shoot - fixed.
+- Cuted plants are respawning when the scene is reloaded. -fixed
+- Smoker cannot be placed under the Building Frame - fixed.
+- Weapon Rack can’t be destroyed- fixed.
+- Construction no longer can be destroyed via shooting from Bow at it
+- Broken cooking slots fixed.
+- Infolog now show proper informations after drinking insusions
+- Fish on spear no longer can be destroyed
+- Missing info about parasites stacks.- fixed.
+- Sounds of falling body during passout. - fixed.
+- Game crashes when pressed while holding heavy object - fixed
+- UI fixes.
+- Tons of arrows killing performance - fixed.
+- Animal animations fixed
+- Localization fixes.
+- Save game fixes.
+- Number of crashes fixed
+- A lot of optimizations fixes.
+Thank you for your bug reports and feedbacks.
+### 2018-10-30 Patch: V.0.2.2 Natives Hotfix
+Hey everyone.
+Hotfix Patch: V.0.2.2 is live now!
+Fixed:
+- Fixed problem with tribes noticing and attacking player from long distance.
+- Hunter fight behavior
+- Tribes - no audio problem
+Thank you for patience and feedback
+### 2018-10-31 Patch: V.0.2.3 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.0.2.3 is live now!
+Fixed:
+- Fixed wrong position of items in backpack after loaded game
+- Dryer should now work correctly under roofs
+- Molineria plant spawn rate adjusted (increased)
+Thank you for patience and feedback
+### 2018-12-05 Water Update News
+Good news, adventurers!
+The Water Update will include a new passive mode for those who want to focus on survival, a new map area, new creatures, fishing, diving, and so much more!
+Full patch notes will be available tomorrow along with the update Dec 6 (tomorrow)!
+### 2018-12-06 Patch: V.0.3.0 (Water Update) is live
+Hey everyone.
+Patch: V.0.3.0 is live now!
+As it’s our 2nd big update we would like to thank you all for your support, bug reports and feedbacks. We will now spend more time on steam forum to focus on fixing ongoing issues before we head on to the next big update.
+Enjoy, the Water Update and see you in Green Hell.
+New Animals:
+- Angelfish
+- Discus fish
+- Black caiman
+- Mystery snail
+- Prawn
+- Red crab
+New Features:
+- New Map Area
+- Swimming & Diving
+- Fishing & Fishing Rods
+- New loading screens
+- Death Reason added to death screen
+- New Fish Trap
+- New Prawn Trap
+- New Fishing Rod Trap
+- New Challenge Fisherman
+Rebalanced difficulty levels:
+A Walk In The Park
+- Peaceful mode with no hostile attacks. You can still walk into danger by yourself. Recommended for players who want to focus on building and exploring.
+Welcome To The Jungle
+- Balanced survival experience. Recommended for all players.
+Green Hell
+- Enemies are more hostile, sanity penalties are increased. Recommended for survival experts.
+- Passing out while in water cause drowning
+- Cosmetic changes in player animation
+- Fish behaviour improved
+- Stingray does deal damage and apply poison when stepped on
+- Difficulty description added
+- Rash now blocks healing
+- Rash now last longer
+- Standing in anthill or nest will kill the player now
+- Fish have been re-distributed in water sources
+- Water sources has been adjusted to swimming
+- New Creepy Jar Member added to game credits :)
+- Fixed - Crafted arrows was disappearing if not touched
+- Fixed - Sometimes game blocks spawning some of items and plants
+- Fixed - It is not possible to kill fishes by using melee weapons
+- Fixed - Fish acting as a life when taken from spear by mouse
+- Fixed - Ghost double up when Player save game during construction and load it
+- Fixed - Missing working water in some pounds
+- Fixed - Player is able to put ember on crafting table
+- Fixed - Improper low stamina animation when jumping with bow without arrow
+- Fixed - Hut Shelter setting up
+- Fixed - Weight of pod and shell fixed
+- Fixed - Last two leaves in Palm Roof are very hard to place
+- Fixed - Instead of dying from infection Player become blocked
+- Fixed - Time is not speeded up when Player is holding any kind of weapon/tool while sleeping
+- Fixed - Player is not able to recover if he passed out next to anthill with low health
+- Fixed - Missing FX when drinking water from pond
+- Fixed - Sometimes sound of harvesting animal isn't played
+- Fixed - missing ambient sounds in some places on map
+- Fixed - Jumping in water sound
+- Fixed -Missing info about parasites stacks
+- Fixed -Eaten infolog overlaps
+- Fixed -Missing icon when picking up fish from the trap
+- Fixed - Random save slot instead chosen one is overwritten upon creating new game
+- Fixed - Player may get stuck on sleep screen after loading a save if he died while sleeping
+- Fixed - If Player dies in survival game and chooses game saved on Day 1 of tutorial he spawns in after-tutorial game with crate in hands
+- Few graphic improvements
+- Many performance fixes
+### 2018-12-07 Patch: V.0.3.1 Hotfix is live now!
+Hey everyone.
+Hotfix Patch: V.0.3.1 is live now!
+- Brazilian Nut spawn rate increased, allowing easier access to fishing rods.
+- Fixed - Stingrays were absent in shallow rivers
+- Fixed - Disappearing river in left top corner of the map
+- Fixed - Missing fishing skill in notebook
+- Fixed - Fishing Rod's rope has wrong positioning if player press F while casting
+- Fixed - Tutorial rope cutscene
+Thank you for your support and feedbacks.
+### 2018-12-11 Hotfix Patch: V.0.3.2 is live now!
+Hey everyone.
+Hotfix Patch: V.0.3.2 is live now!
+- Fixed - Invert look didn’t work when swimming & diving
+- Fixed - Changes in key bindings didn’t affect swimming & diving
+- Fixed - Missing buildings and items on “anaconda island” for old saves (before v0.3.0)
+- Fixed - Duplicated bridge ghost after loading the game
+Thank you for your support and feedbacks.
+### 2018-12-12 Hotfix Patch: V.0.3.3 is live now!
+Hey everyone.
+Hotfix Patch: V.0.3.3 is live now!
+- Fixed - Position of bridge leading to new area
+Thank you for your support and feedbacks.
+### 2018-12-14 Hotfix Patch: V.0.3.4 is live now
+Hey everyone.
+Hotfix Patch: V.0.3.4 is live now!
+- Prawn Trap Unlock - now it should correctly appear in notebook
+Thank you for your support and feedbacks.
+### 2018-12-20 Hotfix Patch: V.0.3.5 is live now!
+Hey everyone.
+Hotfix Patch: V.0.3.5 is live now!
+- River shores properly adjusted to spear fishing
+- Some parts of rivers were adjusted to allow safe crossing
+- Brazilian Nut's decay countdown now starts when placed in backpack
+- Campfire's ghost no longer snaps to Stone Ring
+- Fixed - Fish killed by bow, triggered blood splash in backpack
+- Fixed - Fishing Rods did not lose durability during usage
+- Fixed - Fishing Rod's hook/bait slot appeared too late
+- Fixed - Fishing Rod that can be found on the map was not affected by gravity
+- Fixed - Body inspection didn’t work properly, when casting Fishing Rod
+- Fixed - Backpack was unusable during body inspection while holding a Fishing Rod
+- Fixed - Fish-bone was hidden under crafting stone while making hook
+- Fixed - Player was able to go through Caiman freely
+- Fixed - Crabs were moving a bit too fast
+- Fixed - Items disappeared from inventory when closing backpack
+- Fixed - Unlocking Campfire in Notebook
+- Fixed - When Campfire burned out stones disappeared
+- Fixed - Soup/water was not boiling when placed on Stone Ring before igniting fire
+- Fixed - Item stack position was wrong way after rotating item (“the arrows problem”)
+- Fixed - Swimming had no effect on the burning kindling
+- Fixed - FPS dropped significantly when looking in certain direction
+- Fixed - Many crashes
+We would like to thank everyone committed to reporting bugs, leaving their feedback and sending us save files with crashes or fps drops. It’s really helping our team with locating issues and improving the game.
+Thank you for your support.
+### 2018-12-21 Hotfix Patch: V.0.3.6 is live now!
+Hey everyone.
+Hotfix Patch: V.0.3.6 is live now!
+- Fixed – Bowl icon stuck in the middle of the screen
+Thank you for your support.
+### 2018-12-21 Caby holiday!
+We'd like to thank all of you for the support of Green Hell in 2018, and we cannot wait to show you what we have in store for 2019!
+With patch 0.3.6 just pushed out to address some hotfixes, we are taking some time off to recharge and spend time with our families for the holidays.
+We wish you all a very caby (happy) holiday and a fantastic new year! We will see you in January 2019!
+### 2019-01-29 Combat Update - Next Week
+Good news, adventurers!
+Combat Update is just around the corner. Prepare for new human enemy, armor system, human traps, Steam Cloud integration and more...!
+Full patch notes will be available next week along with the update!
+### 2019-02-06 Patch: V.0.4.0 (Combat Update) is live
+Hey everyone.
+Patch: V.0.4.0 - Combat Update - is live now!
+New Features:
+- New Human AI – Spearman.
+- New Traps against Tribal Warriors
+- New Armor System
+- New Challenge – Radio.
+- New AI Behaviors – Patrols and destroying construction.
+- New Tribal paintings and haircuts.
+- New Weapons - Tribal Spear and Tribal Bow.
+- Steam Cloud - Save and language integration. (more info here: )
+- Damage now depends on hit body parts.
+- Changed name of Bonfire to Campfire in Campfire Challenge.
+- Modified model of Small Leaf Pile.
+- Added Bamboo Spear and Hand Drill Board to Notebook.
+- Dots on wounds now appear when picking up wound treatments from Backpack.
+- Language can be change only via Steam settings.
+- Consumption Infolog now contains sanity reduction.
+- Tribe camps spawn more Warahas.
+- Hunters avoid attacking other tribe members.
+- Birds killing is now easier.
+- Improved spear holding.
+- Attacking after block is more responsive.
+- Sleep and Inspection are now unavailable when the character is in the air.
+- Watch cannot be used during inspection.
+- Fixed Tutorial save names.
+- Fixed leeches having collision with some weapons.
+- Fixed minor translation issues.
+- Fixed placement of liquid slots in Water Containers.
+- Fixed Notebook skills descriptions.
+- Fixed empty places in Notebook.
+- Fixed collision issues with Bonfire.
+- Fixed issue with loading not fully built ghosts.
+- Fixed Spearfishing issues.
+- Fixed Tribe spawn points.
+- Fixed AI’s collisions.
+- Fixed several Arrows and Bow issues.
+- Fixed placing two Stone Rings with Small Fire.
+- Fixed possibility of deconstructing the Raft in Challenge.
+- Fixed expand menu options for several items.
+- Fixed several issues with slots in Traps.
+- Fixed Maggots spawners.
+- Fixed Spiders spoiling.
+- Fixed sanity reduction during Worm removal.
+- Fixed Wasp attack animation issues.
+- Fixed Wasp attack exploits.
+- Fixed hands animation during block.
+- Fixed weight of items on crafting table.
+- Fixed audio during Tribe Bow shooting.
+- Fixed Spears blinking issue.
+- Fixed several Hunter’s Bow issues.
+- Fixed aiming reticle during jump.
+- Fixed sleep effects transition issue.
+- Fixed several soup issues.
+- Fixed cancelling ghost during changing weapons.
+- Fixed Leaf Bed collision issue.
+- Fixed shoot during sprint issue with Bow.
+- Fixed durability loss during block.
+- Fixed weapon drops during usage of Weapon Rack.
+- Fixed fish in trap disappearing issues.
+- Fixed coconut as a bidon issue.
+- Fixed position of Spear after taking it from dead animal.
+- Fixed Bow damage.
+- Fixed skill raise on every Axe type.
+- Fixed levitating Arrow issues.
+- Fixed Banana tree destruction.
+- Fixed Cooked Maggots inventory issue.
+- Fixed Small Fire cooking slot issue.
+- Fixed Big Stone disappearing from hands.
+- Fixed ability to take Pots and Bowl with unsafe water to Backpack.
+- Fixed splash sound and animation being played when underwater item was highlighted.
+- Fixed harvest icon underwater display.
+- Fixed pre-built constructions ghosts collision.
+- Fixed Bowl and Soup icons visibility.
+- Fixed Fire Tool Backpack position after opening Backpack during Fire starting.
+- Fixed Player resurfacing after picking up an underwater item.
+- Fixed disappearing Bamboo Bridge ghost after Tutorial.
+- Fixed Backpack’s tabs mix after picking up heavy object.
+- Fixed hitting ground sound after harvest.
+### 2019-02-07 Hotfix Patch: V.0.4.1 is live now!
+Hey everyone.
+Hotfix Patch: V.0.4.1 is live now!
+- Fixed – Tribes visit our camp too often.
+- Fixed – Spearman taunts too rarely.
+- Fixed – Armadillo Shell in backpack is smaller than the shell on actual animal.
+- Fixed – Beds’ sleep triggers are not visible under shelters.
+- Fixed – Spearman’s attacks cannot be dodged to the side.
+- Fixed – Axe blocking is too slow.
+Thank you for your support.
+### 2019-02-08 Hotfix Patch: V.0.4.2 is live now!
+Hey everyone.
+Hotfix Patch: V.04.2 is live now!
+- Fixed – No information in Notebook about fire attracting tribes
+- Fixed – Leaf Armor and Bone Armor have black squares on their models
+- Fixed – Hunter's bow is shaking on his back
+- Fixed – No cancel tooltip on Bows and Spears
+- Fixed – Armadillo’s bleeding to death is too long
+- Fixed – Bow Trap and Spike Trap can be placed underwater
+- Fixed – Tribeman attack sound is played before the actual attack if he needs to change position
+- Fixed – Animals caught by Stone Trap and Killer Trap make panic sounds
+- Fixed – Mighty Camp Challenge crashing when tribe destroys built weapon rack
+- Fixed – Tribal Arrows don't cause bleeding
+- Fixed – Tribal Arrows don't leave a trail when shot from Bow or Bow Trap
+- Fixed – It is hard to place tribe bow trap on slope
+- Fixed – Problems with taking off Armor on loaded saves
+Thank you for your support.
+### 2019-02-18 Hotfix Patch: V.0.4.3 is live now!
+Hey everyone.
+Hotfix Patch: V.0.4.3 is live now!
+- Fixed – Items can be placed in wrong Backpack’s tabs
+- Fixed – Animals from destroyed traps behave as if they are still caught in the trap
+- Fixed – Spearman does not appear when Player’s sanity is low
+- Fixed – Insomnia appearing in infolog instead of Worm when removing Worm
+- Fixed – Stone thrown by Tribe can hit other Tribesmen
+- Fixed – Arrow that deals final blow cannot be taken from AI's body without harvesting
+- Fixed – Player cannot fist-fight when receiving damage
+- Fixed – Bow Trap is triggered by small AI's
+- Fixed – One Arrow is dropped on the ground when save with Bow and Arrow is loaded
+- Fixed – Beehives are not vulnerable to spears
+- Fixed – Armor picked up from limb, changes position for second if not picked directly from slot

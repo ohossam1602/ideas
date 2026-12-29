@@ -1,0 +1,399 @@
+
+### 2019-11-09 Patch: V.1.1.1 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.1.1 is live now!
+- Fixed – Animal droppings are hard to notice
+- Fixed – Default keys in key bindings always work
+- Fixed – Dried Phallus Indusiatus does not stack
+- Fixed – Cannot drink/spill bowls that have 0/100 hydration
+- Fixed – Game crashes when loading specific saves
+- Fixed – Drying timer is not shown for cut down Flowers
+Thank you for your support!
+### 2019-11-10 Additional fix for Hotfix v.1.1.1
+Additional fix for Hotfix v.1.1.1
+- Fixed - Some of the inputs (i.e. expand) do not work after changing Key Bindings
+Thank you for your support!
+### 2019-11-18 Dev Notes
+Hi Adventurers!
+Since the Plant Cultivation update went live we are spending some time checking the bugs and performance issues that our Community has reported, while generating hot fixes.
+We are still waiting for fix for the brews not working properly- but we are aware of the issue.
+We have divided our working team into two groups.
+Expanded Shelters Update: This team has prepared Protoype buildings and are waiting on the programmers to render them useable. In the meantime they are exploring secondary floor access options: stairs, ladder, climbing rope or maybe something else.
+Coop Update: The 3D Artist had finished the Backpack model, our Animators are polishing the Jake model and programmer is…programming. ;)
+Here are some results of their work:
+Be sure to check our Green Hell Tutorial Videos, series started 2 weeks ago and will keep on providing players with usefull tricks and tips
+### 2019-11-27 Steam Awards Nominations
+A huge shout-out to everybody who's been nominating us for Steam Awards.
+May we suggest a certain category that we think suits us?
+🏆 Best Game You Suck At 🏆
+Isn't it what we all went through for the first couple hours of playing? Dying after couple minutes, shouting at poor keyboard and getting back to the jungle?
+Sure, we know some of you were masters right away, but we'd love it if you all could get those votes rolling in!
+You are the Cabiest!
+### 2019-12-02 Dev Notes
+Hey guys!
+We would like to thank everyone who voted for Green Hell in any category on the Steam Awards !
+This weekend the team attended SGC 2019 in Ljubljana and we won the award for Best Indie Game of 2019 .
+Our next Update is almost ready and it includes controller support . We just have to make sure there are no controller related bugs and add proper hints translations.
+Turkish Language is currently being worked on and we hope it will be ready and added with the Expanded Shelters Update.
+Our Expanded Shelters update is currently undergoing testing by our QA Team.
+CO-OP Mode is still in the hands of our programmers & animators. Simple actions are properly animated (so no T-Pose ☹)
+We are currently on time for our internal schedule for CO-OP!!
+Thank you for your support!
+### 2019-12-04 Controller Support Update
+Hey everyone!
+Controller Support Update : V.1.2 is live now!
+Long-awaited Controller Support Update is live! We would like to thank you all for your support, bug reports and feedbacks. See you in Green Hell!
+- New input method - Controller
+- New Options - Toggle Crouch, Run, Watch
+- New Icons
+- Fixed - Cannot change keybind for Deconstruct
+- Fixed - Typos in polish translation
+- Fixed - Patient cards have "Pacient card" typo on triggers
+- Fixed - Large and Small Planting Box drawings in Notebook are blurry on lower texture settings
+- Fixed - Cannot change keybind for Backpack sort
+- Fixed - Cannot unlock Planting Boxes on specific save
+- Fixed - After destroying one of the construction walls whole frame is demolished and new frame can not be placed
+- Fixed - Camera moves along with wheel menu after opening it from Map
+- Fixed - Slot icon are blurry when Textures Quality are on Low
+- Fixed - DAY 1/2/3/32 screens are blurry when Texture Quality is set to Low
+- Fixed - Game crashes when hitting fish caught with Fishing Rod Trap/Stick Trap
+- Fixed - Player stands up when opening expand menu while in crouch
+- Fixed - Game crashes after killing Savage in fist fight
+- Fixed - Player should cycle only between Weapons when using mouse wheel/dpad
+- Fixed - Random crashes when loading saves
+- Fixed - Growth icon is not updated if fruits are picked with open backpack
+- Fixed - 'Mouse Smoothing' Option name does not fit when using a Controller
+- Fixed - Low stamina sounds are triggered twice when Player runs out of Stamina
+- Fixed - ] Mud roof does not have a collision
+Thank you for your support!
+### 2019-12-05 Patch: V.1.2.1 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.2.1 is live now!
+- Fixed – Tooltips text overlapses if the language has many characters
+- Fixed – UI on Ultrawide resolutions can go off screen
+- Fixed – x360 wireless controller not working
+- Fixed – Drinking healing liquids does not reduce effect stacks
+Thank you for your support!
+### 2019-12-16 Dev Notes
+This is the last Developer Notes of 2019 and we here at Creepy Jar would like to thank everyone for the support you have shown us throughout the year!
+Green Hell is the success it is today with the f eedback, suggestions, reviews & help of our awesome Community. Thank you for all the bug reports which help us pinpoint and fix issues.
+Green Hell only launched out of Early Access in September of this year and it's not the end of our journey together. Expanded Shelters, Co-op and a secret Content Update are on the schedule ahead of us, not to mention we'd love to try and implement some of those great suggestions of yours!
+Our Turkish translation will need some more time for polish for being released – those long articles from story mode are exhausting! This week is all about focusing on the Expanded Shelters update so we can get the update solid and out to you guys for the Holidays.
+If you're interested in checking out the PTR build for the Expanded Shelters update, be sure to join our official discord server ( ) to get access to the build information. The build is currently stable, just needs polishing.
+We hope everyone has a safe and Happy Holiday - we shall be updating you guys again when the update drops!
+### 2019-12-19 Expanded Shelters Update - Notes
+Hey everyone.
+Expanded Shelters Update is live! We would like to thank you all for your support, bug reports and feedbacks. See you in Green Hell!
+- New Constructions:
+Side Doorway
+Mud Side Doorway
+Bamboo Side Doorway
+Short Wall
+Short Bamboo Wall
+Short Mud Wall
+Mud Roof With Notch
+Ladder
+Bamboo Ladder
+- Player is not able to walk on Banana and Palm Leaves Roof! Only Mud Roofs are good floors
+- Fixed - Dying in custom Green Hell mode can corrupt all saves slots teleporting Player to empty edge of map
+- Fixed - Combat mode does not stop after killing tribesmen
+- Fixed - Grill Rack snapped to Small Fire with Stone Ring stops working after game reload
+- Fixed - Keybind for Plowing is hardcoded to Q
+- Fixed - Balance spawners under Constructions are still active
+- Fixed - Parrots can push Player
+- Fixed - Reigniting a Torch resets its durability
+- Fixed - Switching between Tourist difficulty save and others heals wounds
+- Fixed - Hands go into ‘holding leaves’ position after inserting Heavy Object into construction
+- Fixed - Stone Ring is placed too high above the ground
+- Fixed - Campfire doesn't light surroundings properly
+- Fixed - Sometimes text on the right side of the Notebook is not centered
+- Fixed - Mud inserted into Mud Roof lacks collision before Roof is completed
+- Fixed - Stands did not have collision with AI
+- Fixed - Sometimes Tapir/Peccary can spawn in water
+- Fixed - It can be hard to insert some items into ghost when building Sheds
+- Fixed - Save Triggers on Shelters’ Roofs are visible from the outside
+- Fixed - Items fall into Shelter Roofs' models
+- Fixed - Sometimes it's impossible to insert Mud Brick into Mud Wall
+- Fixed - Some items have improper weight
+Thank you for your support!
+### 2019-12-23 Patch: V.1.3.1 Hotfix Notes
+Hey Everyone!
+Patch: V.1.3.1 is live now!
+- Fixed - Storage boxes are destroyed when pressing L letter on the keyboard
+- Fixed - Game crashes when loading certain saves
+Thank you for your support!
+### 2020-01-14 Patch: V.1.3.2 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.3.2 is live now!
+- Fixed – Puma/Jaguar runs around trying to reach Player that is standing on a higher floor
+- Fixed – Animal droppings spawn rate is too small
+- Fixed – Storage Box on higher floors have collision under the Roof
+- Fixed – Bamboo Fishing Rod sticks out above the Roof if placed on Weapon Rack under the Roof
+- Fixed – Cannot Place Roofs above Weapon Rack
+- Fixed – Bamboo Dryer/Smoker/Bamboo Smoker can be placed under a Roof
+- Fixed – Constructions placed on Roof can block snapping of Frames on the sides
+- Fixed – Stuck in crouch if overweight happens in crouch mode
+- Fixed – Caiman can kill Player standing on the roof
+- Fixed – Items left on the Roof can drop through it when Player moves far away and returns
+- Fixed – Wall cannot be placed again after destroying Mud Fireside Wall in the middle Frame after reloading
+- Fixed – Cannot interact with water in rivers/waterfalls in area next to Airport
+- Fixed – Leaf roofs covered half of Shed on the floor
+- Fixed – Items from Storage Box can sometimes disappear
+- Fixed – Mud Ceiling of Shed that is placed above ground level has too small raincutter
+- Fixed – Hard to insert topmost Banana Leaf into Banana Roof on Shelter built on a floor
+- Fixed – Player is able to stack items inside Storage Box on top of each other after rotating them
+- Fixed – Items disappear when a stack of them is thrown into full Storage Box
+- Fixed – 3 balance spawners in the air near Grappling Hook
+- Fixed – When raining fire goes out under roof placed only on higher floor
+Thank you for your support!
+### 2020-01-20 Dev Notes
+Happy New Year Adventurers!
+We hope you had a great time with your New Year festivities and are now properly rested! 😉
+We are revved up and moving ahead on Co-op at full speed.
+Here is the screenshot of our QA Team in Co-op Mode:
+Lately we've been seeing many questions about the upcoming cooperative mode: mainly about sleeping and co-op story mode.
+Sleeping: When a player sleeps time will not speed up- energy will rise but much slower. Only when all Players lay down at the same time, the time will speed up to the timing you're familiar with from singleplayer.
+Sandbox Survival mode is the only mode that will have cooperative gameplay. The overall balance to that mode will be adjusted so that the game is sufficiently challenging to engage all players.
+### 2020-02-04 Dev Notes
+Two weeks passed since the last Dev Notes!
+We are working hard to polish the mechanics within our Coop work. The current issue involves spawn rates of items for all players in a session.
+Keep those bug reports coming!
+Reminder for those reporting bugs:
+Before you write a new thread/Discord post, please check if there wasn’t something similar posted recently! Keeping the same issues or similar issues in the same thread will help us establish the severity/scope of the issue.
+When new issues appear out of the blue, remember to verify steam files and reload the game to ensure it isn't a temporary glitch. If the issue persists report it in already existing or new thread in bug reports on Steam, Bug Channel on Discord.
+How to write a bug report:
+- write how to reproduce the issue
+- include as much relevant information as possible: Is it survival or story mode? Which difficulty? How old is the save? Add screenshots!
+If the issue occurs only on one of your saves and no one had the same problem, send us an email with your saved game.
+Here are instructions:
+What issues we are aware of:
+-Bamboo Bridge is already built on some saves
+-Rain inside shelters (only visual issue)
+-Mud mixer resets after walking away
+-Issue adding items to Stack over Stack limit, creating secondary issue in Storage.
+-When Player places a ghost on top of a Mud Roof it gets properly cut off under it.
+-Once Player inserts items into the ghost those parts of the ghost are visible and have collision.
+-Coal stays in the air after destroying the Frame under the Mud Charcoal Furnace.
+-Player cannot shoot through Stands, Smokers, Racks and Walls.
+-Sometimes Sanity tribesmen are spawned in T pose.
+-Weird camera position return after vomiting.
+-Camera looks up when Player goes to sleep.
+-No Fever or Poison reduction info in the Info Log and Effects of Consumption.
+-Cannot sort Storage Box.
+-Maggots become huge when their decay timer runs out.
+-Igniting a torch with low stamina ignites it after stamina regenerates.
+### 2020-02-11 Dev Notes
+For this Developer Notes, I'd like to share some information about cooperation mode and Nvidia GeForce NOW.
+COOP MODE!
+Our work on Cooperative mode continues at a steady pace. Our in game Cooperative Jake testers are playing daily, updating the development team about balance, bugs, crashes and (of course) the fun factor.
+Green Hell cooperative mode will have no in game voice capabilities but will employ in game text chat. The Official Green Hell discord will implement an array of voice lobbies for gamers to utilize when cooperative mode is live, so keep an eye out for Sifner to bring up those channels (and the associated rules) in the future.
+Cooperative mode will be handled in both 'public' and 'private' game lobbies.
+GEFORCE NOW
+GeForce NOW is a streaming service from NVIDIA, which is a similar service to Google Stadia, Microsoft xCloud or PlayStation Now.
+Last week GeForce Now ended their beta phase, making it available to all interested parties (including here in Poland!)
+Using GeForce Now players can launch selected games from their Steam collection on any PC, Mac, TV or Android phone. You won't have to worry about performance as the image is streamed directly from the NVIDIA cloud. You don't even have to re-buy a game you already own - GeForce NOW connects to the Valve platform and will utilize that library directly.
+Because it's still in it's early days, GeForce Now does not work with all Steam games currently.
+However.
+NVIDIA has chosen an array of interesting games to be amongst the first cloud based offerings and we are pleased to announce that Green Hell has been chosen to be amongst this list of starting titles, making it one of the first Polish games to be offered on the service.
+Green Hell within GeForce Now will allow you to survive the dangerous Amazon jungle even on a non-gaming laptop. Details of the free GeForce Now package, as well as information about the optional subscription, are available here :
+### 2020-03-12 Dev Notes - Green Hell Coop Mode Date Reveal! - 07.04.2020 - 10 am PT !
+We are excited to announce that Green Hell Coop mode will be available on April 7,2020!
+Here is our Teaser Trailer:
+Breakdown:
+Cooperation mode will have a max of 4 players under 3 gameplay types: invite only, Steam Friends, and public. Players will be able to invite others to their session via Steam overlay or via friends list.
+The only difficulty that won't be available for Coop is Perma Death Mode (but thats no surprise!)
+We heard your requests for more diversity among your Jake's and we are happy to announce we will be altering the hair & beard colors and styles (in addition to the T-shirt colors) so perhaps you'll feel a little less like a clone 😅
+I n game chat and gamer tags above Players head will be implemented as well.
+Finally! Turkish Translation will be added to Green Hell! <yay>
+Some menus (main menu, pause menu) will be a bit redesigned and adjusted for multiplayer purposes. Same goes for splash screens: Death, Pass out, Sleep.
+New voiceovers - You will hear Jake for your character but every other Players voice will be a new one! :D
+Players will be able to remove leeches from another Player (it is cooperation after all :) ) but you will not be able to add leeches to another player, so don't ask! 😛
+Last but not least! Sifner and his trail guides will be working on tidying the Discord server in the weeks leading to launch, which will include adding voice channels for cooperative play, and some rules & adjustments to ensure that this transition to a post Coop world goes smoothly.
+### 2020-04-07 Co-op Mode Update - Patch Notes
+Hey everyone.
+Co-op Update : V.1.5 is live now!
+- Cooperation added to Survival Mode
+- Cooperation Mode - up to 4 players
+- Players are able to help other Players who passed out
+- Turkish language added
+- Player is able to take leeches off from Co-op’s body
+- Game is saved on Host's chosen Slot
+- Players can now respawn after death in Co-op Mode
+- Items are dropped on the ground upon death
+- Co-op lose sanity when other Player in the session dies
+- Player will lose some of health after respawning
+- Campfire and Stone Ring are now built with 8 Stones and 4 Big Stones instead of 12
+- Logs and Long sticks no longer despawn
+- Pot removed from 1 location. Now present only in Cartel
+- Fixed - Slots in constructions are lost if Player uses "insert" from expand on item that is in another slot
+- Fixed - Partially completed ghosts of Mud modular constructions were not cut off by Roofs
+- Fixed - Bowls are lost if under Water Filter/Collector destroyed by Player/Tribe
+- Fixed - Unnecessary collision on Roof ghosts on Sheds
+- Fixed - South American Rattlesnake's collision elevates Player during the attack
+- Fixed - Spearman can attack Player through Mud Roof
+- Fixed - Wound slot in inspection does not turn green when aimed at with Bandage/Dressing
+- Fixed - Pot in Cartel is sometimes under the Grill instead of on top
+- Fixed - Liquid conflict when adding dirty water to Mud Water Collector filled with rain water
+- Fixed - Lab tent in WHA Camp has trigger on Survival mode
+- Fixed - Top stick in Doorways is easy to miss when building them
+- Fixed - Construction can be build inside Frame Wall/Roofs if their ghosts were previously snapped to higher floor
+- Fixed - Death hint when Player dies with Insomnia is missing
+- Fixed - Large and Small Planting Box had collision on ghosts
+- Fixed - Tribesmen spawned to burning fire attack Ayahuasca Cauldron and Hammocks
+- Fixed - Improper animation of shaking off Bees
+- Fixed - No Bow stretching animation for Hunter
+- Fixed - Bamboo Frame ghost has different rope material than finished Bamboo Frame
+- Fixed - Most items from stack thrown out from inventory don't get dropped in same place
+- Fixed - Dryer changes scale slightly after ghost is completed
+- Fixed - Ignited Torches return for a moment to vertical position after Player stops blocking
+Thank you for your support!
+### 2020-04-09 Patch: V.1.5.1 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.5.1 is live now!
+- Fixed – Bowl icon appears in crosshair after certain action
+- Fixed – Icon of meat stays for Client if meat is taken from the slot/fire burns out before meat is cooked
+- Fixed – Charcoal Furnace progress stops for owner if away before finishing burning
+- Fixed – Left analog stick not working on PS4 Controller
+- Fixed – Crash when Tribe stomp on a Host Spike Trap he dies only for a Client
+- Fixed – Crash for Host when Tribe Patrol spawned near Bamboo Bridge
+- Fixed – Bamboo bow model gets duplicated and fliped after checking smartwatch
+- Fixed – Crash when walking around at Anaconda Island
+- Probable fix for low FPS
+- Probable fix for - Player can spawn at Tutorial location and stay there
+Thank you for your support!
+### 2020-04-15 Patch: V.1.5.2 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.5.2 is live now!
+- Fixed - Performance issues (Unity change from 2018 ver to 2019)
+- Fixed - Bows cannot be used when switched from Spear after using Watch
+- Fixed - Tribes are sometimes invisible to some Players
+- Fixed - "Host left" message screen shows when Player gets DC but Host is still in game
+- Fixed - Crash when loading save some saves
+- Fixed - Mud Forge unlocks only from iron ore stone
+- Fixed - Metal Items dmg rebalanced to feel more powerful
+- Fixed - In Survival logs that would spawn after Dream_2 are missing
+- Fixed - Palm/Banana leaves should be harvested to Small Leaf Pile
+- Fixed - No Stone Ring unlock in Harbor
+- Fixed - Player can climb the Tutorial Rope after it snaps
+- Fixed - Cannot interact with Construction Triggers if they are inside Ambient Zones
+- Fixed - Birds have weird flight patterns
+- Fixed - Hammock is on the ground in 1st Dream
+- Fixed - Mud Forge does not unlock if different Player picked up Mud and mined Iron Ore
+- Fixed - Mud Water Collector does not unlock if different Players unlock required unlocks
+- Fixed - Mia's Notebook is hanging in the Air in 1st Dream
+- Fixed - Balance slightly reworked (macroelements depletion reworked)
+Added Steam Cards!
+### 2020-04-21 Patch: V.1.5.3 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.5.3 is live now!
+- Fixed - No Save&Quit option in Multiplayer games
+- Fixed - Sometimes Client progress was not loaded properly(rejoin was needed)
+- Fixed - Items(also Quest Items like Grappling Hook etc.) disappear after reload if the owner changed between saves
+- Fixed - Saving inventory in case of Client disconnect does not work
+- Fixed - Player always sleeps full time even if waking up earlier
+- Fixed - No cooldown on Sanity penalty when coop dies
+- Fixed - Weapon skills don't level up for Clients
+- Fixed - Killed Tribe Camp can generate combat music for Players
+- Fixed - Nutrients depletion is too high
+- Fixed - Tribes can spawn near Clients
+- Fixed - Logs between 2nd Ayahuasca location and Anaconda Island are not present in Survival on saves from before v 1.5.2
+- Fixed - Mud Forge can stop working when metal is melted far away from Players
+- Fixed - AI attacking passed out Player gives no damage
+- Fixed - No warning that player can't load save from Story in co-op
+- Fixed - Message 'nick: ' in chat should appear after saving the game
+- Fixed - Bridge ghost in Story mode
+- Fixed - Water Filters are not working briefly if different Players pured water and inserted Bowls
+- Fixed - Player is unable to rotate the camera with Backpack open on PS4 Dualshock controller
+Thank you for your support!
+### 2020-04-29 Patch: V.1.5.4 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.5.4 is live now!
+- Fixed - Quest Items don't unlock for Client that was not in session and had saved previous progress
+- Fixed - Crash after exiting the game with heavy objects in hands
+- Fixed - Error When Host walks near Tribal Arrow stuck near Cartel
+- Fixed - Crash for Client with opened Crafting when Host quits game
+- Fixed - Crash when quitting game after moving stacks in Storage Box
+- Fixed - Crash for Client when dying from Sanity Tribe
+- Fixed - Savage changing ownership directly after/during Stone Throw freezes
+- Fixed - Corrupted save with death at start
+- Fixed - Tribes can be stuck after spawning to a Fire with three Players near
+- Fixed - Charcoal Furnace has a smoke effect and wood icon after going far away when it's fired up and going back when it's off
+- Fixed - Mud Forge slot disappears for Host when he goes far away from empty Forge near Client and goes back
+- Fixed - Doubled Dryers after loading save
+- Fixed - Jaguar and Puma spawner cooldown should be longer
+- Fixed - Water Sip Hydration should always be 40
+- Fixed - Items are not stacked properly after Client opens Host's Storage Box for the first time
+- Fixed - Physics of items is significantly different for players
+- Fixed - Unclickable Quit prompt if Client tried to Quit game at the same time as Host
+- Fixed - Host’s respawn point is set to save point when loading game
+- Fixed - Some texts in menus are cut off in certain languages
+- Fixed - Items taken by Player via expand with full Backpack are dropped with Backpack’s scale applied
+- Fixed - Items and constructions are still 'in use' for other Players if Player looking at them paused game
+- Fixed - Obsolete message in infolog on Player connect/disconnect
+We have reached out to Steam Support to help us fix the issues with disconnections. We have potential fix for invisible Tribes but it needs more internal testing. Thank you for being patient!
+Thank you for your support!
+### 2020-04-30 New Green Hell Road Map
+The post co-op mode roadmap contains four upcoming patches to look forward to:
+Co-op Story Mode - Survive Together while experiencing the previously released Story Mode.
+New Constructions - Build new stands in your camp using bamboo logs, sticks, leaves, stones and more.
+Achievements - Get ready achievement chasers! Achievements will be added to Green Hell!
+PVE Mode - Survive Alone... but together in an all-new PVE mode! More details to come!
+Console Editions - Creepy Jar is renewing their commitment to seeing Green Hell on the PlayStation 4 and Xbox One consoles.
+### 2020-05-07 Patch: V.1.5.5 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.5.5 is live now!
+- Potential Fix - Tribesmen are invisible for some Players
+- Fixed - No option to turn off Head Bobbing
+- Fixed - Stopped cooking progress on some saves
+- Fixed - Double Tribesmen in Camps on loaded saves
+- Fixed - AI aggro is not transferred correctly from a passed out Player
+- Fixed - Player cannot pick up item in Inventory if another Player has cursor over item in same space in their Backpack
+- Fixed - Bone Tools are names as Stone Tools in Russian
+- Fixed - Fire snapped to Smokers is partially under the Roof
+- Fixed - Menu options that should be greyed out are not when using a controller
+- Fixed - Sometimes Weapon of Host can be taken from hand by other Players
+- Fixed - Misleading info in chat if Host only opened save menu but did not save
+- Fixed - Stingrays multiply when caught using a Spear
+- Fixed - Wrong info on “blocked by coop” trigger for Mud Mixer
+Thank you for your support!
+### 2020-06-18 Co-op Story Mode Update
+Story in Co-op Mode Update is live! We would like to thank you all for your support, bug reports and feedbacks. See you in Green Hell!
+- Story mode can now be enjoyed in multiplayer by up to 4 Players
+- Save slots for singleplayer and multiplayer games are now separate, giving you 4 slots each! Games started as singleplayer cannot be played as multiplayer and vice versa.
+- Tutorial can now be played separately from Story mode, preparing you for multiplayer
+- Improved game browser with game type/difficulty filters
+- Players now cannot change save slot when saving multiplayer games(this prevents problems with desynchronization of Client’s and Host’s progress)
+- Player names in chat are now displayed in the color of Player’s t-shirt
+- When Mia talks to you through Walkie Talkie or Radio a walkie talkie icon shows up
+- Fixed - Save and quit of Client doesn’t trigger save of other Players
+- Fixed - Time-based processes are not working properly
+Saving game in killbox sends Client to an infinite death loop after rejoin
+- Fixed - Player cannot highlight multiplayer game in Game browser when using a Controller
+- Fixed - Blocked input after certain animations when low on stamina
+- Fixed - Player is able to take a Parrot when other Player harvests it leading to a crash
+- Fixed - Crash when saving game loaded from specific save from Community
+- Fixed - Tribes that killed Player can go to his respawn point after respawn
+- Fixed - No Wood icon on Mud Charcoal Furnace for not owners after one full usage
+- Fixed - Selecting Notebook or Inspection via clicking on wheel menu with Torch equipped cause softlock
+- Fixed - Attacking with torch while simultaneously opening notepad locks the player
+- Fixed - Player can't pour water into Mud Water Filter after co-op
+- Fixed - Some functions does not change buttons when action key is binded
+- Fixed - Attempting to pick up a fish pierced by a projectile while inventory is full results in looped splash fx
+- Fixed - Audiolog text blinks for a split second when a new line begins and Player is far away
+- Fixed - Obsolete option 'singleplayer' in multiplayer in-game 'online visibility'
+- Fixed - Some of HO objects are rescaled when changing owner a few times
+- Fixed - Soups made from anti-parasitic items have very low chance or no chance of removing parasites
+- Fixed - Constructions and items don't disappear during PreDreams
+- Fixed - Construction ghosts don’t disappear during PreDreams
+- Fixed - Lootable items reappear for Host if Client picks them up first alone
+- Fixed - Tribes can have very tiny weapons
+- Fixed - Player can fall through Elevator's floor when harvesting/crafting
+- Fixed - Obsolete 'Green Hell' difficulty Filter in game browser
+- Fixed - It's easy to highlight two options at once in the menus
+- Fixed - Player's name shows in front of you when standing in roughly same spot as them
+- Fixed - Character uses block when backing out from Reading Collectable using
+- Fixed - fx appears too fast when igniting any fire
+- Fixed - Several dialog and Notebook typos in polish
+- Fixed - Various meats from Poison Dart Frog don't trigger Food Poisoning
+- Fixed - Player can slide down to GoldMine and survive
+- Fixed - Shaking animation when opening craft while holding Axe/Blade/Torch with low stamina

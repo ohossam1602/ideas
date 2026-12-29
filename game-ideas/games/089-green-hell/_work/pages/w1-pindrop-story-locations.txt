@@ -1,0 +1,39 @@
+ADDRESS: https://pindrop.gg/green-hell/guides/story-locations
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+(read twice; both answers. The list of links to other pages of the site is left out here.)
+FIRST ANSWER. Story locations (per the guide, game version 2.9.5)
+- Abandoned jeep (44W 17S): The Story's fuel can lies beside it. The fuel powers the generator for the elevator at 40W 18S.
+- Lambda-2 stone circle (41W 26S): It sits on a hill above the ropes at 42W 25S. You need the Grappling Hook to reach it.
+- Grappling Hook: The guide places it in the illegal gold mine, with the hook at 40W 14S in one place and the mine at 40W 15S in another.
+- Airport (29W 22S): The climbing equipment and Map B are here.
+- Cenote (27W 24S): The diving equipment is here.
+- Other maps: Map A is at 46W 26S, and Map C is at 26W 34S in the WHA camp.
+SECOND ANSWER.
+| Place | Coordinates | What is there (per page) |
+| Abandoned tribe village | 46W 26S | Map A |
+| Painted rock | 46W 24S | Not stated |
+| Ropes below Lambda-2 | 42W 25S | Ropes on the hill below Lambda-2 |
+| Cartel drug lab | 50W 27S | Not stated |
+| Cartel wharf | 51W 19S | Not stated |
+| Abandoned jeep | 44W 17S | Fuel can (Survival: Grappling Hook instead) |
+| Crashed plane | 40W 24S | Not stated |
+| Elevator | 40W 18S | Generator that needs fuel |
+| Illegal gold mine | 40W 15S | Grappling Hook (hook at 40W 14S) |
+| Collapsed bridge | 37W 20S | Not stated |
+| Lambda-2 (stone circle) | 41W 26S | Reached only with the Grappling Hook |
+| Refugee camp | 35W 26S | Not stated |
+| Airport | 29W 22S | Climbing equipment, Map B |
+| Cenote | 27W 24S | Diving equipment |
+| Ceremonial place | 23W 33S | Not stated |
+| WHA camp | 26W 34S | Map C |
+| Our tent | 28W 34S | Not stated |
+| The fungus | 33W 29S | Not stated |
+| The village Mia called from | 31W 53S | Not stated |
+Quest items: Grappling Hook, fuel can, climbing equipment, diving equipment, Map A, Map B, Map C.
+Objectives, in the order the page lists them:
+1. Jeep/elevator: "Find the way to start the generator"
+2. Lambda-2: "Check Lambda-2 location", then "Explore the jungle to find Grappling Hook", then "Use Grappling Hook to get to Lambda-2"
+3. Gold mine: "Examine illegal goldmine"
+4. Cenote: "Find a way to get down to the cenote."
+5. Airport: "Call for help from the airstrip radio", then "Get back to the airstrip"
+Which tool opens what: Fuel can: powers the generator at the elevator (40W 18S). Grappling Hook: gets you up to Lambda-2 (41W 26S). Diving equipment: found at the cenote (27W 24S), which the objective says you must get down to; the page does not state the exact unlock. Climbing equipment: found at the airport; the page does not say what it opens.

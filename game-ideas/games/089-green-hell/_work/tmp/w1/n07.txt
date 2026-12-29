@@ -1,0 +1,273 @@
+
+In order to take part in the Storage & Transportation Pre Update Beta (PUB), you'll need to:
+- If you still can't see the GH_PUB branch after typing the code in, please restart the Steam client and try again. Please note that you won’t be able to move saves between your main game and PUB.
+We’re still waiting for your feedback in comments, in the dedicated thread , at support@creepyjar.com, and on #beta-tests on Green Hell Discord server !
+Stay sane on the treetops,
+### 2023-08-17 Storage & Transportation Update is coming on August 28!
+Hello Adventures,
+You might have heard about our update plans through the Pre-Update Beta and now, after a few weeks of your meticulous testing and of our even more diligent improvement to the new features we are so happy to finally announce that the official release of the S torage & Transportation Update to Green Hell will go live on August 28!
+What can you expect from the new update?
+See below for a list of all the new additions to come in the latest update:
+- Sled - A new addition for transporting heavy objects that won’t fit in your Backpack! Players can put two different types of Heavy Objects into one Sled for transport.
+- Elevator - A new, much easier way of transporting heavy resources to both your base's upper floors and Tree Houses.
+- Shelf - Introducing a new universal storage option where you can store and display most of the items from your Backpack excluding weapons and sticks.
+- Hanging Shelf - Now you can add more storage space with the first wall add-ons. Adding shelving onto walls will free up space for players elsewhere in their houses.
+- Small Storage Basket - An improved version of the Small Stone Stand, the Small Storage Basket can hold various types of objects: Stone, Obsidian Stone, Charcoal, Bone, Plank, etc.
+- Large Storage Basket - Similar to above, an improved version of the Big Stone Stand that can hold various types of heavy objects such as Big Stone, Green Coconut, Mud Brick, etc.
+- Significant changes in storage:
+- More universal Stands and Storage: One universal Leaf Stand can store both Banana and Palm Leaves. This also applies to the Log Stand, the Stick Stand, and the Long Stick Stand.
+- New Bamboo versions of Stands: Every storage construction now has a bamboo version.
+- Increased capacity of Stands: Some older Stands, such as the Rope Stand, now have extended capacity.
+- Improved item storing & removing mechanic: Players can now place an item in storage with a single button push and take it out with another.
+- Removed animation delay for picking up items: Players no longer have to wait for an animation to complete to pick up another item. The faster one clicks, the faster one picks!
+In just less than two weeks you’ll be able to put all the improvements to the test. But until then... stay sane on the treetops!
+Join Green Hell community on Discord:
+### 2023-08-28 Storage & Transportation Update is out now!
+Dear Adventurers!
+The Storage & Transportation Update is officially live and available for free for all Steam players!
+As many of Green Hell’s most experienced players know, efficiency is of the utmost importance if you want to survive in the Amazon jungle. To stay efficient, your base needs perfect space management which improves the process of gathering the necessary food supplies or materials. In addition, every trip across the rainforest puts you in untold danger, so why make more trips than is needed?
+Storage and Transportation patch will help you with that, so just check out what's new:
+Sled
+A great tool for transporting heavy objects. What’s more, you can put up to two different types of Heavy Objects in one Sled.
+We know how much players like to build vast and complex bases. Resources near the base may quickly run out and you have to go deeper and deeper into the jungle for materials. We decided to speed up material transport by adding sleds, to help our players spend more time building and less time running around for materials.
+Elevator
+Treehouse or multi-story villa, the elevator is the new easier way of transporting heavy resources up and down.
+In the last building update, we added new construction to build a treehouse. We noticed that transporting a large amount of materials to the upper floors using a ladder is inconvenient, so we decided to add a new construction - an elevator.
+Shelf and Hanging Shelf
+A new type of universal storage, in which you can unpack most of the items from your Backpack - excluding weapons and building materials such as sticks (they still need to be put on dedicated stands). Thanks to the new shelves, you can see the status of your stock at a glance.
+We felt that there should be a universal storage for smaller items in Green Hell, where you can see what items it contains without interaction and from a distance. This type of shelf is also aesthetic and looks nice in the base.
+Quick Pick Up
+With the option to turn off animation delay for picking up items you no longer have to wait for animation to complete to pick another item. The faster you click, the faster you pick.
+After adding the elevator and sled, we noticed that the delay in the pick-up animation was disrupting the dynamics of the resource harvesting process. That's why we decided to remove this delay. However, during our beta testing, we received feedback that this change affects immersion for some players, so we decided to add the option to disable this improvement in the game options.
+Baskets
+A reworked version of the Small and Big Stone Stands are renamed to Baskets and now can hold various types of objects, such as stones, bones, planks, green coconuts, and more.
+As we aim for immersion we thought that the stone basket looks like it can hold similar items, so instead of making new types, we decided to make our stone stands more versatile. Now you can choose what to use it for.
+New Bamboo versions of Stands
+Every storage construction now has its bamboo version.
+Since The Building Update, we have been trying to give players the opportunity to build their base using any materials. We noticed some wooden structures did not have their bamboo counterparts at all. So, while working on Storage and Transportation Update we wanted to improve the storage system as well by adding a missing bamboo stands.
+One universal Leaf Stand
+Leaf Stand now has two slots. You can choose what materials you want to stack in each slot: Banana or Palm
+### 2023-09-01 Green Hell Official Soundtrack is live now!
+Green Hell Original Soundtrack is coming to Steam! Now you can take the jungle with you wherever you go. Give your everyday life a touch of Amazonian uncertainty! Better yet bundle it with Green Hell for you or a friend.
+Green Hell OST was composed by Adam Skorupa, Krzysztof Wierzynkiewicz and Michał Cielecki and it consists of 39 tracks with a total duration of 78 minutes.
+WARNING: Side effects of listening to Green Hell OST my include the following:
+- trying to light a campfire at home,
+- building a hut in the office,
+- cravings for urban fauna and flora,
+- attempts to befriend rodents that might not be interested in being befriended,
+- attempting to coerce strangers for joint adventuring.
+The Creepy Jar team strongly recommends you to stay sane!
+Join Green Hell community on Discord:
+### 2023-09-11 Hotfix Patch: V 2.5.1 is live now!
+The newest hotfix to Storage and Transportation is live! We hope you enjoy the newest update!
+Here is the full list of patch notes:
+- Game no longer crashes when the Host closes a co-op session while the Client is using the Sled
+- Game no longer crashes when attempting to deliver Water to a Fisherman in the Spirits of Amazonia Mode
+- Constructions no longer remain in the air after the flooring underneath has been destroyed
+- Footbridges can now be build more easily between Doorways
+- The requirement for building a Small Fire under Ayahuasca cauldrons is now properly displayed and the cauldrons are usable for all Players in co-op sessions
+- The boat in the Spirits of Amazonia storyline can be fully repaired - even after a session reload
+- Crouching while using the Sled is now disabled
+- Player can no longer use the Sled while holding a Heavy Object
+- Player is no longer able to interact with the Airport Radio while using the Sled
+- Items can no longer duplicate if placed inside a Construction Ghost which is close to the Sled
+- Finishing building the Sled no longer cuts the grass underneath it
+- The rendering distance of the Elevator has been adjusted
+- Player is now able to move the entire stack of items onto a Shelf
+- Fire starting items no longer reset their durability when put on Shelves
+- Bidons and Bottles no longer lose their contents upon reloading a game save
+- Interaction range for weapons put on Bamboo Weapon Rack has been adjusted
+- Weapon position on Bamboo Weapon Rack has been adjusted
+- Weapon Rack can now be properly destroyed by all Players in a co-op session
+- Campfires can now be properly placed under the Smokers and Campfire Racks that are located on higher floors of the base
+- River Mud which has been dropped during swimming now properly despawns
+- Fast Pick Up option in game is now properly capitalized in all languages
+As always, thank you for your constant support and feedback - we would not be able to do it without you.
+Sled on!
+### 2023-09-13 Hotfix Patch: V 2.5.2 is live now!
+We are happy to announce that the newest patch 2.5.2 to Storage and Transportation Update is now live!
+It contains all the bug fixes from the most recent patch 2.5.1 , and also fixes a few new issues:
+- Items taken from a Shelf in co-op session no longer become inactive
+- The game no longer crashes when using Save & Quit option after repairing the boat in the Spirits of Amazonia Mode
+- The Survival Guide book found in the Spirits of Amazonia Mode now properly unlocks constructions in the Notebook
+- Closed liquid containers no longer loose their contents after destroying the Shelf they are stored on
+- Items no longer duplicate after destroying the Shelf they are stored on
+Thank you so much for your support and feedback - we could not find and fix these bugs without you!
+Happy sledding!
+### 2023-10-11 Hotfix Patch: V 2.5.3 is live now!
+We are happy to announce that the newest patch 2.5.3 to Storage and Transportation Update is now live!
+It’s another round of improvements which we hope will make your time with Green Hell more enjoyable!
+- Game no longer crashes after stacking Tribal Arrows in Storage Box in co-op sessions
+- Sleigh should now align with terrain more precisely when the Player stops using it
+- Sleighs should be teleported back on the terrain if they accidentally fall under it
+- Animals are less likely to get stuck on the walls of the Animal Pen
+- Animals are less likely to escape from the Animal Pen when the Player isn't around
+- Contents of the Small Storage Basket should no longer disappear in co-op sessions
+- Items put on cooking constructions no longer disappear or become inactive after a session reload
+- Smoker continues to process food after reload in co-op sessions
+- Soups and Brews no longer turn into water in co-op sessions
+- Cooking Slots on Stone Rings now always require an active fire build inside it in order to work
+Happy sledding!
+### 2023-10-31 Green Hell sold over 5 million copies!
+Dear Adventurers,
+Green Hell has sold over 5 million copies on Steam, PlayStation, and Xbox!
+We cannot be happier with the support and trust you have given us throughout these years. Thank you!
+Be assured that we're not stopping our support for Green Hell - the recently released "Storage & Transportation" Update and the Official Soundtrack are just a couple of reasons to keep playing the game. We hope to tell you more about the next big update soon! 🔥
+In the meantime - thank you once again for the trust you've given us and the constant feedback you are giving us here on Steam Forum and Discord - the game wouldn’t be the same without you.
+Join Green Hell community on Discord:
+### 2023-11-17 Green Hell now available with Indonesian localization
+Hello, Adventurers from Indonesia!
+With a big pleasure, we'd like to announce that starting from now on Green Hell is available in Indonesian (subtitles) on Steam.
+It's our next step in bringing Green Hell closer to our players and actively listening to our community.
+We hope that with this update, our Indonesian community will be able to easier and better enjoy our survival experience.
+Join Green Hell community on Discord:
+### 2023-11-21 Nominate Green Hell to “Labor of Love” at Steam Awards 2023
+Alongside the Autumn Sale (if you already have your copy of Green Hell, let your friends join you on the expedition - now with 40% OFF) , Steam is launching a fresh round of Steam Awards.
+This year we have a lot more Jakes on board , so we’re asking you to help. We’d love to have your vote in nominations for the “Labor of Love” Award. Let’s win this thing!🏅
+As we’ve stated in our previous message - we're not stopping our support for Green Hell - the recently released Storage & Transportation Update on PC , and the Official Soundtrack are just a couple of reasons to keep playing the game. We hope to
+### 2023-12-06 Update #18 - Fortifications | Available now
+We’re happy to announce our brand-new 18th content update to Green Hell titled “ Fortifications ”, which is AVAILABLE NOW to all Green Hell players on Steam!
+If you remember our latest roadmap, the next big update will be based on the fight against the enemy tribes. During its development, we discovered it was hard to imagine how to defend a base without proper defensive structures.
+That is why with this newest update we’re bringing new constructions that will help you in working on new defense strategies . Are you annoyed that anyone can enter and even try to destroy your cherished base? Wait no more!
+Fences
+The first of the new upgrades we’re bringing live is the ability to build simple fences made from wood or bamboo. They are not the most durable of the bunch but they are a good choice if you’re short of supplies .
+Palisades
+If you prefer to build something even more solid and sturdy - we got you covered! With wooden and bamboo palisades you can wall yourself away from most of the dangers that await you in the wilderness.
+Gates
+No base feels complete without a proper gate! Select from wooden and bamboo gates - remember to close them, you don’t want to get caught in a draught!
+Lookout platforms
+Do you like to lurk on your uninvited guests? You can always wait on them with a warm soup or a drawn bow on the new ramp construction - you know, it’s always better to have a higher ground!
+Enemies AI improvements
+If you like to play hide and seek with enemies - it won’t be so easy now, as tribesmen will be able to enter low structures built by the player . So watch out - they may get to you while you are on platforms floating on water or the ones built on the ground. We are very curious about what you think about this change, let us know on our Discord channel .
+More to come!
+This is just a prelude to what we’re cooking up for Green Hell… In addition to all the new content added to Green Hell with Update #18, we’ve implemented general optimization fixes that will broaden our horizons for further development of the game. Stay tuned for more info regarding future updates😉
+Follow Green Hell on Steam to be the first to know about the upcoming new content and join our Discord to chat with us and our awesome community, where you can share screenshots of your newly fortified bases.
+Stay cozy in your new fortresses!
+Join Green Hell community on Discord:
+### 2023-12-07 Hotfix Patch: V 2.6.1 is live now!
+We are happy to announce that the newest patch 2.6.1 to Green Hell with Update #18 - Fortifications is now live!
+- The game no longer crashes at the beginning of the dream sequences in Story Mode
+- We're aware of the issue with rendering happening on some configurations. We're investigating this issue and we're working on fixing it as soon as possible.
+Remember, you can report any possible issues with the game by sending us a message at support@creepyjar.com
+Join Green Hell community on Discord:
+### 2023-12-19 Say “Hello” to StarRupture & watch our first devlog!
+We’re shedding the mythological shackles of the game’s previous title and proudly announcing a new name perfectly suited for our ambitious sci-fi setting!
+Hello Players!
+Earlier this year, as part of the summer edition of the PC Gaming Show, we revealed our next game - a unique mix of base building, exploration, resource management, and combat on an alien planet torn by a catastrophic cycle of destruction caused by its life-giving star.
+Now - we’re excited to reveal the game’s new title—one that we feel is much more representative of the unique world we’re creating—say hi to “ StarRupture ”.
+In addition to this news, we’re l
+### 2023-12-19 Hotfix Patch: V 2.6.2 is live now!
+We are happy to announce that the newest patch 2.6.2 to Green Hell with Update #18 - Fortifications is now live!
+- Added news section to the game's main menu
+- The river in the Tutorial should now be properly displayed
+- Graphics should no longer get distorted after finishing the dream sequence in Story mode
+- Tribesman should now have consistent scale for all Players in co-op session
+- Fire visual effect should no longer say mid-air after igniting torch or other source of fire
+- Weapon racks should now have proper state for all players in co-op session
+Join Green Hell community on Discord:
+### 2023-12-22 Say “Hello” to StarRupture & watch our first devlog!
+Hello Players!
+In addition to this news, we’re l
+### 2024-01-23 Update #19 - Flamekeeper | Available Now!
+We’re excited to announce “ Flamekeeper ” - our 19th free content update, now available for Green Hell on PC!
+Our previous update - “Fortifications” , was just a prelude to what we’ve been working on - the long-awaited “combat update”. By providing you the possibility to create fences, palisades, and gates, we wanted to create ways for strategically fortifying your base and yourself from various enemies and wild animal attacks. With “Flamekeeper”, you should level up your skill and make new defenses to keep the flame alive!
+New construction: Eternal Flame
+The main hero of our update - the Eternal Flame Totem! With this new construction that you can create in Waraha Villages, you will be able to launch the Ritual of Flame.
+New gameplay mechanics: Ritual of Flame
+Improve your Totem by gathering the necessary materials and launching the Ritual of Flame. Survive the enemy horde and its attack, stop them from extinguishing the Eternal Flame, and receive an award. Think fast or create your strategy - get the help of your friends, and create advanced fortifications, which we added in the previous update .
+New enemy attack type: Wasp Nest
+In the previous update, we’ve added improvements to the enemy's AI. Now we’re boosting their abilities even further with their new skill. When they aren’t able to reach you - they will unleash their new attack! By throwing the wasp nest, they will be able to lure you out of your “stronghold”. Hiding on a tree or an upper floor or your base won’t be so easy now, huh?
+New weapon: War Club
+Survive all 50 stages of the Flamekeeper Challenge and receive a unique award: “War Club” - the most powerful weapon in the game so far !
+We know our community is super skilled and creative, so we can’t wait to read your stories and see your photos & videos on how you’re fighting against the enemy's attack waves to keep the totem flame safe. Share your records on social media with #GreenHell, or tell us on our Discord to which wave you’ve managed to level up your Flamekeeper.
+Follow Green Hell on Steam to be the first to know about the upcoming new content, and join our Discord to chat with us and our awesome community, where you can share screenshots of your newly fortified bases & Eternal Flames.
+Keep the flame alive!
+Join Green Hell community on Discord:
+### 2024-02-12 Hotfix Patch: V 2.7.1 is live now!
+We are happy to announce that the newest patch 2.7.1 to Green Hell with Update #19 - Flamekeeper is now live!
+Crashes:
+- The game no longer crashes after destroying constructions that are connected directly to the Elevator
+- The game no longer crashes while taking Logs from the Log Stand
+- The game no longer crashes after exiting a session while the Eternal Flame is being extinguished
+- Opening the Notebook while carrying a lit Torch no longer causes a game crash for other players in the session
+- Fixed some additional crashes that occur randomly on saves provided by the community
+Flamekeeper:
+- Triggers to interact with Eternal Flame should no longer be hard to find if dead Tribesmen are nearby
+- The player should not be able to build constructions that block access to the Eternal Flame rewards
+- Tribesmen now despawn faster after the Eternal Flame is extinguished
+- FX of the ignited Eternal Flame no longer causes graphical distortion
+- UI prompts showing the Ritual of Fire events now display properly for all players in the co-op session
+- The status of the Eternal Flame is the same for all players after reloading a co-op session
+- Bow Trap no longer kills Thugs with one hit
+- Tribesmen AI when trying to get to the player should now focus more on destroying constructions
+- Tribesmen summoned by the Eternal Flame are now more likely to focus on the Lookout Platforms
+- Metal Arrowheads rewarded in the Ritual of Flame are now easier to pick up
+- Smoke that appears when Tribesmen try to extinguish Eternal Flame now disappears and appears smoothly
+- Voices of Tribesmen spawning for Ritual of Flame are now louder
+- Wasp nest attack audio effects are now improved
+- The player is no longer able to craft Ritual of Flame Herbs in the Story Mode
+Gameplay:
+- Taking damage while switching or throwing a weapon no longer causes HUD to get blocked
+- Animations of the bow no longer freeze when the player gets damaged during shooting
+- The vertical camera angle range is increased - the player can pick up items that are close to Jake's feet
+- Receiving damage while switching weapons no longer causes animation mismatch
+- The player can no longer use Body Inspection while in the Elevator
+The Spirits of Amazonia:
+- Jake's hands no longer blur when entering the water in Spirits of Amazonia underwater arena
+- The surface of the water in Spirits of Amazonia underwater arena no longer displays a graphical distortion
+- Thug Tribesmen should now properly spawn in Spirits of Amazonia camps
+Story:
+- Tribesmen spawned by low sanity no longer freeze when the player is on the upper levels of a construction
+- Skybox no longer displays graphical distortion during the final Dream sequence in the Story Mode
+Co-op:
+- Meat on the Dryers and Fireside Walls no longer duplicate in co-op sessions
+- Icons on the Grill Rack now display properly for all players in the co-op session
+- Co-op players are no longer able to insert items into the Fence or Palisade ghost before it is properly set
+Constructions:
+- Triangular Frame now behaves properly after the constructions underneath it are destroyed
+- Weapons no longer change color during interaction with construction ghosts
+- The gap between the first snap point to other fences and palisades is reduced
+- Grass and tiny plants no longer flicker when a construction is being completed
+- Triangular Frames can now be properly placed on upper levels of a construction
+UI/Graphics/Accessibility:
+- Icons on the item
+### 2024-02-15 Hotfix Patch: V 2.7.2 is live now!
+We are happy to announce that the newest patch 2.7.2 to Green Hell with Update #19 - Flamekeeper is now live!
+- Fixed significant performance drops after opening the backpack
+Join Green Hell community on Discord:
+### 2024-04-09 See StarRupture Devlog #2 - we’re uncovering details about base-building
+Hi, we're Creepy Jar, the Polish studio best known for our hardcore realistic survival simulator, Green Hell. Aside from supporting the title with new free updates, we're hard at work on our next title, StarRupture.
+Being built in Unreal Engine 5, StarRupture is an ambitious cross between base building, exploration, combat, and resource management on an alien planet torn by a catastrophic cycle of destruction caused by its life-giving star.
+In this episode of our devlog, we’re shedding more light on one of the core pillars of StarRupture: base-building!
+In this episode, Adam - our Product Marketing Manage
+### 2024-04-17 Free Update #20 - Anteater | Available Now!
+Today is the day! We are proud to announce that the Free Update #20 for Green Hell - "Anteater" is available now!
+The name of our latest free update hides many more new & fresh features than the name might suggest. Alongside having added new animals to your Animal Pen, we’ve prepared a bunch of cool mechanics and enhancements to the rest of the game. See the Anteater in action in the newest trailer, and if you’d like to dive into the update’s details - see the notes below.
+New animal: Giant Anteater
+The most exciting part of this update is the Giant Anteater. Some call him amusing, some think he’s cute, but he can be very aggressive - so you need to watch out!
+Naturally, you will be able to find this beast near anthills. He’s usually shy and will try to avoid you, but when threatened - he will not hesitate to use his claws to protect himself and might deal you great damage.
+New mechanic: Spawning anthills
+You may remember anthills from Green Hell before, stepping inside them and getting those pesky ants crawling all over you, or collecting the ants to mend your laceration wounds. But now, anthills may also serve as your guidepost to the place anteaters hang out most.
+Until now, the only thing you could have done is either avoid or harvest an anthill. But now you can also destroy them! Destroying an anthill won’t provide you with more ants, but if you find an anthill standing in your way to build something, or if it blocks your path and you keep bumping into it, you will be able to remove it. Don’t worry, though; ants will always find a new spot to build a new house for their colony, so from now on a new anthill will soon appear in a nearby area. With some more animals looking for them, including the infamous anteater and… an armadillo?!
+New mechanic: New animals in your animal pen
+The Animal Husbandry update introduced the ability to breed some of the animal species from the jungle. Now, we are adding even more animals to your menagerie, as you will be able to breed Armadillos, Three-banded Armadillos, and - of course - Giant Anteaters!
+New construction: Composter
+Thanks to this simple construction you will be able to dispose of such things as rotten meat, spoiled food, leaves, animal drops, and everything organic in general - and not necessarily only expired things! As a product of such action, you will receive compost (see more details about this new item in the section below), and insects with which you will be able to feed your pack of Armadillos and Anteaters.
+New item: Compost
+Show your plants some love with the new, organic, homemade superfood - Compost!
+Compost is the most important and most fertilizing product of the Composter. With this nutritious and rich substance, you can elevate your planting skills to a higher level!
+New construction: Feeding Trough - Insects
+As you now have some new pals to take care of in your animal pen, you will need a way to feed them. By using this new construction, you will be able to feed anteaters and armadillos with insects. Bon appétit!
+New mechanic: Parrot keeping
+Now you can lure parrots into your base - or any other place where you build a Parrot Nest - where parrots can fly into and become accustomed to your presence.
+New construction: Parrot Nest
+When you manage to get parrots safe and comfy in your Parrot Nest, you will be rewarded with feathers and eggs left by the birds.
+And that’s all in this #20 free content update! As usual, thank you so much fo
+### 2024-07-25 See our Environment Showcase for StarRupture
+Hi, Creepy Jar here!
+We’re the Polish studio best known for our hardcore realistic survival simulator, Green Hell. Aside from supporting the title with new free updates, we're working hard on our next title, StarRupture.
+We have a brand new development update to share with you about StarRupture, and this time we’re taking you on a thrilling journey to a planet far away...
+Have you ever wondered how developers create completely new game worlds? How do we approach making new, mysterious, sci-fi sceneries? How do we make them believable and fresh at the same time? As we were also looking for various inspirations, we finally discovered
+### 2024-08-28 StarRupture Gameplay Reveal!
+Hi, everyone!
+We’re very proud to show you for the very first time real gameplay from our upcoming FPP base-builder StarRupture!

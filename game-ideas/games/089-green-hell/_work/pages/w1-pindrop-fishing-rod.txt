@@ -1,0 +1,11 @@
+ADDRESS: https://pindrop.gg/green-hell/guides/how-to-make-a-fishing-rod
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+Fishing Rod: 1 Long Stick, 1 Rope, 2 Bird Feathers, 1 Brazil Nut Bowl. Bamboo Fishing Rod: a Long Bamboo Stick instead; 3.3 kg versus 3.8 kg. Rope: 1 Liana. The rod recipe unlocks at the end of the tutorial. Harvesting a whole Brazil nut yields 1 Brazil Nut Bowl and 3 Brazil Nuts. A Parrot or Toucan body yields 6 feathers.
+Fish Hook: 1 Fishbone. Arowana gives 4 Fishbone, Peacock Bass and Piranha give 3 each. Bone Hook: 1 Bone Needle. A Bone yields 2 Bone Needles, a Tapir Skull yields 4.
+| Fish | Baits | Bite chance | Body yields |
+| Arowana | Larva, Copa Hongo, Angelfish, Discus, Maggots | 80% | 2 raw Arowana Meat, 4 Fishbone, 1 Arowana Scale |
+| Peacock Bass | Larva, Copa Hongo, Brazil Nut, Maggots | 60% | 1 raw Peacock Bass Meat, 3 Fishbone |
+| Piranha | Larva, Angelfish, Discus | 50% | 1 raw Piranha Meat, 3 Fishbone |
+| Angelfish | Brazil Nut, Maggots | 80% | Not listed |
+| Discus Fish | Brazil Nut, Maggots | 80% | Not listed |
+The page also says every fish has the same 60% chance to take bait: it contradicts itself. 182 fishing spots on the map.

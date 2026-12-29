@@ -1,0 +1,448 @@
+
+- Fixed – Spear aim animation is glitchy when Player runs out of stamina
+- Fixed – Finding Cage Trap near island does not grant entry in the Notebook
+- Fixed – Fish impaled on Spear without throw has improper position in Backpack
+- Fixed – Bait slot in Fishing Rod Trap is visible only from one side
+- Fixed – Tribes can destroy human traps
+- Fixed – Player can block incoming projectiles with Armor during Inspection
+- Fixed – Tirbes cause fps drop
+- Fixed – Armor hit sound is played on Ants/Bees attack and fall damage
+- Fixed – Tribes do not react on headshot of their partners
+- Fixed – Player is not able to shoot arrows/ change bow to any other tool
+- Fixed – Broken Armor removal is awkward
+- Fixed – Leeches can fall off from players hand after placing an armor
+- Fixed – Human AI footstep sounds are too quiet
+- Fixed – Bandages are clipping through Armor dragged to slot
+- Fixed – Hunter can run away from Player forever
+- Fixed – Player’s attack during jump is corrupted
+- Fixed – Leeches can be taken off after hiding Armor
+- Fixed – Player’s leg protrudes from armor
+- Fixed – Inspection icon is not highlighted in right-side menu
+- Fixed – Cannot shoot Bow when regaining stamina
+- Fixed – Player is not able to unlock stuff in Notepad on some saves from
+previous patches
+One more issue regarding Tribes spawning was found and fixed.
+From now on we will be focusing on the next big update!
+Thank you for your support.
+### 2019-02-18 Official Discord
+We would like to announce that official discord server is at your disposal!
+Please make sure to read and agree to the rules!
+We have prepared some exclusives for Discord. Check out our challenges, sneak peeks and chat with devs!
+Join - Share - Enjoy !
+### 2019-02-27 Hotfix Patch: v.0.4.4 is live now!
+Hey everyone.
+Hotfix Patch: V.0.4.4 is live now!
+- Fixed - Game crashes when Players harvest fish directly from a Spear.
+- Fixed - Armor have to be taken off in order to remove Worm, Leeches and apply Bandage
+- Added FPS counter. - 'tilde button'
+Thank you for your support and feedbacks.
+### 2019-03-04 Hotfix Patch: V.0.4.5 is live now!
+Hey everyone.
+Hotfix Patch: V.0.4.5 is live now!
+- Fixed - Terrain textures are taking too much video memory.
+- Fixed - Game sometimes crashes after impaling crab on spear
+Thank you for your support and feedbacks.
+### 2019-03-12 Green Hell 1.0 Delayed to Summer 2019
+Hi everyone,
+We want to start off by thanking you all for your support, Green Hell would not be what it is without all of your input.
+In the interest of transparency, we want you all to know that we need some extra time to bring the full release of Green Hell to you.
+We have decided to move from Unity 2017 to Unity 2018 (the engine used to make the game), in order to bring a better looking and more optimized experience. This will also help us realize the full potential of the story mode, add a massive map expansion, new enemies, implement your feedback and more.
+Our new release date is for Summer 2019, and in the meantime, we will have the Mud Update which will arrive within the next few weeks! Featuring new items and crafting alongside the addition of mud-based buildings and apparatus.
+We look forward to continuing this journey with you!
+### 2019-03-21 Mud Building Update coming soon!
+Good news, adventurers!
+Prepare for long hours of getting your hands dirty! Mud Building Update is coming soon along with the new building resource – mud, crafting resource – iron, long-awaited storage and more !
+Full patch notes will be available along with the update!
+### 2019-04-01 Patch: V.0.5.0 (Mud Building Update) is live now!
+Hey everyone.
+Patch: V.0.5.0 (Mud Building Update) is live now!
+As it’s our 4th big update we would like to thank you all for your support, bug reports and feedbacks. Enjoy, the Mud Update and see you in Green Hell!
+- New dirtiness system - getting dirty and cleaning up
+- New building resource - Mud
+- New craft resource - Iron
+- New construction - Mud Charcoal Furnace, Forge
+- New item - Metal Armor
+- New iron weapons ( Blade, Axe, Spear, Pickaxe, Arrow)
+- New construction - Storage
+- New modular buildings - (Mud Wall, Mud Window Wall, Mud Fireplace Wall, Mud Shed Wall, Mud Roof)
+- New construction - Mud Water Filter/Collector
+- New construction - Shower
+- New language - Hungarian
+- New Notebook bookmark - Mud
+- New construction - Mud Mixer
+- New challenge - Blacksmith
+- New Balance
+- New model - opened Small and Big Cans
+- New Peccary sound
+- New Plank model
+- More precise buildings’ collision
+- More precise tree collision
+- Thinner Four Pronged Spear model
+- HP regeneration rework
+- Light from Campfire is now brighter
+- Water Collector and Bamboo Water Collector are easier to destroy now
+- Modular constructions are now easier to build
+- Campfire ash now takes more space in Backpack
+- Smaller Albahaca Leaves
+- Blue butterflies
+- Lower chance to catch Prawn in Prawn Trap
+- Brazilian Wandering Spider’s Body is now the same size as alive Spider
+- Palm and Banana Roofs can now be deconstructed
+- Beds are smaller now
+- New Frames can be placed next to modular Walls
+- Longer time to heal treated wound after reloading save
+- Palm Roof and Banana Roof look slightly different
+- Constructions generate different sound and fx depending on where they were hit
+- Broken Armor can’t be taken off when hidden
+- Fixed - Potential crash in Tutorial when trying to pick up candy bars before able to
+- Fixed - Potential crash when walking in water in specific spot
+- Fixed - Game locked after harvesting an animal after the weapon runs out of durability
+- Fixed - Spoiled food restacked improperly in Backpack
+- Fixed - Spoiled food rotated in Backpack to default position
+- Fixed - Armor could be stacked on another Armor after loading
+- Fixed - Dialogue with Mia continued after skipping the Tutorial
+- Fixed - Tutorial objective appeared after reloading Tutorial
+- Fixed - Various problems when loading Tutorial saves
+- Fixed - Weapons from Weapon Rack could not be picked up without opening Backpack
+- Fixed - Stone and Cage Traps lacked collision
+- Fixed - Trigger of Log in Bamboo Shed ghost
+- Fixed - Cooking slot issues
+- Fixed - Shed Roof ghost retained it’s position after aiming it elsewhere
+- Fixed - Picking up animation was played twice while holding Bamboo Bow
+- Fixed - Self-lighting Fireplace crash
+- Fixed - Campfire had incorrect recipe in the Notebook
+- Fixed - Egg/Bird Feather disappeared when Nest was taken first
+- Fixed - Rain drops were visible on some items in the Backpack
+- Fixed - Cooked Malanga and Cassava had missing text
+- Fixed - Construction Ghost could be placed inside cuttable trees
+- Fixed - Water containers didn’t fill up during Player’s sleep
+- Fixed - Some constructions couldn’t be placed inside the Shed
+- Fixed - Small Fire had same icon regardless if Player held Ember or not
+- Fixed - Mask and Danger Cards in Tent disappeared too soon during Tutorial
+- Fixed - Plants tab had an additional non-functional counter in Notebook
+- Fixed - Text on some Weapons was misplaced
+- Fixed - Walls and other attachments cannot be placed to already bui
+### 2019-04-03 Hotfix Patch: V.0.5.1 is live now!
+Hey everyone.
+Hotfix Patch: V.0.5.1 is live now!
+- Fixed – Doorway couldn’t be placed between two frames
+- Fixed – Player can't move on save from v 0.3.6 and older loaded in v 0.5.0
+- Fixed – Armor Molds have debug strings in name
+- Fixed – Non-baked Molds couldn’t be Harvested to reuse Melted Iron Ore
+- Fixed – Text in Notebook doesn't fit the page and is cut off
+- Fixed – Changed pickaxe crafting recipe
+- Fixed – Crash when Tribesmen destroy two Mud Fireside Walls with Small Fires
+- Fixed – Water collector didn’t collect water faster when sleeping
+- Fixed – Certain actions could be invoked during animations and cause problems
+- Fixed – Crash when trying to throw Stone during igniting fire
+- Fixed – Mud Fireside Wall wasn’t destroyed along with Frame it was attached to
+- Fixed – Bee/Ants biting animation could be cancelled by throwing a Stone or Sleeping/Inspection
+- Fixed – Food during prepare disappeared after destroying building
+- Fixed – Challenges descriptions weren’t consistent
+- Fixed – Dirtiness gained when Sleeping/Passing out didn’t scale with time spent sleeping
+- Fixed – Game crashed upon cutting the tree that has been cut from the start
+- Fixed – Radio Challenge had a typo in the description in the Polish language
+- Fixed – Heavy objects couldn’t be dropped if picked up with low stamina while holding a Weapon
+- Fixed – Player was able to go to disabled locations
+- Fixed – There was no death screen when Player dies from falling
+- Fixed – Couldn’t unlock Doorway/Bamboo Doorway on saves from previous versions
+- Fixed – Symbols in Notebook in some languages were not displayed correctly
+- Fixed – A lot of items were spawned after starting new game
+Thank you for your support.
+### 2019-04-04 Hotfix Patch: V.0.5.2 is live now!
+Hey everyone.
+Hotfix Patch: V.0.5.2 is live now!
+- Fixed – Cooking slots of Fireside wall do not work for Bowls if they were placed before igniting fireplace inside
+- Fixed – Mud Shed Wall is not destroyed along with Shed
+- Fixed – Food Poisoning unlocks instead of Dirt in Notebook on saves from previous game versions
+- Fixed – Crash while loading some saves
+- Fixed – Missing symbols in Hungarian language
+- Fixed – Destroying one frame will cause all other attached constructions to be destroyed
+- Fixed – Constructions attached to Frames or Sheds don't get destroyed along with them
+Thank you for your support.
+### 2019-04-05 Hotfix Patch: V.0.5.3 is live now!
+Hey everyone.
+Hotfix Patch: V.0.5.3 is live now!
+- Fixed – Significant FPS drop after patch 5.0
+- Fixed – 6 stacks of insomnia are present when loading save after hotfix 0.5.2
+Thank you for your support!
+### 2019-04-09 Hotfix Patch: V.0.5.4 is live now!
+Hey everyone.
+Hotfix Patch: V.0.5.4 is live now!
+- Fixed – Incorrect Axe recipe
+- Fixed – Incorrect Cage Trap recipe
+- Fixed – Walls don't despawn when completing loaded Mud Fireside Wall's ghost
+- Fixed – Crash when loading a save after food spoiled during sleep
+- Fixed – Crash when Food from stack that decayed partially gets destroyed
+- Fixed – Crash when food from separated stack decays
+Thank you for your support!
+### 2019-04-12 Hotfix Patch: V 0.5.5 is live now!
+Hey everyone.
+Hotfix Patch: V.05.5 is live now!
+- Fixed – Some Log beds cannot be placed under shed with mud walls
+- Fixed – Sometimes Arrows disappear in Backpack and still take space
+- Fixed – Items that Player attempts to place in taken space in Storage Box are broken
+- Fixed – Arrows/Stones taken from Storage Box may hang in the air when shot/thrown
+- Fixed – Thrown Spears/Shot Arrows dragged into Backpack thrown/shot again may in the air
+- Fixed – Arrow from Bow doesn't return to Backpack but is dropped instead
+- Fixed – Pickaxe and axe have incorrect recipe
+- Fixed – Sometimes constructions do not unlock in notebook
+- Fixed – Sometimes Animals or Tribes could walk through Mud Fireside Wall and Doorways
+- Fixed – Animals and Tribes could go through Mud Water Collector
+- Fixed – Toucan Meat (Spoiled) does not stack properly
+- Fixed – Bird Feathers stack looks improperly
+- Fixed – Shelter With Bed is hard to built
+- Fixed – All stands have improper collision
+- Fixed – Sometimes Bandaged wound is not healing - health bar remains the same
+Thank you for your support.
+### 2019-07-01 Green Hell Release Date Announcement
+Creepy Jar is excited to announce that Green Hell will be leaving Early Acces and launching 1.0 at: Sept 5, 2019
+Watch the Story Mode Teaser Trailer Now!:
+Releasing into Early Access in August of 2018, Green Hell comes full circle just over one year later as it launches into version 1.0.
+Continuing our focus on listening to the Green Hell community, Creepy Jar has also implemented a number of changes and fixes to coincide with the 1.0 launch update. See a list of the major additions in the update below;
+Story Mode and 1.0 Update Additions:
+● Story Mode! — How did you end up in the Amazon? What happened to your love, Mia? How can you escape? How can you survive? Seeking answers to these questions will take you to the brink of sanity as you rediscover well known areas and discover new areas for the first time.
+● New Map Areas — The lush rainforest of Green Hell gets even bigger with new Wetlands to explore.
+● Perma-Death Difficulty — Gear up for the most ruthless challenge yet. There’s no coming back from death.
+● New Graphics Options — Optimize your experience with new FOV, Vsync, antialiasing, texture quality, and shadow distance options.
+● New Plants and Animals — Introducing the psychosis-inducing Psychotria Viridis, the banisteriopsis Caapi, and the lethally poisonous Dart Frog.
+● Decay Timer — Many items in the game will now start to wither and decay. Players will have to be vigilant learning to use their items before they expire.
+● Custom Game Settings – Have a problem with snakes? Maybe spiders? Introducing new options to turn tribes, predators, spiders, snakes, and the sanity meter on or off! Hate managing macroelements? Green Hell is also adding a depletion speed slider to adjust how quickly you need to replenish yourself.
+Thank you for surviving with us!
+### 2019-08-14 Green Hell 10% Off
+Hi Adventurers!
+Last chance to grab Green Hell with -10% before we launch out of Early Access!
+Hurry up and get this deal before it disappears on August 28th !*
+*Deal starts at 17 CET 14th August.
+### 2019-08-28 Journey So Far
+Take a look back at all the massive updates we had up until now with a little tease of what’s in Story Mode in our new trailer - The Journey So Far. 🌴🐍
+### 2019-09-05 Green Hell Launches into 1.0
+We are excited to announce that Green Hell leaves Early Access and launches into 1.0. !
+Watch the Green Hell 1.0 Lauch Trailer:
+Green Hell saw huge improvements and regular updates during the Early Access phase and now sees a ton of new features accompany this momentous launch.
+From an entirely new map area to new animals and custom difficulty settings, the 1.0 update is Green Hell’s largest yet. Story Mode, one of the most anticipated features of all, will see players test more than just their survival skills as they embark on a desperate mission to navigate the deadly Amazon rainforest and rescue their lost love, Mia.
+In the year since Green Hell launched into Early Access, we have worked continuously on improving the game alongside incorporating feedback from our dedicated
+community. See the list of additions and changes below:
+Story Mode and 1.0 Update Additions
+● Story Mode! — How did you end up in the Amazon? What happened to your love, Mia?
+How can you escape? How can you survive? Seeking answers to these questions will
+take you to the brink of sanity as you rediscover well-known areas and discover new
+areas for the first time.
+● New Map Areas — The lush rainforest of Green Hell gets even bigger with new
+Wetlands to explore. Also included, is an all-new in-game map!
+● Perma-Death Difficulty — Gear up for the most ruthless challenge yet. There’s no
+coming back from death.
+● New Graphics Options — Optimize your experience with new FOV, Vsync, antialiasing,
+texture quality, and shadow distance options.
+● New Plants and Animals — Introducing the psychosis-inducing Psychotria Viridis, the
+Banisterposis Caapi, and the lethally poisonous Dart Frog.
+● Decay Timer— Many items in the game will now start to wither and decay. Players will
+have to be vigilant learning to use their items before they expire.
+● New Difficulty Levels (Tourist, King of the Jungle, Custom) — Have a problem with
+snakes? Maybe spiders? Introducing new difficulty options to turn tribes, predators,
+spiders, snakes, and the sanity meter on or off! Hate managing macroelements? Green
+Hell is also adding a depletion speed slider to adjust how quickly you need to replenish
+yourself.
+- New Story Mode
+- New Map Areas
+- New plants - Psychotria Viridis, Banisteriopsis Caapi
+- New AI - Dart Frog
+- New Difficulty Levels - Tourist, King of the Jungle, Custom
+- In-game Map
+- Combat and hunting Music
+- Save game points added to in-game locations
+- Lootable bags
+- Random loot system of consumable items and weapons in locations
+- New Ambient sounds
+- Continue game button
+- New Mushroom
+- New sounds added
+- Items left on the ground are now disappearing over time
+- Various optimizations for better performance
+- More Graphics and Game options
+- Tree falling direction added
+- ‘Confirm’ added to ‘Destroy’ option
+- Ability to move whole stacks of items
+- New Bow Mechanics - Steady Aim, Sway
+- Item weight reworked
+- Hits needed to destroy structures adjusted
+- New Save/Load Menu
+- Ambient sound system improved
+- AI patrols mechanics improved
+- Rearranged birds and butterflies
+- Improved UI for ultrawide resolutions
+- Reworked part of the tutorial
+- Balance system adjustment
+- Barriers and Killboxes adjusted
+- Tutorial is now part of the Story Mode
+- Unique items have destroy button removed
+- Rearranged buildings in some locations
+- Harvesting a body makes Player dirty
+- Improved rain visuals on the ground and constructions
+- Objects now have pr
+### 2019-09-06 Patch: V.1.0.1
+Hey everyone.
+Hotfix Patch: V.1.0.1 is live now!
+- Fixed – Crash when eating nuts
+- Fixed – Player can start harvesting during combat
+- Fixed – Crash when eating mushrooms
+- Potential Fix – Death by Fall screen appears after starting Story Mode
+- Potential Fix – Key bindings dont work correctly if controller is plugged in
+- Game works smoother in full screen mode
+Thank you for your support!
+### 2019-09-13 Patch: V.1.0.2 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.0.2 is live now!
+- Fixed – Player can use Ayahuasca Cauldron during a Walkie Talkie dialog
+- Fixed – Typos in polish translation
+- Fixed – Game loads at the empty debug space at the start of a new game after dying in Perma Death mode
+- Fixed – Items can disappear from storage
+- Fixed – Permanent DAY 1 screen when starting Story mode
+- Fixed – "Take 3" and "Take max" in Stands expand take only 1 Heavy Object and the rest gets destroyed
+- Fixed – Armors are not hidden during Dreams
+- Fixed – Player is not healed before good ending Airport cutscene
+- Fixed – Examine Painted Rock objective sometimes does not complete
+- Fixed – Items in picked up stack change size unexpectedly
+- Fixed – Tribesmen from last scene are present in previous scenes if Player reloads save
+- Fixed – Fullscreen changes to Borderless on resolution change
+- Fixed – Character starts aiming Spear after choosing save slot or backing out from menus
+- Fixed – Plants tab counter shows new entries when loading game from Main Menu
+- Fixed – Constructions snapped to Small Fire/Campfire don't work after reloading game
+- Fixed – Crash during loading the game during mud brick creating animation
+- Fixed – Snakes at some locations can spawn inside the terrain
+- Fixed – Credits end before they are shown in full
+- Fixed – Arrow sometimes gets stuck to hand after loading game
+- Fixed – Game crashed after Caiman attack during aiming at him with Bow
+- Fixed – Some Fish cannot be caught with a Fishing Rod with Maggots/Larva as bait
+- Fixed – Game crashes on Campfire on certain save after saving on different slot
+- Fixed – Add more hints in construction tooltips
+- Fixed – 5.1 sound is not supported
+- Fixed – Description of Green Hell difficulty setting in Polish doesn't fit the screen
+- Fixed – Tribe woman in the last scene of Dream 1 has no collision
+- Fixed – Small Fire under Ayahuasca Cauldron is not always registered
+- Fixed – Soups do not give Player the Food Poisoning status
+- Fixed – Broken game saving on certain save
+- Fixed – Blurry Poison Dart Frog Danger Card on LOW Texture Quality setting
+- Fixed – Ghosts in Might Camp Challenge are empty after Player returns to them from far away
+- Fixed – White screen instead of Ending movie after Dream 4
+Thank you for your support!
+### 2019-10-01 Patch: V.1.0.3 Hotfix
+Hey everyone.
+Hotfix Patch: V.1.0.3 is live now!
+- Fixed - Ayahuasca Cauldron can be used during a Walkie Talkie dialog
+- Fixed - Small Fire and Campfire burn out timer is not sped up during sleep
+- Fixed - Sometimes food decays when save is loaded
+- Fixed - Number of Vomits in Pause Menu shows number of days survived instead
+- Fixed - Items that Player picks up but has no place for in Backpack don't stay in place
+- Fixed - Bird Nests duplicate their contents if Player tries to pick up the Nest with no space
+- Fixed - Eating Can directly from Storage does not return the Empty Can
+- Fixed - Item change position in backpack in Players save
+- Fixed - Boiling sound remains in game after drinking the soup
+- Fixed - Roofs are transparent
+- Fixed - Cutscene should be skipped when skipping Tutorial
+- Fixed - Game crashes after loading the save in the Tutorial causing problems with bandaging wound
+- Fixed - Cannot attack/use triggers after using Map with Watch
+- Fixed - Changing Weapon from Fishing Rod can cause problems
+- Fixed - Arrows in Bow Trap get bigger on every game save/load cycle
+- Fixed - Constructions sometimes duplicate themselves
+- Fixed - No ambient sounds after reloading save
+- Fixed - Wood resin taken from dead trees can have different sizes and position in Backpack
+- Fixed - Bird feather taken from Bird Nest can have different sizes and position in Backpack
+- Fixed - Crash when handling stacks of particular items
+- Fixed - Decay timer differs for many items
+- Fixed - Grappling Hook, Climbing/Diving Gear and Maps disappear when reloading Survival autosave
+- Fixed - Player loads under Airport shed when loading save made using calendar at the Airport
+- Fixed - Player should be able to harvest Campfire Ash from Charcoal
+Thank you for your support!
+### 2019-10-02 New Roadmap
+New Roadmap is here!
+We are happy to announce that new roadmap is here! Month have already passed since we launched into 1.0 so its time to show you whats cooking!
+- Plant Cultivation - Plant, grow and collect from your own cultivated gardens.
+- Expanded Shelters - Expand your camp shelter with additional floors.
+- Co-op Mode - Survive in the Amazon together with up to 4 players in our most requested feature, co-op mode.
+- Content Update - New playable content... it's a surprise!
+- Console Versions - Green Hell will be making its way to both Xbox One and PlayStation 4. Stay tuned for more details in the future!
+Thank you for all your support!
+### 2019-10-02 Patch: V.1.0.4 Hotfix
+Hey everyone.
+Hotfix Patch: V.1.0.4 is live now!
+- Fixed – Sometimes Key cannot be found at the Airport
+Thank you for your support!
+### 2019-10-07 Dev Notes
+Hi Adventurers!
+In order to keep you up to date with everything we're working on behind the scenes, we're going to start posting Dev Notes twice a month- this will enable us to provide more information what's being worked on in Green Hell and showcase some of our progress.
+Last month we were kept busy preparing various Hotfixes but we also began Controller and Coop internal testing. While working on controller we are adding new functionalities that will affect key and gameplay customization (e.g. toggle crouch)
+As for Coop – animators are collecting the data from the mocap sessions to begin animating the player models.
+Have you seen our new road-map?
+Plant Cultivation – We have done internal work on planting and our QA testers continue to bug check. Our 3D Artist is working on the models necessary for this update.
+I just wanted to say a few words about the FPS issues we know some players are experiencing. We have seen the threads about FPS problems and we make sure to internally log any details provided. We are currently pursuing a fix that should address this issue and will provide further updates once we have them.
+Last but not least, we are working on steam achievements and steam controller on the side.
+If you haven't already, be sure to check out our official Green Hell Discord server!
+You'll find links to our social media accounts, our public suggestion Trello board ( fun conversations between our community members - and more!
+Stay tuned and look out for updates! More info in the next Dev Notes!
+### 2019-10-21 Dev Notes
+Hi Adventurers!
+Quick update for this week because we have been all over the place this past week!
+Last week we attended the White Nights Moscow Conference and PGA/GIC - Polish conference.
+We were nominated in CEEGA in two categories: Best Game and Game Design . It was an honor to be nominated and to participate in both conferences.
+We learned a lot!
+The music for Green Hell was played by an orchestra during EPIC GAME MUSIC among other big titles' ost- it was amazing!
+Planting and Controller Usage are currently undergoing testing/work.
+Progress on Cooperative Play is ongoing as well- work is currently being done to create Players mesh.
+### 2019-10-24 Plant Cultivation Update - Coming Soon
+Ready to take your green thumb into Green Hell?
+We're thrilled to announce that farming is coming soon! Cultivate 15 different plants with seeds, fertilizer, and the new planting box and small planting box constructions.
+### 2019-11-04 Plant Cultivation Update
+Hey everyone.
+Plant Cultivation Update : V.1.1 is live now!
+Our first update after Green Hell release is here! We would like to thank you all for your support, bug reports and feedbacks. Enjoy the Plant Cultivation Update and see you in Green Hell!
+- New plantable items - Seeds, Nuts, Dried Flowers and Sticks
+- New constructions - Planting Box, Small Planting Box
+- New items - Fertilizer (Spoiled Fruits, Animal Droppings)
+- Unity Analytics has been disabled
+- Fixed - Crash when stringing Bow and vomiting at the same time
+- Fixed - Items hang in the air when put on Dryer
+- Fixed - Player gains more parasites than stated in infolog when drinking dirty/unsafe water
+- Fixed - Player doesn't always get Parasites despite "+ 1 Parasites" being in infolog
+- Fixed - Raft Challenge can be completed by building Raft and without gathering Coconuts
+- Fixed - Elements from cut bamboo plant cover triggers for long bamboo stick making them hard to be picked up
+- Fixed - Sometimes Player cannot highlight items that are under construction
+- Fixed - One slot of Dryer is inactive when Player attempts to take out Phallus from it
+- Fixed - Monstera Deliciosa Flowers and Fruit items' names don't have each word starting with capital letter
+- Fixed - Some Players have Armor stuck to the arm
+- Fixed - Player can escape from Tutorial Camp
+- Fixed - Dried items have same icon as fresh ones
+- Fixed - Phallus model is turned when dried in Dryer Slot
+- Fixed - First Psychotria could be hard to find
+- Fixed - Cane Toad and Poison Dart Frog could cause items to disappear
+- Fixed - Coconut halves could fall under terrain when cut with Weapon
+- Fixed - Quassia Amara shakes violently when hit with Weapon
+Thank you for your support!
+### 2019-11-05 Dev Notes
+Hi Adventurers!
+The past few weeks we were busy working on the Plant Cultivation Update - which went live yesterday! Testing new mechanics took us some time- brainstorming ideas (we weren't sure if we should add droppings as fertilizer or not) and sorting through suggestions. We hope you will have fun and enjoy it. :)
+We do know that the update possibly changed few settings (key bindings) and we are looking into that today.
+Our animators are sorting through a ton of new motion-capture data that they are integrating into their work for coop. Please continue to send your suggestions to our Discord bot Jungle Jeeves if you are in Discord, or post them to Steam- we are adding suggestions to an internal list for talking over.
+Some other quick updates:
+- The team is holding meetings on our work plan for Expanded Shelters
+- We have gathered your Ideas for Steam Achievements from Steam Thread and Discord
+Channel and our Designer Michał has chosen some of them. (Discord members, the "Steam Achievement" channel will be retired shortly!)
+- We are working on a Turkish translation for the game
+### 2019-11-08 Patch: V.1.1.1 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.1.1 is live now!
+- Fixed – Animal droppings are hard to notice
+- Fixed – Default keys in key bindings always work
+- Fixed – Snapping ghosts can be placed without snapping it to another structure
+- Fixed – No plow icon in Acre Trigger after cutting down plant
+- Fixed – Phallus_indusiatus_dryed collision doesn't match model position
+- Fixed – Dried Phallus Indusiatus does not stack
+- Fixed – Cannot drink/spill bowls that have 0/100 hydration
+- Fixed – Game crashes when inserting a stack of Dry Leaf into fire starting tool
+- Fixed – Armor stays in the air if picked up from Backpack after swapping
+- Fixed – Water containers should fill up from 1/10 instead of 0/10
+- Fixed – Fruits don't drop after cutting down entire plant growing in Acre
+- Fixed – Game crashes when loading specific saves
+- Fixed – Drying timer is not shown for cut down Flowers
+- Fixed – Game crashes when swapping broken Armor using expand menu
+Thank you for your support!

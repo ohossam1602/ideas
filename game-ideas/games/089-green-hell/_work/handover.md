@@ -1,97 +1,58 @@
-# Handover, Green Hell (089): after step A (reviews, 08, 09)
+# Handover, Green Hell (089): after step B1 (00, 01, 02, 03, 07)
 
 ## Done
-- All 1,988 reviews with text read in full in their own languages (1,000 negative, 987 positive, one that is only a name) and coded one by one; every point then tested with word lists in many languages against the reviews without its code, and mended (about 150 corrections).
-- `08-what-players-liked.md` (24 points) and `09-what-players-disliked.md` (25 points, table of bugs with places, smaller complaints, why people stop), written by hand; figures compared with the counts by program, those inside the sentences too; quotes checked with `tools/gm quotes`.
-- `_work/notes.md`: facts players state, sorted by the file they belong to, with review numbers and dates.
-
-## Open
-- `## The press` in 08 and in 09 waits for the writer.
-- Files 00 to 07 and 10 to 12 are not begun. No web page was opened in this step; `_work/pages` doesn't exist yet.
-- The facts in notes.md are players' words. Rules, numbers and names need a second source (the news, a wiki, a guide) or the mark "a player says".
-- One reader coded everything; another would move a point by a few reviews. Turkish, Russian and Portuguese groups are small, and the group "1.0 alone" holds only 29 N and 54 P.
-- "Why" lines marked (guess) in 08 and 09 are ours.
-- "Mended?" in 09 rests on the studio's posts, not on a test in the game.
+- `00-overview.md`, `01-gameplay.md` (23 sections), `02-content.md`, `03-progression-and-economy.md`, `07-controls-and-interface.md`: written, quotes checked with `tools/gm quotes`, read once more whole. The one quote the tool still shows ("Allows to save a game", 07) was read from picture c008; leave it.
+- `08` and `09` come from step A (all 1,988 reviews read and counted). Mended by B1: 08 point 19 (five fixed levels); 09 point 3 (bricks of a mud wall), point 5 (length of a day), point 10 (where cats come from), point 18 (fire draws natives, since 8 February 2019). `cmp.py`: 0 bad afterwards.
+- The studio's 198 posts read from the oldest to the newest; about 66 web pages fetched, 61 saved; 23 searches. All four guides allowed on steamcommunity.com are used up.
 
 ## Where things are
-- `_work/counts.md`: every point and code with figures by hours, refund, early access, year and language, and the review numbers behind it.
-- `_work/tmp/r2/scheme.md`: meaning of each code. `codes-neg.tsv`, `codes-pos.tsv`: the codes. `all.json`: the reviews.
-- Run inside `_work/tmp/r2` with `python3 -I`: `count.py` (writes counts.md), `cmp.py` (compares 08 and 09 with the codes; uses `figures.py` and `inside.json`), `metacheck.py` (hours, date and votes beside each quote), `fixparts.py` (adds the main code to a part). `add1.py` changes codes (`N12 a -b` adds a, takes b away).
-- When a code changes: count.py, then cmp.py, then mend the shown figures by hand in 08 and 09. If you reword a sentence that holds a figure, cmp.py says "sentence changed": look at it by hand and mend its line in inside.json.
-- To search: `newsgrep.py "word" 200` for the news, `q.py` with lines like `N12 word` for reviews, or `tools/gm find 089`.
-- The studio's posts with patch notes: `_work/steam/news.md` (198 posts from 2018 to December 2026). Sales and "survivors" stand there too.
+- `_work/notes.md`: facts from players sorted by file (first part); `## C. Facts from the news` with dates; **`## D. For the second writer`**: people, prizes, scores, talks, poster and newspaper texts, tribes, pictures worth keeping; `## Open points and blockers`.
+- `_work/pages/w1-*.txt`: the pages read, as facts written down by hand (WebFetch gives no word-for-word copy). Quote from them only what stands there in quotation marks. For 05: `w1-pindrop-collectibles` (notes, recordings, all 78 legend stones), `w1-knoef-trophies`, `w1-steamah-achievements`, the wikipedia page. For 04 and 06 and the makers' thoughts: `w1-gamedeveloper-interview`.
+- `_work/steam/`: store, achievements, news. `_work/cand`: candidate pictures. The five files name pictures as "picture c008", "c003", "c014", "c016", "c019", "c031", "c040", "c045", "c065": when you rename them into `images/`, put the new names into 00, 01, 02, 03 and 07 (find them with `grep -n "c0[0-9][0-9]" 0[0-7]*.md`).
+- `_work/counts.md` and `_work/tmp/r2`: the review codes. Inside r2 `cmp.py` compares 08 and 09 with the codes. Never run `build.py` there. If you reword a sentence with a figure in 08 or 09, look at cmp.py's message and mend `inside.json`.
+
+## Pointers that already lead into your files
+- 02 sends to **05** for what the four visions and the two endings tell. 02 has only the steps.
+- 01, section 21, sends to **06** (section 14 names the sounds in a word each) for the sounds of the dangers (rattle, crackle, growl, whispering voices, screams).
+- 08 and 09 wait for `## The press`.
+
+## The old questions: answered, and where
+| Question | Answer |
+|---|---|
+| How fast needs fall, health and strength | 01, section 5 (three speeds; from the game's files) |
+| Wounds and illnesses with causes and cures | 01, section 7 |
+| Gains and losses of sanity, thresholds 40 and 20 | 01, section 8 |
+| Length of a day | 01, section 4: sources differ (42 real minutes by the files, 24 by players) |
+| Skills, weapons, armour | 01, section 13; tables in 02 |
+| Where cats and natives come from | 01, sections 14 and 15: fixed places, camps, visits, patrols |
+| Death and saving | 01, section 19; 07, "Saving" |
+| What vanishes, how long food keeps | 01, sections 6 and 10 |
+| Plants, mushrooms, animals, fish, recipes, buildings | 02 |
+| Land, places with coordinates, order of the story, tools | 02 |
+| Spirits: legends, trials, points | 02 |
+| Seven challenges | 02 |
+| Keeping and breeding animals, garden | 01, section 17 |
+| Which answer gives which ending | 02, after the story table |
+| Engine, versions, sales, prices | 00 and 03 |
+| Notebook, signs on the screen, options, console and VR versions | 07 |
+| "Survivors" of 2026 | they are copies sold (03) |
+
+## Still open
+- **Numbers:** which fixed level uses which speed of the needs; what running adds; what a leech costs in sanity per minute; men in each wave of the Ritual of Flame; time limits of the challenges today; the gain of each skill level; size of the land in metres.
+- **Lists:** costs of buildings added since 2022, about 240 rows of food values, about 20 crafting recipes, 18 names of achievements, the 15 plants that grow in boxes. PinDrop holds most of them in interactive pages that don't come back as text.
+- **Rules:** what one loses dying alone in survival mode; whether the hardest level still limits saves (one player, 2019: four); whether food rots while nobody plays (N862, N863).
+- **Consoles:** no list of pad buttons, no table of which addition came when.
+- **For you to research:** the story in the order of time and who caused what; what Spirits adds to it and who leads Jake there; real peoples, illnesses and medicines behind it; what critics said about the picture of the natives; how the jungle was made (scans, photographs); how sound and music were made; rivals; press reviews. The firm's name in the story appears in none of the pages read.
 
 ## Where players contradict each other
-1. Hard or easy: too hard on the first days, too easy once traps and a bow are there (09, points 4 and 19). Both are true at different hours.
-2. Natives: raids again and again, or none in a whole game. The second is a known fault since about the end of 2023 (N694, N767, N781), P906 and P949 (2026) were never or rarely attacked and took it for the game's normal weakness. A new game helped only half the time (N767).
-3. Food rotting while nobody plays (N862, N863, January 2026): one calls it a rule, no post of the studio names it.
-4. Blur: the start command "-noblur" works (N487, 2022) or doesn't (N158, 2020; N952, 2026). N952 sees no options at all, though a switch for the swinging head and a slider for the view came by the news.
-5. Leeches and sanity: the best idea of the game (08, points 7 and 16) or the worst (09, point 6).
-6. Co-op: smooth for P739 and P908, broken for 257 N reviews.
-7. The studio: praised for years of free updates, blamed for leaving old faults (P813, P817, N761).
-8. Spirits of Amazonia: better than the main story (P455, P457, P564, P606) or plain grind (P290, P864, P918, N434, N624).
-9. Number of maps: three in the story (P316), four in the story and five in Spirits (N611), eight in all (P962).
-10. Length of a day: 24 minutes (P783, N596), 20 minutes of light and a long night (P242).
-11. The sledge: 9 logs or 30 long sticks (N755), 18 or 40 (P680).
-12. Height limit: three frames (N402), three floors (P360), four storeys (N742).
-13. Length of the story: from 3 hours (N348) to 25 (P247).
-14. Metal tools: no better than stone or shorter lived (N94, N105, N829), said to depend on the crafting skill (N829, P18).
-15. Hardest level in the first region: hardly any animals (N987), fault or rule unknown.
-16. P241 is put together from P233 and P231, and P367 repeats P331; all are counted, as Steam holds them.
+Hard or easy (09, points 4 and 19). Raids or no natives at all (09, point 18). Leeches and sanity as best idea (08, points 7 and 16) or worst (09, point 6). Co-op smooth (P739, P908) or broken (257 N). The studio praised for free years or blamed for old faults (09, point 20). Spirits better than the story (P455, P457, P564, P606) or plain grind (P290, P864, P918, N434, N624). Length of a day, number of maps, load of the sledge: both figures stand in 01 and 02.
 
-## Questions a designer would still ask, which the reviews don't answer
-
-**Play and rules**
-1. How fast does each of the four values fall on each level, in points per game hour, and what does running add?
-2. How do the values work on health and on the strength ring exactly, and how is lost health won back?
-3. Which wound comes from what, how long does it stay, what cures it, and what happens untreated? A full table.
-4. How do infection, fever and food poisoning rise step by step?
-5. What are all gains and losses of sanity, at which values do the voices and the unreal warriors begin?
-6. How long is a day in real minutes in daylight and at night, and can it be set?
-7. How do the skills rise, what does each level give, and where is the ceiling reached in practice?
-8. How strong and durable is each weapon and tool, stone against bone, obsidian and metal?
-9. What does each armour take off, and what wears it out?
-10. By which rule do big cats appear (timer, distance, region, noise)?
-11. By which rule do natives appear: number of fires, size of the camp, days, region? What do patrols and waves of the Ritual of Flame hold?
-12. What exactly is lost on death on each level, and how long does it lie there?
-13. Which places save, and does the hardest level still limit the number of saves?
-14. What vanishes from the ground, after how long, and does food rot while nobody plays?
-
-**Content**
-15. Full list of plants, mushrooms and fruits with their values, effects and real names.
-16. Full list of animals with region, danger, sound and what they yield.
-17. All crafting recipes and all buildings with their costs.
-18. How many regions and maps are there, how large in metres, and how do they join?
-19. All places of the story in order, with their coordinates, and the tool that opens each.
-20. All legends, trials and tasks of the three parts of Spirits, with their trust points and rewards.
-21. The seven challenges with their goals and time limits.
-22. Rules of keeping and breeding animals: food per day, how long until young ones come, what each gives.
-
-**Story**
-23. The whole story in the order of play, and in the order of time; who caused what.
-24. What decides between the two endings, and what does each show?
-25. What does Spirits add to the main story, and who leads the player there?
-26. Which real people, tribes, illnesses and medicines stood as models, and who advised the studio?
-27. How did the makers defend their picture of the native people, and what did critics say?
-
-**Look and sound**
-28. Which engine and which version, how was the jungle built so densely, and what did photographs or scans give to it?
-29. How is the notebook drawn, and how does it change as the player learns?
-30. Which signs on the screen are there, and which can be switched off?
-31. Who wrote the music, when does it play, and were sounds recorded in a real forest?
-32. Who speaks Jake and Mia, in which languages?
-
-**Controls, options, access**
-33. All options of today with their ranges (view, blur, swinging, size of text, own mix), and all keys and pad buttons.
-34. What helps players who can't see, hear or aim well, and what helps against fear of spiders?
-35. What differs on PlayStation, Xbox, Switch and in the VR version (content, players, saving)?
-36. Which computer is asked for, and how does it run on it today and on a Steam Deck?
-
-**Making and money**
-37. How many people made it, for how long, at what cost, and what did they earn by the studio's reports?
-38. How many copies were sold by when, on which machines, and what do the 15 million "survivors" count?
-39. What did the makers say they would do otherwise, above all on co-op and on the needs?
-40. How did the players' wishes decide the updates (roadmaps, votes, test branch)?
-41. How did the price and the deep sales develop, and what did each large update bring in players?
-42. What did the press write in 2018, 2019 and on the consoles in 2020 and 2021, with scores?
-43. What did the studio keep of all this for StarRupture and for its next game?
+## The second writer has to make
+- `04-art-and-look.md`
+- `05-story-and-characters.md`
+- `06-sound-and-music.md`
+- `10-similar-games.md`
+- `11-how-ours-could-be-better.md`
+- `12-sources.md`
+- `images/` with `images/index.md`
+- `## The press` in `08-what-players-liked.md` and in `09-what-players-disliked.md`

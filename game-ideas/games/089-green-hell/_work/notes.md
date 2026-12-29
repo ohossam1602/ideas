@@ -8,7 +8,7 @@ From the 1,988 Steam reviews read in full (N1 to N1000 negative, P1 to P987 posi
 - Early access from 29 August 2018, planned for about three months (N94), became a year. Version 1.0 on 5 September 2019 (news 2019-09-05; put off to summer 2019 on 2019-03-12).
 - Early access modes: story (only a tutorial of 20 to 30 minutes), survival, challenges (P1, P2).
 - Studio of 13 people with a past at Dying Light (P115, 2019-09): check. Now busy with StarRupture (N709, N787, N817, N839; news from 2023-12-19 on).
-- Copies: 4.5 million (news 2023-05-31), over 5 million (news 2023-10-31), "12 million survivors" (2026-05-04) and "15 million survivors" (2026-12-15): survivors, not copies sold, look at the wording. One player says 6 million sold (P934).
+- Copies: see section C (all figures of the news are copies sold, also the "survivors" of 2026). One player says 6 million sold (P934).
 - Up to four players (N349). VR version is a separate game and purchase (N428; news 2022-06-09, 2026-12-11).
 - Free weekend in February 2025 (N774, N777, N780).
 
@@ -101,7 +101,7 @@ From the 1,988 Steam reviews read in full (N1 to N1000 negative, P1 to P987 posi
 
 ## 05 story
 
-- Jake Higgins (botanist) and Mia (linguist), a couple; the good tribe Yabahuaca and the warriors Waraha (P1, P31, P333).
+- Jake Higgins (the shop page calls him an anthropologist, P333 and P835 a botanist) and Mia (linguist), a couple; the good tribe Yabahuaca and the warriors Waraha (P1, P31, P333).
 - Told by notes, radio and visions; the visions need ayahuasca, whose leaf (Psychotria) players search for up to half an hour (N268, N285); after each a new area opens (N227). Visions cannot be skipped (N448).
 - What came before, as P333 (Chinese, 2021-06) retells it: Jake's first book names the immunity of the Yabahuaca, the press calls him a liar, and drug makers, slavers and gold diggers follow into the forest. Mia falls ill with lung cancer; the treatment costs 200,000 dollars. A drug firm (written 欧莫鲁 by P333; look up its name) pays him to find the cause. They find a cave mushroom that heals cancer; six months later the vaccine made from it sets off a deadlier illness in the whole world. Jake goes back, loses his memory, and the Mia he hears is a vision. The cure is the frog poison the tribe takes from childhood. One player's telling: check every step.
 - Two endings. For the good one a living dart frog goes into the machine of the laboratory; clue in the tutorial: children are given frog poison, "it's in the children"; the fungus of the far cave is a false track (N346, 2021). The mushroom of a deep cave (34 W, 30 S) proves false in the test (P118). Good ending comes easily (N125) or isn't found at all (N225, N268, N348).
@@ -150,3 +150,58 @@ The table in 09 holds the places. Beside it:
 - Check each before use with `tools/gm reviews 089 N..`.
 - N124 "That's the game in one word. Annoying." | N202 "a ephemeral experience that disappears once you have discovered a remedy" | N204 "Now what?" | N253 (Korean) for: damned realistic; against: damned realistic | N330 "This is like playing GTA, and when you get shot you have to go to the hospital" | N365 "it is a 'survival' game but most of the time you just want to die." | N444 (Polish) irritation, rash, fever, and I haven't left the main menu yet | N599 (Russian) a simulator of doctor, dietician, psychotherapist and geographer in one bottle | N738 "Every moment of playing this game is punishing you for having played it." | N840 "A survival experience for masochists." | N961 "Anxiety - The Game!" | N962 "managing a spreadsheet rather than trying to survive in the jungle" | N953 "built a 2story house, dedicated myself to the storyline, never saw that house again"
 - P46 "I die because I don't know how to survive. With every gameplay, every death, I learn new things." | P77 "I have never ALT+F4'd from a game so fast and LOVED every second that drove me to fear-quitting." | P170 "There are a lot of ways to die in Green Hell, and not a lot of ways to survive." | P268 "I would like to describe this game like riding a bike. Except the bike is on fire..." | P377 "hard for the right reasons" | P407 (German) flat-share in the jungle: you let the meat burn again | P780 "it has ruined other survival games for me" | P828 (Japanese) not the hero grows but the player | P857 "You built a paradise in hell. And that's a much better story."
+
+## C. Facts from the news
+
+All from `_work/steam/news.md` (198 posts, read whole, oldest to newest, 2026-12-29). Long posts are cut there, so a few patch lists are not complete.
+
+**Dates and versions**
+- 2018-07-24 early access announced for 29 August 2018: "one half of the final map", five hostile creatures, a spoken tutorial. 2018-07-15: languages promised.
+- 2018-08-31 V.0.1: two kinds of Chinese, Portuguese, Russian; random attacks of tribes switched off for the time being. 2018-09-07 V.0.1.2: Polish; invert mouse; "Night time increased, time no longer speeds up"; leeches rarer but more at once; fewer and later hallucinations. 2018-09-17 V.0.1.3: key bindings, wide screens; hint why lighting a fire failed; speed of sanity loss depends on the level; low nutrients, worms, leeches and rash no longer block healing. 2018-09-18: Japanese, Korean, Thai, Vietnamese, Czech, Swedish.
+- 2018-10-10 V.0.2.0 (Animal): modular shelters, puma, two armadillos, tortoise, wandering spider, bats, toucan, caiman lizard; challenge Hunter; water puts fire out; an injury removes leeches. 2018-10-26 V.0.2.1: insomnia, dry and rainy season, blades slot.
+- 2018-12-06 V.0.3.0 (Water): new area, swimming, diving, fishing rods, black caiman, crab, prawn, snail; challenge Fisherman; three levels described; passing out in water drowns; standing in an anthill can kill; stingray poison; rash blocks healing again and lasts longer.
+- 2019-02-06 V.0.4.0 (Combat): spearman, traps against people, armour for limbs, challenge Radio, patrols and natives who destroy buildings, damage by body part, Steam Cloud. 2019-02-08 V.0.4.2: the notebook now says that fire attracts tribes. 2019-02-27: counter for frames on the tilde key.
+- 2019-03-12: 1.0 put off to summer 2019; Unity 2017 to 2018. 2020-04-15: Unity 2018 to 2019.
+- 2019-04-01 V.0.5.0 (Mud Building): dirt and washing, mud, iron, furnace, forge, metal armour and weapons, storage box, mud walls, filter, shower, mixer; challenge Blacksmith; Hungarian; health recovery reworked.
+- 2019-09-05 V.1.0: story, wetlands, map in the game, save points at places, lootable bags with chance content, rot timer, things on the ground vanish with time, permadeath, levels Tourist, King of the Jungle and Custom, options for width of view, V-sync, edge smoothing, textures, shadows; steady aim for bows; dart frog, Psychotria, Banisteriopsis.
+- 2019-11-04 V.1.1 (Plant Cultivation): 15 plants (post of 2019-10-24), two boxes, fertilizer of spoiled fruit and droppings. 2019-12-04 V.1.2 controller; switches for crouch, run, watch. 2019-12-19 V.1.3 Expanded Shelters: ladders, side doorways, short walls, mud roof with notch; only mud roofs carried people then.
+- 2020-04-07 V.1.5 co-op: four players, survival only; helping those who passed out; plucking leeches from others; host's slot; things dropped on death; others lose sanity at a death; less health after coming back; campfire and stone ring need 8 stones and 4 big stones instead of 12; logs and long sticks no longer vanish; Turkish. 2020-01-20: time runs fast only when all players sleep. 2020-03-12: invite only, friends, public; no permadeath in co-op; text chat, no voice chat (2020-02-11).
+- 2020-04-21: nutrient loss was "too high" and lowered; cooldown on the sanity loss at a mate's death. 2020-04-29: longer pause between big cats; one sip of water always 40. 2020-05-07: switch for the swinging head.
+- 2020-06-18 V.1.6 story in co-op; four save slots each for one and for several players; tutorial apart; games started alone cannot be played together. 2020-06-25: new stands; survival saves (one player) can be turned into co-op ones, for good; saves can be deleted. 2020-07-09 V.1.8.0: 40 achievements. 2020-08-14: Troubleshooting menu.
+- 2020-12-15 V.1.9.1: trees grow back unless the trunk is destroyed. 2021-01-28 V.2.0: Spirits of Amazonia 1; balcony; spike tree; caimans no longer kill at once; harvesting a person by holding the key; films can be switched off; frame limit.
+- 2021-04-22 V.2.0.5: controller reworked; fire tool tab holds 4; "Read all"; cats slower. 2021-06-22 V.2.1: Spirits 2, thug, patrols, tribal axe, black panther, baby tapir, drums; hard level for Spirits. 2021-06-25: fever at most 10 levels. 2021-07-14: poisoned water no longer does damage; no trap fishing or watering plants with it (2021-07-28).
+- 2021-11-16 V.2.1.4: several items at once, size of the signs on the screen, steeper swing (40 to 60 degrees). 2021-12-09 V.2.1.6: 21:9 and 32:9, wider view, Save and Quit in the pause menu (not in a fight, 2021-12-21).
+- 2022-03-29 V.2.2: Spirits 3: Habukku (fishers), three arenas, 4 legends, centipede, 2 activities, 2 weapons, pottery; lCtrl and click adds to crafting.
+- 2022-08-01 V.2.3: animals (capybara, tapir, peccary), blowpipe, bees. 2022-09-12: 28 achievements more. 2022-10-04 V.2.3.5 names for pets. 2022-11-22 V.2.3.6 names for plants; torches better against cats; fertilizer speeds fruit.
+- 2023-01-23 V.2.4: building on trees and water, triangles, doors, footbridge, heavy stone axe, felling of big palms, shorter notebook. 2023-02-21: limit of 3 floors. 2023-05-23: things from felled trees vanish after a few days if untouched.
+- 2023-08-28 V.2.5: sledge (two kinds of heavy things at once), lift, shelves, baskets, fast picking up (can be switched off). 2023-12-06 V.2.6 Fortifications: fences, palisades, gates, lookout platforms; natives enter low buildings. 2024-01-23 V.2.7 Flamekeeper: Eternal Flame, wasp nest throw, War Club after 50 stages. 2024-02-12 V.2.7.1.
+- 2024-04-17 Anteater: anteater, armadillos in pens, anthills come back elsewhere, composter, parrot nest. 2024-09-03 V.2.9 Decorations: paint in 5 colours, workbench, furniture, trophies, armour stand, arrow holder, torch stand; "the final update". 2024-09-09 V.2.9.1. 2025-05-15 Steam Deck verified. 2025-10-09 V.2.9.4 (Unity security hole). 2026-02-04 V.2.9.5 (Steam Deck keys and text), the newest version.
+- 2024-08-29: "The game won't be getting any more new content updates on PC, but it will still be supported".
+
+**Sales, in the studio's words**: 1 million copies (2020-07-14), 4.5 million (2023-05-31), over 5 million (2023-10-31), over 12 million (2026-05-04), over 15,000,000 (2026-12-15), all platforms. Both posts of 2026 say "copies ... sold", so the "survivors" of the headlines are copies; the line in section 00 above is settled.
+
+**Consoles**: 2026-12-15: only the PC version holds all updates; "Anteater" and "Decorations" come to PlayStation 5 and Xbox Series "next year" (2027).
+**VR**: Green Hell VR by Incuvo, a separate game: Steam 2022-06-09; challenge mode 2022-07-18; "Extended Edition" on PC with online co-op for four, 2026-12-11.
+
+## D. For the second writer
+
+- Pictures worth keeping, seen on the contact sheets: c003 and c014 (notebook pages: Eternal Flame, Venom Wound), c008 (notebook: platforms with costs), c019 (watch with coordinates 41W 22S), c022 (walkie-talkie), c040 (wanted poster), c060 (Jake's book), c016 (the unreal warriors), c052 to c054 (vision, brewing pot), c046, c041, c065, c066, c079 (what really happened, told in rooms), c033, c039, c055, c076, c084 (colours of the visions), c032 (painted boxes with plantain lily), c001 (pen), c002 to c005 (Ritual of Flame), c007, c009, c010 (building), c056 (steamboat).
+- Poster c040, in Portuguese: Jake Higgins a murderer; his discoveries were to save the world, but led to the death of 150 thousand or million people (the word is torn: "MIL..."). Newspaper wall: c065.
+- Studio: founded 2016; five people made the first tries (news 2026-05-04); wanted to make horror games at first (news 2025-12-18). Lead designer Michał Stawicki, art director Krzysztof Kwiatek (later CEO), project lead since about 2023 Jacek Śliwa (news 2023-07-12), composers Adam Skorupa, Krzysztof Wierzynkiewicz, Michał Cielecki; 39 pieces, 78 minutes (news 2023-09-01).
+- Design talk with quotes: `pages/w1-gamedeveloper-interview.txt` (books of Ed Stafford as the root of sanity; "Every decision is a trade-off"; no fortress; nearly no signs on the screen).
+- Awards: nominated for Best Game and Game Design at CEEGA 2019, best indie game at SGC Ljubljana (news 2019-10-21, 2019-12-02). Music played by an orchestra at Epic Game Music (news 2019-10-21).
+- Scores: Metacritic 78 (PC, PS4), 84 (Xbox One); Nintendo Life 8, The Games Machine 8, Screen Rant 4 of 5 (`w1-wikipedia-en.txt`).
+- Story: people and texts by place in `w1-pindrop-collectibles.txt` (Alvarez, Doctor Smith, the nurse Izabel, letters to Marcela, the 78 stones in full, tribal writings on five rites). The firm's name appears in none of the pages; P333 writes 欧莫鲁 (sounds like "Omolu" or "Omeru", guess).
+- Tribes in Spirits: Mu'agi, Un'garaca (hunters), Habbacu, also written Habukku and Habbacua (fishers), Yabahuaca, Waraha; dead village Ca'orrte; enemy Ugurii.
+- Real things: capybara Tenebris in the zoo of Łódź, adopted by the studio (news 2022-07-10).
+- Money: 2023 revenue 37.5 million zloty, net 18.3 million (`w1-creepyjar-2023.txt`).
+
+## Open points and blockers
+
+- One web address failed: magicgameworld.com/?p=38551 (error at its site). The keys come from another page of the same site.
+- `pindrop.gg` reads the game's own files (2.9.5) and is by far the richest source, but its interactive lists (crafting calculator with 118 buildings, food planner with 301 rows, the pins of the map) don't come back as text. So costs of buildings added since 2022 (tree house, floating frame, footbridge, doors, sledge, lift, shelves, fences, palisades, gates, lookout, pen, troughs, frog stretcher, composter, parrot nest, workbench, decorations, pottery table, Eternal Flame) were not found with numbers, except beehive and the platforms on picture c008.
+- Not found: time limits of the challenges in today's version (players in 2018: three or four days); numbers of warriors in each wave of the Ritual of Flame; what each level changes in numbers beside the drain of the needs; number of saves on the hardest level (one player in 2019: four); list of all options with their ranges; keys on console pads; losses of sanity by a leech or a fall (only players' lists); when a wound without a bandage turns bad; size of the map in metres; how the food in a closed game rots (two players); all of the 60 places of the map; coordinates of the villages in Spirits.
+- Length of a day: sources differ (01, "Time").
+- No page of PCGamingWiki came up in the search; Fandom, YouTube and the others on the closed list were not opened.
+- What a player alone in survival mode loses on death stands in no source clearly (looked: Gamepressure, news, reviews N286, N289, N365, N432, N675). For the story three players say: load the last save by hand (P2, P705, N434). See 01, section 19.
+- The size of the land in metres, the points a leech costs per minute, and what running adds to hunger were not found (looked: PinDrop, Bloxodes, Gamepressure, Steamah).

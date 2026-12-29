@@ -60,7 +60,7 @@
 **For our game.** Decide on co-op before the first line of code. The host's save must hold every guest's bag, place and skills, and the end of the story must play for all.
 
 ### 3. Clumsy crafting and building
-**What.** N 229 (23 %), P 61 (6 %). Building: pieces do not snap or stay red for no visible reason, the ground is never level, grass and stumps are in the way, and big trees could not be felled for years. Numbers do not fit: most buildings want logs by fours while you carry three, a mud wall takes nine bricks and the mixer gives eight (N366). Crafting: one arrow at a time, things roll off the stone, and a recipe is found only by trying. And many see no use in a house, because the story moves on and ready camps with beds and food stand everywhere (N456, N107).
+**What.** N 229 (23 %), P 61 (6 %). Building: pieces do not snap or stay red for no visible reason, the ground is never level, grass and stumps are in the way, and big trees could not be felled for years. Numbers do not fit: most buildings want logs by fours while you carry three, a mud wall takes nine bricks and the mixer gives eight (N366, 2021; a guide of 2024 says eight for both). Crafting: one arrow at a time, things roll off the stone, and a recipe is found only by trying. And many see no use in a house, because the story moves on and ready camps with beds and food stand everywhere (N456, N107).
 
 **Why.** Real handling was the aim (each stick is its own thing), but the hundredth stick is no longer interesting. The story leads away from the first valley, so what was built is left behind.
 
@@ -87,7 +87,7 @@
 ### 5. Needs that drain too fast
 **What.** N 205 (20 %), P 36 (4 %). Jake is hungry again a few minutes after a whole pig; four food values, sleep and strength all ask at once (197 N). 19 N find day or body too fast, 7 that food rots too quickly.
 
-**Why.** A day lasts about 24 minutes (P783, N596), so a real day's meals fall into half an hour. Nobody wanted fewer kinds of need so much as slower ones.
+**Why.** A day lasts about 24 minutes by players (P783, N596), about 42 by the figures in the game's files (01, section 4), so a real day's meals fall into less than an hour. Nobody wanted fewer kinds of need so much as slower ones.
 
 - "you can feed 10 grown men until they are full. No wonder that the local natives try to kill this eternally hungry creature" (N104, 8 h, August 2019, 434 helpful, translated)
 - "a man with a metabolic rate 10.000x the normal human." (N170, 6 h, April 2020)
@@ -149,7 +149,7 @@
 ### 10. Jaguars, snakes and other animals
 **What.** N 151 (15 %), P 57 (6 %). The cats come again and again, appear at one's back, heal while away (N698, N744) and can hardly be hit with a spear; snakes and spiders lie unseen; a killed cat's body is gone after seconds (N635). Others miss animals: the forest has too few kinds, and no hunting worth the name.
 
-**Why.** The cat is placed near the player by a timer, not by a trail one could read (guess, supported by the word "spawner" in the patch notes).
+**Why.** The cats belong to 36 fixed places (PinDrop, from the game's files) and come back there after a pause, the "spawner cooldown" of the patch notes; they roam round them, and nothing on the way shows that such a place is near but the growl. So a cat that was driven off seems to come out of nothing (guess).
 
 - "it teleports behind you, hits you, and you're dead." (N292, 4 h, February 2021)
 - "spent 0.2 seconds fighting a leopard - lost everything - uninstalled" (N917, 16 h, April 2026, 8 helpful)
@@ -246,7 +246,7 @@
 ### 18. Natives
 **What.** N 92 (9 %), P 27 (3 %). They come in or through walls and out of nowhere (23), tear down what was built (19), stand stiff or shoot through the player's own fence. The opposite also occurs: whole games without a single one, a known fault since about 2023 (N694, N767, N781).
 
-**Why.** Players say that fires and large camps draw them (N96, N767), but nothing in the game shows that rule. And until 2023 there was nothing to defend a camp with.
+**Why.** The notebook says since 8 February 2019 that fire draws them (news); players add large camps (N96, N767). How long and how large, the game never shows. And until 2023 there was nothing to defend a camp with.
 
 - "while they used MY walls as 'cover' against me!" (N133, 77 h, March 2020, 1,285 helpful)
 - "because if you dare to play... they punish you for it." (N855, 6 h, December 2025, 52 helpful, translated)

@@ -1,0 +1,19 @@
+ADDRESS: https://pindrop.gg/green-hell/food-planner
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+The page shows the top 10 of a filtered list ("Show 30 more (237 left)") plus a few other tables. The full dataset (about 301 food rows plus 64 drinks, brews and soups) is behind the interactive list.
+| Item | Fat | Carbs | Protein | Water | Spoils |
+| Meat soup (Tapir) | 26 | - | 90 | 30 | - |
+| Tapir Meat cooked | 24 | - | 80 | - | 2 game days |
+| Tapir Meat smoked | 22 | - | 75 | - | 4 game days |
+| Meat soup (Capybara) | 22 | - | 72 | 30 | - |
+| Tapir Meat dried | 21 | - | 70 | - | 5.2 game days |
+| Capybara Meat cooked | 20 | - | 68 | - | 2 game days |
+| Meat soup (Peccary) | 15 | - | 65 | 30 | - |
+| Capybara Meat smoked | 18 | - | 64 | - | 4 game days |
+| Capybara Meat dried | 17 | - | 60 | - | 5.2 game days |
+| Peccary Meat cooked | 16 | - | 60 | - | 2 game days |
+Other: Meat soup (Tortoise Meat) fat 5 carbs 5 protein 10 water 30. Cassava Soup carbs 50 water 30. Meat soup (Mud Turtle Meat) 52 fat, top fat food. Brazil Nut 35 fat per 0.1 kg. Bag of Nuts 32 fat. Cassava Bulb cooked 60 carbs, safe when cooked. Cassava Bulb dried 60 carbs. Water (Clean) 100 water. Bone Brew 30 water, cures fever -3, food poisoning -3. Brew (Albahaca Leaf) 30 water, cures food poisoning -3.
+Tapir Meat by preparation: Raw fat 30 protein 100 sanity -5 spoils after 20 game hours, 50% parasites. Cooked 24/80 sanity +5, 2 game days. Smoked 22/75 sanity +4, 4 game days. Dried 21/70 sanity +3, 5.2 game days. Burned 15/50 sanity -2, 2 game days. Spoiled 21/70 sanity -4, 100% food poisoning.
+Cures (levels removed): Food poisoning: Charcoal -1 (costs 5 Sanity), Water lily flower -2, Albahaca Leaf -2, Brew (Ficus Leaf) -3, Brew (Water lily flower) -5, Bone Brew -3, Brew (Albahaca Leaf) -3. Parasites: Indigo Blue Leptonia -2 (dried -2), Copa Hongo -1 (dried -1), Guanabana Fruit -2, Mushroom Soup (Copa Hongo) -1, Mushroom Soup (Indigo Blue Leptonia) -2, Brew (Guanabana Fruit) -2. Fever: Bone Brew -3, Painkillers -5, Marasmius Haematocephalus fresh or dried -1 each, Brew (Quassia Amara Flowers) -15, Mushroom Soup (Marasmius, fresh or dried) -1.
+Hazards and rules: Raw Cassava Bulb always causes food poisoning level 3. Cooked, it is safe. Psychotria, Geoglossum Viride, and spoiled food also cause food poisoning. Most raw meat and fish: 50% parasites. Raw Angelfish, Discus Fish, and Red Crab cause food poisoning instead. Unsafe water: 20% parasites. Dirty water: 80%. Boiling makes either clean. Food poisoning drops one level every 60 game minutes. Parasites do not fade on their own.
+Drain rates (per game day awake, Low / Normal / High): Fats 22.7 / 30.2 / 37.8. Carbohydrates 37.8 / 50.4 / 63. Proteins 30.2 / 40.3 / 50.4. Hydration 60.5 / 80.6 / 100.8. On Normal, a full bar lasts about 139 real minutes for Fats, 83 for Carbs, 104 for Proteins, and 52 for Hydration. Parasites multiply the three food bars by 1.8 per level.

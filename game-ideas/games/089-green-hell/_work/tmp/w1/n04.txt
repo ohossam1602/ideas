@@ -1,0 +1,404 @@
+
+- Fixed - Spear/Bow with Arrow disappears from hand but hand remains in holding position while opening Crafting via the Wheel Menu
+- Fixe
+### 2020-06-19 Patch: V.1.6.1 Hotfix Notes
+Hey everyone.
+Hotfix Patch: V.1.6.1 is live now! We would like to thank you all for your support, bug reports and feedbacks. See you in Green Hell!
+- Fixed - Players could overwrite saves by quitting from their save and playing through Tutorial on same session.
+- Fixed - Players that completed Tutorial on previous game version can have a milky blue filter on screen when joining another Player’s game.
+- Community member - Jaunitta - added to credits. Thank you for supporting us for so long!
+Thank you for your support!
+### 2020-06-25 New Stands - Update
+Hey everyone.
+Stands Update is live! We would like to thank you all for your support, bug reports and feedbacks. See you in Green Hell!
+- New Stand types - Banana/Palm Leaf, Small Stone, Big Stone, Bamboo Log, Bamboo Long Stick, Bamboo Stick, Rope.
+- New Bed type - Banana Leaf Bed.
+- Singleplayer Survival saves can now be converted to Multiplayer. This action is irreversible so do it with certainty. This should take care of the issue some Players had with their saves being changed to Singleplayer.
+- Saves can now be deleted. This action is also irreversible.
+- Fixed - Potential fix for spawn in debug scene that some Players encountered
+- Fixed - Possible crash when transferring a single item multiple times to the crafting table when holding Alt
+- Fixed - Some construction ghosts had improper starting rotation when taken out from Notebook
+- Fixed - On loaded saves respawn point of Player that saved is set to save point
+- Fixed - Short Wall and Short Bamboo Wall were constructed from long sticks
+- Fixed - Stand Triggers are not visible at all times
+- Fixed - Player stuck in Crouch after changing key bindings to any other key
+- Fixed - Construction ghosts selected from Notebook on the ground can be placed outside Roof boundary
+- Fixed - Players can bypass the tutorial warning by playing Survival beforehand
+- Fixed - 'Take max' should be below 'Take 3' option in Stands' expand menu
+- Fixed - Host is respawned near Client after reload
+- Fixed - Player can stop mid-air by harvesting an item
+- Fixed - Player cannot shoot through Stands, Smokers, Racks and Walls
+- Fixed - Obsolete expand menu on Stands trigger when Player has max of item type in inventory/hands
+- Fixed - Max item count shows up twice in infolog when picking up Heavy Objects from Stand
+- Fixed - Maggots are visible from under worn honey dressing when wearing it on a infected wound
+- Fixed - Log Stand has obsolete option in expand menu
+- Fixed - Bone Knife is placed half in a bucket half in floor
+- Fixed - Water Filter doesn`t collect rainwater like other constructions
+- Fixed - Plant from balance spawner does not have receive damage third-person animation
+Thank you for your support!
+### 2020-07-09 Achievements Update
+Hey everyone.
+Achievements Update : V.1.8.0 is live now!
+Achievements Update is live! We would like to thank you all for your support, bug reports and feedbacks. See you in Green Hell!
+40 brand new Achievements that can be unlocked in:
+- Story Mode
+- Survival
+- Challenges
+- Co-op
+- Fixed - Potential fix for crash that caused infinite saving in multiplayer games
+- Fixed - Potential fix that disables debug for griefers
+- Fixed - Backpack may close itself when using fire starting tool on uneven terrain
+- Fixed - Client gets stuck in PreDream if they join at the exact moment Host is making Ayahuasca
+- Fixed - Attempting to place constructions when rapidly attempting to open notepad can crash the game
+- Fixed - Breaking snare trap while an animal is caught in it results in a crash
+- Fixed - Joining back into a session with a baited fishing rod selected results in a crash
+- Fixed - Block after drinking water during vomiting
+- Fixed - Tribal weapons disappear when trying to take them from backpack
+- Fixed - Days survived can be raised by saving and loading game multiple times
+- Fixed - Torch is active when choosing from WT or answering dialogues
+- Fixed - Overweight players cannot enter the elevator and may die if they try to
+- Fixed - Only not completed Quests should appear in infolog after rejoining the game with further progress
+- Fixed - Pause menu remains in the active game if Player has paused game when he accepted the invite to another session
+- Fixed - "Use Walkie Talkie/Reply" string in keybindings overlaps the keybind
+- Fixed - Hand holding WT doesn't change position when looking down in 3rd person animation
+- Fixed - Other Player leeches can be interacted with in some cutscenes
+- Fixed - Watch keybind is not displayed properly when using Map in some languages
+- Fixed - Player can be transferred to ending cutscene of the game with open menus
+- Fixed - Small translation errors in French, Italian and Czech and Russian
+- Fixed - Black thumbnails in empty slots while saving the game
+- Fixed - Part of Spike Trap's and Bow Trap's ghost stays white after placing
+- Fixed - Bamboo Logs in Bamboo Shed's ghost are very bright
+- Fixed - Bamboo stick stands can be placed outside of the edge of the roof
+Thank you for your support!
+### 2020-07-14 Dev Notes
+Sorry it's been a while since we've been able to post some Developer notes!
+Like many other game developers, the health situation with Covid-19 has greatly impacted where and how we work, to the point of adjusting the time frame for some of our updates & patches, and our focus has been on addressing issues & keeping to our roadmap ( as closely as possible!)
+Thank you for your support- it's because of you that we have reached ONE MILLION COPIES SOLD . We hope you all enjoy exploring Green Hell as much as we enjoy creating it.
+We hope you didn't miss any of our recently released updates!
+and we still have so much to do!
+We have a large content patch slated for the future with an eye to release in summer/autumn, but our priority is quality - so be sure to keep an eye on the announcements channel in case we run into any delays.
+There will be so many new things in that content patch - I can hardly list them all.. plus, yanno, secret.
+But..... I snuck in a pic.
+Cheers! You are the CABIEST !
+### 2020-07-23 Official Troubleshooting Guide
+We've gathered the most frequently asked questions and current game issues in the form of a troubleshooting guide.
+The guide can be found HERE .
+We ask that you please read it and implement some of the potential fixes before reporting an issue to us- either via Discord or on the Steam forums.
+Thank you for your support!
+### 2020-08-14 Asus Aura Sync Update - Notes
+Hey everyone.
+Asus Aura Sync Update is live! We would like to thank you all for your support, bug reports and feedback. See you in Green Hell!
+- Added support for special lighting effects for Asus hardware supported by Aura Sync technology
+- Added a Troubleshooting menu into Main and Pause menus
+- Fixed - Items picked up from environment could duplicate in another Player’s inventory
+- Fixed - Brews giving food poisoning only caused vomit without giving status effect
+- Fixed - Achievement for completing tutorial unlocked after cutscene(some Players still have issues with movies crashing their game, that’s why we changed that so they can unlock the achievement)
+- Fixed - There was a typo in Language select for 'Portugês' instead of 'Português' in Brasil Portuguese
+- Fixed - Steam popup for Gardener achievement showed up at 7 instead of 6/12 plants
+More fixes coming soon... Stay tuned!
+Thank you for your support!
+EDIT:
+We've noticed that some of you found a workaround for the crash occuring after recent Green Hell update by deleting the AuraLayerManager.dll file.
+Even if you delete AuraLayerManager.dll file, it will be downloaded again every time game is updated.
+We've contacted Asus regarding this issue and we've been informed that such error may occur when using an outdated version of Asus Aura software.
+Installing newest Asus Aura firmware should solve the problem:
+Update Aura to the latest version (1.07.79_V2.1). Update can be found here
+Upgrade to the new platform Armoury Crate. Upgrade can be found here
+If neither of these methods worked for you please let us know by reporting it to support@creepyjar.com.
+We have to make sure that this issue is contained only to Players that use Asus Aura so we kindly ask you to provide information on wether you use any Aura Sync software or not when reporting this issue to us.
+### 2020-10-09 Road Map
+The spirits on the road ahead!
+Today we're revealing our new roadmap for the upcoming months. Be sure to check out what's in store for Green Hell next. And yes, you're seeing correctly. The Spirits of Amazonia will be a really large and FREE expansion. At the moment we're planning a three parter , but it initially didn't even have parts, so who knows?
+You're probably wondering what to expect from such a large expansion? We can't spoil the surprise yet, but believe us - there's a lot to look forward to. Vastly expanded map? Sure. Co-operation with tribes, that you've asked us to add for a very long time? Of course we're listening! Trees regrowing? #Teamtrees!
+But... let's stop here for now, so we don't run out of things to announce in the nearest future!
+See you in the jungle!
+### 2020-12-15 Regrowing Trees Update
+Hey everyone.
+Regrowing Trees Update : V.1.9.1 is live now!
+Regrowing Trees Update is live! #teamtrees! We would like to thank you all for your support, bug reports and feedbacks.
+We know you are all waiting for The Spirits of Amazonia, we are doing our best and are working hard to make it available for you as soon as possible, but quality is most important! We really appreciate your patience! Stay tuned!
+- Trees now regrow unless the trunk is destroyed(works on both - new and old saves)
+- Asus Aura Sync is now disabled by default(this should resolve crash on startup problems)
+- Tribes use some new sounds
+- Random crashes during gameplay when Asus Aura Sync is enabled
+- Player can spawn under the map after using the Elevator in Story mode(added a precaution spawning Player on terrain if they fall under it)
+- Player can freeze when drinking water from puddles/river via expand menu in quick access when holding a Weapon
+- Player can get stuck in pass out if they wash themselves on low condition
+- Player may keep moving forwards and fall down if opening wheel menu at the start of elevator ride
+- Player freezes while harvesting if co-op destroys the same item
+- Placing an item into a construction slot that is under the storage box irrevocably blocks that slot
+- Attempting to place constructions when rapidly attempting to open notepad can crash the game
+- Error when cutting down a fully-grown Brazil nut tree planted in a large planting box
+- Error when plowing a large growing box after cutting down a Brazil nut tree that was grown in it
+- Host cannot respawn when alone in multiplayer game
+- Host cannot save and quit when alone in session
+- Respawn point does not update in Beds if the Player is alone in the Multiplayer session
+- Spears disappear when thrown at Hunters
+- Sanity Hunter can damage sane co-op when shooting arrows
+- Items in construction slots become small
+- Spilling uncooked soup then trying to cook water in the same container results in soup being cooked
+- Spamming 'Wake up' option when sleeping comfortably gives player Sanity every time
+- Water filter and Bamboo water filter doesn't collect rain water if placed on a roof
+- Cocona_seeds on the ground are invisible unless the player crouches
+- Improper audio for walking on several objects
+- Pause menu stats are overlapping with their values in some languages
+- Some items have wrong position in cooking slots on mud fireside wall built on bamboo wall
+- Maggots have different scale when placed into cooking slots
+- Bow Trap doesn't have precise collision
+- Items that break to smaller items have improper sound when hit
+- Wood resin stacks in improper position
+- Meat placed on upper dryer slots should be hanging down
+- Small fishes and fish meats are hard to take off from Smoker
+- Malanga bulb model does not fit grill rack
+- Some items do not fit in the cooking slots visually
+- Dryer has Bone Needle instead of Bone Hook in it's ghost and Notebook recipe
+- Soup made of multiple items in pot look like water
+- Soup made of multiple items in Turtle Shell or Bowl tur yellowish at the start of cooking process
+- Liquid containers are placed too far from wooden water filter
+- Dripping Water in Bamboo_Water_Filter and Water_Filter is in wrong place
+- Meat soups turn yellow instantly after putting the meat into Pot/Shell/Bowl with water
+- Eggs are placed in wrong position in cooking slot
+- Weapon placement on weapon rack is inconsistent
+- Crab impaled on a certain spears is shown in a wrong an
+### 2021-01-11 Patch V.1.9.2 Hotfix Notes
+Hi Adventurers!
+Hotfix Patch: V.1.9.2 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Items in Storage Box disappear if combined into a stack inside Storage Box
+- Player is blocked when pausing the game at the start of washing
+- Plants in the world respawn fruit endlessly when going away and returning to them
+- Trunks of cut down regrowing trees become big on loaded game
+- Palm Leaves Stand Trigger can become obscured by Leaves
+- Game sometimes crashes when using Storage Box in singleplayer or co-op
+See you in Green Hell!
+### 2021-01-12 New Map Area on Public Test branch!
+While you are waiting for Spirits of Amazonia, explore the new part of the map !
+Where to find it? On our PUBLIC TEST BRANCH !
+How to change the branch on steam?
+- Go to your library
+- Right-click Green Hell and choose properties
+- Go to the last Tab ‘Betas’
+- Now from the expand menu choose branch 'public_test'
+Your saves will not be present by default on this branch! If you want to play on your save go to:
+C: / Program Files (x86) / Steam / userdata / 815370 / remote.
+There you will find your saves ex. MPSlot1.sav. To use it on Public Test branch , copy the file and paste it in the same folder adding 'PTR' between 'Slot' and number. Ex. MPSlot1.sav - MPSlotPTR1.sav
+IMPORTANT: Converting back - from PTR to non-PTR save will most likely corrupt it! So the conversion works only one way!
+We won't be able to help you if you convert it the other way around!
+There is an issue with Hunter AI and it may crash (you will see red text on the bottom left side of your screen, but not all the red texts are crashes) so save often and restart the game when it pops up.
+We are also working on performance again, so fear not!
+- New Map Area
+- New Tribe Villages
+- New Mushroom - marasmius haematocephalus
+- New Modular Construction - Balcony
+- Button for Expand menu can be remapped
+- Caimans now don't kill Player instantly
+- Added FPS limiter in Graphics options
+- AI's now can walk in shallow water and in narrow spaces including logs
+- Blocked inputs after going to pause menu while drinking from expand menu
+- Balance spawners can have multiple items
+- No Fever or Poison reduction info in Infolog and Effects of Consumption
+- No Sanity Icon in Effect of consumption and info log
+- Fruit equals to number of Fruit left on the plant in Acre spawn under it on game load
+- Audio in cinematics is missing when in-game music is muted in settings
+- Axe appears in players hands before drinking animation stops
+- Game crashes to Windows after Bad Ending if the game was loaded from save in single Player or always in Multiplayer
+- Pot and Bidon can be destroyed from expand menu
+- All new buildings from stands update in Notebook are blurry on low texture graphic settings
+- Weapons held by player are not lighted by fire
+- Some brew effects are not displayed when hovering over them
+- Leeches are sucking players blood in wrong direction
+### 2021-01-28 The Spirits of Amazonia Update
+Hey everyone.
+Dive into the first part of the New Mode - The Spirits of Amazonia!
+- New Mode - The Spirits of Amazonia
+- New Map Area
+- New Tribe Villages
+- Tribal Legends
+- First Part of the New Storyline
+- New Modular Construction - Balcony
+- New Tree - Spike Tree
+- New Mushroom
+- Harvesting AI bodies is now done by holding the Action key
+- Caimans now does not kill Player immediately
+- S’ and W’ on the Watch are now colored
+- Button for Expand menu can be remapped
+- Now Cinematics can be turned off in Settings
+- Game FPS can now be limited (works only with VSYNC turned off)
+- Fixed - Storage Boxes and Beds sometimes are unusable until another Player looks at them
+- Fixed - Problems with building Bamboo Bridge
+- Fixed - Blocked inputs after returning to gameplay from Pause at the start of drinking animation
+- Fixed - Jaguar/Puma are hard to hit with melee Weapons
+- Fixed - Trunks cut down by other Player than the one cutting the tree sometimes do not give loot
+- Fixed - Additional Fruit can spawn under plant in Planting Box on game load
+- Fixed - Items in bags respawn after returning to Main Menu and reloading the game
+- Fixed - Pot and Bidon can be destroyed from Expand Menu
+- Fixed - Notebook pictures for Constructions added in Stands update look blurry on low Texture settings
+- Fixed - Some Soup effects are missing from Effects of Consumption
+- Fixed - Forms disappear too quickly when Player goes away
+- Fixed - No Fever or Poison reduction info in Infolog and Effects of Consumption
+- Fixed - No Sanity Icon in Infolog and Effects of Consumption
+- Fixed - Audio in Cinematics is missing when in-game music is muted in Settings
+- Fixed - Weapons held by player are not lighted by fire
+- Fixed - Axe appears in players hands before drinking animation stops
+- Fixed - Game crashes to Windows after Bad Ending if the game was loaded from save in Single Player or always in Multiplayer
+- Fixed - Leeches are sucking players blood in wrong direction
+On some systems, there is a slight chance that cutscenes may cause an issue, if this happens please turn off the Cinematics in Game Options.
+King of the Jungle (Hard) and Permadeath are not available on this mode YET! Look out for patches and updates! (SOON!)
+Thank you for your support!
+### 2021-02-03 Patch V.2.0.2 Hotfix Notes
+Hi Adventurers!
+Hotfix Patch: V.2.0.2 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Fixed - Client sometimes spawns at the start of SoA when rejoining game (fix only for SoA mode)
+- Fixed - Map/Golden plate disappear when game is reloaded in certain conditions
+- Fixed - Player is unable to close Elder dialog window on low Sanity when using a Controller
+- Fixed - Player is unable to close Elder dialog window using "B" button on Controller
+- Fixed - Small items inserted into cooking slots of Tribe Village fire could not be picked up
+- Fixed - Low Stamina Spear attack deals no damage
+- Fixed - Dryer in Tribe Village did not dry food during rain
+- Fixed - Red cube on Airport in Survival/Story
+- Fixed - Marasmius soup did not reduce fever
+- Fixed - Dried and Spoiled Marasmius lacked this information in text on HUD
+- Fixed - Debug string in Notebook for Marasmius soup's effects
+See you in Green Hell!
+### 2021-02-05 Patch V.2.0.3 Hotfix Notes
+Hi Adventurers!
+Hotfix Patch: V.2.0.3 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Fixed - Legends sometimes could not be completed after loading game with less progress from Pause
+- Fixed - Crash when attempting to join a full 4 Player SoA game
+- Fixed - Pyre for burning bodies could become available for burning again on loaded games
+- Fixed - Village tab in Notebook sometimes did not unlock properly
+- Fixed - Swimming had smaller dead zone when using a Controller
+- Fixed - Main Menu music is too loud by default
+- Fixed - Snare Trap with caught animal duplicated when destroyed in co-op
+See you in Green Hell!
+### 2021-02-11 Patch V.2.0.4 Hotfix Notes
+Hi Adventurers!
+Hotfix Patch: V.2.0.4 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Fixed - Fire could not be placed under the Legend altar in some cases
+- Fixed - Debugs could be used in non-developer build
+See you in Green Hell!
+### 2021-03-25 Now broadcasting: Survive the Green Hell
+Join Homeless Hermit in his journey through the Amazonian Rainforest!
+### 2021-04-22 Controller ReWork Update
+Hi Adventurers!
+Controller ReWork Update V.2.0.5 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Rework of Planks mechanics. Now they are stored in firetools’ tab
+- Rework of Inspection controls
+- ‘Firetools’ tab in Backpack can now store 4 items instead of 2
+- Different gamepad controls for fighting, Fishing, Bow shooting and Stone throwing
+- Option for toggle the Wheel Menu
+- Balancing the Sanity effects, infologs lasting, range of attacks and damage received when playing using gamepad
+- Some options from Expand Menu are now in quick select
+- ‘Read all’ button for Notebook entries
+- Blocking some inputs when using Backpack
+- Button change for deleting saves
+- Bleeding icon
+- Indicator for taking off leeches
+- More visible highlights in menus and Backpack
+- Better Notebook UI
+- Better changing visibility options in Pause Menu
+- Better UI for Crafting
+- New fist icon
+- New UI hints
+- New quick use buttons for crafting and insert
+- New tooltips for controls
+- New controller buttons icons
+- Fixed - Cannot Save&Quit as Client when using a Controller
+- Fixed – Analog icon in Collectibles has incorrect position
+- Fixed - Opening Backpack during Credits returns to gameplay with blocked movement
+- Fixed - Player crouches when closing Collectible
+- Fixed - It easy to mistake jump inputs and close the backpack
+- Fixed - Cursor shouldn’t be centered when opening Backpack
+- Fixed - No (X) button icon next to 'Confirm' button in 'Destroy Stack' expand menu's option
+- Fixed - Slider for dialogs overlap with (X) icon
+- Fixed - No confirm option for Custom difficulty when using controller
+- Fixed - Backing from Confirm in 'Destroy stack' closes the Expand menu
+- Fixed - No stack options in expand menu of 2nd item in a stack of 2 items
+- Fixed - Player can navigate save slot menus while in 'Accept' Prompt which can cause problems
+- Fixed - The gamepad highlight in Main Menu can be seen even when gamepad is not plugged to the PC
+- Fixed - Out of view slots can get focused for item insert
+- Fixed - Highlights in Filters - Join game, don't change properly
+- Fixed - Players can place items into same slot using Insert option
+- Fixed - Players can place items into same slot using Insert option and manually dragging item
+- Fixed - In some languages certain texts are cut off in Options menus
+- Fixed - No 'Take' option in expand menu for 1 item when using Stands
+- Fixed - No mouse cursor after unplugging controller in pause menu
+- Fixed - Kicking Player that has already left the session results in opening the prompt to invite friend
+- Fixed - The prompt about plugging the controller does not show in Main Menu
+- Fixed - '%s' shows instead of the profile name in the Hint on the screen
+- Fixed - Placing coursor in specific place while in backpack will result in pause menu navigation being blocked
+- Fixed - Bird Nest/Dry Leaf/Fiber should have 'Insert' instead of 'Use' in expand menu
+- Fixed - Game doesn`t pause after controller is disconnected
+- Fixed - Puma/Jaguars are too fast and hard to hit
+- Fixed - Weapon Throw on all Weapons should be mapped to Right Stick press
+- Fixed - Player can't navigate to "Go Online" using gamepad in pause menu when in offline multiplayer session
+- Fixed - Cannot block from Weapon/Stone Aim and Spear UpAim
+- Fixed - Wound treatment slot appears even though the picked item does not match the wound and cannot be used
+- Fixed - Camera position changes during harvesting/crafting item
+- Fixed -
+### 2021-05-06 Hotfix v2.0.6 (Release Candidate) available on public_test branch!
+We have found a potential fix for incorrect spawning - respawning of co-ops and fixed couple more issues.
+- Potential fix for broken spawn system in co-op
+- Quick adding items through "Craft" and "Insert" features is not present for items outside Backpack
+- Item from crafting table disappear when another of same type is harvested in the Backpack
+- Walkie Talkie multi dialogues options are difficult to select using Gamepad
+- Pressing the action button after choosing harvest option from expanding menu will result in object not disappearing
+- Player can't manually move items from crafting table using Gamepad
+- Backpack and Crafting Table do not close automatically when Player takes damage from AI
+- Missing translations for new strings
+- Player can move during harvest animation
+How to change the branch on steam?
+- Go to your library
+- Right-click Green Hell and choose properties
+- Go to the last Tab ‘Betas’
+- Now from the expand menu choose branch 'public_test'
+Share your thoughts and let us know if the spawning issue is fixed for you
+### 2021-05-11 Patch: V.2.0.6 Hotfix Notes
+Hotfix Patch: V.2.0.6 is live now! We would like to thank you all for your support, bug reports and feedbacks.
+- Fixed - Broken spawn system in co-op
+- Fixed - Quick adding items through "Craft" and "Insert" features is not present for items outside Backpack
+- Fixed - Item from crafting table disappear when another of same type is harvested in the Backpack
+- Fixed - Walkie Talkie multi dialogues options are difficult to select using Gamepad
+- Fixed - Pressing the action button after choosing harvest option from expanding menu will result in object not disappearing
+- Fixed - Player can't manually move items from crafting table using Gamepad
+- Fixed - Backpack and Crafting Table do not close automatically when Player takes damage from AI
+- Fixed - Missing translations for new strings
+- Fixed - Player can move during harvest animation
+- Fixed - Craftable heavy objects cannot be quickly added to Crafting from the ground
+- Fixed - Attack with Torch has a delay when using a Gamepad
+- Fixed - Cursor can disappear during Inspection when using a Gamepad
+See you in Green Hell!
+### 2021-06-11 Spirits of Amazonia - Part 2 on Public Test Branch!
+Now you have a chance to try out the second part of Spirits of Amazonia!
+Where to find it? On our PUBLIC TEST BRANCH!
+How to change the branch on steam?
+- Go to your library
+- Right-click Green Hell and choose properties
+- Go to the last Tab ‘Betas’
+- Now from the expand menu choose branch ' public_test '
+All the issues should be written in this part of the forum
+This is a developer’s build, there are no debugs BUT! there is a debug console!(left bottom corner) If you have anything pop up choose ‘ OPEN LOG ’, save the text file and send it over to support@creepyjar.com with the save file you were playing on and with an info what were you doing when it happened.
+Did it appear for host? Client? were you far/close from each other?
+IF THE ASSERT OR CRASH APPEAR DO NOT CONTINUE AND DO NOT SAVE!! Just quit without saving, both Host and Clients! Restart the game fully, load the last save you had.
+There you will find your saves ex. MPSlot1.sav. To use it on Public Test branch, copy the file and paste it in the same folder adding 'PTR' between 'Slot' and number. Ex. MPSlot1.sav - MPSlotPTR1.sav
+- No translations except for English
+- Tribesmen in camps may behave incorrectly in co-op
+- Bamboo Bridge ghost appears in SoA after reload
+- Player weapon is not hidden during knock down animation
+- Third person Tribe Axe animations still have some problems
+- More than one log carried during the construction of Drum results in all being consumed
+- Tribe Axe can be used without Stamina
+- Leaving multiplayer game by "Quit" after autosave makes the save unusable
+- Fixed - SoA singleplayer save converted to multiplayer is unusable
+- Fixed - Cannot drink anything from bowls with opened backpack
+- Fixed - Many strings in Turkish appear small in game
+- Fixed - Hand is clipping with the Professional_Axe when chopping the tree
+- Fixed - Big stone held by Player is casting shadow
+- Fixed - Tribal Statue can be crafted in Survival and Story mode
+- Fixed - Gamepad icon is present in custom mode without controller
+- Fixed - No safezone on boat with Pedro
+### 2021-06-17 Spirits of Amazonia - Part 2 - Coming June 22
+The wait is almost over - you will explore the continuation Green Hell's Spirits of Amazonia - Part 2 arrives on June 22nd.
+In Part 1 of the Spirits of Amazonia expansion, you stepped back into the main protagonist Jake’s shoes as he befriended an Amazonian tribe for the first time.
+In Part 2, the journey that was started continues with more content from interesting new Tribal Legends to new animals and fully revised map areas. See below for all that Spirits of Amazonia Part 2 has in store:
+- The story will present all-new legends
+- Revamped map areas portraying how they looked before the events of the base Green Hell Story Mode

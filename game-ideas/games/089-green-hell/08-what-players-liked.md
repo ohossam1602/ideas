@@ -218,7 +218,7 @@
 **For our game.** A new start needs new places for things. Here they lie where they lay before, and that ends many runs (09, point 23).
 
 ### 19. Difficulty settings and modes
-**What.** P 41 (4 %), N 1 (0 %). Four fixed levels and, since version 1.0, an own mix: natives, big cats, snakes, spiders and sanity can be switched off, and the speed of hunger set. Beside the story there are survival, Spirits of Amazonia and seven short challenges.
+**What.** P 41 (4 %), N 1 (0 %). Five fixed levels (three until version 1.0) and, since version 1.0, an own mix: natives, big cats, snakes, spiders and sanity can be switched off, and the speed of hunger set. Beside the story there are survival, Spirits of Amazonia and seven short challenges.
 
 **Why.** It lets anxious or tired players stay. Some turn every enemy off and just live there (P663, P359).
 

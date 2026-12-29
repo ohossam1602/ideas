@@ -1,0 +1,50 @@
+ADDRESS: https://pindrop.gg/green-hell/weapons
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+Data on the page (Green Hell 2.9.5). The item table of the game has a "Durability" field, but the page says the game code never reads it, so it isn't shown. 40 damaging weapons and tools, 35 in the ranked list.
+Weapons ranked by hits to kill a Jaguar (300 health, body hit, skill 0, melee). Damage is per hit against animals. "Uses" is the lifespan at full wear, counted from hits alone.
+| # | Weapon | Dmg/hit | Skill | Uses | Jaguar hits |
+| 1 | War Club | 75 | Two-handed | 200+ | 4 |
+| 2 | Heavy Stone Axe | 35 | Two-handed | 100+ | 9 |
+| 3 | Metal Spear | 35 | Spear | 100+ | 9 |
+| 4 | Modern Axe | 35 | Two-handed | 100+ | 9 |
+| 5 | Tribal Axe | 35 | Two-handed | 100+ | 9 |
+| 6 | Aztec Weapon | 28 | Axe | 200+ | 11 |
+| 7 | Machete | 28 | Machete and club | 200+ | 11 |
+| 8 | Professional Axe | 28 | Axe | 200+ | 11 |
+| 9 | Rusty Axe | 26 | Axe | 100+ | 12 |
+| 10 | Rusty Machete | 26 | Machete and club | 100+ | 12 |
+| 11 | Tribal Spear | 25 | Spear | 100+ | 12 |
+| 12 | Bone Spear | 24 | Spear | 100+ | 13 |
+| 13 | Metal Axe | 24 | Axe | 100+ | 13 |
+| 14 | Obsidian Spear | 24 | Spear | 200+ | 13 |
+| 15 | Bamboo Spear | 23 | Spear | 200+ | 14 |
+| 16 | Metal Pickaxe | 23 | Pickaxe | 100+ | 14 |
+| 17 | Axe | 21 | Axe | 100+ | 15 |
+| 18 | Blade Axe | 21 | Axe | 100+ | 15 |
+| 19 | Bone Axe | 21 | Axe | 100+ | 15 |
+| 20 | Obsidian Axe | 21 | Axe | 200+ | 15 |
+| 21 | Stone Pickaxe | 20 | Pickaxe | 100+ | 15 |
+| 22 | Stone Spear | 20 | Spear | 100+ | 15 |
+| 23 | Obsidian Bone Blade | 19 | Blade | 100+ | 16 |
+| 24 | Stone Axe | 19 | Axe | 100+ | 16 |
+| 25 | Bone Knife | 18 | Blade | 200+ | 17 |
+| 26 | Four Pronged Bamboo Spear | 18 | Spear | 100+ | 17 |
+| 27 | Four Pronged Spear | 18 | Spear | 100+ | 17 |
+| 28 | Stick Blade | 17 | Blade | 100+ | 18 |
+| 29 | Weak Spear | 17 | Spear | 100+ | 18 |
+| 30 | Metal Blade | 16 | Blade | 100+ | 19 |
+| 31 | Obsidian Blade | 16 | Blade | 200+ | 19 |
+| 32 | Stone Blade | 16 | Blade | 100+ | 19 |
+| 33 | Tobacco Torch | 10 | Torch | 100+ | 30 |
+| 34 | Torch | 10 | Torch | 100+ | 30 |
+| 35 | Weak Torch | 10 | Torch | 100+ | 30 |
+Side by side: War Club / Heavy Stone Axe. Jaguar hits 4 (75 each) / 9 (35 each). Animals 75 / 35. Waraha 117 / 35. Trees 15 / 45. Plants 15 / 76. Iron vein - / 7. Thrown or shot 35 / 32. Uses 200 / 100. Weight 5 kg / 5 kg. Both two-handed.
+Armour (against the Jaguar). One Jaguar hit does 7.5 damage with no armour (10 x 0.75). Each piece covers one arm or leg.
+| Armour | Absorbs new / worn | Health | Damage per hit taken | Lasts (hits) |
+| Leaf | 10% / 6% | 3 | 6.75 -> 7.05 | 4 |
+| Stick | 20% / 12% | 12 | 6 -> 6.6 | 8 |
+| Bamboo | 30% / 18% | 20 | 5.25 -> 6.15 | 9 |
+| Bone | 50% / 30% | 50 | 3.75 -> 5.25 | 13 |
+| Armadillo | 70% / 42% | 70 | 2.25 -> 4.35 | 13 |
+| Metal | 90% / 54% | 150 | 0.75 -> 3.45 | 22 |
+| Broken | 10% / 6% | 4 | 6.75 -> 7.05 | 5 |

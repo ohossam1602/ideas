@@ -1,0 +1,7 @@
+ADDRESS: https://pindrop.gg/green-hell/guides/how-to-make-fire
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+Fire tools: Hand Drill: 1 Stick + 1 Small Stick, or 1 Plank + 1 Small Stick. It needs no rope. Fire Bow: 1 Plank + 1 Small Stick + 1 Bow + 1 Stone. Tribal Fire Starter: 2 Stick + 2 Rope. Each Rope is made from 1 Liana.
+Fire places: Small Fire: 6 Small Stick + 8 Stick. Campfire: 8 Small Stick + 13 Stick + 8 Stone + 4 Big Stone. Stone Ring: 8 Stone + 4 Big Stone; placed around a fire, it makes the fire burn 1.2 times as long.
+Tinder is required: bird nest, fiber, or dry leaves go into the fire tool's slot to make an ember. Steps: Select "Use" on the fire tool. Drag tinder into the slot. Place the ember in the fire. You cannot start a fire while too tired. The page says 15 seconds of rain puts out a fire with no roof. Putting a full container in the fuel slot spills liquid and puts the fire out.
+Burn time per fuel. One game hour is 125 real seconds by day and 85 at night. Charcoal 4 game hours (8.3 real minutes by day), Plank 4 (8.3), Animal Droppings 1 (2.1), Bamboo Stick 1, Stick 1, Ficus Leaf 0.5, Molineria Leaf 0.5, Rope 0.5, Small Leaf Pile 0.5, Small Stick 0.5, Tobacco Leaf 0.5, Wooden Spoon 0.5, Banisteriopsis Scraps 0.3, Bird Feather 0.3, Bird Nest 0.3, Dry Leaf 0.3, Fiber 0.3, Tobacco Leaf (Dried) 0.3.
+A fire that burns down is removed and leaves its stones, ash, and 3 Charcoal.
