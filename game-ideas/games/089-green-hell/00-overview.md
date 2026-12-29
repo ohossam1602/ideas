@@ -25,11 +25,11 @@ Read on 29 December 2026 unless another date stands beside a figure. "N9" and "P
 
 | Platform | Date | State in December 2026 |
 |---|---|---|
-| Windows | Early access 29 August 2018, version 1.0 on 5 September 2019 | 2.9.5; the only version with all additions (news, 15 December 2026). Steam Deck "verified" since 15 May 2025 |
+| Windows | Early access 29 August 2018, version 1.0 on 5 September 2019 | 2.9.5; the only version with all additions (news, 15 December 2026). Steam Deck "verified" since 15 May 2025; also on the streaming service GeForce NOW (news, 11 February 2020) |
 | Nintendo Switch | 8 October 2020 | By Forever Entertainment; one player, without Spirits of Amazonia |
 | PlayStation 4, Xbox One | 9 June 2021 | Spirits, animals, building update |
 | PlayStation 5, Xbox Series | 14 August 2024 | Up to the Ritual of Flame; anteater and decorations announced for 2027 |
-| VR (Green Hell VR, by Incuvo) | Steam 9 June 2022, also Quest and PS VR2 | A game of its own, sold apart; differences in 07 |
+| VR (Green Hell VR, by Incuvo) | Quest by April 2022, Steam 9 June 2022, PS VR2 by December 2023 at the latest | A game of its own, sold apart; differences in 07 |
 
 **The state today.** The last addition came on 3 September 2024. "The game won't be getting any more new content updates on PC, but it will still be supported by our team." (news, 29 August 2024). Since then three small repairs: 2.9.1, 2.9.4, 2.9.5, and the Steam Deck update of May 2025.
 
@@ -52,7 +52,7 @@ Jake Higgins, a researcher, wakes alone and without memory in the Amazon rain fo
 1. **The body as the screen.** Wounds are looked for, turned to the light and dressed on one's own skin (01, section 7).
 2. **Four needs instead of one hunger.** Each is a quarter of the possible health, so every plant and fish has a value of its own (01, section 5).
 3. **The mind can break,** and it is heard before it is seen (01, section 8).
-4. **Nothing is explained.** Plants have no name until one has eaten them. Players love it and leave because of it: first reason to praise (P 422) and first reason to go in the first two hours (09, point 11).
+4. **Nothing is explained.** Plants have no name until one has eaten them. Players love it and leave because of it: that the game is hard but can be learned is the first reason to praise (P 421; 131 of them speak of learning by dying without being told), and that nothing is explained is the first reason to go in the first two hours (09, point 11).
 5. **Nature is the enemy.** No zombies, no guns. Each danger has a sound.
 6. **A story with guilt at its heart** in a kind of game that seldom has one (08, point 3).
 7. **Five years of free additions,** 21 by the studio's count.
@@ -61,7 +61,7 @@ Jake Higgins, a researcher, wakes alone and without memory in the Amazon rain fo
 
 **One minute.** Walk, listen, stop. Pick a mushroom or a stick, look at the watch. A sign says that something sits on the body: raise the arm, pluck two leeches, wash the hands in the stream, go on.
 
-**Ten minutes** (between a quarter and nearly half of a day, by the two measures in 01, section 4). Leave the camp with a purpose: rope, a tapir, the red berry. Read the coordinates, find it, get hurt on the way, dress the wound. Back before dark: cook, boil, feed the fire, mend the roof, save, sleep.
+**Ten minutes** (between a quarter and nearly half of a day, by the three measures in 01, section 4). Leave the camp with a purpose: rope, a tapir, the red berry. Read the coordinates, find it, get hurt on the way, dress the wound. Back before dark: cook, boil, feed the fire, mend the roof, save, sleep.
 
 **Whole game.** Die, understand why, live longer. Settle in the first valley until food and medicine are safe. Then either follow the tools: hook, climbing gear, diving gear, hook gun, with a brew and a vision at each stage, to the choice at the end; or stay and build until the garden, stable and house run by themselves. After that Spirits of Amazonia, with friends, or once more on a harder level.
 

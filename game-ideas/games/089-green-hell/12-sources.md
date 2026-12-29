@@ -5,7 +5,7 @@
 - **Steam's own data** (store page, 198 news posts, achievements, reviews) were collected on 25 December 2026; they lie in `_work/steam/` and `_work/reviews/`.
 - **Players:** 1,988 Steam reviews with text (1,000 negative, 988 positive), all read and coded in December 2026 (see the head of 08). Facts that only players name carry their number.
 - **Web pages:** all read on 29 December 2026 with a reading tool that gives back what a small language model wrote from the page, not the page itself. Many were stored copies of the weeks before. So lists were compared across several guides, and only passages that came back as word-for-word quotes stand in quotation marks. What each page gave is written down in `_work/pages/` (w1 for the first half of the manual, w2 for the second), as facts and quotes, not as a copy.
-- **Pictures:** 26 from the Steam store, 55 from players' public screenshots on Steam; the address of each stands in `images/index.md`. No new pictures could be fetched.
+- **Pictures:** 26 from the Steam store, 53 from players' public screenshots on Steam; the address of each stands in `images/index.md`. No new pictures could be fetched.
 - **Which sources to trust for what.** Numbers of damage, needs and places: PinDrop, which reads the game's files (version 2.9.5); it is one source. Costs of buildings: two guides, which differ by one or two pieces. Story: retellings by players and fans; no source of the makers tells it.
 
 ## Steam
@@ -141,7 +141,7 @@
 | magicgameworld.com/?p=38551 | error at its site | nothing; the keys came from another page of the same site |
 | wemod.com, list of achievements | error at its site | nothing; two other lists hold all 68 |
 | last.fm, album page | error at its site | nothing; Steam lists all pieces |
-| PinDrop, crafting calculator, food planner, map | open, but the interactive lists do not come back as text | costs of buildings since 2022, about 240 food values, about 20 recipes. For the footbridge and the floating frame the site itself shows no cost |
+| PinDrop, crafting calculator, food planner, map | open, but the interactive lists do not come back as text | costs of buildings since 2022, more than 200 food values, about 20 recipes. For the footbridge and the floating frame the site itself shows no cost |
 | Edge, studio profile | read through a press library | nothing |
 
-**Not found, with the places searched:** how the jungle and its sounds were made (Edge, Game Developer, GamingBolt, news, a search for interviews); the wording of the visions and radio talks; what a leech costs in sanity per minute; the time limits of the challenges; the number of warriors in each wave of the Ritual of Flame; which fixed level uses which speed of the needs; buttons on pads; size of the land in metres; budget of the game. More: `_work/notes.md`, "Open points and blockers".
+**Not found, with the places searched:** how the jungle and its sounds were made (Edge, Game Developer, GamingBolt, news, a search for interviews); the wording of the visions and radio talks; what a leech costs in sanity per minute; the time limits of the challenges; the number of warriors in each wave of the Ritual of Flame; which fixed level uses which speed of the needs; the real length of a day (three figures); when the autosave of the patch notes works; the full list of buttons on pads; size of the land in metres; budget of the game. More: `_work/notes.md`, "Open points and blockers".

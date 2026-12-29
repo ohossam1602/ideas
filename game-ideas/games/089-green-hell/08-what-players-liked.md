@@ -6,7 +6,7 @@
 
 | # | What is liked | P of 987 | N of 1,000 |
 |---|---|---|---|
-| 1 | Hard, but it can be learned | 422 (43 %) | 14 (1 %) |
+| 1 | Hard, but it can be learned | 421 (43 %) | 14 (1 %) |
 | 2 | Survival with depth | 286 (29 %) | 59 (6 %) |
 | 3 | The story and its ending | 270 (27 %) | 65 (6 %) |
 | 4 | Tension and atmosphere | 237 (24 %) | 38 (4 %) |
@@ -17,7 +17,7 @@
 | 9 | Four needs instead of one hunger | 104 (11 %) | 10 (1 %) |
 | 10 | Set above other survival games | 95 (10 %) | 0 (0 %) |
 | 11 | Worth the money | 88 (9 %) | 3 (0 %) |
-| 12 | Crafting | 83 (8 %) | 17 (2 %) |
+| 12 | Crafting | 82 (8 %) | 17 (2 %) |
 | 13 | The makers, their updates and translations | 83 (8 %) | 3 (0 %) |
 | 14 | Exploring with map and compass | 68 (7 %) | 4 (0 %) |
 | 15 | Building | 68 (7 %) | 13 (1 %) |
@@ -25,16 +25,16 @@
 | 17 | Runs well | 43 (4 %) | 0 (0 %) |
 | 18 | Long hours, a second run | 43 (4 %) | 0 (0 %) |
 | 19 | Difficulty settings and modes | 41 (4 %) | 1 (0 %) |
-| 20 | No zombies, only nature | 31 (3 %) | 0 (0 %) |
-| 21 | Bag and controls | 23 (2 %) | 9 (1 %) |
+| 20 | No zombies, only nature | 33 (3 %) | 0 (0 %) |
+| 21 | Bag and controls | 26 (3 %) | 9 (1 %) |
 | 22 | Spirits of Amazonia | 22 (2 %) | 1 (0 %) |
-| 23 | Something for real life | 13 (1 %) | 1 (0 %) |
+| 23 | Something for real life | 17 (2 %) | 1 (0 %) |
 | 24 | Keeping animals | 11 (1 %) | 0 (0 %) |
 
 **What even the disappointed leave standing.** 247 of the 1,000 negative reviews praise something: above all the look of the jungle (107), then the story (65) and the idea of a survival game with depth (59). Hardly any praise the difficulty, which leads the P list. So the same thing, a jungle that kills quickly and explains little, is the first reason to love the game and one of the first to leave it (09, points 4 and 11). 420 P reviews also praise the game as a whole (best of its kind, 10 of 10) without that counting as a point here, and 240 tell a string of deaths as a joke, nearly always with a thumb up: dying is something players like to tell.
 
 ### 1. Hard, but it can be learned
-**What.** P 422 (43 %), N 14 (1 %). 406 P reviews like that the game is hard; 131 say how it works: nothing is explained, you die, and next time you know. The knowledge stays with the player and not with the figure: which mushroom cures parasites, which sound means a snake, that a fire must be under a roof before it rains.
+**What.** P 421 (43 %), N 14 (1 %). 405 P reviews like that the game is hard; 131 say how it works: nothing is explained, you die, and next time you know. The knowledge stays with the player and not with the figure: which mushroom cures parasites, which sound means a snake, that a fire must be under a roof before it rains.
 
 **Why.** Every danger has a sign and a cure, so a death feels like the player's own mistake (P124, P445, P952). Skills in the game rise only slowly, and the enemies do not become weaker; what grows is caution and knowledge (P828, P445).
 
@@ -148,7 +148,7 @@
 **For our game.** A fair middle price and free additions bring thanks for years. A very deep sale also brings buyers who would not like the game: 09 shows what they write.
 
 ### 12. Crafting
-**What.** P 83 (8 %), N 17 (2 %). Things are put on a flat stone and combined by trying; the notebook keeps what worked. Blueprints are also learned by looking at finished things in camps.
+**What.** P 82 (8 %), N 17 (2 %). Things are put on a flat stone and combined by trying; the notebook keeps what worked. Blueprints are also learned by looking at finished things in camps.
 
 **Why.** It follows the logic of the things themselves: stick, rope and stone make an axe, so guessing pays (P578, P124).
 
@@ -228,7 +228,7 @@
 **For our game.** Separate switches for each danger cost little and win a quiet second audience. Name them at the start of the game: many who left never saw them (guess).
 
 ### 20. No zombies, only nature
-**What.** P 31 (3 %), N 0 (0 %). Players are glad that a survival game does without mutants, crowds and guns. Written above all in early access and around version 1.0.
+**What.** P 33 (3 %), N 0 (0 %). Players are glad that a survival game does without mutants, crowds and guns. Written above all in early access and around version 1.0.
 
 **Why.** Snakes, thirst and fever are believable, so they frighten more (P560, P268).
 
@@ -237,7 +237,7 @@
 **For our game.** A setting that can do without monsters should say so in its first trailer. *Not for ours* in the form shown here: the native warriors go nearly naked. Clothed, named people with their own reasons would be cleaner and would also answer the complaint that they are only targets (09, point 18).
 
 ### 21. Bag and controls
-**What.** P 23 (2 %), N 9 (1 %). 21 P reviews like the bag, in which things are laid by hand into compartments for weapons, long things, food and small finds; 4 the controls.
+**What.** P 26 (3 %), N 9 (1 %). 21 P reviews like the bag, in which things are laid by hand into compartments for weapons, long things, food and small finds; 7 the controls.
 
 **Why.** It is a thing with weight and room, and packing it well is a small skill.
 
@@ -256,7 +256,7 @@
 **For our game.** People who need help, remember it and open the next region for it are a good engine for a long game. Tasks should tell apart, not only add up points.
 
 ### 23. Something for real life
-**What.** P 13 (1 %), N 1 (0 %). A few players say that the game taught them something, or that it matches what they know from the jungle, the army or a trip.
+**What.** P 17 (2 %), N 1 (0 %). A few players say that the game taught them something, or that it matches what they know from the jungle, the army or a trip.
 
 **Why.** Real plants, real treatments and real mistakes. Others who know the subject find faults (09, point 12).
 
@@ -290,7 +290,7 @@
 | 9. Four needs instead of one hunger | 2 % | 6 % | 9 % | 17 % |
 | 10. Set above other survival games | 11 % | 11 % | 11 % | 8 % |
 | 11. Worth the money | 7 % | 5 % | 12 % | 9 % |
-| 12. Crafting | 5 % | 5 % | 8 % | 12 % |
+| 12. Crafting | 5 % | 4 % | 8 % | 12 % |
 | 13. The makers, their updates and translations | 7 % | 7 % | 5 % | 13 % |
 | 14. Exploring with map and compass | 0 % | 2 % | 7 % | 11 % |
 | 15. Building | 0 % | 4 % | 4 % | 13 % |
@@ -298,10 +298,10 @@
 | 17. Runs well | 2 % | 3 % | 5 % | 5 % |
 | 18. Long hours, a second run | 0 % | 1 % | 3 % | 8 % |
 | 19. Difficulty settings and modes | 2 % | 1 % | 3 % | 8 % |
-| 20. No zombies, only nature | 2 % | 3 % | 3 % | 4 % |
-| 21. Bag and controls | 0 % | 2 % | 2 % | 3 % |
+| 20. No zombies, only nature | 2 % | 4 % | 3 % | 4 % |
+| 21. Bag and controls | 0 % | 3 % | 2 % | 3 % |
 | 22. Spirits of Amazonia | 0 % | 0 % | 0 % | 6 % |
-| 23. Something for real life | 0 % | 2 % | 1 % | 2 % |
+| 23. Something for real life | 0 % | 3 % | 1 % | 2 % |
 | 24. Keeping animals | 2 % | 1 % | 0 % | 2 % |
 
 - Up to 10 hours the challenge leads by far, followed by the depth; story, tension, building, crafting and the four needs grow with the time.
@@ -331,7 +331,7 @@
 | 18. Long hours, a second run | 12 % | 0 % | 4 % |
 | 19. Difficulty settings and modes | 1 % | 17 % | 4 % |
 | 20. No zombies, only nature | 10 % | 11 % | 2 % |
-| 21. Bag and controls | 5 % | 9 % | 1 % |
+| 21. Bag and controls | 6 % | 9 % | 2 % |
 | 22. Spirits of Amazonia | 0 % | 0 % | 3 % |
 | 23. Something for real life | 4 % | 0 % | 1 % |
 | 24. Keeping animals | 0 % | 0 % | 1 % |
@@ -353,7 +353,7 @@ Fewer points per review are named later, because the texts became shorter (media
 | 9. Four needs instead of one hunger | 12 % | 7 % | 6 % | 11 % | 5 % |
 | 10. Set above other survival games | 12 % | 5 % | 10 % | 8 % | 12 % |
 | 11. Worth the money | 12 % | 5 % | 8 % | 16 % | 2 % |
-| 12. Crafting | 14 % | 2 % | 6 % | 8 % | 5 % |
+| 12. Crafting | 13 % | 2 % | 6 % | 8 % | 5 % |
 | 13. The makers, their updates and translations | 11 % | 5 % | 6 % | 6 % | 5 % |
 | 14. Exploring with map and compass | 7 % | 2 % | 4 % | 14 % | 5 % |
 | 15. Building | 10 % | 4 % | 2 % | 2 % | 5 % |
@@ -361,10 +361,10 @@ Fewer points per review are named later, because the texts became shorter (media
 | 17. Runs well | 6 % | 2 % | 2 % | 13 % | 1 % |
 | 18. Long hours, a second run | 7 % | 2 % | 2 % | 2 % | 4 % |
 | 19. Difficulty settings and modes | 5 % | 1 % | 0 % | 3 % | 5 % |
-| 20. No zombies, only nature | 4 % | 1 % | 0 % | 5 % | 1 % |
-| 21. Bag and controls | 4 % | 1 % | 0 % | 2 % | 0 % |
+| 20. No zombies, only nature | 4 % | 1 % | 0 % | 5 % | 2 % |
+| 21. Bag and controls | 4 % | 2 % | 0 % | 3 % | 0 % |
 | 22. Spirits of Amazonia | 3 % | 2 % | 2 % | 0 % | 0 % |
-| 23. Something for real life | 2 % | 1 % | 0 % | 0 % | 3 % |
+| 23. Something for real life | 2 % | 1 % | 0 % | 0 % | 4 % |
 | 24. Keeping animals | 1 % | 0 % | 0 % | 0 % | 2 % |
 
 Chinese reviews are short and often a joke, so nearly every share is low there; only playing together is as high as elsewhere. Turkish (48) and Russian (63) are small groups.

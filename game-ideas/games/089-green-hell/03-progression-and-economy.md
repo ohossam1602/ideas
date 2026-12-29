@@ -43,7 +43,7 @@ No points, no shop, no money in the game, no levels one buys. What grows: the pl
 
 HowLongToBeat was not opened, and Gamepressure gives no figure on purpose. Half of the negative reviewers had played less than 10.6 hours, half of the positive ones less than 20.4 (sample, README of the reviews).
 
-**One day** (42 real minutes by PinDrop's figures, 24 by players; 01, section 4) holds three chores: water about once, food twice, sleep once. In the first ten hours they fill it; later they take a few minutes, and the time goes into ways and wood.
+**One day** (42 real minutes by PinDrop's figures, 30 by a mod's page, 24 by players; 01, section 4) holds three chores: water about once, food twice, sleep once. In the first ten hours they fill it; later they take a few minutes, and the time goes into ways and wood.
 
 **Where players stop**, by achievements that everyone must pass (25 December 2026): first tool 82 %, first night 67 %, tutorial 41 % (it can be left out in co-op and survival, so it says less). Players name 6 to 7 % for the endings (N941, N999, P907); Steam's page as read by us gives no share below 7.1 %, which fits. Among the keener players on Exophase it is 13 to 14 % for each ending and 1.7 % for the end of Spirits (02, "Achievements").
 
@@ -63,7 +63,7 @@ HowLongToBeat was not opened, and Gamepressure gives no figure on purpose. Half 
 
 | Fair | Unfair |
 |---|---|
-| Every death has a cause one could have known (P124, P952; point 1 of 08: P 422) | The needs fall too fast for a day so short (09, point 5: N 205) |
+| Every death has a cause one could have known (P124, P952; point 1 of 08: P 421) | The needs fall too fast for a day so short (09, point 5: N 205) |
 | 21 additions without a price (P142) | Faults that stayed while additions came (09, point 20: N 81) |
 | Levels and an own mix from soft to deadly (P359) | A crash or a doorbell costs hours, since saving is by hand (09, point 9: N 154) |
 | The price in a sale (08, point 11: P 88) | The full price, by 38 N reviews; a second price for the VR game (N428) |

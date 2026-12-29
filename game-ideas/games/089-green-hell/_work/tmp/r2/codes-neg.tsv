@@ -502,7 +502,7 @@ N501	pe ah bu +s +t
 N502	bu cb
 N503	di nt
 N504	tu tr +a
-N505	ml st li bo b3 bu
+N505	ml st li bo m5
 N506	st
 N507	ml m2 tu bu sa
 N508	ms
@@ -869,12 +869,12 @@ N868	un di cb tu an wd re dv
 N869	ui cb wd st ea fi op li re
 N870	ml bu b2 sa +G +t
 N871	tu sa ml
-N872	an re cb
+N872	an re
 N873	cr bu sv
 N874	wd nt di gr
 N875	cb re nt rs an tu
 N876	ml nt an re cb gr wd tf
-N877	co ml bu +s +k up
+N877	co bu +s +k up
 N878	fw ea wd di cb bu b4 re up sd nt +t
 N879	tu rf
 N880	di gr nt wd

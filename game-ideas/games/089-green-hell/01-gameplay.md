@@ -36,7 +36,7 @@ Five fixed levels and one own mix. Early access had three (news, 6 December 2018
 | Level | What is known of it |
 |---|---|
 | Tourist | Dangers are missing, the story stands in front (P675); "nobody kills you" (P341, translated) |
-| A Walk in the Park | "Peaceful mode with no hostile attacks. You can still walk into danger by yourself." (news, 6 December 2018). No natives, no big cats, slower needs (N368, P62) |
+| A Walk in the Park | "Peaceful mode with no hostile attacks. You can still walk into danger by yourself." (news, 6 December 2018). No natives, no big cats, slower needs (N368, P62). An undated French guide says the opposite for natives and beasts of prey; we follow the studio and the players |
 | Welcome to the Jungle | "Balanced survival experience. Recommended for all players." (same news) |
 | King of the Jungle | Harder; the level that counts for the awards "I made it" and "Pacifist" (02) |
 | Green Hell | "There's no coming back from death" (news, 1 July 2019): death ends the game. Not in co-op. A player of September 2019 counted four saves at most (N114); by one review it opens only after a first completion (P290, 2021) |
@@ -48,15 +48,15 @@ Players find the step between easy and normal too large (N477, N574), and name t
 
 ## 4. Time, light and weather
 
-- **Length of a day.** Sources differ. PinDrop: a game hour takes 125 real seconds by day and 85 at night; with twelve hours each that makes about 25 minutes of light and 17 of night, 42 in all (our sum; it fits the times in which PinDrop's four values run dry). Players measured about 24 minutes, one minute an hour, of which 16 to 18 stay after sleeping (P783, N596). In 2018 the night was made longer (news, 7 September 2018).
+- **Length of a day.** Sources differ. PinDrop: a game hour takes 125 real seconds by day and 85 at night; with twelve hours each that makes about 25 minutes of light and 17 of night, 42 in all (our sum; it fits the times in which PinDrop's four values run dry). Players measured about 24 minutes, one minute an hour, of which 16 to 18 stay after sleeping (P783, N596). A mod that changes the speed of time (tested with version 2.5.2) names 20 real minutes of day and 10 of night as the values of the game itself, 30 in all; P242 also found about 20 minutes of light. So the length lies between 24 and 42 minutes, and only a stopwatch in the game can settle it. In 2018 the night was made longer (news, 7 September 2018).
 - **Light.** Darkest just after dusk and before dawn; around midnight the moon is bright enough to build and hunt (P46). The watch glows (P204).
-- **Seasons.** A dry and a rainy one since 26 October 2018 (news). In the rainy one water troughs fill by themselves (Prodigygamers).
+- **Seasons.** A dry and a rainy one since 26 October 2018 (news). In the rainy one water troughs fill by themselves (Prodigygamers), rivers swell and fires are harder to start; in the dry one the way to water is longer (GamingBolt).
 - **Rain** fills every open bowl, washes the body, puts out open fires after about 15 seconds (PinDrop) and stops drying racks (Bloxodes).
 - **Sleep** makes time run fast. In co-op only when all sleep at once (news, 20 January 2020).
 
 ## 5. The four values, health and strength
 
-The watch shows four rings: fat (green), carbohydrates (yellow), protein (red), water (blue) (P2). **Each is worth a quarter of the highest possible health** (P266, P783; Game Developer: together they set it). One empty ring takes 25 % of the ceiling, two take half. So drinking alone keeps one alive, but weak (P290, N942).
+The watch shows four rings: fat (green), carbohydrates (yellow), protein (red), water (blue) (P2). **Each is worth a quarter of the highest possible health** (P266, P783; Game Developer: together they set it). One empty ring takes 25 % of the ceiling, two take half. So drinking alone keeps one alive, but weak, by three players (P290, N561, N942). A guide of 2023 says otherwise: with fat, carbohydrates and protein all at zero one dies (TechRaptor).
 
 | Value | Lost per game day awake, slow / normal / fast | A full ring lasts on normal, in real minutes |
 |---|---|---|
@@ -91,7 +91,7 @@ The watch shows four rings: fat (green), carbohydrates (yellow), protein (red), 
 
 **Food.**
 - Raw meat: half of all meals bring parasites. Cooked, smoked and dried is safe. Burnt gives about two thirds of cooked. Spoiled meat always poisons (PinDrop).
-- Order of keeping, example tapir: raw 20 game hours, cooked 2 days, smoked 4, dried 5.2 (PinDrop). A soup in its bowl never spoils, and never burns either, but can't be packed into the bag (P783, P680).
+- Order of keeping, example tapir: raw 20 game hours, cooked 2 days, smoked 4, dried 5.2 (PinDrop). A soup in its bowl never spoils, and never burns either, but in an open bowl it can't be packed into the bag (P783, P680). Only the clay bottle from the pottery table (since 29 March 2022) holds soup on the way (Bilibili). A large vessel, such as a pot or tortoise shell, gives two servings (P191).
 - Spoiled fruit becomes fertilizer, spoiled meat breeds maggots, which are medicine (section 7).
 - Unknown plants: the first bite writes the effect into the notebook, good or bad.
 - Two players found food rotten after a pause of the game (N862, N863, January 2026); no post explains it.
@@ -121,7 +121,7 @@ The achievement counts twelve: fever, food poisoning, infection, insomnia, lacer
 
 **Armour is in the way.** Hide it in the body view to reach leeches and wounds below it.
 
-**Dying as medicine.** Death empties all illnesses and half fills the needs; some players use it on purpose (N160, N307, N961).
+**Dying as medicine.** Death empties all illnesses and half fills the needs; some players use it on purpose (N160, N307, N961). This works in shared games; alone, death means loading an earlier save (section 19).
 
 *Not for ours:* tobacco as remedy (02, last section).
 
@@ -133,7 +133,7 @@ A number from 100 down, shown as a ring round a brain at the lower left.
 |---|---|
 | leeches and worms as long as they sit; rash; sleeping on the ground; raw meat 5 (tapir), burnt 2, spoiled 4; insects and spiders; charcoal 5; human flesh 35 cooked, 40 raw, 45 as soup; a friend's death (10 by N543, 20 by P191) | sleeping in a bed under a roof; sitting near a fire; cooked meat 5, smoked 4, dried 3; Brazil nut, baked coconut and cocona brew 2; monstera fruit 3; yellow mushroom 1; stroking a tame animal |
 
-(Numbers for food: PinDrop, Bloxodes; human flesh: Steamah.) How much a leech costs per minute was not found; one player's joking list says 2 (N543).
+(Numbers for food: PinDrop, Bloxodes; human flesh: Steamah.) How much a leech costs per minute was not found; one player's joking list says 2 (N543). A low mind also makes the body weaker and healing slower (GamingBolt).
 
 **What happens:** below 40 voices whisper and then shout that Jake is weak and will not live; below 20 warriors appear who are not real, but whose blows count (Steamah). Hit, they burst into red mist, and nothing can be taken from them (P18; `016-unreal-warriors-out-of-the-fog.jpg`). In co-op they can't harm a friend who is sane (news, 15 December 2020). The lead artist says that the idea came from the books of the walker Ed Stafford (Game Developer).
 
@@ -148,7 +148,7 @@ A number from 100 down, shown as a ring round a brain at the lower left.
 
 - **One thing, one hand movement.** Small things go into the bag, logs, big stones, mud bricks and animals on the shoulder. Three logs at a time (N366).
 - **Breaking things down** is the secret of the first day: a big stone struck becomes small ones, a long stick becomes sticks, a coconut two bowls, a bone needles. It is found in the menu of the right mouse button ("harvest"), and many never find it (N141, N491).
-- **Bag** with five parts: weapons and tools; sticks and ropes; materials, pots and armour; food; fire tools. The first, second and last count pieces (ten ropes at most, N692), the others have squares into which things are fitted and turned (P347).
+- **Bag** with five parts: weapons and tools; sticks and ropes; materials, pots and armour; food; fire tools. The first, second and last count pieces: four weapons or tools and a knife; ten sticks, ten small sticks, ten ropes; four planks or fire tools and three fibres (TechRaptor, 2023; ropes also N692). The others have squares into which things are fitted and turned (P347).
 - **Crafting** happens on a flat stone in the bag view. Things are laid down, and if they fit together a name appears. No recipe has to be unlocked: whoever knows it may make it at once, and the notebook writes it down (P783). Since 16 November 2021 several at once.
 - **Blueprints** for buildings are different: they come from the start, from looking at a finished thing in a camp (22 such places, PinDrop), or from holding a material for the first time.
 - **Quality.** Tools last longer when the crafting skill is higher (P18, P266).
@@ -157,10 +157,10 @@ A number from 100 down, shown as a ring round a brain at the lower left.
 
 ## 11. Fire
 
-1. Make a tool. The simplest: hand drill, one stick and one small stick.
+1. Make a tool. The simplest: hand drill, one stick and one small stick. It needs at least half of the strength (TechRaptor).
 2. Choose "use", put tinder into it (dry leaf, fibre, bird nest). Without tinder nothing glows.
 3. Put the ember into a small fire (6 small sticks, 8 sticks) or a campfire (8 small sticks, 12 or 13 sticks, 8 stones, 4 big stones).
-4. Feed it. Stick 1 game hour, charcoal and plank 4 each, leaves and feathers a third to a half (PinDrop). A ring of stones makes it last 1.2 times as long.
+4. Feed it. Stick 1 game hour, charcoal and plank 4 each, leaves and feathers a third to a half (PinDrop). A ring of stones makes it last 1.2 times as long. Without feeding, a small fire burns 12 game hours (15.3 with the ring), a campfire 20 (Steamah); a player speaks of 15 to 25 real minutes (P606).
 5. A roof above, or rain ends it.
 
 A dead fire leaves 3 charcoal, which give ash, filters and food for the furnace. A fire cooks, boils, calms the mind, lights, lowers the risk of worms in a bed beside it (Bloxodes), and calls natives (section 15).
@@ -223,7 +223,7 @@ Each has a sound; players name "stop and listen" as the best rule (N227, N336, P
 
 **Do cats come out of nothing?** The patch notes speak of a "spawner cooldown" that was lengthened (29 April 2020), PinDrop counts fixed places, and players say that cats wander round those (Steam discussion). So a cleared place is safe for a while, not for ever. A wounded cat flees and comes back healed (N698). By one player they do not cross log bridges (P191).
 
-Harmless prey, with its yields: 02.
+What the dangerous ones give: jaguar 2 meat, 2 bones, 1 fang; puma 2 meat, 2 bones; black caiman 4 meat, 4 bones; anteater 4 meat, 5 bones; rattlesnake 2 meat (PinDrop). Harmless prey, with its yields: 02.
 
 ## 15. The natives
 
@@ -246,7 +246,7 @@ Two groups. The **Yabahuaca** and, in Spirits, the villages of the Mu'agi, Un'ga
 
 **What they do at a camp:** try to reach the player, else break walls, traps and racks; if he stands too high, throw a wasp nest (since 23 January 2024). By players they can't swim (N608) and stay out of most caves (P100). In some saved games they never appear, a fault known since 2023 (09, point 18).
 
-**Dead bodies** give bones, feathers and flesh. Eating it is possible and punished by the mind. In Spirits bodies are burnt for trust.
+**Dead bodies** give 4 bones each, warrior and hunter also 4 feathers (PinDrop), and flesh. Eating it is possible and punished by the mind. In Spirits bodies are burnt for trust.
 
 ## 16. The Ritual of Flame
 
@@ -254,25 +254,25 @@ Since 23 January 2024, in survival mode and the villages of the Waraha.
 
 - Clear a Waraha village, build the **Eternal Flame**, a totem of skulls with a fire bowl (`002-ritual-of-flame-night-warriors.jpg`).
 - Pack a bundle of psychotria berries and copa hongo mushrooms (`003-notebook-eternal-flame.jpg`; a player calls it one of each) and lay it on the flame. Each bundle starts one wave.
-- The horde wants to put out the fire. If it does, the wave is lost. If not, a reward lies ready, such as metal arrow heads (news, 12 February 2024). The totem is improved with material, by the notebook page with bones.
+- The horde wants to put out the fire. If it does, the wave is lost. If not, a reward lies ready, such as metal arrow heads (news, 12 February 2024). Players name many arrow heads in the early waves, about seven pieces of melted iron for each round on King of the Jungle, charcoal and tribal axes (Steam discussion, January and February 2024). The bundle can't be made in story mode, and a bow trap no longer kills a thug at one hit (news, 12 February 2024). The totem is improved with material, by the notebook page with bones.
 - **50 stages.** After the last comes the War Club, the strongest weapon: 75 to animals, 117 to people.
-- A player's way through all 50: walls and a tree platform, traps along the path the enemies choose, saving before each wave (Steam discussion, February 2025).
+- A player's way through all 50: walls and a tree platform, traps along the path the enemies choose, saving before each wave (Steam discussion, February 2025). Another reached the fiftieth without tree platforms, after dying at least six times; the attackers come by the same ways, so narrow places help (Steam discussion, 2024).
 
-How many men come in each wave was not found.
+How many men come in each wave was not found. *Not for ours:* a rite with a totem of skulls and herbs; a signal fire that must not go out does the same (02, last section).
 
 ## 17. Garden and stable
 
-**Garden** (since 4 November 2019). Two kinds of planting box; seeds, nuts, dried flowers or sticks of 15 plants; water; fertilizer from droppings, spoiled fruit or, since 2024, compost, which works best. The dried flower of the bandage plant is its seed, which players call the key to a safe life (N746). No watering with poisoned water.
+**Garden** (since 4 November 2019). Two kinds of planting box; seeds, nuts, bulbs, dried flowers or sticks of 15 plants (list: 02, "Plants"); water; as a help, not a must, fertilizer from droppings, spoiled fruit or, since 2024, compost, which works best. The dried flower of the bandage plant is its seed, which players call the key to a safe life (N746). No watering with poisoned water.
 
 **Stable** (since 1 August 2022; `001-pen-with-armadillo-and-anteaters.jpg`). Capybara, tapir and peccary; since 17 April 2024 both armadillos and the anteater.
 
-1. Catch a live dart frog, stretch it on a rack, wet darts with it. Blowpipe: one long bamboo stick, two ropes; dart: one bamboo stick, one fibre.
+1. The easy way: a snare trap can hold a live animal (news, 8 August 2022). The other: catch a live dart frog, stretch it on a rack, wet darts with it. Blowpipe: one long bamboo stick, two ropes; dart: one bamboo stick, one fibre.
 2. Shoot. The animal runs on, then falls asleep. Tie it, carry it home, set it in the pen. (Armadillos are carried rolled up.)
-3. Trough for food, trough for water (rain fills it), droppings out. Without food it dies in one or two days.
+3. Trough for food, trough for water (rain fills it), droppings out, for an animal that eats them is poisoned (N471, P611). Without food it dies in one or two days. The pen can't stand on a roof (news, 8 August 2022), and who hides in it draws the warriors to it (news, 4 October 2022).
 4. Trust from 0 to 100 grows with time, food, cleanliness and stroking. From 30 it no longer flees, from 70 it can be stroked (sanity), from 90 it comes when called, from 95 a pair may have young, after four days (Prodigygamers; Gamerjournalist has 70, 90, 95 too).
 5. Hurt one, and all in the pen lose trust.
 
-Each animal can be named. **Bees:** stun the queen with a torch at a wild nest, set her in a hive, take honeycomb later (rain keeps the stings away). **Parrots** settle in a nest and leave feathers and eggs.
+Each animal can be named. **Bees:** stun the queen with a torch at a wild nest, set her in a hive, take honeycomb later. Since 8 August 2022 that can't be done without being stung (news); before, rain kept the stings away (Gamerjournalist, version 2.3.0). A lit torch or armour on both arms makes it safer (Bloxodes, for wild nests). **Parrots** settle in a nest and leave feathers and eggs.
 
 *Not for ours:* peccaries, wild pigs (02, last section).
 
@@ -280,7 +280,7 @@ Each animal can be named. **Bees:** stun the queen with a torch at a wild nest, 
 
 - Up to four; open to all, to friends, or by invitation (news, 12 March 2020). One computer is the host; its save holds the world. No fixed servers.
 - Bag, skills and place belong to each player, buildings and story to all. A guest's bag is meant to be saved even when the line drops (repaired on 21 April 2020, news); players still lost their things or their place (N470, N822).
-- Text chat, name and health above the head (`029-co-op-friend-in-the-tin-hut.jpg`), own colours of hair and shirt. No voice chat in the game.
+- Text chat, name and health above the head (`055-bananas-on-the-table.jpg`), own colours of hair and shirt. No voice chat in the game.
 - **Helping:** pluck leeches, lift somebody who fainted, hand over things by dropping them.
 - **Dying:** section 19; the others lose sanity.
 - Time runs fast only when all sleep.
@@ -291,9 +291,9 @@ Each animal can be named. **Bees:** stun the queen with a torch at a wild nest, 
 
 | Mode | What is lost |
 |---|---|
-| One player, story | Load the last save, which only the player makes: hours can be gone (P2, P705, N434) |
-| Together | Nothing is loaded. Back at the last sleeping or saving place, with less health and the needs half full; things lie where one fell, part of them is gone (news, 7 April 2020; Gamepressure; P407, N432) |
-| Survival alone | Sources don't say it clearly. Players who seem to be alone tell of waking at the last bed, healthy, with tools missing (N365, N286) |
+| One player, story | Load the last save, which the player makes by hand: hours can be gone (P2, P705, N434) |
+| Together | Nothing is loaded. Back at the last sleeping or saving place, with less health and the needs half full; things lie where one fell, food spoils, weapons and fire tools are nearly broken, part of the rest is gone (news, 7 April 2020; Gamepressure; Steam discussion, 2022; P407, N432). Whether things of the story can be lost: no by that discussion, yes by N299 |
+| Survival alone | By a player of November 2022 the same as in the story: only loading an earlier save helps, on every level. Whoever wants to wake at the last bed plays a shared game by invitation, even without guests; that explains players who seem to be alone and tell of it (N365, N286; guess) |
 | Green Hell | the whole game |
 
 Which things are lost looks like chance; fire tools and weapons are named most by those who complain (N675, N432, N470). A screen names the cause and gives a hint.

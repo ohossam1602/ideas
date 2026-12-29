@@ -6,9 +6,9 @@
 
 | # | Point | N of 1,000 | P of 987 | Mended? |
 |---|---|---|---|---|
-| 1 | Bugs and crashes | 338 (34 %) | 104 (11 %) | many hotfixes; frozen figure, broken saves and story items still reported in 2026 |
-| 2 | Co-op: first missing, then broken | 271 (27 %) | 59 (6 %) | came 7 April 2020; lost bags became rare, different worlds are still reported |
-| 3 | Clumsy crafting and building | 229 (23 %) | 61 (6 %) | largely (2021 to 2023) |
+| 1 | Bugs and crashes | 337 (34 %) | 104 (11 %) | many hotfixes; frozen figure, broken saves and story items still reported in 2026 |
+| 2 | Co-op: first missing, then broken | 270 (27 %) | 59 (6 %) | came 7 April 2020; lost bags became rare, different worlds are still reported |
+| 3 | Clumsy crafting and building | 228 (23 %) | 61 (6 %) | largely (2021 to 2023) |
 | 4 | Too hard, unfair | 211 (21 %) | 47 (5 %) | own mix of dangers since 1.0 |
 | 5 | Needs that drain too fast | 205 (20 %) | 36 (4 %) | slider since 1.0 |
 | 6 | Wounds, leeches and sanity | 201 (20 %) | 35 (4 %) | can be switched off; treating itself unchanged |
@@ -32,10 +32,10 @@
 | 24 | Lost | 63 (6 %) | 29 (3 %) | own map since 1.0, no marks |
 | 25 | Motion sickness | 47 (5 %) | 9 (1 %) | partly (2019 to 2021) |
 
-**Two sorts of anger stand side by side.** One is about faults: bugs, co-op, lost saves. It grows with the hours and hits people who liked the game: 85 of the 338 N reviews with bugs or crashes also praise something. The other is about the idea itself: too hard, needs that fall too fast, wounds all the time. It is strongest between 2 and 10 hours, and it names the very things that lead the list in 08. 541 of the 987 positive reviews name none of the 25 points; those that do name bugs (104), little to do (72), and crafting and building (61) most often.
+**Two sorts of anger stand side by side.** One is about faults: bugs, co-op, lost saves. It grows with the hours and hits people who liked the game: 85 of the 337 N reviews with bugs or crashes also praise something. The other is about the idea itself: too hard, needs that fall too fast, wounds all the time. It is strongest between 2 and 10 hours, and it names the very things that lead the list in 08. 541 of the 987 positive reviews name none of the 25 points; those that do name bugs (104), little to do (72), and crafting and building (61) most often.
 
 ### 1. Bugs and crashes
-**What.** N 338 (34 %), P 104 (11 %). 328 N reviews name bugs, 44 crashes or a game that does not start. Things vanish from boxes or sink into the ground (55); Jake stands frozen, or an item sticks in his hand (42); a thing, a trigger or a person the story needs is missing (35); the word "saving" never goes away (17). 161 of the 328 N reviews with bugs also blame co-op. A table with places stands below the 25 points.
+**What.** N 337 (34 %), P 104 (11 %). 327 N reviews name bugs, 44 crashes or a game that does not start. Things vanish from boxes or sink into the ground (55); Jake stands frozen, or an item sticks in his hand (42); a thing, a trigger or a person the story needs is missing (34); the word "saving" never goes away (17). 159 of the 327 N reviews with bugs also blame co-op. A table with places stands below the 25 points.
 
 **Why.** Many rules touch the same thing at once (rot, weight, owner of the item, saving), and in co-op each thing has an owner that can change (from the patch notes of April 2020). Since version 1.0 things left on the ground also vanish on purpose after a time, so part of the "vanished" things may be this rule, not a fault (guess).
 
@@ -47,7 +47,7 @@
 **For our game.** Give every thing the story needs a second way to come back (it reappears at its place when nobody holds it). Add a "free me" key that sets the figure on firm ground.
 
 ### 2. Co-op: first missing, then broken
-**What.** N 271 (27 %), P 59 (6 %). 14 N and 32 P reviews from before April 2020 miss it. After it came, 257 N reviews call it broken; in 2020 49 % of the N reviews name it, later about a quarter. The faults in order: the players see different worlds, for example a warrior only one of them can see (69); guests lose bag, place or progress (65); the connection drops (36). Until 18 June 2020 there was also no story to play together (10). Three P reviews (P230, P256, P347) and N310 add cheats or strangers who spoil open games.
+**What.** N 270 (27 %), P 59 (6 %). 14 N and 32 P reviews from before April 2020 miss it. After it came, 256 N reviews call it broken; in 2020 49 % of the N reviews name it, later about a quarter. The faults in order: the players see different worlds, for example a warrior only one of them can see (69); guests lose bag, place or progress (65); the connection drops (36). Until 18 June 2020 there was also no story to play together (10). Three P reviews (P230, P256, P347) and N310 add cheats or strangers who spoil open games.
 
 **Why.** One player's computer is the host; guests cannot play without them, and each guest's bag is kept apart from the common world. There are no rented or fixed servers (N761, N787).
 
@@ -60,14 +60,14 @@
 **For our game.** Decide on co-op before the first line of code. The host's save must hold every guest's bag, place and skills, and the end of the story must play for all.
 
 ### 3. Clumsy crafting and building
-**What.** N 229 (23 %), P 61 (6 %). Building: pieces do not snap or stay red for no visible reason, the ground is never level, grass and stumps are in the way, and big trees could not be felled for years. Numbers do not fit: most buildings want logs by fours while you carry three, a mud wall takes nine bricks and the mixer gives eight (N366, 2021; a guide of 2024 says eight for both). Crafting: one arrow at a time, things roll off the stone, and a recipe is found only by trying. And many see no use in a house, because the story moves on and ready camps with beds and food stand everywhere (N456, N107).
+**What.** N 228 (23 %), P 61 (6 %). Building: pieces do not snap or stay red for no visible reason, the ground is never level, grass and stumps are in the way, and big trees could not be felled for years. Numbers do not fit: in 2020 and 2021 most buildings wanted logs by fours while you carry three (N239, N277, N366; by a guide of 2024 a frame takes six and a platform three, 02), a mud wall took nine bricks and the mixer gave eight (N366, 2021; a guide of 2024 says eight for both). Crafting: one arrow at a time, things roll off the stone, and a recipe is found only by trying. And many see no use in a house, because the story moves on and ready camps with beds and food stand everywhere (N456, N107).
 
 **Why.** Real handling was the aim (each stick is its own thing), but the hundredth stick is no longer interesting. The story leads away from the first valley, so what was built is left behind.
 
 - "So the base I was proud of and kept waiting to go back to? I never went back to it." (N456, 11 h, July 2022)
 - "most buildings require logs in stacks of 4 at a time but you can only carry 3, irritating." (N366, 7 h, August 2021)
 
-**Patches.** Several items at once with plus and minus (16 November 2021); Building Update with doors, triangles, tree and floating houses, felling of big palms, stumps and branches (23 January 2023); mud walls on uneven ground (21 February 2023); sledge, lift and shelves (28 August 2023); fences and gates (6 December 2023). Still named by 26 % of the N reviews in 2026.
+**Patches.** Several items at once with plus and minus (16 November 2021); Building Update with doors, triangles, tree and floating houses, felling of big palms, stumps and branches (23 January 2023); mud walls on uneven ground (21 February 2023); sledge, lift and shelves (28 August 2023); fences and gates (6 December 2023). Still named by 25 % of the N reviews in 2026.
 
 **For our game.** Costs in multiples of what one can carry. Free placing with a soft snap, and pillars that fill uneven ground. A second house in a new region should start with what the first one taught or stored.
 
@@ -87,7 +87,7 @@
 ### 5. Needs that drain too fast
 **What.** N 205 (20 %), P 36 (4 %). Jake is hungry again a few minutes after a whole pig; four food values, sleep and strength all ask at once (197 N). 19 N find day or body too fast, 7 that food rots too quickly.
 
-**Why.** A day lasts about 24 minutes by players (P783, N596), about 42 by the figures in the game's files (01, section 4), so a real day's meals fall into less than an hour. Nobody wanted fewer kinds of need so much as slower ones.
+**Why.** A day lasts about 24 minutes by players (P783, N596), 30 by a mod's page, about 42 by the figures in the game's files (01, section 4), so a real day's meals fall into less than an hour. Most ask for slower needs; a few find three kinds of food value needless in themselves (N83, N566).
 
 - "you can feed 10 grown men until they are full. No wonder that the local natives try to kill this eternally hungry creature" (N104, 8 h, August 2019, 434 helpful, translated)
 - "a man with a metabolic rate 10.000x the normal human." (N170, 6 h, April 2020)
@@ -380,9 +380,9 @@
 
 | Point | under 2 h (148) | 2 to 10 h (323) | 10 to 30 h (347) | 30 h and more (182) |
 |---|---|---|---|---|
-| 1. Bugs and crashes | 16 % | 22 % | 40 % | 57 % |
+| 1. Bugs and crashes | 16 % | 22 % | 39 % | 57 % |
 | 2. Co-op: first missing, then broken | 16 % | 25 % | 33 % | 30 % |
-| 3. Clumsy crafting and building | 9 % | 17 % | 30 % | 31 % |
+| 3. Clumsy crafting and building | 9 % | 16 % | 30 % | 31 % |
 | 4. Too hard, unfair | 16 % | 32 % | 19 % | 9 % |
 | 5. Needs that drain too fast | 8 % | 28 % | 23 % | 13 % |
 | 6. Wounds, leeches and sanity | 13 % | 26 % | 19 % | 16 % |
@@ -451,9 +451,9 @@ The middle column holds only 29 reviews. Frame rate, "unrealistic" and "little t
 
 | Point | 2018 (62) | 2019 (70) | 2020 (140) | 2021 (130) | 2022 (120) | 2023 (125) | 2024 (112) | 2025 (99) | 2026 (142) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1. Bugs and crashes | 24 % | 24 % | 37 % | 33 % | 29 % | 35 % | 33 % | 40 % | 39 % |
-| 2. Co-op: first missing, then broken | 6 % | 17 % | 49 % | 30 % | 28 % | 19 % | 25 % | 24 % | 26 % |
-| 3. Clumsy crafting and building | 26 % | 24 % | 14 % | 23 % | 26 % | 24 % | 23 % | 22 % | 26 % |
+| 1. Bugs and crashes | 24 % | 24 % | 37 % | 33 % | 28 % | 35 % | 33 % | 40 % | 39 % |
+| 2. Co-op: first missing, then broken | 6 % | 17 % | 49 % | 30 % | 28 % | 19 % | 25 % | 24 % | 25 % |
+| 3. Clumsy crafting and building | 26 % | 24 % | 14 % | 23 % | 26 % | 24 % | 23 % | 22 % | 25 % |
 | 4. Too hard, unfair | 29 % | 13 % | 11 % | 25 % | 26 % | 18 % | 25 % | 21 % | 23 % |
 | 5. Needs that drain too fast | 23 % | 21 % | 18 % | 19 % | 23 % | 22 % | 17 % | 20 % | 22 % |
 | 6. Wounds, leeches and sanity | 26 % | 17 % | 10 % | 20 % | 20 % | 22 % | 21 % | 23 % | 24 % |
@@ -483,7 +483,7 @@ Read this with care: the negative texts became shorter (median length 567 signs 
 
 | Point | English (507) | Chinese (222) | Turkish (65) | Russian (42) | Portuguese (19) |
 |---|---|---|---|---|---|
-| 1. Bugs and crashes | 35 % | 41 % | 11 % | 33 % | 53 % |
+| 1. Bugs and crashes | 34 % | 41 % | 11 % | 33 % | 53 % |
 | 2. Co-op: first missing, then broken | 23 % | 44 % | 12 % | 21 % | 21 % |
 | 3. Clumsy crafting and building | 30 % | 13 % | 12 % | 36 % | 16 % |
 | 4. Too hard, unfair | 21 % | 13 % | 54 % | 10 % | 26 % |

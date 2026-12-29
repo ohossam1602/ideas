@@ -1,6 +1,6 @@
 # Green Hell: art and look
 
-What is said about the look rests on the 81 pictures in `images/`; each statement names its file. 26 are shop pictures of the studio, 55 are players' screenshots. Where we have no picture, the row says "text" and names its source. A place that no caption proves is marked "guess". Older shop pictures carry the large logo and show the game around 2018 and 2019.
+What is said about the look rests on the 79 pictures in `images/`; each statement names its file. 26 are shop pictures of the studio, 53 are players' screenshots. Where we have no picture, the row says "text" and names its source. A place that no caption proves is marked "guess". Older shop pictures carry the large logo and show the game around 2018 and 2019.
 
 ## The style in one paragraph
 
@@ -25,7 +25,7 @@ The head of the studio, once its art director, admits the trick: "we have to do 
 | Mangroves | bundles of stilts, black in the light | `067-bow-against-caiman-on-the-mud-bank.jpg` |
 | Useful plants | one plain sign each: white edge, violet flower, holes in the leaf, red berries | `030-painted-boxes-with-plantain-lily.jpg` |
 | Tribal building | round, low, thatched to the ground | `017-village-roofs-by-the-cascade.jpg`, `054-great-village-by-day.jpg` |
-| Building of the strangers | right angles, tin, planks, tarpaulin | `020-drug-lab-under-tin-roof.jpg`, `029-co-op-friend-in-the-tin-hut.jpg` |
+| Building of the strangers | right angles, tin, planks, tarpaulin | `020-drug-lab-under-tin-roof.jpg` |
 | Building of the player | square frames, all joints tied with rope | `007-floating-house-on-lake.jpg`, `009-large-camp-bamboo-wood-and-mud.jpg` |
 | Tools and weapons | one big silhouette, a rope knot, a coloured feather | `015-dusk-forest-with-feathered-spear.jpg`, `011-bow-and-tapir-in-the-ferns.jpg` |
 
@@ -41,7 +41,7 @@ One row for each place and kind of building, with the coordinates of 02. **P** =
 | First region, streams | narrow valley with steps of rock; palms overhead; stones and shallow water | mossy trunks as bridges, ferns, lianas | dark green, grey-brown rock, turquoise water | soft, hazy, single beams | rich and watchful | P: `006-river-gorge-with-spear.jpg`, `021-walkie-talkie-over-the-stream.jpg`, `017-village-roofs-by-the-cascade.jpg` (guess) |
 | Abandoned village, 46W 26S | round roofs; thatch overhead; trodden earth | poles, mats, clay pots, stone bowl, drying rack | straw, grey-brown | shade below the roofs | somebody has only just left | T: PinDrop, P149; the building kind: P `054-great-village-by-day.jpg` |
 | Burnt circle (place not proven; the "burned pages" lie near the village) | black disc of ash; plank as a bridge | about twenty skulls, two books | black, bone white, brown leaves | patches of sun | crime | P: `077-burnt-circle-with-skulls.jpg` |
-| Drug lab, 50W 27S | open shed on stilts; tin with holes overhead; planks with gaps | drums, opened microwave, packets, washing, striped sacks | grey, dirty blue, rust | thin beams through the roof | left in haste, still dangerous | P: `020-drug-lab-under-tin-roof.jpg`, `029-co-op-friend-in-the-tin-hut.jpg` (guess) |
+| Drug lab, 50W 27S | open shed on stilts; tin with holes overhead; planks with gaps | drums, opened microwave, packets, washing, striped sacks | grey, dirty blue, rust | thin beams through the roof | left in haste, still dangerous | P: `020-drug-lab-under-tin-roof.jpg` (guess) |
 | Wharf and fisher's hut, 51W 19S, 53W 16S | open hut at the bank; slanting posts; wide planks | hammock, mattress, clothes, crates, boat | dark wood, faded blue | shade with spots of sun | the first good night's sleep | P: `081-friend-asleep-in-the-hammock.jpg` (guess) |
 | Jeep, crashed plane, collapsed bridge | single wrecks in the green | rusted metal, papers | not told | - | other people's bad luck | T: PinDrop, Knoef |
 | Lift and gold mine, 40W 18S, 40W 15S | shaft and cave | generator, cables, pumps, tables with lists, sack of gold | not told | dark, torch needed | greed | T: PinDrop, Knoef |
@@ -59,7 +59,7 @@ One row for each place and kind of building, with the coordinates of 02. **P** =
 | River and boat (Spirits) | brown river as a tunnel; blue boat with cabin | ropes, life rings, broken panes | blue wood, yellow-brown water, dark green | mist, sun from the side | arrival | P: `035-blue-boat-on-the-brown-river.jpg`, `043-stranded-blue-boat.jpg` |
 | Living villages (Spirits) | huts round a fire, woven mats, racks | star-shaped fire, baskets, leaves as ornament | warm brown, straw; the elder's hut yellow-green | evening sun, one coloured lamp for the elder | shelter | P: `033-village-family-round-the-fire.jpg`, `059-elder-in-his-hut.jpg` |
 | Camps of the warriors | yard behind palisades, green gate | pointed bamboo, posts with ropes, skulls, rib cages on poles | ochre, red smoke | fire from below | warning | P: `002-ritual-of-flame-night-warriors.jpg`, `004-warrior-taunts-at-palisade.jpg`, `005-warrior-attacks-beside-the-flame.jpg`, `003-notebook-eternal-flame.jpg` |
-| Own camp, wood | frames of logs, walls of split wood, roof of palm leaves | bark, rope, fences | brown | shade with stripes | mine | P: `079-house-over-the-lake.jpg`, `055-bananas-on-the-table.jpg` |
+| Own camp, wood | frames of logs, walls of split wood, roof of palm leaves | bark, rope, fences | brown | shade with stripes | mine | P: `055-bananas-on-the-table.jpg` |
 | Own camp, bamboo | the same frames, smooth and bright | bamboo mats and tubes | fresh green | bright | light, tidy | P: `009-large-camp-bamboo-wood-and-mud.jpg` |
 | Own camp, mud | thick lower walls | brick, plaster | grey-brown | dark inside (guess) | safe | P: the same |
 | Tree house | box round a trunk, supports like a fan | bamboo, planks | green, gold | evening sun | above it all | P: `010-tree-house-against-blue-sky.jpg` |
@@ -94,7 +94,7 @@ One row for each place and kind of building, with the coordinates of 02. **P** =
 
 ## People
 
-- **Jake** is seen as two arms: strong, dirty, hairy, a black strap and the watch (`019-watch-with-coordinates-at-sunset.jpg`, `023-arm-with-deep-cut.jpg`). Every wound, leech and rash is modelled on this skin; the arms are the best-made "face" of the game (our view; Cultured Vultures also praises them). In co-op he is a plain man with short hair, coloured shirt and backpack (`029-co-op-friend-in-the-tin-hut.jpg`).
+- **Jake** is seen as two arms: strong, dirty, hairy, a black strap and the watch (`019-watch-with-coordinates-at-sunset.jpg`, `023-arm-with-deep-cut.jpg`). Every wound, leech and rash is modelled on this skin; the arms are the best-made "face" of the game (our view; Cultured Vultures also praises them). In co-op he is a plain man with short hair, coloured shirt and backpack (`055-bananas-on-the-table.jpg`).
 - **Mia:** dark hair in a tail, green sleeveless top and shorts in the forest (`024-mia-in-the-torchlight-before-tribesmen.jpg`, `026-mia-with-the-elders.jpg`), blue gown in the hospital. Shown from behind, in profile or with hidden face in nearly all our pictures: good for the riddle, and it spares the makers her facial play (guess).
 - **Villagers:** short fringe, reddish-brown skin, beads, feathers, leaves at wrist and ankle. The three peoples of Spirits differ by masks and ornament (guess from `012-warrior-with-lizard-mask.jpg` and the elders). Close by, the faces are stiff (`058-villager-face-close.jpg`; 09, smaller complaints).
 - **Elder:** mask like a tortoise shell, ring of twigs like the rays of a sun, yellow-green light (`047-elder-with-mask-from-below.jpg`, `059-elder-in-his-hut.jpg`).
@@ -130,7 +130,7 @@ The animals, says the same amateur botanist, are mostly right. **For our game:**
 
 ## Screens as design
 
-The rule was that "everything should be physical" (lead designer, Game Developer). So there are four objects in place of menus, each with its own material: black watch with white digits (`019-watch-with-coordinates-at-sunset.jpg`), spiral book with yellow paper, pencil drawings, handwriting and torn tabs (`003-notebook-eternal-flame.jpg`, `008-notebook-platform-materials.jpg`, `014-notebook-venom-wound.jpg`), bag, paper map (no picture of these two). What lies over the picture is thin, white and in the corners (`029-co-op-friend-in-the-tin-hut.jpg`). Finds are read as things floating before black: the poster (`038-poster-jake-higgins-assassino.jpg`), the book (`057-jakes-book-spirits-of-amazonia.jpg`). Details: 07.
+The rule was that "everything should be physical" (lead designer, Game Developer). So there are four objects in place of menus, each with its own material: black watch with white digits (`019-watch-with-coordinates-at-sunset.jpg`), spiral book with yellow paper, pencil drawings, handwriting and torn tabs (`003-notebook-eternal-flame.jpg`, `008-notebook-platform-materials.jpg`, `014-notebook-venom-wound.jpg`), bag, paper map (no picture of these two, nor of the wheel, the option menus and the screen at death). What lies over the picture is thin, white and in the corners (`048-airport-radio-room.jpg`). Finds are read as things floating before black: the poster (`038-poster-jake-higgins-assassino.jpg`), the book (`057-jakes-book-spirits-of-amazonia.jpg`). Details: 07.
 
 ## Effects
 
@@ -149,7 +149,7 @@ Haze in every distance, beams through leaves and tin, sparks and thick smoke (`0
 
 ## How the look changed
 
-Early access began with half the land (news, July 2018). The style stayed; what came was more: rain season (October 2018), water and diving (December 2018), mud and dirt on the skin (April 2019), wetlands and visions (1.0), new swamp with the steamboat and masked tribes (2021, 2022), and own houses in tree and water, fences, paint and furniture (2023, 2024). So the wood of 2018 and the wood of 2026 look alike (compare `023-arm-with-deep-cut.jpg` with `079-house-over-the-lake.jpg`), but the player's traces in it have become far richer.
+Early access began with half the land (news, July 2018). The style stayed; what came was more: rain season (October 2018), water and diving (December 2018), mud and dirt on the skin (April 2019), wetlands and visions (1.0), new swamp with the steamboat and masked tribes (2021, 2022), and own houses in tree and water, fences, paint and furniture (2023, 2024). So the wood of 2018 and the wood of 2026 look alike (compare `023-arm-with-deep-cut.jpg` with `055-bananas-on-the-table.jpg`), but the player's traces in it have become far richer.
 
 ## What looks dated today
 

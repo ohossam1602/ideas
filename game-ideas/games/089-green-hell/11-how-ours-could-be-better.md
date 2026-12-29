@@ -27,7 +27,7 @@
 | Needs that fall within minutes | 09-5 |
 | Leeches from every step | 09-6 |
 | Saving only by hand, only under a roof | 09-9 |
-| Costs in fours when one carries three | 09-3 |
+| Costs that do not fit what one carries (fours, for a hero who carries three) | 09-3 |
 | Points of trust as a wall | 09, smaller complaints; 03 |
 | Ready camps that make the own house needless | 09-3 |
 | Weapons of metal that are no better than stone | 09-7 |

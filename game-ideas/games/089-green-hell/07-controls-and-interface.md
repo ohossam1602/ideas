@@ -29,13 +29,13 @@ Keys from Magic Game World (keyboard), Corrosion Hour, the news and players; opt
 
 All keys can be changed (since 17 September 2018); several updates put them back (P419; news, 22 November 2021).
 
-**Pad.** Since 4 December 2019, reworked on 22 April 2021 with different layouts for fighting, fishing, bow and stones; throwing lies on the pressed right stick. A list of buttons was not found. On Steam the pad counts as "partial" support: a cursor must be moved through bag and body view. Players lost that cursor on Steam Deck and handhelds (N847, N877); Steam's plain pad template cured it (P868), and the layout of 4 February 2026 was made for it.
+**Pad.** Since 4 December 2019, reworked on 22 April 2021 with different layouts for fighting, fishing, bow and stones; throwing lies on the pressed right stick. On an Xbox pad the wheel opens with the View button and a stone is thrown with Y (TechRaptor, 2023). A full list of buttons was not found. On Steam the pad counts as "partial" support: a cursor must be moved through bag and body view. Players lost that cursor on Steam Deck and handhelds (N847, N877); Steam's plain pad template cured it (P868), and the layout of 4 February 2026 was made for it.
 
 ## What is on the screen
 
 | Where | What | When |
 |---|---|---|
-| Lower left | Ring round a head with its brain (sanity), white bar with a cross (health), white bar with a lightning (strength); the dark end of a bar is the lost ceiling (our reading of the pictures) | always (`029-co-op-friend-in-the-tin-hut.jpg`, `043-stranded-blue-boat.jpg`) |
+| Lower left | Ring round a head with its brain (sanity), white bar with a cross (health), white bar with a lightning (strength); the dark end of a bar is the lost ceiling (our reading of the pictures) | always (`043-stranded-blue-boat.jpg`, `048-airport-radio-room.jpg`) |
 | Above it | Signs of trouble: mud, stomach, thermometer, skull, vomiting, magnifying glass, watch for an empty need, each with a number (Gamepressure, players); a small radio when a talk waits (`069-new-talk-by-radio.jpg`); a breastplate (`033-village-family-round-the-fire.jpg`, meaning not proven: worn or damaged armour) | when there is one |
 | Right edge | Notebook with a red number and the key N; radio with T | new pages, a new talk; for a moment also a line at the top right, "new dialogue unlocked" (translated, same picture) |
 | Lower right | Sign of the tool in hand, four dots for the four slots; above it the keys of this moment | always; the key list can be switched off, it is long (`030-painted-boxes-with-plantain-lily.jpg`) |
@@ -78,7 +78,7 @@ What others think of it: bag 08, point 21, and 09, point 13.
 
 - By hand, at a roofed shelter, a platform or a fixed place: a parrot calendar on the wall at drug lab, gold mine, airport and medical tents (Knoef). A bed alone does not save, a hammock neither (N205, N344).
 - "Save and quit" in the pause menu since 9 December 2021, not in a fight.
-- **No automatic save** in survival or story one could rely on (N873, P705).
+- **No automatic save** one could rely on (N873, P705). The patch notes name an autosave twice, in survival (1 October 2019) and in shared games (11 June 2021), but no source says when it works.
 - Four places for games alone and four for shared ones (news, 18 June 2020). Saved games can be deleted since 25 June 2020. Steam Cloud since 6 February 2019.
 - Together: a save by the host also keeps the guests' bags; the slot can't be changed.
 - Faults in saving: 09, point 9 and "Bugs".
@@ -87,12 +87,12 @@ What others think of it: bag 08, point 21, and 09, point 13.
 
 | | PlayStation 4, Xbox One | PlayStation 5, Xbox Series | Switch | VR (own game, by Incuvo) |
 |---|---|---|---|---|
-| Since | 9 June 2021 | 14 August 2024, free for owners of the older version | 8 October 2020 | Steam 9 June 2022; Quest and PS VR2 by December 2023 at the latest |
+| Since | 9 June 2021 | 14 August 2024, free for owners of the older version | 8 October 2020 | Quest by 7 April 2022 (review of UploadVR), Steam 9 June 2022, PS VR2 by December 2023 at the latest |
 | Content | at least up to the building update (Nov 2023) | up to Flamekeeper; Anteater and Decorations announced for 2027 | without Spirits | cut anew for hands; Spirits part 1 since late 2023 on Quest and PS VR2 |
 | Together | up to 4 | up to 4; not with PS4 | no | up to 4 on Quest and PS VR2 since 2024 (announced December 2023), on PC since December 2026 |
 | Remarks | English voice, 19 text languages | 20 text languages, vibration, eleven access points in the shop | 2.3 GB, 7 text languages, made by Forever Entertainment | two Steam versions side by side: the old one has the whole open land, smithing and armour; the "Extended Edition" (10 or 11 December 2026) has co-op, animals, painting, Spirits 1 |
 
-(Wikipedia, PlayStation, Nintendo, Xbox Wire, UploadVR, news.) **Steam Deck:** "verified" since 15 May 2025.
+(Wikipedia, PlayStation, Nintendo, Xbox Wire, UploadVR, news.) **Steam Deck:** "verified" since 15 May 2025. **GeForce NOW:** the game can be streamed (news, 11 February 2020).
 
 ## Performance
 

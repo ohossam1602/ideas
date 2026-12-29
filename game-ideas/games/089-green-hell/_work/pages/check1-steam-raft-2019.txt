@@ -1,0 +1,3 @@
+ADDRESS: https://steamcommunity.com/app/815370/discussions/1/2564160288806586073
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+Bug report, 17 and 18 Sep 2019. The raft challenge ended at once in a screen showing a "best time" with only an "EXIT" option, after some 3 minutes of loading. Answer: don't touch anything until the game has fully loaded; BP raft at "Raft 50 W 17 S", collect supplies and use the watch to find the direction. No time limits.
