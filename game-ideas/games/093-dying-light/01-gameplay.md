@@ -50,7 +50,7 @@ There is no hunger and no thirst (N992). The survival part is scarcity: medicine
 
 ## 4. The clock
 - One player measured about 64 minutes of day and 7 minutes of night (P455); others say about 60 and 10 (P96) or 7 minutes (P23).
-- In the opening missions the clock stands still, which good players use to train (P418).
+- In the opening missions the clock stands still, which good players use to train (P418). Real night doesn't come before the story's air drop mission is done (P206).
 - Dusk turns everything orange. The Tower warns by radio, and the watch beeps at 20:00 (P16, P72).
 - **At night:** Volatiles leave their nests, common infected grow stronger and climb, points for Agility and Power are doubled (P5, P455). Safe zones have ultraviolet lamps that keep the hunters out.
 - **Beds** jump to morning or to evening (P23).
@@ -100,7 +100,7 @@ There is no hunger and no thirst (N992). The survival part is scarcity: medicine
 | Screamer | a turned child; its scream stuns and wakes others | step close and calm it, which breaks its neck; many players find it hard to bear | P5, N57, achievement "Hush, Hush Now" |
 | Bolter | only at night, harmless, runs away; its tissue is needed for the best blueprints | plan a way to cut it off | P5, P189 |
 | Volatile | only at night; two hits kill; climbs, jumps, spits in some forms | light, flight, or late in the game a fight | P5, P236 |
-| Night Hunter | the player-steered zombie | see section 10 | P142 |
+| Night Hunter | the player-steered zombie of versus play; not the same as the Volatile. In one ending of The Following Crane becomes one (05, item 19) | see section 10 | P142, P245, P545 |
 | Sgt. Deathrow | special Demolisher in the Old Town since March 2018 | much experience | Steam, 2018-03-28 |
 | Silver Hazmat, Gasmask Demolisher | harder forms added in 2019 | | Steam, 2019-08-27, 2019-10-03 |
 | Freaks of Nature | giants with names in fixed arenas of The Following, such as the Leviathan of picture 039 | shotgun, friends, patience | N167, P184 |
@@ -184,9 +184,9 @@ From the last balance patch (Steam, 2022-05-03). "Before" is the value it replac
 | Special flares burn for | 20 s | 25 s |
 | Grace after getting up from a knockdown | 0.6 s | 1.5 s |
 
-Every booster now works as a Night Hunter booster there: 105 seconds, 10 % faster, 10 % more damage, 35 % less damage taken. The hunter can no longer climb ledges, only the outsides of houses. Some things were taken out of the mode; players name the shield and the revolver Last Wish and miss them (N527, N612, N639).
+Every booster except those with a single effect now works as a Night Hunter booster there: 105 seconds, 10 % faster, 10 % more damage, 35 % less damage taken. The speed booster keeps its own effect (15 % faster for 120 seconds), and so does the one for resistance (50 %). The hunter can no longer climb ledges, only the outsides of houses. Some items were taken out of the mode; the post doesn't name them. Players miss the shield (N527, already in June 2021, and N612, May 2022) and Last Wish (N527); N639 complains in October 2022 that so many of the survivors' things are banned.
 
-**What to learn:** the makers balance by counting blows, not by feeling. The mine fell from the best tool against a nest to the worst because it made the rest useless (the reason is a guess).
+**What to learn:** the makers balance by counting blows, not by feeling. The mine fell from one of the quickest tools against a nest (5.5 hits; only the buggy with 2 and a charged heavy blow with 5 were quicker) to by far the slowest, perhaps because it was too easy (guess).
 
 ### New Game Plus
 After the main story one starts it again and keeps all levels, abilities and things (P31, P129, P236). It can be repeated as often as one likes (P215). Enemies grow somewhat stronger (P236).
@@ -232,10 +232,10 @@ The level can be changed in the main menu without losing progress (P493). Hidden
 | Volatile nest with Rahim | Crane must place the last charges and set them off (P900) | the only fuse is already running (P1034) | place, then run |
 | Museum, Jade | hallucination, climbing over floating ruins, weapons gone | players feel robbed of the moment (N588, N260) | follow the path that forms (N730) |
 | Tahir | duel with machete, bar of health, helpers arrive | long and dull (P726, N621, N433) | dodge, then one or two blows |
-| Radio tower of the Old Town | the mast suddenly blows up and throws the player into fire, which goes on taking health; then he climbs without the hook (N960, N260, N932) | N960 came through only thanks to a medkit used just before | go in with full health (N960) |
+| Radio tower of the Antenna district | the mast suddenly blows up and throws the player into fire, which goes on taking health; then he climbs without the hook (N960, N260, N932) | N960 came through only thanks to a medkit used just before | go in with full health (N960) |
 | Extraction, sewers | run, sometimes only walk, among Volatiles; at the end a giant breaks through a wall | players try to fight (N284); few places where the game saves; used items stay lost (N154, N916) | "not a fight, a run" (translated, N284); flares and firecrackers (P726); all Agility first (P86) |
 | Extraction, tower | climb over scaffold and cranes without hook | falls set one far back (N994, N9) | patience |
-| Rais on the roof | about seven key presses shown on the screen; one wrong puts the player back to the first (N999); the keys are W A S D, then F many times (N436) or held twice (N139). The first sign comes without warning in the middle of a film, in answer to a thrown knife (N960) | a miss kills at once (N960); the last sign leaves about half a second and follows false moves (N891) | the order is always the same and can be learnt (P1042) |
+| Rais on the roof | about seven (N999) or eight (P694) keys shown on the screen: A, S, D, W, A, A, F, F (P694), with F held (N139) or pressed many times (N436). The first sign comes without warning in the middle of a film, in answer to a thrown knife (N960) | a miss kills at once (N960). How far it throws one back is told differently: the whole scene again (N436), back to the first key only at one of them (N999), a save after nearly every key (P1042). The last sign leaves about half a second and follows false moves (N891) | the order is always the same and can be learnt (P1042) |
 | The Following, last drive | solo, 6 minutes to the dam (N341) | used medkits and screws don't come back (N341); a co-op passenger has a bad car (N498) | bring a good car, learn the way first |
 | The Mother | first a talk with two answers, then, if one refuses her, a fight with fists only | N958 only wanted to hear her out, and the bomb started at once; the fight gives no hints (N412) | the answer is the ending: read it as a decision. Dodge, strike |
 | Seeing the other ending | start the last chapter again and answer differently (N143) | P734 needed long to find the way back | look in the menu for the chapter, not for a save |

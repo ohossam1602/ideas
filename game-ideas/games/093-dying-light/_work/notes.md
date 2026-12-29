@@ -239,6 +239,9 @@ All 13 files written. Hand counts of complaints in the 1,000 negative reviews (l
 ### First repair (2026-12-29)
 All 14 gaps of checks/093-1.md and its small things mended. Then a second search of all reviews and Steam posts for chapters, places, people, enemies, weapon kinds, modes and add-ons. WebSearch: 0 of 6 used. Scripts of the repair lie in _work/tmp (rr.py, ex.py, nw.py, ed1.py to ed5.py).
 
+### Second repair (2026-12-29)
+All 9 gaps of checks/093-2.md and its small things mended; every source read again first. No web search. New facts: keys for hook (N461), medkit (P466), aiming the bow (P274); order of keys in the last fight (P694); Crane becomes the Night Hunter (P545, P245), while P900, P670, P1011 say Volatile. Hellraid 11 hits (N946 writes it with one l), 9 complaints; Bozak 12 hits, 9 complaints. Scripts: _work/tmp/ed6.py, ed7.py.
+
 ## Problems and blockers
 - The network settings refuse every outside page and new pictures. No press review, wiki, settings page, age rating page or talk with the makers was opened; only titles and addresses from 7 web searches stand in 12.
 - No picture of a menu, ability tree, bag, shop or map among the 74 candidates.

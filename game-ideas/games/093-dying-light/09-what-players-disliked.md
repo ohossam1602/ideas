@@ -45,7 +45,7 @@ These 1,000 aren't a picture of all buyers: 95 of 100 Steam reviews are positive
 **For a new game:** test on a cheap laptop each week. Offer one switch that puts even frames before beauty.
 
 ### 4. The last mission
-**What:** hours of growing, a bag full of weapons, and then the final fight is a film with keys to hit. One slip and it starts anew. The first sign comes without warning in the middle of a film (N960). Before it lies a long climb with far checkpoints and without the hook. Friends are sent away.
+**What:** hours of growing, a bag full of weapons, and then the final fight is a film with keys to hit. One slip is death (N960); how far back it throws one is told differently (01, section 14). The first sign comes without warning in the middle of a film (N960). Before it lies a long climb with far checkpoints and without the hook. Friends are sent away.
 
 **How often:** 58 of 1,000 complain about the last fight as a chain of keys. The same is heard from players who love the game (P311, P698, P794, P973).
 
@@ -220,7 +220,7 @@ N218 cleared a crowd around a police car, picked the lock and found coffee.
 ### 19. Side modes of mixed quality
 **What:** Hellraid is called dark, tiny and full of faults; the Bozak Horde unforgiving, with friends forced to kill each other at the end; the Prison takes the last weapon from those who come too early.
 
-**How often:** Hellraid 10 hits and Bozak 12 hits among 1,000, all spellings counted (the pattern in 12 alone finds 9); about two thirds of them complaints (estimate).
+**How often:** Hellraid 11 hits and Bozak 12 hits among 1,000, all spellings counted (the patterns in 12 alone find 10 and 9). Read one by one, 9 of the 11 and 9 of the 12 are complaints.
 
 > "Bozak horde is obnoxious and pointless.." (N7)
 

@@ -19,7 +19,7 @@ Realistic, dirty, sunlit horror. People and places have natural proportions and 
 | Old Town | tall houses with cornices, arches, domes, slender towers | 005-leap-between-roofs.jpg, 027-old-town-roofs-at-evening.jpg, 050-old-town-pavilion.jpg, 058-old-town-silhouettes.jpg |
 | Countryside | low lines, fields, single trees, tracks | 036-farmland-in-the-following.jpg, 038-island-with-lighthouse.jpg |
 
-**Rule to take along:** every danger has its own outline and one own colour: green for spit (049-toad-spitter.jpg), red for blast (029-bomber.jpg), dark leather with spikes for the night hunter (011-volatile-portrait.jpg), sheer mass for the giants (009-group-against-demolisher.jpg, 039-boss-leviathan-with-health-bar.jpg).
+**Rule to take along:** every danger has its own outline and one own colour: green for spit (049-toad-spitter.jpg), red for blast (029-bomber.jpg), dark leather with spikes for the Volatile (011-volatile-portrait.jpg), sheer mass for the giants (009-group-against-demolisher.jpg, 039-boss-leviathan-with-health-bar.jpg).
 
 ## 3. Colour
 

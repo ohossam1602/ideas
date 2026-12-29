@@ -15,6 +15,9 @@ No menu, skill tree, shop or map picture was among the 74 pictures offered, and 
 | Set off a trap | V | P363 |
 | Repair | R | P332 |
 | Survivor sense | Q | P528, P506 |
+| Shoot the grappling hook | middle mouse button | N461 |
+| Use a medkit | H | P466 |
+| Aim the bow | right mouse button | P274 |
 | Weapon wheel / switch | hold / tap Tab | P528 |
 | Thrown things | 1 to 4 (hold 1 to choose) | P528 |
 | Look back while running | a key of its own, while running | N211 |
@@ -22,7 +25,7 @@ No menu, skill tree, shop or map picture was among the 74 pictures offered, and 
 | Drop the weapon in hand | Backspace | P221 |
 | Leave a lock, pause | Esc | P250, P221 |
 | Skip a cutscene | hold Space | pictures of cutscenes |
-| Key scenes in the last fight | W A S D, then F: many times (N436) or held twice (N139) | N436, N139 |
+| Key signs in the last fight | A, S, D, W, A, A, F, F (P694); N139 also counts six direction keys and then F, held twice; N436 speaks of pressing F many times | P694, N139, N436 |
 
 **Trap:** Backspace drops the weapon for good. A player with a Chinese keyboard program lost a rare shotgun this way (P221).
 

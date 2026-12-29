@@ -29,12 +29,12 @@ A player who knows both cities says the Old Town is better for running than the 
 | Rais' camp and pit | deals, betrayal, arena | P900 |
 | Two radio masts | climbs for Rais | N31, P640 |
 | Museum | Jade's last scene | N260, N275 |
-| Radio tower of the Old Town | climb to send a sign of life before the bombs | N64, P900 |
+| Radio tower of the Antenna district | climb to send a sign of life before the bombs | N64, P900, P284, P660, N960 |
 | Unfinished skyscraper | last climb and last fight | picture 034, N910 |
 | Preacher's square | a man with loud Indian music, infected dance to it | N260, P92 |
 | Ghost town | small empty town on the right side of the map of the Countryside, with the post-office task. Four turned small children cry in the houses and can be heard from far off. Endless Virals while one is inside, no sign on the map, one locked door for each house, one child high up in a tower, a Bomber right behind one door | P245, P670, N960 |
 | Lighthouse | place of a cult errand | P1011, picture 038 |
-| Dam | end of The Following | N341, P900 |
+| Dam | end of The Following; in its power quest the small map shows nothing below ground | N341, P900, N960 |
 | "Loot cave" | joke about another game | N61 |
 | Named quarantine zones | Stuffed Turtle and Bright Mountain Tunnel in the Slums, Striped Dragon Hotel in the Old Town | Steam, 2020-10-27 |
 | Underground car park | several Volatiles that dodge arrows shot from behind | N982 |
@@ -42,7 +42,6 @@ A player who knows both cities says the Old Town is better for running than the 
 | Container yards | search for a key card without a hint which of two yards it is | N978 |
 | Pylons of Infamy Bridge | a blueprint on the first one; the cut-off part of the bridge can be reached by swimming and is full of gauze and loot | P366 |
 | Floor 13 of the Tower | blood and an empty cradle | P273 |
-| Dam | inside, the small map shows nothing below ground | N960 |
 | Mario-like level | secret area in the style of an old jump game | P26, P42, P902 |
 
 ## 2. Main story missions
@@ -55,7 +54,7 @@ A player counts 15 main missions (P59), another 21 (N285). The names below are o
 | 2 | Slums | visit Dr Zere, first Antizin | building, traders, co-op | P900 |
 | 3 | Slums | prepare light traps with other runners, first ordered night | Volatiles, flight | P23, N696 (the exact mission name not found) |
 | 4 | Slums | reach the air drop at dusk; the GRE orders Crane to burn the medicine | first big lie | P900 |
-| 5 | Rais' camp | meet Rais; repair two masts, collect protection money | climbs, people as enemies | P900, P640 |
+| 5 | Rais' camp | meet Rais; repair two masts, collect protection money; one who pays is Jafar, "our friend", whose legs they threaten to break (P640) | climbs, people as enemies | P900, P640 |
 | 6 "Siblings" | School | find Antizin with Jade, find explosives | gun fights, first Bolter hunt after it | picture 042 (name translated from Russian), P900 |
 | 7 | nest | Rahim attacks the Volatile nest alone and is bitten | Crane finishes the job and kills his friend | P900, N284 |
 | 8 | Rais' pit | free Dr Zere; pit fight, Demolisher; Rais loses his hand; Zere dies | first boss, gear taken away | P900, P1011, picture 018 |
@@ -86,7 +85,7 @@ It begins about a week after the main story (P900).
 | Quest | What happens | Tone | Source |
 |---|---|---|---|
 | "Mother's Day" (translated from Russian) | Gazi, a grown man who lives with a dressed-up dummy he calls Mama, wants her medicine, later films and sweets | funny, then sad | picture 035, N3, P472 |
-| The wizard gunsmith | Rupert keeps orphans calm by playing a wizard and waits for his wife | warm | P26, picture 026 |
+| The wizard gunsmith | Rupert keeps orphans calm by playing a wizard and waits for his wife Jasmine | warm | P26, picture 026 |
 | Chalk for the children | find coloured chalk for the Tower's children | gentle | N232, P44, N505 |
 | Tolga and Fatin | two brothers who call themselves scientists send Crane for parts, always sure of their own genius; in the end a rocket train. They keep a chair in it for Crane, who refuses (P373), and rush into a tunnel; near the end of The Following they call by radio: they got out (P245, P734) | comic, then moving | P245, P734, picture 019 |
 | The birth | a man asks for strong drink for his wife's labour; behind the door four men are drinking; the log says they'll be dead soon | black humour; **not for ours**: replace drink by stolen food or batteries | P412, P370 |
@@ -141,7 +140,7 @@ The full table with behaviour is in `01-gameplay.md`, section 6: Biter, Viral, G
 | Thrown | knives, stars | carry freezing, fire, shock |
 | Guns | pistol, police rifle, military rifle, shotgun, revolver, submachine gun (from The Following) | same values within a kind (P86) |
 | Bows and crossbow | Ranger Bow, Bozak Bow, Dragon's Breath, LED Meta Bow | arrows: normal, fire, electric, poison, explosive |
-| Shields | from later packs | taken out of versus play (Steam, 2022-05-03; N527, N612) |
+| Shields | from later packs | taken out of versus play (N527 in June 2021, N612 in May 2022; the post of 2022-05-03 says only that some items were removed) |
 | Chainsaw | since May 2022 | bleeding, cuts armour (Steam, 2022-05-04, 2022-05-05) |
 | Explosives | bottles, grenades, C4 with timer | C4 blueprint from an event, 2020 |
 
@@ -238,7 +237,7 @@ One seat for the driver and one for a friend, who can shoot (P245; one player sa
 | finish once | the Bozak Bow, a mask | N892, N62 |
 | kill ten runners with the bow | electric arrows | P156 |
 | kill ten Toads with the bow | fire arrows | P156 |
-| finish within 30 minutes (N62 says 31) | explosive arrows | P156, N62 |
+| finish within 30 minutes (N62 says 31; the time depends on the number of players, P75) | explosive arrows | P156, N62, P75 |
 | do only the first part of the tasks | a slip that the quartermaster changes for a gold weapon | P363 |
 | be the last friend alive in co-op | an achievement; one lost life can spoil it | P844, N892, N988 |
 

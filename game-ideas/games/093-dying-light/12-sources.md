@@ -82,7 +82,7 @@ A hit says only that the word stands there. The patterns are given as used, lett
 | ads / launcher | `\bads?\b\|advert\|реклам\|广告\|広告\|trailer\|reklam\|propagand` | 52 | 16 |
 | lock-picking | `lock.?pick\|взлом\|отмыч\|开锁\|撬锁\|ピッキング\|ロックピック` | 19 | 21 |
 | gore / dismember | `gore\|gory\|dismember\|расчлен\|кров\|血腥\|断肢\|ゴア\|欠損\|sangre\|sangue` | 20 | 50 |
-| Hellraid | `hellraid\|地狱突袭\|хеллрейд` | 10 | 25 |
+| Hellraid | `hellraid\|地狱突袭\|хеллрейд` | 10 (11 with хелрейд) | 25 |
 | Bozak | `bozak\|бозак\|波札克\|博扎克\|巴札克` | 9 (12 with ボザ and 波扎克) | 34 |
 | The Following | `the following\|信徒\|последовател` | 71 | 158 |
 
