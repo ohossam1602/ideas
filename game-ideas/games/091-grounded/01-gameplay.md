@@ -40,7 +40,7 @@ In July 2020 this was all the story there was: 15 to 60 minutes (N12, N6; 09).
 
 Kind rules: when a player does nothing for 60 seconds, hunger and thirst sink 95 % more slowly (since 1.4.7). A cosy base slows both. A pet weevil halves both. All can be changed in a custom game (section 14).
 
-Dirty puddle water can be drunk at need, and one eats something with it to bear it (P168); since 0.13 the Charcoal Canteen cleans it (P288, N897). Home-made smoothies heal and strengthen but give no water at all, while a drop of spilled soda gives water, some health and a little food: one player finds that odd (P844).
+Dirty puddle water can be drunk at need, but it costs a lot of the hunger bar (P690), so one takes food along (P168); since 0.13 the Charcoal Canteen cleans it (P288, N897). Home-made smoothies heal and strengthen but give no water at all, while a drop of spilled soda gives water, some health and a little food: one player finds that odd (P844).
 
 ## 4. Day and night
 
@@ -58,10 +58,10 @@ Dirty puddle water can be drunk at need, and one eats something with it to bear 
 | Swimming and diving | free in the pond, with air; one can jump out at any place since 0.5 | start |
 | Dandelion tuft | held in the accessory slot, one glides down from a height; it wears out; a gnat as pet halves the wear (P971) | early |
 | Bounce pad | trampoline to jump up (P252; news, 2022-10-17) | base part |
-| Aphid Slippers, "Natural Explorer" | shoes and a mutation for speed outside fights | middle |
+| Aphid Slippers, "Natural Explorer" | shoes and a mutation for speed outside fights; since 1.4.7 the speed is back at once when a fight is over (news, 2025-04-17) | middle |
 | Zip line | below | after a shop unlock |
 | ZIP.R | below | after the black ant lab |
-| Telepotty | teleporter; in the normal game only as building from the second loop of New Game+; always in Playgrounds (P735, N616; news, 2023-12-11) | New Game+ 2 |
+| Telepotty | teleporter; in the normal game only as a building from loop 2 of New Game+, that is the third playthrough (P735, P844; section 16); always in Playgrounds (news, 2023-12-11) | New Game+ 2 |
 | Riding | none (P844, N745) | – |
 
 A runner needs 8 to 10 minutes from one end of the yard to the other (P277). There is no fast travel in the first playthrough; "running" is one of the common complaints (09).
@@ -97,7 +97,7 @@ A runner needs 8 to 10 minutes from one end of the yard to the other (P277). The
 | Long things | grass planks and weed stems are carried on the shoulder, five at first (N230, N430), more with mutations, ant suit, ant pet (20 or so: P498) |
 | Two hands full | while carrying one can't fight; when hit or when touching something, all falls down (N525) |
 | Left behind | planks outside a pallet vanish after one day in the game (news, 2021-11-08); other loose things after two to three days (news, 2020-08-26) |
-| Tools | axe for grass and stems, hammer for stones, shells and candy, shovel for digging, each in tiers; what needs a higher tier can't be broken with a lower one (03) |
+| Tools | axe for grass and stems, hammer for stones, shells and candy, shovel for digging, each in tiers; a wrench (picture 013), to mend buildings (guess; N901 names repair tools for the last defence); what needs a higher tier can't be broken with a lower one (03) |
 | Regrowth | grass grows back when the stump stays; if it is cut away, never. So one makes room for a base for good (news, 2020-09-30) |
 | Pick up | one by one with a key; if many small things lie on the floor it is tedious (N684) |
 | Dying | below |
@@ -110,7 +110,7 @@ A runner needs 8 to 10 minutes from one end of the yard to the other (P277). The
 |---|---|---|
 | Stroke | light three-hit chain; heavier stroke when held. The first hit of a chain does 50 %, the second 100 %, the third 150 % (since 0.12) | P187, N210 |
 | Stamina | each stroke costs at its start; at zero one is exhausted and slow | news, 2021-04-27 |
-| Block | with a weapon stops a part (by weapon kind) and lets poison and the like through; with a shield all of it, until the block bar is full, then one is stunned | P735; news, 2020-12-16 |
+| Block | with a weapon stops a part (by weapon kind) and lets poison and the like through; with a shield all of it, until the block bar is full, then one is stunned; explosions too, again since 1.4.2 | P735; news, 2020-12-16, 2024-05-09 |
 | Shield in hand | own damage 20 % lower | P735 |
 | Perfect block | block at the very moment of the hit: no damage, no wear, the attacker's stun bar fills. Mashing the key does not help (since 0.2) | news, 2020-08-26 |
 | Cancel | a stroke can be broken off into a block at any time (since 0.9) | news, 2021-04-27 |
@@ -121,9 +121,9 @@ A runner needs 8 to 10 minutes from one end of the yard to the other (P277). The
 | Ranged | bow, crossbow, thrown spears; arrows must be picked up again one by one; they fall off after two seconds (N684) | – |
 | Staves | mint, spicy, fire ant and others: see "not for ours" below | 02 |
 | Friendly fire | on; off only in a custom game, which gives no achievements (N10) | – |
-| Healing | needs time to use; four seconds of delay since about 1.3 (N526) | – |
+| Healing | needs time to use; four seconds of delay since about 1.3 (N526); in December 2025 one counts about 2.5 seconds, without any block in that time (N836) | – |
 
-Ninety per cent of all attacks can be parried with a weapon; not explosions and shots (P735). Each animal has about three kinds of attack (P680). A patient player beats a wolf spider with the first pebble axe (P574, P654). A newcomer dies in seconds (09).
+Ninety per cent of all attacks can be parried with a weapon; not explosions and shots (P735), except the sour orbs of infused creatures since 1.4.6 (news, 2024-10-28). Each animal has about three kinds of attack (P680). A patient player beats a wolf spider with the first pebble axe (P574, P654). A newcomer dies in seconds (09).
 
 Kinds of play that players describe: shield and spear (P427), two-handed hammer or club for stunning, bow or crossbow from a high place (P427, N684), staves in a group (N10), bare fists with their own mutation (news, 2023-05-03).
 
@@ -161,7 +161,7 @@ Kinds of play that players describe: shield and spear (P427), two-handed hammer 
 1. Choose a part; a blue ghost stands in the yard. The whole house can be planned as ghosts first.
 2. Bring the material: planks on the shoulder, or from pallets and chests near by.
 3. Fill from the ground up: a part in the air can only be finished when the part that bears it is finished (since 0.3; P654).
-4. Each part is borne by its neighbour. If the only foot is broken, everything above falls (P654). Before one removes a part the game says how many would fall (news, 2020-09-30). Storms of falling planks have destroyed bases (N290, N939).
+4. Each part is borne by its neighbour, and in the normal game one foot bears any number of parts. If the only foot is broken, everything above falls (P654). **The game does show what bears what:** a part one looks at tells whether it is borne (P170); a foot on which the rest hangs says that it supports the whole base (two posts repair cases where it said so wrongly: news, 2023-12-14, 2024-04-29); and before one removes a part the game says how many would fall (news, 2020-09-30). But that notice can come late, when the house is nearly ready (N939), and where one builds on something other than the ground the load may hang on an odd part, a ladder or even a ghost that is not built yet (N883). So whole bases have come down (N290, who can't say whether by rule or by fault; N939). **Weight** as a limit for each support is an option of its own, "structure integrity"; it is off at the start (N630).
 5. A part can be moved with all it holds, for example a full chest or a pallet (at the latest since December 2022; P474, P579), changed into another material in its place (P579), copied, turned over (since 0.10), and taken apart. Early players lost most of the material by that (N115); later all comes back (P418, P419).
 6. Not possible in a fight, in boss rooms ("No Land Rights": news, 2024-06-18; N630) and at some other places (P827, N931).
 
@@ -193,19 +193,19 @@ A tame gnat that carries the player's view through the air, sets ghosts and buil
 | Cause | each kind of animal has a mood. Killing many of a kind, or staying long in its home, makes it angry | news, 2022-05-10 |
 | Warning | a line at the lower left says that the kind is annoyed | N750 |
 | Wave | that kind, at times with others, by day or night; also flying ones | news, 2022-05-18 |
-| Size | larger with more players and with larger bases; both lowered in 0.13.1 | news, 2022-05-18 |
-| Damage | one player lost his whole third base twice in ten minutes; ghosts of the lost parts don't remain | N987, N282 |
+| Size | larger with more players and with larger bases; both lowered in 0.13.1, and since then raiders are stunned more easily and for longer | news, 2022-05-18 |
+| Damage | one player lost his whole third base twice in ten minutes; ghosts of the lost parts don't remain. In New Game+ infused attacks hurt buildings much less since 1.4.7 | N987, N282; news, 2025-04-17 |
 | Waft Emitter | a stinking heap made of parts: calls the kinds one puts in, on purpose | news, 2022-05-10 |
-| MIX.R | big mixers in the yard; one turns them up, holds out against waves for some minutes, gets much Raw Science. Three harder ones in the upper yard | news, 2022-05-10, 2022-09-27 |
+| MIX.R | big mixers in the yard; one turns them up, holds out against waves for some minutes, gets much Raw Science and a special help (P347, P560). Three harder ones in the upper yard | news, 2022-05-10, 2022-09-27 |
 | Switch off | only in a custom game, so without achievements; on in all three normal steps | N541, P660 |
 
-Defence: walls in several layers of mushroom brick, high rooms on stems, spike strips, pebble and pollen turrets, exploding burr traps, lure traps (02). A player builds the base so high or on water that nothing comes near (P42). Others kill slowly and spread out, so raids stay rare (P298). Some like the sieges (P347, P492), about twenty bad reviews curse them (09).
+Defence: walls in several layers of mushroom brick, high rooms on stems, spike strips, pebble and pollen turrets that a player mans by hand (02), exploding burr traps, lure traps (02). A player builds the base so high or on water that nothing comes near (P42). Others kill slowly and spread out, so raids stay rare (P298). Some like the sieges (P347, P492), about twenty bad reviews curse them (09).
 
 ## 12. The colonies
 
 Red, black and fire ants each have a hill with tunnels, food store, eggs and, since 1.4, a queen. They carry food home all day. Food lying open or on the grill draws them (P607), and in EA they opened chests in reach (P4, news, 2020-09-04). Stolen eggs are taken back or hatch (news, 2020-09-30). A full red ant suit makes red ants friendly (N554).
 
-Since 1.4 each colony has a queen one can talk to by gift: feed her (friendship, baby ant as pet, her furniture), poison her, or infect her. There is no fight (P944). The whole colony changes towards the player (news, 2024-04-05), and what one did in the first run shows in New Game+ (P990). To see all cards one needs up to four runs (N750).
+Since 1.4 each colony has a queen one can talk to by gift: feed her (friendship, baby ant as pet, a new one if the old is dead or lost since 1.4.2, her furniture), poison her, or infect her. There is no fight (P944). The whole colony changes towards the player (news, 2024-04-05), and what one did in the first run shows in New Game+ (P990). To see all cards one needs up to four runs (N750).
 
 ## 13. Together
 
@@ -218,8 +218,8 @@ Since 1.4 each colony has a queen one can talk to by gift: feed her (friendship,
 | Servers | the players' own connection, no dedicated servers. N884 says there were some once; no other source does | N10 |
 | Account | until 30 September 2024 everybody on Steam needed a Microsoft account for playing together; since then only for cross-play, shared worlds and Playgrounds. A switch in the menu: "Crossplay" or "Steam Native"; friends need the same | news, 2024-09-30 |
 | What is shared | story, unlocks such as the ZIP.R, known field stations, tapes (handed in once, heard by all) | news, 2022-12-08, 2022-06-08; P441 |
-| What is own | bag, gear, mutations, molar upgrades | news, 2024-05-09 |
-| Roles | armour that draws anger, or helps up faster; the "Reliable Friend" mutation. Useless for one alone (N858) | news, 2020-09-30 |
+| What is own | bag, gear, mutations, molar upgrades; who joins a New Game+ gets the molar state of the host if their own is lower (since 1.4.2) | news, 2024-05-09 |
+| Roles | armour that draws the enemies' anger (P654; N684 finds it useless, since bosses strike whoever is nearest); the "Reliable Friend" mutation that helps up faster. Perks of this kind are useless for one alone (N858) | P654, N684, N858; news, 2020-09-30 |
 | Changing the save | since 1.4 the host can load another one, all come along | news, 2024-04-05 |
 | Does the difficulty grow with the number? | Players say no: same health, same last battle for one or four (N393, N518, P340, N858). Two say yes (P827, P905). The studio only says that waves against bases are larger in a group | news, 2022-05-18 |
 
@@ -238,7 +238,7 @@ Since 1.4 each colony has a queen one can talk to by gift: feed her (friendship,
 
 On Mild and Whoa! wear and spoiling differ from Medium (news, 2021-11-08). Difficulty can be changed during a game since 0.13, except in Creative. A game once made "custom" loses achievements (N541). A note at the start marks switches that can't be changed later (news, 2022-10-05).
 
-**Switches of a custom game that we can prove:** all mutations unlocked; "Fully Yoked Start" (all molar upgrades at once, five mutations); all recipes unlocked; all recipes free; Handy Gnat; respawn times; wear of things; how aggressive creatures are; damage and health of creatures; base attacks; friendly fire; hunger and thirst; keep the bag at death; level of the remixed yard (news, 2023-04-05, 2023-11-13, 2025-04-17; N541, P222, P510). The complete list was not found.
+**Switches of a custom game that we can prove:** all mutations unlocked; "Fully Yoked Start" (all molar upgrades at once, five mutations); all recipes unlocked; all recipes free; Handy Gnat; respawn times; wear of things; how aggressive creatures are; damage and health of creatures; base attacks; friendly fire; hunger and thirst; keep the bag at death; stamina (N541, P930); damage by falling (P930); speed of time (N742); building at all (news, 2023-11-16); weight on buildings, "structure integrity", off at the start (N630, N939); creatures peaceful or none at all (P549, N242); level of the remixed yard (news, 2023-04-05, 2023-11-13, 2025-04-17; N541, P222, P510). The complete list was not found.
 
 ### Arachnophobia mode
 
@@ -255,26 +255,28 @@ A slider with six steps in the options; it changes looks and sounds of spiders, 
 
 At the end a spider is a floating ball with a face and red eyes. One calls it a "floating marshmallow with a face" and would rather be attacked by the spider (P159); others find the ball as frightening or harder to read in a fight (P95, P860). Five players tell that game or slider helped them against their fear (P596, P761, P831 and others; 08). Gap: stuffed spiders in the building menu stay real (N535), and small mites are not covered (P159).
 
-![Two spiders at night](images/020-night-fight-with-two-spiders.jpg)
+![A night fight with several spiders](images/020-night-fight-with-two-spiders.jpg)
 
 ## 15. The last defence
 
-The machine that makes the growing drink ("Javamatic") needs time. Three points must be held against waves of the yard's strongest animals (N750, N858, P821). On the easiest step one player counts at once two to three black ox beetles, three mosquitoes, ten to twelve red ants and three to four bombardier beetles (N858). Who has beaten Director Schmector before meets far fewer (N858). Players wall in the points with several layers of mushroom brick, put turrets, bring friends. Seventeen negative reviews name it as unfair for one alone (09).
+The machine that makes the growing drink ("Javamatic") needs time. Three points must be held against waves of the yard's strongest animals (N750, N858, P821). On the easiest step one player counts at once two to three black ox beetles, three mosquitoes, ten to twelve red ants and three to four bombardier beetles (N858). Who has beaten Director Schmector before meets far fewer (N858). Players wall in the points with several layers of mushroom brick, put turrets, bring repair tools and friends (N901). About seventeen negative reviews complain of it or of the short end (09-12). A turret shoots only while somebody sits in it (02), and one person can't sit in it and watch three points: half of the trouble for one alone (our conclusion from N541, N750, N858). In New Game+ infused attacks hurt the walls much less since 1.4.7, "helping in Javamatic and Base Defense battles" (news, 2025-04-17).
 
 After it: drink and go big, or stay. One can return to the save, with hints what is missing for 100 % (P498).
 
 ## 16. New Game+ ("REMIX.D yard")
+
+**How loops are counted here:** the first game is no loop. Loop 1 (New Game+ 1) is the second playthrough, loop 2 the third, loop 4 the fifth; so count the studio ("REMIX.D+4"), P735 and N684. Reviews in Chinese, Japanese and Korean mostly count playthroughs, so their number is one higher: the "fifth playthrough" (translated) of P600 is loop 4. In N628, who got the infused weapons at "4", the word can mean either; loop 4 agrees with P600, P735, P781 and N684.
 
 | Point | Rule | Source |
 |---|---|---|
 | Key | beat the Hedge Broodmother, the Mantis, the Wasp Queen and the last defence; then use the REMIX.R | news, 2024-04-05 |
 | Kept | almost everything: gear, recipes, bases, upgrades; quest items go | P680, N629 |
 | New places | creatures stand elsewhere, molars lie elsewhere | news, 2024-04-05 |
-| Infused creatures | some glow with Raw Science and have extra powers: explosion, frost, life steal and others; the number of powers equals the loop, up to four | P735 |
-| Strength | health +60 % per loop (N684); damage +20, +45, +75 % for loops 1, 2, 3 since 1.4.7, before +20 % each | news, 2025-04-17 |
-| Reward | trinkets with random traits; Infused Ooze; from loop 2 teleporters; from loop 4 bosses drop infused weapons | P735, P930 |
-| Highest loop that still grows | about the ninth (P680), "up to 10?" (P978) | players |
-| Bad side | with fixed damage per second poison and bleeding become useless; only heavy armour serves; the pool of about 115 random traits holds about 15 good ones (N684) | N684 |
+| Infused creatures | some glow with Raw Science and have extra powers: explosion, frost, life steal and others; the number of powers equals the loop, up to four. Until 1.4.2 a fault made nearly all of them explode | P735; news, 2024-05-09 |
+| Strength | health +60 % per loop (N684); damage +20, +45, +75 % for loops 1, 2, 3 since 1.4.7, before +20 % each, and +40 % until October 2024 | news, 2024-10-28, 2025-04-17 |
+| Reward | trinkets with random traits; Infused Ooze; from loop 2 teleporters; from loop 4 bosses drop infused weapons and with 30 % chance one more ooze; nothing new is named for later loops | P735, P600, P781, P794; news, 2025-04-17 |
+| Highest loop that still grows | not proven that there is one. P680: the ninth playthrough at most, that is loop 8 (December 2024); P978: "even up to 10 times" (translated); P677 has seen people at loop 20; since 1.4.7 the menu shows levels past 10 (news, 2025-04-17) | players |
+| Bad side | with fixed damage per second poison and bleeding become useless; only heavy armour of tier 3 served (December 2024, before 1.4.7 let every armour rise to level 15); the pool of about 115 random traits holds about 15 good ones (N684) | N684 |
 
 **Not for ours:** random traits as main reward and staves with "mage" effects. Clean replacement: a fixed, visible trait per creature that one can choose to hunt; and tools with springs, steam or light instead of magic staves.
 

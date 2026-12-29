@@ -95,7 +95,10 @@
 | Dedicated servers | once there, then removed: N884 | never: N10, N243 | both, 01 |
 | Material back after tearing down | great loss: N115 (2021) | all: P418, P419 (2023) | change by version, 01 |
 | Highest gear level before New Game+ | 8: P347 | 9: N104, N432, N634 | 9, note in 03 |
-| Teleporter | from loop 2: P735 | after loop 3: P844 | both, 03 |
+| Teleporter | from loop 2, the third playthrough: P735; "after the third playthrough" (translated): P844 | from the second playthrough: N745, who had only read it on the web | loop 2, 01 and 03 |
+| "4" for the infused weapons | loop 4, the fifth playthrough: P600, P735, P781, N684 | "4", either count: N628 | loop 4, 01 and 03 |
+| Last loop that grows | the ninth playthrough: P680 | loop 20 seen: P677; levels past 10 shown: news, 2025-04-17 | open, 01 |
+| Does the game show what bears a house? | yes: P170, news 2023-12-14, 2024-04-29 | too late or on an odd part: N939, N883 | both, 01 and 09 |
 | Baby red ant | 15 more pieces: news, 2024-10-28 | 15 %: P971 | both, 02 |
 | Wasp or infected mother harder? | infected: P390, P498, N557, P940 | – | infected |
 | Repainted foes | dull: N941, P415 | felt different: N592, N931 | both, 09 |

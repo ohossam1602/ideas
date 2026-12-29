@@ -34,7 +34,7 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **How often:** counted about 60 of 525; the shrinking film is named in 86 of 996 good reviews (word search).
 
-**What they say:** "Honey, I Shrunk the Kids" is the first sentence of many reviews (P1, P22, P510, P720); Russian and Chinese players add their own books and films (P142, P205). One grown-up walked outside after a long evening and wanted to cut the grass (P55).
+**What they say:** "Honey, I Shrunk the Kids" is the first sentence of many reviews (P1, P22, P510, P720); a French and a Russian player add more books and films (P142, P205). One grown-up walked outside after a long evening and wanted to cut the grass (P55).
 
 **Why:** a wish that people carry from childhood is fulfilled exactly, without explaining (P862: "makes me nostalgic in a Deja Vu kinda way").
 
@@ -155,7 +155,7 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **How often:** about 40 of 525 praise the story, about as many call it a pretty side matter (P573, P654, P707).
 
-**What they say:** funny on top, dark below; tapes, camps, blackboards; tears at the end (P290, P427). "Memorable characters and a hilariously ridiculous story" (P524).
+**What they say:** funny on top, dark below; tapes, camps, blackboards; tears at the end (P290). "Memorable characters and a hilariously ridiculous story" (P524).
 
 **Why:** one clear question from the first minute, and one voice that one gets to know.
 
@@ -204,7 +204,7 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **How often:** about 20 good words (P680, P717, P723, P735, P811, P817, P827, P856, P875, P934, P955, P961, P988, P990), against a dozen bad ones.
 
-**What they say:** the first loop feels like a new game: other places, creatures with gifts, teleporters; one plays the seventh (P817: over 750 hours).
+**What they say:** the first loop feels like a new game: other places, creatures with gifts, teleporters; one is in loop 6, the seventh playthrough (P817: over 750 hours).
 
 **Why:** nearly everything may be kept, so one starts strong and the yard answers.
 

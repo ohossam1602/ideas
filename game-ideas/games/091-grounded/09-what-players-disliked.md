@@ -88,7 +88,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** the amounts are cut for four people, and wear turns each success into new work.
 
-**Repaired?** Partly: Super Duper, building from chests, cheaper armour in 1.4.7. For one alone it is still long.
+**Repaired?** Partly: Super Duper, building from chests; for New Game+ all armour up to level 15 since 1.4.7. For one alone it is still long.
 
 - "Now the game is such a grind fest just to keep armor and weapons repaired it has lost the pure fun of exploration" (N96)
 - "Realistically, this should be called 'Grinded'." (N86)
@@ -184,7 +184,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **How often:** about 17; also 5 in good reviews (P537, P562, P821, P834, P940 the other way round: too easy).
 
-**What they say:** for forty hours one was a fighter, now suddenly a builder of fortresses (N901, N941). Three points can't be watched by one (N750, N858, N984). "Quit with the finish line" in sight (N977). For all that a film of half a minute (N858), "a bit of an anticlimax" (P537).
+**What they say:** for forty hours one was a fighter, now suddenly a builder of fortresses (N901, N941). Three points can't be watched by one (N750, N858, N984), and nothing built shoots by itself: a turret needs a player in its seat (N541; news, 2025-04-09), so a lone defender has only walls and traps (N941). "Quit with the finish line" in sight (N977). For all that a film of half a minute (N858), "a bit of an anticlimax" (P537).
 
 **Why:** a new kind of play at the last moment, sized for a group, with loss of all built walls at each new try.
 
@@ -221,9 +221,9 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **How often:** about 13, plus about 6 in good ones (P600, P615, P639, P706, P762).
 
-**What they say:** the first loop is worth it, from the second on only numbers (N684). Health plus 60 % each time makes poison and bleeding useless; only heavy suits count; the pool of random traits is full of blanks (N684, N752). Weapons of loop 4 come after the fun is over (N628).
+**What they say:** the first loop is worth it, from the second on only numbers (N684). Health plus 60 % each time makes poison and bleeding useless; only heavy suits counted before 1.4.7 let all armour rise to level 15; the pool of random traits is full of blanks (N684, N752). Weapons of loop 4 come after the fun is over (N628). Since 1.4.7 every armour can be raised to level 15 and infused attacks hurt buildings less; yet P762 (June 2025) still dies in three or four blows in heavy armour.
 
-**Why:** two of four loops have new content, the rest is stretched.
+**Why:** each of the first four loops opens something (trinkets, teleporter, last goods of the shop, infused weapons: 03, section 9), but always one piece for a whole new playthrough with the same errands (P706, N831); after loop 4 nothing new is named.
 
 - "NG+ Is awful with barely any changes" (N630, 443 h)
 - "have almost no desire to return to pick up the last three achievements" (N803, 86 h)
@@ -309,9 +309,9 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **How often:** about 15.
 
-**What they say:** parts jump when filled (P390), can't be set exactly side by side (P944), one hidden foot carries the whole house and nobody says which (N883, N939), few shapes and steps of 45 degrees (N115; eased later), "Don't have land rights" at bosses (N630).
+**What they say:** parts jump when filled (P390), can't be set exactly side by side (P944), one odd foot, even a ladder, may carry the whole house (N883), and the warning comes late (N939) although the game does say at a part whether it is borne (P170) and whether the rest hangs on it (news, 2023-12-14, 2024-04-29), few shapes and steps of 45 degrees (N115; eased later), "Don't have land rights" at bosses (N630).
 
-**Why:** free placing and a rule of support that is invisible.
+**Why:** free placing, and a rule of support that is shown too little and too late.
 
 - "The building is super finicky" (N71)
 
@@ -364,7 +364,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 | 0.12, February 2022 | first blow halved, more spiders (N210) |
 | 0.13, May 2022 | raids without a switch, weapons weaker, armour "tissue paper" (N98, N257, N265, N282) |
 | 1.0, September 2022 | story starts anew, login fails on Linux and Steam Deck, black screens (N311, N407) |
-| 1.2 to 1.2.5, 2023 | every trick against the last boss closed (P579) |
+| 1.2 to 1.2.5, 2023 | every trick against the Infected Broodmother closed (P579) |
 | September 2023 | login broken again (N491) |
 | 1.3, November 2023 | healing slower, more places without building, no way back (N526) |
 | 1.4, April 2024 | login broken for some (N568), New Game+ sums |

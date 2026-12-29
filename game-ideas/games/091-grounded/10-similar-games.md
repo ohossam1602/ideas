@@ -10,7 +10,7 @@ What stands here about the other games comes from players who compare them with 
 | Subnautica | 27 | handmade world, lone story by finds | story, order of finds | defence, playing together |
 | Minecraft | 26 | building with family | freedom of building, price | goal, guidance |
 | Sekiro, Dark Souls, Elden Ring | 26 | parry, reading enemies | movement, dodge, clear signs | fear, building, family |
-| Ark | 25 | taming, large beasts | riding, more creatures | polish, goal |
+| Ark | 25 | taming, large beasts | more creatures, tamed beasts that fight along | polish, goal |
 | Valheim | 24 | base, bosses, group | free building, simple fights, calmer zones | mining stones for hours |
 | Raft | 15 | story in small steps, group | – | look of buildings |
 | 7 Days to Die | 11 | base against waves | rules for the wave | look, heart |
@@ -41,9 +41,9 @@ What stands here about the other games comes from players who compare them with 
 ### 4. Ark
 
 - **Link:** small human among large animals, tools from their parts, pets.
-- **Better there:** riding and more creatures (N950). Parts can be set into each other when building (P434).
+- **Better there:** more creatures (N950); large beasts that one tames and that fight beside one, and guns late in the game (P585). Parts can be set into each other when building (P434).
 - **Better here:** works properly, with "very few technical errors" (P728), and has an end. Nothing is lost when one tears down (P419); in other games of the kind it is half (P170).
-- **Lesson:** people want to ride. The second Grounded answered that.
+- **Lesson:** people want to ride and to have a strong animal beside them (wishes in 09: P9, P316, N745, P844). The second Grounded answered that.
 
 ### 5. Minecraft
 

@@ -83,7 +83,7 @@ After each hall one great short cut opens for good: a flap in the wall, a rope o
 The bag has 12 places at first and gets four more after each hall, for all, visible in the story. Weapons and tools hang on the belt and take no place. Bulky things go on the companion. (answers 09-13)
 
 ### 15. A siege with a date and a feast
-Storms and swarms come on a known evening: the barometer shows it three days ahead. One prepares, holds out for five minutes, and in the morning finds seed and glass that the storm has brought. What is broken stays as a ghost with half of its material beside it. Can be switched off without loss. (answers 09-11)
+Storms and swarms come on a known evening: the barometer shows it three days ahead. One prepares, holds out for five minutes, and in the morning finds seed and glass that the storm has brought. What is broken stays as a ghost with half of its material beside it. Traps, nets and throwers work by themselves once they are set and wound up; nobody has to sit in them, so one person can guard two doors. Can be switched off without loss. (answers 09-11, 09-12)
 
 ### 16. The end uses what one has learnt
 The last evening is made of the five skills of the five halls, one after the other, each once in a new form, and the base one has built is the stage. The closing film lasts four minutes and shows the own house, the own friends and the choices. (answers 09-12)
@@ -110,7 +110,7 @@ For each frequent act at least 15 lines, none twice in an hour; the crew talks t
 Voice chat is off until somebody presses the microphone for the first time; the choice of device is ours never, the player's always. (answers 09-21)
 
 ### 24. Building one can trust
-A thin coloured line shows from which foot each part hangs; the last two feet of a house can't be broken by accident, one must hold the key for three seconds. Parts can be turned freely, stay where the ghost stood, and what is torn down comes back whole. (answers 09-22, keeps 08-8)
+A thin coloured line shows from the first plank on, not only when the house is ready, from which foot each part hangs; the last two feet of a house can't be broken by accident, one must hold the key for three seconds. Parts can be turned freely, stay where the ghost stood, and what is torn down comes back whole. (answers 09-22, keeps 08-8)
 
 ### 25. Faces that are one's own
 Face, hair, clothes (long, loose, for work), voice from six, one habit and one small lack (*afraid of water*, *can't keep quiet*). The habit is heard in talks and changes one door in the story. (answers 09-23)

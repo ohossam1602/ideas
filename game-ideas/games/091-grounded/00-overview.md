@@ -31,7 +31,7 @@ The mark ° behind a name means: we translated it from a review in another langu
 
 | Platform | Date | Notes |
 |---|---|---|
-| Windows (Steam, Microsoft Store, Game Pass) | Early access 28 July 2020, version 1.0 on 27 September 2022 | One player tells how he carried his save from Game Pass to Steam (P775). Runs well on Steam Deck for one player (P372, P472, P806), with login trouble before 2024 (N407); Linux: works for P865, did not for N311 in 2022 |
+| Windows (Steam, Microsoft Store, Game Pass) | Early access 28 July 2020, version 1.0 on 27 September 2022 | One player tells how he carried his save from Game Pass to Steam (P775). Runs well on Steam Deck for one player (P372, P472, P806), with trouble in a group from 2023 to 2026: login (N407, N718) and connection (N917, N923); Linux: works for P865, did not for N311 in 2022 |
 | Xbox One, Xbox Series | same days | The old Xbox One had out-of-memory crashes, treated in many patches (news, 2022-06-08, 2023-07-12, 2024-06-18) |
 | PlayStation 4, PlayStation 5, Nintendo Switch | 16 April 2024, together with 1.4 | news, 2024-04-05; day and PS4 also in a headline of Gematsu (title only) |
 
@@ -48,8 +48,8 @@ Cross-play works between all of them (news, 2024-04-05), with a Microsoft accoun
 | Reviews on Steam | 87,131 good, 9,958 bad: 90 % good | Steam, 2026-12-25 |
 | Metacritic | 83, as the Steam page shows it | Steam |
 | In the game at one moment | 2,378 (25 December 2026, 00:30); a player names 32,000 as the peak at the start of early access (P287) | Steam; P287 |
-| Best months on Steam | November 2020: 95 %; November 2022: 94 % | review history, Steam |
-| Worst months | 82 to 83 % in July 2020, August and September 2021, April and October 2022 and December 2026 | review history, Steam |
+| Best months on Steam | November 2020: 96 %; November 2022: 94 %; four more months with 93 % (03, section 11) | review history, Steam |
+| Worst months | 82 to 84 % in July 2020, August and September 2021, April and October 2022 and December 2026 | review history, Steam |
 | Reached the end | "Go Big": 8.4 % of owners on Steam | Steam, 2026-12-25 |
 
 ## What it is, in ten sentences
@@ -72,8 +72,8 @@ Cross-play works between all of them (news, 2024-04-05), with a Microsoft accoun
 | Story | about 40 hours for two (P978), about 50 alone (P631, N858), 66 to 70 with side roads (P615, P347 for two) | players |
 | Half of the story, alone and without hurry | 73 hours (P473) | player |
 | Everything once (100 % on the report card) | 100 to 180 hours; one says 25 hours more after the end (P390) | players |
-| All achievements | 283 hours (P579), about 520 hours (P394) | players |
-| New Game+ | no time named by anyone; creatures grow stronger up to about the ninth loop (P680) | players |
+| All achievements | before 1.4: 283 hours (P579), about 520 (P394). Since 1.4 one round of New Game+ belongs to it: about 70 hours from a fresh start for one who had 30 hours of practice (P710), about 170 (P762) | players |
+| New Game+ | no time named by anyone; creatures grow stronger up to the ninth playthrough at most, P680 believes (loop 8, December 2024); but P677 has heard of players at loop 20, and since 1.4.7 the menu shows levels past 10 (news, 2025-04-17) | players |
 | The story of July 2020 | 15 to 60 minutes (N12, N6) | players |
 
 ## Business model

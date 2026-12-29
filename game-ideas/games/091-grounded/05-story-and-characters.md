@@ -15,7 +15,7 @@ About 1990 (P773, P408). Teenagers vanish from a small town. Four of them wake u
 | **Hoops** | sporty, looks tough, good heart (P703); one player felt less alone through her cheerful talk (P427) | Charlet Takahashi Chung |
 | **Willow** | sarcastic rebel (P703) | Ozioma Akagha |
 | **BURG.L** | a robot built to fry burgers, made "Acting Science Manager" by its master (P415, P337). Chats, jokes, gives three tasks a day. For some a dear friend, for others "so annoying i love it" (P290) | Josh Brener |
-| **Dr Wendell Tully** | inventor of the shrinking technique. Speaks from tapes for most of the game, first full of plans, later falling apart (the first half is our guess); one follows "his breakdown" with interest (N858). When he is found he is a very strange sight: only a head is left of him (N567). Work has cost him his family (P427, P290) | Zachary Levi |
+| **Dr Wendell Tully** | inventor of the shrinking technique. Speaks from tapes for most of the game, first full of plans, later falling apart (the first half is our guess); one follows "his breakdown" with interest (N858). When he is found he is a very strange sight: only a head is left of him (N567; P445 jokes about it). Work has cost him his family (P427, P290) | Zachary Levi |
 | **Director Schmector** | head of the project at the firm; steers insects by the mind, has children kidnapped; reason: money (N858) | not named |
 | **Ominent** | the firm. Its people were once sent small into the garden to watch Wendell and to write down his research (P415) | – |
 | **The ant-man ("Mant")** | half man, half ant; once a human of the experiments (guess from his look, picture `030-ant-human-boss.jpg`). Forced fight before the scientist's door | – |
@@ -37,7 +37,7 @@ Michael Chu, known from "Overwatch", helped to write the story (news, 2020-07-25
 | 3. The oak lab | BURG.L in the fire. His memory is gone, copies lie on Super Chips in the other labs (P415) | the goal of the next thirty hours |
 | 4. Hedge, pond, haze | each lab gives a chip, a tape, a new part of Wendell's life: ideas, pressure by the firm, fear | the garden is a workplace that was left in haste |
 | 5. Black anthill | Below the ants the firm built its own lab; robot boss | the firm is still here |
-| 6. Upper yard | chips from the termite den, a stump, the wasps (P427) and other places; the heat of the coals | one learns where Wendell hides |
+| 6. Upper yard | chips from the termite den (P625), a stump and the wasps (P940) and other places; the heat of the coals | one learns where Wendell hides |
 | 7. Below the shed | Dark run past termites, mites, spiders; Black Widow; ant-man; then Wendell, alive, a head in a machine (P427, N567; "in a machine" is a guess) | he is no villain but the first victim |
 | 8. Side road that nobody points out | A lab in the north-east, the rooms of Schmector. Beat him (P427, P944) | who does it gets the good ending |
 | 9. The way home | Bring Wendell to the machine called SPAC.R (N525). Mix the growing drink in the Javamatic while the swarm comes (N750, N858) | last defence |
@@ -47,13 +47,13 @@ Michael Chu, known from "Overwatch", helped to write the story (news, 2020-07-25
 
 | Ending | Condition | What one sees |
 |---|---|---|
-| Plain ending | drink without beating Schmector and without curing the doctor | drawn pictures and a newspaper; the teens are back, the doctor not healed, the firm free (P834 felt sorry for him; the last point is a guess) |
+| Plain ending | drink without beating Schmector and without curing the doctor | not described in our sources; the doctor is not healed (P834 felt sorry for him); that the firm stays free is a guess |
 | Good ending | after finding Wendell go to the north-east lab, beat Schmector, bring what the doctor needs (P427, P834) | the plot is laid open, Schmector and Ominent are caught, Dr Tully takes over and gets the honour (N858); a newspaper photo shows him with the children and the robot; five families are whole (P427) |
 
 - Length of the film: 30 to 40 seconds (N858). That is the complaint: one says it is made very lazily (P403, own words), another calls it "a bit of an anticlimax" (P537).
 - The song at the end is by Marc Rebillet, known as "loop daddy" (P705).
-- Then comes the **report card**: marks up to S for story, finds, fights, building; days, deaths, creatures killed (picture `014-report-card-after-the-ending.jpg`). One can go on in the same yard (P498).
-- One cries (P290), one calls it the good taste of a happy end that he needed (P427).
+- Then comes the **report card**: one mark up to S (N524, P706) with a per cent figure, for example "A" at 90 %; days in the yard, creatures killed, grass cut, perfect blocks, deaths and a hint for more points (picture `014-report-card-after-the-ending.jpg`). One can go on in the same yard (P498).
+- One cries (P290), another loves just this all too happy end (P427, own words), with the headline "a small adventure of a lifetime" in the town's paper (translated).
 - One headline speaks of a "bad ending" (title only, Sportskeeda), another of a secret lab and boss (title only, Guided.news).
 - New Game+ is explained in the story: Wendell's new machine opens doors to other versions of the garden (news, 2024-04-05).
 
