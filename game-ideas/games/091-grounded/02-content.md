@@ -197,7 +197,7 @@ Three pieces: head, body, legs. Each piece has an own effect; all three of a kin
 | Acorn | early gear; does all right against small foes (P170), helpless against a black widow (P445) | ? | P170, P445 |
 | Clover | thirst falls slower with the full set | ? | news 2022-10-28 |
 | Red ant | carry more; red ants are friendly with the full set | ? | P389, N554 |
-| Ladybug | blocking heals; good for the whole game (P728) | heavy (guess from N684) | P427, P728 |
+| Ladybug | blocking heals; good for the whole game (N728) | heavy (guess from N684) | P427, N728 |
 | Bee | better with bows | ? | P389 |
 | Spider | poison; its bonus raised in 1.2.2 | ? | P389; news 2023-05-03 |
 | Koi | longer moment for the perfect block; the target loses defence | tier 2 | P498; news 2024-10-28 |
@@ -229,12 +229,12 @@ One slot, shared with the dandelion tuft since 1.0. They lie in chests, drop rar
 
 | Thing | What it gives | Where from |
 |---|---|---|
-| Dew drops | water | grass at dawn, Dew Collector |
+| Dew drops | water | grass at dawn; Dew Collector, holds four drops (N728) |
 | Soda and juice drops | water, some health, a little food (P844) | cans and boxes, daily new |
 | Honeydew | food and more | aphids, or from the jaws of an ant (P427) |
 | Nectar | heals (guess) | on flowers since 0.6 |
 | Mushrooms, acorn bits | small food, raw | yard, own mushroom garden |
-| Raw meat | spoils; makes ill (guess) | small animals |
+| Raw meat | spoils; makes ill (guess) | small animals; tadpoles and boatmen in the pond by dagger, one player's cure for all hunger (N728) |
 | Roasted meat | good food | roasting spit, or a spicy weapon |
 | Jerky | less than roasted, never spoils (P560, N210) | jerky rack |
 | Giant food | large pieces of hot dog, cookie, apple, doughnut, candy corn (October) | fallen things; ants bring better pieces home, one can take them there (news, 2021-05-28) |
