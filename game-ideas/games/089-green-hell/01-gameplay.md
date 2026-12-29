@@ -2,7 +2,7 @@
 
 How the game works, rule by rule. Lists of things and places are in 02, prices and pace in 03, keys, saving and options in 07. State: version 2.9.5 on PC (4 February 2026), the newest one.
 
-**Sources, in short.** "News" with a date is a post of the studio on Steam. "PinDrop" is a fan-made site that reads the numbers out of the game's own files, version 2.9.5; it is one source, but the only one with figures. "Bloxodes" is a fan wiki. "N9" and "P42" are numbers of players' reviews. "Picture c008" is a candidate picture in `_work/cand`. Where only one source knows a rule, it is named; where sources differ, both stand here.
+**Sources, in short.** "News" with a date is a post of the studio on Steam. "PinDrop" is a fan-made site that reads the numbers out of the game's own files, version 2.9.5; it is one source, but the only one with figures. "Bloxodes" is a fan wiki. "N9" and "P42" are numbers of players' reviews. Names such as `008-notebook-platform-materials.jpg` are pictures in `images/`. Where only one source knows a rule, it is named; where sources differ, both stand here.
 
 ## 1. What the player does and wants
 
@@ -98,14 +98,14 @@ The watch shows four rings: fat (green), carbohydrates (yellow), protein (red), 
 
 ## 7. Wounds and illnesses
 
-The achievement counts twelve: fever, food poisoning, infection, insomnia, laceration, leeches, parasites, rash, low sanity, scratch or abrasion, venom, worms. Signs appear at the lower left; a magnifying glass calls for a look at arms and legs. Then the player opens the body view, turns each limb, and lays the remedy on the spot.
+The achievement counts twelve: fever, food poisoning, infection, insomnia, laceration, leeches, parasites, rash, low sanity, scratch or abrasion, venom, worms. Signs appear at the lower left; a magnifying glass calls for a look at arms and legs. Then the player opens the body view, turns each limb, and lays the remedy on the spot (`023-arm-with-deep-cut.jpg`).
 
 | Trouble | Cause | Sign | Cure | If nothing is done |
 |---|---|---|---|---|
 | Scratch, abrasion | falls, rough ground | red scrape | leaf bandage | may become infected |
 | Laceration, deep cut | cats, natives, caiman, falls | bleeding gash, drop sign | ash or honey dressing; jungle ants close it like stitches, which costs sanity | health runs out, then infection |
 | Infection | dirty or uncovered wound; a bandage that ran out (N675) | black and green flesh, fever | maggots first, then ash or honey dressing | fever rises, death |
-| Venom | rattlesnake, scorpion, two spiders, centipede, stingray, dart frog, spike tree | skull with a number | tobacco dressing (3 levels less on the notebook page of picture c014); lily leaf raw 2, brewed 4; tobacco brew 4 | health falls and does not come back until it is gone; death |
+| Venom | rattlesnake, scorpion, two spiders, centipede, stingray, dart frog, spike tree | skull with a number | tobacco dressing (3 levels less on the notebook page of `014-notebook-venom-wound.jpg`); lily leaf raw 2, brewed 4; tobacco brew 4 | health falls and does not come back until it is gone; death |
 | Fever | venom, infection, poisoned water | thermometer | bone brew 3 levels, painkillers 5, quassia brew 15; white-red mushroom 1; sleep | strength and water vanish quickly (P783). Ten levels at most (news, 25 June 2021) |
 | Food poisoning | raw roots, bad mushrooms, spoiled food | vomiting | water lily flower 2, albahaca leaf 2, their brews 5 and 3, bone brew 3, charcoal 1 (costs 5 sanity) | each bout costs food and water; one level goes every 60 game minutes |
 | Parasites | bad water, raw meat, dirty hands | stomach with a number | orange cup mushroom 1, blue mushroom 2, guanabana 2 | never go by themselves; hunger grows |
@@ -115,7 +115,7 @@ The achievement counts twelve: fever, food poisoning, infection, insomnia, lacer
 | Insomnia | staying awake too long | sign with a number | sleep | strength and sanity |
 | Dirt | section 6 | mud sign | wash | opens the way to the others |
 
-(Causes and cures: Bloxodes, PinDrop, Gamepressure, Emm-Archives, P783, agreeing where they overlap; levels removed: PinDrop, for venom Bloxodes.) Snake venom begins at five levels (notebook, picture c014, an early version), a dart frog in the hand at eight (Steamah; N103 also counts eight).
+(Causes and cures: Bloxodes, PinDrop, Gamepressure, Emm-Archives, P783, agreeing where they overlap; levels removed: PinDrop, for venom Bloxodes.) Snake venom begins at five levels (the same page, an early version), a dart frog in the hand at eight (Steamah; N103 also counts eight).
 
 **Dressings differ in speed.** PinDrop gives a healing value: plain leaf bandage 1, ash, tobacco and lily 20 each, honey 30, goliath (ash of a big spider) 35. What the number means in minutes is not known. A plain bandage therefore stops the blood and little more.
 
@@ -135,11 +135,11 @@ A number from 100 down, shown as a ring round a brain at the lower left.
 
 (Numbers for food: PinDrop, Bloxodes; human flesh: Steamah.) How much a leech costs per minute was not found; one player's joking list says 2 (N543).
 
-**What happens:** below 40 voices whisper and then shout that Jake is weak and will not live; below 20 warriors appear who are not real, but whose blows count (Steamah). Hit, they burst into red mist, and nothing can be taken from them (P18; picture c016). In co-op they can't harm a friend who is sane (news, 15 December 2020). The lead artist says that the idea came from the books of the walker Ed Stafford (Game Developer).
+**What happens:** below 40 voices whisper and then shout that Jake is weak and will not live; below 20 warriors appear who are not real, but whose blows count (Steamah). Hit, they burst into red mist, and nothing can be taken from them (P18; `016-unreal-warriors-out-of-the-fog.jpg`). In co-op they can't harm a friend who is sane (news, 15 December 2020). The lead artist says that the idea came from the books of the walker Ed Stafford (Game Developer).
 
 ## 9. Finding the way
 
-- **Watch** with four faces: needs, compass with coordinates (such as 41W 22S, picture c019), clock, day. One turns between them with the mouse wheel.
+- **Watch** with four faces: needs, compass with coordinates (such as 41W 22S, `019-watch-with-coordinates-at-sunset.jpg`), clock, day. One turns between them with the mouse wheel.
 - **Paper maps** have to be found, one for each region (places: 02). They show a grid of degrees west and south, never one's own place, and take no marks. Names appear on them as places are found; an award asks for 60.
 - **The land** is a chain of valleys between cliffs, joined by tunnels, ropes, log bridges and dives. Tools open the next one: fuel for a lift, grappling hook, key, climbing gear, diving gear, hook gun. The hook works only at 13 fixed points, four of which need the gun (PinDrop).
 - **Radio.** The story's next aim is a talk with Mia or a line in the notebook, such as "Check Lambda-2 location".
@@ -168,10 +168,10 @@ A dead fire leaves 3 charcoal, which give ash, filters and food for the furnace.
 ## 12. Building
 
 - **How.** Choose the drawing in the notebook, set the pale outline (green fits, red doesn't), carry the material to it piece by piece. Several outlines may stand at once (since 23 January 2023).
-- **Kinds of house.** Ready small shelters; free houses of frames with walls, doors, platforms, balconies, ladders; triangles; mud brick; tree houses of two floors on the largest trees; platforms on smaller trees; floating frames on water; hanging bridges between them. Three floors at most (news, 21 February 2023).
-- **Material** is chosen at the same drawing: a platform may be wood, bamboo, mud, palm or banana leaf (picture c008).
+- **Kinds of house** (`007-floating-house-on-lake.jpg`, `009-large-camp-bamboo-wood-and-mud.jpg`, `010-tree-house-against-blue-sky.jpg`). Ready small shelters; free houses of frames with walls, doors, platforms, balconies, ladders; triangles; mud brick; tree houses of two floors on the largest trees; platforms on smaller trees; floating frames on water; hanging bridges between them. Three floors at most (news, 21 February 2023).
+- **Material** is chosen at the same drawing: a platform may be wood, bamboo, mud, palm or banana leaf (`008-notebook-platform-materials.jpg`).
 - **Roof and bed are two things.** A roofed shelter or a platform saves the game, a bed gives sleep.
-- **Mud.** Bricks come from river mud, by one guide two lumps of mud and one ash each (Steamah); PinDrop says that ash is needed for nothing but the dressing. A mixer of eight logs and four sticks (Mejoress) makes eight at a time (N366).
+- **Mud.** Bricks come from river mud, by two guides two lumps of mud and one ash each (Steamah, Pro Game Guides); PinDrop says that ash is needed for nothing but the dressing. A mixer of eight logs and four sticks (Mejoress) makes eight at a time (N366).
 - **Metal.** Iron ore from veins in caves, or empty tins (P553), melts in a forge of 5 long sticks and 6 bricks. A cast in a clay mould gives blades, axe heads, arrow heads and armour plates.
 - **Carrying.** Sledge since 28 August 2023, two kinds of heavy things at once; players name 9 logs (N755) and 18 (P680), the post none. A lift takes loads and people up.
 - **Defence.** Fences, palisades, gates, lookouts (since 6 December 2023), spike pits and bow traps. All traps hurt the player too (Bloxodes).
@@ -252,8 +252,8 @@ Two groups. The **Yabahuaca** and, in Spirits, the villages of the Mu'agi, Un'ga
 
 Since 23 January 2024, in survival mode and the villages of the Waraha.
 
-- Clear a Waraha village, build the **Eternal Flame**, a totem of skulls with a fire bowl.
-- Pack a bundle of psychotria berries and copa hongo mushrooms (notebook, picture c003; a player calls it one of each) and lay it on the flame. Each bundle starts one wave.
+- Clear a Waraha village, build the **Eternal Flame**, a totem of skulls with a fire bowl (`002-ritual-of-flame-night-warriors.jpg`).
+- Pack a bundle of psychotria berries and copa hongo mushrooms (`003-notebook-eternal-flame.jpg`; a player calls it one of each) and lay it on the flame. Each bundle starts one wave.
 - The horde wants to put out the fire. If it does, the wave is lost. If not, a reward lies ready, such as metal arrow heads (news, 12 February 2024). The totem is improved with material, by the notebook page with bones.
 - **50 stages.** After the last comes the War Club, the strongest weapon: 75 to animals, 117 to people.
 - A player's way through all 50: walls and a tree platform, traps along the path the enemies choose, saving before each wave (Steam discussion, February 2025).
@@ -264,7 +264,7 @@ How many men come in each wave was not found.
 
 **Garden** (since 4 November 2019). Two kinds of planting box; seeds, nuts, dried flowers or sticks of 15 plants; water; fertilizer from droppings, spoiled fruit or, since 2024, compost, which works best. The dried flower of the bandage plant is its seed, which players call the key to a safe life (N746). No watering with poisoned water.
 
-**Stable** (since 1 August 2022). Capybara, tapir and peccary; since 17 April 2024 both armadillos and the anteater.
+**Stable** (since 1 August 2022; `001-pen-with-armadillo-and-anteaters.jpg`). Capybara, tapir and peccary; since 17 April 2024 both armadillos and the anteater.
 
 1. Catch a live dart frog, stretch it on a rack, wet darts with it. Blowpipe: one long bamboo stick, two ropes; dart: one bamboo stick, one fibre.
 2. Shoot. The animal runs on, then falls asleep. Tie it, carry it home, set it in the pen. (Armadillos are carried rolled up.)
@@ -280,7 +280,7 @@ Each animal can be named. **Bees:** stun the queen with a torch at a wild nest, 
 
 - Up to four; open to all, to friends, or by invitation (news, 12 March 2020). One computer is the host; its save holds the world. No fixed servers.
 - Bag, skills and place belong to each player, buildings and story to all. A guest's bag is meant to be saved even when the line drops (repaired on 21 April 2020, news); players still lost their things or their place (N470, N822).
-- Text chat, name and health above the head, own colours of hair and shirt. No voice chat in the game.
+- Text chat, name and health above the head (`029-co-op-friend-in-the-tin-hut.jpg`), own colours of hair and shirt. No voice chat in the game.
 - **Helping:** pluck leeches, lift somebody who fainted, hand over things by dropping them.
 - **Dying:** section 19; the others lose sanity.
 - Time runs fast only when all sleep.

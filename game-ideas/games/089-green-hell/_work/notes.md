@@ -196,12 +196,19 @@ All from `_work/steam/news.md` (198 posts, read whole, oldest to newest, 2026-12
 - Real things: capybara Tenebris in the zoo of Łódź, adopted by the studio (news 2022-07-10).
 - Money: 2023 revenue 37.5 million zloty, net 18.3 million (`w1-creepyjar-2023.txt`).
 
+## E. From the second writer (29 December 2026)
+
+- Pages w2-*.txt (49 files): 13 reviews, OpenCritic, Metacritic, two talks with the makers (GamingBolt, Edge), TV Tropes, two guides to the cure, soundtrack, all 68 achievements, rivals, StarRupture, kambo, skeleton paint. 24 searches.
+- The firm is called **Omolu** (TV Tropes, Nerdschalk); P333's 欧莫鲁 is the same name.
+- The torn word on the poster (038) is read as MILHOES DE PESSOAS: with "de" only "millions" is good Portuguese.
+- Order of time in 05: book, illness, Spirits, miracle, plague, second journey. That Spirits lies after the book is our conclusion (he comes for the mushrooms).
+- Achievements: complete now, from Exophase and Vandal, which agree in every name.
+
 ## Open points and blockers
 
-- One web address failed: magicgameworld.com/?p=38551 (error at its site). The keys come from another page of the same site.
-- `pindrop.gg` reads the game's own files (2.9.5) and is by far the richest source, but its interactive lists (crafting calculator with 118 buildings, food planner with 301 rows, the pins of the map) don't come back as text. So costs of buildings added since 2022 (tree house, floating frame, footbridge, doors, sledge, lift, shelves, fences, palisades, gates, lookout, pen, troughs, frog stretcher, composter, parrot nest, workbench, decorations, pottery table, Eternal Flame) were not found with numbers, except beehive and the platforms on picture c008.
-- Not found: time limits of the challenges in today's version (players in 2018: three or four days); numbers of warriors in each wave of the Ritual of Flame; what each level changes in numbers beside the drain of the needs; number of saves on the hardest level (one player in 2019: four); list of all options with their ranges; keys on console pads; losses of sanity by a leech or a fall (only players' lists); when a wound without a bandage turns bad; size of the map in metres; how the food in a closed game rots (two players); all of the 60 places of the map; coordinates of the villages in Spirits.
-- Length of a day: sources differ (01, "Time").
-- No page of PCGamingWiki came up in the search; Fandom, YouTube and the others on the closed list were not opened.
-- What a player alone in survival mode loses on death stands in no source clearly (looked: Gamepressure, news, reviews N286, N289, N365, N432, N675). For the story three players say: load the last save by hand (P2, P705, N434). See 01, section 19.
-- The size of the land in metres, the points a leech costs per minute, and what running adds to hunger were not found (looked: PinDrop, Bloxodes, Gamepressure, Steamah).
+- `pindrop.gg` was asked a second time: its calculator covers 80 recipes and 118 of 129 constructions, but only one building comes back as text; for footbridge and floating frame it has no cost itself. So the costs of buildings added since 2022 are still missing (names in 02). The studio's own post on sledge and lift names no costs and no load.
+- Still not found: about 240 food values, about 20 recipes, eight of the 15 plants that grow, time limits of the challenges, warriors in each wave of the Ritual of Flame, which fixed level uses which speed of the needs, saves on the hardest level, option ranges, pad buttons, sanity lost by a leech, gain of each skill level, size of the land in metres, coordinates of the villages in Spirits, whether food rots while nobody plays, budget of the game.
+- Not found for 04 to 06: how the jungle and the sounds were made; full wording of visions, talks and recordings (only first lines); the exact assignment of our vision pictures to the four visions; the scenes of the 39 pieces of music. No film could be watched and no sound heard.
+- Length of a day: sources differ (01, "Time"). Whether the real Mia lives: open on purpose, players argue (05).
+- Failed at their site: magicgameworld.com/?p=38551, wemod.com, last.fm. The Fandom wiki, which would hold most of the missing lists, refuses programs and was not opened. No page of PCGamingWiki came up.
+- What a player alone in survival mode loses on death stands in no source clearly (01, section 19).

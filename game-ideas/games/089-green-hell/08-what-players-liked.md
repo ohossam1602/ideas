@@ -371,4 +371,19 @@ Chinese reviews are short and often a joke, so nearly every share is low there; 
 
 ## The press
 
-to be filled by the writer
+Thirteen reviews read by us on 29 December 2026 (as a small model gave them back, 12), in the order of their dates: Cultured Vultures 8/10 (5 September 2019), Capsule Computers 7/10 (10 September 2019), TechRaptor without a score (11 September 2019; Spirits part 1 on 7 February 2021, also without), Screen Rant 4/5 (26 September 2019), GameSpace 8.5/10 (1 October 2019), Nintendo Life 8/10 (Switch, 30 October 2020), The Sixth Axis 9/10 (11 March 2021), GameSkinny 8/10 (consoles, 8 June 2021), UploadVR "Recommended" (VR on Quest, 7 April 2022), God is a Geek 8.5/10 (11 April 2022), Corrosion Hour without a score (25 April 2023), Bonus Stage (no date; look 9, play 8, sound 7, second run 7). Four more only by their line at OpenCritic: COGconnected 85/100, The Games Machine 8/10, PlayStation Universe 7.5/10, Areajugones 7.5/10. Totals: Metacritic 78 from 13 reviews, none of them negative; OpenCritic 79, 58 % recommend.
+
+| What papers praise | Who | Compare with players |
+|---|---|---|
+| **The place itself.** "a fantastic survival experience with an exemplary sense of place and peril." (The Sixth Axis); "perhaps one of the most well-realized and immersive environments in the genre." (GameSkinny); "the jungle itself is as beautiful as it is deadly." (God is a Geek) | nearly all | points 4 and 5 |
+| **Hard, and rewarding for it.** "deliciously tough" (Screen Rant); "The game is unforgiving in a good way." (Capsule Computers); "It respects your time, doesn’t treat you like an idiot, and expects you to learn from your mistakes." (God is a Geek) | nearly all | point 1 |
+| **A story in a kind of game that seldom has one.** "the best and most affecting narrative you will ever experience in a survival game." (Cultured Vultures); "The finale is fantastic, and worth buying this title for alone." (Bonus Stage) | Cultured Vultures, Bonus Stage, Screen Rant, TechRaptor, The Sixth Axis | point 3 |
+| **Looking over the own body**, "one of Green Hell's greatest innovations" (Cultured Vultures); treating a snake bite is "a genuinely elating experience." (Nintendo Life) | Cultured Vultures, Nintendo Life | point 7 |
+| **Sound.** "masterfully implemented." (Corrosion Hour); the jungle is "fully alive at all times." (Nintendo Life) | TechRaptor, Corrosion Hour, Nintendo Life, The Sixth Axis, Capsule Computers | point 8 |
+| **The two voices** (06, "Voices") | Cultured Vultures, GameSpace | point 8; Bonus Stage disagrees |
+| **The struggle for supplies instead of a ladder of machines:** other games "often turn into technology tree grinds." (Capsule Computers) | Capsule Computers | points 2 and 9 |
+| **Levels one can set oneself.** "Thoroughly customisable experience and difficulty" | The Sixth Axis | point 19 |
+| **Early access as it should be**, "an excellent example of how well Steam Early Access works for developers." | TechRaptor | point 13 |
+| **The Switch version**: "the best example of its genre on Switch." | Nintendo Life | not on Steam |
+
+**Where press and players differ.** Papers of 2019 put the story nearly as high as the difficulty; players name the difficulty first and by far. The four needs, the ninth point of the players, come up in few of these papers, as far as they came back to us. Only Bonus Stage praises playing together ("The multiplayer was brilliant."); half of the tests are older than April 2020, when it came.

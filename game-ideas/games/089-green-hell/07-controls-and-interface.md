@@ -35,12 +35,13 @@ All keys can be changed (since 17 September 2018); several updates put them back
 
 | Where | What | When |
 |---|---|---|
-| Lower left | Ring round a brain (sanity), white bar with a cross (health), white bar with a lightning (strength); the dark end of a bar is the lost ceiling (our reading of the pictures) | always (pictures c031, c045) |
-| Above it | Signs of trouble: mud, stomach, thermometer, skull, vomiting, magnifying glass, watch for an empty need, each with a number; a radio when a talk waits | when there is one |
-| Right edge | Notebook with a red number and the key N; radio with T | new pages, a new talk |
-| Lower right | Sign of the tool in hand, four dots for the four slots; above it the keys of this moment | always; key list can be switched off |
+| Lower left | Ring round a head with its brain (sanity), white bar with a cross (health), white bar with a lightning (strength); the dark end of a bar is the lost ceiling (our reading of the pictures) | always (`029-co-op-friend-in-the-tin-hut.jpg`, `043-stranded-blue-boat.jpg`) |
+| Above it | Signs of trouble: mud, stomach, thermometer, skull, vomiting, magnifying glass, watch for an empty need, each with a number (Gamepressure, players); a small radio when a talk waits (`069-new-talk-by-radio.jpg`); a breastplate (`033-village-family-round-the-fire.jpg`, meaning not proven: worn or damaged armour) | when there is one |
+| Right edge | Notebook with a red number and the key N; radio with T | new pages, a new talk; for a moment also a line at the top right, "new dialogue unlocked" (translated, same picture) |
+| Lower right | Sign of the tool in hand, four dots for the four slots; above it the keys of this moment | always; the key list can be switched off, it is long (`030-painted-boxes-with-plantain-lily.jpg`) |
 | Middle | Small white dot, sign of the thing looked at with its name, E and mouse sign | near things |
-| Over a friend | Name and a thin health bar | co-op |
+| Over a friend | Name and a thin health bar, and a sign while they sleep (`081-friend-asleep-in-the-hammock.jpg`) | co-op |
+| On a table or shelf | Small white rings where a thing may be put down (`055-bananas-on-the-table.jpg`) | when looking at it |
 | Nowhere | Compass, map, time, hunger: these stand on the watch and on paper | - |
 
 The aim was that "everything should be physical" (lead designer, Game Developer): needs on a watch, plans in a book, wounds on the skin.
@@ -48,7 +49,7 @@ The aim was that "everything should be physical" (lead designer, Game Developer)
 ## The five "places" of the interface
 
 1. **Watch.** Glance at the wrist while walking. Coordinates, day, clock, four rings.
-2. **Notebook.** Spiral book with drawn pages and paper tabs on both edges: skills, plants, illnesses, traps, water, fire, food, houses, storage and more (pictures c003, c008, c014). Since 23 January 2023 one page holds all materials of a building: one clicks on a small picture of wood, bamboo, mud or leaf. Unread pages are counted. No search (N436).
+2. **Notebook.** Spiral book with drawn pages and paper tabs on both edges: skills, plants, illnesses, traps, water, fire, food, houses, storage and more (`003-notebook-eternal-flame.jpg`, `008-notebook-platform-materials.jpg`, `014-notebook-venom-wound.jpg`). Since 23 January 2023 one page holds all materials of a building: one clicks on a small picture of wood, bamboo, mud or leaf. Unread pages are counted. No search (N436).
 3. **Bag.** Open from above, five parts, things fitted by hand and turned with the right button. A crafting stone and the body view lie beside it as buttons.
 4. **Body view.** One limb at a time is lifted and turned with mouse or stick; marks show where something is wrong; dressings are dragged on to the spot.
 5. **Map.** Paper sheets with a grid; hold the watch beside it to find oneself.

@@ -8,13 +8,14 @@ Read on 29 December 2026 unless another date stands beside a figure. "N9" and "P
 |---|---|---|
 | Title | Green Hell | Steam, number 815370 |
 | Developer and publisher | Creepy Jar, Warsaw, founded in 2016. Its first game; it meant to make horror games at the start. Now busy with StarRupture (early access since 6 January 2026) | news, 18 December 2025, 4 May 2026 |
-| Team | 5 people made the first tries in 2016 (news, 4 May 2026); a player speaks of 13 in 2019 (P115). No head count of the studio was found | as named |
+| Team | 4 or 5 people made the first tries in 2016 (Edge: 4; news, 4 May 2026: 5); a player speaks of 13 in 2019 (P115); 22 employees in October 2020, 15 of them from Techland, some with Dead Island behind them (Edge). A later head count was not found | as named |
 | Lead people | Lead design and story Michał Stawicki, art Krzysztof Kwiatek (later head of the company), project lead later Jacek Śliwa, music Adam Skorupa, Krzysztof Wierzynkiewicz, Michał Cielecki | Wikipedia, Game Developer, news |
 | Engine | Unity (2017, then 2018, since 15 April 2020 version 2019) | news |
 | Genre | Open-world survival with a story, psychological tension, building | Steam |
 | Camera | First person | Steam pictures |
 | Players | 1, or up to 4 together over the net | news |
 | Length | Story 15 to 25 hours the first time, 3 to 7 if one knows the way; Spirits of Amazonia 20 to 30; the rest without end | 03 |
+| Voices | Jake: Brandon Fague, Mia: Marta Da Silva | Cultured Vultures |
 | Languages | 20 for texts, English and Chinese voices | Steam |
 | Price | 24.99 US dollars; 2.49 in the winter sale of 2026 | Steam, 25 December 2026 |
 | Size | 8 GB asked for on PC; 2.3 GB on Switch | Steam, Nintendo |
@@ -39,7 +40,7 @@ Read on 29 December 2026 unless another date stands beside a figure. "N9" and "P
 | Copies, all systems | over 15 million | news, 15 December 2026; the steps: 03 |
 | Steam reviews | 84 % positive: 89,691 good, 16,486 bad | Steam, 25 December 2026 |
 | Players at one moment | 1,949 | Steam, 25 December 2026, seven years after 1.0 |
-| Scores | Metacritic 78 (PC), 78 (PS4), 84 (Xbox One); Nintendo Life 8/10, The Games Machine 8/10, Screen Rant 4/5 | Wikipedia |
+| Scores | Metacritic 78 (PC, 13 reviews), 78 (PS4), 84 (Xbox One); OpenCritic 79, 58 % recommend it. Single papers: 08, "The press" | Wikipedia, Metacritic, OpenCritic |
 | Prizes | Best indie game at SGC 2019 in Ljubljana; nominated for best game and best design at the Central and Eastern European Game Awards 2019 | news, 2 December and 21 October 2019 |
 
 ## The game in five sentences

@@ -12,13 +12,13 @@ Everything the game holds, as lists. Spoilers. Rules stand in 01. State: version
 | Spirits of Amazonia | 3 villages, 11 legends, 78 legend stones, 3 trials and a last one, 5 maps | PinDrop, Kosgames |
 | Challenges | 7 | news |
 | Crafting recipes | 80, of which about 60 stand below | PinDrop |
-| Buildings | 118 with their bamboo forms; 63 stand below with costs | PinDrop |
+| Buildings | 129 drawings in the notebook with their bamboo forms; 63 stand below with costs | PinDrop |
 | Weapons and tools that do damage | 40, of which 35 below | PinDrop |
 | Kinds of animals | 23 with health, plus fish, birds, insects | PinDrop, Bloxodes |
 | Kinds of plants and mushrooms with a use | 29 | Bloxodes |
 | Foods | about 301 states of food and 64 drinks and soups; some 40 values below | PinDrop |
 | Things with at least one place to find them | 444; 506 lie there at the start of each game, 1,237 more places are filled by chance (crates, bags, nests) | PinDrop |
-| Achievements | 68, of which 50 are named below | Steam |
+| Achievements | 68, all named below | Steam, Exophase, Vandal |
 | Free additions after 1.0 | 21 by the studio's count | news, 5 September 2024 |
 
 Pins on PinDrop's map, which show how the land is filled: 102 cave spots, 58 camps of the Waraha, 13 grapple points, 13 climbing ropes, 18 beds and hammocks, 60 camp structures, 14 clean waters, 103 unsafe or dirty ones, 27 poisoned, 182 fishing spots, 28 waterfalls, 216 water lilies, 194 anthills, 1,381 animals.
@@ -44,7 +44,7 @@ Players give three maps for the story (P316), four (N611) and eight in all (P962
 | Pond, start | 46W 30S | clean stream near by, plants, first tortoises |
 | Abandoned tribe village | 46W 26S | roofs that keep off rain, first bowl for the brew, map A; plans of dryer, cage trap, campfire, stone ring |
 | Painted rock | 46W 24S | a sign on the way |
-| Drug lab of a cartel | 50W 27S | microwave with a "snowman" packet, parrot calendar to save, notes, bamboo; plans of killer trap, grill rack, water collector |
+| Drug lab of a cartel (`020-drug-lab-under-tin-roof.jpg`) | 50W 27S | microwave with a "snowman" packet, parrot calendar to save, notes, bamboo; plans of killer trap, grill rack, water collector |
 | Wharf, fishing dock, beach hut | 51W 19S; 53W 16S | beds, hammock, fish traps, water filter plan, bamboo smoker plan; many players' favourite home (P431, N608) |
 | Coast | 55W 26S | "William", a ball with a face, a joke about a film |
 | Abandoned jeep | 44W 17S | story: fuel can. Survival: grappling hook |
@@ -54,15 +54,15 @@ Players give three maps for the story (P316), four (N611) and eight in all (P962
 | Crashed plane | 40W 24S | small cave with the plan of the log bed |
 | Ropes, then Lambda-2 | 42W 25S; 41W 26S | stone circle with the second bowl |
 | Collapsed bridge | 37W 20S | notes |
-| Refugee camp on Anaconda Island | 35W 26S | diaries, a map, caiman; plans of prawn trap, rod trap, campfire |
-| Airport | 29W 22S | radio, key, climbing gear, map B, calendar, "snowman" |
+| Refugee camp on Anaconda Island (`056-camp-with-giant-snake.jpg`, guess) | 35W 26S | diaries, a map, caiman; plans of prawn trap, rod trap, campfire |
+| Airport (`048-airport-radio-room.jpg`) | 29W 22S | radio, key, climbing gear, map B, calendar, "snowman" |
 | Sink hole ("cenote") | 27W 24S | diving gear |
 | Ceremonial place | 23W 33S | stone circle |
 | Alvarez' cave | 25W 31S | third bowl, hook gun, his last recording |
 | Laboratory tents | 25W 33S | machine that tests a cure, fridge with infected blood |
-| Medical camp (WHA) | 26W 34S | map C, reports of Doctor Smith, calendar |
+| Medical camp (WHA; `075-overgrown-tents-in-the-rain.jpg`) | 26W 34S | map C, reports of Doctor Smith, calendar |
 | The fungus | 33W 29S | in a cave by a hidden camp, way in at 33W 33S or 34W 34S with the hook, by water |
-| Great village | 32W 35S | fourth bowl, end of the way; ficus leaves on the ground |
+| Great village (`054-great-village-by-day.jpg`) | 32W 35S | fourth bowl, end of the way; ficus leaves on the ground |
 | Village Mia called from | 31W 53S | tutorial and visions |
 
 (PinDrop, Knoef, Steamah, Bloxodes, news.) The notebook marks 19 places with coordinates; the award "Cartographer" needs 60, most of which no open list names.
@@ -99,7 +99,7 @@ Played before the main story in time. Jake arrives by river with the boatman Ped
 
 | Part | Region and people | Steps |
 |---|---|---|
-| 1 | Swamp and first valleys; **Mu'agi**, near 38W 37S | Map from the top room of the steamboat (36W 42S). 800 points of trust (of 1,000). Herbs from the elder, brew at the bowl: **trial of healing**: grow the right plant with drops of water for each of three wounded, while animals disturb. First piece of the token |
+| 1 | Swamp and first valleys; **Mu'agi**, near 38W 37S | Map from the top room of the steamboat (36W 42S; `053-steamboat-in-the-forest.jpg`). 800 points of trust (of 1,000). Herbs from the elder, brew at the bowl: **trial of healing**: grow the right plant with drops of water for each of three wounded, while animals disturb. First piece of the token |
 | 2 | The first region before the story, water poisoned; **Un'garaca**, hunters | Through a cave. 800 points. **Trial of hunting**: kill the three animals shown on stones; a mistake changes them. Second piece. Aerial from a pick-up truck for the boat |
 | 3 | Middle region and wetlands; **Habbacu**, fishers, east of the airport | Down a rope with a boy who wants to see the token. 800 points. **Trial of fishing**: three bass, three small fish, three arowana, among piranhas, without drowning. Third piece |
 | End | Fifth map, behind Snake Pass | Mend the boat: tip it by a frame, fill the holes with resin of three dead trees, let it down. Three Moon Caves, one for each tribe: fire under a furnace makes each piece better. Lay them on the totem. **Last trial**: beat the attackers while fog closes in, until Mia calls. Feast, the chief Kiwini, mushrooms from a cave, away by boat |
@@ -192,13 +192,13 @@ Damage by PinDrop. "Wear": how many hits on wood until it breaks, for a new tool
 | Torch; weak torch; tobacco torch | stick, rope, resin; without resin; with tobacco | 10 | - | - |
 | Bow; bamboo bow | long stick, rope; long bamboo stick, rope | arrow to the head kills | - | - |
 | Arrow; metal arrow | small stick, 2 feathers; plus arrow-head cast and rope | - | - | - |
-| Blowpipe; dart | long bamboo stick, 2 ropes; bamboo stick, fibre, frog venom | sleep for three kinds of animal, poison for others | - | - |
+| Blowpipe; dart | long bamboo stick, 2 ropes (Pro Game Guides: 1); bamboo stick, fibre, frog venom, one frog for five darts | sleep for three kinds of animal, poison for others | - | - |
 
 An ore vein has 100 health and gives 2 pieces of ore: two blows of the metal pickaxe, four of the stone one, about fifteen of any axe.
 
 **Fire and small tools.** Hand drill: stick and small stick, or plank and small stick. Tribal fire starter: 2 sticks, 2 ropes. Fire bow: bow, plank, small stick, stone. Coconut bottle: coconut, rope. Fishing rod: long stick (or bamboo), rope, 2 feathers, Brazil nut shell. Hooks: fish bone, or bone needle. Rope: one liana. Drum (a building): 2 logs, 2 young tapir skins, 2 ropes (Mejoress). Paint brush: fibre, rope, stick. Statue, clay monkeys: legends.
 
-**Casts.** Empty mould of mud, melted iron and a pattern: stick (armour, 2 plates), arrow, stone axe, stone blade; bake in the forge.
+**Casts.** Empty mould of mud, melted iron and a pattern: stick (armour, 2 plates), arrow, stone axe, stone blade; bake in the forge. The mould itself is one mud brick; a brick is 2 mud and 1 ash (Pro Game Guides, Steamah).
 
 **Armour, one limb each.** Always 1 banana leaf and 2 ropes, plus:
 
@@ -226,9 +226,9 @@ Costs from Mejoress (April 2024) and Bloxodes; where they differ, both. The bamb
 | Food | Dryer (7 places): 7 long sticks, 11 ropes, 11 small sticks, 3 bone hooks. Smoker (3; bamboo 4): 3 long sticks, 6 small sticks, 3 ropes, 3 banana leaves (Bloxodes 4 and 4). Grill rack: 6 long sticks, 2 ropes |
 | Traps for animals | Stone trap: 3 small sticks, 1 big stone, 1 rope. Cage: 6 small sticks, 16 sticks, 4 ropes. Snare: 2 logs, 1 long stick, 8 ropes, 2 sticks. Killer trap: 4 logs, 1 long stick, 7 ropes, 1 stick, 4 small sticks. Fish trap: 27 sticks; large: 50. Prawn trap: 1 bamboo log, 2 ropes. Rod trap: 2 logs, 1 long stick, 4 ropes, 2 small sticks, 1 hook |
 | Traps for people | Bow trap: 4 long sticks, 5 ropes, 2 sticks, 1 small stick, and an arrow. Spike trap: 12 sticks, 1 small leaf pile |
-| Free house, wood | Frame: 6 logs, 5 long sticks, 4 ropes. Wall: 9 long sticks. Doorway: 7. Side doorway: 6. Short wall: 4 sticks, 2 long sticks. Platform: 3 logs, 4 long sticks, 4 ropes (bamboo form read from picture c008). Platform with notch: 2 logs, 3 long sticks, 1 stick, 3 ropes (same picture). Balcony: 2 logs, 4 long sticks, 6 ropes. Ladder: 2 long sticks, 4 sticks, 4 ropes. Shed: 2 logs, 5 long sticks, 5 ropes. Leaf roof: 16 leaves |
+| Free house, wood | Frame: 6 logs, 5 long sticks, 4 ropes. Wall: 9 long sticks. Doorway: 7. Side doorway: 6. Short wall: 4 sticks, 2 long sticks. Platform: 3 logs, 4 long sticks, 4 ropes (bamboo form read from `008-notebook-platform-materials.jpg`). Platform with notch: 2 logs, 3 long sticks, 1 stick, 3 ropes (same picture). Balcony: 2 logs, 4 long sticks, 6 ropes. Ladder: 2 long sticks, 4 sticks, 4 ropes. Shed: 2 logs, 5 long sticks, 5 ropes. Leaf roof: 16 leaves |
 | Free house, mud | Wall: 8 bricks (N366 counted 9 in 2021). Wall with fireplace: 8. Window wall: 5. Doorway, side doorway, short wall, shed wall: 4 each. Roof: 7; with notch: 5. Mixer: 8 logs, 4 sticks |
-| Stores | Log stand: 6 long sticks, 4 ropes. Long sticks: 4 and 2. Sticks: 3 and 3. Small sticks: 4 sticks, 2 ropes. Leaves: 3 long sticks, 2 ropes. Ropes: 4 and 4. Small basket: 12 sticks, 4 ropes. Large basket: 18 sticks, 6 ropes. Box: 10 sticks, 2 bricks, 2 planks. Weapon rack: 7 long sticks, 4 ropes |
+| Stores | Log stand: 6 long sticks, 4 ropes. Long sticks: 4 and 2. Sticks: 3 and 3. Small sticks: 4 sticks, 2 ropes. Leaves: 3 long sticks, 2 ropes. Ropes: 4 and 4. Small basket: 12 sticks, 4 ropes. Large basket: 18 sticks, 6 ropes. The small one holds stone, obsidian, charcoal, bones and planks, the large one big stones, green coconuts and mud bricks; shelves take most of what fits the bag, but no weapons and sticks (Creepy Jar, August 2023). Box: 10 sticks, 2 bricks, 2 planks. Weapon rack: 7 long sticks, 4 ropes |
 | Garden and stable | Small planting box: 4 sticks, 4 planks. Large: 4 sticks, 4 logs. Beehive: 4 long sticks, 2 ropes, 16 sticks, 2 bricks |
 
 **Without costs in any open source** (names from the news): triangular frame, floating frame, triangular floating frame, tree house frame, tree platform frame, climbing rope, footbridge, door; sledge, lift, shelf, hanging shelf; fence, palisade, gate, lookout platform; animal pen, feeding trough, water trough, trough for insects, frog stretcher, composter, parrot nest; pottery table, drums in the village; Eternal Flame; workbench with table, chair, bench, night stand, paintings, trophies, rope, leaf and bone ornaments; armour stand, arrow holder, torch stand, torch holder. PinDrop's crafting calculator holds them, but only as an interactive page.
@@ -260,7 +260,7 @@ Costs from Mejoress (April 2024) and Bloxodes; where they differ, both. The bamb
 | Ficus leaf | great village, story | - | brew: food poisoning -3 |
 | Bamboo, palms, spike tree | - | - | logs, long sticks, leaves; the spikes give venom when chopped |
 
-**15 plants can be grown** (news, 24 October 2019); an award asks for 12. The list of the 15 was not found.
+**15 plants can be grown** (news, 24 October 2019); an award asks for 12. Named by guides, players and pictures are seven: molineria (its dried flower is the seed, N746), tobacco, plantain lily (`030-painted-boxes-with-plantain-lily.jpg`), quassia, banana, guanabana, monstera (Lightyellowsimple). The other eight were not found.
 
 ## Mushrooms
 
@@ -328,18 +328,68 @@ PinDrop's page names two different chances of a bite (50 to 80 % by kind, and 60
 | Recordings | 11, story | Alvarez and Doctor Smith: 29W 23S, 33W 29S, 25W 31S, 25W 34S, 26W 34S |
 | Map sheets | 12 | 29W 22S, 35W 25S, 46W 26S, 50W 27S, 26W 34S, 28W 34S |
 | Packets with a snowman | 3 | drug lab, airport shed, cave at 53W 30S |
-| Texts inside visions | 5 to 10 each (Knoef) | newspapers, posters, letters; pictures c040, c065 |
+| Texts inside visions | 5 to 10 each (Knoef) | newspapers, posters, letters; `038-poster-jake-higgins-assassino.jpg`, `061-room-with-newspapers.jpg` |
 
 The award "Librarian" needs 50 of 82 texts.
 
 ## Achievements
 
-68 on Steam; shares of 25 December 2026 where Steam's page gave them. The 18 not named here belong to Spirits and its legends (guess).
+68, forty for the game itself and 28 that came later with Spirits and the animals. The first figure is the share of all Steam owners (Steam, 25 December 2026; its page lists none below 7.1 %), the second in brackets the share among the 45,968 players whom the site Exophase follows. Those are keener than the average (guess), so compare only within one column.
 
-- **First steps:** Caveman, first tool (82.1 %); The first step to greatness, die (72.6); I made fire! (69.1); Fresh Water, drink safe water (68.5); Welcome to the jungle, one night (67.5); I'm saved, save in a shelter (48.8); Self-defense, kill a tribesman (44.3); Home Sweet Home, a shelter (41.4); You are not prepared, tutorial (40.9).
-- **On the way:** Leeches, 50 plucked (27.8); Improvise, adapt, survive, maggots on a wound (24.7); Tastes like chicken, human flesh (23.3); Globetrotter, 64 km (18.4); Got to catch them all, 12 illnesses (16.9); Pyromaniac, 4 fire tools (11.7); A new friend, animal in a pen (10.4); Making progress, one skill at its top (7.8); Going back home, tortoise soup in its shell (7.1); King of the jungle, seven dangerous animals (7.1).
-- **Spirits:** Molineria-man, heal a villager (15.7); Cleaning volunteer, 10 waste piles (11.7); Rest in peace, 10 bodies (11.5); Cage opener, 9 women (11.4); Babysitter, 9 children (11.2); Fishing in troubled waters, 5 fishermen (11.0); Oyohua Mu'agi, find the village (7.2); Handyman, 10 totems; That's the spirit!, all of Spirits.
-- **Rare, share not listed (under 7.1 %):** Soul Vine; It's all over, again; Just, wait for me...; Green Hell; Greedy (gold sack to the end); I have it!; It's all their fault; I made it (10 days on King of the Jungle); Pacifist (the same without killing or traps); Vegan! (25 days); I'm not afraid of any work (challenges); Keeper of the flame (one fire for 5 days); Iron Man; Gotcha! (9 water animals); Gardener; Cartographer; Librarian; Snowman; Casted Far Away; Am I losing it?; I don't need to sleep (5 levels of insomnia); Mr... I don't feel so good (ten troubles at once).
+| Achievement | For | Steam | Exophase |
+|---|---|---|---|
+| Caveman | first tool | 82.1 | (97.3) |
+| The first step to greatness | die | 72.6 | (84.4) |
+| I made fire! | light a fire | 69.1 | (88.4) |
+| Fresh Water | drink safe water | 68.5 | (83.5) |
+| Welcome to the jungle | outlive one night | 67.5 | (83.8) |
+| I'm saved | save in a shelter | 48.8 | (66.0) |
+| Self-defense | kill a tribesman | 44.3 | (59.9) |
+| Home Sweet Home | build a shelter | 41.4 | (60.1) |
+| You are not prepared | finish the tutorial | 40.9 | (63.2) |
+| Leeches, leeches everywhere | pluck 50 | 27.8 | (40.0) |
+| Improvise, adapt, survive | maggots on an infected wound | 24.7 | (37.2) |
+| Tastes like chicken... | eat human flesh | 23.3 | (34.2) |
+| Globetrotter | walk 64 km | 18.4 | (24.9) |
+| Got to catch them all | 12 kinds of wound and illness | 16.9 | (23.5) |
+| Pyromaniac | 4 fire tools | 11.7 | (17.1) |
+| Making progress | one skill at its top | 7.8 | (10.3) |
+| Going back home | tortoise soup in its shell | 7.1 | (11.2) |
+| King of the jungle | rattlesnake, jaguar, puma, caiman, 3 kinds of spider or scorpion | 7.1 | (12.6) |
+| Soul Vine | first brew in the stone bowl | - | (50.3) |
+| Am I losing it? | strike down an unreal warrior | - | (37.8) |
+| I have it! | make the cure | - | (14.3) |
+| It's all over, again | bad ending | - | (13.6) |
+| Just, wait for me... | good ending | - | (12.9) |
+| Gotcha! | 9 water animals | - | (9.7) |
+| Librarian | read 50 texts | - | (9.3) |
+| I don't need to sleep | 5 levels of insomnia | - | (8.7) |
+| Do you want to play with a snowman? | 3 packets | - | (8.5) |
+| Greedy | carry the gold sack to the end | - | (7.9) |
+| Keeper of the flame | one fire for more than 5 days, normal level or harder | - | (7.5) |
+| Casted Far Away | find William | - | (7.1) |
+| Iron Man | full metal armour | - | (5.6) |
+| I made it | 10 days on King of the Jungle or harder | - | (5.1) |
+| It's all their fault | find the green mushroom | - | (5.0) |
+| Cartographer | 60 places | - | (2.7) |
+| Gardener | 12 kinds of plant | - | (2.5) |
+| Pacifist | as "I made it", without killing, traps, or harming nests | - | (2.4) |
+| Vegan! | 25 days on plants and mushrooms, normal level or harder | - | (2.3) |
+| Green Hell | the story on the hardest level | - | (2.2) |
+| Mr... I don't feel so good | ten troubles at once | - | (1.8) |
+| I'm not afraid of any work | all 7 challenges | - | (1.7) |
+| **Animals:** A new friend; Emotional support; Circle of Life | an animal in a pen; stroke one; breed one | 10.4; -; - | (9.4; 4.8; 2.9) |
+| **Spirits, deeds:** Molineria-man; Cleaning volunteer; Rest in peace; Cage opener; Babysitter; Fishing in troubled waters; Handyman | heal a villager; 10 waste piles; 10 bodies; 9 women; 9 children; 5 fishermen; 10 totems | 15.7; 11.7; 11.5; 11.4; 11.2; 11.0; - | (11.5; 6.8; 6.3; 6.2; 5.9; 5.8; 3.1) |
+| **Villages found:** Oyohua Mu'agi; Oyohua Un'garaca; Oyohua Habbacu; Are we there yet? (Yabahuaca) | reach them | 7.2; -; -; - | (7.6; 4.5; 2.3; 2.2) |
+| **800 points of trust:** Mu'agi Friend; Un'garaca Friend; Habbacu Friend | | - | (3.1; 2.4; 1.9) |
+| **Trials:** The Ritual of Mu'agi; of Un'garaca; of Habbacu; Work hard, play hard (the last one) | | - | (3.0; 2.4; 1.9; 1.8) |
+| **Legends:** The Legends of Mu'agi; of Un'garaca; of Habbacu | all of one village | - | (2.2; 1.9; 1.6) |
+| This is Jake Higgins... | report to the base by the boat's radio | - | (3.2) |
+| Map Collector | 5 maps of Spirits | - | (2.5) |
+| This is how it began | finish the story of Spirits | - | (1.7) |
+| Thats the spirit! | every award of Spirits | - | (1.2) |
+
+Read as a funnel, on Exophase: half of the players take the first brew, one in seven sees an ending, one in thirteen finds the first village of Spirits, one in sixty finishes it.
 
 PinDrop's file text asks for 1,000 km and four challenges; Steam's page and the guides say 64 km and all seven.
 

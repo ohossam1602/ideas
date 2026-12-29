@@ -34,6 +34,7 @@ No points, no shop, no money in the game, no levels one buys. What grows: the pl
 | Story if one knows the way | 3 to 7 | N348, N278 |
 | Story without natives | 8 | P581 |
 | Story, first time | 15 to 25 | P198, P247, N230, N234; two or three together about 20 (N645, P253) |
+| Story by the head of the studio, for newcomers | 10 to 15 | GamingBolt, December 2019 |
 | Story by the shop page | "25+" | Steam |
 | All first 40 achievements | 32 | P247 |
 | Spirits by the shop page | "over 20" | Steam |
@@ -44,7 +45,7 @@ HowLongToBeat was not opened, and Gamepressure gives no figure on purpose. Half 
 
 **One day** (42 real minutes by PinDrop's figures, 24 by players; 01, section 4) holds three chores: water about once, food twice, sleep once. In the first ten hours they fill it; later they take a few minutes, and the time goes into ways and wood.
 
-**Where players stop**, by achievements that everyone must pass (25 December 2026): first tool 82 %, first night 67 %, tutorial 41 % (it can be left out in co-op and survival, so it says less). Players name 6 to 7 % for the endings (N941, N999, P907); Steam's page as read by us gives no share below 7.1 %, which fits.
+**Where players stop**, by achievements that everyone must pass (25 December 2026): first tool 82 %, first night 67 %, tutorial 41 % (it can be left out in co-op and survival, so it says less). Players name 6 to 7 % for the endings (N941, N999, P907); Steam's page as read by us gives no share below 7.1 %, which fits. Among the keener players on Exophase it is 13 to 14 % for each ending and 1.7 % for the end of Spirits (02, "Achievements").
 
 ## Rewards
 
@@ -76,7 +77,7 @@ HowLongToBeat was not opened, and Gamepressure gives no figure on purpose. Half 
 | Price | About 20 dollars in early access (N21, P39), 24.99 since version 1.0 (P483), the same on Steam and PlayStation today | Steam, 25 Dec 2026; PlayStation Store |
 | Sales | 10 % in August 2019, 30 % in September 2022, 40 % in November 2023, 90 % (2.49 dollars) at the end of 2026. Players of 2025 and 2026 name about 3 dollars, 2024 about 9 | news; Steam; P912, N851, P734 |
 | Bundles | with Green Hell VR (20 % off, 9 June 2022), Medieval Dynasty, Forever Skies, the soundtrack | news |
-| Additions | All content free. One add-on is listed, number 2564710 (we take it for the soundtrack of 1 Sept 2023, guess). "Anniversary Edition" since 5 September 2024: art book, music, posters, wallpapers | Steam, news |
+| Additions | All content free. One add-on is listed, number 2564710 (the soundtrack of 1 September 2023, 1.99 dollars). "Anniversary Edition" since 5 September 2024: art book, music, posters, wallpapers | Steam, news |
 | Subscription | in PlayStation Plus Extra | PlayStation Store, December 2026 |
 | Trying it free | free weekend in February 2025 (N774, N777) | players |
 | VR | Green Hell VR by Incuvo, sold apart | news, UploadVR |

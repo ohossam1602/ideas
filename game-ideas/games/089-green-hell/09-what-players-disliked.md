@@ -513,4 +513,20 @@ Small groups (Turkish 65, Russian 42) move by one or two points in a hundred wit
 
 ## The press
 
-to be filled by the writer
+Same reviews, scores and dates as in 08.
+
+| What papers blame | Who | Compare with players |
+|---|---|---|
+| **Saving only by hand.** "Losing an hour or two of progress because you forgot to save is absolutely infuriating." (Capsule Computers); save points "few and far between" (Screen Rant). The other side: "A constant autosave would certainly destroy some of the fear factor." (Cultured Vultures) | Capsule Computers, Screen Rant, GameSpace; The Sixth Axis finds it badly explained | point 9 |
+| **A brutal start by trial and error.** "can be massively frustrating" (Screen Rant); "Extremely punishing at first." (The Sixth Axis); "Difficulty can be a bit steep even on normal" (GameSpace) | nearly all, mostly beside praise | points 4 and 11 |
+| **Leeches as busywork.** "this quickly gets tiresome and like busywork." (Cultured Vultures) | Cultured Vultures, Bonus Stage | point 6 |
+| **Needs that never rest.** "There were times when the constantly depleting health and stamina bars urged me to restart a save." (GameSkinny) | GameSkinny, Bonus Stage | point 5 |
+| **Weak fighting:** most hunters fall to one arrow (TechRaptor); music that comes and goes in fights (Corrosion Hour) | TechRaptor, Corrosion Hour | points 17 and 19 |
+| **Bag, crafting, handling.** "There is no need to have two crafting menus." (Bonus Stage); "filling bowls with water is a frustrating ordeal." (Capsule Computers); on Switch "a bit more of a chore than we'd have liked to see." (Nintendo Life) | Bonus Stage, Capsule Computers, TechRaptor, Nintendo Life | points 3, 13 and 17 |
+| **Story: foreseen, cut short, or plain.** "comes too abruptly and breaks up the pattern of progression." (Cultured Vultures on the end); "While many of the twists are predictable" (Capsule Computers); "pretty standard fare for a survival story." (Corrosion Hour) | as named, GameSkinny | point 16 |
+| **Hitches and seams.** "suffered some fairly regular frame hitches during my playthrough." (Cultured Vultures); on Switch "rough pixelation and plenty of low-res textures." (Nintendo Life) | Cultured Vultures, GameSpace, Corrosion Hour, Bonus Stage, Nintendo Life | point 15 |
+| **Little aim in survival mode, a fixed map** | Bonus Stage, Corrosion Hour ("static.") | points 7 and 23 |
+| **The hostile natives.** The game "could have performed just as well without hostile tribespeople." (Corrosion Hour); worry about old colonial tales (The Sixth Axis; 05) | Corrosion Hour, The Sixth Axis, Capsule Computers | point 18, where players blame their fighting, not their picture |
+| **Shorter and tamer in VR** | UploadVR | not on Steam's page of this game |
+
+**Where press and players differ.** The first two complaints of the players, bugs and broken co-op, hardly occur in the papers: most tested alone and in the first weeks. GameSpace even writes "Complaints are far and few between.", after it had to begin anew because of a fault with a bandage. *Too easy once set up* and *grind* need more hours than a test has (guess). No paper names motion sickness; whoever is struck by it probably does not finish the test (guess).
