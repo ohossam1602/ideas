@@ -10,7 +10,7 @@ Everything here is our own proposal, not a fact about the game. Numbers such as 
 |---|---|---|
 | Papers in the hand and an object you walk round | the main reason for 95 % good reviews (08-1) | other papers (ship ticket, animal passport, plant certificate), other objects (camper, bus, fishing van, horse trailer) |
 | Three grades with "Perfect" at the top | the strongest pull (08-6) | add a series counter and a picture of what was missed |
-| No clock in normal play | many come to rest (08-12) | the ferry's arrival gives a gentle rhythm, see Fresh ideas 1 |
+| No time limit for a car | many come to rest (08-12) | in the original late work costs sleep and with it the comparing tool (`01`, section 2); in ours the ferry's arrival gives a gentle rhythm, see Fresh ideas 1 |
 | One new rule at a time, with its reason in the news | nobody is lost (08-13) | let rules also end, and let the player answer them |
 | Real things instead of menus: clipboard, folder, lamp, map | "immersive" for players and critics (`07`) | same idea, but every thing reachable in one press |
 | An invented country with its own language, signs and songs | 08-5 | not Eastern Europe, not 1981: warm wind, blue shutters, an own alphabet of signal flags |
@@ -133,7 +133,7 @@ Builds on 08-9, answers 09-1. Every thing opens in its own way: clips, screws, s
 
 ### 17. A calm picture for stomach and eyes
 
-Answers 09-12. View from 60 to 110 degrees, no swaying, fixed standing places as a choice (counter, left side, right side, back, below), lamp in three colours, a small dot in the middle. Nothing dark that must be searched without a light at hand: a critic lost money because car interiors were too dark (Sector.sk).
+Answers 09-12. View from 60 to 110 degrees, no swaying, fixed standing places as a choice (counter, left side, right side, back, below), lamp in three colours, a small dot in the middle. Whatever must be searched is easy to see, and a light is always at hand: a critic could not see the insides of the cars clearly enough, missed things and had to pay for it (Sector.sk; whether light or poor detail is to blame is not said).
 
 ### 18. One small place that runs everywhere
 

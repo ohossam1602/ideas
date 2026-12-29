@@ -21,7 +21,7 @@ Complete list of what is in the game, as far as it can be proved from pictures, 
 | Kinds of daily missions (Inspector) | 5 | Steam news 2023-10-05 |
 | Entry rules in Inspector Mode | more than 20 | Steam news 2023-10-05 |
 | Collectibles | 14 secret files, 8 buried money crates | Common Sense Gamer, vgtimes |
-| Pleading visitors | 7 (KosGames) or 8 (P131) | |
+| Pleading visitors | 7 (KosGames) or 8 (P131); the sources also give different days, see section 13 | |
 | Achievements | 93 | WeMod list, Steam |
 
 ## 2. The map
@@ -45,18 +45,18 @@ Between them: a fenced transformer house, a picnic camp in the wood, a scrap hea
 
 ## 3. The post, part by part
 
-| Part | Looks and use | Levels in the campaign |
+| Part | Looks and use | Levels you can buy in the campaign |
 |---|---|---|
 | Lodging | caravan, then tin hut, then wooden house, then a larger house. More health, longer perception bar, since June 2025 also more room in the backpack | 4 (GamePretty) |
 | Warehouse | shelves for tools, goods and contraband; level I holds 25 | 3 (P434, showgamer) |
 | Prison | cell with benches; level I holds 3, level II holds 5 | 3 (P434) |
-| Office | computer, phone, telex, radio, fan, portrait of the General Secretary, newspaper | only in Inspector Mode |
-| Garage and mechanic | parks and repairs the police cars | only in Inspector Mode |
-| Bay | raised concrete platform with lever, barrier, pallets for cargo, noticeboard | only in Inspector Mode |
-| Guard booth and gates | entrance and exit barriers with officers | only in Inspector Mode |
+| Office | computer, phone, telex, radio, fan, portrait of the General Secretary, newspaper | none: it is there, but only Inspector Mode lets you improve it |
+| Garage and mechanic | parks and repairs the police cars | none (as above) |
+| Bay | raised concrete platform with the yellow lever post that calls the next car (`026`), barrier, pallets for cargo, noticeboard | none (as above) |
+| Guard booth and gates | entrance and exit barriers with officers | none (as above) |
 | Tower | sniper place | not found |
 
-**Inspector Mode** counts ten parts with levels up to IV. News and patch notes name: lodging, office, warehouse, prison, garage, cargo zone, roads, gates, fences, lighting (that these are exactly the ten is a guess). A part can only be upgraded once a certain rank is reached (P92, translated from Russian). It starts with a rusty shack, wooden fences and dirt and ends as "a maximum security facility" (P389). A better road brings more cars per day; fences and light mean fewer raids.
+**Inspector Mode** counts ten parts with levels up to IV. News and patch notes name: lodging, office, warehouse, prison, garage, cargo zone, roads, gates, fences, lighting (that these are exactly the ten is a guess). A part can only be upgraded once a certain rank is reached (P92, translated from Russian). It starts with a rusty shack, wooden fences and dirt and ends as "a maximum security facility" (P389). A better road brings more cars per day and better lamps lengthen the working time (P909, translated); fences and light mean fewer raids (P702, P746).
 
 ## 4. Vehicles of the travellers
 
@@ -83,7 +83,7 @@ All are look-alikes of real Eastern European cars (players name them at once, P4
 | Zaved XT | fast, for chases | 30 (second level) | 450 | 1,150 | 39 | 2 | 16 |
 | Grazduk P9 | many prisoners at once; slowest | not found (the "biggest truck" cost about 4,000, N187) | 700 | 3,400 | 42 | 8 | 25 |
 | Micros 26D, Varila 4x4 | Inspector Mode. At first no seats for prisoners (P92); space for them since 10 November 2023 (Steam news) | not found | not found | not found | not found | not found | not found |
-| Sina | since March 2024, "best handling" (P89) | not found | not found | not found | not found | not found | not found |
+| Sina | since March 2024; steers more smoothly than the first van and is a little faster (P89, translated; the same player had called the first van the best to steer until then) | not found | not found | not found | not found | 4 (guess: one fewer than the first van, P89) | not found |
 
 Health, weight, engine and places are from one player's guide (March 2023; numbers taken from the game files and from tests, units not given; Steam guide 2949105071); later patches may have changed them. Each car can be improved in speed, strength and load. Repair costs 50 dollars whatever the damage.
 
@@ -163,7 +163,7 @@ Vodka can be drunk; the effect lasts until you sleep and an achievement asks for
 
 ## 10. The 30 days
 
-Cars in the order of P131 (September 2023): **ok** = papers in order, **x** = wrong papers, **S** = smuggler, **R** = runner with contraband, **B** = pleading visitor. The number is the count of defects on the car. Other patches have shifted single cars; vgtimes (March 2023) differs on some days.
+Cars in the order of P131 (September 2023): **ok** = papers in order, **x** = wrong papers, **S** = smuggler, **R** = runner with contraband, **B** = pleading visitor. The number is the count of defects on the car. Other patches have shifted single cars; vgtimes (March 2023) differs on some days. The days of the pleading visitors (**B**) also stand differently in two guides, see section 13.
 
 | Day | Date 1981 | Cars | What else happens |
 |---|---|---|---|
@@ -227,7 +227,23 @@ Special rule days known by name (7 of more than 20): Safe Roads (defects), Damag
 
 ## 13. Pleading visitors
 
-Pavel Zubkov (24 April), Jonas Volk (27 April), Julijus Zake (1 May), Orest Smitov (3 May), Tadeus Saar (8 May), Zeon Gajda (11 May), Andriej Wysocki (15 May) (KosGames, 2023-05-29). Reasons heard: free the family from debt and find children in a refugee crisis (GamingTrend), a mine accident with children (Polygon), be at work or meet relatives in time (vgtimes), medicine for sick children with a passport that ran out one day ago (P257). Mercy brings a letter; in one case money, in one a crayon drawing.
+**Sure:** one visitor per chapter from chapter 2 on (GamePretty; KosGames; N890, translated), each with a formal mistake, never with contraband (P131, translated).
+
+**Not sure: the days.** Three sources give different ones, and we could not check them in the game. The writer of the KosGames guide warns that the names held in his test, but that the dates "could possibly be random".
+
+| Chapter | Name (KosGames, May 2023) | Day in KosGames | Day in the table above (P131, September 2023) |
+|---|---|---|---|
+| 2 | Pavel Zubkov | 9 (24 April) | 6 (21 April) |
+| 3 | Jonas Volk | 12 (27 April) | 10 (25 April) |
+| 4 | Julijus Zake | 16 (1 May) | 14 (29 April) |
+| 5 | Orest Smitov | 18 (3 May) | 17 (2 May) |
+| 6 | Tadeus Saar | 23 (8 May) | 20 (5 May) |
+| 7 | Zeon Gajda | 26 (11 May) | 25 (10 May) |
+| 8 | Andriej Wysocki | 30 (15 May) | 27 and 29 (12 and 14 May) |
+
+A third guide (SteamAH, March 2023) meets the first of them as the fourth car of day 8 (23 April). So plan with "one per chapter", not with a date. Patches of March 2023, November 2023 and April 2024 repaired the achievement "Merciful" that asks for all of them (Steam news), which may have moved them (guess).
+
+Reasons heard: free the family from debt and find children in a refugee crisis (GamingTrend), a mine accident with children (Polygon), be at work or meet relatives in time (vgtimes), medicine for sick children with a passport that ran out one day ago (P257). Mercy brings a letter; in one case money, in one a crayon drawing.
 
 ## 14. Collectibles
 
@@ -303,4 +319,4 @@ Autumn 1983, village Cherenievka in beaten Kagastam. New campaign with five stor
 
 ## 18. What is missing in this list
 
-Full names and texts of the 20 entry rules, prices of most upgrades, all cargo items, names of seven of the ten Inspector ranks, all newspapers. Looked in: Steam news and store, 30 guide pages, PCGamingWiki, Wikipedia, 1,958 reviews. Fandom wikis refuse programs; one Steam guide page after another could only be opened with long pauses.
+Full names and texts of the 20 entry rules, prices of most upgrades, what the police cars cost to buy and what it costs to hire an officer (only his daily wage is known: 25 for a constable, 50 for a junior sergeant), all cargo items, names of seven of the ten Inspector ranks, all newspapers. Looked in: Steam news and store, 30 guide pages, PCGamingWiki, Wikipedia, 1,958 reviews. Fandom wikis refuse programs; one Steam guide page after another could only be opened with long pauses.

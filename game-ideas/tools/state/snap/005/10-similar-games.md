@@ -2,6 +2,8 @@
 
 Steam numbers were read on 2026-12-25 (English reviews, US prices without discount). "MC" is Metacritic. "Better" and "worse" always mean: compared with Contraband Police (95 % positive of 26,304 reviews, 29.99 USD, MC 77). Sources stand in brackets, addresses in `12-sources.md`. How often our 1,958 read Steam reviews name another game: Papers, Please in 325; Grand Theft Auto 8; Call of Duty 6; Far Cry 5; Quarantine Zone 4; Beholder 3; all others three or fewer.
 
+The full price of Not For Broadcast (24.99, on offer for 6.24) comes from Steam's US price data.
+
 ## Overview
 
 | Game | Year, maker | Players say | Price | Nearness |
@@ -30,7 +32,7 @@ Steam numbers were read on 2026-12-25 (English reviews, US prices without discou
 
 - **What it is:** first-person checkpoint in a zombie outbreak: hammer, scanner, lamp; the person goes to the living block, to quarantine or to death. Camp with power, food, medicine; armed drone against hordes. More than 500,000 sold in the first week (Wikipedia, VGTimes).
 - **Better:** people of many kinds, new tools all the time, a clear goal (send a number of healthy people away every five days), a camp whose growth matters. A free large update set in Miami came later.
-- **Worse:** critics only 68, and 41 % recommend it (OpenCritic, by Wikipedia). From the fifth or sixth tool on, one check takes minutes "without adding depth"; faces without character, lines repeat (VGTimes 7.0). Base management thin; bugs.
+- **Worse:** critics give only 68 of 100 (Metacritic), and 41 % recommend it (OpenCritic; both by Wikipedia). From the fifth or sixth tool on, one check takes minutes "without adding any depth"; faces without character, lines repeat (VGTimes 7.0). Base management thin; bugs.
 - **Worth learning:** the same trap as in `09`, point 1: more tools make a check longer, not deeper. The wish list of 1.3 million before release shows how large the hunger for this kind of game is.
 
 ### 3. Airport Contraband

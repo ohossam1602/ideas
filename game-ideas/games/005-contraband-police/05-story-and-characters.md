@@ -128,7 +128,7 @@ All voices speak Acaristanian, a mix that sounds like Polish and Russian (an Eng
 ## 10. Not for ours
 
 - Beating a prisoner until he talks (day 21). Replacement: win his trust with a letter from home, or read traces on his clothes.
-- Drinking as fun, cigarettes and vodka as presents: see `01-gameplay.md`.
+- Drinking as fun, vodka and cigarettes as the best trade goods. Replacement for the goods: tea, spare parts, records, tools (`01-gameplay.md`, section 3); for the drunken check: a sneezing fit, a wasp or a power cut as handicap (`02-content.md`, section 9); as a thank-you or a present: a jar of honey, a cake, a thermos of tea.
 - Real politics close to real countries and people brought arguments: about 16 negative reviews, among them Chinese players who saw the game as an attack. An invented land with its own kind of rule, not a copy of a real one, avoids that.
 
 ## 11. The next story: Crimson Fall

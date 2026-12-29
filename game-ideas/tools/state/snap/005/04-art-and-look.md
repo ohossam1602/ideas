@@ -18,7 +18,7 @@ A realistic, slightly rough mountain valley in the early 1980s, seen through the
 | Dusk | #634a38 over #332a1f, everything brown | `019-orange-dusk-at-the-edge-of-the-forest.jpg` |
 | Night | #111416 with small red markers | `020-night-raid-on-the-post.jpg` |
 | Police van, uniforms | navy #1c2d3d | `005-post-overview-with-van-as-road-block.jpg` |
-| Player's shirt | blue #415d78 | `026-driver-hands-over-his-papers.jpg` |
+| Player's shirt | light blue: middle tone #668caf, lit parts #87afcc to #a0c5de, only the folds darker (#34506f) | `026-driver-hands-over-his-papers.jpg` |
 | Prison wall and floor | green #464b3e, tiles #c07d46 | `059-holding-cell-with-prisoners.jpg` |
 | Duty folder | cloth #5e5448, leather #645558, gold #b79355 | `061-duty-folder-with-match-tool.jpg` |
 | Paper | pink #c4a9a0, blue #4e777b, grey #989a97 | `061-duty-folder-with-match-tool.jpg` |
@@ -28,7 +28,7 @@ A realistic, slightly rough mountain valley in the early 1980s, seen through the
 
 Average saturation of the outdoor pictures is only 0.11 to 0.27 on a scale of 0 to 1. Warm rooms reach 0.45 to 0.60 (`013-smugglers-room-in-the-old-ruins.jpg`, `049-gavrilov-choice-arrest-or-let-go.jpg`). So: outside cold and grey, inside warm and brown. This difference carries much of the mood.
 
-Colour also has jobs. Blue always means police and government, red means rebels and danger, violet means search, light cyan outlines mean "you can use this" (`056-constable-maximov-with-choice-wheel.jpg`), green means checked and right (`030-counted-cargo-turns-green.jpg`, `061-duty-folder-with-match-tool.jpg`). A colour-blind player complained that he cannot follow a notice such as "yellow vehicle" (P322, 133 people found this helpful); there is no colour-blind option (PCGamingWiki).
+Colour also has jobs. Blue always means police and government, red means rebels and danger, violet means search, light cyan outlines mean "you can use this" (`056-constable-maximov-with-choice-wheel.jpg`), a red outline with a red name tag and the words "hidden contraband" (translated) means "this is forbidden" (`024-tutorial-cocaine-in-the-engine-bay.jpg`, `033-cigarettes-inside-a-fridge.jpg`), green means checked and right (`030-counted-cargo-turns-green.jpg`, `061-duty-folder-with-match-tool.jpg`). A colour-blind player complained that he cannot follow a notice such as "yellow vehicle" (P322, 133 people found this helpful); there is no colour-blind option (PCGamingWiki).
 
 ## 3. Light, time of day and weather
 
@@ -38,7 +38,7 @@ Colour also has jobs. Blue always means police and government, red means rebels 
 - In October 2023 sky, clouds, fog, stars and the glow of lamps were redone (Steam news, 2023-10-26). A change to a newer way of drawing (Unity HDRP) was promised in 2023 and 2024; whether it ever came was not found.
 - Volumetric light is the most costly option: one player measured 96 % load on a very strong card (P900, 2026).
 
-What players say: "sad, dark and gritty" was a reason to leave for one (N830); others call the same thing atmosphere (P664). Dark car interiors make players miss a broken part (Sector.sk).
+What players say: "sad, dark and gritty" was a reason to leave for one (N830); others call the same thing atmosphere (P664). A critic could not see the insides of the cars clearly enough, missed things and had to pay for it (Sector.sk; whether light or poor detail is to blame is not said).
 
 ## 4. The valley
 
@@ -112,6 +112,7 @@ The vehicles are the stars. They have more detail than anything else because the
 | Blood | small dark spots; footprints glow under violet light | `047-body-and-inventory-in-the-murder-case.jpg`, `048-bloody-footprints-under-violet-light.jpg` |
 | Counting | goods get a green tint | `030-counted-cargo-turns-green.jpg` |
 | Selecting | thin cyan outline round person or thing | `056-constable-maximov-with-choice-wheel.jpg`, `057-journalist-at-the-border.jpg` |
+| Forbidden find | red outline, name in red, small line "hidden contraband" (translated) | `024-tutorial-cocaine-in-the-engine-bay.jpg`, `033-cigarettes-inside-a-fridge.jpg` |
 
 ## 11. How the look carries the mood
 
@@ -135,7 +136,8 @@ The vehicles are the stars. They have more detail than anything else because the
 
 ## 13. What looks dated
 
-- Faces and stiff figures (press and players agree; Oyungezer: "PlayStation 3 level").
+- Faces and stiff figures: named by players (section 7) and by Sector.sk, where the player's own arm looks torn off when you look aside in the car.
+- Graphics, gunfights and driving as a whole: Oyungezer puts all three only a little above the time of the PlayStation 3 (in our words, from Turkish) and still had great fun.
 - Blurry textures on boxes and some walls even at the best setting (P755, P318).
 - Hard, busy contrast in the grass; small bright and dark spots make outlines hard to read: "you can barely recognize an object outline" (N31).
 - Shadows with steps (N32); grass hides loot (P670, P727).

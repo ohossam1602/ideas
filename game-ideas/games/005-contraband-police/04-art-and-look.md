@@ -18,7 +18,7 @@ A realistic, slightly rough mountain valley in the early 1980s, seen through the
 | Dusk | #634a38 over #332a1f, everything brown | `019-orange-dusk-at-the-edge-of-the-forest.jpg` |
 | Night | #111416 with small red markers | `020-night-raid-on-the-post.jpg` |
 | Police van, uniforms | navy #1c2d3d | `005-post-overview-with-van-as-road-block.jpg` |
-| Player's shirt | blue #415d78 | `026-driver-hands-over-his-papers.jpg` |
+| Player's shirt | light blue: middle tone #668caf, lit parts #87afcc to #a0c5de, only the folds darker (#34506f) | `026-driver-hands-over-his-papers.jpg` |
 | Prison wall and floor | green #464b3e, tiles #c07d46 | `059-holding-cell-with-prisoners.jpg` |
 | Duty folder | cloth #5e5448, leather #645558, gold #b79355 | `061-duty-folder-with-match-tool.jpg` |
 | Paper | pink #c4a9a0, blue #4e777b, grey #989a97 | `061-duty-folder-with-match-tool.jpg` |
@@ -28,7 +28,7 @@ A realistic, slightly rough mountain valley in the early 1980s, seen through the
 
 Average saturation of the outdoor pictures is only 0.11 to 0.27 on a scale of 0 to 1. Warm rooms reach 0.45 to 0.60 (`013-smugglers-room-in-the-old-ruins.jpg`, `049-gavrilov-choice-arrest-or-let-go.jpg`). So: outside cold and grey, inside warm and brown. This difference carries much of the mood.
 
-Colour also has jobs. Blue always means police and government, red means rebels and danger, violet means search, light cyan outlines mean "you can use this" (`056-constable-maximov-with-choice-wheel.jpg`), green means checked and right (`030-counted-cargo-turns-green.jpg`, `061-duty-folder-with-match-tool.jpg`). A colour-blind player complained that he cannot follow a notice such as "yellow vehicle" (P322, 133 people found this helpful); there is no colour-blind option (PCGamingWiki).
+Colour also has jobs. Blue always means police and government, red means rebels and danger, violet means search, light cyan outlines mean "you can use this" (`056-constable-maximov-with-choice-wheel.jpg`), a red outline with a red name tag and the words "hidden contraband" (translated) means "this is forbidden" (`024-tutorial-cocaine-in-the-engine-bay.jpg`, `033-cigarettes-inside-a-fridge.jpg`), green means checked and right (`030-counted-cargo-turns-green.jpg`, `061-duty-folder-with-match-tool.jpg`). A colour-blind player complained that he cannot follow a notice such as "yellow vehicle" (P322, 133 people found this helpful); there is no colour-blind option (PCGamingWiki).
 
 ## 3. Light, time of day and weather
 
@@ -38,7 +38,7 @@ Colour also has jobs. Blue always means police and government, red means rebels 
 - In October 2023 sky, clouds, fog, stars and the glow of lamps were redone (Steam news, 2023-10-26). A change to a newer way of drawing (Unity HDRP) was promised in 2023 and 2024; whether it ever came was not found.
 - Volumetric light is the most costly option: one player measured 96 % load on a very strong card (P900, 2026).
 
-What players say: "sad, dark and gritty" was a reason to leave for one (N830); others call the same thing atmosphere (P664). Dark car interiors make players miss a broken part (Sector.sk).
+What players say: "sad, dark and gritty" was a reason to leave for one (N830); others call the same thing atmosphere (P664). A critic could not see the insides of the cars clearly enough, missed things and had to pay for it (Sector.sk; whether light or poor detail is to blame is not said).
 
 ## 4. The valley
 
@@ -78,7 +78,7 @@ The vehicles are the stars. They have more detail than anything else because the
 
 - Realistic proportions, plain faces, a mix of beards, moustaches, glasses and hats. Hair and beard matter because the passport photo is compared with the face (`061-duty-folder-with-match-tool.jpg`, `026-driver-hands-over-his-papers.jpg`).
 - Clothes: checked shirts, brown jackets, flat caps, dungarees for travellers; navy uniform with yellow vest "POLIZKA" for colleagues (`056-constable-maximov-with-choice-wheel.jpg`); black-and-white stripes for prisoners (`052-prisoner-ivan-karpin.jpg`); dark jackets for gang and rebels, green berets with red scarves for the fighters of the add-on (`094-rebel-yard-fire-fight-2026.jpg`).
-- Faces are the weakest part. Skin is reddish, "like they have strong sunburn" (P318), "the same face templates appear at an alarming rate" (N711), and one player counted only about three sets of clothes (P282). About 42 positive reviews mention that only men appear or that faces repeat. "The environments are gorgeous, the NPCs just... Don't fit next to" them (N187).
+- Faces are the weakest part. Skin is reddish, "like they have strong sunburn" (P318), "the same face templates appear at an alarming rate" (N711), and one player counted only about three sets of clothes (P282). At least 27 positive reviews mention that only men appear or that faces repeat (recount; the first count said 42). "The environments are gorgeous, the NPCs just... Don't fit next to" them (N187).
 - There are no women, children or passengers in the base game except on posters and by voice. Models of women are finished for the add-on (Steam news, 2026-08-13).
 - Important people sit still in a small lit scene, which hides the simple animation: Gavrilov behind candles (`049-gavrilov-choice-arrest-or-let-go.jpg`), the General Secretary as a painted portrait (`058-portrait-of-general-secretary-acarov.jpg`).
 
@@ -99,7 +99,7 @@ The vehicles are the stars. They have more detail than anything else because the
 - Arrest: the figure raises its hands or puts them on its head, gets handcuffs and follows (`027-handcuffs-beside-unloaded-goods.jpg`, `040-fugitive-gives-up.jpg`). Loading a prisoner is not shown: he vanishes with a small cloud, which one player loves (P272).
 - Bullet camera for the new sniper rifle with black film bars (`092-bullet-camera-of-the-sniper-rifle.jpg`). Some players found it too frequent (P879); it can be switched off (`083-settings-gameplay.jpg`).
 - In September 2025 a new animation system replaced the old one, mainly for speed with many figures on the screen (Steam news, 2025-09-11). For the add-on over 180 movements were recorded with actors in three days (`097-motion-capture-for-the-add-on.jpg`).
-- Head bobbing and camera smoothing can be switched off (`082-settings-keyboard.jpg`, `083-settings-gameplay.jpg`); motion sickness is named in about 28 of the reviews we read.
+- Head bobbing and camera smoothing can be switched off since 24 March 2023 (Steam news; these switches are on none of our pictures). Motion sickness is named in 12 negative and 4 positive of the reviews we read (`09`, point 12).
 
 ## 10. Effects
 
@@ -112,6 +112,7 @@ The vehicles are the stars. They have more detail than anything else because the
 | Blood | small dark spots; footprints glow under violet light | `047-body-and-inventory-in-the-murder-case.jpg`, `048-bloody-footprints-under-violet-light.jpg` |
 | Counting | goods get a green tint | `030-counted-cargo-turns-green.jpg` |
 | Selecting | thin cyan outline round person or thing | `056-constable-maximov-with-choice-wheel.jpg`, `057-journalist-at-the-border.jpg` |
+| Forbidden find | red outline, name in red, small line "hidden contraband" (translated) | `024-tutorial-cocaine-in-the-engine-bay.jpg`, `033-cigarettes-inside-a-fridge.jpg` |
 
 ## 11. How the look carries the mood
 
@@ -126,7 +127,7 @@ The vehicles are the stars. They have more detail than anything else because the
 |---|---|
 | Engine | Unity 2022.3, DirectX 11 (PCGamingWiki, version 10.7.3) |
 | Wanted PC | at least i5-6600 and GTX 1050 with 3 GB; recommended i7-9700 and RTX 2060; 12 GB disk (Steam) |
-| Real speed | complaints about low speed in about 70 of 960 negative reviews, most of them from 2024 and 2025: Police Base down to 30 pictures a second (N325), a 3080 card under 60 (N592), convoy mission 15 to 20 (N601) |
+| Real speed | complaints about low speed in about 80 of 960 negative reviews (recount), most of them from 2024 and 2025: Police Base down to 30 pictures a second (N325), a 3080 card under 60 (N592), convoy mission 15 to 20 (N601) |
 | After updates | up to 20 more pictures a second (Steam news, 2024-11-25) and "the largest optimization update" (2025-09-11); fewer complaints in 2026 |
 | Consoles | PS5 close to 60 all the time; the two graphics modes look the same (CrazyGameCommunity); Xbox picture duller than PC (ZTGD) |
 | Steam Deck | officially "Verified" since July 2025; one player got 44 pictures at lowest settings a year before (P356) |
@@ -135,7 +136,8 @@ The vehicles are the stars. They have more detail than anything else because the
 
 ## 13. What looks dated
 
-- Faces and stiff figures (press and players agree; Oyungezer: "PlayStation 3 level").
+- Faces and stiff figures: named by players (section 7) and by Sector.sk, where the player's own arm looks torn off when you look aside in the car.
+- Graphics, gunfights and driving as a whole: Oyungezer puts all three only a little above the time of the PlayStation 3 (in our words, from Turkish) and still had great fun.
 - Blurry textures on boxes and some walls even at the best setting (P755, P318).
 - Hard, busy contrast in the grass; small bright and dark spots make outlines hard to read: "you can barely recognize an object outline" (N31).
 - Shadows with steps (N32); grass hides loot (P670, P727).

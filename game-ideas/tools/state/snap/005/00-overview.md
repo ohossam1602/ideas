@@ -61,7 +61,7 @@ Two peaks in the number of new Steam reviews show what sold the game: release (M
 
 ## The game in five sentences
 
-In 1981 you become commander of a small border post in the mountains of Karikatka, in the invented communist state of Acaristan. Every day four or five cars stop at your barrier; you compare the papers, count the cargo, look for damage and search for smuggled goods with a violet lamp, a knife, an axe and a crowbar. You let people in, send them back or arrest them, and every mistake costs money. In between you drive prisoners to a labour camp and goods to the police, shoot at gang members who attack your van and your post, and at the end of five story missions choose between the government and the rebels. The money goes into your home, prison, store, cars, weapons and six colleagues, and each upgrade also makes every day more expensive.
+In 1981 you become commander of a small border post in the mountains of Karikatka, in the invented communist state of Acaristan. Every day four or five cars stop at your barrier; you compare the papers, count the cargo, look for damage and search for smuggled goods with a violet lamp, a knife, an axe and a crowbar. A green stamp lets people in, a red one sends them back, handcuffs are for smugglers, and every mistake costs money. In between you drive prisoners to a labour camp and goods to the police, shoot at gang members who attack your van and your post, and at the end of five story missions choose between the government and the rebels. The money goes into your home, prison, store, cars, weapons and six colleagues, and each upgrade also makes every day more expensive.
 
 ## What makes it special
 
@@ -75,7 +75,7 @@ In 1981 you become commander of a small border post in the mountains of Karikatk
 
 **One minute.** Look at the car, take the papers, open the folder, click two fields and see "MATCH" or not, tick the report. Or: lamp on, find the snake, choose the right tool, cut, take the packet, next spot.
 
-**Ten minutes (two or three cars).** Read the notice board, call the car, check papers, unload and count the cargo, count the damage, search if something looks wrong, decide, see the result card with money and "Perfect" or a fine. Between two cars: sell something to the driver, answer the phone, pay for repairs, walk to the office computer.
+**Ten minutes (two or three cars).** Read the notice board, call the car, check papers, unload and count the cargo, count the damage, search if something looks wrong, decide (green stamp, red stamp or arrest), see the result card with money and "Perfect" or a fine, pull the lever for the next car. Between two cars: sell something to the driver, answer the phone, pay for repairs, walk to the office computer.
 
 **One day (35 minutes by default).** Four or five cars, perhaps a raid or a chase, then drive prisoners and goods away (with ambushes on the road), buy tools and ammunition, sleep; the bill of the day arrives and the game saves.
 
@@ -93,4 +93,4 @@ Pictures: mode screen `090-game-mode-selection.jpg`, first look at the post `001
 
 ## Not for ours
 
-Points in this game our studio does not make, described soberly in the other files with a clean replacement: drinking vodka and trading alcohol and cigarettes (`02`, `03`), drugs as the usual find (`02`), a drawing of a woman in underwear on the cell wall (`04`), pigs as cargo (`02`), a state lottery in the newspaper (`05`), beating a prisoner (`11`).
+Points in this game our studio does not make, described soberly in the other files with a clean replacement: drinking vodka and trading alcohol and cigarettes (`02`, `03`), drugs as the usual find (`02`), a drawing of a woman in underwear on the cell wall (`04`), pigs as cargo (`02`), a state lottery in the newspaper (`03`, `11`), beating a prisoner (`05`, `11`).

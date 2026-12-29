@@ -79,7 +79,7 @@ The best of these stories are told without a text: three businessmen dead on one
 
 | Character | Looks | Personality and habits | Role | What makes them memorable |
 |---|---|---|---|---|
-| The janitor (you) | hard hat over the eyes, dungarees, orange gloves and boots; man or woman, colours of your choice | silent; name is the player's, age drawn at random, from 16 up | cleans, dies, is replaced | no face, no rights, still proud |
+| The janitor (you) | hard hat over the eyes, dungarees, orange gloves and boots; man or woman by chance (v0.51, July 2015), colours of shirt and overalls of your choice (099) | silent; name is the player's, age drawn at random, from 16 up | cleans, dies, is replaced | no face, no rights, still proud |
 | The janitor of the Shadow Warrior level | same | talks, jokes about body parts, curses when things fall over | the only speaking one | some miss him in the main game (P55, N214) |
 | Bob | known from notes and from a soft toy with a detachable mop | collector, killer, regretful | hidden main character | the only person with a past; players defend him as "just quite misunderstood" (P644) |
 | Dave | a body in a locked room | none | victim | you have probably burned him before you learn who he was |

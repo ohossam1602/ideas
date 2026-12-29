@@ -16,7 +16,7 @@ The voices in an invented language are the strongest part of the sound. The musi
 | Radio | two stations with about three or four pieces, folk songs in modern form, among them "In the Field a Birch Tree Stood" (translated) and "Oh, It Is Not Evening" (translated) | P289, P92, P273 |
 | End | a modern version of the Polovtsian song from the opera "Prince Igor" runs with the last slides | P289 |
 
-**Style.** Slavic folk tunes with electronic sound for the radio; slow, dark, low-key pieces for the work. A critic compared the night drives with the mood of "The X-Files" (GamingTrend).
+**Style.** Slavic folk tunes with electronic sound for the radio; slow, dark, low-key pieces for the work. A critic says that the music "spurs intrigue" and is like something out of the "X-files"; he had just been called out for a night drive (GamingTrend).
 
 **Where it comes from.** The music is licensed; people who publish videos must switch music and radio off (PCGamingWiki). A Japanese player recognised free stock pieces "without unity" (P295, translated). In the test version there were Cossack songs that are missing in the finished game, and one player was angry about it (N19).
 
@@ -41,7 +41,7 @@ The voices in an invented language are the strongest part of the sound. The musi
 
 | Sound | Job in play | Source |
 |---|---|---|
-| Telephone in the office | calls you to a mission; five minutes to answer | N191, wotpack.ru |
+| Telephone in the office | calls you to a mission; five minutes to answer (one player names three), after that "GAME OVER" (`01`, section 1) | N191; wotpack.ru; N40 |
 | Alarm at the post | raid begins | P694 |
 | Loudspeaker of the commissioner | tells the next step in training | Steam news |
 | Bell | end of the working day | Steam news, 2023-10-26 |
@@ -73,7 +73,7 @@ Separate sliders for master, effects, voices, surroundings, music, radio and sir
 
 ## 8. How sound helps the game
 
-1. It cuts the day into parts: morning voice, car, stamp, bell, night.
+1. It cuts the day into parts: morning voice, engine of the next car, telephone, bell, night. (Whether the stamp has a sound of its own is not said anywhere we looked.)
 2. It breaks routine. After ten quiet minutes the telephone or the alarm works like a jump.
 3. It gives poor pictures depth: stiff faces are forgiven because the voice acts.
 4. It makes the drive to a night mission the most exciting drive: dark road, radio, engine, "the evening ambiance" (GamingTrend).

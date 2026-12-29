@@ -345,3 +345,10 @@ To do: put the facts below into 01/02/03/04/05/07/09, mend quotes list, write 12
 ## STATE OF THE FINISHING WRITER (2026-12-25, about 10:45)
 
 Done: files 00-12 and images/index.md complete; 100 pictures; `gm check` complete; `gm quotes` three items left, all screen texts seen in pictures (086, 007, 062). Both advisor turns used; their points are worked in. Do not queue for the advisor again. Numbers for Micros, Varila, Sina and revolver stay listed as missing in 12 (two-guide limit on steamcommunity).
+
+## REPAIRS AND CHECKS OF 29 DECEMBER 2026
+
+- First repair: all 9 gaps of `checks/005-1.md`. Check round 2: 9 new gaps (`checks/005-2.md`), all mended in the second repair. Check round 3: PASS (`checks/005-3.md`); its 6 exact corrections were put in afterwards.
+- No web page could be opened from that work place; everything rests on the saved pages, news, reviews and pictures.
+- Left as they are, from the "Small things" of round 3: P943 (October 2026) writes that letting pleading people in brings far more money than refusing them (`01` section 3 says "sometimes with money"); Polygon also calls it far too easy to be caught with a bribe; N916 and P992 could be counted for motion sickness too; a colleague's rank seems to follow his level (picture `077`, a guess).
+- Still open for lack of a page: see the lists "Pages that would be needed" at the end of `checks/005-2.md` and `checks/005-3.md`.

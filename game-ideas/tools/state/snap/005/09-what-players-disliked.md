@@ -2,18 +2,33 @@
 
 **What this rests on.** 960 negative and 998 positive Steam reviews with usable text, all read (March 2023 to December 2026). Counts are our own while reading, so close, not exact; *word search* is a second count by computer. Many positive reviews complain too; these are counted apart. N = negative review, P = positive review, "helpful" = marks by other players. Translated quotes are marked. The press stands at the end.
 
+**Test of these counts (29 December 2026).** Every fifth negative review (N5, N10 to N960, 192 reviews) was read again and sorted anew; for points 6, 7 and 8 all passages with the right words in about a dozen languages were read as well (*recount*).
+
+| Point | First count, of 960 | In the sample, of 192 | That would be, of 960 | Result |
+|---|---|---|---|---|
+| 1 Repetition | 239 | 50 | about 250 | holds |
+| 2 Bugs | 231 | 45 | about 225 | holds |
+| 3 Driving | 127 | 23 | about 115 | holds |
+| 4 Fights, attacks | 110 | 24 | about 120 | holds |
+| 5 Story | 95 | 20 | about 100 | holds |
+| 6 Errands, idle colleagues | 87 | 12 | about 60 | too high: people who name both were counted twice. Recount: at least 54 |
+| 7 Price | 79 | 27 | about 135 | too low. Recount: at least 102 |
+| 8 Unexplained results | 73 | 8 | about 40 | a little high. Recount: at least 52 |
+
+A sample of this size can miss by 3 to 6 in a hundred reviews. A recount by words misses who says it without the usual words, so "at least". By the new figures the price would stand fifth, before story and errands; the numbers of the points stay as they are because the other files point to them.
+
 ## Overview
 
-| Rank | What | Of 960 negative | Of 998 positive |
+| No. | What | Of 960 negative | Of 998 positive |
 |---|---|---|---|
 | 1 | The work repeats itself | about 239 | about 85 |
 | 2 | Bugs, crashes, lost progress | about 231 | about 50 |
 | 3 | Cars drive badly | about 127 | about 35 |
 | 4 | Weak fights, too many attacks | about 110 | about 75 |
 | 5 | Thin story, choices without weight | about 95 | about 55 |
-| 6 | I must do everything myself: errands and idle colleagues | about 87 | about 22 |
-| 7 | Price against content | about 79 (and 34 "too short") | few |
-| 8 | Nobody tells me what was wrong | about 73 | about 15 |
+| 6 | I must do everything myself: errands and idle colleagues | at least 54, about 60 | about 22 |
+| 7 | Price against content | at least 102 (and at least 45 "too short") | about 49 |
+| 8 | Nobody tells me what was wrong | 52 to 73 | about 15 |
 | 9 | Runs badly for its look | about 70 | about 45 |
 | 10 | Updates that hurt, endless mode missing at first | about 53 | about 30 |
 | 11 | No saving inside the day | about 28 | about 13 |
@@ -71,7 +86,7 @@
 ### 6. I must do everything myself: errands and idle colleagues
 
 - **What exactly:** you pay five men who stand, smoke and watch while you unload, drive prisoners, bring goods, buy knives, chase runners. Every evening the same drive to camp, police base and shop.
-- **How often:** about 45 for forced trips and about 42 for useless colleagues of 960; about 22 positive ones. The review with the most agreement among the negative ones that we read says it (N123, 254 helpful).
+- **How often:** at least 33 of 960 for forced trips and at least 28 for useless colleagues, together at least 54 different reviews, because several name both (recount; the sample gives about 60); about 22 positive ones. The review with the most agreement among the negative ones that we read says it (N123, 254 helpful).
 - **Reason behind it:** the player is called commander but works as a porter. The upgrades of the crew only help in raids (N356, translated). The second most helpful positive review laughs about the same thing: he alone works at the whole post and the wages of his men come out of his pay, "very un-communist" (P20, 629 helpful, translated).
 - **Quotes:** "Why do I hire all these staff and I have to drive everywhere myself and chase everyone myself?" (N123). "i just want to stay at my post and have the events come to me" (N18). "please add a new guard u can hire that does all this for me" (N755, 30 helpful).
 - **What changed:** since 14 December 2023 the campaign has fast travel (Steam news), which shortens the drives; the wish for a helper who does the errands still comes in 2025 (N755).
@@ -79,16 +94,16 @@
 
 ### 7. Price against content
 
-- **What exactly:** 30 dollars for one campaign of 10 to 15 hours, simple graphics and faults. In February 2024 the price rose from 20 to 30 dollars.
-- **How often:** about 79 of 960; "too short" about 34, most of them in the first year.
-- **Reason behind it:** players compare with "Papers, Please" (10 dollars) and with other simulations. Nearly all say "good on sale".
-- **Quotes:** "Clunky, rusty, ugly, overpriced, repetitive" (N592). "they raised the price to justify more content" (N922).
+- **What exactly:** 30 dollars for one campaign of 10 to 13 hours, simple graphics and faults. In February 2024 the price rose from 20 to 30 dollars.
+- **How often:** at least 102 of 960 call it too dear or not worth its price (recount; the sample gives about 135). "Too short", or too little content: at least 45, 32 of them in the first year. About 49 of the 998 positive reviews also say too dear or only on sale.
+- **Reason behind it:** players compare with "Papers, Please" (10 dollars) and with other simulations, and reckon in hours: 20 dollars for 12 hours (N123). What they conclude differs: 23 of the 102 say wait for a sale or do not buy at full price (N163, N542, N760), about 20 name the price they would pay, mostly 5 to 15 dollars (N54, N350, N569), and 14 do not find it worth even the reduced price (N451, N519, N541).
+- **Quotes:** "Clunky, rusty, ugly, overpriced, repetitive" (N592). "Only get this game on sale, otherwise you're just being ripped off for full price" (N760). "they raised the price to justify more content" (N922).
 - **For a new game:** 15 to 20 dollars on PC; on phones a free first week and one purchase. Never raise the price without a clear new chapter.
 
 ### 8. Nobody tells me what was wrong
 
 - **What exactly:** the game reports only a partial success (N932) or takes money, but not which stamp, date or window. Rules like "more than three technical defects" (translated, `070`) are unclear (is a missing roof one? P992, translated).
-- **How often:** about 73 of 960 and about 15 positive ones.
+- **How often:** at least 52 of 960 (recount: results that are wrong or not explained), 73 in the first count, which also took in complaints that a small miss costs too much; about 15 positive ones.
 - **Reason behind it:** the result card names the line, not the place, and must be opened with F1, which many never learn.
 - **Quotes:** "The game shouldn't require the player to reverse engineer its systems just to perform a routine inspection correctly" (N932). "each time I am left wondering how I could do better" (N92). "Sometimes it's unclear why your answer is marked wrong" (P694, 82 helpful).
 - **For a new game:** after each car a picture of the missed thing with a circle round it. A practice yard where you can repeat this car.
@@ -126,6 +141,7 @@
 
 - **What exactly:** swaying view in cars, narrow field of view (70 at most), quick turns; strong violet light in the dark.
 - **How often:** about 20 of 960, about 8 positive; some gave the game back (N498, P613).
+- **Why:** the picture moves while the player sits still. Those who write about it blame driving with a field of view that cannot be widened (N498), camera moves that the game forces on them (N179, translated) and long first-person play (N814, translated). The eyes tire for another reason: the search means staring for minutes into a strong violet spot (N105: 30 minutes at most, translated; P766).
 - **Quotes:** "the driving creates alot of motion sickness" (N498). A Russian player can stand 86 minutes at most (P953).
 - **For a new game:** wide view, calm camera, choice of lamp colour and strength from the first day.
 
@@ -141,6 +157,7 @@
 
 - **What exactly:** everything is bought after one or two weeks; the post looks nearly the same; a larger post costs more every night.
 - **How often:** about 12 of 960 and about 22 of 998.
+- **Why:** income grows with rank, but there is little to buy, and nothing on the shopping list makes the check itself easier or different: "you get an extra space so you don't have to hassle that often to deliver prisoners" is how one player sums up the use of upgrades (N396).
 - **Quotes:** "money doesn't buy anything worthwhile" (N396). "The checkpoint barely changes with each upgrade and looks the exact same" (N148). "You have no incentive to progress your outpost in the campaign" (P710, because it is lost at the end).
 - **For a new game:** upgrades that change the work (a ramp, a scale, a second lane) and things for the heart (paint, garden, dog).
 
@@ -156,6 +173,7 @@
 
 - **What exactly:** co-op is wished for since 2023 and still in work; the add-on moved from late 2025 to 2026 and has no date now.
 - **How often:** co-op about 10 negative and 45 positive reviews; add-on about 9 and 14.
+- **Why:** two reasons for company: friends ("I play most of my games with friends", and a second pair of eyes so that nothing is missed, P481), and the dull stretches, which are worse alone (N828, N948, both translated). The late add-on hurts because it was to be the cure for the old loop (N505) and because the price had gone up without new content (N922).
 - **Quotes:** "kinda wish there was co-op" (P481, 126 helpful). "this mythical DLC" (N922).
 - **For a new game:** two people at one bay (one at the papers, one at the car) is the natural form. Announce only what is nearly finished.
 
@@ -163,6 +181,7 @@
 
 - **What exactly:** invented language that some find tiring, the same few speakers, cheerful goodbyes after sad stories.
 - **How often:** about 10 of 960, about 6 of 998. Many more love it (`08`, point 5).
+- **Why:** whoever does not follow the language must read subtitles while driving or checking (N31), and few speakers for hundreds of drivers soon sound the same (P155: probably three voices in all).
 - **Quotes:** "why cant it be full english" (N825).
 - **For a new game:** choice of language, more speakers, more lines.
 
@@ -177,6 +196,7 @@
 | First chase in training | too many keys at once | N53 |
 
 - **How often:** about 25 of 960.
+- **Why:** these missions turn the rules of the bay round. There you may take your time and no single mistake is the end; here a clock runs ("The faux pressure of a timer on every mission", N344), one step too many means doing it again, and nothing is saved in between. They also ask for skills the game never trained: a player asks why a border guard must play detective (P389), another dreaded the missions because they are not optional (P347).
 - **For a new game:** each special mission needs a second way through and a skip after two failures.
 
 ### 19. The violet lamp makes the search too easy
@@ -191,6 +211,7 @@
 
 - **What exactly:** some see the game as mockery of communism, others as praise of a police state; an angry letter is felt as moral blackmail (N356, P827); a player from Austria finds it "very wrong bringing people to labor camps everyday" (P548, a positive review).
 - **How often:** about 16 of 960.
+- **Why:** the invented state is close enough to real ones to be read as a verdict on them (N60, N915, both translated), and the player is made to serve it. The letters add blame for following the rule he was given (N356, P827, both translated).
 - **For a new game:** an own invented world with its own reasons; work that helps people.
 
 ## Bugs that players name most
@@ -233,7 +254,7 @@ Reading: in the first two hours technique and driving decide; between six and fi
 | Movies Games and Tech 6.5 | attacks so frequent that they become "a chore" |
 | GamingTrend 85 | the murder ends with a "blatantly incriminating note" |
 | GamesCreed 3.5/5 | music repeats; door animations |
-| Sector.sk 7.5 | dated picture, dark cars, only men, small faults cost money |
+| Sector.sk 7.5 | dated picture, insides of the cars not clear enough to see, only men, a missed small thing costs money |
 | Jump Dash Roll 8 | story and moral choice lack depth |
 | CrazyGameCommunity 8 | slows down after the first hours; console features unused |
 

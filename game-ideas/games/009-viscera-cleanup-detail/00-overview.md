@@ -17,6 +17,8 @@ A hero has saved a space station and left; now you, the janitor, come in with a 
 | Team | three brothers: Nolan (design, programming, 3D, art), Arn (design, art, animation, all sound and music), Logan Richert (design, programming, scripting) | runestorm.com/about |
 | Engine | Unreal Engine 3 (UDK) with PhysX | Wikipedia, PCGamingWiki |
 | Platforms | PC and Mac. No console, no phone version. Runs on Steam Deck with some trouble (N885) | Steam, reviews |
+| Limits of the Mac version | no Steam achievements, no Workshop, no multiplayer through Steam (only by direct address with opened ports), no play between Mac and Windows, no echo in the levels | Steam store page; Steam news, 2017-01-27; PCGamingWiki |
+| System requirements (PC, minimum) | 2.4 GHz two-core processor, 4 GB memory, graphics card with 512 MB (GeForce 8800 GT or Radeon HD 3870), 5 GB disk space | Steam, 2026-12-25 |
 | Price | 12.99 USD, on the day of reading 3.89 | Steam, 2026-12-25 |
 | Add-ons | House of Horror 2.99 USD, The Vulcan Affair 2.99 USD, soundtrack free | Steam, 2026-12-25 |
 | Side games | Santa's Rampage (2.49 USD alone) and Shadow Warrior version; both free for owners | Steam, 2026-12-25 |

@@ -8,7 +8,7 @@ All pages were read on 2026-12-25 with the shared fetch tool, which keeps to rob
 |---|---|---|
 | `_work/steam/store.md` | https://store.steampowered.com/app/756800/ | name, developer, publisher, genres, Metacritic 77, recommendations, players in the game |
 | `_work/steam/news.md` | https://store.steampowered.com/news/app/756800/ | 109 announcements and patch notes: features, dates, changes |
-| `_work/steam/achievements.md` | https://steamcommunity.com/achievements/756800 | the achievements |
+| `_work/steam/achievements.md` | https://steamcommunity.com/achievements/756800 | the first 26 achievements with Steam's own shares |
 | `_work/steam/review-history.tsv` | https://store.steampowered.com/app/756800/ | positive and negative reviews per period |
 | `_work/reviews/` | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ (Valve's review interface, fetched by the central collector) | 2,007 reviews fetched, 1,958 with usable text (960 negative, 998 positive), all read; sample from ten periods |
 
@@ -51,7 +51,7 @@ All pages were read on 2026-12-25 with the shared fetch tool, which keeps to rob
 | https://www.gamingnexus.com/Article/16306/Contraband-Police/ | page needs JavaScript: nothing read; its score and line come from OpenCritic |
 | https://www.thumbculture.co.uk/contraband-police-ps5-review | press review PS5 (22 Nov 2025) by a police detective; PS5 pictures, weight rule |
 | https://www.crazygamecommunity.it/cgcreviews-contraband-police/ | Italian press review, 8/10 (9 Nov 2025) |
-| https://www.sector.sk/recenzia/38643/contraband-police.htm | Slovak press review, 7.5; fallen colleagues, dark interiors |
+| https://www.sector.sk/recenzia/38643/contraband-police.htm | Slovak press review, 7.5; green and red stamp, fines for a wrong decision, fallen colleagues, insides of cars hard to see |
 | https://oyungezer.com.tr/inceleme/contraband-police-inceleme | Turkish press review, 8/10 (27 Mar 2023) |
 
 ## Guides, walkthroughs, databases and the encyclopedia
@@ -68,10 +68,10 @@ All pages were read on 2026-12-25 with the shared fetch tool, which keeps to rob
 | https://kosgames.com/contraband-police-achievement-guide-100-endless-mode-updated-41815/ | 14 secret documents, 8 money crates, road blocks, pleading visitors with names and dates, sniper rank, trade goods |
 | https://steamah.com/contraband-police-all-road-blocks-locations-guide-unstoppable-achievement/ | six fallen trees and their days |
 | https://steamah.com/contraband-police-tips-for-saving-money-and-better-inspector/ | money tips, ambush, pistol, upkeep |
-| https://steamah.com/contraband-police-basic-gameplay-tips-guide/ | basic tips: runners, snake on tyres, prices |
+| https://steamah.com/contraband-police-basic-gameplay-tips-guide/ | basic tips: lever right after the decision, runners, 100 dollars for a shot driver (March 2023), snake on tyres, prices |
 | https://steamah.com/contraband-police-hidden-treasure-locations-guide/ | hidden stashes |
 | https://steamah.com/contraband-police-all-vehicle-types/ | vehicle types (very short) |
-| https://www.wemod.com/cheats/contraband-police-trainers/achievements | all 93 achievements with the share of players |
+| https://www.wemod.com/cheats/contraband-police-trainers/achievements | all 93 achievements with the share of players in whole numbers (used where Steam's own share was not saved) |
 | https://steamcommunity.com/app/756800/guides/?browsefilter=toprated | list of Steam guides |
 | https://en.wikipedia.org/wiki/Contraband_Police | developer, publisher, engine, release dates, quotes of the press |
 | https://www.pcgamingwiki.com/wiki/Contraband_Police | engine, settings, controller, requirements, no colour-blind mode |
@@ -265,6 +265,10 @@ The pictures were taken from these pages (credited the same way in `images/index
 |---|---|
 | Names of seven of the ten Inspector ranks, the price of each level of each post part, the full list of the more than 20 entry rules | Steam news and patch notes, the maker's site, achievements, guides, reviews, web search |
 | English titles of chapters 4 to 8 | guides, store pages, news, web search (translated from the Russian walkthrough instead) |
+| What the police cars cost to buy, what it costs to hire an officer (his daily wage is known, see `03`) | Steam news, all saved guides, press reviews, 1,958 player reviews |
+| What lifts the pay for a perfect check from 160 to 200 dollars; how high the fine for a noticed bribe is; how many hours of sleep fill the perception bar; whether killing a driver or a policeman ends the game in the present version (the sources differ, see `01`, section 1) | all saved guides, Steam news, the makers' answers, 1,958 player reviews; two web searches on 2026-12-29 gave titles only |
+| Where the stamps lie, their key or button, a picture of a stamped passport; the default key for crouching | all saved guides, PCGamingWiki, press reviews, Steam news, player reviews, all collected pictures; web search gave titles only |
+| The true days of the pleading visitors: three guides give three different answers (see `02`, section 13) | KosGames, SteamAH, P131, Steam news |
 | Numbers for the police cars Micros, Varila and Sina and for the revolver; the guide to all vehicles and weapons stayed paused | Steam guides 2949105071 and 3207360686 |
 | Price of the Collector's Edition | shop page at relicrunners.com (paused on each try), web search |
 | A complete list of cargo items; the full texts of the colleagues' stories | news, guides, reviews |
@@ -276,4 +280,5 @@ The pictures were taken from these pages (credited the same way in `images/index
 
 - Player reviews were read by the writer of the first draft (all 1,958 with usable text). Review numbers in the manual (N or P) are our own numbering of that sample.
 - Figures taken from a player's guide carry that guide's number and are older than the latest patches.
+- On 2026-12-29 the manual was checked and repaired from the saved pages, reviews and pictures alone; no web page could be opened that day. Prices, scores and shares keep the date they were read on.
 - Statements about the look come from the pictures in `images/`. Text on the screen in Russian was translated by us and is marked "(translated)".

@@ -301,3 +301,16 @@ DONE by 09:42: facts of Steam guide 332986059 and the wiki page on efficient cle
 
 ## FINISHED (2026-12-25, third teammate)
 Advisor asked once ("before handing in"); its list mended (file 10 claims checked against saved store pages, 07 report wording, name-chip exception, level goals from G2, kinds/date in images/index.md, source lines). check: form complete, 100 pictures. quotes: the 6 left are texts read from pictures (verified by viewing them). Nothing more to do; do not fetch further Steam guides or wikiwiki.
+
+## SECOND REPAIR (2026-12-29)
+Exactly the five gaps, the corrections and the small things of the second check; no page opened, no web search. Changed, with the source looked at:
+- SCORING RULE (01, 02, 03, 09, 12, picture 042): basic duties lead to about 100%, zones + name chips + reports are a bonus on top; exception: capsules of Cryogenesis. Sources: TV Tropes "Gameplay Grading" and "Guide Dang It", Wikipedia (gameplay: "secondary bonus tasks"), Japanese wiki FAQ (zones = second aim, bonus; all aims together above 100%), N532, N232, P159, P752, N987, P930, patches v0.30, v0.37, v0.42. "70 to 80%" is only P141's word on beginners; P177 gives no figure. P574 tells the same as P141 without a figure. Exact weights: not found.
+- N545: 76% and "demote", which would fit Wikipedia's 75% better than the 80% of G1 and P883 (now in 12).
+- WAY BACK AFTER CLOCKING OFF: a save made in the level beforehand (G1 "Spring Fresh", P314, N112); N187 did not know it (01, 09).
+- PICTURE 076: two living sharks at the far right, seen enlarged; fins + reddish shape before each (index, keep.txt, 04). Picture 073: wood chipper confirmed by G1 and patch v1.135, "guess" taken out. keep.txt line of picture 101 brought into line with the index.
+- PAR TIME follows the number of players (v0.33), allowance setting (v0.32), no help for Ubermensch (v0.37), report forms in speed mode (v0.70): 02, 03, index 101. Cryogenesis 1:34:07 stands already in G1's list, and v1.092 raised that level's time, so the table's value may be old; 1:24:45 in picture 101 can't be turned into a rule per player.
+- MAC LIMITS (00, 02, 09): store text, Steam news 2017-01-27, PCGamingWiki. PC system requirements into 00 (store text).
+- Small: autosave v0.26, apart from the other files v0.46; "Gamepad support for walking" v0.27; four OR MORE friends (P467); man/woman by chance (v0.51); crack in space-time (G1); N198 = advice, N921 = loss; review shares by year 90/86/88% (review-history.tsv); peaks in Steam Charts marked as guess; 100 pictures.
+
+## LAST CHECK (2026-12-29)
+Check 3: PASS. Its five exact corrections are in: 03 "Collections" (fired limit 80% or 75%), 09 (N983 in place of N712), captions of 011 (eight-sided door), 019 (helmets differ, no choice of helmet found) and 099 (only "Pickup Highlighting" is on in the picture); the three captions also in keep.txt. Left as they are, no gap: which side the Japanese FAQ counts a level's special duty on; the red score 17189 in picture 101 is no per cent and no saved source says what it counts; 37 of 51 is 72.5%, Steam's table cuts to 72.

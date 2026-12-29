@@ -26,8 +26,9 @@ All amounts are the game's own dollars, if not marked USD. Sources in brackets; 
 | Cost | Amount | Source |
 |---|---|---|
 | Upkeep of buildings, wages, cars | every night, see next table | `077`, `078` |
-| Wrong decision | fine; players saw up to 320 | N89 |
-| Killing an innocent person | 500 in 2023 | N33, itemlevel.net |
+| Wrong decision (wrong stamp, wrong arrest) | fine; seen: 100, 130, 160, 250, up to 320, and 400 for a smuggler let through; all cases in `01-gameplay.md`, section 3 | N666, N599, N896, N392, N89, P239 |
+| Killing an innocent person | 500 in March 2023; 200 for a man run over in October 2025 | N33, itemlevel.net; N745 |
+| Killing a smuggler, a runner or a prisoner | nothing since 24 March 2023 (before that 100, as for a civilian), but he brings no money at the Labor Camp any more | Steam news; SteamAH, 2023-03-14; P295 |
 | Hitting a chicken | 20 (P272) | |
 | Car repair | 50, whatever the damage | P63, PLITCH blog |
 | Visit of Vlad | 200 (`075`) | |
@@ -80,7 +81,7 @@ There are no daily tasks, no season pass, no log-in presents and no energy limit
 
 ## 5. The grind
 
-- The same drives every evening: Labor Camp, Police Base, Vlad, home. About 45 of the 960 negative reviews we read name these trips as the main annoyance. Fast travel reached the campaign on 14 December 2023 (Steam news), so the earliest reviews had to drive all of it.
+- The same drives every evening: Labor Camp, Police Base, Vlad, home. At least 33 of the 960 negative reviews complain about these forced trips (recount of 29 December 2026; the first count while reading said 45). Fast travel reached the campaign on 14 December 2023 (Steam news), so the earliest reviews had to drive all of it.
 - Achievements that need luck (Animal Virus, summit event, five interventions per campaign but 15 wanted) drive collectors to 130 hours (P295, P377). "Do not play it for achievements" (N923).
 - Because the game saves once a day and the campaign's cars are fixed, repeating a day is a common trick: restart, and you already know which car is the smuggler (GamePretty, GameGrin).
 
@@ -88,7 +89,7 @@ There are no daily tasks, no season pass, no log-in presents and no energy limit
 
 | Hole | What happened |
 |---|---|
-| Take the bribe, stamp, then shoot the smuggler and collect the goods | "Please never fix this. It's hilarious." (P454) |
+| Take the bribe, give the green stamp, then shoot the smuggler and collect the goods | "Please never fix this. It's hilarious." (P454, December 2024). Still possible in August 2026 (P909). One player adds it up: 600 and more per bribe against 200 for a perfect check and a little over 200 for the prisoner (P89, translated) |
 | Lorry across the exit | saves the chase and the broken gate |
 | Collect all 22 hidden things on day 3 while the clock stands still | 3,800 extra (SteamAH) |
 | Endless money by trading with Vlad or drivers | closed in October 2023 and June 2025 (Steam news) |
@@ -110,7 +111,7 @@ Our lesson: allow the funny ones, close the ones that empty the economy.
 - No hint which detail was wrong, only that something was wrong (P694, P239).
 - A ransom of 500 for a police transport against 200 for a perfect check (P63).
 - Money without use later: "money doesn't buy anything worthwhile" (N396).
-- Full price of about 30 USD for one campaign of 10 to 13 hours: about 79 negative reviews.
+- Full price of about 30 USD for one campaign of 10 to 13 hours: at least 102 of 960 negative reviews complain about the price (`09`, point 7).
 
 ## 8. How the makers earn
 

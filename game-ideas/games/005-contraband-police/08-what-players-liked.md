@@ -2,6 +2,8 @@
 
 **What this rests on.** We read 1,958 Steam reviews with usable text: 998 positive (median 14.8 hours played when written) and 960 negative (median 6.4 hours). Dates: March 2023 to December 2026, about 30 languages. Numbers after "How often" are our own count while reading, so they are close, not exact; *word search* is a second count by computer over all collected texts. P and N numbers are our own numbers for the reviews (no names are kept). "Helpful" is the number of players who marked the review as helpful. Quotes from other languages are translated and marked.
 
+**Test of these counts (29 December 2026).** Every tenth positive review (P5, P15 to P995, 100 reviews) was read again and sorted anew. In this sample point 1 stands in 27, point 2 in 17, point 3 in 14, point 4 in 13 and point 5 in 9 of 100. The first count gives 23, 13, 11, 10 and 9 of 100. A sample of this size can miss by 6 to 9 in either direction, so the first count holds; if anything it is a little low.
+
 On Steam 95 % of 26,304 reviews are positive (2026-12-25), so the likes below outweigh the dislikes in number; the two files hold the same number of reviews only because we collected them that way.
 
 ## Overview
@@ -46,7 +48,7 @@ On Steam 95 % of 26,304 reviews are positive (2026-12-25), so the likes below ou
 - **How often:** about 105 of 998, often as a little story or joke. The most helpful review of all is one of them.
 - **Reason behind it:** real power over small things, no scolding, clear consequences. Players write their own comedy.
 - **Quotes:** a man with cancer medicine had a passport "expired by 1 day so i slashed all of his tires" (P257, 922 helpful). "I thought I was a good man. It turns out, I'm the kind of man to sell his soul for a totalitarian regime." (P420, 76 helpful).
-- **For a new game:** let rules meet each other freely (whoever wears handcuffs can be delivered, even a colleague, picture `009`). Give several honest styles of playing: helpful, exact, greedy, show-off, each with its own reactions.
+- **For a new game:** let rules meet each other freely. In this game a colleague could once be delivered to the Labor Camp like a prisoner (picture `009`); the makers ended that on 25 November 2024 ("Blocked the ability to send companions to the Labor Camp", Steam news). As an idea such a harmless joke may stay. Give several honest styles of playing: helpful, exact, greedy, show-off, each with its own reactions.
 
 ### 4. A story with two sides
 
@@ -114,7 +116,7 @@ On Steam 95 % of 26,304 reviews are positive (2026-12-25), so the likes below ou
 
 ### 12. Calm work without a clock
 
-- **What exactly:** nobody loses points for slowness; the day can last up to 75 minutes.
+- **What exactly:** no car has a time limit and nobody loses points for slowness; the day can last up to 75 minutes. Slowness has a price all the same: whoever still checks cars late at night may get little or no sleep and then lacks the comparing tool the next day (P222; `01`, section 2). The missions do have clocks (`01`, section 1).
 - **How often:** about 35 of 998.
 - **Reason behind it:** many come home tired and want order, not stress.
 - **Quotes:** "feeling a lot less stressful as you can adjust the amount of time you get each day" (P135). "a great way to shut off your brain and just inspect to your hearts delight" (P874).
@@ -149,13 +151,13 @@ On Steam 95 % of 26,304 reviews are positive (2026-12-25), so the likes below ou
 | Source | Praise |
 |---|---|
 | Polygon, 2023-05-03 | "a little janky but deeply compelling"; it is "weirdly soothing to scan over a guy's car and search for hidden goodies" |
-| GamingTrend 85/100, 2023-05-20 | humour (alcohol in drums of nuclear waste), night drives, the crayon letter |
+| GamingTrend 85/100, 2023-05-20 | humour (alcohol in drums of nuclear waste), a night call with radio and engine sound, the crayon letter |
 | Jump Dash Roll 8/10, 2023-03-14 | "incredibly satisfying to turn smugglers' cars into scrap" |
 | Oyungezer 8/10, 2023-03-27 | "once you start you do not get up easily" (translated) |
 | Gaming Professors 8.5/10, 2023-06-06 | atmosphere and sound (excerpt on OpenCritic) |
 | Gaming Cypher 9/10, 2023 | "extremely addictive and is akin to a puzzle game" |
 | CrazyGameCommunity 8/10, 2025-11-09 | the search with the violet lamp becomes "almost a ritual" (translated) |
 | Gaming.net 8/10, 2026-07-21 | picture of the 1980s, deduction |
-| Thumb Culture (Platinum), 2025-11-22 | written by a real police detective; two sides and grey mood |
+| Thumb Culture (Platinum), 2025-11-22 | the reviewer, a police detective by trade, praises the atmosphere (the "grey weariness" of colours and sound), the three modes and above all the murder task |
 
 Players and press agree on the checking, the search and the mood. The press speaks more about atmosphere and letters, the players more about jokes, perfect checks and the endless mode.

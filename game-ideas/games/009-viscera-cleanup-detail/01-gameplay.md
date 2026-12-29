@@ -10,22 +10,26 @@ Every rule and system as far as it could be found. The game itself could not be 
 
 The place should be as if nothing had happened. There is no enemy, no health bar, no game over and (in the normal mode) no clock. You end the job yourself at the clocking machine near the start.
 
-**What counts** (starts at 0%, may fall below zero):
+**What counts** (starts at 0%, may fall below zero; bonus = extra marks on top of the basic duties, explained below the table):
 
 | Duty | How it is judged |
 |---|---|
 | Blood, slime, soot, paint, sand | every stain, also on ceilings and in vents |
 | Bodies, parts, casings, litter, broken glass, dead robots | must be burnt or thrown out |
 | Bullet holes, burn marks, lightning scars | must be welded shut |
-| Crates, barrels, bottles, medical waste | must stand inside the painted zone, labelled Crates, Barrel, Nitrogen, Med-Waste or Signs: the middle of the thing inside, upright (cubes and twelve-sided boxes may lie; Japanese wiki) |
+| Crates, barrels, bottles, medical waste | bonus for each one that stands inside its painted zone, labelled Crates, Barrel, Nitrogen or Med-Waste: the middle of the thing inside, upright (cubes and twelve-sided boxes may lie; Japanese wiki). Only the freezer capsules of Cryogenesis are a basic duty |
 | First-aid stations | must be full; two missing kits make 99% out of 100% |
 | Special duty of the level | seeds, guns, slogans, nests, incubators, crystals (02) |
 | Used buckets and bins | burn them. Unused ones, lamps and signs: neutral for P141 (the sniffer stays silent), to be burnt as well for P930 |
-| Name chips of the dead (P.I.D.) | put them into the clocking machine: extra marks. One lies beside every body that is mostly whole, except in The Vulcan Affair (Steam guide 332986059) |
-| Reports | tick the kinds of incident, count dead aliens, casings, holes and burnt things, tick every cause of death (24 to choose from, 07): extra marks. Not punished when left empty (v0.42) |
+| Name chips of the dead (P.I.D.) | bonus: put them into the clocking machine. One lies beside every body that is mostly whole, except in The Vulcan Affair (Steam guide 332986059) |
+| Reports | bonus: tick the kinds of incident, count dead aliens, casings, holes and burnt things, tick every cause of death (24 to choose from, 07). Not punished when left empty (v0.42) |
 | Company goods | taking home or burning welder, radio and some other goods, or a written complaint, costs marks (TV Tropes, P141, Japanese wiki) |
 
-Cleaning alone gives 70 to 80%. Below 80% you are fired and your office is emptied (Wikipedia says 75%); from 95% the level counts as done; above 100% you become Employee of the Month (table with sources in 03). Nothing in the level tells you how far you are.
+**Basic duties and bonus.** The basic duties (dirt, bodies, rubbish, used buckets and bins, holes and scars, first-aid stations, the special duty of the level) lead from 0 up to about 100%. Zones, name chips and reports are a bonus on top: they lift a good job above 100% and make up for small things one missed (TV Tropes; Wikipedia; Japanese wiki; P159). So a place can be passed without one stacked crate: "only the clean up of viscera and trash as well as the fixing of the map's broken pieces is needed in order to complete a site with a passing grade" (N532, 109 hours). N232 (54 hours) decided so: "I will only go for 95% and never bother with crates and barrels again". The one exception found is Cryogenesis, where all freezer capsules must stand in their zones for 100% (TV Tropes; patches v0.30 and v0.37). The exact weights of the duties were not found.
+
+**What beginners get** (their experience, not the rule): those who only wipe and burn end at 70 to 80%, sometimes lower, because they do not know of bullet holes and first-aid kits (P141); others, sure that the place was clean, got 68 to 76% (N136, N545, N886, N983).
+
+**The marks.** Below 80% you are fired and your office is emptied (Wikipedia says 75%); from 95% the level counts as done; above 100% you become Employee of the Month (table with sources in 03). Nothing in the level tells you how far you are. A way round it: save in the level, clock off, read the percentage in the office, load the save and go on (P314; Steam guide 332986059).
 
 **Dying** is possible: explosion, sand pit, airlock, guns, lift, sharks, trapdoors, a fall, a friend. A new janitor appears at once, nothing done is lost, but your own remains must be cleaned away too.
 
@@ -50,7 +54,7 @@ Everything loose is a physical object with weight and swing. A click picks up an
 Up to about six body parts, or hundreds of casings. Overfull bins lose things on every bump. In the fire a bin can be tipped out and used again before it burns away. Good habits (Japanese wiki): leave a bin beside each machine for what it spits out, and let a dirty bucket carry small rubbish to the fire with it.
 
 ### Incinerator
-Burns slowly with open doors, about 2.5 times as fast with one shut, four times as fast with both shut (Japanese wiki: 25, 62.5 and 100%). Never gets dirty inside. Barrels with a flame sign explode; two sticks of dynamite at once kill you (P930), one in a bucket of water burns safely. In other levels a fireplace, wood chipper, sharks or an airlock do the job.
+Burns slowly with open doors, about 2.5 times as fast with one shut, four times as fast with both shut (Japanese wiki: 25, 62.5 and 100%). Never gets dirty inside. Barrels with a flame sign explode; two sticks of dynamite at once kill you (P930), one in a bucket of water burns safely. In other levels a fireplace, a wood chipper, a crack in space-time, sharks or an airlock do the job (02).
 
 ### Welder
 Reaches 6 to 7 m. Hold it on a hole for two to three seconds until it closes; much longer burns the wall (P976). Swept along a wall it makes open holes glow (P930). On flesh it shrinks limbs and heads, and even a whole body, to a lump that no longer stains anything, so lumps can simply be thrown; paper, guts, plants and glass splinters vanish; tins, buckets and bins only bend (Japanese wiki). It overheats: fire and a scorch mark. Pointed at a whole wall it makes a new hole. Putting it down cools it, picking it up again takes longer than waiting.
@@ -85,7 +89,7 @@ Codes stand on notes in the level, so do not burn papers with numbers (P451). Or
 
 ## Difficulty
 
-No choice of difficulty. It comes from: size of the level; light (blue light hides blood); tight places; loose small things; number of zones; how high the player's own demand is. A 95% job is easy in a small bright level, 100% means finding a drop behind a vent. The switches in the menu (time limit, no sniffer, footprints limited, ghost mode; 02) change the job, but the game never suggests them.
+No choice of difficulty. It comes from: size of the level; light (blue light hides blood); tight places; loose small things; number of zones, for whoever wants the bonus; how high the player's own demand is. A 95% job is easy in a small bright level; 100% means finding the drop behind a vent or making up for it with crates, chips and reports. The switches in the menu (time limit, no sniffer, footprints limited, ghost mode; 02) change the job, but the game never suggests them.
 
 ## Playing together
 
@@ -93,7 +97,7 @@ No choice of difficulty. It comes from: size of the level; light (blue light hid
 - All players land in the host's office; if the host already has achievements, the guests get them there too, wanted or not (P467). The level is saved with the host (guess). All must agree before the job ends (since v0.41); a host may lock the machine.
 - Useful tricks only friends can do: lift one another on boxes, pass buckets across a clean floor, wash each other's boots, hold two switches at once.
 - What goes wrong: often no connection without opening ports 7777 and 27015; things stutter or are invisible for guests; strangers wreck public rooms (09, point 2).
-- Four practised friends need 30 minutes to 2.5 hours for a level (P467).
+- Four or more friends need about 30 minutes to 2.5 hours for a level (P467, who played with four to six).
 
 ## Timing
 

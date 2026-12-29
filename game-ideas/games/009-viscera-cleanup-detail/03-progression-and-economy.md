@@ -13,7 +13,7 @@ There is no growth in numbers. All levels are open from the first minute, all to
 | Welder, broom, shovel, lift, vending machine | with the level | stand somewhere in levels that need them |
 | Office (home base) | after the first clocking-off | fills with reports, letters, trophies |
 | Trophies | any time | put a thing into the blue trunk before clocking off, find it in the office |
-| Collections | any time | 13 hidden collectibles, 3 painted eggs, 5 kinds of heads, name chips and the add-on sets (02); they stay only if that job ends at 80% or more |
+| Collections | any time | 13 hidden collectibles, 3 painted eggs, 5 kinds of heads, name chips and the add-on sets (02); they stay only if one isn't fired after that job (limit 80%, Wikipedia says 75%; see below) |
 | "Employee of the Month" photo | result above 100% | hangs or lies in the office |
 | "Employee of the Year" | 12 such photos | achievement; about 2% of owners have it. A save just before clocking off can be loaded again for the next photo (Steam guide 332986059) |
 | Locked office rooms | whenever the code is found | three keypads whose codes differ from game to game (v0.34), and a door for a red key card |
@@ -24,7 +24,7 @@ The developers wanted it so: "Having no powerful reward means they are freer to 
 
 ## The result and what it brings
 
-The score begins at 0% and may go below it. Cleaning alone gives about 70 to 80%; the rest comes from stacking, refilling, name chips and reports (TV Tropes; P141; P177; see 01).
+The score begins at 0% and may go below it. The basic duties (dirt, bodies, rubbish, holes, first-aid kits, the special duty of the level) lead to about 100%; stacking, name chips and reports are a bonus above that (TV Tropes; Wikipedia; N532; N232; the exception, Cryogenesis, in 01). Beginners who only wipe and burn report 70 to 80% (P141). The exact weights were not found.
 
 | Result | Consequence | Source |
 |---|---|---|
@@ -44,7 +44,7 @@ The score begins at 0% and may go below it. Cleaning alone gives about 70 to 80%
 | First level alone | about 2 h | N5, P871 |
 | Normal level alone | 1.5 h on average by the game's own figure, each level lists its own (about 1 to 3 h); 2 to 5 h in truth | P315, P423, P457, Just Adventure 2017 |
 | Large level alone, with stacking and reports | 5 to 10 h | P588, N987 |
-| Four practised friends | 30 min to 2.5 h | P467 |
+| Four or more friends | 30 min to 2.5 h | P467 |
 | Dirt to 95% | the shorter part | "95% in half an hour", then another hour for the last 4% (P266, translated) |
 | All achievements | 70 to 80 h alone | P198 |
 | Average owner | 12:57 h in all, half of them under 6:16 h | SteamSpy, data of 2026-12-23 |
@@ -75,7 +75,7 @@ Lesson: the first level decides. According to VaporLens (2026-04-03) only 47% of
 
 ## Speed mode
 
-"Speedrun" replaces the office with an instant result and a clock (v0.31, August 2014). Each further player makes the score fall 75% faster (v0.32). Listed par times run from 0:22 (Section 8) to 2:39 (Revolutionary Robotics) (Japanese wiki and Steam guide, partly old; see 02). The mode takes the dice out: no body parts from the machines, no adverts from the vending machine, and the lift never jams (patches v0.34, v0.36, v1.07). One player calls it "the opposite of relaxing" (P636). Used by few.
+"Speedrun" replaces the office with an instant result and a clock (v0.31, August 2014). Each further player makes the score fall 75% faster (v0.32), and the par time shown follows the number of players (v0.33). A setting makes the time allowance longer or shorter (v0.32); a longer one does not make the achievement for 25% time left any easier (v0.37). Report forms count here too since v0.70 (September 2015). Listed par times run from 0:22 (Section 8) to 2:39 (Revolutionary Robotics) (Japanese wiki and Steam guide, partly old, for one player as far as known; see 02). The mode takes the dice out: no body parts from the machines, no adverts from the vending machine, and the lift never jams (patches v0.34, v0.36, v1.07). One player calls it "the opposite of relaxing" (P636). Used by few.
 
 ## Extra content over the years
 
@@ -108,7 +108,7 @@ Lesson: the first level decides. According to VaporLens (2026-04-03) only 47% of
 | 2026-12-25 | 12.99, in the sale 3.89 (70% off) | Steam |
 
 - **Owners:** 1 to 2 million (SteamSpy, estimate, 2026-12-23); 1,681,417 copies and 21.8 million USD before taxes, shop share and discounts (VaporLens, estimate, 2026-04-03). The two small spin-offs: 500,000 to 1,000,000 owners each (SteamSpy, estimate).
-- **Long tail:** in every month since August 2015 about 100 to 400 people were in the game at once on average (59 to 96 from January to July 2015); the highest peak ever was 1,766 in April 2024, eight and a half years after release (Steam Charts, 2026-12-25). Peaks come with sales, new levels and well-known video makers.
+- **Long tail:** in every month since August 2015 about 100 to 400 people were in the game at once on average (59 to 96 from January to July 2015); the highest peak ever was 1,766 in April 2024, eight and a half years after release (Steam Charts, 2026-12-25). Peaks probably come with sales, new levels and well-known video makers (guess).
 - **Rising price as a promise:** early buyers paid least, each raise was announced beforehand with "last chance".
 - **Other income:** two soft toys, the janitor for 27.99 USD (2022) and Bob for 29.99 USD (2023), a bundle with four other physics comedies (2017).
 - **Success in the makers' own words** (2015, retold): they could now work on the next game without worrying about bills (TechRaptor, 2015-02-23).

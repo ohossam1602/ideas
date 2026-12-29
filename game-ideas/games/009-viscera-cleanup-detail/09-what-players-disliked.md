@@ -30,7 +30,7 @@
 
 ### 2. Playing together does not work
 
-- **What exactly:** the friend cannot join, ports must be opened in the router, public rooms are empty or full of people who destroy the work. Guests see lag, delayed grabbing, even different dirt from the host (N537, N626). Mac and Windows players cannot meet at all through Steam.
+- **What exactly:** the friend cannot join, ports must be opened in the router, public rooms are empty or full of people who destroy the work. Guests see lag, delayed grabbing, even different dirt from the host (N537, N626). Mac and Windows players cannot play together at all (Steam news, 2017-01-27).
 - **How often:** about 25%; the top complaint from 2016 to 2021, smaller today because fewer try.
 - **Reason:** an old engine whose network code the team cannot change (patch notes 2016-08-26). The best reason to buy the game is also its weakest part.
 - **In their words:** "Windows users cannot play with mac users. This should clearly be advertised." (N306).
@@ -54,7 +54,7 @@
 
 ### 5. Nothing is explained
 
-- **What exactly:** no first lesson, no list of duties. Players find out by a bad mark or on the internet that used buckets must be burnt, crates belong on painted zones, medicine boxes must be refilled, the sniffer has two colours, bullet holes need the welder and name tags must be handed in.
+- **What exactly:** no first lesson, no list of duties. Players find out by a bad mark or on the internet that used buckets must be burnt, medicine boxes refilled and bullet holes welded shut, that the sniffer has two colours, and that crates on the painted zones and name tags in the clocking machine bring extra marks.
 - **How often:** about 9%, growing with the years; also in about 30 of the happy reviews.
 - **Reason:** the silence was meant as freedom to discover and as a joke about bad employers, but it reads as neglect. The most helpful negative review of the whole game is about this. The makers agree today: "It's no secret that some of VCD's mechanics are very hard to pick up naturally." (RuneStorm news, 2024-02-26).
 - **In their words:** "without a tutorial, I have to leave it at a negative" (N571, 61 hours, 1,398 votes); he asks for a small training day "to teach new players the basics". "I felt like a lost dog who wandered in and grabbed a mop." (N616).
@@ -62,7 +62,7 @@
 
 ### 6. A harsh score and a last stain nobody can find
 
-- **What exactly:** hours of work end with 93% and an insulting letter, and nobody says where the missing 7% are. Cleaning alone gives only about 70 to 80%; the rest needs crates, medicine boxes, burnt buckets and reports. There is no way back into the level after clocking off.
+- **What exactly:** hours of work end with 93% and an insulting letter, and nobody says where the missing 7% are. Beginners who only wipe and burn report 70 to 80%, because nobody told them of bullet holes and medicine boxes (P141); crates, name tags and reports would bring a bonus on top (01). The way back into the level is a save made there before clocking off (Steam guide 332986059; N112, P314); whoever does not know that starts all over again (N187).
 - **How often:** about 6%, but with the hottest anger. Even fans: "nothing is more infuriating than seeing '99%'" (P205).
 - **Reason:** no display of what is left; the sniffer only says warm or cold, also through floors and walls; below about 95% the letters treat you as if you had done nothing. The makers now call the number "an endless source of confusion and frustration" and want to drop it in the successor (RuneStorm news, 2024-02-26; file 10, number 12). One player's way out is a cheat: `DebugShowViscera` in the console, with the sniffer in hand, marks what is left (P585).
 - **In their words:** "There is no feedback or indication of how much is left to clean" (N534). "93%, demoted, told I was worthless. Great motivation to keep playing" (N521).
@@ -126,7 +126,7 @@
 
 ### 14. Paperwork without warning
 
-- **What exactly:** for full marks the player reports how many casings, bodies and bins were burnt and how each person died. The question comes at the end, when all is ash.
+- **What exactly:** for extra marks the player reports how many casings, bodies and bins were burnt and how each person died. The question comes at the end, when all is ash.
 - **How often:** few negative reviews, more in the positive ones (P155, P396, P740, P912).
 - **Reason:** the numbers are never shown while working, and terms such as "impact" or "dragged" are not explained (P609). Points can only be won, not lost, but nobody knows that.
 - **In their words:** "I hope you also counted all the bullets that were in the level!" (N1007). "I'm a janitor, not a private investigator!" (P740, a positive review).
@@ -143,17 +143,17 @@
 
 | When | What | Effect |
 |---|---|---|
-| November 2014 (v0.36; a way round it was closed in v1.09, September 2016) | Being fired deletes the trophies and photos in the office (meant as a joke with weight) | Loved by some (P370), a reason to stop for others (N198, N921) |
+| November 2014 (v0.36; a way round it was closed in v1.09, September 2016) | Being fired deletes the trophies and photos in the office (meant as a joke with weight) | Loved by some (P370), a reason to stop for others (N921 lost a decorated office through one tiny job); N198 advises a backup copy of the office save |
 | December 2018 (v1.1) | New Workshop system; old player maps had to be uploaded again | Part of the old maps was lost (patch notes) |
 | 2019 to 2021 | Notes of the Bob story vanish from trunk or office | Several players lost weeks of collecting (N379, N432, N456, N462) |
 | February 2021 (v1.145) | Settings were reset once | Small annoyance (patch notes) |
 
-The news list shows no patch after version 1.145 (2021-02-06). The mood shows it: 90 to 97% positive in most months until 2022, 85 to 90% since 2024, lowest 78% in August 2025 and 72% in the unfinished December 2026 (Steam review history, 2026-12-25; small numbers per month).
+The news list shows no patch after version 1.145 (2021-02-06). The mood shows it: 90 to 97% positive in most months until 2022, since 2024 lower: 90, 86 and 88% by year, single months from 78% (August 2025) to 95%, and 72% in the unfinished December 2026 (Steam review history, 2026-12-25; small numbers per month).
 
 ## Why people stopped
 
 1. **In the first two hours:** the friend could not join; the bucket tipped for the third time; nobody said what to do; sickness.
-2. **After the first full level:** hours of work, then a bad mark without a reason (N647, N712, N990).
+2. **After the first full level:** hours of work, then a bad mark without a reason (N647, N983, N990).
 3. **After losing work:** a crash at clocking off, a broken save, trophies gone (for example N462, N769, N863).
 4. **After level five or six:** the joke is told and the work stays the same (P417).
 5. **After 70 to 100 hours (P198, P457):** everything is done, and there is little reason to clean the same place again (P198).

@@ -44,7 +44,7 @@ Official full support. Default buttons of an Xbox 360 pad as one player copied t
 | Left trigger | second action: put the held thing down (guide) |
 | Right stick pressed | talk |
 | Back, Start | score list, menu; in split screen Start also joins |
-| Walk slowly | not found: not among these bindings, nor in the guide, PCGamingWiki or the patch notes |
+| Walk slowly | not found: not among these bindings, nor in the guide or PCGamingWiki. Patch v0.27 (May 2014) lists "Gamepad support for walking" but no button; perhaps it is enough to push the stick a little (guess) |
 
 In the pocket computer the triggers are used, not the bumpers (v1.091). All players in split screen need a pad, even if one uses mouse and keyboard (PCGamingWiki). Weak points from reviews: the pad picks the wrong tool (N664), tools of two players switch at random (N785), it "lacks the accuracy to clean stuff fast" (P225), forms and menus are "maddening" with it (N664); a player with arthritis could not share pad and keyboard as other games allow (N505). One player prefers it because the mouse is too quick for his eyes (P416).
 
@@ -109,7 +109,7 @@ Frame rate is capped at 62; a file must be edited to go higher, and above 144 th
 
 ## Saving
 
-- Anywhere, several files, plus one automatic (since v0.46). Steam Cloud.
+- Anywhere, plus an automatic save (since v0.26, April 2014). Several files, with the automatic one apart from them, since v0.46 (May 2015). Steam Cloud.
 - Loading only from the main menu (P939); old files can be deleted only while a level is running, not in the main menu (N992).
 - Trophies have a file of their own, and since 2016 a dated copy is kept each time you clock off.
 - The files lie open in the folder Saves (AutoSave, Save0 and up, OfficeData with door codes, TrophyData, TrunkData, IncidentReportsData); careful players copy them before clocking off, so that being fired can be undone (Steam guide 332986059).

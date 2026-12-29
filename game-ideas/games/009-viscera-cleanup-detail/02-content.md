@@ -1,6 +1,6 @@
 # Viscera Cleanup Detail: content
 
-What is in the game, place by place and thing by thing. Main sources: the makers' patch notes (Steam news), the Japanese player wiki, TV Tropes, two Steam guides (G1 = the guide to all achievements, 332986059; G2 = the "Punchomatic Cheat Sheet" for the report forms, 670115376; addresses in 12), my own look at 99 pictures, reviews. What is missing stands at the end.
+What is in the game, place by place and thing by thing. Main sources: the makers' patch notes (Steam news), the Japanese player wiki, TV Tropes, two Steam guides (G1 = the guide to all achievements, 332986059; G2 = the "Punchomatic Cheat Sheet" for the report forms, 670115376; addresses in 12), my own look at 100 pictures, reviews. What is missing stands at the end.
 
 ## Count
 
@@ -11,11 +11,11 @@ What is in the game, place by place and thing by thing. Main sources: the makers
 | Former small games, now inside | 2 | Santa's Workshop, Shadow Warrior temple |
 | Paid add-on levels | 2 | House of Horror, The Vulcan Affair |
 | Tools in the hand | 8 | mop, hands, sniffer, pocket computer; found in levels: welder, broom, shovel, hidden light sword |
-| Achievements | 85 | Steam, 2026-12-25 |
+| Achievements | 85 | Steam, 2026-12-25; none in the Mac version (00) |
 | Dead to identify, casings, bullet holes | 428, 1,745, 1,169 | sums over the 26 places (table below) |
 | Songs of the radio | 34 | 15 main, 5 Santa, 6 horror, 8 Vulcan (soundtrack page) |
 | Rules to switch on | 8 | see "Modes" |
-| Player-made levels | more than 100 (P533) | Workshop since December 2014 |
+| Player-made levels | more than 100 (P533) | Workshop since December 2014; not in the Mac version (00) |
 
 Players name between 16 and 33 maps, because they count add-ons, small games and Workshop differently.
 
@@ -23,7 +23,7 @@ All levels are open from the start. The game's own level list is sorted from the
 
 ## The 22 main levels
 
-"Par" is the time shown at the clocking machine and used for the speed mode (Japanese wiki, page of 2025-01-30; * = Steam guide G1, times of 2015; "?" = not found). The makers changed most of them in v1.092 (December 2017), so read all as rough. A thorough cleaner alone needs far longer: "Most levels solo will take somewhere between 2 and 5 hours to complete fully" (P423). Rooms marked G2 are named where the report guide tells where each name chip lies.
+"Par" is the time shown at the clocking machine and used for the speed mode (Japanese wiki, page of 2025-01-30; * = Steam guide G1, times of 2015; "?" = not found). The makers changed most of them in v1.092 (December 2017), so read all as rough. The time shown also follows the number of players (patch v0.33, September 2014); those in the table are, as far as known, for one player (neither source says for how many). So 101-speedrun-clock-score-par.jpg, with a second janitor in view and probably in Cryogenesis, shows 1:24:45, about a tenth less than the 1:34:07 below. How much of the difference is due to the second player was not found: 1:34:07 also stands in the guide of 2015, before v1.092 raised the time of that level, and a setting changes the allowance (v0.32). A thorough cleaner alone needs far longer: "Most levels solo will take somewhere between 2 and 5 hours to complete fully" (P423). Rooms marked G2 are named where the report guide tells where each name chip lies.
 
 | Level | Added | Size, par | Place and layout | Goals beside dirt, bodies and rubbish | What is new or special |
 |---|---|---|---|---|---|
@@ -50,7 +50,7 @@ All levels are open from the start. The game's own level list is sorted from the
 | Penumbra | Dec 2018 | medium, ? | overgrown storage building almost without power: barrel zone on two floors, a cave ramp to a gate, tunnel with hanging bodies, containers round the incinerator, a pit monster (G2) | light first; barrels (G2) | nearly black; lamps are a must; something moans |
 | Pestilent Penitentiary | Dec 2018 | large, ? | two-storey cell block, boiler room with two stoves, dug tunnel | alien eggs | prison cells; "Deadly Fauna" as a cause of death in the report |
 
-The sizes of Section 8, Splatter Station, Rust-Station East, Evil Science, Caduceus, Waste Disposal, Cryogenesis, Unearthly Excavation, Hydroponic Hell, Gravity Drive, Uprinsing, Penumbra, Core Sample and Pestilent Penitentiary are my own guess (from pictures, par times and the rooms the report guide names); the other sizes come from the makers. The goals are the ones named in patch notes, on the Japanese wiki and, for some stacking zones, in G2; there may be more. A zone for signs in Evil Science gives nothing (Japanese wiki).
+The sizes of Section 8, Splatter Station, Rust-Station East, Evil Science, Caduceus, Waste Disposal, Cryogenesis, Unearthly Excavation, Hydroponic Hell, Gravity Drive, Uprinsing, Penumbra, Core Sample and Pestilent Penitentiary are my own guess (from pictures, par times and the rooms the report guide names); the other sizes come from the makers. The goals are the ones named in patch notes, on the Japanese wiki and, for some stacking zones, in G2; there may be more. Stacking crates, barrels and boxes brings a bonus and is not needed to pass a level; only the capsules of Cryogenesis are needed for 100% (01). A zone for signs in Evil Science gives nothing (Japanese wiki).
 
 ### Which levels players praise and curse
 
@@ -63,7 +63,7 @@ The sizes of Section 8, Splatter Station, Rust-Station East, Evil Science, Caduc
 |---|---|---|---|
 | Santa's Workshop | free; own game Dec 2013, merged Dec 2015 | wooden hall, cellar, fireplace instead of incinerator | dynamite, letters, elves; no bullet holes; two opposite goals: spare all Christmas goods or destroy them all |
 | Shadow Warrior temple | free; own game Oct 2013, merged July 2016 | red and gold collector's temple with water basins, glass cases and hidden cellar | talking janitor, bamboo mop, throwing stars in walls, two million dollars to collect; no zones, no bullet holes |
-| House of Horror | 2.99 USD, Oct 2015 | suburban house, attic, basement, garden, wood with cabin, all at night | wood chipper; fireplace in the cabin behind the main house (since v1.135, April 2019, only what is burnt there counts as incinerated on the report, not what goes into the chipper; G2, patch notes); golden key (in the kitchen) opens the cabin, bronze key (cabin) opens the iron gate; knives, toaster, pumpkin lamp count as rubbish; 6 songs, 10 achievements |
+| House of Horror | 2.99 USD, Oct 2015 | suburban house, attic, basement, garden, wood with cabin, all at night | wood chipper; crack in space-time in the cellar under the cabin, which destroys rubbish too and swallows the player (G1); fireplace in the cabin behind the main house (since v1.135, April 2019, only what is burnt there counts as incinerated on the report, not what goes into the chipper; G2, patch notes); golden key (in the kitchen) opens the cabin, bronze key (cabin) opens the iron gate; knives, toaster, pumpkin lamp count as rubbish; 6 songs, 10 achievements |
 | The Vulcan Affair | 2.99 USD, Dec 2018 | volcano lair of 1975, about five floors: beach, start room, shark pool, holding cells, conference room with the villain's office, cold laboratory, rocket silo, a house guarded by lasers, death-ray room | sharks eat the rubbish (and you); space laser with a beacon to aim; chairs with trapdoors; doors with two switches; secret passage behind a bookcase; 8 songs, 10 achievements |
 
 ## Dead, casings and holes per level
@@ -140,14 +140,14 @@ Low grey room with a blue report board, shelves with newspaper pages and letters
 | Crystals | break, sweep, carry |
 | Used buckets and bins | incinerator |
 
-**Things that must stay or be put in place:** crates, barrels, nitrogen bottles, medical waste boxes, medkits (two missing cost one per cent), name chips, seeds, eggs, lamps, guns.
+**Things to be put in place:** medkits (two missing cost one per cent), seeds, eggs, lamps, guns, the capsules of Cryogenesis; for a bonus also crates, barrels, nitrogen bottles, medical waste boxes and name chips (01).
 
 ## Modes and rules
 
 | Rule | Effect |
 |---|---|
 | Standard | no clock, office afterwards |
-| Speedrun | clock, score and par time in the top right corner, score shown at once, no office; every extra player lets the score fall 75% faster |
+| Speedrun | clock, score and par time in the top right corner, score shown at once, no office; every extra player lets the score fall 75% faster (v0.32) and changes the par time shown (v0.33); a setting makes the time allowance longer or shorter (v0.32), but a longer one does not make "Ubermensch" easier (v0.37); report forms count since v0.70 |
 | Time Limit | ends after a set time |
 | Ghost Mode | players pass through each other |
 | Disable Sniffer | harder search |
@@ -292,6 +292,7 @@ Taken home in the trunk and set up in the office. Places from a Steam guide to a
 ## What is missing here
 
 - Par times of Gravity Drive (lowered in v1.092), Overgrowth, Frostbite, Incubation Emergency, Uprinsing, Penumbra and Pestilent Penitentiary; floor plans of any level; the number of blood spots per level.
+- The exact weight of each duty in the mark; how much each extra player changes the par time.
 - Collectibles inside the later free levels, if there are any.
 - The list of player-made levels, their number today.
 - Pictures of Paintenance Tunnels, Unrefinery, Gravity Drive, the vending machine and the pocket computer.

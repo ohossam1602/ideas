@@ -13,7 +13,7 @@ Complete list of what is in the game, as far as it can be proved from pictures, 
 | Kinds of visitor vehicles | 8 at release, plus Sina (March 2024) and Zenith (January 2025) | handbook `067`, Steam news |
 | Police vehicles | 3 in the campaign at release (Azar-V, Zaved, Grazduk), plus Micros, Varila (Inspector) and Sina | GamePretty, Steam news |
 | Countries | 5 | handbook `066` |
-| Colleagues | 6 | GamePretty |
+| Colleagues | 6: in the campaign three from the start, three to hire (`01`, section 4) | GamePretty; picture `078` |
 | Weapons | 6 firearms, grenades | Steam news 2021-10-05, 2024-08-01 |
 | Tool classes | 5 | Steam news 2020-01-13 |
 | Story missions | 7, five with a choice | vgtimes |
@@ -21,7 +21,7 @@ Complete list of what is in the game, as far as it can be proved from pictures, 
 | Kinds of daily missions (Inspector) | 5 | Steam news 2023-10-05 |
 | Entry rules in Inspector Mode | more than 20 | Steam news 2023-10-05 |
 | Collectibles | 14 secret files, 8 buried money crates | Common Sense Gamer, vgtimes |
-| Pleading visitors | 7 (KosGames) or 8 (P131) | |
+| Pleading visitors | 7 (KosGames) or 8 (P131); the sources also give different days, see section 13 | |
 | Achievements | 93 | WeMod list, Steam |
 
 ## 2. The map
@@ -45,18 +45,18 @@ Between them: a fenced transformer house, a picnic camp in the wood, a scrap hea
 
 ## 3. The post, part by part
 
-| Part | Looks and use | Levels in the campaign |
+| Part | Looks and use | Levels you can buy in the campaign |
 |---|---|---|
 | Lodging | caravan, then tin hut, then wooden house, then a larger house. More health, longer perception bar, since June 2025 also more room in the backpack | 4 (GamePretty) |
 | Warehouse | shelves for tools, goods and contraband; level I holds 25 | 3 (P434, showgamer) |
-| Prison | cell with benches; level I holds 3, level II holds 5 | 3 (P434) |
-| Office | computer, phone, telex, radio, fan, portrait of the General Secretary, newspaper | only in Inspector Mode |
-| Garage and mechanic | parks and repairs the police cars | only in Inspector Mode |
-| Bay | raised concrete platform with lever, barrier, pallets for cargo, noticeboard | only in Inspector Mode |
-| Guard booth and gates | entrance and exit barriers with officers | only in Inspector Mode |
+| Prison | cell with benches; level I holds 3, level II holds 5. Without the hired jailer Moscovich prisoners can escape (`01`, section 4) | 3 (P434) |
+| Office | computer, phone, telex, radio, fan, portrait of the General Secretary, newspaper | none: it is there, but only Inspector Mode lets you improve it |
+| Garage and mechanic | parks and repairs the police cars | none (as above) |
+| Bay | raised concrete platform with the yellow lever post that calls the next car (`026`), barrier, pallets for cargo, noticeboard | none (as above) |
+| Guard booth and gates | entrance and exit barriers with officers | none (as above) |
 | Tower | sniper place | not found |
 
-**Inspector Mode** counts ten parts with levels up to IV. News and patch notes name: lodging, office, warehouse, prison, garage, cargo zone, roads, gates, fences, lighting (that these are exactly the ten is a guess). A part can only be upgraded once a certain rank is reached (P92, translated from Russian). It starts with a rusty shack, wooden fences and dirt and ends as "a maximum security facility" (P389). A better road brings more cars per day; fences and light mean fewer raids.
+**Inspector Mode** counts ten parts with levels up to IV. News and patch notes name: lodging, office, warehouse, prison, garage, cargo zone, roads, gates, fences, lighting (that these are exactly the ten is a guess). A part can only be upgraded once a certain rank is reached (P92, translated from Russian). It starts with a rusty shack, wooden fences and dirt and ends as "a maximum security facility" (P389). A better road brings more cars per day and better lamps lengthen the working time (P909, translated); fences and light mean fewer raids (P702, P746).
 
 ## 4. Vehicles of the travellers
 
@@ -83,7 +83,7 @@ All are look-alikes of real Eastern European cars (players name them at once, P4
 | Zaved XT | fast, for chases | 30 (second level) | 450 | 1,150 | 39 | 2 | 16 |
 | Grazduk P9 | many prisoners at once; slowest | not found (the "biggest truck" cost about 4,000, N187) | 700 | 3,400 | 42 | 8 | 25 |
 | Micros 26D, Varila 4x4 | Inspector Mode. At first no seats for prisoners (P92); space for them since 10 November 2023 (Steam news) | not found | not found | not found | not found | not found | not found |
-| Sina | since March 2024, "best handling" (P89) | not found | not found | not found | not found | not found | not found |
+| Sina | since March 2024; steers more smoothly than the first van and is a little faster (P89, translated; the same player had called the first van the best to steer until then) | not found | not found | not found | not found | 4 (guess: one fewer than the first van, P89) | not found |
 
 Health, weight, engine and places are from one player's guide (March 2023; numbers taken from the game files and from tests, units not given; Steam guide 2949105071); later patches may have changed them. Each car can be improved in speed, strength and load. Repair costs 50 dollars whatever the damage.
 
@@ -163,7 +163,7 @@ Vodka can be drunk; the effect lasts until you sleep and an achievement asks for
 
 ## 10. The 30 days
 
-Cars in the order of P131 (September 2023): **ok** = papers in order, **x** = wrong papers, **S** = smuggler, **R** = runner with contraband, **B** = pleading visitor. The number is the count of defects on the car. Other patches have shifted single cars; vgtimes (March 2023) differs on some days.
+Cars in the order of P131 (September 2023): **ok** = papers in order, **x** = wrong papers, **S** = smuggler, **R** = runner with contraband, **B** = pleading visitor. The number is the count of defects on the car. Other patches have shifted single cars; vgtimes (March 2023) differs on some days. The days of the pleading visitors (**B**) also stand differently in two guides, see section 13.
 
 | Day | Date 1981 | Cars | What else happens |
 |---|---|---|---|
@@ -171,7 +171,7 @@ Cars in the order of P131 (September 2023): **ok** = papers in order, **x** = wr
 | 2 | 17 Apr | S, x, ok, S | violet lamp |
 | 3 | 18 Apr | none | first drive, Labor Camp, Police Base, Vlad |
 | 4 | 19 Apr | x, S, ok, x | cargo list |
-| 5 | 20 Apr | x, R | chase; mission Lost Contact |
+| 5 | 20 Apr | x, R | chase: the runner must be caught (`01`, section 1); mission Lost Contact |
 | 6 | 21 Apr | B, ok, ok, S, ok | chapter 2; office computer opens |
 | 7 | 22 Apr | ok, x, S, x, x | first raid 13:00, pays 300 |
 | 8 | 23 Apr | x, ok, x, x, ok | mission Traitor's Hideout |
@@ -218,7 +218,7 @@ What the table teaches: of 139 cars only 22 % are in order, 47 % have wrong pape
 |---|---|---|---|
 | Shootout | Police Base, day 9 | help to beat off an attack | 800 |
 | Pursuit | roads, day 11 | catch a prisoner who fled in a painted van | 400 |
-| Contraband Interception | Cemetery, day 16 | beat guards, dig in mounds until three packages are found; three bandits after each hole | 800 |
+| Contraband Interception | Cemetery, day 16 | beat guards, dig in the mounds until three packages are found. There are four mounds (vgtimes, March 2023) or six (N939, October 2026). After each hole three bandits come (vgtimes); by P364 (August 2024) new groups keep coming until everything is dug up. Since 31 March 2023 a shovel lies there (Steam news; P293), but it does not last for all mounds (N939) | 800 |
 | Shootout (second) | Sawmill, day 22 | as above | 1,600 |
 
 Daily missions of Inspector Mode: Contraband Drop (a plane throws out crates, collect them; possible without a shot; the Air Smuggling of the announcement is probably the same, guess), Patrol, Black Market Trade, and versions of Shootout and Pursuit (the last two as daily missions follow from the achievement texts).
@@ -227,7 +227,23 @@ Special rule days known by name (7 of more than 20): Safe Roads (defects), Damag
 
 ## 13. Pleading visitors
 
-Pavel Zubkov (24 April), Jonas Volk (27 April), Julijus Zake (1 May), Orest Smitov (3 May), Tadeus Saar (8 May), Zeon Gajda (11 May), Andriej Wysocki (15 May) (KosGames, 2023-05-29). Reasons heard: free the family from debt and find children in a refugee crisis (GamingTrend), a mine accident with children (Polygon), be at work or meet relatives in time (vgtimes), medicine for sick children with a passport that ran out one day ago (P257). Mercy brings a letter; in one case money, in one a crayon drawing.
+**Sure:** one visitor per chapter from chapter 2 on (GamePretty; KosGames; N890, translated), each with a formal mistake, never with contraband (P131, translated).
+
+**Not sure: the days.** Three sources give different ones, and we could not check them in the game. The writer of the KosGames guide warns that the names held in his test, but that the dates "could possibly be random".
+
+| Chapter | Name (KosGames, May 2023) | Day in KosGames | Day in the table above (P131, September 2023) |
+|---|---|---|---|
+| 2 | Pavel Zubkov | 9 (24 April) | 6 (21 April) |
+| 3 | Jonas Volk | 12 (27 April) | 10 (25 April) |
+| 4 | Julijus Zake | 16 (1 May) | 14 (29 April) |
+| 5 | Orest Smitov | 18 (3 May) | 17 (2 May) |
+| 6 | Tadeus Saar | 23 (8 May) | 20 (5 May) |
+| 7 | Zeon Gajda | 26 (11 May) | 25 (10 May) |
+| 8 | Andriej Wysocki | 30 (15 May) | 27 and 29 (12 and 14 May) |
+
+A third guide (SteamAH, March 2023) meets the first of them as the fourth car of day 8 (23 April). So plan with "one per chapter", not with a date. Patches of March 2023, November 2023 and April 2024 repaired the achievement "Merciful" that asks for all of them (Steam news), which may have moved them (guess).
+
+Reasons heard: free the family from debt and find children in a refugee crisis (GamingTrend), a mine accident with children (Polygon), be at work or meet relatives in time (vgtimes), medicine for sick children with a passport that ran out one day ago (P257). Mercy brings a letter; in one case money, in one a crayon drawing.
 
 ## 14. Collectibles
 
@@ -235,31 +251,33 @@ Pavel Zubkov (24 April), Jonas Volk (27 April), Julijus Zake (1 May), Orest Smit
 
 **8 crates of Oberankov's money, 300 dollars each**, to be dug out with a shovel: transformer house at F1, near Gavrilov's cabin D5, Police Base B6, south of the Sawmill F6, scrap heap E8, bridge hill G5, hill I6, hill south of the inn I8. All together 3,800 dollars, possible on day 3 while the clock stands still.
 
-## 15. Achievements (93, share of Steam players, read 2026-12-25)
+## 15. Achievements (93, share of players, read 2026-12-25)
+
+Two sources: numbers with a decimal point come from Steam's own page (its first 26 entries were saved), whole numbers from the list of WeMod. Where both are known they differ by up to 4 points.
 
 | Name | Task | % |
 |---|---|---|
-| Not on My Watch I, II, III | beat off 1, 5, 15 raids | 72, 34, 6 |
-| Labor Leader I, II, III | 20, 100, 200 correct checks | 71, 29, 11 |
-| Ready to Work | finish the training | 66 |
-| First Investment | first upgrade | 65 |
-| Guard of the Homeland I, II, III | 10, 40, 100 days of service | 63, 15, 2 |
-| Carrier | unload 100 goods | 63 |
-| Sheriff I, II, III | arrest 10, 25, 50 smugglers | 55, 29, 12 |
-| Sharpshooter I, II, III | beat 30, 100, 200 enemies | 54, 38, 28 |
-| Contraband Buster I, II, III | 50, 150, 300 finds | 51, 27, 11 |
-| You Shall Not Pass I, II | refuse 30, 60 drivers | 48, 27 |
-| At the Wheel I, II | drive 25, 100 km | 46, 6 |
-| Everyone on Duty | hire all officers | 40 |
-| Hawkeye I, II, III | 10, 50, 100 correct checks without the comparing tool | 36, 10, 4 |
-| Money is Money I, II, III | earn 30,000, 60,000, 100,000 | 33, 15, 9 |
-| Dirty Cop I, II, III | take 1, 10, 30 bribes | 32, 3, 0 |
-| Sprinter / Bloody Bumper | catch / run over a man fleeing on foot | 29 / 2 |
+| Not on My Watch I, II, III | beat off 1, 5, 15 raids | 71.1, 34.5, 6 |
+| Labor Leader I, II, III | 20, 100, 200 correct checks | 70.1, 30.3, 11 |
+| Ready to Work | finish the training | 66.2 |
+| First Investment | first upgrade | 64.3 |
+| Guard of the Homeland I, II, III | 10, 40, 100 days of service | 61.8, 15, 2 |
+| Carrier | unload 100 goods | 61.6 |
+| Sheriff I, II, III | arrest 10, 25, 50 smugglers | 54.1, 29.8, 12 |
+| Sharpshooter I, II, III | beat 30, 100, 200 enemies | 54.7, 39.6, 29.3 |
+| Contraband Buster I, II, III | 50, 150, 300 finds | 51.0, 28.1, 11 |
+| You Shall Not Pass I, II | refuse 30, 60 drivers | 48.0, 27.8 |
+| At the Wheel I, II | drive 25, 100 km | 44.4, 6 |
+| Everyone on Duty | hire all officers | 39.6 |
+| Hawkeye I, II, III | 10, 50, 100 correct checks without the comparing tool | 36.4, 10, 4 |
+| Money is Money I, II, III | earn 30,000, 60,000, 100,000 | 34.0, 15, 9 |
+| Dirty Cop I, II, III | take 1, 10, 30 bribes | 32.7, 3, 0 |
+| Sprinter / Bloody Bumper | catch / run over a man fleeing on foot | 31.0 / 2 |
 | No One Runs Away I, II | arrest 5, 20 runners | 25, 1 |
-| You Look Familiar I, II, III | arrest 1, 10, 30 wanted persons | 25, 9, 1 |
-| Tradesman I, II | earn 100, 500 by trade | 25, 12 |
+| You Look Familiar I, II, III | arrest 1, 10, 30 wanted persons | 25.3, 9, 1 |
+| Tradesman I, II | earn 100, 500 by trade | 28.7, 12 |
 | Careerist I, II, III | ranks Corporal, Major, Police General | 24, 14, 5 |
-| Whiff of Luxury | best lodging | 24 |
+| Whiff of Luxury | best lodging | 24.8 |
 | Reliable I, II, III | 4, 8, 15 interventions | 19, 3, 0 |
 | Full Garage | all police cars | 17 |
 | Perfect Inspector | a day with only perfect checks | 16 |
@@ -303,4 +321,4 @@ Autumn 1983, village Cherenievka in beaten Kagastam. New campaign with five stor
 
 ## 18. What is missing in this list
 
-Full names and texts of the 20 entry rules, prices of most upgrades, all cargo items, names of seven of the ten Inspector ranks, all newspapers. Looked in: Steam news and store, 30 guide pages, PCGamingWiki, Wikipedia, 1,958 reviews. Fandom wikis refuse programs; one Steam guide page after another could only be opened with long pauses.
+Full names and texts of the 20 entry rules, prices of most upgrades, what the police cars cost to buy and what it costs to hire an officer (only his daily wage is known: 25 for a constable, 50 for a junior sergeant), all cargo items, names of seven of the ten Inspector ranks, all newspapers. Looked in: Steam news and store, 30 guide pages, PCGamingWiki, Wikipedia, 1,958 reviews. Fandom wikis refuse programs; one Steam guide page after another could only be opened with long pauses.

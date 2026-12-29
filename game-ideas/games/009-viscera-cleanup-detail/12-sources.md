@@ -122,7 +122,8 @@ The A.V. Club essay (2015) no longer opens at its old address. OpenCritic and tw
 
 | Question | Answers |
 |---|---|
-| When is one fired? | below 75% (Wikipedia), below 80% (P883, G1) |
+| When is one fired? | below 75% (Wikipedia), below 80% (P883, G1); N545 writes of 76% and "demote", which would fit Wikipedia |
+| Must crates and barrels be stacked? | no, a bonus (TV Tropes, Wikipedia, Japanese wiki, N532, P752, P930, N987); in Cryogenesis the capsules must (TV Tropes) |
 | Must unused buckets, lamps and signs be burnt? | no (P141, Japanese wiki on signs), yes (P930) |
 | How many levels? | 16 to 33, by what is counted; 22 in this manual |
 | Is Bob found alive, dead or not at all? | "one step behind him" (P116), dies far away (P936), a room that "contains Bob" (G1); the game itself could not be checked |
@@ -134,4 +135,4 @@ The A.V. Club essay (2015) no longer opens at its old address. OpenCritic and tw
 
 ## What stays open
 
-Pictures of three levels (Paintenance Tunnels, Unrefinery, Gravity Drive) and sure ones of Section 8, Rust-Station East and Caduceus, of the main menu, the choice of level, the vending machine, the report form and the pocket computer; the number of blood spots per level; names in the credits beyond the three brothers; sales figures from the makers themselves; official age rating.
+Pictures of three levels (Paintenance Tunnels, Unrefinery, Gravity Drive) and sure ones of Section 8, Rust-Station East and Caduceus, of the main menu, the choice of level, the vending machine, the report form and the pocket computer; the number of blood spots per level; the exact weight of each duty in the mark; the par times for several players; names in the credits beyond the three brothers; sales figures from the makers themselves; official age rating.

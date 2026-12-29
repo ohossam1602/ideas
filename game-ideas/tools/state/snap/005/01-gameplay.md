@@ -14,14 +14,14 @@ You are the new commander of the border post in Karikatka. You do the work yours
 | Follow the orders of the noticeboard | new entry rules in every chapter |
 | Choose a side | five story missions with a choice, then one of two last battles |
 
-**You lose** when your money is below zero on two days in a row (GamePretty, GamingTrend, P360; the training week is free of this), when you die in a fight, when a mission fails, or when you are caught taking a bribe. Killing a policeman ends the game (P867). After a loss you load the last checkpoint or begin the day again. In Challenge Mode the save is deleted (P295).
+**You lose** when your money is below zero on two days in a row (GamePretty, GamingTrend, P360; the training week is free of this), when you die in a fight or when a mission fails. At release a second bribe that was noticed also ended the game (vgtimes); other players only paid a fine (itemlevel.net, 2023-03; P89). Running over a policeman ended it for two players of 2026 (P867, N884), while a player of September 2025 only paid money for one killed at the Police Base (P667). After a loss you load the last checkpoint or begin the day again. In Challenge Mode the save is deleted (P295).
 
 **You win** the campaign by finishing day 30 on one of the two sides.
 
 ## 2. One day at the post
 
 1. **Morning.** You wake in your home. Mail lies in the blue box: on some days a newspaper, sometimes a letter from somebody you let in or turned away. The noticeboard shows today's rules and clues.
-2. **Work begins** when you pull the lever beside the bay; the first car drives in. Four or five cars come per day in the campaign (P131). Nobody hurries you while a car stands in the bay (SteamAH, 2023-03; Sector.sk).
+2. **Work begins** when you pull the lever on the yellow post beside the bay (`026-driver-hands-over-his-papers.jpg`, right edge). The first car drives in from the entrance barrier. Every further car is called with the same lever; a white exclamation mark hangs over the post while it can be pulled (`005-post-overview-with-van-as-road-block.jpg`). Four or five cars come per day in the campaign (P131). Nobody hurries you while a car stands in the bay (SteamAH, 2023-03; Sector.sk).
 3. **Between cars** you trade, repair, buy upgrades at the office computer, answer the phone (you have five minutes to pick up; wotpack.ru).
 4. **Something happens**: a runaway, a raid with a countdown, a mission card. Raids come on fixed days in the campaign: day 7 at 13:00, then nights or days 12, 15, 19, 23 and 28 (vgtimes, SteamAH).
 5. **After the last car** the bell rings. You load prisoners into the van, take the found goods and drive: prisoners to the Labor Camp in the south-west, goods to the Police Base in the north-east, shopping at Vlad's in the middle. Ambushes wait on the road.
@@ -34,15 +34,43 @@ A day lasts 35 real minutes by default. It was 25 minutes in the test of Novembe
 ### Order of a check
 
 1. Look at the car from outside: colour, plate, flat tyres, broken glass. Compare with the clue cards on the board.
-2. Ask the driver for his papers. He winds down the window and hands them out (`026-driver-hands-over-his-papers.jpg`).
+2. Speak to the driver (E) and ask for his papers. He winds down the window and hands them out (`026-driver-hands-over-his-papers.jpg`). You must take them out of his hand with pointer and key; wait too long and he pulls them back (N365, translated).
 3. Open the duty folder and compare the papers (`061-duty-folder-with-match-tool.jpg`).
 4. Ask him to step out, open doors, bonnet and boot, take the clipboard and count the cargo.
 5. Switch on the violet lamp and look for the snake sign.
-6. Mark every mistake in the inspection report. The report has eleven numbered lines; lines appear as new rules arrive (`064-inspection-report-page.jpg`).
-7. Decide: let in, send back, or arrest.
-8. The result card shows what was right and what you missed (`072-audit-card-score-perfect.jpg`).
+6. Mark every mistake in the inspection report with a red cross. The report has eleven numbered lines; lines appear as new rules arrive (`064-inspection-report-page.jpg`).
+7. Decide: green stamp (let in), red stamp (send back) or handcuffs (arrest). See the next part.
+8. A short notice, then the result card, show what was right and what you missed (`006-perfect-check-notice-with-red-off-roader.jpg`, `072-audit-card-score-perfect.jpg`).
+9. Pull the lever for the next car.
 
 A quick player does the violet lamp first: one snake sign is enough for an arrest and the smuggler's papers need not be checked at all (P433; SteamAH training guide).
+
+### The decision: green stamp, red stamp or handcuffs
+
+This is the act the player repeats most, 139 times in one campaign (number of cars in the table of P131).
+
+| Answer | When it is right | How it is given | What follows |
+|---|---|---|---|
+| **Let in** | no mistake in papers, cargo and entry rules; damage of the car is only counted (chapter 3) or not above three (chapter 4) | **green stamp** (Sector.sk) in the passport (P454), papers back to the driver | he drives out of the bay into the country; notice "Correct inspection" with the pay (translated, `006`); the card says he "was rightly allowed to enter the country" (`072`) |
+| **Send back** | at least one mistake, and its line is crossed in the report | **red stamp** (Sector.sk), papers back | many drivers swear at you (P594, P667, both translated). The car first rolls forward towards the exit and turns round there; for a few seconds you do not know whether he leaves or breaks through (GamingTrend). Some refused people write an angry letter days later (`088`) |
+| **Arrest** | a snake mark or a packet is found, or it is a wanted person | **no stamp**: order him out of the car, put handcuffs on (SteamAH) | short black screen, he sits in the cell (P425); notice "Justified arrest: the criminal is arrested" (translated; a screenshot in the vgtimes walkthrough that we did not keep). You search on, take the goods, then Maximov clears the bay and takes the car away (Common Sense Gamer) |
+
+**The order at the end of a check**
+
+1. Finish the report. What is not crossed counts as fine.
+2. Let Maximov load the cargo back; the papers can only go back after that (vgtimes; Common Sense Gamer). After an arrest this is not needed (Gamepressure).
+3. Stamp, hand the papers back.
+4. Read notice and card.
+5. Pull the lever. The commissioner says it on day 4 in one sentence: check the rest, let the driver through or turn him back, then invite the next one (subtitle in `064`, in our words).
+
+**Rules round it**
+
+- The decision is final. A player wishes for an item that takes it back, because there is none (N597, translated).
+- You may stamp against the rules. A green stamp for a man with a wrong paper is the mercy of the pleading visitors; a green stamp for a smuggler is what he pays the bribe for (both below).
+- In the first week after release a runner could push a refused car over the line, and it was counted as let in (P57, translated). A guide of 14 March 2023 even advised to stamp and pull the lever at once, so that a runner crashes into the car before him (SteamAH). The patch of 17 March 2023 ended that: "Runaway will no longer ram other newcomers in the inspection zone" (Steam news).
+- Two negative reviews say that the game explains letting in and refusing badly (N159, N607), and one that the lesson about stamps only shows what they look like (N597, translated).
+
+**Not found:** where the stamps lie, which key or button presses them, and a picture of a stamped passport (looked in all saved guides, press reviews, news, the 1,958 player reviews and all collected pictures). In our four pictures of the open folder the lower half of the passport is empty before the decision (`061`, `062`, `064`, `065`), so the stamp probably lands there (guess). The small stamp in the upper half is the country's own and belongs to the things you check.
 
 ### Papers
 
@@ -57,7 +85,7 @@ A quick player does the violet lamp first: one snake sign is enough for an arres
 
 Mistakes are small: one letter in a name, one digit in a number, a date passed by one day, another haircut, beard, moustache, sideburns, glasses or a missing hat on the photo (vgtimes; SteamAH). Mistakes are drawn anew when you repeat a day, but whether a car is good or bad stays the same (SteamAH). From chapter 7 stamps and paper colour are forged too; each country has three true stamps and a set of true paper colours in the handbook (`066-handbook-pages-of-the-five-countries.jpg`).
 
-**The comparing tool.** Click one field, then a second one, and the game shows a green "MATCH" if they agree. It also works out an age from the birth date and the calendar (`068-clue-card-and-age-tool.jpg`). Each use costs perception, the white bar at the upper right. When it is empty you must compare with your own eyes until you sleep. Better lodging gives a longer bar. In the settings the tool can be limited, unlimited or switched off. It cannot compare a face with a wanted poster (P89).
+**The comparing tool.** Click one field, then a second one, and the game shows a green "MATCH" if they agree. It also works out an age from the birth date and the calendar (`068-clue-card-and-age-tool.jpg`). Each use costs perception, the white bar at the upper right. When it is empty you must compare with your own eyes until you sleep. Better lodging gives a longer bar. In the settings the tool can be limited, unlimited or switched off. Stamp and paper colour can be held against the samples in the handbook: patch notes of July and November 2025 repair exactly that (Steam news), while a player of October 2024 found no way to do it (N513). It cannot compare a face with a wanted poster (P89).
 
 ### Cargo
 
@@ -107,6 +135,8 @@ From chapter 3 you also count damage of six kinds: flat tyres, broken windows, b
 
 Tools wear out; a 100-dollar knife lasts only a few vehicles (P121). Breaking open the wrong spot is allowed.
 
+**The sign of a find.** Goods that may be used get a thin cyan outline; forbidden goods get a **red outline** and a name tag in red with the words "hidden contraband" (translated) and the key [E] (`024-tutorial-cocaine-in-the-engine-bay.jpg`, `033-cigarettes-inside-a-fridge.jpg`).
+
 **Finds:** cigarettes, alcohol, cocaine, weapons and ammunition, counterfeit money. (Drugs, alcohol and tobacco as goods: **not for ours**. Clean replacement: rare bird eggs, stolen museum pieces, fake medicine, forbidden seeds, unstamped electronics.)
 
 **Arrest.** Handcuffs on; after a short black screen the man sits in your cell (P425). Arresting him before you break his car in front of his eyes avoids a chase (vgtimes, P433). If the cell is full, more arrests are not possible or people escape.
@@ -116,23 +146,36 @@ Tools wear out; a 100-dollar knife lasts only a few vehicles (P121). Breaking op
 | Result | Effect |
 |---|---|
 | Everything right and every reason marked | full pay (100, later 130, 160, up to 200 dollars), 50 experience points, "Perfect" |
-| Decision right, some defect or hiding place missed | full or slightly smaller pay, rating "Excellent" (`071-result-card-after-a-check.jpg`), less experience |
-| Right decision, wrong or missing reason | money taken off |
-| Wrong decision, smuggler let in or sent away | fine; players saw up to 320 dollars (N89) |
+| Decision right, some defect or hiding place missed | full pay (`071-result-card-after-a-check.jpg`) or somewhat less (Sector.sk), rating "Excellent", less experience |
+| Refused rightly, but reason wrong or missing | no pay, and money taken off (vgtimes) |
+| Refused although everything was in order | fine. Seen: 100 (N666), 130 (N599), 160 (N896), 250 (N392). The first three are as high as the pay of the three ranks, so that may be the rule (guess) |
+| Let in although something was wrong | fine; the highest sum a player names for a wrong check is 320 (N89) |
+| Smuggler let in or sent back | fine; one player lost 400 (P239) |
+| Innocent man arrested | "wrongful arrest", "hundreds of dollars" (P239; also N92, N405, P710) |
 
-A smuggler must be arrested: sending him away also counts as a mistake (P295, N38).
+A smuggler must be arrested: sending him away also counts as a mistake (P295, N38). No source names a wrong decision that ends the game by itself; debt on two evenings does. The game says that a decision was wrong, for example that the driver should have been refused (P239), and the card shows the line, but not the place on the car.
 
 ### Bribes, trade, pleading people
 
-- **Bribe.** After the first find some smugglers offer 200 to 700 dollars (P909, P89). The rules changed: at release the first bribe was safe and the second ended the game (vgtimes); since version 10.6 (November 2024) you are only caught if a colleague sees it (Steam news). No bribes in Challenge Mode.
+- **Bribe.** After the first find some smugglers offer 200 to 700 dollars (P909, P89). The rules changed: at release the first bribe was safe and the second ended the game (vgtimes); since version 10.6 (November 2024) you are only caught if a colleague sees it (Steam news). Taking the money means letting him in with the green stamp; whether you were seen is only settled when his car has driven into the country (P89, translated). You cannot take the money and arrest him in peace (N33), but players take it, stamp and shoot him (P454, P909). No bribes in Challenge Mode (P89, 2024).
 - **Trade.** A money-bag icon shows who wants to trade. Prices are random per driver; you buy cheap from one and sell to the next. (Vodka and cigarettes bring most: **not for ours**; use tea, spare parts, records, tools.)
-- **Pleading people.** Seven visitors with a formal mistake beg to be let in. Law: normal pay, later an angry letter. Mercy: fine, later a letter of thanks, sometimes with money (`088`, `089`). No effect on the story (vgtimes). All seven told the truth (P89).
+- **Pleading people.** In every chapter after the training one visitor with a formal mistake begs to be let in (GamePretty, KosGames), so seven in all; the day table of P131 marks eight, two of them in the last chapter. On which days they come is told differently, see `02-content.md`, section 13. Red stamp: normal pay, later an angry letter. Green stamp: fine, later a letter of thanks, sometimes with money (`088`, `089`). No effect on the story (vgtimes). Every one of them told the truth (P89, translated).
 
 ## 4. How people behave
 
 **Drivers.** They wind down the window, grumble, comment on the news, step out, stand beside the car and light a cigarette. Frightened drivers no longer trade (patch 2024-08-01). Four kinds: honest, wrong papers, smuggler, runner.
 
 **Runners.** Some break through the barrier at once, some start when you find the first packet, some when they are refused. Six or seven cars of the campaign are runners (P131 counts six, vgtimes seven). If you lose sight of a runner he is as good as gone; players park the police car with the door open and the nose towards the exit, which saves three seconds (P360). They follow the road; if you block the car for a few seconds the driver gives up with his hands on his head. A lorry parked across the exit stops them without a chase; this player trick is allowed (`005-post-overview-with-van-as-road-block.jpg`). After you have caught a runner on the road you have six minutes to drive back to the post, and road ambushes can stop you on the way (the timer waits during the fight; player's guide 2949105071). Since March 2024 some run away on foot and must be caught and led back in handcuffs.
+
+**May you kill a runner? Yes, but it pays less than catching him.**
+
+| Question | Answer | Source |
+|---|---|---|
+| Does it count? | Yes, as a caught runner. The notice says "Fugitive caught", below it "The fugitive is dead!" (translated) | guide 2949105071, 2023-03; a screenshot in the vgtimes walkthrough that we did not keep |
+| How? | shooting the driver, pushing the car off the road so that it hits a tree, running him over when he flees on foot. Shooting at the car itself is no use: it drives until it blows up | P233, P830 (translated), P295 (translated), achievement "Bloody Bumper", guide 2949105071 |
+| What does it cost? | In the first two weeks 100 dollars, as for a civilian. Since the patch of 24 March 2023 nothing: "You won't be punished for killing smugglers and prisoners" | SteamAH, 2023-03-14; Steam news; confirmed by GamingTrend, 2023-05-20 |
+| What do you lose? | A dead man cannot be delivered, so the 100 to more than 200 dollars for him at the Labor Camp are gone. Letting him escape is still worse, because that brings a fine | P295 (translated) |
+| And a smuggler who stands quietly in the bay? | No fine once his contraband has been found and taken, but no pay for the check either | P89 (translated). In 2026 the game still wrote that you are a murderer, without a fine (P909, translated) |
 
 **Wanted persons** (Inspector and Challenge): a poster with a face; the man may come in any car.
 
@@ -144,14 +187,14 @@ A smuggler must be arrested: sending him away also counts as a mistake (P295, N3
 | Junior Sergeant Repnin | mechanic: repairs for 50 dollars whatever the damage, calls cars to the garage |
 | Constable (later Sergeant) Moscovich | prison |
 | Junior Sergeant Novik | guard booth at the entrance |
-| Junior Sergeant Kovalski | exit side |
+| Junior Sergeant Kovalsky | exit side |
 | Smirnov | sniper on the tower |
 
 **Raiders.** They come over the hillside in waves until a countdown of a few minutes ends. They run from cover to cover, throw grenades (P89), stop in the open and shoot. Numbers players counted: 42 to 70 in late raids (P276, P685). Since November 2024 they hide behind trees.
 
 **Road ambushes.** Always about four people at the same kind of places; after the first meeting the map shows the spot (vgtimes). They want to free prisoners. You may drive through; the car takes damage. Beating one off pays 70 dollars, more than the 50 a repair costs (player's guide 2949105071).
 
-**Passers-by.** Cars pull over when you use the siren. Stopped people wait, drive off, run or fight (P909). They panic in shoot-outs since 2024. Hurting them costs money: 500 dollars per death in 2023 (N33).
+**Passers-by.** Cars pull over when you use the siren. Stopped people wait, drive off, run or fight (P909). They panic in shoot-outs since 2024. Killing them costs money: 500 dollars per death in March 2023 (N33, itemlevel.net), 200 for a man run over in October 2025 (N745).
 
 **Prisoners.** They wait in the cell, some try to escape if kept too long or left without a guard. In the quarry they work in striped clothes.
 
@@ -193,7 +236,7 @@ There is no single difficulty level. The gameplay page of the settings (`083-set
 - No end, no forced missions, no need to sleep at a fixed time, no closed areas, fast travel to places you know.
 - Ten ranks from the lowest up to Police General; ten parts of the post with levels up to IV.
 - More than 20 changing entry rules, new papers, wanted posters, five kinds of daily missions, two more police cars.
-- Around ten cars a day when the road is fully improved (P162). All late papers are active almost from the start, so it is harder than the campaign's beginning (P295, N-reviews of 2026).
+- About ten cars a day for a player who had the lamps on level three (P162, October 2023, translated). Lamps lengthen the working time and better roads bring more cars (P909, translated). All late papers are active almost from the start, so it is harder than the campaign's beginning (P295, N-reviews of 2026).
 - Better fences and lights lower the number of raids (P702, P746).
 
 **Challenge Mode** (free update, 10 December 2023). Only the checkpoint, no shooting, chases or missions, at most ten cars a day, open at night, no pause and one life (P295). Costs rise every day ("record inflation"). A world list shows days, points and money. The first contest was won with 98 days and 65,647 points (Steam news, 2024-01-12).
@@ -207,10 +250,10 @@ There is no single difficulty level. The gameplay page of the settings (`083-set
 | 0 to 2 | You sit beside Captain Sorokin in his car: "Wake up, comrade. We will be there soon." (translated from the Russian subtitle, `021`) A doll dances on the dashboard | world, language, a friend |
 | 2 to 4 | You step out under the billboard WELCOME TO ACARISTAN. Commissioner Andreyev speaks from a loudspeaker: fetch the folder from the office | walking, picking up, reading |
 | 4 to 6 | Read the noticeboard, pull the lever | board first, then lever |
-| 6 to 8 | Car 1: everything in order. Compare name, date and number, let in | the folder, the matching tool |
-| 8 to 11 | Car 2: expired date and wrong name. Mark both in the report, refuse | a reason is needed |
-| 11 to 13 | Car 3: in order | trust yourself |
-| 13 to 15 | Car 4: wrong photo and expired date | look at the face |
+| 6 to 8 | Car 1: everything in order. Compare name, date and number, green stamp, lever | the folder, the matching tool |
+| 8 to 11 | Car 2: expired date and wrong name. Cross both in the report, red stamp | a reason is needed |
+| 11 to 13 | Car 3: in order, green stamp | trust yourself |
+| 13 to 15 | Car 4: wrong photo and expired date, red stamp | look at the face |
 | then | Go to the caravan and sleep; bill and praise | end of day |
 
 Day 2 brings the violet lamp and the first smuggler, day 3 the car, the Labor Camp and Vlad, day 4 cargo, day 5 a runaway and a fight that must be lost, in which Sorokin dies. Each tool is taught in the car that needs it, by a voice, one arrow and an outline. A later game can skip the training.
