@@ -107,6 +107,7 @@ Seven web searches on 2026-12-28. They give titles and addresses only; the table
 | Age rating of the PC version | news, store text, reviews, searches |
 | Complete lists of places, people, recipes, prices, weapons, with official numbers | news, reviews; only what is cited in 02 and 03 |
 | Names and shares of achievements, but for five names and one share that players tell (02) | Steam hides all 59 |
+| Full list of the start groups of today | news, reviews; the groups that players name stand in 02 |
 | Full list of the six endings of The Last Broadcast and the endings of Fading Embers | news, reviews |
 | Pictures of the city map, the night plan, the options menu, the trade table, a fight, the radio screen | 69 candidate pictures |
 | Sound itself, and movement: only described by players | |

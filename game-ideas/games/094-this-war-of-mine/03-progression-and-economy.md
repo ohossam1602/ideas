@@ -24,7 +24,7 @@ So the need falls in one long slope from the first week on, while the game's rul
 
 ## The three circles of supply
 
-1. **Food:** rat trap (1 bait gives 2 meat, P158) and garden, with fertiliser as link between them. Two traps and a garden feed the group without end (P91); P393 did it with three, though most say that a third cannot be built (N6, N144, N177, N413, N562).
+1. **Food:** rat trap (1 bait gives 2 meat, P158) and garden, with fertiliser as link between them. Two traps and a garden are "a very stable source" (translated, P91); P393 made meat and vegetables without limit with three traps, though most say that a third cannot be built (N6, N144, N177, N413, N562).
 2. **Water:** a collector and filters made of components. "With 2 rain water collectors, you can collect 16 water per day for the price of 12 scrap." (N223)
 3. **Trade goods:** water and sugar become moonshine, moonshine becomes alcohol, herbs and tobacco become cigarettes; these buy components, wood and food (P230, P290, P696). "Not for ours", see 11.
 

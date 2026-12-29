@@ -59,7 +59,7 @@ Spoilers wanted. The classic game has no fixed plot; the three story episodes do
 | **Cveta** | not in our pictures | an elderly woman who loves children | not found |
 | **Emilia** | not in our pictures | lawyer, cool | becomes district prosecutor (P304) |
 | **Zlata** | short dark hair (`004`) | musician | not found |
-| **Livia** | fair, freckles (`007`, `012`) | "I've met Petr and suddenly everything started to make sense. We moved in together, I got pregnant... and the war broke out. This child is all I have left of him." | not found |
+| **Livia** | fair, freckles (`007`, `012`) | "I've met Petr and suddenly everything started to make sense. We moved in together, I got pregnant... and the war broke out. This child is all I have left of him." | end text not found; she can leave the house during play (N417, P431) |
 
 **What makes them memorable:** a real face, one skill, one weakness, one wish for after the war. They comment on your deeds in the first person, so blame comes from a friend and not from the game. What players miss: they hardly speak with each other (N873, P696).
 
@@ -75,7 +75,7 @@ By a story of Łukasz Orbitowski (news 2017-11-14). Told by P272 (long diary of 
 2. His brother wants to take Amelia out of the city through a humanitarian corridor that is to open for a short time (P272). Adam refuses. He looks for medicine and food; trader Franko helps.
 3. One day Amelia is gone, and the brother with her. Adam follows clues from house to house, in his old home, the brother's house, the pharmacy, where the brother lies dead, the shelled school, where somebody wants raw meat for information (three or four pieces; thieves always steal all your raw meat that same day, says P497), the hospital, where a woman wears Amelia's hoodie, the toy shop, where soldiers hold the doctor, and the church.
 4. He collects what she loves: a teddy bear, crayons, clothes.
-5. Behind the old church at the end of the graveyard is a small grave. Amelia died before or at the beginning of the search; Adam could not bear to know it (P255, P272).
+5. Behind the old church at the end of the graveyard is a small grave. Amelia died before or at the beginning of the search; Adam could not bear to know it (P255, P272). There is only one ending (N729); P255 did not believe it, played again and came to the same grave.
 
 **Effect:** P671 cried; P302 did not dare to walk the last way behind the church. "I wasn't mentally prepared for Amelia's story." (P754). **Criticism:** very short, 10 to 13 days; little to build; the twist is seen early by some, and others ask why nobody in the hospital tells him (N247, N927, P696).
 
@@ -87,7 +87,7 @@ Scenario by Meg Jayanth (news 2018-11). Told by P525, N380, P392, N780.
 2. Each find becomes a question: send it or keep silent? Civilians shot in the park, where a man who shows you the way is shot by a sniper before your eyes (P525); an aid truck; a prisoner on the Central Square; people buried in a cellar; fuel at the gas station; an army plan to storm the hospital.
 3. **Toy shop:** a man is trapped in the cellar and begs for help. Upstairs Esma reads that he sold a woman to others for food and cigarettes. P525 did not send his call and found him dead later.
 4. **Bakery:** the old friend Novak informs for the army to feed his child. If you tell the truth, he and his child vanish.
-5. **Brewery:** people queue for water and are shelled. If Malik names the army, soldiers come and kill him (`031-soldiers-in-the-studio.jpg`). If he names the rebels, the rebels take him away (N380); there he learns that his wife gave him false news to protect him (N173).
+5. **Brewery:** people queue for water and are shelled. If Malik names the army, soldiers come and kill him (`031-soldiers-in-the-studio.jpg`). If he names the rebels, the rebels take him away (N380); there he learns that his wife gave him false news to protect him, breaks with her in anger and goes with the rebels, and she apologises on the radio, full of guilt (N173).
 6. **Music Club:** it is the scene of the climax (news 2018-12-19). In P392's run club and brewery are attacked because everything was broadcast truly.
 7. The son, who has deserted from the army, comes home too late to see his father (P525). He and Esma repair the radio and go on, or Esma leaves the city by ship; the sailor says that all broadcasts were silent (N780).
 

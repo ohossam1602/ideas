@@ -4,7 +4,7 @@ Marks in brackets are review numbers or Steam texts, see `12-sources.md`. Player
 
 ## Goal, winning and losing
 
-- **Goal:** keep at least one person of your group alive until the cease-fire. You are not told the date.
+- **Goal:** keep at least one person of your group alive until the cease-fire. You are not told the date at the start; only the radio, if you have built one (N55), announces the end in the last two weeks (P296, P286).
 - **Length:** players report about 40 to 45 days (N204, P158, P916), others 35 to 50 (P954) or 42 (P843, P296). In a scenario of your own you set it yourself; 80 days are mentioned (N98, P327).
 - **Second way out:** at the Port a smuggler takes your people away for 8 diamonds (P349, P993). A stranger can also come to the door with the same price (P292). This ending came with the Anniversary Edition (P547; news 2016-11).
 - **You lose** when all are dead or gone. If only a child is left, the game is over too, even on the last day before the end (P286).
@@ -65,8 +65,8 @@ There is no tutorial (P39, P514). A new game with the base set goes like this:
 
 - Guards need weapons. In quiet times one guard is enough before you have a reinforced door, and with it everybody may sleep; in a crime wave it takes two before the door and one with it (P514). P91 and P349 set two every night. Players also advise one weapon for every person who stays home, sleepers included (P230).
 - Raids are never shown. In the morning a text says what was stolen and who was hurt (N48; see 09-12).
-- **How safe a house can be is disputed.** One player says that in a boarded house any one thing in hand, even a shovel, makes every raid fail (P696), and one that the usual order of building gives full defence (N294). Others were robbed in spite of three guards and many guns (N48), of boards on every window (N580), or of three repairs and a knife for each (N559). N311 loaded the same night several times: each time the result was another, from no harm to heavy wounds, with three well-armed guards. No rule was found in the makers' texts; only that for a time in 2019 raiders took nothing, until a patch let them "steal your shelter again" (news 2019-09-06).
-- The first attack came on day 2 or 3 (P337, P29, P605), day 6 (P66), day 8 (P375) or day 9 (P18). On the very first day there is none (P854).
+- **How safe a house can be is disputed.** One player says that in a boarded house any one thing in hand, even a shovel, makes every raid fail (P696), and one that the usual order of building gives full defence (N294). Others were robbed in spite of three guards and many guns (N48), of boards on every window (N580), or of three repairs and a knife for each (N559). N311 loaded the same night several times: each time the result was another, from no harm to heavy wounds, with three well-armed guards. P337, a player with over 100 hours, says that boards and an alarm door only calm the robbers, but that guns and bullets left at home keep everybody unhurt and send the robbers away with nothing. No rule was found in the makers' texts; only that for a time in 2019 raiders took nothing, until a patch let them "steal your shelter again" (news 2019-09-06).
+- The first attack came on day 2 or 3 (P337, P29, P605), day 6 (P66), day 8 (P375) or day 9 (P18). On the very first day there is none (P854). The first attacks can be driven off with tools and knives (P426).
 - Robbers take only what you have collected. Goods left in the unopened cupboards of the shelter are safe (P349).
 - Boards on the holes, better doors and an alarm lower the risk (P349, P514).
 
@@ -107,8 +107,8 @@ There is no tutorial (P39, P514). A new game with the base set goes like this:
 | Event | Effect | Source |
 |---|---|---|
 | Crime wave ("Outbreak of crime") | raids nearly every night for some days (P393); around day 10 or 11 in two games, only after day 30 in another | N56, `040-day-card-crime-wave.jpg`, P233 |
-| Fighting flares up | about half of the places are closed for some days | P384, N65 |
-| Winter | rain collectors freeze, snow must be melted with fuel, wood is dear, some places are cut off; one run had it until day 38 | P294, P349 |
+| Fighting flares up | half of the places are closed (P384); N48 speaks of 75% for ten days or so, without naming the cause | P384, N65, N48 |
+| Winter | rain collectors freeze, snow must be melted with fuel, wood is dear, some places are cut off. It came on day 21 (P66) or about day 25 (N416) and lasts only ten days, says N682; it was over about day 37 (N55) or 39 (P294) | P294, P349, P66, N416, N682, N55 |
 | Shortages | the radio tells which goods have become dear | P230, N55 |
 | Peacekeepers announced | the radio says that the United Nations will come within two weeks: the end is near | P296 |
 
@@ -116,10 +116,10 @@ When crime, fighting and winter come, how long they last and in which order diff
 
 ### The last days, and what goes wrong in them
 
-The radio first speaks of peacekeepers about two weeks ahead (P296) and names the end two days before it (P286). Then the war stops at once, even in the middle of cooking (P233). Players lost their run or a person just before that:
+The radio first speaks of peacekeepers about two weeks ahead (P296) and names the end two days before it (P286). Then the war stops at once, even in the middle of cooking (P233). Players lost their run or a person in these last days (only N156, P423 and N935, in the first point, do not tell the day):
 
-- **Frozen in a warm house.** N55 had 20 degrees and a forecast of warm days, and the whole team froze in night 44, at minus 5. N68 calls it a mistake that, as far as the writer knows, the makers have admitted, and N156 saw a death by cold when it was not below zero (all 2015 and 2016). The makers named one mended temperature bug, in a single start group (news 2018-12-19). Still, P423 came home to 23 degrees and read that "the fast runner" (translated; Chinese players' name for Pavle) had frozen (November 2019), and N935 lost somebody at over 15 (March 2026). Safe way, in our judgement: put wood in before each night, also when the radio promises warmth. P143 forgot it on the day of the good news, and the guard froze.
-- **One person too few in the final list.** Whoever is lent to the neighbours on the day before the end gets no text at all (P399).
+- **Frozen in a warm house.** N55 had 20 degrees and a forecast of warm days, and the whole team froze in night 44, at minus 5. N68 calls it a mistake that, as far as the writer knows, the makers have admitted, and N156 saw a death by cold when it was not below zero (all 2015 and 2016). The makers named two such faults as mended: a temperature bug in the scenario of Arica, Ivano and Henrik (news 2018-12-19) and people falling ill in a warm shelter (news 2019-12-13). Between the two, P423 came home to 23 degrees and read that "the fast runner" (translated; Chinese players' name for Pavle) had frozen (November 2019); after both, N935 lost somebody at over 15 (March 2026). Safe way, in our judgement: put wood in before each night, also when the radio promises warmth. P143 forgot it on the day of the good news, and the guard froze.
+- **One person too few in the final list.** Whoever was lent to the neighbours on the day before the end got no text at all in September 2019 (P399), although the makers had called this mended on 17 December 2014 (news, version 1.2.0).
 - **The last adult.** If only a child is left on the last day, it goes away and the game counts as lost (P286).
 - **Needless last trips.** P457 had food for four people for 30 days, still went out in the last three days, first for a stroll, then for revenge, then for the dropped goods, and lost the last person on night 79 of 80. P286 lost the last adult the same way.
 - **Raids and grief go on.** P877 lost everybody on day 40 and warns never to leave one person alone at home if crime is high near the end; P249 lost Roman in the last night; P432's Roman took his own life on the morning of day 45.

@@ -11,13 +11,13 @@ Everything that the saved reviews, Steam texts and pictures name. Players count 
 | Workshop and modding tools | shared scenarios (Oct 2015); own items, recipes, weapons, visits, sounds (Dec 2015) | free |
 | War Child Charity DLC | street art by M-City, Specter, SeaCreative, Emir Cerimovic, Fauxreel and Mateusz Waluś to be found on the walls of the city; one achievement for finding it | 9 Mar 2015; the money goes to War Child |
 | Soundtrack | the whole music, two extra pieces: "Alone", "Still Alive Inside" | free, 27 Mar 2015 |
-| The Little Ones | children in the group, toys, teaching, playing, two new adults | 1 Jun 2016; 4.99 dollars since Jan 2017 |
+| The Little Ones | children in the group, toys (coloured crayons and teddy bears, N729), teaching, playing, two new adults | 1 Jun 2016; 4.99 dollars since Jan 2017 |
 | Anniversary Edition | 3 new places, new people to meet, a new ending (the boat), one achievement | free, Nov 2016 |
-| Stories 1: Father's Promise | Adam looks for his daughter; dialogue and clue search; 4 new and 5 remade places | 14 Nov 2017 |
+| Stories 1: Father's Promise | Adam looks for his daughter; dialogue and clue search; 4 new and 5 remade places, one ending (N729) | 14 Nov 2017 |
 | Stories 2: The Last Broadcast | a radio man and his wife; what to report; 4 new and 7 remade places, 6 endings | 14 Nov 2018, 3.99 dollars |
 | Stories 3: Fading Embers | Anja and the museum; collect, burn, trade or save art; two shelters, 9 remade places, several endings | 6 Aug 2019, 3.99 dollars |
 | Final Cut | one new classic scenario and one new person, all places of the stories in the base game, remade old places, 21:9, 4K menus | free, 14 Nov 2019 |
-| Forget Celebrations | Katia, hurt by a rocket, looks for the lost material of her book while she waits for rescue | 11 Dec 2024, 2.99 dollars, all proceeds to charities |
+| Forget Celebrations | Katia, hurt by a rocket, looks for the lost material of her book while she waits for rescue; 35 days, and the port does not appear (P671) | 11 Dec 2024, 2.99 dollars, all proceeds to charities |
 
 Sources: the makers' news of these dates.
 
@@ -86,7 +86,7 @@ Twelve in the base set (N12, P137), six more with The Little Ones (P375), one wi
 | Cveta | teacher or carer | good with children | 8 | weak in all else (P375, P875) |
 | Zlata | musician | lifts spirits, guitar | 10 to 12 | no vice (P375, P382) |
 | Emilia | lawyer | talks people out of sadness (P375, P393), another sees no use (P119); unusually good with rat traps, which the game does not tell (P382, N389) | small | smokes; cool (P375, P119) |
-| Livia | cook, pregnant, father of the child gone | needs a bed and food; drinks no alcohol ("Abstinent") | not found | guess: the new person of the Final Cut, since no review before November 2019 names a pregnant housemate and several after it do (N417, N946) (`007-shelter-day-2-pregnant-livia.jpg`, `012-livia-bio-card.jpg`) |
+| Livia | cook, pregnant, father of the child gone | good cook; drinks no alcohol ("Abstinent"); refuses orders, eats, drinks and takes up a bed (N527); cannot fight (P921); theft makes her sad (N517); she can leave the house for good (N417, P431) | not found | guess: the new person of the Final Cut, since no review before November 2019 names a pregnant housemate and several after it do (N417, P431, N527, N946); N946 names the opening of the Final Cut scenario and the lines of the pregnant woman together as not translated (`007-shelter-day-2-pregnant-livia.jpg`, `012-livia-bio-card.jpg`) |
 | Christo and Iskra | father and little daughter | he does not break while she lives | | The Little Ones (P295, N783) |
 | Misha, Kalina and other children | | play, cry, learn | none | The Little Ones (P192, P662, P286) |
 | Ivano, Henrik | | only the names found | | news 2018-12-19 |
@@ -96,7 +96,22 @@ Twelve in the base set (N12, P137), six more with The Little Ones (P375), one wi
 
 Where a cell says "10 to 12", players give no single figure. In the character editor there are also forester, policeman, pharmacist, photographer, psychologist, computer expert and insurance salesman (P382, P283).
 
-**Groups that players like or fear.** Katia, Pavle and Bruno are the usual first group (`006-first-story-card.jpg`). Good for fighting: Roman, Bruno, Arica (P954). Hard: old Anton with Cveta (P230, P638).
+**Groups that players like or fear.** In January 2015 there were 7 ready groups (N12); a full list of today's is not found. As their start players name the groups in the table below. Good for fighting: Roman, Bruno, Arica (P954). Hard: old Anton with Cveta (P230, P638).
+
+| Start group | Source |
+|---|---|
+| Katia, Pavle, Bruno (the usual first group) | `006-first-story-card.jpg`, N42, P451, P515, P605 |
+| Marko, Bruno, Katia | P66 |
+| Marko, Bruno, Pavle | P296, P343, P393 |
+| Marin, Katia, Arica | P29 |
+| Roman, Bruno, Katia | P18, a made-up diary |
+| Roman, Bruno, Arica | P85, P877, P954 |
+| Boris, Marin, Emilia | P605, P954 |
+| Anton, Cveta | P638 |
+| Christo and his daughter Iskra | P295, P605 |
+| one man alone | P226 (no name); P342 speaks of "Marko Solo runs", which may be own scenarios |
+| Marko, Livia, Zlata | P431, N527 (Livia in a group of three); that they start together is a guess |
+| Arica, Ivano, Henrik | news 2018-12-19, called a "scenario" |
 
 ## Things to find, make and trade
 
@@ -138,4 +153,4 @@ Costs are shown only for the few that sources name.
 
 ## Achievements
 
-59 on Steam, 38 of them rare; Steam shows all as hidden, so names and shares cannot be listed from its page (Steam, 2026-12-25). In 2016 there were 30 (N158). Names that players mention: "Epilogue: All the way..." (five different epilogues, N547), "Helping Children" (reported as not working, N872), one for the street art (P226), "No more tears" (a child, P192), "Our playground" (toys for a child; 8.3% had it in October 2022, P662). One player needed over 10 runs and all add-ons for everything (N547); the last ones belong to packs outside the Complete Edition (P908).
+59 on Steam, 38 of them rare; Steam shows all as hidden, so names and shares cannot be listed from its page (Steam, 2026-12-25). In 2016 there were 30 (N158), in November 2019 54 (P423). Names that players mention: "Epilogue: All the way..." (five different epilogues, N547), "Note: Helping children" and "Note: Street Art" of the War Child pack (the makers called both mended, news 2016-11-11; the first still did not work for N872 in May 2025; the second is probably the one for finding all the street art, P226), "No more tears" (a child, P192), "Our playground" (toys for a child; 8.3% had it in October 2022, P662). One player needed over 10 runs and all add-ons for everything (N547); the last ones belong to packs outside the Complete Edition (P908).

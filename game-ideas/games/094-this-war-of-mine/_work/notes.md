@@ -7,6 +7,7 @@ Started 2026-12-28. Sources: only what is saved in _work (see LOCAL.md).
 
 ## Problems and blockers
 - First repair, 2026-12-29: the 13 gaps of check 094-1 tested against the whole reviews and mended; no web search used. Still open, because the saved material holds no answer: an exact raid rule (reviews contradict each other), whether a third rat trap can be built (P393 against N6, N144, N177, N413, N562), whether freezing in a warm house is mended (last report N935, March 2026), the name of the country (P537 and P619 spell it differently), Anton's fate.
+- Second repair, 2026-12-29: the 7 gaps of check 094-2 tested against the whole reviews and news and mended; no web search used. Still open: a full list of today's start groups (02 holds those that players name), whether Marko, Livia and Zlata start together (P431 does not say), Livia's end text.
 - Outside websites and new pictures refused by the network settings; work rests on saved Steam texts, 1,998 saved reviews and 69 candidate pictures.
 - So missing: press reviews, team size, age rating, PCGamingWiki's list of keys and settings, official full lists of places, people, recipes and prices. The 2026 remake is known from search titles only (7 of 12 searches used).
 - Steam hides all 59 achievements: no names, no use of the shares.

@@ -34,7 +34,7 @@ How to read the sources: "N12" is a negative and "P34" a positive Steam review o
 
 ## The game in five sentences
 
-You look after two to four ordinary people who hide in a shelled house in the besieged city of Pogoren. By day snipers keep everybody inside, so you clear rubble, build stoves and beds, cook, heal and comfort. At night one person may leave with a small bag to search one place of the city, while the others sleep or stand guard. What you take often belongs to somebody, and theft, killing, help and refusal change the mood of your people so much that they can stop working, leave or take their own lives. Nobody tells you when the war ends; when it does, a short text tells what became of each person.
+You look after one to four ordinary people (P547), at the start often three, who hide in a shelled house in the besieged city of Pogoren. By day snipers keep everybody inside, so you clear rubble, build stoves and beds, cook, heal and comfort. At night one person may leave with a small bag to search one place of the city, while the others sleep or stand guard. What you take often belongs to somebody, and theft, killing, help and refusal change the mood of your people so much that they can stop working, leave or take their own lives. At the start nobody tells you when the war ends; only the radio, if you have built one, announces it in the last two weeks (P296, P286). Then a short text tells what became of each person.
 
 ## What makes it special
 
