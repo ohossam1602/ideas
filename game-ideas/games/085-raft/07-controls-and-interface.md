@@ -88,7 +88,7 @@ About 32 of 999 negative reviews tell of it, nearly all from 2023 to 2026: a gue
 | Water quality | - | lowering it helps weak machines most (P306) |
 | Data sending off | 2018-05-25 | button in the main menu |
 
-**Missing for many:** pause in normal play (N427, N728, N847, P562, P623), brighter night (P903), larger text (N623: long translated lines shrink until nobody can read them), Turkish and Ukrainian, a colour-blind mode (no word about one was found).
+**Missing for many:** pause in normal play (N427, N728, N847, P562, P623), brighter night (P903), larger text (N623: long translated lines shrink until nobody can read them), Turkish and Ukrainian, a sign on the screen when the shark bites, for people who hear badly or can't play with sound (N51, N387; 09-21), a colour-blind mode (no word about one was found).
 
 **Seasickness:** some feel ill in spite of all, mostly in Tangaroa and on long climbs (N707, N829).
 

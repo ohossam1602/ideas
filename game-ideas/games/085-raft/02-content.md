@@ -12,13 +12,13 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Birch and pine island, autumn colours | since 2019-12-03 (style of Balboa) | bears, bees | honey, bee jars, seeds of birch and pine, flowers |
 | Desert island | since 2020-10-08 (style of Caravan Town) | mudhogs, screecher | goods of the large islands |
 | Story place | by its frequency | see section 2 | blueprints, notes, characters, next code |
-| Plane island ° | rare find at sea | - | crashed plane, pilot's cap, a hidden achievement (P122, P152) |
-| Boat island ° | rare find at sea (2019-04-25) | - | stranded boat, captain's hat, achievement "O Captain! My Captain!?" |
-| Secret rare island | "the secret rare island" of 2018-10-11 | - | may be the same as the plane island (guess) |
+| Plane island ° (players say plane island or crash island, P210, N928, translated) | rare find at sea, since January 2019 at the latest (P93) | - | crashed plane, pilot's cap, a hidden achievement (P122, P152) |
+| Boat island ° ("the new boat landmark", news 2019-05-22) | rare find at sea, new in April 2019 | - | stranded boat, captain's hat, achievement "O Captain! My Captain!?" |
+| Secret rare island | "the secret rare island" of 2018-10-11 | - | very likely the plane island: P93 saw a crashed plane in January 2019, when no other hidden island had been announced (guess) |
 | Trading post | on some large islands, open for use after the second story place (N623) | - | trader, see section 10 |
 | Sunken camps | on reefs (picture 023) | shark | boxes, mood |
 
-**How many patterns:** the news counts "10 New Small Islands" on 2019-12-03. Players count 5 to 10 patterns of small islands in all (N430, N504, N963), two per landscape after 1.0 (N435), and 3 to 4 kinds of large ones (N926). The full number was not found. Two hidden islands came on 2019-04-25 and one before; one player missed both after 35 islands (P862).
+**How many patterns:** the news counts "10 New Small Islands" on 2019-12-03. Players count 5 to 10 patterns of small islands in all (N430, N504, N963), two per landscape after 1.0 (N435), and 3 to 4 kinds of large ones (N926). The full number was not found. One hidden island, the boat, came on 2019-04-25 (the news speaks of two hidden new items, not islands); the plane is older, P93 tells of it in January 2019. Nothing leads to them: P862 missed both after 35 islands.
 
 ## 2. The eight story places in order
 
@@ -193,7 +193,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Receiver, antenna × 3 | battery | shows places | research |
 | Sail, streamer | - | wind | early |
 | Anchors | one-use, stationary, advanced | hold the raft | early, middle, Temperance |
-| Engine, engine controls, steering wheel | planks or biofuel | drive | Vasagatan and later |
+| Engine, engine controls, steering wheel | planks or biofuel | drive | wheel and engine: Vasagatan (P225); controls: a later story place, since June 2021 (P293, P944) |
 | Biofuel refiner, advanced refiner | honey and food | biofuel; the advanced one works by itself (N579) | 2019-12-03; 1.0 |
 | Fuel tank, fuel pipes | - | store and lead | 2019-12-03 |
 | Battery charger | biofuel | charge batteries | Caravan Town |
@@ -363,14 +363,14 @@ A second purse are the **coins in story places** for vending machines: few per p
 | 2018-06-29 | 1.03 | stone axe, crouching, world password | shark back after 100 s (was 60); bow damage 15; less loss in sleep |
 | 2018-07-26 | 5 | triangle and diagonal parts, quick building, leave without saving | shark back after 180 s |
 | 2018-08-15 | 6 | autosave every 10 min | nets hold 10; more seeds |
-| 2018-10-11 | Large Islands | large islands, screecher, puffer, cooking pot, 11 recipes, chat, metal arrow, stones, mode against seasickness | rain waters plots |
+| 2018-10-11 | Large Islands | large islands, "the secret rare island" (very likely the plane, guess), screecher, puffer, cooking pot, 11 recipes, chat, metal arrow, stones, mode against seasickness | rain waters plots |
 | 2018-11-08 | Game Modes | Peaceful, new Hard, third person, noclip | reinforced tiles safe for good; fall damage |
 | 2019-02-07 | Domesticated (9) | llama, goat, clucker, warthog, net launcher, armour, backpack, salve | gulls drop no eggs |
-| 2019-04-25 | 9.04 | sprinkler, radio, captain's hat, two hidden finds, five weathers | faster big rafts |
+| 2019-04-25 | 9.04 | sprinkler, radio, captain's hat, the boat island, two hidden items, five weathers | faster big rafts |
 | 2019-12-03 | First Chapter (10) | Vasagatan, Balboa, new Radio Tower, receiver with frequencies, wheel, engines, biofuel, machete, headlight, notebook, 10 small islands | blueprints learn by themselves; fog gone; new save system |
 | 2020-02-14 | Beehive (11) | bees, honey, good salve | honey made from combs |
 | 2020-10-08 | Second Chapter (12) | Caravan Town, Tangaroa, charger, zipline, water system, metal detector, titanium, large storage, cassettes, piano, banana, strawberry | animals no longer starve (10-22); chests moved under ground, less debris (N149) |
-| 2021-06-21 | Renovation (13) | solid wood, 65 decorations, patterns, two-colour paint | sides painted apart; change material with the hammer (06-24) |
+| 2021-06-21 | Renovation (13) | solid wood, 65 decorations, patterns, two-colour paint, one lever for all engines (P293), more sea animals (title only: *Raft's Renovation Update Adds More Building Blocks, Decorations, And Ocean Wildlife*; the saved post is cut before that point) | sides painted apart; change material with the hammer (06-24) |
 | 2022-06-20 | 1.0 Final Chapter | Varuna Point, Temperance, Utopia, six playable people, voices, trade, recycler, juicer, fridge, canteen, wind turbine, electric machines | story rewritten; offline first blocked, allowed on 06-22; recipes rebalanced 06-29; boss shark moves on by itself 07-07 |
 | 2022-12-22 | 1.09 | - | network code made safe |
 | 2024-12-04 | 1.1 beta, consoles | cross-play, controller, voice chat | - |

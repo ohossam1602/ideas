@@ -26,10 +26,13 @@ Hours are my estimate from play times in the reviews.
 | 5. Large islands | 8 to 15 | cooking pot, shovel, grass, net launcher, llama, goat, clucker, leather, armour, backpack | the raft becomes a farm |
 | 6. Vasagatan | 10 to 18 | wheel, engine, trade and recycler | from drifting to steering |
 | 7. Balboa | 14 to 24 | machete, bees, honey, biofuel | long walks |
+| 7 or 8 | 14 to 35 | engine controls: one lever for all engines, since June 2021 (P293) | all engines answer from the wheel |
 | 8. Chapter 2 | 20 to 35 | charger, zipline, tank, electric purifier, pipes, large storage, metal detector, titanium | machines begin to work alone |
 | 9. Varuna, Temperance | 28 to 42 | electric grill, wind turbine, electric smelter, advanced anchor and refiner | relief that comes late |
 | 10. Utopia | 30 to 50 | titanium axe, hook, sword, arrows, large backpack | the best tools, nothing left to do |
 | 11. Afterwards | open end | decorations, animals in all colours, paintings, tikis, 365 days | calm or emptiness |
+
+**Where the lever for all engines lies** is not proven. P944 got wheel, engine, engine lever and remote anchor in this order, each behind another piece of story, and P816 lists steering, engines, fuel, controls, larger storage. So it comes after Vasagatan and before Temperance; the place itself was not found.
 
 **The sore spot in numbers:** about 24 of 999 negative reviews say in so many words that the best things come when they are no longer needed, and many good ones agree (P467, P790, P804, P858, P865).
 
@@ -41,7 +44,7 @@ Hours are my estimate from play times in the reviews.
 | Wooden spear | 8 planks, 3 ropes | N569, P818 |
 | Metal spear | 6 planks, 2 ropes, 2 metal ingots, 1 bolt | picture 004 |
 | Simple rod | 6 planks, 8 ropes | N569 |
-| Foundation | 2 planks, 2 plastic | N79, N251, P225 |
+| Foundation | 2 planks, 2 plastic | N79 and N251 (2 plastic), N728 (4 pieces in all, 2024); P225 (2020) says 4 planks and 2 plastic |
 | Repairing a tile | 1 to 2 planks | P356, N728 |
 | Reinforcing a tile | 1 metal ingot, 2 nails | N903 |
 | Half pillar | 1 plank, 1 nail | news, 2018-08-15 |
@@ -51,7 +54,7 @@ Hours are my estimate from play times in the reviews.
 | Large plot | about 10 planks; two harvests of its tree pay it back | N623 |
 | Late machines | often four titanium ingots or more; about 50 for everything | N149, N592, N433 |
 | Trash cube | 120 stones, or about 19 planks (75 for 4) | N623, N486 |
-| Shark killed with wooden spears | 16 planks, for 4 meat and a head; a lost tile costs 4 | P225 |
+| Shark killed with wooden spears | 16 planks, for 4 meat and a head; a lost tile costs 4 planks and 2 plastic by the same count | P225 |
 
 **What this teaches:** letting the shark bite is cheaper than killing it, until metal tools arrive. Players find this out and write it down (N1, N51, P225). A designer who wants a fight must make the fight pay.
 

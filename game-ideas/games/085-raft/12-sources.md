@@ -5,7 +5,7 @@
 - **Steam's own data** (store page, 81 news posts, achievements, monthly review history, reviews) were collected on 25 December 2026 and lie in `_work/steam/` and `_work/reviews/`. All 81 posts were read whole twice, on 28 and 29 December 2026. The saved copy cuts each post after about 4,000 characters, so the change lists of versions 9, 10, 12, 13 and 1.0 are known only as far as their first pages.
 - **Players:** 1,992 Steam reviews with text (999 bad, 993 good), all read, the long ones to their end from the raw file. Numbers N1 to N999 and P1 to P993. Languages: about 700 in English, 550 in simplified Chinese, 230 in Russian, the rest in some twenty others; translations are ours and are given as own words, not as quotes. Names of reviewers were never stored.
 - **Dates of reviews:** Steam keeps the day of the first writing when somebody changes a review later. So a date beside a review tells only when it was begun. Proven to be later in text, because they speak of the last chapter of June 2022: N165 (2019), N198, N204, N207, N223, N225, N276 (all 2020), N341 (2021) and P160 (2019). N149 and P152 (2019) speak of the update of October 2020. N598 (2023) speaks of 2025.
-- **Web pages:** none could be opened; the network of this computer refuses all of them. Eleven web searches were made; they show only titles and addresses. What comes from a title is marked "(title only)" and listed below.
+- **Web pages:** none could be opened; the network of this computer refuses all of them. Thirteen web searches were made; they show only titles and addresses. What comes from a title is marked "(title only)" and listed below.
 - **Pictures:** 72 of 83 collected ones: shop pictures of the makers and players' public screenshots; the address of each stands in `images/index.md`. They were seen on overview sheets, and about 20 were opened singly to read text on the screen.
 - **What memory says** was left out or stands with the mark (guess, from general knowledge, not proven here) or (general knowledge).
 
@@ -47,6 +47,11 @@
 | Raft on Xbox | https://www.xbox.com/en-US/games/store/raft/9P7RBKDTN18T |
 | Raft Wiki | https://raft.fandom.com/ |
 | How many copies has Raft sold? (no number in the title) | https://www.steampageanalyzer.com/games/648800 |
+| Raft's Renovation Update Adds More Building Blocks, Decorations, And Ocean Wildlife | https://mmos.com/news/rafts-renovation-update-adds-more-building-blocks-decorations-and-ocean-wildlife |
+| Raft Update Adds Tons of Building Options and Sealife | https://techraptor.net/gaming/news/raft-update-adds-tons-of-building-options-and-sealife |
+| Raft: All Blueprint Locations | https://segmentnext.com/raft-blueprints-locations |
+| Raft: How to build Engine Controls | https://gameriv.com/raft-how-to-build-engine-controls/ |
+| Raft research and blueprints guide | https://techraptor.net/gaming/guides/raft-research-and-blueprints-guide |
 | How to get Trash Cubes in Raft | https://www.pcgamer.com/raft-trash-cubes-craft |
 | How to get fishing bait in Raft | https://www.pcgamer.com/raft-how-to-get-bait-fishing-rod |
 | Raft trading post guide | https://itemlevel.net/raft-trading-post-guide/ |
@@ -75,7 +80,7 @@ Every website, by the network of this computer. No single site refused by itself
 | 72 of 104 achievement names | full achievement page, Prima Games |
 | All recipes for pot and juicer, trader's goods and prices, all fish | wiki, Pro Game Guides, PC Gamer |
 | Costs of all machines and building parts | wiki |
-| Exact blueprint list per place; every room and note of the eight places | wiki, TechRaptor |
+| Exact blueprint list per place, also of the lever for all engines; every room and note of the eight places | wiki, TechRaptor, SegmentNext, GameRiv |
 | Names and places of the four later characters | GameSpot, Pro Game Guides |
 | Codes of the places (they may be made anew in each world) | the game |
 | Sales, age rating, press scores | Wikipedia, press kit, Metacritic, OpenCritic, console shops |

@@ -39,7 +39,7 @@ The mode is picked when a world is made and can't be changed later (N188 in 2020
 | Hunger and thirst | none | as Easy | slow | medium; many call it too fast | fast |
 | Building | everything free, flying with N ("noclip") | normal | normal | normal | normal |
 | Shark | there, takes no damage (2018-06-29) | does not attack | bites the raft about every 5 minutes, about 5 bites kill you (P225) | about every 3 minutes (P225); others say 7 to 10 (N82) or 10 (N110); 3 bites kill | more often and at random times; needs 5 hits instead of 4 to be driven off; after a kill several may come |
-| Number of sharks | 1 | 1 | 1 | 1 | 2 (N172, N321), 3 (N330, P142, P258), "up to 5" by hearsay (P225) |
+| Number of sharks | 1 | 1 | 1 | 1 | 2 (N172, N321), 3 (N330, P142, P258), up to 4 (P559), "up to 5" by hearsay (P225) |
 | Other animals | none | passive; but the late enemies and bosses still attack (N477, N482) | weak | medium | more damage |
 | Shark bait | - | not needed | normal | normal | lasts 30 % longer |
 | Death alone | - | things stay | things stay (N133, P35, P411) | about two thirds of the things are gone, tools that stay lose about two thirds of their life (N485, N594, N957) | you can't stand up by yourself; only a friend can carry you to a bed (N485, P99, P411) |
@@ -97,7 +97,7 @@ The makers call it Bruce (news, 2018-07-26 and later). It is there from the firs
 
 | Behaviour | Detail |
 |---|---|
-| Circles the raft | It belongs to the raft, not to you. If the raft lies far from the reef, you dive in peace (N17, P377) |
+| Circles the raft | It belongs to the raft, not to you. If the raft lies far from the reef, you dive in peace (N17, P377). It also swims into story places and disturbs the boss fight there on Hard (N172, 2019) |
 | Bites the raft | At intervals (see modes) it holds on to a tile at the edge, shakes it and rips it off after some seconds, with everything that stands on it. Chests, engines and plots are gone, not dropped (N903, N956). A big plot on four tiles is lost with one (P623) |
 | Driving it off | Three to four stabs with the spear; the tile is damaged and can be repaired with the hammer for one or two planks (P356, N728) |
 | Bites you | As soon as you are in the water near the raft. Three bites on Normal |
@@ -105,10 +105,10 @@ The makers call it Bruce (news, 2018-07-26 and later). It is there from the firs
 | Killing it | Wooden spear about 30 stabs (two spears), metal spear 15, machete 8 (P225, 2020). A bow from above works, but the shark dives deeper when hit (2018-06-11); arrows into the open mouth are stronger (N518) |
 | Loot | 1 head (hat, trophy, or fuel) and about 4 steaks |
 | Coming back | 180 seconds after its death (since 2018-07-26; before 100, at first 60 seconds). Players still measure one to four minutes (N274, P225). N804: leaving part of the body uncollected makes it wait longer |
-| Shark bait | Made with small fish; thrown into the water it keeps the shark busy for about a minute (N104, N728). It lasts longer beside a raft that lies still (P606) |
+| Shark bait | Made with small fish; thrown into the water it keeps the shark busy for about a minute (N104, N728). N728 saw it mostly ignored. Laid beside a raft that lies still it is never used up, so the shark can be stabbed there again and again (P606, 2023; P207 did the same on Hard in 2020) |
 | Tiles it can't bite | Reinforced foundations are untouchable since 2018-11-08 and metal ones "should no longer" be bitten since 2019-12-03. Price about one metal ingot and two nails (N903) |
 | A trap | If only the outer ring is reinforced, it goes for soft tiles in the middle (P225, N718) |
-| Sound | On a raft of more than about 15 tiles you do not hear the bite any more (N728, N809) |
+| Sound | On a raft more than about 15 tiles long you may not hear the bite any more (N728); what is behind your back is nearly silent (N809), and the nets sound much like it (N458). Nothing on the screen shows the attack (N51, N387) |
 | Tables turned | Late in the game it is food on call, and its head is worn as a hat (picture 035) |
 
 ## 7. Other animals and enemies: how they act
@@ -152,7 +152,7 @@ What they drop and how much they can take stands in `02-content.md`.
 | Advanced anchor | Made with titanium; can be dropped from the engine controls | blueprint from Temperance (N579); taller than one floor (N987) |
 | Engine | Pushes the raft where it points; forward and back, so wrong ways can be undone | Eats planks at about one in ten seconds (N149) or biofuel; each is switched on by hand until the engine controls |
 | Steering wheel | Turns the engines, not the raft: without a running engine it does nothing | blueprint from Vasagatan (P225) |
-| Engine controls | One lever for all engines from afar (P816, P944) | late blueprint |
+| Engine controls | One lever for all engines from afar (P816, P944); it came with the Renovation update of June 2021 (P293, note of July 2021). Before, each engine was switched on by hand (P207 and P225, 2020) | blueprint behind a story place, after wheel and engine, before the advanced anchor (P944); no light on it tells whether the engines run (P428) |
 
 **Engine rule.** One engine carries 100 foundation tiles; at 1 to 99 it is fast, at 100 slow, at 101 it stands still. Nets and upper floors do not count, only foundations that touch the water (P225, 2020; N297). P207 counted 50 tiles for one engine in March 2020. Since 2019-12-06 the engine itself shows how many foundations it can carry. Two engines set against each other cancel out (N718). An engine is 2 × 3 fields with the wheel over the water.
 
@@ -166,7 +166,7 @@ What they drop and how much they can take stands in `02-content.md`.
 |---|---|
 | Grid | Square tiles; since 2018-07-26 triangles and all blocks at 45 degrees |
 | Tool | The hammer: hold the right button for the round menu of parts, R turns, middle mouse button takes over the part you look at (2021-06-21) |
-| First tile | 2 planks, 2 plastic (N79, N251, P225) |
+| A new tile | 2 planks, 2 plastic (N79 in 2018 and N251 in 2020 name the 2 plastic, N728 in 2024 the sum of 4 pieces); P225 in 2020 counts 4 planks and 2 plastic for a lost tile |
 | Support | Upper floors need walls or pillars; when the support goes, everything above falls and what stood on it is lost (N16, N928). The axe marks the block it will hit (2021-06-21) |
 | Taking down | The axe gives back about half of the material (P604) |
 | Half steps | Half walls, half pillars and half floors; three half walls make a comfortable room height (P225) |
@@ -277,7 +277,7 @@ Left button hits, there is one move per weapon and no block. Reach is short, so 
 | Normal | wake up; about two thirds of all things gone (picked at random), tools damaged (N485, P520, N726) | a friend carries you to a bed: nothing is lost (N485) |
 | Hard | end, unless a friend joins (N321, N485) | carried to a bed; when all are down the world is over |
 
-You can't fetch lost things; they are deleted (N728). The game saves right after death, so an old state does not help unless you left without saving (N104, N329). Carrying takes both hands: no snowmobile, no fight (N945).
+You can't fetch lost things; they are deleted (N728). You wake with hunger, thirst and health about half full (P238, 2020; N1, 2018, says half or less). So some die on purpose: as a free meal (P238, N174, and N17, who first puts everything into chests) or as the quick way home (P35 on Easy, P152). The game saves right after death, so an old state does not help unless you left without saving (N104, N329). Carrying takes both hands: no snowmobile, no fight (N945).
 
 ## 18. Time and weather
 
