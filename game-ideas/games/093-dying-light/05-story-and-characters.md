@@ -7,6 +7,7 @@
 - Names, food and sweets are Turkish: Gazi, Mesut, Erol, kebab, halva, baklava (P33, P912). Turkish players enjoy finding them; one says that the city looks like Brazil on one side and the Netherlands on the other (P621).
 - **What happened:** a virus turns people into raging dead. Where it came from is told in more than one way in the game: a meteorite or a weapon that got out (P900). The city was walled in. An athletics event of 2014 is still on all the posters (P1030, picture 008).
 - **Antizin** is a medicine that holds the illness back for a time. It heals nobody. It falls from planes.
+- **The jammers.** To avoid a panic outside, the authorities set up many signal jammers in Harran. Nobody inside can tell the world that people still live there (P900; P273 mentions the moment when they are lifted). The whole second half grows from this.
 - **The GRE** (Global Relief Effort, P27, P67) is the aid organisation that drops it and that sends Crane. **The Ministry of Defence** wants to end the matter with bombs.
 
 | Group | Who they are | What they want | Signs |
@@ -30,22 +31,25 @@
 8. **The pit.** Rais kidnaps Dr Zere. Crane goes to free him, is caught and thrown into an arena. He learns what is in the file: the GRE wants the virus for a weapon. In the fight he cuts off Rais' hand (picture 018) and flees. Zere dies; his work is with Jade.
 
 ### Part two: the Old Town
-9. **Through the sewers** with a guide, Hassan, who betrays him (P1011).
-10. **The fire on the house.** The Ministry of Defence takes over from the GRE and prepares to bomb the city (P1011). With the Embers Crane lights a huge sign on a building to show that people live here. Jets destroy it.
-11. **Jade.** Rais catches her. In a museum Crane, ill for want of medicine, sees things that aren't there (N260). Both are infected and there is one dose. She pushes it into him, fights four men at once (N649), and turns (pictures 020, 061). Crane kills her, then beats Rais' right hand Tahir.
-12. **The voice.** He climbs the radio tower and tells the world that people live here. The bombing is called off.
-13. **Dr Camden** gets the samples. Rais now works with the GRE (P1011).
-14. **The skyscraper.** A run through sewers and up an unfinished tower (picture 047). Rais waits on the roof with one arm. The fight is a chain of shown keys. Crane throws him off, keeps the file from the GRE, and stays in the city. Camden says that a cure is now possible (N937).
+9. **Through the sewers** with a guide, Hassan, who betrays him (P1011). Crane goes to find Jade, who has Zere's research (P1011, P1034).
+10. **The fire on the house.** Rais has made the GRE's secret public by radio. The GRE stops the air drops, and because of the scandal the Ministry of Defence takes over and prepares to bomb the city (P900, P1011). Jammers keep every call for help inside the walls (P900). With the Embers Crane lights a huge sign on a building to show that people live here. Jets destroy it. People speak of 48 hours until the bombs, but the player has all the time he wants (N232). Jade, who hates Crane since her brother's death (N667), respects him again for this deed (P1011).
+11. **Jade.** Rais catches her. In a museum Crane, ill for want of medicine, sees things that aren't there (N260). Both are infected and there is one dose. She pushes it into him, fights four men at once (N649), and turns (pictures 020, 061). Crane kills her, then beats Rais' right hand Tahir. In his rage over it Rais kills many of his own men (P1011).
+12. **The voice.** He climbs the radio tower. It blows up under him and sets him on fire (N960), he climbs on without the hook and tells the world that people live here. The bombing is called off.
+13. **Dr Camden** gets the samples. Rais uses the cure as a threat and so forces the GRE to work with him; the GRE also asks Crane to come back and hand over the research (P1011).
+14. **The skyscraper.** A run through sewers and up an unfinished tower (picture 047). Rais, with one arm and without his men, has climbed it too. He could leave by helicopter but stays and fires a rocket launcher with one hand (N910). Crane arrives with a bag of guns, yet has only a knife in this scene (N548, P311). The fight is a chain of shown keys and starts with a thrown knife in the middle of a film (N960). Rais begs at the end (P748), Crane feels pity (N910) and sends him over the edge all the same. He keeps the file from the GRE, waves its helicopter away (P363) and stays in the city. Camden says that a cure is now possible (N937).
 
 ### The Following
+It begins about a week later (P900).
+
 15. A survivor tells of people on the other side of the mountains who can't fall ill. Crane finds farmers who worship **the Mother**. They mistrust strangers. He mends, fetches and fights to be let in.
 16. The masked **Faceless** walk among the infected untouched. Their secret is a blue smoke, the elixir.
 17. The last of Rais' men want it as well. Crane saves a caught Faceless (picture 017), then races to a dam.
 18. **The truth.** The Mother is a colonel's wife. The elixir stops the illness and makes something else of you: by day a person, by night a Volatile that instinct drives (P900). There's no cure here either. In the dam lies a bomb.
 19. **The endings:**
-   - *Fire:* Crane agrees with her and lets the bomb destroy Harran, himself included.
-   - *Sunset:* he refuses, she forces the elixir on him, he kills her and takes the rest for the Tower. He crawls out of a tunnel, by a playground, in the city next to Harran, outside the walls. A mother and her children scream at the sight of him. The sun goes down and he turns (P900, P734, P417, P670).
-   - Some players count three endings (N143, P226), most two (P185, N284).
+   - **How one chooses:** by an answer in the talk with the Mother. N958 only wanted to let her finish, took the left one, and the bomb started at once.
+   - *Fire:* Crane agrees with her and lets the bomb destroy Harran, himself included. While the numbers run down she thanks him (P748).
+   - *Sunset:* he refuses, she forces the elixir on him, he crushes her head with his hands and says of the elixir, "this isn't poison, it's a cure" (P600, translated). He takes the rest for the Tower. Nobody answers his radio (P552). He crawls out of a tunnel, by a playground, in the city next to Harran, outside the walls. A mother and her children scream at the sight of him. The sun goes down and he turns (P900, P734, P417, P670).
+   - Some players count three endings (N143, P226), most two (P185, N284). N143 says that the special third one has very bothersome conditions and reuses the scenes of the others; the conditions were not found. P902 calls "secret" the one in which Harran and Crane go up in fire, P294 finds the hidden one absurd. To see another ending, restart the last chapter and choose again (N143).
 
 The second one is the base for the later game The Beast (Steam, 2024 to 2025).
 
@@ -66,7 +70,7 @@ The second one is the base for the later game The Beast (Steam, 2024 to 2025).
 | **Dr Camden** | not found | | goes on with the cure in the Old Town | his last call brings hope (N937) |
 | **Troy, Savvy, Michael** | not found | | the Embers; Michael builds the fire sign with Crane (P1011) | |
 | **Hassan** | not found | false friend | guide through the sewers, betrays Crane (P1011) | |
-| **Lena** | not found | | doctor of the Tower | among the favourites of P16 |
+| **Lena** | not seen; her hair and her accent remind P16 of Cassandra from another role-play game | | doctor of the Tower | among the favourites of P16 |
 | **Spike, Sayid, Yusuf, the quartermaster** | not found | | quests; explosives; shop; supplies (P1011) | Spike has community events of his own (Steam, 2021) |
 | **Jasir and Ezgi** | not found | | head of the village and his daughter (P1011) | Ezgi is a favourite (P363, P1011) |
 | **Bilal** | not found | | mechanic in the country (P1011) | |
@@ -77,6 +81,10 @@ The second one is the base for the later game The Beast (Steam, 2024 to 2025).
 - **Gazi** (035): a grown man, a doll dressed as his mother, a thirst for films and sweets. People laugh, then stop laughing (P472).
 - **Rupert** (026): arms dealer, wizard for the orphans.
 - **Tolga and Fatin** (picture 019 shows their rocket): twin "scientists" who think Crane is an idiot. P245 calls them comic relief, P270 likes them, P284 finds them stronger figures than the villain, P81 would like to be allowed to hit them.
+- **Jeff**: imagines he is a commander and builds a fort (P1011). The makers used him for an event, as "Fort Jefferson's fearless commander" (Steam, 2020-02-20).
+- **Erol**: P1011 calls him a governor in a wheelchair.
+- **The boy who raises infected** (P624).
+- **The man in the gas mask**, whose name Crane comes to clear, and who then sends him to the bottom of a lake for a bag (P472).
 - **The man at the lift of the Tower** (P216).
 - **The girl who hates American films, the ruined banker:** strangers who only want to talk (P273).
 - **The turned father in front of the television** (P245, P670).

@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 13 waiting, 1 researching, 8 checking, 15 repairing, 31 done, 0 stuck (2026-12-29 22:30)
+**Now:** 13 waiting, 1 researching, 9 checking, 14 repairing, 31 done, 0 stuck (2026-12-29 22:38)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -102,7 +102,7 @@
 | 090 | The Long Dark | games/090-the-long-dark | done |  | 2026-12-29 | Steam 305620; claimed 29.12., began: writing; written 29.12.: 1,995 reviews read whole, 72 pictures, about 114 pages; next: check round 1; check 1: 19 gaps, repair running; check 1: 19 gaps, all mended; next: check round 2; check 2: 9 gaps, repair running; check 2: 9 gaps, all mended; next: check round 3; check 3: 2 gaps, all mended; done 29.12. |
 | 091 | Grounded | games/091-grounded | checking | duet-091-r1 | 2026-12-29 | Steam 962130; began: writing; written 29.12.: 1,993 reviews read, 72 pictures (web pages not reachable); next: check round 1; check 1: 15 gaps; check 1: 15 gaps, all mended; next: check round 2 |
 | 092 | Survival: Fountain of Youth | games/092-survival-fountain-of-youth | removed |  | 2026-12-25 | Steam 1967630; taken off the list by the owner 2026-12-26 |
-| 093 | Dying Light | games/093-dying-light | repairing | duet-093 | 2026-12-29 | Steam 239140; began: writing; written 29.12.: 2,090 reviews and 294 Steam posts read whole, 61 pictures (web pages not reachable); next: check round 1; check 1: 14 gaps |
+| 093 | Dying Light | games/093-dying-light | checking | duet-093 | 2026-12-29 | Steam 239140; began: writing; written 29.12.: 2,090 reviews and 294 Steam posts read whole, 61 pictures (web pages not reachable); next: check round 1; check 1: 14 gaps; check 1: 14 gaps, all mended; next: check round 2 |
 | 094 | This War of Mine | games/094-this-war-of-mine | done | duet-094 | 2026-12-29 | Steam 282070; began: writing; written 28.12.: 1,997 reviews read whole, 59 pictures (web pages not reachable); next: check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended; next: check round 2; check 2: 7 gaps (second repair); check 2: 7 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 59 pictures, web pages not reachable; open points in _work/notes.md; done |
 | 095 | Return of the Obra Dinn | games/095-return-of-the-obra-dinn | done | duet-095-c2 | 2026-12-28 | Steam 653530; began: writing; written 28.12.: 1,988 reviews read, 14 pictures (web pages not reachable); next: check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended; next: check round 2; check 2: PASS, 9 small corrections put in; 14 pictures, no web pages, open points in _work/notes.md; done |
 | 096 | Papers, Please | games/096-papers-please | done | duet-096 | 2026-12-28 | Steam 239030; began: writing; written 28.12.: 1,999 reviews read whole, 15 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 15 pictures, web pages not reachable; open points in _work/notes.md; done |

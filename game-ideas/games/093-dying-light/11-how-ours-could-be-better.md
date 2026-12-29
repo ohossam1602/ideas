@@ -119,7 +119,7 @@ A small harbour town floods twice a day. At low tide one walks through the stree
 ### 2. The Night Post
 A courier carries letters through a hill town in which the lamps go out one after another. In the dark, stone statues wake and follow sounds. Each delivered letter lights one lamp for ever and shows how a family's story went on. Friends can take other ends of the same hill; a bell tells who arrived first. **Lesson:** errands that visibly change the world; sound as a price.
 
-### 3. Crane Yard
+### 3. Magnet Yard
 A yard with giant cranes, belts and containers is run by machines that have lost their orders. By day they work and move the ways by a fixed plan, so the player learns the timetable. At night they hunt whatever isn't on the list. The tool is a magnet glove that pulls the player to steel or steel to the player. It works everywhere, always. **Lesson:** a late tool that doesn't kill the old skill, because the ways move.
 
 ### 4. Two Winters

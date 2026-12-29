@@ -13,7 +13,7 @@ What stands here was named in a Steam text, a review or a picture. The game hold
 | **The Old Town, "Sector 0"** | dense, tall old houses in Ottoman style, squares, two tall towers, red roofs | second half; made for rooftop runs; harder enemies, people with rifles | P51, N63, pictures 027, 050, 058 |
 | **The Countryside** (The Following) | fields, farms, woods, coast, dam, lighthouse island, caves, railway tunnel; bigger than all older areas together | the buggy, the cult | Steam, 2015-12-10; pictures 036, 038 |
 | **Prison island** | fortress on an island | Prison Heist mode | Steam, 2018-03-28 |
-| **Bozak's arena** | course of rooms full of traps | The Bozak Horde | P841, N62 (the building's name was not found) |
+| **Bozak's arena** | abandoned stadium turned into a course of traps, with great differences in height | The Bozak Horde | P85, N59, P841, N892 |
 | **Ba'al's Tower / Temple** | stone dungeon of three floors with torches | Hellraid | Steam, 2020-08-07, 2020-08-13 |
 | **Bad Blood map** | separate game | | Steam, 2018-09-14 |
 
@@ -31,12 +31,18 @@ A player who knows both cities says the Old Town is better for running than the 
 | Museum | Jade's last scene | N260, N275 |
 | Radio tower of the Old Town | climb to send a sign of life before the bombs | N64, P900 |
 | Unfinished skyscraper | last climb and last fight | picture 034, N910 |
-| Post office with screamers | hard side place in the Old Town | N960 |
 | Preacher's square | a man with loud Indian music, infected dance to it | N260, P92 |
-| Ghost town | four screamers cry in empty houses of the Countryside | P245 |
+| Ghost town | small empty town on the right side of the map of the Countryside, with the post-office task. Four turned small children cry in the houses and can be heard from far off. Endless Virals while one is inside, no sign on the map, one locked door for each house, one child high up in a tower, a Bomber right behind one door | P245, P670, N960 |
 | Lighthouse | place of a cult errand | P1011, picture 038 |
 | Dam | end of The Following | N341, P900 |
 | "Loot cave" | joke about another game | N61 |
+| Named quarantine zones | Stuffed Turtle and Bright Mountain Tunnel in the Slums, Striped Dragon Hotel in the Old Town | Steam, 2020-10-27 |
+| Underground car park | several Volatiles that dodge arrows shot from behind | N982 |
+| Tunnel behind the power station | full of Volatiles; the hook doesn't hold, the ladder hangs from the ceiling | N982 |
+| Container yards | search for a key card without a hint which of two yards it is | N978 |
+| Pylons of Infamy Bridge | a blueprint on the first one; the cut-off part of the bridge can be reached by swimming and is full of gauze and loot | P366 |
+| Floor 13 of the Tower | blood and an empty cradle | P273 |
+| Dam | inside, the small map shows nothing below ground | N960 |
 | Mario-like level | secret area in the style of an old jump game | P26, P42, P902 |
 
 ## 2. Main story missions
@@ -53,14 +59,15 @@ A player counts 15 main missions (P59), another 21 (N285). The names below are o
 | 6 "Siblings" | School | find Antizin with Jade, find explosives | gun fights, first Bolter hunt after it | picture 042 (name translated from Russian), P900 |
 | 7 | nest | Rahim attacks the Volatile nest alone and is bitten | Crane finishes the job and kills his friend | P900, N284 |
 | 8 | Rais' pit | free Dr Zere; pit fight, Demolisher; Rais loses his hand; Zere dies | first boss, gear taken away | P900, P1011, picture 018 |
-| 9 "On the air" | sewers | find the way to the Old Town | darkness, a guide who betrays Crane | picture 025 (name translated from Russian), P1011 |
-| 10 | Old Town | meet Troy and the Embers; light a sign of fire on a house to show the world that people live here; jets destroy it | rooftops, rifles | P1011 |
+| 9 "On the air" | sewers | find the way to the Old Town. Jammers all over Harran keep every call inside the walls, so nobody can ask for help (P900, P273) | darkness, a guide who betrays Crane | picture 025 (name translated from Russian), P1011 |
+| 10 | Old Town | meet Troy and the Embers; because no radio gets through, light a sign of fire on a house to show the world that people live here; jets destroy it. 48 hours are named until the bombs, but the clock isn't real: one can do side jobs for a week (N232) | rooftops, rifles | P1011, P900 |
 | 11 | Old Town | find Jade; museum; one dose for two | hallucination, duel with Tahir | P900, N667 |
-| 12 | Old Town | climb the radio tower and speak to the world | longest climb so far | P900, N64 |
+| 12 | "Antenna", a small third district (P284, P660) | climb the radio tower and speak to the world; the mast blows up under way | fire, climb without the hook; P640 calls it the worst climb | P900, N64, N960 |
 | 13 | Old Town | bring the samples to Dr Camden | | P900 |
-| 14 "Extraction" | sewers, skyscraper | run to Rais, last fight, keep the file | solo | picture 047, N916 |
+| 14 "Extraction" | sewers, skyscraper | run to Rais, who has climbed the tower alone with one arm and fires a rocket launcher (N910); last fight with only a knife (N548, P311), keep the file, wave off the GRE's helicopter (P363) | solo | picture 047, N916 |
 
 ### Main steps of The Following (from P900, P1011 and P245)
+It begins about a week after the main story (P900).
 
 | Step | Goal |
 |---|---|
@@ -69,8 +76,8 @@ A player counts 15 main missions (P59), another 21 (N285). The names below are o
 | 3 | Gain trust: waterworks, safe zones, errands. Trust has ranks, and side quests are needed to go on (N78). |
 | 4 | First meeting with the masked Faceless and the sight of infected who don't attack them. 17.4 % of players reached the achievement for it. |
 | 5 | Three Faceless are missing; Crane finds two dead and one caught by the rest of Rais' men (picture 017). |
-| 6 | Race to the dam in 6 minutes (N341). |
-| 7 | The Mother tells the truth; choice: launch the bomb or fight her. |
+| 6 | Tolga and Fatin call by radio: they are out of Harran (P245). Race to the dam in 6 minutes (N341). |
+| 7 | The Mother tells the truth. The choice lies in the talk with her: one answer starts the bomb at once (N958), the other leads to the fight. To see the other ending, play the last chapter again (N143). Endings in 05, item 19. |
 
 ## 3. Side quests
 
@@ -81,7 +88,7 @@ A player counts 15 main missions (P59), another 21 (N285). The names below are o
 | "Mother's Day" (translated from Russian) | Gazi, a grown man who lives with a dressed-up dummy he calls Mama, wants her medicine, later films and sweets | funny, then sad | picture 035, N3, P472 |
 | The wizard gunsmith | Rupert keeps orphans calm by playing a wizard and waits for his wife | warm | P26, picture 026 |
 | Chalk for the children | find coloured chalk for the Tower's children | gentle | N232, P44, N505 |
-| Tolga and Fatin | two brothers who call themselves scientists send Crane for parts, always sure of their own genius; in the end a rocket on rails | comic | P245, P734, picture 019 |
+| Tolga and Fatin | two brothers who call themselves scientists send Crane for parts, always sure of their own genius; in the end a rocket train. They keep a chair in it for Crane, who refuses (P373), and rush into a tunnel; near the end of The Following they call by radio: they got out (P245, P734) | comic, then moving | P245, P734, picture 019 |
 | The birth | a man asks for strong drink for his wife's labour; behind the door four men are drinking; the log says they'll be dead soon | black humour; **not for ours**: replace drink by stolen food or batteries | P412, P370 |
 | The film wife | a man watches a film with a "wife" who is a shop dummy | sad | P730 |
 | The boy and the giant | a child asks Crane to kill a big infected that keeps him awake | light | P92 |
@@ -99,6 +106,22 @@ A player counts 15 main missions (P59), another 21 (N285). The names below are o
 | Find Volkan | The Following: search for a man among people of a wide area, no hint | hated | P1011 |
 | Ghost town | clear the houses of four screamers; one sits at the television with his turned father | saddest place for P245 | P245, P670 |
 | Aliens' menu | The Following: feeding "aliens" | odd | N818 |
+| Fort Jefferson | Jeff imagines he is a commander and builds a fort | odd | P1011, picture 044; "Fort Jefferson's fearless commander" in Steam, 2020-02-20 |
+| The boy who breeds infected | a child raises them; it made P624 furious | dark | P624 |
+| The child and the dog, the doll house | two quests P1011 names among the best; what happens in them was not found | | P1011 |
+| Lost notes | a field reporter begs for his notes, left in an internet cafe | errand | P472 |
+| The man in the gas mask | wants a bag from the bottom of a lake | odd | P472 |
+| Forgotten glasses | go back for a pair of glasses | errand | N924 |
+| Jasir's end | the head of the village wants to take his life; the quest calls one back only after one has gone far away | dark | N678 |
+| Missing people | The Following: one of them is in a warehouse that opens only through another side quest | hated, no hint | N678 |
+| Bursting water pipes | add-on quest: run after pipes that burst; once begun it can't be cancelled | annoying | N563 |
+| Weapon against aliens, the skull to collect, the uncle who ate the dog | three jobs P407 calls absurd in a good way | comic | P407 |
+| "The Clinic" | only the name was found, in a patch note | | Steam, 2017-12-19 |
+| Light bulbs of Infamy Bridge | unscrew lamps at a great height | fear of falling | P293 |
+| "Launch" (translated) | start a small submarine; it explodes, no reward | comic | N985 |
+| Password poem | The Following: a poem with a password has to be read | riddle | P235 |
+| The beeping radar | The Following: find a person by the beeping of a device | search; P624 nearly went mad | P624, P1011 |
+| First pistol | a man in the Tower asks for the player's first gun | hard choice | P528 |
 
 Missing: most names and rewards of the others.
 
@@ -118,8 +141,8 @@ The full table with behaviour is in `01-gameplay.md`, section 6: Biter, Viral, G
 | Thrown | knives, stars | carry freezing, fire, shock |
 | Guns | pistol, police rifle, military rifle, shotgun, revolver, submachine gun (from The Following) | same values within a kind (P86) |
 | Bows and crossbow | Ranger Bow, Bozak Bow, Dragon's Breath, LED Meta Bow | arrows: normal, fire, electric, poison, explosive |
-| Shields | from later packs | |
-| Chainsaw | since May 2022 | Steam, 2022-05-05 |
+| Shields | from later packs | taken out of versus play (Steam, 2022-05-03; N527, N612) |
+| Chainsaw | since May 2022 | bleeding, cuts armour (Steam, 2022-05-04, 2022-05-05) |
 | Explosives | bottles, grenades, C4 with timer | C4 blueprint from an event, 2020 |
 
 **Weapons with a trick of their own**
@@ -136,6 +159,14 @@ The full table with behaviour is in `01-gameplay.md`, section 6: Biter, Viral, G
 | Leaping Tiger Dao | three hits in a row light the blade | Lunar event | Steam, 2021-02-11 |
 | The Pocket 7's | gun with a random effect, dressed as a casino toy | kill seven kinds of infected | Steam, 2022-05-05; **not for ours**: a gun whose effect follows the weather or the time of day |
 | V-40 Suspender | holds enemies in the air | Astronaut Bundle | Steam, 2021-08-18 |
+| V-23 Eraser | rifle with laser light that can set fire | the same bundle | the same |
+| V-27 Shifter | machete that changes between poison, fire and shock after some hits in a row | the same bundle, or gold as an event prize | the same |
+| Gut Render | chainsaw that cuts armour | Dieselpunk Bundle | Steam, 2022-05-04 |
+| Snowstorm | grenade launcher that freezes, six grenades | Snow Ops bundle | Steam, 2021-12-16 |
+| Volkatronix | automatic rifle with electric bullets, the first of its kind | Retrowave Bundle | Steam, 2019-12-21 |
+| HyperArgument | hammer that throws enemies far | from the giant Hothead Joe | Steam news, 2021 |
+| Van Crane's clothes | call each thrown weapon back like a boomerang | Van Crane bundle | Steam, 2021-10-29 |
+| Heart Piercer, Sword of Night | crossbow and sword that grow stronger after dark | the same bundle | the same |
 
 A player counts more than 50 close-combat weapons in the base game alone (P473); a full list was not found.
 
@@ -192,12 +223,49 @@ One seat for the driver and one for a friend, who can shoot (P245; one player sa
 
 | Mode | Rules | Reward | Players say |
 |---|---|---|---|
-| **The Bozak Horde** | arena course of tasks against the clock, led by the mocking voice of Bozak; three deaths in all, then back to the first task (N62); 1 to 4 players | Bozak Bow, arrow blueprints by feats and time (P75), gold weapons | hard, "like Saw" (P841); at the end friends must fight until one is left (P844, P841) |
+| **The Bozak Horde** | 20 tasks in one go against the clock, led by the mocking voice of Bozak; about 30 minutes; own things stay outside and the clothes are changed (N892); running, searching, holding out, carrying bombs (P247, N892); three deaths in all, then back to the first task (N62); 1 to 4 players | see the table below | hard, "like Saw" (P841); at the end friends must fight until one is left (P844, P841) |
 | **Cuisine & Cargo** | two more quarantine zones | packages | not hard at full level (P75) |
-| **Prison Heist** | reach the armoury as fast as possible; two giants at the end; the faster, the more time for five locked chests (N910, P276) | gold weapons, King parts | best for groups; loved by collectors, hated by people who came by accident (P616, N910) |
-| **Hellraid** | dungeon through an arcade machine in the Tower; ranks, own weapons bought with coins; Raid mode and, since June 2021, Story mode; wands, potions, crystals | weapons to take home | most call it dull and dark (P1034, P774, P1015); a few enjoy it (P985, P888). **Not for ours:** demons are fine in horror, wands and spells are not; use machines and tools |
+| **Prison Heist** | reach the armoury as fast as possible; giants at the end, two for N910, three for P528; the faster, the more time for five locked chests (N910, P276) | gold weapons, King parts; the soldiers at the gate drop a first rifle and can be fought again and again, with a stash beside them (P528, P312) | best for groups; loved by collectors, hated by people who came by accident (P616, N910) |
+| **Hellraid** | dungeon through an arcade machine in the Tower; clear a room, open the door, about 30 minutes a round (N892); ranks, own weapons bought with coins; Raid mode and, since June 2021, Story mode; details below | weapons to take home | most call it dull and dark (P1034, P774, P1015); a few enjoy it (P985, P888). **Not for ours:** demons are fine in horror, wands and spells are not; use machines and tools |
 | **Be the Zombie** | see 01, section 10 | gold weapons | see 09, point 9 |
+| **New Game Plus** | the main story again with all levels and things, stronger enemies (01, section 10) | | P269 played it seven times |
 | **Community maps** | made with the free developer tools; Steam Workshop since 14 April 2015; best ones built into the game | | Steam, 2015-04-14, 2016-03-01 |
+
+### The Bozak Horde: what each round brings
+
+| Feat | Prize | Source |
+|---|---|---|
+| finish once | the Bozak Bow, a mask | N892, N62 |
+| kill ten runners with the bow | electric arrows | P156 |
+| kill ten Toads with the bow | fire arrows | P156 |
+| finish within 30 minutes (N62 says 31) | explosive arrows | P156, N62 |
+| do only the first part of the tasks | a slip that the quartermaster changes for a gold weapon | P363 |
+| be the last friend alive in co-op | an achievement; one lost life can spoil it | P844, N892, N988 |
+
+The advice of P156 is to plan three rounds: bow, then both kinds of arrows, then speed. The Bozak Horde and the prison have doors of their own in the Tower, there and back (P363).
+
+### Hellraid in detail
+A power cut in the Tower leads to an old arcade machine in the cellar; behind it lies a stone dungeon, based on a fantasy game of Techland's that was never released (Steam, 2020-06-26). Up to four play. Camouflage is forbidden (Steam, 2020-08-07).
+
+| Date | What came | Source |
+|---|---|---|
+| August 2020 | three floors, coins for weapons that can be taken back to Harran | Steam, 2020-08-13 |
+| September 2020 | ranks Shieldbearer and Thunder Lord; weapons Lightning Swan and Thunder Eagle, the shield Shock Bearer; bounties; notes about Lord Hector | Steam, 2020-09-30 |
+| June 2021 | Story mode beside Raid mode; bow Corrupted Justice; rank Vanquisher with the hammer Bonecruncher; own things needn't be put away any more | Steam, 2021-06-07 |
+| October 2021 | quest "Imprisonment", which opens the armoury; the helper Lucius; three challenge rooms; Fire Wand; potions of endurance, speed and power | Steam, 2021-10-14 |
+| December 2021 | a writing room, the character Anat, the enemy Sir Asmorod, Dark Wand | Steam, 2021-12-09 |
+| May 2022 | Deathbringer, the only gun there; 13 blueprints through trials; five crystals; spikes and barrels that blow up; weapons at half the price | Steam, 2022-05-02, 2022-05-05 |
+
+| Crystal | Gain | Price |
+|---|---|---|
+| Red | double damage | breath comes back slowly |
+| Blue | faster | half damage |
+| Green | health comes back fast | breath comes back slowly |
+| Yellow | each hit is critical, less breath used | 15 % slower |
+| White | double damage, less damage taken, less breath used | health doesn't come back |
+
+**Not for ours:** wands, potions, magic crystals and the story of a demon lord. The good idea in them is clean: *each strength costs another one*. Use tools instead, such as a heavy battery pack (strong, but slow) or running shoes (fast, but no room in the bag).
+What players say: three lives for a round (N946), an achievement for a round without a death (N868), too dark for the eyes (P1034), doors that stay shut because an enemy didn't appear (N988, N668).
 
 ## 11. Community events
 They come back again and again; each has a goal for one player and one for all. They can be switched off under Options > Online (Steam, 2019-08-27).
@@ -217,6 +285,8 @@ They come back again and again; each has a goal for one player and one for all. 
 | Halloween, Christmas, Egg Hunt, Lunar, 4 July | costumes, presents, eggs, bombs, fireworks | 50 kills with fireworks |
 | Rust, Unturned, Chivalry | guests from other games | gear in their style |
 | Double XP | twice the points | |
+| Summer Madness | HyperMode and Super-Crane at once; 2019, 2020 and 2022 | |
+| Undying Love (February) | a million co-op quests together | a crossbow and a paint for the buggy; **not for ours** (romance): make it a day of friends |
 
 Sources: Steam news from 2017-06-30 to 2026-02-12.
 
@@ -226,9 +296,20 @@ Sources: Steam news from 2017-06-30 to 2026-02-12.
 | Group | Names |
 |---|---|
 | Big | The Following, The Bozak Horde, Cuisine & Cargo, Be the Zombie, Hellraid |
-| Weapon and outfit packs | Ultimate Survivor, Harran Ranger, Gun Psycho, Volatile Hunter, Crash Test, Vintage Gunslinger, Rais Elite, Godfather, Harran Inmate, Retrowave, 5th Anniversary, Volkan Combat Armor, Secret Agent, Viking: Raiders of Harran, Harran Tactical Unit, Savvy Gamer, Astronaut, Van Crane, Snow Ops, Dieselpunk |
+| Weapon and outfit packs | Ultimate Survivor, Harran Ranger, Gun Psycho, Volatile Hunter, Crash Test, Vintage Gunslinger, Rais Elite, Godfather, Harran Inmate, Retrowave, 5th Anniversary, Volkan Combat Armor, Secret Agent, Viking: Raiders of Harran, Harran Tactical Unit, Savvy Gamer, Astronaut, Van Crane, Snow Ops, Dieselpunk, White Death, Classified Operation, Wild West, Winter |
 | Free or free for a time | Left 4 Dead 2, Chivalry, Unturned, Rust, Ox Warrior, Shu Warrior, 10th Anniversary |
 | Free "10 in 12" drops (July 2017 to May 2018) | #0 soldiers and Mutated Goon; #1 Lethal Inventions; #2 Silencer; #3 Harran Fighters; #4 Prison Heist; #5 Sgt. Deathrow; #6 Snake in the Grass; #7 The Masquerade; #8 The Lost Invention; #9 Masquerade Encore; #10 Badlands Rider |
+
+**Other people to play.** They are chosen at the stash, alone or in co-op, and change only the look:
+
+| When | Who |
+|---|---|
+| 13 February 2018 | the Harran Fighters: Khaleel Zouba, Jurn Nemenfedl, Dallan Kavanagh |
+| 26 April 2018 | The Masquerade: Loan Shark, Pale Specter, Original Punster, Flayed Man |
+| 15 May 2018 | Masquerade Encore: Torero, Woodworm, Superstar, Intimidator |
+| 27 October 2020 | Bill, a guest from Left 4 Dead 2 |
+
+Source: Steam news of these days. P270 (April 2018) misses a part in the story for them and finds that they look alike.
 
 ## 13. Achievements
 78 on Steam. The saved page shows 26 with the share of players who have them (Steam, 2026-12-25):

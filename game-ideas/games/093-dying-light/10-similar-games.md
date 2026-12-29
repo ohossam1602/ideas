@@ -39,7 +39,7 @@ The next part, from 2022.
 ### 4. Dying Light: The Beast
 The newest part, from 2025, again with Crane.
 
-- **Better:** landscapes and polish, strong moves from early on (P1019).
+- **Better:** landscapes and polish (P1019).
 - **Worse:** P1019 finds the older game grittier, with a camera more like a head and a breath one feels; N52 calls the new one bad; N75 says the first looks like a masterpiece next to both.
 - **To learn:** smoothing can take away body. Keep some weight, sway and breath, with a switch.
 

@@ -234,12 +234,18 @@ READING COMPLETE: 1,000 negative + 1,090 positive with text, all whole.
 7. "Dying Light Techland interview developers Binkowski Smektala ..." -> www.thesixthaxis.com/2014/12/04/techlands-maciej-binkowski-on-dying-lights-zombies-survival-parkour/ ; www.impulsegamer.com/tymon-smektala-interview-producer-dying-light/ ; www.mcvuk.com/development-news/the-vaulting-dead-implementing-first-person-parkour-in-dying-light/ ; gamingbolt.com/dying-light-interview-developing-the-perfect-open-world-zombie-game ; www.gamesradar.com/games/horror/celebrating-10-years-of-dying-lights-horror-legacy-...
 
 ## State of the work (2026-12-29)
-All 13 files written. Hand counts of complaints in the 1,000 negative reviews (lists of review numbers in _work/tmp/hand.py and in 12): final fight as key presses 58, frames 115, crashes 49, enemies out of nowhere 54, weapons break 48, adverts 44, sponge enemies 29, cheats 28, hook or gear taken 27, lost saves 22, The Following's car and empty land 22, sickness 21, Japanese edition 19, finale alone 17, locks 14, checkpoints 11, errands about 140.
+All 13 files written. Hand counts of complaints in the 1,000 negative reviews (lists of review numbers in _work/tmp/hand.py and in 12): final fight as key presses 58, frames 115, crashes 49, enemies out of nowhere 54, weapons break 48, adverts 44, sponge enemies 29, cheats 28, hook or gear taken 27, lost saves 22, The Following's car and empty land 22, sickness 21, Japanese edition 19, finale alone 17, locks 14, checkpoints 11, errands and repetition about 98, of them about 55 errands (the first count, about 140, was wrong: 51 of the 149 hits speak of something else; see checks/093-1.md, gap 1).
+
+### First repair (2026-12-29)
+All 14 gaps of checks/093-1.md and its small things mended. Then a second search of all reviews and Steam posts for chapters, places, people, enemies, weapon kinds, modes and add-ons. WebSearch: 0 of 6 used. Scripts of the repair lie in _work/tmp (rr.py, ex.py, nw.py, ed1.py to ed5.py).
 
 ## Problems and blockers
 - The network settings refuse every outside page and new pictures. No press review, wiki, settings page, age rating page or talk with the makers was opened; only titles and addresses from 7 web searches stand in 12.
 - No picture of a menu, ability tree, bag, shop or map among the 74 candidates.
 - Only 26 of 78 achievements are in the saved Steam page.
-- Not found: team size, cost, PEGI rating, full lists of weapons, abilities, blueprints and quests, controls per platform, looks of several side characters.
+- PEGI 18 rests on one player's word (P30); the rating page could not be opened.
+- Not found: how the third ending of The Following is reached; what happens in the quests "The Clinic", the doll house, the child with the dog.
+- Not found: team size, cost, full lists of weapons, abilities, blueprints and quests, controls per platform, looks of several side characters.
 - The story is told from two players' retellings (P900, P1011) and checked against others; quest names are mostly missing.
 - Reviews in 20 languages were translated by the writer.
+- During the repair one copy of the game folder was made in /tmp by mistake, outside the allowed folders; it was deleted again at once.

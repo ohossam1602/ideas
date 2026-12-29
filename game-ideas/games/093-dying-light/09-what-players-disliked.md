@@ -1,7 +1,7 @@
 # Dying Light: What players dislike
 
 ## How this was counted
-**Players.** The writer read whole all 1,000 negative reviews with text (January 2015 to December 2026, all languages) and all 1,090 positive ones. For each point the full texts were searched for its words, every hit was read in its context, and the complaints were counted by hand. So "54 of 1,000" is a real count for these 1,000 reviews; a complaint in unusual words may be missing, so take it as "at least". Where only the hits of a word search are given, or an estimate, it is said. Search words are in 12.
+**Players.** The writer read whole all 1,000 negative reviews with text (January 2015 to December 2026, all languages) and all 1,090 positive ones. For each point the full texts were searched for its words, every hit was read in its context, and the complaints were counted by hand. So a number such as 54 of 1,000 is a real count for these 1,000 reviews; a complaint in unusual words may be missing, so take it as "at least". Where only the hits of a word search are given, or an estimate, it is said. Search words are in 12.
 
 These 1,000 aren't a picture of all buyers: 95 of 100 Steam reviews are positive.
 
@@ -10,7 +10,7 @@ These 1,000 aren't a picture of all buyers: 95 of 100 Steam reviews are positive
 ### 1. Errands, repeated
 **What:** Fetch this, press that switch, come back, go again. The same three rooms, the same fuses, long ways, no quick travel. In The Following the ways become longer.
 
-**How often:** about 140 of 1,000. (149 reviews hit the words for repetition, errands, boredom and grind; all were read, 9 meant something else.) The most frequent complaint.
+**How often:** about 98 of 1,000 find the game or its tasks repetitive or boring, about 55 of them name errands and fetch quests. (149 reviews hit the words for repetition, errands, boredom and grind; 51 of them speak of something else, such as a dull story, crafting or combat.) It stands first here as a judgement, not by number.
 
 **Why:** the way is the fun, but an errand gives no new reason to go. After ten to twenty hours the way is known (N738, N163). The quest-giver hardly thanks.
 
@@ -42,10 +42,10 @@ These 1,000 aren't a picture of all buyers: 95 of 100 Steam reviews are positive
 
 **Mended or not:** the launch trouble was eased on 30 January and 14 February 2015. A wave of crashes in 2018 had to do with Windows 10 and Chinese input (N256, N257). Reports of low frames go on into 2026 (N949, N951, N984, P1089).
 
-**For a new game:** test on a cheap laptop each week. Offer one switch "even frames before beauty".
+**For a new game:** test on a cheap laptop each week. Offer one switch that puts even frames before beauty.
 
 ### 4. The last mission
-**What:** hours of growing, a bag full of weapons, and then the final fight is a film with keys to hit. One slip and it starts anew. Before it lies a long climb with far checkpoints and without the hook. Friends are sent away.
+**What:** hours of growing, a bag full of weapons, and then the final fight is a film with keys to hit. One slip and it starts anew. The first sign comes without warning in the middle of a film (N960). Before it lies a long climb with far checkpoints and without the hook. Friends are sent away.
 
 **How often:** 58 of 1,000 complain about the last fight as a chain of keys. The same is heard from players who love the game (P311, P698, P794, P973).
 
@@ -172,7 +172,7 @@ N117 sums it up: a separate edition, odd cuts for Japan alone, an add-on two mon
 **For a new game:** one version for all, or say before the purchase what is missing.
 
 ### 15. Limits when playing together
-**What:** beginning and end must be played alone. Guests don't always keep the progress of the story. All players look like Crane. Friends must stand together at doors. Joining fails or drops.
+**What:** beginning and end must be played alone. Guests don't always keep the progress of the story. At first all players looked like Crane; the three characters added in February 2018 have no part in the story (P270). Friends must stand together at doors. Joining fails or drops.
 
 **How often:** 17 of 1,000 complain about the lonely finale. Other limits: not counted.
 
@@ -220,7 +220,7 @@ N218 cleared a crowd around a police car, picked the lock and found coffee.
 ### 19. Side modes of mixed quality
 **What:** Hellraid is called dark, tiny and full of faults; the Bozak Horde unforgiving, with friends forced to kill each other at the end; the Prison takes the last weapon from those who come too early.
 
-**How often:** Hellraid 10 hits and Bozak 10 hits among 1,000, about two thirds of them complaints.
+**How often:** Hellraid 10 hits and Bozak 12 hits among 1,000, all spellings counted (the pattern in 12 alone finds 9); about two thirds of them complaints (estimate).
 
 > "Bozak horde is obnoxious and pointless.." (N7)
 
@@ -229,13 +229,13 @@ N218 cleared a crowd around a police car, picked the lock and found coffee.
 **For a new game:** one finished extra mode beats four rough ones.
 
 ### 20. Which edition, please?
-**What:** Base game, Enhanced, Platinum, Definitive, dozens of packs. Whoever bought the base game first must buy the whole bundle again to get The Following. Strong weapons from packs lie in the bag at the start and spoil the climb.
+**What:** Base game, Enhanced, Platinum, Definitive, dozens of packs. Whoever buys the base game today and then wants The Following must buy the whole bundle on top (N914 in November 2025, P1010 in December 2025). The Essentials Edition of 2026 doesn't hold it either (store page). Owners from before 5 May 2022 got it free of charge (Steam, 2022-05-05). Strong weapons from packs lie in the bag at the start and spoil the climb.
 
 **How often:** not counted (N650, N708, N790, N914, P1010, P1011).
 
 > "you have to buy the entire bundle with the game again" (P1010)
 
-**Why:** loyal buyers pay twice (N914, N790), and gifts of strength take the joy of finding (N708). N650 bought the base game in 2019 and later paid again for the bigger edition only to play The Following with friends.
+**Why:** loyal buyers pay twice (N914, N790), and gifts of strength take the joy of finding (N708). N650 bought the base game in 2019 and later paid again for the bigger edition only to play The Following with friends; that was before the free step up.
 
 **For a new game:** two editions at most, a fair step up for old owners, and strong gifts only after the first region.
 
@@ -284,4 +284,4 @@ N218 cleared a crowd around a police car, picked the lock and found coffee.
 From reviews that say so: motion sickness (N359, N448), frames (N344), a lost save (N691, N853), a wall of errands (N163, N532), enemies that come back at once (N207), weapon wear (N133, N362), the end took all wish for more (N254), a must-do night mission (N162), children as enemies (N57).
 
 ## What's missing, say players
-Quick travel; a block and more moves with weapons (N8, N696); crafting in tens; save by hand; own faces for co-op players; colour choice for item marks; more quarantine zones; a neutral picture; voices that fit the place.
+Quick travel; a block and more moves with weapons (N8, N696); crafting in tens; save by hand; own faces for co-op players with a part in the story (P270); colour choice for item marks; more quarantine zones; a neutral picture; voices that fit the place.

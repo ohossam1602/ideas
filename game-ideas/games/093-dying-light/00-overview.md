@@ -19,7 +19,7 @@ How to read the sources: "Steam" is the store page or an announcement saved from
 | Camera | First person, for running, fighting and most story scenes; driving too (P1034) | pictures 002, 018, 047 |
 | Players | 1; co-op 2 to 4 online; one player as zombie against 1 to 4 people | Steam store; P782, P455 |
 | Price | 24.99 USD, on sale at 2.49 USD from 17 December 2026 to 4 January 2027 | Steam store, 2026-12-25; Steam, 2026-12-17 |
-| Age | Steam asks for 17. ESRB pages exist but were not opened; PEGI not found | Steam store; search 6 in 12 |
+| Age | Steam asks for 17. ESRB pages exist but were not opened; PEGI 18 by one player's word (P30), not checked | Steam store; search 6 in 12 |
 | Languages | 17 on Steam, seven with full voices: English, French, Italian, German, Spanish, Polish, Brazilian Portuguese. No Ukrainian, which players miss (P755, P850, P1089) | Steam store |
 | Size | 40 GB of disk space | Steam store |
 | Achievements | 78 | Steam store |
@@ -33,6 +33,7 @@ How to read the sources: "Steam" is the store page or an announcement saved from
 | Players in the game | 5,705 at one moment | Steam, 2026-12-25, 00:30 |
 | Franchise players | "more than 45 million" over the first two games | Steam, 2025-02-18 |
 | Early sales | 5 million by August 2015, as a player retells it | P283 (not checked) |
+| Players of this game | "more than 16 million players around the world" in the maker's words | Steam, 2023-04-06 |
 | Metacritic | 87, shown on the Steam page | Steam store, 2026-12-25 |
 | Press awards | "over 50 industry awards and nominations" in the maker's own words | Steam store |
 | Best and worst review months | 98 % positive in November 2016; 87 % in April 2018 (crashes under Windows 10 with Chinese input, just after Chinese was added) | `_work/steam/review-history.tsv`; N256, N257 |
@@ -75,9 +76,12 @@ Kyle Crane, an agent of the aid organisation GRE, parachutes into the closed-off
 | Be the Zombie | versus mode, first sold as an early-order extra | N6 |
 | Cuisine & Cargo, Ultimate Survivor, The Bozak Horde | the first season's add-ons | Steam, 2015-12-10; P86 |
 | The Following (9 February 2016) | second big region, buggy, new story; the base game became "Enhanced" free of charge | Steam, 2016-02-09 |
+| Free step up (5 May 2022) | every Standard Edition became Enhanced free of charge, with The Following, The Bozak Horde, Cuisine & Cargo, Ultimate Survivor and Crash Test. This helped those who already owned the game; people who bought later write that they had to pay for the big bundle (N914, P1010) | Steam, 2022-05-05 |
+| Demo (26 August 2015) | a taste with climbing, day and night and co-op for four | Steam, 2015-08-26 |
 | Bad Blood (Early Access from 14 September 2018) | separate small online game for 12 | Steam, 2018-09-14 |
 | Hellraid (13 August 2020) | paid sword-and-magic dungeon | Steam, 2020-08-13 |
 | Definitive Edition (9 June 2022) | base game and 26 add-ons; later also a 10th Anniversary Edition | Steam, 2022-06-09, 2025-01-30 |
+| Essentials Edition (on sale in December 2026) | base game, The Bozak Horde, Cuisine & Cargo, Ultimate Survivor, and the 5th and 10th Anniversary, Harran Ranger, Gun Psycho, Volatile Hunter, Retrowave and Shu Warrior bundles; **The Following is not in it** | Steam store, 2026-12-25 |
 | Retouched Update (26 June 2025) | sharper textures, better sky and shadows, remastered music, free | Steam, 2025-06-26 |
 | Dying Light 2 Stay Human | sequel in another city; many players here prefer the first (see 10) | Steam, 2022-02-04 |
 | Dying Light: The Beast | Kyle Crane returns; out in September 2025 | Steam, 2025-09-24 |

@@ -14,7 +14,7 @@
 
 **Why:** players name freedom, the view from above, and the feeling of danger just below the feet. P1013 names climbing, close fighting and the change of day and night as the three pillars on which every opinion rests.
 
-> "The parkour, the combat, the overall feel and the vibe of Haran, mmm priceless." (P996)
+> "The parkour, the combat, the overall feel and the vibe of Haran" (P996)
 
 **For a new game:** movement must be a joy with no enemy near. Build that first and test it in an empty street.
 
@@ -74,7 +74,7 @@
 ### 7. Side quests and odd people
 **What:** Gazi, the wizard gunsmith, the mad brothers, the fake medicine, the ghost town. Crane's room fills with souvenirs.
 
-**How often:** 180 hits. In a sample of 30 about 14 were praise, 3 were complaints (P49, P748, P1061), the rest neutral. Note that among negative reviews the same quests are the most frequent complaint (09, point 1).
+**How often:** 180 hits. In a sample of 30 about 14 were praise, 3 were complaints (P49, P748, P1061), the rest neutral. Note that among negative reviews the same quests are one of the frequent complaints (09, point 1).
 
 **Why:** they begin as errands and end in surprise (P926). They let one laugh in a sad place.
 

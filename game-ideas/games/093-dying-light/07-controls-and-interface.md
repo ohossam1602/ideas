@@ -7,10 +7,13 @@ No menu, skill tree, shop or map picture was among the 74 pictures offered, and 
 | Action | Key | Source |
 |---|---|---|
 | Move | W A S D | N295 |
-| Jump, grab, climb, dodge | Space, all in one | N585, N985 |
+| Jump, grab, climb, dodge | Space, all in one; dodge also with Alt and a direction | N585, N985; N581 |
+| Slide, roll on landing, let go of the hook | C | P363, P1034 |
 | Strike, hold for a heavy blow | left mouse button | N937 |
-| Kick | E | P528 |
-| Use, pick up, open | not found (F appears only in the last fight, N436) | |
+| Kick, stomp on a head | E | P528, N960 |
+| Take a thing, search | F: a short press takes it, holding searches | N678; F also in the last fight (N436) |
+| Set off a trap | V | P363 |
+| Repair | R | P332 |
 | Survivor sense | Q | P528, P506 |
 | Weapon wheel / switch | hold / tap Tab | P528 |
 | Thrown things | 1 to 4 (hold 1 to choose) | P528 |
@@ -19,7 +22,7 @@ No menu, skill tree, shop or map picture was among the 74 pictures offered, and 
 | Drop the weapon in hand | Backspace | P221 |
 | Leave a lock, pause | Esc | P250, P221 |
 | Skip a cutscene | hold Space | pictures of cutscenes |
-| Key scenes in the last fight | W A S D, then many times F | N436 |
+| Key scenes in the last fight | W A S D, then F: many times (N436) or held twice (N139) | N436, N139 |
 
 **Trap:** Backspace drops the weapon for good. A player with a Chinese keyboard program lost a rare shotgun this way (P221).
 
