@@ -2,6 +2,8 @@
 
 Every review was read in full, in its own language. One code per matter raised, whatever the thumb. A code needs the reviewer to say it, not to hint at it; a ticked checklist ("Graphics: good") counts as said. Codes of praise carry a plus sign (the work order asks for codes without signs; the plus keeps the two lists apart in one file). `j` = joke or tale of deaths, `0` = nothing usable; both count in no point. MP1 is a single name and counted apart. Early access = date before 2019-09-05, version 1.0. Which codes make up which point, and the order of the points, stands in `count.py` (P9, P8); it is fixed, so a later correction of codes can't renumber them.
 
+Second repair (29 December 2026): the P reviews were searched once more for complaints of points 1 to 15. A "too few recipes or buildings" counts in cb; a warning to others ("you will die a lot") without blame counts in nothing; a joke list of deaths stays `j`. In `add1.py` write codes as they stand in the tables: `P12 cb +h -fw`, without a further plus.
+
 ## Complaints (09)
 
 | Point | Codes and their meaning |

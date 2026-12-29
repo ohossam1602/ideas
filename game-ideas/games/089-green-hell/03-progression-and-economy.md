@@ -63,9 +63,9 @@ HowLongToBeat was not opened, and Gamepressure gives no figure on purpose. Half 
 
 | Fair | Unfair |
 |---|---|
-| Every death has a cause one could have known (P124, P952; point 1 of 08: P 437) | The needs fall too fast for a day so short (09, point 5: N 205) |
-| 21 additions without a price (P142) | Faults that stayed while additions came (09, point 20: N 81) |
-| Levels and an own mix from soft to deadly (P359) | A crash or a doorbell costs hours, since saving is by hand (09, point 9: N 154) |
+| Every death has a cause one could have known (P124, P952; point 1 of 08: P 442) | The needs fall too fast for a day so short (09, point 5: N 205) |
+| 21 additions without a price (P142) | Faults that stayed while additions came (09, point 20: N 114) |
+| Levels and an own mix from soft to deadly (P359) | A crash or a doorbell costs hours, since saving is by hand (09, point 9: N 155) |
 | The price in a sale (08, point 11: P 88) | The full price, by 38 N reviews; a second price for the VR game (N428) |
 | Trees and prey come back | 50 on the back for ever; no skill raises it (N239, N471) |
 | | Points of trust as a wall: 800, by portions of 5 to 100 (N822, N832) |

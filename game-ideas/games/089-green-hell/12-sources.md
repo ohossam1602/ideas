@@ -32,9 +32,11 @@
 | https://www.capsulecomputers.com.au/?p=303900 | 2026-12-29 | Review |
 | https://www.corrosionhour.com/green-hell-how-to-craft-a-bamboo-blowpipe-blowgun/ | 2026-12-29 | Blowpipe, darts, which animal sleeps |
 | https://www.corrosionhour.com/green-hell-review/ | 2026-12-29 | Review; sounds, music |
+| https://www.corrosionhour.com/green-hell-snare-traps/ | 2026-12-29 | Snare trap: cost, what it catches, where to set it (May 2023) |
 | https://creepyjar.com/en/?p=14495 | 2026-12-29 | Money and copies of 2023 |
 | https://creepyjar.com/en/?p=2915 | 2026-12-29 | Money and copies, first half of 2021 |
 | https://creepyjar.com/en/?p=6392 | 2026-12-29 | Spirits part 3 in the words of the makers |
+| https://creepyjar.com/en/green-hells-storage-and-transportation-update/ | 2026-12-29 | Sledge, lift and stores a second time; no costs, no load |
 | https://creepyjar.com/en/the-storage-and-transportation-update-is-now/ | 2026-12-29 | Sledge, lift, shelves, baskets |
 | https://creepyjar.theymes.com/hc/en/greenhell/articles/how-to-find-my-player-logs-save-files-11 | 2026-12-29 | Numbers of the slots, by the studio |
 | https://culturedvultures.com/?p=115183 | 2026-12-29 | Review; names of the two voice actors |
@@ -79,6 +81,7 @@
 | https://www.gameskinny.com/tips/green-hell-shelter-building-guide/ | 2026-12-29 | Costs of shelters in 2018 |
 | https://www.gameskinny.com/tips/how-to-save-in-green-hell/ | 2026-12-29 | Saving (2021) |
 | https://gamespace.com/featured/green-hell-pc-review-survival-of-the-patient/ | 2026-12-29 | Review |
+| https://gameoneer.com/green-hell-introduces-new-animals/?page=login | 2026-12-29 | Anteater, armadillos, composter, insects, anthills (April 2024) |
 | https://www.gamewatcher.com/news/green-hell-good-ending-how-to-get-the-cure-for-mia | 2026-12-29 | Way to the cure |
 | https://gamingbolt.com/green-hell-interview-surviving-the-wilds | 2026-12-29 | Head of the studio on models, seasons, length (December 2019) |
 | https://godisageek.com/2024/01/green-hell-flamekeeper-update-adds-horde-mode/ | 2026-12-29 | Ritual of Flame; nothing beyond the studio's post |
@@ -138,6 +141,7 @@
 | https://steamcommunity.com/app/815370/discussions/0/3110269213848725001 | 2026-12-29 | Where natives come from, by players |
 | https://steamcommunity.com/app/815370/discussions/0/3270183784606458375 | 2026-12-29 | Maps of Spirits |
 | https://steamcommunity.com/app/815370/discussions/0/3369279464993124704/ | 2026-12-29 | Keys in the bag |
+| https://steamcommunity.com/app/815370/discussions/0/3457094482073484730 | 2026-12-29 | Where the drawings of pen, frog stretcher and cage trap are learnt, by players (August 2022) |
 | https://steamcommunity.com/app/815370/discussions/0/3397295779063129891 | 2026-12-29 | Sanity, by players |
 | https://steamcommunity.com/app/815370/discussions/0/3542672490612404867 | 2026-12-29 | Dying alone and together (2022) |
 | https://steamcommunity.com/app/815370/discussions/0/3878222169793252347/ | 2026-12-29 | Keys, what the tutorial teaches |

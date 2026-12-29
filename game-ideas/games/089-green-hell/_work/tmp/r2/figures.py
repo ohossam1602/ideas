@@ -40,6 +40,6 @@ def tok(m):
     if k in('nref','pref'): return str(sum(bool(R[n]['refunded']) for n in(N if k=='nref' else P)))
     rf=[n for n in N if R[n]['refunded']]
     if k=='mref': return f"{ns['st'].median(map(h,rf)):.1f}"
-    if k=='refl': return ', '.join(f'{t[0].lower()+t[1:]} {len(sel(c,rf))} ({pc(len(sel(c,rf)),len(rf))})' for i,t,c in sorted(P9,key=lambda x:-len(sel(x[2],rf)))[:8])
+    if k=='refl': return ', '.join(f'{t[0].lower()+t[1:]} {len(sel(c,rf))} ({pc(len(sel(c,rf)),len(rf))})' for i,t,c in sorted(P9,key=lambda x:-len(sel(x[2],rf)))[:9])
     G={'G8h':lambda:grid(P8,GH(P),HH),'G9h':lambda:grid(P9,GH(N),HH),'G8e':lambda:grid(P8,GE(P),EE),'G9e':lambda:grid(P9,GE(N),EE),'G9y':lambda:grid(P9,GY(N),YY),'G8l':lambda:grid(P8,GL(P),LL),'G9l':lambda:grid(P9,GL(N),LL)}
     return G[k]()

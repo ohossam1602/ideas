@@ -111,7 +111,7 @@ The achievement counts twelve: fever, food poisoning, infection, insomnia, lacer
 | Parasites | bad water, raw meat, dirty hands | stomach with a number | orange cup mushroom 1, blue mushroom 2, guanabana 2 | never go by themselves; hunger grows |
 | Worm under the skin | sleeping on bare ground or a leaf bed | moving bump | pull it out with a bone needle or fish bone, then bandage | sanity sinks fast (N20) |
 | Leech | walking through plants, also far from water | dark leech on the limb | pluck by hand; a friend can do it too | sanity sinks, a little health |
-| Rash | ants, wasps | red spots | honey or lily dressing, or waiting | slows healing, costs sanity |
+| Rash | ants, wasps | red spots | honey or lily dressing, or waiting | blocks healing (news, 6 December 2018; no later post on it), costs sanity |
 | Insomnia | staying awake too long | sign with a number | sleep | strength and sanity |
 | Dirt | section 6 | mud sign | wash | opens the way to the others |
 
@@ -268,7 +268,7 @@ How many men come in each wave was not found. *Not for ours:* a rite with a tote
 
 1. The easy way: a snare trap can hold a live animal (news, 8 August 2022): capybara and peccary often, a tapir seldom, best in a narrow pass; bait changes nothing (Corrosion Hour, 2023). Since 4 October 2022 a blow kills the animal in it (news). The other way: catch a live dart frog, stretch it on a rack, wet darts with it (blowpipe and darts: 02, "Weapons and tools").
 2. Shoot. The animal runs on, then falls asleep. Tie it, carry it home, set it in the pen. (Armadillos are carried rolled up.)
-3. Trough for food, trough for water (rain fills it), droppings out, for an animal that eats them is poisoned (N471, P611). Armadillos and anteaters eat insects from a trough of their own (news, 17 April 2024). Without food an animal dies in one or two days (guide of version 2.3). Since 29 August 2022 they need less (news), yet in 2026 a player still loses them after a day alone with one full bowl (N941). The pen can't stand on a roof (news, 8 August 2022), and who hides in it draws the warriors to it (news, 4 October 2022).
+3. Trough for food, trough for water (rain fills it), droppings out, for an animal that eats them is poisoned (N471, P611). Armadillos and anteaters eat insects from a trough of their own (news, 17 April 2024); no source names other food for them. Without food an animal dies in one or two days (guide of version 2.3). Since 29 August 2022 they need less (news), yet in 2026 a player still loses them after a day alone with one full bowl (N941). The pen can't stand on a roof (news, 8 August 2022), and who hides in it draws the warriors to it (news, 4 October 2022).
 4. Trust from 0 to 100 grows with time, food, cleanliness and stroking. From 30 it no longer flees, from 70 it can be stroked (sanity), from 90 it comes when called, from 95 a pair may have young, after four days (Prodigygamers; Gamerjournalist has 70, 90, 95 too).
 5. Hurt one, and all in the pen lose trust.
 

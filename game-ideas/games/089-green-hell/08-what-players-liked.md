@@ -6,7 +6,7 @@
 
 | # | What is liked | P of 987 | N of 1,000 |
 |---|---|---|---|
-| 1 | Hard, but it can be learned | 437 (44 %) | 14 (1 %) |
+| 1 | Hard, but it can be learned | 442 (45 %) | 14 (1 %) |
 | 2 | Survival with depth | 294 (30 %) | 59 (6 %) |
 | 3 | The story and its ending | 270 (27 %) | 65 (6 %) |
 | 4 | Tension and atmosphere | 237 (24 %) | 38 (4 %) |
@@ -21,7 +21,7 @@
 | 13 | The makers, their updates and translations | 85 (9 %) | 3 (0 %) |
 | 14 | Exploring with map and compass | 76 (8 %) | 4 (0 %) |
 | 15 | Building | 71 (7 %) | 13 (1 %) |
-| 16 | The mind that breaks | 57 (6 %) | 6 (1 %) |
+| 16 | The mind that breaks | 59 (6 %) | 6 (1 %) |
 | 17 | Runs well | 43 (4 %) | 0 (0 %) |
 | 18 | Long hours, a second run | 48 (5 %) | 0 (0 %) |
 | 19 | Difficulty settings and modes | 45 (5 %) | 1 (0 %) |
@@ -31,10 +31,12 @@
 | 23 | Something for real life | 23 (2 %) | 1 (0 %) |
 | 24 | Keeping animals | 12 (1 %) | 0 (0 %) |
 
+The numbers of the points were fixed before the last recount, because the other files name them. By the P figures points 10 and 13 would now stand one place higher, points 18 and 19 just before point 17.
+
 **What even the disappointed leave standing.** 247 of the 1,000 negative reviews praise something: above all the look of the jungle (107), then the story (65) and the idea of a survival game with depth (59). Hardly any praise the difficulty, which leads the P list. So the same thing, a jungle that kills quickly and explains little, is the first reason to love the game and one of the first to leave it (09, points 4 and 11). 420 P reviews also praise the game as a whole (best of its kind, 10 of 10) without that counting as a point here, and 240 tell a string of deaths as a joke, nearly always with a thumb up: dying is something players like to tell.
 
 ### 1. Hard, but it can be learned
-**What.** P 437 (44 %), N 14 (1 %). 421 P reviews like that the game is hard; 131 say how it works: nothing is explained, you die, and next time you know. The knowledge stays with the player and not with the figure: which mushroom cures parasites, which sound means a snake, that a fire must be under a roof before it rains.
+**What.** P 442 (45 %), N 14 (1 %). 425 P reviews like that the game is hard; 132 say how it works: nothing is explained, you die, and next time you know. The knowledge stays with the player and not with the figure: which mushroom cures parasites, which sound means a snake, that a fire must be under a roof before it rains.
 
 **Why.** Every danger has a sign and a cure, so a death feels like the player's own mistake (P124, P445, P952). Skills in the game rise only slowly, and the enemies do not become weaker; what grows is caution and knowledge (P828, P445).
 
@@ -188,7 +190,7 @@
 **For our game.** Building keeps people after the story has ended. It needs a reason in the play as well, otherwise the others skip it (09, point 3).
 
 ### 16. The mind that breaks
-**What.** P 57 (6 %), N 6 (1 %). Sanity falls through leeches, dirt, raw meat and a friend's death. When it is low, voices mock Jake, and warriors attack who are not there but still hurt.
+**What.** P 59 (6 %), N 6 (1 %). Sanity falls through leeches, dirt, raw meat and a friend's death. When it is low, voices mock Jake, and warriors attack who are not there but still hurt.
 
 **Why.** It is seen and above all heard, not only read from a number, and it makes dirt and loneliness count.
 
@@ -279,7 +281,7 @@
 
 | Point | under 2 h (61) | 2 to 10 h (225) | 10 to 30 h (332) | 30 h and more (369) |
 |---|---|---|---|---|
-| 1. Hard, but it can be learned | 15 % | 36 % | 52 % | 48 % |
+| 1. Hard, but it can be learned | 16 % | 36 % | 52 % | 49 % |
 | 2. Survival with depth | 13 % | 27 % | 27 % | 37 % |
 | 3. The story and its ending | 5 % | 12 % | 31 % | 37 % |
 | 4. Tension and atmosphere | 11 % | 12 % | 25 % | 33 % |
@@ -294,7 +296,7 @@
 | 13. The makers, their updates and translations | 7 % | 7 % | 5 % | 13 % |
 | 14. Exploring with map and compass | 0 % | 2 % | 8 % | 12 % |
 | 15. Building | 0 % | 4 % | 4 % | 14 % |
-| 16. The mind that breaks | 0 % | 4 % | 5 % | 8 % |
+| 16. The mind that breaks | 0 % | 5 % | 6 % | 8 % |
 | 17. Runs well | 2 % | 3 % | 5 % | 5 % |
 | 18. Long hours, a second run | 0 % | 1 % | 3 % | 10 % |
 | 19. Difficulty settings and modes | 2 % | 1 % | 3 % | 8 % |
@@ -304,14 +306,14 @@
 | 23. Something for real life | 0 % | 3 % | 2 % | 3 % |
 | 24. Keeping animals | 2 % | 1 % | 0 % | 2 % |
 
-- Up to 10 hours the challenge leads by far, followed by the depth; story, tension, building, crafting and the four needs grow with the time.
+- Up to 10 hours the challenge leads, followed by the depth; story, tension, building, crafting and the four needs grow with the time.
 - The comparison with other games (point 10) is the only one of the first ten points that is not higher at 30 hours and more than under 2: people compare on the first evening.
 
 ## By time
 
 | Point | early access, to 4 Sep 2019 (114) | 1.0 alone, to 6 Apr 2020 (54) | with co-op, from 7 Apr 2020 (819) |
 |---|---|---|---|
-| 1. Hard, but it can be learned | 45 % | 43 % | 44 % |
+| 1. Hard, but it can be learned | 45 % | 43 % | 45 % |
 | 2. Survival with depth | 31 % | 52 % | 28 % |
 | 3. The story and its ending | 17 % | 39 % | 28 % |
 | 4. Tension and atmosphere | 29 % | 39 % | 22 % |
@@ -326,7 +328,7 @@
 | 13. The makers, their updates and translations | 23 % | 20 % | 6 % |
 | 14. Exploring with map and compass | 5 % | 11 % | 8 % |
 | 15. Building | 6 % | 20 % | 6 % |
-| 16. The mind that breaks | 15 % | 6 % | 5 % |
+| 16. The mind that breaks | 16 % | 6 % | 5 % |
 | 17. Runs well | 13 % | 4 % | 3 % |
 | 18. Long hours, a second run | 12 % | 6 % | 4 % |
 | 19. Difficulty settings and modes | 2 % | 17 % | 4 % |
@@ -342,7 +344,7 @@ Fewer points per review are named later, because the texts became shorter (media
 
 | Point | English (295) | Chinese (236) | Turkish (48) | Russian (63) | Portuguese (131) |
 |---|---|---|---|---|---|
-| 1. Hard, but it can be learned | 58 % | 22 % | 29 % | 38 % | 46 % |
+| 1. Hard, but it can be learned | 60 % | 22 % | 29 % | 38 % | 47 % |
 | 2. Survival with depth | 35 % | 21 % | 27 % | 27 % | 25 % |
 | 3. The story and its ending | 33 % | 12 % | 15 % | 32 % | 27 % |
 | 4. Tension and atmosphere | 30 % | 13 % | 19 % | 22 % | 29 % |

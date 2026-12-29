@@ -52,7 +52,7 @@ Jake Higgins, a researcher, wakes alone and without memory in the Amazon rain fo
 1. **The body as the screen.** Wounds are looked for, turned to the light and dressed on one's own skin (01, section 7).
 2. **Four needs instead of one hunger.** Each is a quarter of the possible health, so every plant and fish has a value of its own (01, section 5).
 3. **The mind can break,** and it is heard before it is seen (01, section 8).
-4. **Nothing is explained.** Plants have no name until one has eaten them. Players love it and leave because of it: that the game is hard but can be learned is the first reason to praise (P 437; 131 of them speak of learning by dying without being told), and that nothing is explained is the first reason to go in the first two hours (09, point 11).
+4. **Nothing is explained.** Plants have no name until one has eaten them. Players love it and leave because of it: that the game is hard but can be learned is the first reason to praise (P 442; 132 of them speak of learning by dying without being told), and that nothing is explained is the first reason to go in the first two hours (09, point 11).
 5. **Nature is the enemy.** No zombies, no guns. Each danger has a sound.
 6. **A story with guilt at its heart** in a kind of game that seldom has one (08, point 3).
 7. **Five years of free additions,** 21 by the studio's count.
@@ -68,6 +68,6 @@ Jake Higgins, a researcher, wakes alone and without memory in the Amazon rain fo
 ## For our studio at a glance
 
 - **Best idea to learn from:** knowledge as the only true level. The player grows, the hero doesn't (08, point 1).
-- **Biggest complaints:** faults and lost saves, co-op that shows two people different worlds, clumsy building, needs that fall too fast for a day so short (09, points 1 to 5 and 9).
+- **Biggest complaints:** faults and lost saves, co-op that shows two people different worlds, clumsy building, a hardness that feels unfair, needs that fall too fast for a day so short (09, points 1 to 5 and 9).
 - **Where it goes flat:** after about ten hours nothing new asks for what one has learnt (03; 09, points 7 and 19).
 - **Not for ours:** drug visions, rites and spirits, tobacco as medicine, wild pigs, eating people, natives without clothes as targets; list and replacements in 02.
