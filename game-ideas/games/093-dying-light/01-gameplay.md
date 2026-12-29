@@ -103,7 +103,7 @@ There is no hunger and no thirst (N992). The survival part is scarcity: medicine
 | Night Hunter | the player-steered zombie of versus play; not the same as the Volatile. In one ending of The Following Crane becomes one (05, item 19) | see section 10 | P142, P245, P545 |
 | Sgt. Deathrow | special Demolisher in the Old Town since March 2018 | much experience | Steam, 2018-03-28 |
 | Silver Hazmat, Gasmask Demolisher | harder forms added in 2019 | | Steam, 2019-08-27, 2019-10-03 |
-| Freaks of Nature | giants with names in fixed arenas of The Following, such as the Leviathan of picture 039 | shotgun, friends, patience | N167, P184 |
+| Giants of The Following | giants with names in fixed arenas of The Following, such as the Leviathan of picture 039 | shotgun, friends, patience | N167, P184 |
 | The Mother | last enemy of The Following, a thinking Volatile | fists only | P900, N412 |
 
 **Noise.** Shots, blasts, alarms and breaking a door call Virals. After a while they come without any noise (P794, N843). Players hate that somebody is always behind them; 54 of 1,000 negative reviews complain of it (09, point 5).
@@ -186,7 +186,7 @@ From the last balance patch (Steam, 2022-05-03). "Before" is the value it replac
 
 Every booster except those with a single effect now works as a Night Hunter booster there: 105 seconds, 10 % faster, 10 % more damage, 35 % less damage taken. The speed booster keeps its own effect (15 % faster for 120 seconds), and so does the one for resistance (50 %). The hunter can no longer climb ledges, only the outsides of houses. Some items were taken out of the mode; the post doesn't name them. Players miss the shield (N527, already in June 2021, and N612, May 2022) and Last Wish (N527); N639 complains in October 2022 that so many of the survivors' things are banned.
 
-**What to learn:** the makers balance by counting blows, not by feeling. The mine fell from one of the quickest tools against a nest (5.5 hits; only the buggy with 2 and a charged heavy blow with 5 were quicker) to by far the slowest, perhaps because it was too easy (guess).
+**What to learn:** the makers balance by counting blows, not by feeling. The mine fell from one of the quickest tools against a nest (5.5 hits; only the buggy with 2 and a charged heavy blow with 5 were quicker) to by far the slowest in this table (200 hits), perhaps because it was too easy (guess).
 
 ### New Game Plus
 After the main story one starts it again and keeps all levels, abilities and things (P31, P129, P236). It can be repeated as often as one likes (P215). Enemies grow somewhat stronger (P236).

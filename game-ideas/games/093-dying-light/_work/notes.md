@@ -252,3 +252,5 @@ All 9 gaps of checks/093-2.md and its small things mended; every source read aga
 - The story is told from two players' retellings (P900, P1011) and checked against others; quest names are mostly missing.
 - Reviews in 20 languages were translated by the writer.
 - During the repair one copy of the game folder was made in /tmp by mistake, outside the allowed folders; it was deleted again at once.
+
+Final state 2026-12-29: third check (checks/093-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.

@@ -127,7 +127,7 @@ Missing: most names and rewards of the others.
 **Random meetings:** people under attack, shops in a doorway, shooters on a roof, someone who only wants to talk (P273), escorts (N20).
 
 ## 4. Enemies
-The full table with behaviour is in `01-gameplay.md`, section 6: Biter, Viral, Gas Tank, Goon, Toad, Bomber, Demolisher, Screamer, Bolter, Volatile, Night Hunter, the Freaks of Nature, the Mother, and later additions: Mutated Goon and a soldiers' faction (Steam, 2017-07-26), Sgt. Deathrow (2018-03-28), Silver Hazmat (2019-08-27), Gasmask Demolisher (2019-10-03), event giants Hothead Joe and Excavator Mike (2021-02 and 2021-03-03). In Hellraid: skeleton warriors, skeletons with shields, the Torturer, the Minotaur, Sir Asmorod (Steam, 2020 to 2021). Human enemies: Rais' men with blades, thrown knives and rifles; looters; soldiers.
+The full table with behaviour is in `01-gameplay.md`, section 6: Biter, Viral, Gas Tank, Goon, Toad, Bomber, Demolisher, Screamer, Bolter, Volatile, Night Hunter, the named giants of The Following, the Mother, and later additions: Mutated Goon and a soldiers' faction (Steam, 2017-07-26), Sgt. Deathrow (2018-03-28), Silver Hazmat (2019-08-27), Gasmask Demolisher (2019-10-03), event giants Hothead Joe and Excavator Mike (2021-02 and 2021-03-03). In Hellraid: skeleton warriors, skeletons with shields, the Torturer, the Minotaur, Sir Asmorod (Steam, 2020 to 2021). Human enemies: Rais' men with blades, thrown knives and rifles; looters; soldiers.
 
 ## 5. Weapons
 
