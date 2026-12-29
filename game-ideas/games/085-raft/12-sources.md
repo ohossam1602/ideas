@@ -4,10 +4,10 @@
 
 - **Steam's own data** (store page, 81 news posts, achievements, monthly review history, reviews) were collected on 25 December 2026 and lie in `_work/steam/` and `_work/reviews/`. All 81 posts were read whole twice, on 28 and 29 December 2026. The saved copy cuts each post after about 4,000 characters, so the change lists of versions 9, 10, 12, 13 and 1.0 are known only as far as their first pages.
 - **Players:** 1,992 Steam reviews with text (999 bad, 993 good), all read, the long ones to their end from the raw file. Numbers N1 to N999 and P1 to P993. Languages: about 700 in English, 550 in simplified Chinese, 230 in Russian, the rest in some twenty others; translations are ours and are given as own words, not as quotes. Names of reviewers were never stored.
-- **Dates of reviews:** Steam keeps the day of the first writing when somebody changes a review later. So a date beside a review tells only when it was begun. Proven to be later in text, because they speak of the last chapter of June 2022: N165 (2019), N198, N204, N207, N223, N225, N240, N276 (all 2020), N341 (2021) and P160 (2019). N149 and P152 (2019) speak of the update of October 2020. N598 (2023) speaks of 2025.
+- **Dates of reviews:** Steam keeps the day of the first writing when somebody changes a review later. So a date beside a review tells only when it was begun. Proven to be later in text, because they speak of the last chapter of June 2022: N165 (2019), N198, N204, N207, N223, N225, N276 (all 2020), N341 (2021) and P160 (2019). N149 and P152 (2019) speak of the update of October 2020. N598 (2023) speaks of 2025.
 - **Web pages:** none could be opened; the network of this computer refuses all of them. Eleven web searches were made; they show only titles and addresses. What comes from a title is marked "(title only)" and listed below.
 - **Pictures:** 72 of 83 collected ones: shop pictures of the makers and players' public screenshots; the address of each stands in `images/index.md`. They were seen on overview sheets, and about 20 were opened singly to read text on the screen.
-- **What memory says** was left out or stands as "(guess, from general knowledge, not proven here)" or "(general knowledge)".
+- **What memory says** was left out or stands with the mark (guess, from general knowledge, not proven here) or (general knowledge).
 
 ## Which source for what
 

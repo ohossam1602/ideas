@@ -161,6 +161,10 @@
 
 ### 20. Language, comfort, machine
 
+**What exactly:** smaller troubles that each shut out one group of people.
+**Why:** the team was small and the game grew in many steps; care for languages, weak machines and comfort came last (guess).
+**For a new game:** see 11, improvement 21.
+
 | Trouble | How often (about, of 999) | Voices |
 |---|---|---|
 | Turkish and Ukrainian missing | 6 and more, also in good reviews | N421, N443, N463, N506, P463 |
@@ -178,7 +182,7 @@
 | Update | What was lost | Voices |
 |---|---|---|
 | 2018 full version against the free one | hook wears out, falling into the water is deadlier | N658 |
-| 2019-12 First Chapter | from free drifting to running for keys | N161, N193, N198 |
+| 2019-12 First Chapter | from free drifting to running for keys | N161, N193, N296 |
 | 2020-10 Second Chapter | chests under ground, less debris, slower walk; titanium | N149 |
 | 2022-06 Final Chapter | lonely tone gone, jumping and bosses, mobs in Peaceful | N225, N447, N477 |
 | 2022-12 network code | more failed connections | N511 |

@@ -1,11 +1,19 @@
 # Notes, 085 Raft
 
-State: news read whole (81 posts, long ones are cut in the saved file at about 4,000 signs). Next: negative reviews.
+State 2026-12-29: ALL DONE. News, all 1,992 reviews, 72 pictures and the 13 files are finished; gm check shows no gap, gm quotes all found.
 
 ## Problems and blockers
 - Websites can't be opened from this computer (network refusal). Only Steam facts, news, reviews and candidate pictures that were saved. No wiki, no press, no PCGamingWiki.
 - achievements.md holds only 26 of the 104 achievements (the page was saved cut). The rest must come from news and reviews.
 - news.md: the long posts (Update 9, 10, 12, 13, 1.0, devblogs) are cut after about 4,000 signs, so the changelogs of the biggest updates are incomplete.
+
+- One row of raw.jsonl has an empty number, so scripts that read the first sign of the number stop there; they must skip it.
+- Steam shows the day a review was begun, not the day it was changed. Several reviews dated 2019 to 2021 speak of the last chapter of 2022 (N165, N198, N204, N207, N223, N225, N276, N341, P160). Said so in 00 and 12.
+- The search tool shows titles only (11 of 12 used). Press scores, age rating, sales number, full recipe, fish, price and key lists stay open.
+- Names of the four later characters, the exact blueprint list per place and the codes of the places are not in the saved material.
+- Achievement counting in co-op: players disagree (P306, P577, P602 shared; N430 not). Both sides are given.
+- That the relay stations stand on Balboa is only general knowledge; N805 names no island. Marked as a guess.
+- In a first draft of 08 one sentence stood in quotation marks that nobody had said; the quote test found it and it was replaced by a real one.
 
 ## Store and Steam facts (store.md, read 2026-12-25)
 Raft; dev Redbeet Interactive; publisher Axolot Games; store date Jun 20 2022 (= 1.0); early access 2018-05-23/24; $19.99, then 13.39 on sale; Windows only on Steam; Adventure/Indie/Simulation; single, multi, co-op, online co-op, cloud, family sharing; 327,106 recommendations; 104 achievements; languages 12: English (full audio), French, Italian, German, Spanish, Japanese, Korean, Polish, Port-BR, Russian, Simpl. Chinese, Swedish. 6,851 players in game 2026-12-25 00:29. Reviews all 355,674 pos / 27,011 neg = 93%. Min: i5 2.6GHz, 6GB, GTX 700, DX11, 10GB, internet; rec i5-6600 3.3GHz, 8GB, GTX 1050.

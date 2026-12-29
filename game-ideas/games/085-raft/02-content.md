@@ -26,7 +26,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 |---|---|---|---|---|---|---|---|
 | 1 | Radio Tower | old platform with a radio mast at sea | 2018, rebuilt 2019-12-03 | about 15 min (N977) | none | climb, read, find the number | headlight |
 | 2 | Vasagatan | stranded pleasure ship | 2019-12-03 | 40 min (N977) to 2 h (N250) | lurkers | chain of keys in the dark, bomb | steering wheel, engine parts; after it the recycler and trade (N623) |
-| 3 | Balboa Island | huge birch and pine island with ranger huts | 2019-12-03 | hours, easy to get lost (N977, P338) | bears, Mama Bear, bees | relay stations | machete, beehive, honey |
+| 3 | Balboa Island | huge birch and pine island with abandoned huts | 2019-12-03 | hours, easy to get lost (N977, P338) | bears, Mama Bear, bees | search over the whole island; relay stations (guess, see below) | machete, beehive, honey |
 | 4 | Caravan Town | caravans piled on red rocks | 2020-10-08 | long climb | mudhogs, screecher | zipline parts, water pipes, well | battery charger, zipline and its tool |
 | 5 | Tangaroa | floating city under a glass dome | 2020-10-08 | the biggest search | lurkers in the sewer, butler bots | container puzzle, keycards, tape hunt | water tank, electric purifier, larger storage, metal detector (these came with chapter 2; which of the two places holds which is not proven) |
 | 6 | Varuna Point | unfinished towers under water | 2022-06-20 | dive after dive | anglerfish, rhino shark | bosses and flooded floors | electric grill (N579) |
@@ -54,9 +54,9 @@ The game itself has no list that could be opened here, and no wiki could be read
 ### 2.3 Balboa Island
 
 - **Look:** birch, pine, red leaves, mist (pictures 002, 017). "easily be the biggest island we have created so far" (news, 2019-09-27).
-- **Task:** bring the relay stations of the old rangers back to work and follow their numbers. At the fourth station the lever is out of reach: pull it with the hook (N805). The full number of stations was not found.
+- **Task:** gather parts and clues all over the island (N442). N805 tells of several relay stations and that at "relay station 4" the lever is out of reach and must be pulled with the hook. N805 names no island; that these stations stand on Balboa is a guess from general knowledge. How many there are was not found.
 - **Enemies:** bears everywhere; bees at the flowers.
-- **Mama Bear:** in a dark cave with a table before it (picture 045). Five wild berries on the table draw her out. The chest in the cave holds the machete. The machete is also needed to go on, because it cuts the way free (P222: needed for the story; P356: needed for all clues).
+- **Mama Bear:** in a dark cave with a table before it (picture 045). Five wild berries on the table draw her out. The chest in the cave holds the machete. The machete is also needed to go on (P222: for the story; P356: for all clues of the island).
 - **Trouble:** no map, few landmarks. "Unstuck" throws you onto one fixed beach, maybe far from the raft (N977).
 - **Finds:** machete, beehive and honey tools, seeds of birch and pine cones, dolls on a hut ceiling (news, 2019-09-27).
 
@@ -66,6 +66,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 - **Task 1, zipline:** find the parts of the zipline tool; the last one lies in a rocket (N444, some lost it by a bug). Then ride from rock to rock.
 - **Task 2, power:** jumper cables for the battery charger (P152).
 - **Task 3, water:** lay pieces of pipe down the hill, pump from the top; the well at the bottom fills and lifts the wanted thing up (N829, N467). Alone you can't see all pieces and run up and down.
+- **Notes:** they tell of an outbreak of typhoid in the village (P440).
 - **Enemies:** mudhogs below, a screecher above (P667).
 - **Loot:** many cupboards, only some can be opened (N928, N485).
 
@@ -73,7 +74,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 
 - **Look:** a white city under a dome of six-sided panes, one broken (picture 033), with park, statue and flats (picture 013).
 - **Way:** in through the hull. A container puzzle like a sliding game in the hold (N945, N956), then the sewer with lurkers and a bigger rat (P356), then up into the streets.
-- **Task:** flats open with keycards; beaten butler bots drop some (P356). Rolls of electrician's tape lie at random places all over the city (N467, N945, P667), without a hint. French text calls the tape "cassettes", so players looked for the wrong thing (N240). A plantation is part of the way (N289). At the end the tower control sets part of the city free (N289 names "the bubble"; details not found).
+- **Task:** flats open with keycards; beaten butler bots drop some (P356). Rolls of electrician's tape lie at random places all over the city (N467, N945, P667), without a hint. French text calls the tape "cassettes", so players looked for the wrong thing (N240). A plantation is part of the way (N289). The goal is a control room above the city, called cockpit in the news of 2020-10-22; what is switched there was not found.
 - **Person:** a man with a red face is saved after he fell or jumped from the roof into the sea (N945).
 - **Finds:** strawberry seeds (N811 and P903: strawberries come from one story place only; that it is this one is a guess), banana, plants, cassettes, titanium.
 - **Achievement:** "Tangaroa Historian".
@@ -81,7 +82,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 ### 2.6 Varuna Point
 
 - **Look:** bare concrete towers in the water, cranes above, water blue and dim inside (picture 005). The makers call it "the sunken towers of the rich" (news, 2022-06-20).
-- **Way:** cranes, then down floor by floor with air pockets.
+- **Way:** cranes above the water, then down through flooded floors. In water corridors of a late place, heaps of poisonous rubbish kill within two seconds where you come up for air (N957, who does not name the place).
 - **Enemies:** anglerfish in two rooms, four to six each (N878, N903).
 - **Boss, rhino shark:** lead it into the pillars; when one breaks, the way to the next floor opens, and it swims ahead (rule since 2022-07-07); repeat for some floors, take air between (N525). 25 pieces of meat and a trophy (P623).
 - **Hidden:** small caches off the main way (N592).
@@ -91,7 +92,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 
 - **Look:** white plain, bent fences, round reactor (picture 007).
 - **Way:** on foot far too long, so find the snowmobile; it takes three people (picture 052).
-- **Task:** collect cables (N945), turn laser lines so that they meet (P667), start the reactor of the research station Selene (news, 2022-06-20), read the weather station. Tunnels with scuttlers and titanium (news, 2022-06-29; P477).
+- **Task:** collect cables (N945), turn laser lines on discs so that they meet (P667, N442), start the reactor of the research station Selene (news, 2022-06-20), enter the weather station (news, 2022-06-22). Tunnels with scuttlers and titanium (news, 2022-06-29; P477).
 - **Trap:** a downed friend must be carried on foot; N945 walked 40 minutes around the ice.
 - **Finds:** advanced anchor, wind turbine, electric smelter; bunkers with loot, otherwise empty (N592).
 
@@ -208,7 +209,6 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Storage, small and large | - | the makers themselves found the chests "a bit too small" (news, 2020-07-03); the large one needs titanium | start; chapter 2 |
 | Fridge | - | food storage | 1.0 |
 | Bed, hammock | - | sleep, wake after death | research |
-| Weather station | - | shows weather to come (guess) | 1.0 |
 | Zipline base | - | own ziplines on the raft | Caravan Town |
 | Collection net | - | catches debris | early |
 
@@ -225,11 +225,11 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Ways up | stairs, ladder (2018-05-25), half ladder |
 | Materials | wood, thatch, solid wood (2021-06-21, dearer) |
 | Painting | brush on every side of a wall, floor or ceiling apart; 8 patterns; two colours at once; swatches; colours made from flowers; light and dark grey since 2020-10-08 |
-| Decorations | "over 65 new decorations" on 2021-06-21: sofas, bathtubs, beds, candelabras, paintings, cupboards, trash cans; seen in pictures: armchairs, clay fireplace, stone hearth, rugs, curtains, string lights, lanterns, glow jars, plants, bookshelves, piano, cassette radio, toy robots, rubber duck, waving cat, shelf, dining table, signs, calendar-like papers |
+| Decorations | "over 65 new decorations" on 2021-06-21: sofas, bathtubs, beds, candelabras, paintings, cupboards, trash cans; seen in pictures: armchairs, clay fireplace, stone hearth, rugs, curtains, string lights, lanterns, glow jars, plants, bookshelves, piano, cassette radio, toy robots, rubber duck, waving cat, shelf, dining table, signs |
 | Joke and pride pieces | trophy boards for heads, golden robot and sliding bridge for coins (P883), fireworks (P356, P631), 4 tiki poles of several pieces, 8 paintings of the makers (N926) |
 | How to get them | parcels from metal detector, barrels, crates; trader; vending machines; treasure |
 
-The waving cat, tiki poles and the cat wish for luck are plain decoration without any effect. For our own games they are **"not for ours"** as luck charms; a clean replacement is a wooden sea bird, a model boat or a painted buoy.
+The waving cat and the tiki poles are plain decoration without any effect. As luck charms and idols they are **"not for ours"**; a clean replacement is a wooden sea bird, a model boat or a painted buoy.
 
 ## 7. Food, drink, crops and fish
 

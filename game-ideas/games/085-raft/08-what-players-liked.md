@@ -124,6 +124,9 @@
 
 ### 16. The best single moments
 
+**What exactly:** short scenes that people tell years later. **How often:** single voices, collected while reading.
+**Why:** in each of them the player did something for the first time, or did it with somebody (guess, from the common thread of these texts).
+
 | Moment | Who tells it |
 |---|---|
 | The first green point on the receiver after 24 days alone | P50 |

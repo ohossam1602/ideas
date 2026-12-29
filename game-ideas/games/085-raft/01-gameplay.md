@@ -21,7 +21,7 @@ Three bars stand at the lower left: thirst, hunger, health. A dial for air appea
 |---|---|---|---|
 | Thirst | All the time; players on Normal drink about every two minutes at first (N110) | Five cups of fresh water fill the bar (N847). Also watermelon, coconut, milk from the bucket, smoothies | Bar glows red, walking slows down a lot (N809), then health falls |
 | Hunger | All the time; about a potato every two minutes (N110), 22 potatoes and beets a day (N1, 2018) or 16 fish and 30 drinks a day on Normal (N343, 2021) | Potato or beet very little (about 5 %, N483), small fish about a fifth, big fish up to two thirds in three bites (N127), steak about 20 % (N483) to a third (N127) | As thirst |
-| Bonus part of both bars | Falls first; the bars themselves wait until it is gone | Dishes from the cooking pot and smoothies from the juicer add a coloured end piece (yellow for food, blue for drink; picture 072). An example: a grilled catfish gives 3 × 30, the dish made of it 40 plus 50 bonus (N207, 2020; recipes were changed on 2022-06-29) | - |
+| Bonus part of both bars | Falls first; the bars themselves wait until it is gone | Dishes from the cooking pot and smoothies from the juicer add a coloured end piece (yellow for food, blue for drink; picture 072). An example: a grilled catfish gives 3 × 30, the dish made of it 40 plus 50 bonus (N207, a text that already speaks of the last chapter; most recipes were rebalanced on 2022-06-29) | - |
 | Health | Shark, animals, falls, hunger, thirst, poison | By itself in some minutes when food and water are good (about 5 minutes, N229); healing salve is quicker | Down on the ground |
 | Air | Under water only; short, one ore dive takes most of it (N485) | Come up. The oxygen bottle gives about 30 seconds more (N875) and wears out | Health falls |
 | Sleep | No bar. Nobody must sleep (P499) | Bed or hammock skips the night and sets the place where you wake after death | Sleeping costs food and water (N809); the loss was cut on 2018-06-29 |
@@ -48,7 +48,7 @@ The mode is picked when a world is made and can't be changed later (N188 in 2020
 
 Friendly fire can be switched on and off for a world (P387, P556, P739).
 
-**Older forms.** Until October 2018 there were Creative, Easy, Normal and Hard; Peaceful first was planned as a replacement for Easy (news, 2018-10-22) and then came as an extra mode. Until 2018 death on Normal took everything (N1, N104, 2018 to 2019).
+**Older forms.** Until October 2018 there were Creative, Easy, Normal and Hard; Peaceful first was planned as a replacement for Easy (news, 2018-10-22) and then came as an extra mode. In 2018 and 2019 players on Normal lost everything they carried (N1, N104).
 
 **Not found:** the exact numbers behind each mode.
 
@@ -63,7 +63,7 @@ Friendly fire can be switched on and off for a world (P387, P556, P739).
 | Wear | The hook wears out like every tool; metal and titanium hooks last longer (N579). Exact numbers not found |
 | Under water | The same hook held on a deposit digs out sand, clay, scrap, stone, seaweed, ore (P356, N351). Things dug this way do not count for the "hook items" achievements (P625) |
 | Stuck hook | Right button pulls it back (P356) |
-| Special use | It also pulls the far lever at the fourth relay station on Balboa (N805) |
+| Special use | It also pulls the far lever at "relay station 4" (N805, who names no island; that it stands on Balboa is a guess) |
 
 ### What drifts by
 
@@ -125,7 +125,7 @@ What they drop and how much they can take stands in `02-content.md`.
 | Mudhog | Caravan Town and its small islands | Like the warthog, faster ("quite fast and dangerous", news 2020-10-08) | same |
 | Lurker (rat) | the ship Vasagatan, sewers of Tangaroa (there also a bigger kind, P356) | Jumps out of the dark with a squeak; several at each stair, they come back (N977) | Step back, two stabs, repeat; three metal spear hits |
 | Bear | Balboa and islands in its style | Blow with the paw or throws its whole body on the ground; comes back while you are there (P737) | Jump back from the long wind-up, two hits; run with jumps to shake it off (P238). About 6 stabs, 5 with the machete |
-| Mama Bear | cave on Balboa | 1,400 health, 50 damage a blow, three to four blows kill (P222). Not needed for the way on | Put five wild berries on the table by the cave: she leaves it and eats, you take the machete blueprint. To kill: 50 to 80 arrows from a rock she can't reach |
+| Mama Bear | cave on Balboa | 1,400 health, 50 damage a blow, three to four blows kill (P222). Killing her is not needed; the machete from her cave is (P222) | Put five wild berries on the table by the cave: she leaves it and eats, you take the machete blueprint. To kill: 50 to 80 arrows from a rock she can't reach |
 | Bees | flower spots on Balboa and islands like it | Sting whoever stands near | Catch with the sweep net |
 | Butler bot | Tangaroa | Rolls up and gives electric shocks; when beaten it only switches off for a while (N977) | Pull back, jump, hit; some drop a keycard (P356) |
 | Anglerfish | Varuna Point, two spots with four to six each (N878, N903) | Quick, bites. Not refilled like the rats; only a reload brings them back (P653) | Spear or machete in narrow rooms |
@@ -217,7 +217,7 @@ Only one code number stands in the reviews: 7470 (N774), without the name of the
 | Killing them | Drops nothing (P653) |
 | Bees | Beehive with flowers beside it; the flowers are not used up but gulls eat them (P356). One hive needs jars of bees caught on Balboa-like islands |
 
-## 13. Cooking and drinks
+## 13. Cooking, drinks and fishing
 
 | Step | Rule |
 |---|---|
@@ -229,6 +229,17 @@ Only one code number stands in the reviews: 7470 (N774), without the name of the
 | One pot | One bowl for the cook set (N859) |
 | Recipe papers | Found in boxes on large islands and story places, bought from the trader; they can hang on the wall beside the pot (picture 068) |
 | Special dish | One dish bought through trade takes away the loss at the next death (N901; its name was not found) |
+
+### Fishing
+
+| Rule | Detail |
+|---|---|
+| How | Cast, wait about half a minute, press when the line pulls (N110, N29). No game of skill in it |
+| Where | Place and distance do not matter; it works through the own floor and even on land (N110, N313) |
+| Bait | None needed. The sign on the screen that asks for bait misleads beginners; P968 went hungry for hours because of it. Bait from the trader is only for the special trade fish |
+| Catch | By chance: small and big fish, boots, toys, trophies (N29, P653). A wanted fish for a recipe can't be aimed at (N811, N979) |
+| Rod | The wooden one breaks after 8 to 10 fish (N483, N569); the metal one (1.0) lasts longer and has its own table of finds (news, 2022-06-29) |
+| Use of small fish | shark bait |
 
 ## 14. Machines and power
 
@@ -243,6 +254,20 @@ The metal detector (blueprint from a story place of chapter 2, Caravan Town or T
 ## 16. Fighting
 
 Left button hits, there is one move per weapon and no block. Reach is short, so you stand nearly inside the animal (N926, N559). Wounded animals do not stagger except by the parry. The bow is drawn with the right button and shot with the left (N172, 2019); arrows fall strongly over distance (N207). Dead animals can sink into the slope and lose their loot (N295, N559). Three weapon families hurt animals: spear, blade (machete, titanium sword) and bow; axe, hook and paddle do nothing to the shark (N903, N172). Stones can be thrown, more for fun (2018-10-11).
+
+### Moving your own body
+
+| Way | Detail |
+|---|---|
+| Walk, run, jump | Running is only a little quicker (N495, N809). Jumps feel loose, no grabbing of edges (N559) |
+| Crouch | since 2018-06-29, also on ladders since 2020-10-22 |
+| Swim, dive | slow; flippers help a little (N875) |
+| Climb | ladders, stairs; many island rocks can be climbed by trying (P238) |
+| Fall damage | in all modes but Creative since 2018-11-08 |
+| Zipline | with the tool; Space jumps off |
+| Snowmobile | Temperance only, up to three people (picture 052) |
+| Lifts | in story places; doors and lifts can differ between host and guest (N495) |
+| Down | Without friends a button frees you; with friends you wait to be carried. "Unstuck" in the menu asks first and also works while you lie on the ground (2020-10-22) |
 
 ## 17. Death
 
@@ -280,7 +305,7 @@ Put together from P225, P356, P377, P57 and N903; times are rough.
 
 1. **0:00.** You stand on 2 × 2 tiles with a plastic hook. No text explains anything. The first crate and leaves drift by.
 2. **0:30.** First throws miss. After some tries planks, plastic and leaves come in.
-3. **2:00.** Leaves become rope, rope and planks become the building hammer: the first new tile. The deck gets one row wider.
+3. **2:00.** Leaves become rope, with them comes the building hammer (its exact parts were not found): the first new tile. The deck gets one row wider.
 4. **3:00.** The shark bites. Without a spear you can only watch a tile go. Wooden spear: 8 planks and 3 ropes (N569).
 5. **4:00.** The thirst bar is the first worry: simple purifier, cup, sea water, planks. Then the simple grill and a fishing rod.
 6. **5:00.** The first small island comes in sight (P225: after three to five minutes). Whoever jumps off without an anchor can lose raft and world (P507).
