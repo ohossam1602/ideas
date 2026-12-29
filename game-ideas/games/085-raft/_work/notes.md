@@ -124,3 +124,8 @@ P792 villain name in Chinese version "Olof": deals with people, trains animals; 
 
 ## Reviews read: 999 negative + 993 positive = 1,992 (all portions; the cut endings of all long ones too)
 ## Totals positive, my tally (basis 993 positive reviews, about): better with friends / memories of playing together ~372; calm, relaxing ~126; building the raft ~130; story, islands, puzzles ~140; look ~85; music and sound ~70; shark as companion / joke ~95; progress, always one more thing ~110; fresh idea ~60; good updates / fair early access ~75; childhood dream (watched videos) ~35.
+
+## Searches with the search tool (titles only, 5 of 12 used, 2026-12-29)
+Queries (neutral): story islands codes; cooking recipes; 104 achievements; trading post; developer and sales. Only titles and addresses came back; no page was opened. Useful titles: "Raft - How Many Story Islands Are There?" (gamerempire), "raft walkthrough and story guide" (techraptor), "Raft Juicer recipes list" (pcgamer), "Raft: Cooking Pot Recipes List" (progameguides), "How to get Trash Cubes" (pcgamer), "All Raft Hidden Achievements" (primagames), "How Raft conquered the seas of Steam" (pcgamer), "new steam survival hit raft smashes past 100000 concurrent players" (gamesradar), pcgamer raft review "Our Verdict".
+Full counts: raw.jsonl holds 1,993 reviews; portions hold N1-N999(+1) and P1-P993.
+Other games named by reviewers (of 1,993): Minecraft 52, Subnautica 47, The Forest 31, Waterworld film 23, Don't Starve 21, ARK 15, Stranded Deep 9, Rust 8, Sea of Thieves 8, Terraria 7, Valheim 6, Scrap Mechanic 6 (counted by script).
