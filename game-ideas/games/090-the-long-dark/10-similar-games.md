@@ -1,6 +1,6 @@
 # The Long Dark: Similar games
 
-Scores were read on 29 December 2026 on Metacritic or OpenCritic, or in the article named; "better" and "worse" are our comparison with *The Long Dark* (**TLD**) and rest on those pages and on what players of TLD write. We played none of them for this file. Word searches over all 1,994 reviews show whom players set beside TLD: *DayZ* (16 reviews name it), *Subnautica* and *Don't Starve* (10 each), *Project Zomboid* (6), *Green Hell* (5); *The Forest* is found often too, but half of those hits only mean a wood (keyword hits, read in samples).
+Scores were read on 29 December 2026 on Metacritic or OpenCritic, or in the article named; "better" and "worse" are our comparison with *The Long Dark* (**TLD**) and rest on those pages and on what players of TLD write. We played none of them for this file. Word searches over all 1,994 reviews show whom players set beside TLD: *DayZ* (16 reviews name it), *Subnautica* (12), *Don't Starve* (10), *Project Zomboid* and *Green Hell* (6 each); *The Forest* is found often too, but half of those hits only mean a wood (keyword hits, read in samples).
 
 | Game | Year | Score | In one line |
 |---|---|---|---|

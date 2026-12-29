@@ -19,7 +19,7 @@ N18	wa s2 re
 N19	ui rn wf tm ct dv +g +a +z +l bo
 N20	+u rp co bo cp
 N21	co rp ai hy
-N22	st ch wa pr +a
+N22	st ch pr +a
 N23	ui bo un rl wa +u
 N24	co bo ms
 N25	bu lk wo
@@ -179,7 +179,7 @@ N178	wa sw
 N179	wa st ft bu co dl dv +S sc so jp wg
 N180	ai nt +g +V
 N181	wa st jp tm wf rp pr em so lo nt hd rl rd co +z sm
-N182	e5 st +S
+N182	e5 st +S wa
 N183	wa
 N184	em
 N185	st rl sv +S
@@ -376,7 +376,7 @@ N375	st sc ch so ft +g
 N376	en st bu ft wa
 N377	pr wa st
 N378	bu sl dv
-N379	dl wa dv
+N379	dl dv
 N380	up st be sc +a
 N381	wa e5 bu dv
 N382	+S +s e5 bu st wa
@@ -469,7 +469,7 @@ N468	wk tm co ex +a +u +g +w
 N469	+S mo un dv dd st e5 ch ft
 N470	dl un
 N471	dl bu dv pr
-N472	up af cg bu dd st +a +w +p +m wk
+N472	up af cg bu dd st +a +w +p +m wk rd
 N473	sc ft wk st bo +l rp
 N474	wa un po st e5 bo +x +w
 N475	e5 st rp bo ch
@@ -665,7 +665,7 @@ N664	bu jp lk af wk rl so ct
 N665	cr up bu
 N666	wa dl un
 N667	st +S un dv
-N668	st be wg sc +S
+N668	st be wg sc +S bu
 N669	dl un wa
 N670	sw +G dd +l
 N671	bu sl +a +g +u
@@ -675,7 +675,7 @@ N674	e5 wa dl sw dv +S +s
 N675	sp
 N676	rd rl wo rn jp cf ct +a +u +g +t +w
 N677	un sp dl fb bu ai wo dv
-N678	jp ft wk +g
+N678	jp ft wk +g st
 N679	wa dl st ch fb un mo dv
 N680	bu +G
 N681	bu ft wk wo +G
@@ -936,7 +936,7 @@ N935	dl un wa s2 e5 bu en st dv +S +b
 N936	cg e5 dv po +S
 N937	wa st e5 un bo +S pr
 N938	e5 ft bu sc wa rp
-N939	e5 st ch sc ft wo cg bu hd en re +S
+N939	e5 st ch sc ft wo cg bu hd en +S
 N940	e5 bu sl sv ft rp sc pf ch wa lo +s +a
 N941	wa e5 bu ez en
 N942	e5 wa bu st fb dv ft +S +l +s wk

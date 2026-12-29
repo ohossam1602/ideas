@@ -7,15 +7,15 @@
 | Regions of Great Bear | 12 + 4 (Tales), plus small link zones | all | exact sizes |
 | Iron Road | 1 of 5 islands | what is out | four islands not made yet |
 | Levels, modes, challenges, events | 5 levels, own rules, 8 challenges, 3 yearly events | all | - |
-| Story episodes | 5 | all tasks known from guides | a list of Episode Five's achievements |
+| Story episodes | 5 | all tasks known from guides | - |
 | Animals | 9 kinds on land, 9 fish, 1 glowing form of the wolf and bear each | all | life points, exact ranges |
 | Weapons, tools, light, fuel, books | 114 entries | all in groups | - |
 | Clothes | 107 | all | effect on sprint, per piece |
 | Food and drink | 136 entries | all | cooking times |
 | Recipes for things | 97 | all | - |
 | Trader's goods | about 75 | all that two lists name | a few rows the page did not give |
-| Skills, feats | 9 and 14 | all | exact aims of two feats |
-| Achievements | 87 | 75 by name | twelve: Episode Five's and a few others |
+| Skills, feats | 9 and 14 | all | - |
+| Achievements | 87 | all | - |
 
 ## 1. Regions
 
@@ -61,7 +61,7 @@ The land is an invented island, **Great Bear**, off the coast of northern Canada
 
 **Order by hardness.** Blox calls Mystery Lake and Mountain Town friendly starts and most of the mountain and far regions advanced; players name Blackrock, Bleak Inlet and Ash Canyon as the hardest starts (N326). The far regions can't be chosen at the start; one must walk there once (news 5 December 2022).
 
-**Cauldron Island (Iron Road, part one).** An island group round a crater, reached with the *Fulmar*, a boat that steers itself, from Hibernia Processing. The voyage takes food, water, firewood and flints; namu names 5 flints, 20 litres, 5,000 kcal and 20 kg of wood. Out so far: **Port Remnant** (lighthouse, cave, church, Whale Bone Shrine) and **Anna Island**, the first of five along the railway, with about 30 of more than 100 planned kilometres of track. The **prototype train** is a rolling home: find the locomotive, repair it, build steam, release the brake, choose a gear; whale oil is the fuel (tank 500 litres), a cabinet holds 45 kg, damaged rails must be mended or crossed slowly. The train stays on the island. Further things: a **portable whale-oil heater** (2.5 kg, +10, +20 or +30 °C for 10, 5 or 3⅓ hours) that may be taken home, 16 wax cylinders with voices, a Whaler's Coat and an Islander Sweater (December 2026). Next islands: Stella, Freya, Morag, Skye; the second is promised for the first quarter of 2027 (news; whisperofthehouse; theclick).
+**Cauldron Island (Iron Road, part one).** An island group round a crater, reached with the *Fulmar*, a boat that steers itself, from Hibernia Processing. The voyage takes food, water, firewood and flints; namu names 5 flints, 20 litres, 5,000 kcal and 20 kg of wood. That was the state at the start: on 8 December 2026 the studio lowered what is asked and set it by level; fuel now counts by burning time, food from 20 % condition on (news). Out so far: **Port Remnant** (lighthouse, cave, church, Whale Bone Shrine) and **Anna Island**, the first of five along the railway, with about 30 of more than 100 planned kilometres of track. The **prototype train** is a rolling home: find the locomotive, repair it, build steam, release the brake, choose a gear; whale oil is the fuel (tank 500 litres), a cabinet holds 45 kg, damaged rails must be mended or crossed slowly. The train stays on the island. Further things: a **portable whale-oil heater** (2.5 kg, +10, +20 or +30 °C for 10, 5 or 3⅓ hours) that may be taken home, 16 wax cylinders with voices, a Whaler's Coat and an Islander Sweater (December 2026). Next islands: Stella, Freya, Morag, Skye; the second is promised for the first quarter of 2027 (news; whisperofthehouse; theclick).
 
 ## 2. Modes, levels, challenges, events
 
@@ -117,7 +117,7 @@ Lengths by the studio unless marked. The plot, people and endings stand in 05.
 | Timberwolf | Base | Bleak Inlet, Blackrock, Sundered Pass, since 2024 elsewhere | 4-7 | 1 pelt, 2 guts | 700 | packs of 2 to 5 |
 | Bear | Base | dens, all older regions since April 2015 | 25-40 | 1 hide, 10 guts | 900 | 5 to 8 bags of 10 kg; parasites |
 | Moose | Base | by stripped trees, not in the Zone | 30-45 | 1 hide, 12 guts | 900 | since 7 December 2017 |
-| Cougar | Tales | rocky or wooded edges, 11 regions; not in Broken Railroad and Coastal Highway (namu) | 4-5 | 1 hide, 2 guts, 1 claw | 800 | since 24 June 2024, new form 2 December 2024 |
+| Cougar | Tales | rocky or wooded edges, 11 regions; not in Broken Railroad (namu) nor, since 16 December 2024 "temporarily", in Coastal Highway (news) | 4-5 | 1 hide, 2 guts, 1 claw | 800 | since 24 June 2024, new form 2 December 2024 |
 | Poisoned wolf | Tales | Zone of Contamination | 0 | 1 pelt, 2 guts | - | |
 | Crow | Base | over carcasses and the dead | - | feathers below | - | can't be hunted |
 
@@ -621,7 +621,7 @@ Points are totals. Skills rise by doing; a book gives 10 points once after some 
 | Skill | Points for levels 2 / 3 / 4 / 5 | What it gives at level 5 (steps between) | Book, hours |
 |---|---|---|---|
 | Fire Starting | 20 / 50 / 100 / 200 | 90 % base chance (from 40), fuel burns 50 % longer, lighting in half the time; from 3 no tinder | Survive the Outdoors!, 5 |
-| Carcass Harvesting | 15 / 30 / 50 / 100 | meat 50 % faster, hides and guts 30 %; wholly frozen carcasses by hand (3: half frozen) | Field Dressing Your Kill, 10 |
+| Carcass Harvesting | 15 / 30 / 50 / 100 | meat 50 % faster, hides and guts 30 %; wholly frozen carcasses by hand (3: half frozen), once the kill has been dressed with a tool | Field Dressing Your Kill, 10 |
 | Cooking | 25 / 75 / 150 / 350 | +25 % calories, 30 % faster, no poisoning or parasites from cooked food; burns later | Wilderness Kitchen, 5 |
 | Ice Fishing | 10 / 50 / 150 / 250 | fish 25 % heavier, 30 % faster, line breaks 1 % (level 2: 8 %) | The Frozen Angler, 5 |
 | Rifle | 10 / 25 / 50 / 100 | 40 % steadier, damage +20 %, critical +30 %, wear halved | Advanced Guns Guns Guns!, 25; Frontier Shooting Guide, 4 (5 points) |
@@ -648,8 +648,8 @@ Lasting bonuses, earned over all runs and chosen at the start of a run: 5 on Pil
 | Expert Trapper | 100 rabbits snared | snares work twice as well |
 | Straight to the Heart | 250 coffees, energy drinks or stims | their effect lasts 25 % longer |
 | Darkwalker | the challenge | less tired at night, more by day |
-| Settled Mind (Tales) | time in the far regions, exact aim not found | research 20 % faster (namu "Peace of Mind") |
-| Celestial Navigator (Tales) | with the third tale; exact aim not found | walks 10 % faster on starry and aurora nights |
+| Settled Mind (Tales) | finish the tale *Last Horizon* | research 20 % faster (namu "Peace of Mind") |
+| Celestial Navigator (Tales) | finish the tale *Last Horizon* | walks 10 % faster on starry and aurora nights |
 | Master Hunter (Tales) | 3 cougars in one run | animals notice at half the distance (namu) |
 | Big Cat Killer (Tales) | cougar of the first form, June 2024 | can't be earned any more (news 16 December 2024) |
 
@@ -665,7 +665,7 @@ Optional tasks inside a normal survival run: notes, a radio, hidden bunkers, no 
 | **Buried Echoes** | 5 December 2023 | on entering the Zone | trace two signals (a cache, a crashed helicopter), get keys and respirator, go through the lower mine with a gas timer (30 s on Interloper, canister 45 s), find the security chief's body and photo, bury the bones at the place in the photo | tool belt, badge |
 | **Last Horizon** | 24 June 2024 | weather station, Sundered Pass | search four places from the pass to the summit, take the camera, find the documents, return to the hidden room in Bunker Omega | tactical jacket and gloves, two feats |
 
-All three together, and a walk through all regions, took one player 150 days on Stalker (N902).
+All three together, and a walk through all regions, took one player 150 days on Stalker (N902). The studio counts the errands of the trader (section 13) as a tale of its own, "Sutherland's Tale".
 
 ## 13. The trader
 
@@ -681,9 +681,9 @@ All three together, and a walk through all regions, took one player 150 days on 
 
 A talk gives +2, a special request +25; tiring him with talk costs 10 to 15. Gifts lie in the box at 50, 100, 150 and 200 (food or clothes), 300 (a tool), 400 (medicine), 500 (rifle or revolver, up to Stalker). From 350 most prices fall by a quarter to a half.
 
-**Special requests** begin at about 100 trust (after 5 to 7 swaps, Steam thread): fetch papers of a friend, Wyatt, from prepper bunkers whose kinds he describes by hints. They open manufactured arrows, the wolfskin hat, aviator cap and survival knife, the bunker rifle and the bushcraft bow, one after the other.
+**Special requests** begin at about 100 trust (after 5 to 7 swaps, Steam thread): fetch papers of a friend, Wyatt, from prepper bunkers whose kinds he describes by hints. They open manufactured arrows and a Mackinaw jacket, the wolfskin hat, aviator cap and survival knife, the bunker rifle and the bushcraft bow, one after the other.
 
-**All swaps found** (namu merchant; "none" = no lower price):
+**All swaps found** (namu merchant, copy of 20 December 2026; "none" = no lower price). The studio changed prices twice, batteries on 16 December 2024, peaches, carrots and potatoes on 27 May 2025, so older guides differ; since 8 December 2026 goods under 50 % condition are refused in his requests (news):
 
 | He gives | Trust | At most | For | Later for |
 |---|---|---|---|---|
@@ -784,7 +784,7 @@ A talk gives +2, a special request +25; tiring him with talk costs 10 to 15. Gif
 
 ## 15. Achievements
 
-87 on Steam. Named below: 34 of survival, 12 of the add-on, 29 of Episodes One to Four (jp achievements). Among the missing twelve are Episode Five's (two aims known: find all three missing people within 40 minutes; make both train trips on 50 pieces of coal) and those added since. Shares of owners are in 03.
+87 on Steam. Named below: 34 of survival, 12 of the add-on, 29 of Episodes One to Four (jp achievements), 12 of Episode Five (exophase). Shares of owners are in 03. *Five:* Quarantine (explore Perseverance Mills), Search Party (all three missing people within 40 real minutes), To The Bone (one autopsy), Adrift (the truth behind the signal), Dead Wake (all writings and belongings of the crew), The Hard Sciences (reach the telescope), Song of the Earth (power it up), Wild At Heart (kill the cougar there), Finely Tuned (the train trips on at most 50 pieces of coal), Bending The Rail (fetch the trauma kit), The Last Light (reunite with Astrid), The New World (finish the episode).
 
 | Survival | Aim |
 |---|---|

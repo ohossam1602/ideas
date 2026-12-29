@@ -186,9 +186,9 @@
 ## Not found in any source we could read
 
 - Calories burned by walking, sprinting, climbing, chopping; cooking times of today; odds of the wolf fight; ranges of sight, hearing and smell in metres; life points of animals and harm of weapons; what "low" to "very high" of the own rules means in numbers.
-- Size of the single regions; frame rates on Switch; age rating.
-- Names and aims of the achievements of Episode Five (two aims known); exact aims of the feats Settled Mind and Celestial Navigator.
-- Voices of Molly, Father Thomas, Jace, Atwood, Donner and Sutherland; date and length of the second album.
+- Size of the single regions; frame rates on Switch.
+- The full list of the studio's plans for 2027 (our copy of the news of 8 December 2026 is cut).
+- Voices of Molly, Jace, Atwood and Donner; date and length of the second album.
 - When and by what players die; a source for the layoffs that players claim.
 - Pictures of menus, pack, map, radial menu and crafting; of moose, cougar and living deer; of the four regions of *Tales* and of Iron Road.
 
@@ -206,6 +206,6 @@
 | Bear skin bedroll | +10 to +12 °C | both |
 | Parasites | -2 % or -1 % of the limit a day | both, 01 section 10 |
 | *Bannock*, *Broth*, *Pancakes*, *Porridge* | base game (blox), part of the add-on (news) | both, 02 section 9 |
-| Donner in Episode Five | "rescued" (jp), dead (reviews) | both, 05 section 6 |
+| When the cougar comes and how it lets go | days by level, ground on the map (jp); other days (namu); no timers, signs in the world (studio, October 2024) | the studio's words first, jp's days as players' numbers, 01 section 12 |
 | Wyatt | a friend; a brother (one player) | both, 05 section 9 |
 | Who speaks Mathis | Gord Marriott (credits of 1.0), Elias Toufexis (reviews of 2026) | first version and later, 06 |

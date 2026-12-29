@@ -39,13 +39,13 @@ Full pad support since 15 June 2015, gyro and touch through Steam Input; one fix
 
 | Place | Shows | When |
 |---|---|---|
-| Lower left | four rings that run empty: thermometer (warmth), eye (fatigue), drop (thirst), stomach (hunger); small arrows under a ring for how fast it falls, a plus when it rises; an empty need becomes a red smear; under them the bar of Condition with a heart (`037`, `038`, `039`) | always, or only when something changes (option "Contextual") |
+| Lower left | four rings that run empty: thermometer (warmth), eye (fatigue), drop (thirst), stomach (hunger); small arrows under a ring for how fast it changes, upward (`038`) or downward (`039`); a blue plus at the thermometer or the heart (`037`, `039`), presumably a bonus at work (guess); a small orange exclamation mark beside the heart (`038`), presumably a warning of an affliction (guess); an empty need becomes a red smear; under them the bar of Condition with a heart (`037`, `038`, `039`) | always, or only when something changes (option "Contextual") |
 | Middle | a small dot; near a thing its name and what a click does; a ring that fills during jobs | when aiming at something |
 | Lower right | cartridges in the gun as strokes with the number in the pack beside them (ten strokes and "24" in `038`), or the bar of the burning torch (`037`) | with the thing in hand |
-| Lower right, in the corner | a small weight: load; red when it is too much (`038`, `039`), white in `001` | when it matters |
+| Lower right, in the corner | a small weight: load; red when it is too much (`037`, `038`, `039`), white in `001` | when it matters |
 | Upper middle | a shield with a spiral: shelter from wind (`001`, `038`) | when sheltered |
 | Upper left | a small house with the key [Y] inside a house (`037`), presumably for moving furniture (guess) | indoors |
-| Over the thing | choices with a mouse sign each, for instance the two over a caught rabbit (`040`) | when one must choose |
+| Beside the thing | choices with a mouse sign each, for instance the two at the lower left beside a caught rabbit (`040`) | when one must choose |
 | Place not seen in a picture | lines of smell, slope sign, weak ice, risk of an illness with its percent | when true |
 | Lower middle | sprint bar | while sprinting; it vanishes before it is full, which some regret (N145) |
 | During a pack fight | morale bar of the timberwolves | then only |
@@ -65,7 +65,7 @@ Full pad support since 15 June 2015, gyro and touch through Steam Input; one fix
 | **Fire** | three to four rows (starter, tinder, fuel, accelerant), chance in % | - |
 | **Cooking** | plates in the world; wheel or tap to put on; ring for raw, ready, burnt | a click may eat the meat raw (N304); since 27 August 2018 with a warning |
 | **Crafting** | list with filter, needed goods, place, tool, time; hours chosen in steps | no queue; several snares only one by one (N809) |
-| **Harvest** | sliders for meat, hides, guts; hand or tool; hours and calories | - |
+| **Harvest** | sliders for meat, hides, guts; tool, or hand once the kill has been dressed with a tool; hours and calories | - |
 | **Map** | drawn by yourself (01, section 14); layers can be switched; names after a visit | not where one stands (N384, N868) |
 | **Journal** | days, statistics, notes, tasks of tales, album, own notes | - |
 | **Camera and album** (Tales) | frame, shutter, three films, pictures to hang up | - |

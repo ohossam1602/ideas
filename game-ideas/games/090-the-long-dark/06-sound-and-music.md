@@ -43,7 +43,7 @@ Several long-time players find it so rare that they wish for more (P593); one ca
 | Volume | Out | Length | Holds |
 |---|---|---|---|
 | 1 | 28 August 2017 | 100 min, 80 pieces | Episode One 15 pieces (23 min), Two 15 (28 min), story outdoors 24 (17 min), survival 26 (31 min) |
-| 2 | not dated in our sources | not found | presumably Episode Three and later survival music (guess) |
+| 2 | not dated in our sources | not found | presumably Episode Three and later survival music (guess); on 5 May 2026 a piece that also stood in volume 1 was taken out and unreleased survival music for Ash Canyon and Blackrock put in (news) |
 | 3 | on Steam 5 May 2026 (planned for 22 April) | 1 h 56 min | Episodes Four and Five, *Tales* |
 
 So a player has 31 minutes of survival music in 2017, "10+ more minutes" in 2019 and "20+ minutes" with the add-on (news): about an hour for hundreds of hours of play. Pieces known by name: "Theme for The Long Dark" (2:57), "You See Things Others Would Miss" (3:41), "There's Something I Have to Say" (2:40), "Abandoned" (1:32), "Hope" (3:04). *The Lion's Roar* by First Aid Kit is heard in the story (P592).
@@ -74,7 +74,7 @@ So a player has 31 minutes of survival music in 2017, "10+ more minutes" in 2019
 | Grey Mother | Gwynth Walsh (so written there) | MobyGames |
 | Methuselah | Gord Marriott | MobyGames |
 | Mathis | Gord Marriott in the first version of Episode Two; Elias Toufexis later | MobyGames; GameIndustry.com 2026 |
-| Molly, Father Thomas, Jace, Atwood, Donner, Sutherland | not found (searched: MobyGames, official pages, one web search) | |
+| Father Thomas; Franklin; Sutherland; Jane | Alec Willows; Laurie McGuinness; Angus Macleod; Rita Yee (as "Jane Yang"). Not found: Molly, Jace, Atwood, Donner | IMDbPro |
 
 **Three states.** 2017: only films had voices, talk was silent text; press and players found the change in the middle of a scene odd (Destructoid; N179, N275). December 2018: everything spoken and recorded anew (05, section 7). 2026: long spoken scenes that can't be skipped (09, point 17). Chan's rule from 2013 was natural speech, stronger at times, never like a cartoon.
 

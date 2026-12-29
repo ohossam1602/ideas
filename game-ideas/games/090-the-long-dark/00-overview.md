@@ -18,7 +18,7 @@
 | At once on Steam | record 14,878 on 2 April 2026; 3,490 on 25 December 2026 |
 | Scores | Metacritic: PC 77, PS4 75, Xbox One 76, Switch 76; OpenCritic 77 or 78 (two readings, December 2026); single magazines in 08 and 09, "The press"; Steam 89 % positive of 126,591 reviews |
 | Awards | Webby Awards 2018: best writing, best strategy or simulation (Wikipedia) |
-| Age rating | not found in an open source |
+| Age rating | ESRB T (Teen: blood, language, violence); PEGI 16 since July 2017, 12 before |
 | Languages | 19, voices in English |
 | Add-ons | *Tales from the Far Territory* (2022 to 2024), *Iron Road* (early access since 27 October 2026), soundtracks |
 
@@ -57,11 +57,11 @@ A flash in the sky has put out all electricity, and you stand alone in the snow 
 | Time Capsule | old versions to start on Steam | since 23 September 2019 |
 | Blackfrost: The Long Dark 2 | a separate game with co-op, announced 13 December 2024, first shown in play 16 December 2026 | not out |
 
-For 2027 the studio plans to move cooking, trader and handheld radio from the add-on into the base game, with a shotgun, a crank lamp and first steps toward mods (news 8 December 2026).
+For 2027 the studio plans to move cooking, trader and handheld radio from the add-on into the base game, with a shotgun, a crank lamp and first steps toward mods (news 8 December 2026; the part on mods by bloxodes, since our copy of the post is cut).
 
 ## How it was received, in short
 
-Survival Mode is praised for atmosphere (31 % of satisfied reviews), look (28 %) and hard fairness (24 %), and 80 of 998 disappointed reviews set it above the story. The story divides: waiting for it (43 % of disappointed reviews), its people and errands (27 %), the last episode (17 %). The third fault line is money: a paid add-on before the story was finished (21 %). Figures in 08 and 09.
+Survival Mode is praised for atmosphere (31 % of satisfied reviews), look (28 %) and hard fairness (24 %), and 80 of 998 disappointed reviews set it above the story. The story divides: waiting for it (43 % of disappointed reviews), its plot, people and talk (28 %), the last episode (17 %). The third fault line is money: a paid add-on before the story was finished (21 %). Figures in 08 and 09.
 
 ## What this game shows a designer
 

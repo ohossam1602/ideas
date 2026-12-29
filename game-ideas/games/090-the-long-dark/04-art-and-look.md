@@ -92,7 +92,7 @@ Colours were measured in the pictures named (six main colours, edges with signs 
 
 | Kind | Look | Inside | Picture |
 |---|---|---|---|
-| Log cabin | low, thick cushion of snow on the roof, icicles, small lit windows | open beams, plank walls and floor, turquoise iron range, tipped chairs, papers on the floor | `008`, `011`, `015`, `034` |
+| Log cabin | low, thick cushion of snow on the roof, icicles, small lit windows | open beams, plank walls and floor, turquoise iron range, tipped chairs, papers on the floor | `008`, `011`, `034`; `015` has stone walls and a wooden deck on posts |
 | Small hut | one room | pot-bellied stove, bunk with thin blanket, red-brown boards | `035` |
 | Community hall | long, light plaster, two-leaf door | rafters, stone fireplace, stag's head, exit sign, mats for the sick | `028`, `064` |
 | Shop, petrol station | flat roof, sign with one animal and one word | shelves; no picture of the inside | `009`, `010` |
@@ -123,7 +123,7 @@ What works is light and pose: candles from below, a face turned away, folded han
 | Wolf | lean, nearly black, long legs; no detail in the fur | trot with low head; seen first as a dark comma on the ice | `043`; three in flight `044` |
 | Glowing wolf | the same with green light in an aurora | does not turn aside | text: landofgames (first version), 01 section 7 |
 | Bear | big dark brown block, small light muzzle, close-set eyes | slow walk straight at you, then a charge; mauling seen from below | `041`, `042` |
-| Rabbit | brown, large dark eyes, painted fur | held in two hands; the choice is asked over its head | `040` |
+| Rabbit | brown, large dark eyes, painted fur | held in two hands; the choice is asked beside it, at the lower left | `040` |
 | Deer, moose, cougar, ptarmigan, crow | no picture of a living one | crows circle over the dead: a sign from far away | text: 02, section 4 |
 
 Close up the bear shows its age: flat fur, simple teeth (`042`). At thirty metres the same model is perfect.
@@ -137,7 +137,7 @@ Close up the bear shows its age: flat fur, simple teeth (`042`). At thirty metre
 
 ## 10. Screens as part of the picture
 
-White line drawings on nothing. Four rings (thermometer, eye, drop, stomach) stand at the lower left with a thin bar and a heart below (`037`, `038`, `039`). The ring runs empty like a clock. When it is empty the sign turns into a **red smear**, so shape and colour change together (`039`). Small arrows under a ring say how fast it falls; a plus says that it rises. A **shield with a spiral** at the top centre means out of the wind (`001`, `038`). A small **weight** at the lower right turns red with too much load (`038`, `039`), above it stand cartridges and stock (ten strokes and "24" in `038`) or the bar of the burning torch (`037`). Everything else is empty: no frame, no map, no name of the place. The full list of signs stands in 07, section 2.
+White line drawings on nothing. Four rings (thermometer, eye, drop, stomach) stand at the lower left with a thin bar and a heart below (`037`, `038`, `039`). The ring runs empty like a clock. When it is empty the sign turns into a **red smear**, so shape and colour change together (`039`). Small arrows under a ring say how fast it changes, upward in `038`, downward in `039`; a blue plus at the thermometer or the heart (`037`, `039`) presumably marks a bonus at work (guess). A **shield with a spiral** at the top centre means out of the wind (`001`, `038`). A small **weight** at the lower right turns red with too much load (`037`, `038`, `039`), above it stand cartridges and stock (ten strokes and "24" in `038`) or the bar of the burning torch (`037`). Everything else is empty: no frame, no map, no name of the place. The full list of signs stands in 07, section 2.
 
 ## 11. Weather and other effects
 

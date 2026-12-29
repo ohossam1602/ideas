@@ -2,15 +2,15 @@
 
 **Basis** as in 08: 998 negative reviews (**N**) and 996 positive ones (**P**) from Steam, all read in full and coded one by one. **Both groups are samples**: 1,000 of the 14,180 negative and 1,000 of the 112,411 positive reviews, the most helpful of ten equal periods from September 2014 to December 2026. So a figure says how often a point stands in these reviews, not in all, and N and P are never added up. Steam as a whole is 89 % positive. "N88" and "P425" are our own numbers.
 
-**Two warnings about time.** A review carries the date of its first writing, but many were rewritten years later: 98 N reviews that blame Episode Five were first written before it came out on 31 March 2026. And 161 N reviews were first written in early access (22 September 2014 to 31 July 2017), when the game was small and had no story. Where a complaint belongs mainly to that time, the point says so.
+**Two warnings about time.** A review carries the date of its first writing, but many were rewritten years later: 98 N reviews that blame Episode Five were first written before it came out on 31 March 2026. And 161 N reviews still carry Steam's mark "written in early access" (22 September 2014 to 31 July 2017), when the game was small and had no story; "early access" means these 161 in this file. Another 79 were first written before 1 August 2017 too but carry the mark no more, presumably because they were changed later (guess); they are counted under "after". Where a complaint belongs mainly to that time, the point says so.
 
 "Mended?" compares the complaint with the 375 news posts the studio put on Steam up to 16 December 2026.
 
 | # | Point | N of 998 | P of 996 | Mended? |
 |---|---|---|---|---|
-| 1 | Waiting for the story | 429 (43 %) | 51 (5 %) | the last episode came on 31 March 2026, more than eight years after the first two |
-| 2 | The story, its people and its talk | 274 (27 %) | 38 (4 %) | Episodes One and Two were made anew (December 2018); the rest stands |
-| 3 | Bugs and lost progress | 249 (25 %) | 40 (4 %) | many fixes; vanishing sledges and one jammed door still reported in 2025 and 2026 |
+| 1 | Waiting for the story | 428 (43 %) | 51 (5 %) | the last episode came on 31 March 2026, more than eight years after the first two |
+| 2 | The story, its people and its talk | 275 (28 %) | 38 (4 %) | Episodes One and Two were made anew (December 2018); the rest stands |
+| 3 | Bugs and lost progress | 250 (25 %) | 40 (4 %) | many fixes; vanishing sledges and one jammed door still reported in 2025 and 2026 |
 | 4 | How the studio treats its players | 233 (23 %) | 12 (1 %) | one apology (December 2022), one animal taken back (June 2024) |
 | 5 | Paid add-ons before the end was there | 208 (21 %) | 9 (1 %) | the add-on was completed on 2 December 2024, two years after its start |
 | 6 | Boring and always the same | 176 (18 %) | 37 (4 %) | partly: new regions, tales and tools |
@@ -21,7 +21,7 @@
 | 11 | Errands in the story | 102 (10 %) | 20 (2 %) | only in Episodes One and Two (December 2018) |
 | 12 | Rules that forbid the obvious | 102 (10 %) | 18 (2 %) | hardly |
 | 13 | The price | 102 (10 %) | 5 (1 %) | sales up to 90 % since April 2025 |
-| 14 | Changes for the worse | 100 (10 %) | 5 (1 %) | old versions can be started on Steam (September 2019) |
+| 14 | Changes for the worse | 99 (10 %) | 5 (1 %) | old versions can be started on Steam (September 2019) |
 | 15 | Too hard, too much luck, one death | 89 (9 %) | 19 (2 %) | own rules (December 2017), a second chance after death (June 2024) |
 | 16 | A sequel before the end | 86 (9 %) | 4 (0 %) | - |
 | 17 | Film scenes and forced fights | 77 (8 %) | 6 (1 %) | the bear hunt was remade (December 2018) |
@@ -34,7 +34,7 @@
 | 24 | Lost, and nothing explained | 46 (5 %) | 20 (2 %) | a map drawn by hand (June 2017) |
 | 25 | Runs wiped by updates | 45 (5 %) | 7 (1 %) | old saves run in the old version |
 | 26 | Sprains, cabin fever and other ills | 43 (4 %) | 12 (1 %) | sprains (May 2019) |
-| 27 | Things wear out too fast | 35 (4 %) | 9 (1 %) | partly (April 2016) |
+| 27 | Things wear out too fast | 36 (4 %) | 9 (1 %) | partly (April 2016) |
 | 28 | Alone without wanting it | 34 (3 %) | 83 (8 %) | not in this game; planned for the sequel |
 
 **Where the two groups part.** Satisfied players hardly blame the studio (12 of 996), the price (5) or the add-ons (9); disappointed ones do so in hundreds. What both name is the long wait, the same round of work, the slow walk and the bugs, each by about 4 to 5 in a hundred P reviews. One point is named more often by P than by N: being alone. For most of those 83 it is a wish for company in a game they like. 669 of the 996 P reviews name none of the 28 points, and 417 of the 998 N reviews praise something (08).
@@ -42,7 +42,7 @@
 **Three waves of anger** stand behind the figures: spring and summer 2017 (countdown, price, first two episodes), December 2022 (paid add-on, split into two programs, survival games wiped) and April 2026 (Episode Five).
 
 ### 1. Waiting for the story
-**What.** N 429 (43 %), P 51 (5 %). 369 N reviews blame broken dates and the years between the episodes, 187 call the game unfinished or hold the long early access against it. Story mode was part of the promise when the game went on sale in September 2014. The studio's own posts show the slide: "starting this Spring" was said in December 2015, the first two of five episodes came on 1 August 2017, the other three were to follow "over the remainder of 2017, and into 2018". They came on 22 October 2019, 6 October 2021 and 31 March 2026. For the last one the studio named late 2024, then the end of 2025. Early buyers remember a promise of eight episodes and a second season (N92; not in the Steam news).
+**What.** N 428 (43 %), P 51 (5 %). 368 N reviews blame broken dates and the years between the episodes, 187 call the game unfinished or hold the long early access against it. Story mode was part of the promise when the game went on sale in September 2014. The studio's own posts show the slide: "starting this Spring" was said in December 2015, the first two of five episodes came on 1 August 2017, the other three were to follow "over the remainder of 2017, and into 2018". They came on 22 October 2019, 6 October 2021 and 31 March 2026. For the last one the studio named late 2024, then the end of 2025. Early buyers remember a promise of eight episodes and a second season (N92; not in the Steam news).
 
 **When.** The share stays at 34 to 43 % until 2019, sinks to 28 % in 2020-21 and climbs to about two thirds in 2024-25 and 2026. Of the 161 reviews from early access 65 already complain of it.
 
@@ -56,7 +56,7 @@
 **For our game.** Sell only what is built. If the game has a story, ship it whole on the first day, or leave it out and say nothing of it. Never name a date before the thing is in testing.
 
 ### 2. The story, its people and its talk
-**What.** N 274 (27 %), P 38 (4 %). 263 N reviews find the story, its plot or the whole mode weak, 74 the people, their talk and their faces. A pilot, Will Mackenzie, and his former wife, the doctor Astrid Greenwood, crash in the Canadian north, are parted, and look for each other over five episodes. Players miss a reason to care: persons speak in riddles (P734, translated), the villain is only evil (N954), questions stay open.
+**What.** N 275 (28 %), P 38 (4 %). 264 N reviews find the story, its plot or the whole mode weak, 74 the people, their talk and their faces. A pilot, Will Mackenzie, and his former wife, the doctor Astrid Greenwood, crash in the Canadian north, are parted, and look for each other over five episodes. Players miss a reason to care: persons speak in riddles (P734, translated), the villain is only evil (N954), questions stay open.
 
 **When.** Seldom in early access (12 of 161), for the mode did not exist. In 2026 61 % name it.
 
@@ -65,12 +65,12 @@
 - "There's a setting, but there's no story." (N451, 30 h, May 2020, 144 helpful)
 - "Just a lot of dialogue to explain that the power went out because space got angry." (N946, 53 h, April 2026, 30 helpful)
 
-**Patches.** On 17 December 2018 the "Redux" gave Episodes One and Two new dialogue, full voices and freer order of tasks, and wiped running story games. 23 N reviews blame just that: work on the old instead of the new. Some miss the harsher old woman of the first version (P363).
+**Patches.** On 17 December 2018 the "Redux" gave Episodes One and Two new dialogue, full voices and freer order of tasks, and wiped running story games. 22 N reviews blame just that: work on the old instead of the new. Some miss the harsher old woman of the first version (P363).
 
 **For our game.** Let the winter tell the story: what lies in the huts, what a person asks for, whom one could not save. One clear wish that fits slow survival (wait for the thaw, bring the village through), not a rescue against the clock.
 
 ### 3. Bugs and lost progress
-**What.** N 249 (25 %), P 40 (4 %). 216 N reviews tell of bugs, 37 were blocked for good, 37 could not start or crashed, 26 lost a saved game or miss saving at will, 18 saw things or whole stocks vanish. The places stand in the table after the points.
+**What.** N 250 (25 %), P 40 (4 %). 217 N reviews tell of bugs, 37 were blocked for good, 37 could not start or crashed, 26 lost a saved game or miss saving at will, 18 saw things or whole stocks vanish. The places stand in the table after the points.
 
 **When.** Rising with the hours: 41 % of those with 300 hours and more. One burst stands out: in December 2020 22 of the 49 Turkish N reviews appeared, nearly all with the same fault, the game loading into an empty hall.
 
@@ -219,14 +219,14 @@
 - "It's fun, but it ain't $35 fun." (N33, 94 h, January 2015)
 - "A big sale was had, roll up, roll up last chance to buy before launch they said" (N219, 230 h, May 2017, 40 helpful)
 
-**Patches.** 90 % off on 24 April 2025, called an experiment by the studio; the price in the store was 19.99 dollars in December 2026. In August 2026 the studio wrote of raising it again for later add-ons (as quoted by N984).
+**Patches.** 90 % off on 24 April 2025, called an experiment by the studio; the price in the store was 19.99 dollars in December 2026. In August 2026 the studio wrote of raising it again for later add-ons (as quoted by N984), and on 26 October 2026 of "some planned increases to general TLD product pricing across the board" (news).
 
 **For our game.** One price from the first day to the last. When more is added, the price stays; that itself is news.
 
 ### 14. Changes for the worse
-**What.** N 100 (10 %), P 5 (1 %). 83 N reviews say that an update took away what they liked, 23 that old episodes were remade instead of new ones finished. Named are the screens of June 2017, slow cooking by hand (June 2018), sharper wolves (autumn 2019), the remade cougar (December 2024).
+**What.** N 99 (10 %), P 5 (1 %). 83 N reviews say that an update took away what they liked, 22 that old episodes were remade instead of new ones finished. Named are the screens of June 2017, slow cooking by hand (June 2018), sharper wolves (autumn 2019), the remade cougar (December 2024).
 
-**When.** 20 % of those with 300 and more hours, 1 to 5 % of those under 20.
+**When.** 19 % of those with 300 and more hours, 1 to 5 % of those under 20.
 
 **Why.** After hundreds of hours the rules are the player's home. Some changes were not announced (N417) or not explained (N306).
 
@@ -406,9 +406,9 @@
 **For our game.** An illness has to come from a decision, be seen beforehand and tell something. Drive people out with a reason (a light in the valley), not with a fever.
 
 ### 27. Things wear out too fast
-**What.** N 35 (4 %), P 9 (1 %). Knives, tins, trousers and pry bars fall to pieces within days or weeks.
+**What.** N 36 (4 %), P 9 (1 %). Knives, tins, trousers and pry bars fall to pieces within days or weeks.
 
-**When.** 11 % in 2014-15; 12 of the 35 are from early access.
+**When.** 11 % in 2014-15; 12 of the 36 are from early access.
 
 **Why.** Decay is the game's clock: it forces one on (P903). But the look of a steel bar says otherwise.
 
@@ -473,7 +473,7 @@
 | Look disliked | 20 | 5 | dated and coarse (N96, N257); light once finer than now (N1); stiff faces (N398) |
 | Too dark | 19 | 1 | black interiors, few matches (N451); P61 praises just that |
 | Slow, stutter, heat | 17 | 12 | stutter in mines even on newer cards (P760) |
-| Mods broken, no support for them | 17 | 2 | support was announced on 7 December 2021 and is still missed (N984); "first steps" are planned for 2027 (news of 8 December 2026) |
+| Mods broken, no support for them | 17 | 2 | support was announced on 7 December 2021 and is still missed (N984); first steps are planned for 2027 (bloxodes on the news of 8 December 2026) |
 | Sound and voices | 16 | 4 | voice actors sound bored (N243); the lines for cold and hunger repeat (P416) |
 | Achievements and challenges | 12 | 5 | don't fire on old saves (N902); own rules don't count (N432) |
 | Bears and moose | 6 | 2 | eight shots for a bear (N92) |
@@ -490,9 +490,9 @@ A review does not say for certain that somebody stopped, so this table shows wha
 
 | Point | under 5 (108) | 5 to 20 (165) | 20 to 100 (313) | 100 to 300 (222) | 300 and more (190) |
 |---|---|---|---|---|---|
-| 1. Waiting for the story | 14 % | 30 % | 49 % | 54 % | 48 % |
-| 2. The story, its people and its talk | 4 % | 19 % | 29 % | 33 % | 38 % |
-| 3. Bugs and lost progress | 23 % | 14 % | 20 % | 27 % | 41 % |
+| 1. Waiting for the story | 14 % | 30 % | 49 % | 53 % | 49 % |
+| 2. The story, its people and its talk | 4 % | 19 % | 29 % | 34 % | 38 % |
+| 3. Bugs and lost progress | 23 % | 15 % | 20 % | 27 % | 41 % |
 | 4. How the studio treats its players | 5 % | 13 % | 17 % | 32 % | 44 % |
 | 5. Paid add-ons before the end was there | 9 % | 13 % | 19 % | 28 % | 28 % |
 | 6. Boring and always the same | 29 % | 31 % | 16 % | 13 % | 8 % |
@@ -503,7 +503,7 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 11. Errands in the story | 2 % | 14 % | 14 % | 10 % | 6 % |
 | 12. Rules that forbid the obvious | 15 % | 18 % | 11 % | 8 % | 4 % |
 | 13. The price | 12 % | 13 % | 8 % | 11 % | 10 % |
-| 14. Changes for the worse | 5 % | 1 % | 9 % | 12 % | 20 % |
+| 14. Changes for the worse | 5 % | 1 % | 9 % | 12 % | 19 % |
 | 15. Too hard, too much luck, one death | 15 % | 13 % | 9 % | 6 % | 6 % |
 | 16. A sequel before the end | 1 % | 2 % | 9 % | 14 % | 11 % |
 | 17. Film scenes and forced fights | 2 % | 7 % | 11 % | 8 % | 7 % |
@@ -516,7 +516,7 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 24. Lost, and nothing explained | 10 % | 5 % | 5 % | 3 % | 2 % |
 | 25. Runs wiped by updates | 0 % | 1 % | 4 % | 8 % | 8 % |
 | 26. Sprains, cabin fever and other ills | 2 % | 7 % | 3 % | 4 % | 6 % |
-| 27. Things wear out too fast | 4 % | 6 % | 5 % | 2 % | 1 % |
+| 27. Things wear out too fast | 4 % | 6 % | 5 % | 2 % | 2 % |
 | 28. Alone without wanting it | 7 % | 6 % | 3 % | 2 % | 1 % |
 
 - **Under 5 hours** nothing holds them: boring, nothing to do, a fault at the start, the hard rules.
@@ -532,9 +532,9 @@ A review does not say for certain that somebody stopped, so this table shows wha
 
 | Point | 2014-15 (104) | 2016 (85) | 2017 (83) | 2018-19 (152) | 2020-21 (173) | 2022-23 (151) | 2024-25 (160) | 2026 (90) |
 |---|---|---|---|---|---|---|---|---|
-| 1. Waiting for the story | 35 % | 39 % | 43 % | 34 % | 28 % | 40 % | 66 % | 64 % |
+| 1. Waiting for the story | 34 % | 40 % | 43 % | 34 % | 28 % | 40 % | 66 % | 64 % |
 | 2. The story, its people and its talk | 21 % | 25 % | 27 % | 35 % | 35 % | 15 % | 12 % | 61 % |
-| 3. Bugs and lost progress | 17 % | 19 % | 24 % | 26 % | 34 % | 32 % | 14 % | 30 % |
+| 3. Bugs and lost progress | 17 % | 19 % | 24 % | 26 % | 34 % | 33 % | 14 % | 30 % |
 | 4. How the studio treats its players | 23 % | 25 % | 18 % | 18 % | 13 % | 17 % | 36 % | 43 % |
 | 5. Paid add-ons before the end was there | 10 % | 9 % | 6 % | 9 % | 9 % | 42 % | 48 % | 18 % |
 | 6. Boring and always the same | 35 % | 28 % | 24 % | 25 % | 11 % | 7 % | 12 % | 9 % |
@@ -545,7 +545,7 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 11. Errands in the story | 3 % | 2 % | 17 % | 15 % | 14 % | 9 % | 6 % | 14 % |
 | 12. Rules that forbid the obvious | 24 % | 18 % | 12 % | 12 % | 7 % | 4 % | 6 % | 7 % |
 | 13. The price | 17 % | 11 % | 30 % | 9 % | 5 % | 11 % | 3 % | 8 % |
-| 14. Changes for the worse | 12 % | 9 % | 20 % | 17 % | 10 % | 6 % | 3 % | 4 % |
+| 14. Changes for the worse | 12 % | 9 % | 20 % | 17 % | 10 % | 6 % | 3 % | 3 % |
 | 15. Too hard, too much luck, one death | 19 % | 13 % | 12 % | 10 % | 6 % | 5 % | 8 % | 3 % |
 | 16. A sequel before the end | 4 % | 4 % | 2 % | 7 % | 5 % | 5 % | 22 % | 19 % |
 | 17. Film scenes and forced fights | 5 % | 2 % | 5 % | 9 % | 10 % | 9 % | 3 % | 18 % |
@@ -558,7 +558,7 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 24. Lost, and nothing explained | 4 % | 6 % | 5 % | 5 % | 3 % | 2 % | 7 % | 7 % |
 | 25. Runs wiped by updates | 1 % | 1 % | 4 % | 2 % | 3 % | 15 % | 3 % | 3 % |
 | 26. Sprains, cabin fever and other ills | 2 % | 4 % | 8 % | 8 % | 5 % | 5 % | 2 % | 1 % |
-| 27. Things wear out too fast | 11 % | 5 % | 2 % | 3 % | 4 % | 1 % | 2 % | 1 % |
+| 27. Things wear out too fast | 11 % | 5 % | 2 % | 3 % | 5 % | 1 % | 2 % | 1 % |
 | 28. Alone without wanting it | 3 % | 9 % | 6 % | 3 % | 4 % | 1 % | 2 % | 2 % |
 
 Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2017 it lies on the game itself (boredom, little to do, wolves, price), from 2018 on the story and the bugs, from 2022 on the trade (add-ons, sequel), in 2026 on the end. Hunger, slow jobs, odd rules and wolves sank by more than half: partly mended, partly pushed aside by larger grievances, since a review names only what weighs most.
@@ -569,7 +569,7 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 |---|---|---|
 | 1. Waiting for the story | 40 % | 43 % |
 | 2. The story, its people and its talk | 7 % | 31 % |
-| 3. Bugs and lost progress | 12 % | 27 % |
+| 3. Bugs and lost progress | 12 % | 28 % |
 | 4. How the studio treats its players | 20 % | 24 % |
 | 5. Paid add-ons before the end was there | 5 % | 24 % |
 | 6. Boring and always the same | 37 % | 14 % |
@@ -600,8 +600,8 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 
 | Point | English (478) | Chinese (199) | Russian (133) | Turkish (49) | others (139) |
 |---|---|---|---|---|---|
-| 1. Waiting for the story | 45 % | 39 % | 48 % | 29 % | 42 % |
-| 2. The story, its people and its talk | 26 % | 28 % | 41 % | 14 % | 23 % |
+| 1. Waiting for the story | 45 % | 39 % | 49 % | 29 % | 42 % |
+| 2. The story, its people and its talk | 26 % | 28 % | 42 % | 14 % | 23 % |
 | 3. Bugs and lost progress | 18 % | 30 % | 30 % | 61 % | 23 % |
 | 4. How the studio treats its players | 28 % | 26 % | 20 % | 8 % | 14 % |
 | 5. Paid add-ons before the end was there | 24 % | 13 % | 26 % | 12 % | 20 % |
@@ -613,7 +613,7 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 | 11. Errands in the story | 9 % | 10 % | 16 % | 6 % | 10 % |
 | 12. Rules that forbid the obvious | 13 % | 7 % | 14 % | 2 % | 6 % |
 | 13. The price | 13 % | 4 % | 12 % | 6 % | 10 % |
-| 14. Changes for the worse | 10 % | 7 % | 15 % | 10 % | 11 % |
+| 14. Changes for the worse | 10 % | 7 % | 14 % | 10 % | 11 % |
 | 15. Too hard, too much luck, one death | 10 % | 9 % | 3 % | 0 % | 14 % |
 | 16. A sequel before the end | 11 % | 7 % | 9 % | 2 % | 4 % |
 | 17. Film scenes and forced fights | 7 % | 5 % | 13 % | 6 % | 9 % |
@@ -629,7 +629,7 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 | 27. Things wear out too fast | 5 % | 2 % | 5 % | 0 % | 1 % |
 | 28. Alone without wanting it | 2 % | 7 % | 3 % | 0 % | 5 % |
 
-The Turkish group is small (49) and shaped by the fault of December 2020. Chinese reviews name wiped runs (11 %) and getting lost (9 %) more often than the others, Russian ones the story (41 %) and Episode Five (33 %), English ones the studio (28 %).
+The Turkish group is small (49) and shaped by the fault of December 2020. Chinese reviews name wiped runs (11 %) and getting lost (9 %) more often than the others, Russian ones the story (42 %) and Episode Five (33 %), English ones the studio (28 %).
 
 ## The press
 

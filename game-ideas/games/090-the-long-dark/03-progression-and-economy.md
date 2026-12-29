@@ -27,7 +27,7 @@ Feats are built so that nothing can be hurried: 50 km sprinted, 1,000 km walked,
 | Days 1 to 5 | hat, boots, bedroll, tins | water, first wolf | search the houses around |
 | Days 5 to 20 | hatchet, knife, coat, perhaps rifle or bow | load, wear, food | first deer, skins drying, second region |
 | "Day 20" | on lower levels all that is needed (N193) | - | choose an aim or be bored |
-| Days 20 to 50 | furs, skills at 3 | matches, sewing kits, cabin fever (day 25 Stalker, 50 Voyageur), cougar (add-on, from day 20 or 30), scurvy | forge, ammunition, tales, trader |
+| Days 20 to 50 | furs, skills at 3 | matches, sewing kits, cabin fever (day 25 Stalker, 50 Voyageur), cougar (add-on, from day 20 or 30 by jp: 01, section 12), scurvy | forge, ammunition, tales, trader |
 | Days 50 to 100 | skills at 4 to 5, a decorated home | air already several degrees colder, fewer animals | mountain summit, far regions |
 | After day 100 | full stores | found things run out: after some 200 days everything has been searched (P376); one sees the end of matches and tins, and lives on lens, skins, fish, birch tea | rare achievements, 500 and 1,000 days |
 
@@ -50,7 +50,7 @@ There is **no money, no shop, no level gate**. Bank notes are tinder. Value is w
 3. **To the next number:** days lived, skill levels, feats.
 4. **To the last white spot on the map:** 16 regions, bunkers, vistas, notes.
 5. **To a rule of one's own:** no home, no guns, only one region, 1,000 days.
-6. **To a new beginning.** Death ends each story and gives a new one; 13 % of the satisfied praise coming back for years (08, point 12), the longest in the sample with 7,626 hours.
+6. **To a new beginning.** Death ends each story and gives a new one; 13 % of the satisfied praise coming back for years (08, point 12), the longest of them with 12,023 hours.
 
 **Grind.** Some 200 hours for all achievements is one player's figure (N249); howlongtobeat, as quoted by cheatbook, says 23.5 hours for the story, 55.5 with extras, 247.6 for everything. Long feats and "1,000 days" can be got by sleeping and starving in a hut (P123, N980), so they measure patience, not skill.
 
@@ -68,7 +68,7 @@ Shares of all owners on Steam, 25 December 2026. They show only the least one ca
 | three nights outside | 9.7 % | all skills at 5 | 1.7 % |
 | live 50 days | 7.4 % | all challenges | 1.5 % |
 
-Only 26 of 87 are in our copy; 74 of the 87 are "rare" (under 10 %). Players name 8.4 % for the story bear (N473, July 2020) and 1.5 % for the whole story (N975, July 2026). When and by what players usually die, the studio has not told in any post found.
+Only 26 of 87 are in our copy; 74 of the 87 are "rare" (under 10 %). Exophase, which counts only the players it follows (so its shares lie higher, 63.0 % for one day), shows how the story thins out: out of the first ravine 72.6 %, Episode One finished 27.3 %, Two 11.9 %, Three 7.8 %, Four 5.2 %, Five 1.6 %. Players name 8.4 % for the story bear (N473, July 2020) and 1.5 % for the whole story (N975, July 2026). When and by what players usually die, the studio has not told in any post found.
 
 ## 6. How the money is made
 
@@ -86,7 +86,7 @@ Only 26 of 87 are in our copy; 74 of the 87 are "rare" (under 10 %). Players nam
 | October 2024 | survival 20, story and survival 35, Tales 20, all together 55 | P811 (a player) |
 | 24 April 2025; 26 March to 9 April 2026 | −90 % | news |
 | 27 October 2026 | Iron Road 24.99 (−10 % at the start), later 29.99 and 34.99 | news 26 October 2026 |
-| 25 December 2026 | game 19.99, in the winter sale 4.99 | store |
+| 25 December 2026 | game 19.99, in the winter sale 4.99; the studio speaks of "planned increases" for the whole line, without a date | store; news 26 October 2026 |
 
 **A contradiction stays:** in 2017 the studio wrote 34.99, in 2021 that it had been 29.99 since launch. Perhaps the price was set back before August (guess).
 
@@ -131,12 +131,12 @@ About 375 posts in twelve years, over 150 updates by September 2019. The pattern
 
 | Fair | Share | Unfair | Share |
 |---|---|---|---|
-| one's own mistake kills, not the game | 236 P (24 %) | waiting years for a story already paid | 429 N (43 %) |
+| one's own mistake kills, not the game | 237 P (24 %) | waiting years for a story already paid | 428 N (43 %) |
 | updates for years without paying again | 158 P (16 %) | paid add-ons before the story was finished | 208 N (21 %) |
 | planning with scarce goods | 118 P (12 %) | too dear, or the price raised | 102 N (10 %) |
 | worth the price (a quarter of them speak of a sale) | 86 P (9 %) | too hard, luck, one death | 89 N (9 %) |
 | levels and own rules | 69 P (7 %) | nothing left later | 145 N (15 %) |
-| feats and challenges | 33 P (3 %) | things wear out too fast | 35 N (4 %) |
+| feats and challenges | 37 P (4 %) | things wear out too fast | 36 N (4 %) |
 
 P = of 996 satisfied reviews, N = of 998 disappointed ones; the two are samples and not to be added (08, 09). The play itself is held fair, even by many who are angry; what they call unfair is the order of selling: a finished half paid for an unfinished one, then new things for money before the old promise was kept.
 

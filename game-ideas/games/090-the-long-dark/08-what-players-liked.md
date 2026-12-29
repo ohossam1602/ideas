@@ -4,13 +4,13 @@
 
 "P340" and "N9" are our own review numbers. Hours are hours played as Steam gives them with the review. A review keeps the date of its first writing, though many were changed later, so an early date can go with many hours and with words on later things. "Helpful" is the number of votes, "(translated)" marks words from another language. **P963 is patched together from sentences of older reviews** (P123, P219, P337) and is quoted nowhere.
 
-193 P reviews were first written in early access (22 September 2014 to 31 July 2017), before the story mode existed; the points say where that matters.
+193 P reviews still carry Steam's mark "written in early access", which lasted from 22 September 2014 to 31 July 2017; the story mode did not exist then. "Early access" means these 193 in this file. Another 41 were first written before 1 August 2017 too but carry the mark no more, presumably because they were changed later (guess); they are counted under "after".
 
 | # | What is liked | P of 996 | N of 998 |
 |---|---|---|---|
 | 1 | Atmosphere | 311 (31 %) | 104 (10 %) |
 | 2 | The look | 279 (28 %) | 105 (11 %) |
-| 3 | Hard and fair | 236 (24 %) | 23 (2 %) |
+| 3 | Hard and fair | 237 (24 %) | 23 (2 %) |
 | 4 | Sound and music | 196 (20 %) | 52 (5 %) |
 | 5 | Being alone | 181 (18 %) | 26 (3 %) |
 | 6 | Makers who keep building | 158 (16 %) | 3 (0 %) |
@@ -32,8 +32,8 @@
 | 22 | Survival mode above the story | 47 (5 %) | 80 (8 %) |
 | 23 | It comforts and moves | 46 (5 %) | 0 (0 %) |
 | 24 | Small details | 39 (4 %) | 2 (0 %) |
-| 25 | Challenges and feats | 33 (3 %) | 2 (0 %) |
-| 26 | The paid add-on and new regions | 18 (2 %) | 7 (1 %) |
+| 25 | Challenges and feats | 37 (4 %) | 2 (0 %) |
+| 26 | The paid add-on and new regions | 19 (2 %) | 7 (1 %) |
 
 **What even the disappointed leave standing.** 417 of the 998 negative reviews praise something. They name the look (105) and the atmosphere (104), then survival mode against the story (80), the story mode or a part of it (61), and the sound (52). The point on survival mode is the one that N names more often than P: many write a bad review out of anger at the story and say in the same breath that the other half is among the best of its kind. 602 P reviews also praise the game as a whole without that counting as a point here.
 
@@ -60,7 +60,7 @@
 **For our game.** Few colours, wide brush, much care for the light of each hour. Spend on the sky before the props.
 
 ### 3. Hard and fair
-**What.** P 236 (24 %), N 23 (2 %). Players like that the game is hard and that a death can be traced to a choice of their own. It is third here, and its opposite (09, point 15) is named by 89 N reviews: the same rule seen from two sides.
+**What.** P 237 (24 %), N 23 (2 %). Players like that the game is hard and that a death can be traced to a choice of their own. It is third here, and its opposite (09, point 15) is named by 89 N reviews: the same rule seen from two sides.
 
 **When.** Rising with the hours: 14 % under 5, 34 % from 300 on.
 
@@ -128,7 +128,7 @@
 **For our game.** One valley with twenty places that can be told apart in fog by shape and sound. Same land in each run, other finds.
 
 ### 9. The story mode
-**What.** P 145 (15 %), N 61 (6 %). The search of a pilot for a woman lost in the snow is liked for its people, its voices and its slow telling. No review of early access can name it, for it did not exist.
+**What.** P 145 (15 %), N 61 (6 %). The search of a pilot for a woman lost in the snow is liked for its people, its voices and its slow telling. None of the reviews still marked as early access names it, for it did not exist then.
 
 **When.** 22 % in 2018-19 and 20 % in 2020-21, the years of the remade first two episodes and of the third.
 
@@ -162,7 +162,7 @@
 **For our game.** Hold to it to the last hour. Episode Five gave up just this for armed convicts and was punished for it (09, point 7).
 
 ### 12. Long play, coming back
-**What.** P 132 (13 %), N 1 (0 %). Hundreds and thousands of hours, and returns each winter. The highest in the sample is P470 with 7,626 hours.
+**What.** P 132 (13 %), N 1 (0 %). Hundreds and thousands of hours, and returns each winter. The highest among those who say so is P448 with 12,023 hours.
 
 **When.** 3 % under 5 hours, 34 % from 300 on; 29 % of the English reviews, 2 % of the Chinese ones.
 
@@ -298,7 +298,7 @@
 **For our game.** Ten small truths that can be used, before a hundred that can only be looked at.
 
 ### 25. Challenges and feats
-**What.** P 33 (3 %), N 2 (0 %). Challenges with an end (hunt the old bear, light the signal fire), feats that give a small gain in later runs, badges, events such as the days of darkness each autumn.
+**What.** P 37 (4 %), N 2 (0 %). Challenges with an end (hunt the old bear, light the signal fire), feats that give a small gain in later runs, badges, events such as the days of darkness each autumn.
 
 **Why.** They give the open winter an aim for an evening (P176, P184).
 
@@ -308,7 +308,7 @@
 **For our game.** Five short winters with one task each, one to three hours long, as a second way to play.
 
 ### 26. The paid add-on and new regions
-**What.** P 18 (2 %), N 7 (1 %). "Tales from the Far Territory": four regions (one of them a small junction), three tales, recipes, sledge, trader, camera. Praised almost only by those with many hours (12 of 18 from 300 on).
+**What.** P 19 (2 %), N 7 (1 %). "Tales from the Far Territory": four regions (one of them a small junction), three tales, recipes, sledge, trader, camera. Praised almost only by those with many hours (12 of 19 from 300 on).
 
 **Why.** Who knows the old land by heart gets new land and a reason to walk (P659, P869). Others found it thin or too early (09, point 5).
 
@@ -345,8 +345,8 @@
 | 22. Survival mode above the story | 1 % | 1 % | 2 % | 7 % | 14 % |
 | 23. It comforts and moves | 3 % | 2 % | 3 % | 8 % | 8 % |
 | 24. Small details | 3 % | 0 % | 5 % | 7 % | 3 % |
-| 25. Challenges and feats | 3 % | 1 % | 3 % | 5 % | 4 % |
-| 26. The paid add-on and new regions | 0 % | 0 % | 1 % | 2 % | 7 % |
+| 25. Challenges and feats | 3 % | 2 % | 3 % | 6 % | 4 % |
+| 26. The paid add-on and new regions | 0 % | 0 % | 1 % | 3 % | 7 % |
 
 Mood and look are praised at any time: they win people. Praise of the hard rules, the land, the calm and the long play grows with the hours: that is what keeps them. Tales of a run come mostly from the first hundred hours.
 
@@ -378,8 +378,8 @@ Mood and look are praised at any time: they win people. Praise of the hard rules
 | 22. Survival mode above the story | 0 % | 2 % | 1 % | 4 % | 6 % | 5 % | 5 % | 15 % |
 | 23. It comforts and moves | 3 % | 2 % | 0 % | 3 % | 6 % | 6 % | 5 % | 12 % |
 | 24. Small details | 2 % | 10 % | 3 % | 5 % | 4 % | 2 % | 2 % | 5 % |
-| 25. Challenges and feats | 1 % | 7 % | 1 % | 3 % | 6 % | 2 % | 3 % | 4 % |
-| 26. The paid add-on and new regions | 1 % | 0 % | 0 % | 1 % | 1 % | 2 % | 5 % | 4 % |
+| 25. Challenges and feats | 1 % | 10 % | 1 % | 4 % | 6 % | 2 % | 3 % | 5 % |
+| 26. The paid add-on and new regions | 1 % | 0 % | 0 % | 1 % | 1 % | 2 % | 5 % | 5 % |
 
 The mood is named less in 2022 to 2025 and rises again in 2026. What was news in 2014 (no zombies, weather) is seldom said now; calm and comfort came in with the lockdown years and stayed.
 
@@ -411,7 +411,7 @@ The mood is named less in 2022 to 2025 and rises again in 2026. What was news in
 | 22. Survival mode above the story | 1 % | 6 % |
 | 23. It comforts and moves | 2 % | 5 % |
 | 24. Small details | 4 % | 4 % |
-| 25. Challenges and feats | 3 % | 3 % |
+| 25. Challenges and feats | 4 % | 4 % |
 | 26. The paid add-on and new regions | 0 % | 2 % |
 
 ## By language
@@ -442,8 +442,8 @@ The mood is named less in 2022 to 2025 and rises again in 2026. What was news in
 | 22. Survival mode above the story | 9 % | 1 % | 2 % | 0 % | 5 % |
 | 23. It comforts and moves | 8 % | 3 % | 3 % | 0 % | 3 % |
 | 24. Small details | 7 % | 1 % | 3 % | 2 % | 4 % |
-| 25. Challenges and feats | 5 % | 0 % | 4 % | 2 % | 4 % |
-| 26. The paid add-on and new regions | 3 % | 0 % | 2 % | 0 % | 2 % |
+| 25. Challenges and feats | 6 % | 1 % | 4 % | 2 % | 4 % |
+| 26. The paid add-on and new regions | 3 % | 0 % | 2 % | 0 % | 3 % |
 
 Chinese reviews are short and turn on one thing, being alone. Russian ones name the atmosphere most (41 %), English ones the look, the hard rules and the long play. The Turkish group (42) is too small for more than a hint.
 
