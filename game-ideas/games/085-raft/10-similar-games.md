@@ -1,22 +1,23 @@
 # Raft: similar games
 
-**Basis:** what the 1,992 read reviews say when they name another game (the number behind each name counts the reviews that name it, found by script and checked by reading a part of the hits). No page about the other games could be opened. Sentences on the other games that no review proves are marked **(general knowledge)**: they are my own memory and not proven here.
+**Basis:** what the 1,992 read reviews say when they name another game (the number behind each name counts the reviews that name it, also in Chinese, Japanese, Korean and Russian spelling; found by script, and hits that mean something else, such as "satisfactory" or a plain forest, are taken out). No page about the other games could be opened. Sentences on the other games that no review proves are marked **(general knowledge)**: they are my own memory and not proven here.
 
 | Game | Named by | In one line |
 |---|---|---|
-| Minecraft | 52 | freer world, no home that travels |
-| Subnautica | 47 | better sea and story, but alone |
-| The Forest | 31 | better danger and fights |
+| Minecraft | 59 | freer world, no home that travels |
+| Subnautica | 49 | better sea and story, but alone |
+| The Forest | 26 | better danger and fights |
 | Don't Starve | 21 | more variety, own style |
-| ARK | 15 | larger, taming |
+| ARK | 14 | larger, taming |
+| 7 Days to Die | 9 | defence |
 | Stranded Deep | 9 | nearest relative on the sea |
 | Sea of Thieves | 8 | better waves and sailing |
 | Rust | 8 | against people |
 | Terraria | 7 | endless content |
 | Valheim | 6 | better progress |
 | Scrap Mechanic | 6 | machines, same publisher |
-| 7 Days to Die | 6 | defence |
-| Satisfactory, Grounded | 4 each | automation; better handling |
+| Grounded | 4 | recommended in place of Raft (N831, N897) |
+| Satisfactory | 2 | automation |
 
 ### 1. Subnautica
 
@@ -77,7 +78,7 @@
 | | |
 |---|---|
 | Alike | co-op, story places, crafting from finds |
-| Better there | handling and fights (N831, N897, P559) |
+| Better there | N831 sends readers there and calls Raft's fights buggy and boring; N897 advises it without a reason; P559 built and crafted there much longer; N638 names it among games whose online play works |
 | Better in Raft | the moving home, calm |
 | Worth learning | each beast has readable moves and gives parts for its own tools (see the finished manual of game 091 in this collection) |
 
@@ -118,7 +119,7 @@
 
 ### 12. The film Waterworld
 
-Named by 23 reviews as the picture in their head (P1, P53, P237, P384). It shows how strong the setting is without any explaining.
+Named by 13 reviews as the picture in their head (N50, N73, P1, P53, P163, P193, P237, P275, P384, P456, P672, P767, P983). It shows how strong the setting is without any explaining.
 
 ## What Raft does better than all of them
 

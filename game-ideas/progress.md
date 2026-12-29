@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 11 waiting, 1 researching, 8 checking, 15 repairing, 33 done, 0 stuck (2026-12-29 23:29)
+**Now:** 11 waiting, 1 researching, 9 checking, 14 repairing, 33 done, 0 stuck (2026-12-29 23:37)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -94,7 +94,7 @@
 | 082 | Unravel Two | games/082-unravel-two | removed |  | 2026-12-25 | Steam 1225570; taken off the list by the owner 2026-12-26 |
 | 083 | Split Fiction | games/083-split-fiction | waiting |  | 2026-12-25 | Steam 2001120 |
 | 084 | Subnautica | games/084-subnautica | waiting |  | 2026-12-25 | Steam 264710 |
-| 085 | Raft | games/085-raft | repairing | duet-085-c1 | 2026-12-29 | Steam 648800; began: writing; written 29.12.: 1,992 reviews read, 72 pictures (web pages not reachable); next: check round 1; check 1: 10 gaps |
+| 085 | Raft | games/085-raft | checking | duet-085-r1 | 2026-12-29 | Steam 648800; began: writing; written 29.12.: 1,992 reviews read, 72 pictures (web pages not reachable); next: check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended; next: check round 2 |
 | 086 | Stranded Deep | games/086-stranded-deep | removed |  | 2026-12-25 | Steam 313120; taken off the list by the owner 2026-12-26 |
 | 087 | The Forest | games/087-the-forest | checking | duet-087 | 2026-12-29 | Steam 242760; began: writing; written 29.12.: 1,987 reviews read (150 tiny or copied remainders left out), 16 pictures (web pages not reachable); next: check round 1; check 1: 14 gaps; check 1: 14 gaps, all mended; next: check round 2 |
 | 088 | Sons of the Forest | games/088-sons-of-the-forest | researching |  | 2026-12-29 | Steam 1326470; claimed 29.12., began: writing |

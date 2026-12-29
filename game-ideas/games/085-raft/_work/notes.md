@@ -1,6 +1,6 @@
 # Notes, 085 Raft
 
-State 2026-12-29: ALL DONE. News, all 1,992 reviews, 72 pictures and the 13 files are finished; gm check shows no gap, gm quotes all found.
+State 2026-12-29: ALL DONE, first repair done too (10 gaps of checks/085-1.md, 40 rows, small things). News, all 1,992 reviews, 72 pictures and the 13 files are finished; gm check shows no gap, gm quotes all found.
 
 ## Problems and blockers
 - Websites can't be opened from this computer (network refusal). Only Steam facts, news, reviews and candidate pictures that were saved. No wiki, no press, no PCGamingWiki.
@@ -13,6 +13,11 @@ State 2026-12-29: ALL DONE. News, all 1,992 reviews, 72 pictures and the 13 file
 - Names of the four later characters, the exact blueprint list per place and the codes of the places are not in the saved material.
 - Achievement counting in co-op: players disagree (P306, P577, P602 shared; N430 not). Both sides are given.
 - That the relay stations stand on Balboa is only general knowledge; N805 names no island. Marked as a guess.
+- First repair (2026-12-29): the count of other games was a raw word count. Read again: Minecraft 59 (with MC, mc and other scripts), Subnautica 49, The Forest 26 (31 held plain forests), ARK 14, 7 Days to Die 9, Satisfactory 2 (P779 and P784 use only the adjective), film Waterworld 13 (23 held other "water worlds"). `gm reviews NNN ... ` by word is no opinion count.
+- The place where the blueprint of the engine lever lies stays open (P944 and P816 give only the order; titles at SegmentNext and GameRiv exist, pages can't be opened).
+- Cost of a tile: sources differ (N79, N251: 2 plastic; N728: 4 pieces in all; P225: 4 planks and 2 plastic). Both sides are given.
+- Searched the reviews again for the places with "not found", "guess" and °, in several languages. Settled: bottle = five drinks (P210), shoes and pads of the armour (P207, pictures 002, 012), more fish and dishes named. Still open: radio's battery, sound under water, key for crouching, pointing and chat, hinge, loot of scuttler and hyena, names of the later people, relay stations, price of the hammer.
+- The search tool shows titles only; two more searches in the repair (13 in all).
 - In a first draft of 08 one sentence stood in quotation marks that nobody had said; the quote test found it and it was replaced by a real one.
 
 ## Store and Steam facts (store.md, read 2026-12-25)
@@ -136,4 +141,4 @@ P792 villain name in Chinese version "Olof": deals with people, trains animals; 
 ## Searches with the search tool (titles only, 5 of 12 used, 2026-12-29)
 Queries (neutral): story islands codes; cooking recipes; 104 achievements; trading post; developer and sales. Only titles and addresses came back; no page was opened. Useful titles: "Raft - How Many Story Islands Are There?" (gamerempire), "raft walkthrough and story guide" (techraptor), "Raft Juicer recipes list" (pcgamer), "Raft: Cooking Pot Recipes List" (progameguides), "How to get Trash Cubes" (pcgamer), "All Raft Hidden Achievements" (primagames), "How Raft conquered the seas of Steam" (pcgamer), "new steam survival hit raft smashes past 100000 concurrent players" (gamesradar), pcgamer raft review "Our Verdict".
 Full counts: raw.jsonl holds 1,993 reviews; portions hold N1-N999(+1) and P1-P993.
-Other games named by reviewers (of 1,993): Minecraft 52, Subnautica 47, The Forest 31, Waterworld film 23, Don't Starve 21, ARK 15, Stranded Deep 9, Rust 8, Sea of Thieves 8, Terraria 7, Valheim 6, Scrap Mechanic 6 (counted by script).
+Other games named by reviewers (first count by words; corrected numbers under Problems): Minecraft 52, Subnautica 47, The Forest 31, Waterworld film 23, Don't Starve 21, ARK 15, Stranded Deep 9, Rust 8, Sea of Thieves 8, Terraria 7, Valheim 6, Scrap Mechanic 6 (counted by script).

@@ -6,7 +6,7 @@ c005 | place | varuna-point-towers-from-below | Varuna Point: the shells of unfi
 c006 | play | shark-breaks-the-surface | A shark throws its body up beside the raft while a fish lies in a grill made from a red chest; the metal spear is in hand. | Danger and dinner in one frame: the threat comes exactly where the player does the housework.
 c007 | place | temperance-snowmobile-and-reactor | Temperance: a character rides a snowmobile past a bent fence towards the round reactor building in the snow. | A new way to move marks a new chapter, and the goal is visible from the start.
 c008 | play | shark-under-water | A crew member with a wooden spear faces the shark over green weed and coral; a hand reaches out in front. | Size, teeth and blue fog give fear without blood.
-c009 | late | workshop-raft-from-the-side | A rich raft from the side: engine wheel, fuel tank with pipes, water tank, red grill, wind turbine, palm trees, a scarecrow in a coat. | Every machine has its own outline and colour, so a crowded deck stays readable.
+c009 | late | workshop-raft-from-the-side | A rich raft from the side: engine wheel, fuel tank with pipes, water tank, red grill, wind turbine, palm trees, a scarecrow in a coat. | Every machine has its own silhouette and colour, so a crowded deck stays readable.
 c010 | play | fishing-from-the-edge | A man fishes from the raft; plastic floats under the wood, a large melon plot and a big red grill made from an oil drum beside him. | Showing the plastic floats from the side explains why plastic is worth so much.
 c011 | play | abandoned-raft-in-reach | Hook in hand, an abandoned raft of blue barrels drifts near; a torch and a sign "Home sweet home" on the own raft. | A find that will pass by if you wait makes a small, clear choice.
 c012 | character | six-characters-on-one-deck | Six playable people side by side near the towers of Utopia: two starters and those found on the story islands. | Six silhouettes (suit, moustache, headband, bun) that can be told apart at first sight.
@@ -34,7 +34,7 @@ c033 | place | tangaroa-dome-from-the-sea | The whole dome of Tangaroa on the ho
 c034 | light | island-in-pink-mist | A pink evening; a large island shows only as a shade in the mist, a crew mate with a shark head on the deck. | Mist that hides half of the goal makes players talk: "is that land?"
 c035 | character | crew-in-shark-heads | Four players with shark heads on and wooden spears stand under a wooden roof at night. | A silly trophy to wear turns the worst enemy into the best joke.
 c036 | late | warship-raft | A raft built like a huge grey warship, seen from the water. | The same square tiles can become something nobody planned.
-c037 | play | fishing-at-night-in-the-rain | Two friends fish at night in the rain, the shark is a pale shade beside the raft. | Night takes the colours away but keeps the outlines, so play goes on.
+c037 | play | fishing-at-night-in-the-rain | Two friends fish at night in the rain, the shark is a pale shade beside the raft. | Night takes the colours away but keeps the silhouettes, so play goes on.
 c040 | light | pointing-at-the-sun-from-an-island | A hand points at a pale pink sun from an island cliff, a gull in the air. | A pointing hand is a full language for players without voice chat.
 c041 | play | gull-caught-at-the-potato-plot | A player in a shark head holds a gull by the neck beside a long potato plot, a friend sits on the beams over the nets. | Pests, food and fun meet at one plot: the crop is worth a chase.
 c042 | play | carrying-a-friend-back | One player carries a knocked-out friend over the shoulder on the edge of the raft. | Saving a friend costs time and hands, not a menu click.
@@ -63,7 +63,7 @@ c073 | late | creative-mode-patterned-raft | A tall raft in blue and pink patter
 c074 | play | crew-at-work-at-dusk | Three friends on a deck at dusk, one runs along the edge; plots, chests and stairs. | Long shadows and one running figure bring life into a still deck.
 c075 | late | giant-bird-raft | A raft shaped like a giant white bird with a yellow beak. | Players make jokes in full size when the pieces are simple enough.
 c076 | character | archer-with-pilot-cap | A young crew member in leather armour with a pilot's cap draws a bow made of ski parts. | Found clothes tell where the wearer has been.
-c077 | late | yacht-raft-under-the-moon | A dark yacht-shaped raft with small lights under a bright moon. | A strong outline is worth more than detail at night.
+c077 | late | yacht-raft-under-the-moon | A dark yacht-shaped raft with small lights under a bright moon. | A strong silhouette is worth more than detail at night.
 c078 | place | green-study-with-robots | A small study: leaf wallpaper, a big abstract picture, toy robots, a waving cat, a candle. | A room full of finds is a diary of the journey.
 c079 | interface | workshop-deck-at-night | A deck at night with fuel tank, water tub, cooking pot, red grill and recipe papers on the wall. | Recipes that hang on the wall can be read while cooking: no menu needed.
 c080 | late | three-part-raft-in-the-rain | A giant raft in the rain: a tower house in the middle, two side decks on pillars, rows of nets in front. | The nets as a wide front row show how play turns from hand work to harvest.

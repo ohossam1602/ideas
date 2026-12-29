@@ -83,7 +83,7 @@ Every website, by the network of this computer. No single site refused by itself
 | Exact blueprint list per place, also of the lever for all engines; every room and note of the eight places | wiki, TechRaptor, SegmentNext, GameRiv |
 | Names and places of the four later characters | GameSpot, Pro Game Guides |
 | Codes of the places (they may be made anew in each world) | the game |
-| Sales, age rating, press scores | Wikipedia, press kit, Metacritic, OpenCritic, console shops |
+| Sales (only one player's word: over a million in 2018, P703), age rating, press scores | Wikipedia, press kit, Metacritic, OpenCritic, console shops |
 | Full key list, button plan of the consoles, options | PCGamingWiki, the game |
 | Composer and list of music | Wikipedia, press kit |
 | How The Deep will play and cost | not yet published on 2026-12-25 |

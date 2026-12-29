@@ -59,13 +59,15 @@ No map, no compass, no quest text, no clock on the screen. The receiver is a rea
 | Menu | How it works | Good | Clumsy |
 |---|---|---|---|
 | Crafting | nine groups at the left (food and water, storage and other, tools, weapons, gear, resources, travel, decorations, more), list, then price and a green button | clear, one look (P535, P467) | one piece at a time; no craft from chests (N579) |
-| Bag | 15 places + 10 hotbar + 5 for clothes | simple | full too soon; one hat or lamp at a time (P207) |
+| Bag | 15 places + 10 hotbar + 5 for clothes | simple | full too soon; hat and oxygen mask can't be worn together, nor flippers and leather shoes (P207, 2020) |
 | Research table | put a thing in, see what it opens | teaches by itself | N847 failed at it and gave the game back |
 | Chest | two fields side by side; since 2022-07-07 a button "Sort into Storage" | - | one user at a time (P623); the menu can freeze and never close |
 | Hammer | round menu | quick | parts face the wrong way (N172, N928) |
 | Paint | colours, patterns, swatches | rich | N878 wishes finer painting |
 | Cooking | no menu: put things in by hand | charming | slow; pictures of the food too small to tell apart (N979) |
 | Notebook | notes by place, codes, quest items | keeps all | no map (N928) |
+| Main menu | behind it lie rafts built by players, another one at each start (news, 2020-10-08) | shows at once what can be built | P606 warns not to build like them at the start |
+| Social menu | friends, world code, voice chat (1.1) | since 2026-03-12 Escape closes it (news) | - |
 | World list | name, mode, password, who may join | - | jumps back to "friends" at each start (N901) |
 
 ## 5. The worst fault: the chest that will not close
@@ -97,7 +99,7 @@ About 32 of 999 negative reviews tell of it, nearly all from 2023 to 2026: a gue
 | Point | Rule |
 |---|---|
 | When | every 10 minutes, when leaving, when a friend leaves, right after a death |
-| Where | host's computer; a file with the ending .rgd that can be copied (P138). "Open Save Folder" button since 2019-12-06 |
+| Where | host's computer; a file with the ending .rgd that can be copied (P138); the store lists Steam Cloud. "Open Save Folder" button since 2019-12-06 |
 | Backups | old states exist in the folder (N215 says the function failed) |
 | Leaving without saving | possible since 2018-07-26; used to repeat luck (P792, N928) |
 | Danger | saving while on land can lose the raft (P476); lost worlds are told by about 20 negative reviews (part of the 70 on bugs) |

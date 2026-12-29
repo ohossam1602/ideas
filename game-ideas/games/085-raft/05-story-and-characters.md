@@ -22,7 +22,7 @@ You never speak (N532). Two people can be chosen at the start, **Maya** and **Ro
 | 2 | Vasagatan | A pleasure ship was a refuge and became a trap; rats rule it now (guess from the look) | You blow a way free and get the number of the island |
 | 3 | Balboa Island | People lived here in huts with handmade dolls; bears took over (news, 2019-09-27) | You gather the clues of the whole island and read the next number |
 | 4 | Caravan Town | People built a village of caravans on the rocks; a typhoid outbreak struck it (P440) | Water lifts the last piece out of the well |
-| 5 | Tangaroa | A rich floating town with robot servants, abandoned by its people (news, 2020-10-08) | You reach the control room; a person is saved after a fall into the sea (N945); the way to the last chapter opens |
+| 5 | Tangaroa | A rich floating town with robot servants, abandoned by its people (news, 2020-10-08) | You reach the control room; a person is saved who was blown off a roof into the sea (N945); the way to the last chapter opens |
 | 6 | Varuna Point | "It was once set to be the salvation for the elite, but the waves came quicker than expected" (news, 2022-06-20) | You beat the rhino shark and leave with the next number |
 | 7 | Temperance | The researchers at Selene wanted to reverse the rising of the sea; the reactor failed, most fled (news, 2022-06-20) | You restore the reactor and find the number of Utopia |
 | 8 | Utopia | The town everybody searched for is real, but its people sit in a prison | see below |

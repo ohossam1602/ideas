@@ -26,7 +26,7 @@ Hours are my estimate from play times in the reviews.
 | 5. Large islands | 8 to 15 | cooking pot, shovel, grass, net launcher, llama, goat, clucker, leather, armour, backpack | the raft becomes a farm |
 | 6. Vasagatan | 10 to 18 | wheel, engine, trade and recycler | from drifting to steering |
 | 7. Balboa | 14 to 24 | machete, bees, honey, biofuel | long walks |
-| 7 or 8 | 14 to 35 | engine controls: one lever for all engines, since June 2021 (P293) | all engines answer from the wheel |
+| 7 or 8 | 14 to 35 | engine controls: one lever for all engines, since June 2021 (P293) | one pull at the helm instead of a walk to each engine |
 | 8. Chapter 2 | 20 to 35 | charger, zipline, tank, electric purifier, pipes, large storage, metal detector, titanium | machines begin to work alone |
 | 9. Varuna, Temperance | 28 to 42 | electric grill, wind turbine, electric smelter, advanced anchor and refiner | relief that comes late |
 | 10. Utopia | 30 to 50 | titanium axe, hook, sword, arrows, large backpack | the best tools, nothing left to do |
@@ -55,6 +55,19 @@ Hours are my estimate from play times in the reviews.
 | Late machines | often four titanium ingots or more; about 50 for everything | N149, N592, N433 |
 | Trash cube | 120 stones, or about 19 planks (75 for 4) | N623, N486 |
 | Shark killed with wooden spears | 16 planks, for 4 meat and a head; a lost tile costs 4 planks and 2 plastic by the same count | P225 |
+
+**What things are made of, amounts not found:**
+
+| Thing | Made of | Source |
+|---|---|---|
+| Bow | wood, bolts, a pair of old skis | news, 2018-06-11 |
+| Net launcher | pipes, an old oil can, explosive powder | news, 2019-02-07 |
+| Net canister | explosive powder, stone, rope | P356 |
+| Leather armour, backpack | leather and wool | news, 2019-02-07 |
+| Honey | honeycomb and glass, which is used up | P356, N811 |
+| Scarecrow | plastic, planks, palm leaves, nails | N416 |
+| Large storage, water tank | titanium ingots, among others | N323 |
+| Advanced grill | titanium, among others | N559 |
 
 **What this teaches:** letting the shark bite is cheaper than killing it, until metal tools arrive. Players find this out and write it down (N1, N51, P225). A designer who wants a fight must make the fight pay.
 

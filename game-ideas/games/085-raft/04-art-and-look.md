@@ -4,14 +4,14 @@ Every statement names the picture in `images/` where it can be seen. The picture
 
 ## 1. The style in one paragraph
 
-Stylised, clean, a little chunky. Surfaces are painted with few details, outlines are strong, edges are slightly crooked, as if everything had been nailed together by hand. Light and water do most of the work: simple forms look rich because the sun is low, the sea moves and the fog is coloured. Players call it cartoonish and kind to the eye (P924, P577, P47), and it has aged well since 2018.
+Stylised, clean, a little chunky. Surfaces are painted with few details, the big shapes read clearly from afar (no drawn line runs round them: `002-bear-meets-crew-on-balboa.jpg`, `012-six-characters-on-one-deck.jpg`, `016-painting-and-building-hints.jpg`), edges are slightly crooked, as if everything had been nailed together by hand. Light and water do most of the work: simple forms look rich because the sun is low, the sea moves and the fog is coloured. Players call it cartoonish and kind to the eye (P924, P577, P47), and it has aged well since 2018.
 
 ## 2. Rules of the look
 
 | Rule | Where to see it | What it does |
 |---|---|---|
 | Machines are made of known rubbish | grill from an oil drum `010-fishing-from-the-edge.jpg`; wind turbine from an outboard engine `029-wind-turbine-by-moonlight.jpg`; machete from a street sign `002-bear-meets-crew-on-balboa.jpg`; bow from ski parts `065-archer-with-pilot-cap.jpg` | You understand the thing without text, and smile |
-| One outline, one colour per machine | `009-workshop-raft-from-the-side.jpg`: red grill, fuel tank with pipes, water tank, engine wheel | A crowded deck stays readable |
+| One silhouette, one colour per machine | `009-workshop-raft-from-the-side.jpg`: red grill, fuel tank with pipes, water tank, engine wheel | A crowded deck stays readable |
 | Warm wood against cold water | `001-looking-out-from-the-deck.jpg`, `022-evening-chores-on-deck.jpg` | Home is warm, danger is blue |
 | Colour marks value | reef in `020-small-island-and-coral-reef.jpg`, glowing shell in `023-sunken-camp-tent.jpg` | The eye finds resources without markers |
 | Big shapes at the horizon | dome `033-tangaroa-dome-from-the-sea.jpg`, tower `071-radio-tower-at-pink-sunrise.jpg` | Goals need no arrow |

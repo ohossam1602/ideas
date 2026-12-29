@@ -44,7 +44,7 @@
 **How often:** about 77 of 999.
 **Why:** the values are made for four people who share the work; a single player has no hand free (N110, N483, N728).
 **Quotes:** "Honestly, why do they make games where you're hungry/thirsty so fast?" (N510). Counted figures stand in `01-gameplay.md`, section 2.
-**A hole in the balance:** death fills the bars to about half, so being eaten is quicker than cooking. P238 (2020) recommends it, N17 played its start that way with everything stored in chests, and N174, P35 and P152 die on purpose too. When dying is the cheapest meal, the need is no game any more.
+**A hole in the balance:** death fills the bars to about half, so being eaten is quicker than cooking. P238 (2020) recommends it, N17 played its start that way with everything stored in chests, and N174, P35 and P152 die on purpose too. In a crew, N551 tells of letting one starve, carrying them to the bed and starting again. When dying is the cheapest meal, the need is no game any more.
 **Newest state:** a little gentler since 2018-11-08; many advise Easy (P512, P827, P847).
 **For a new game:** need should set the rhythm of a day, not of a minute, and scale with the number of players.
 
@@ -172,7 +172,7 @@
 | Wrong or tiny translations | 4 | N240, N295, N623 |
 | Seasick | 8 | N115, N707, N761, N829 |
 | Slow, hot, crashes | 30 | N11, N185, N292, N509, N874 |
-| No controller before 2026 | 4 | N218, N514, N868 |
+| No controller before 2026 | 3, and P232, P346, P576 among the good ones | N218, N514, N868 |
 | Safety hole in the network code (mended 2022-12-22) | 3 | N531, N534, N539 |
 | Offline play blocked at 1.0 (mended two days later) | 3 | N428, N438, N507 |
 | Settings forgotten at each start | 3 | N798, N868, N901 |
