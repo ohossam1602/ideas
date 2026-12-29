@@ -93,7 +93,7 @@ What others think of it: bag 08, point 21, and 09, point 13.
 | Together | up to 4 | up to 4; not with PS4 | no | up to 4 on Quest and PS VR2 since 2024 (announced December 2023), on PC since December 2026 |
 | Remarks | English voice, 19 text languages | 20 text languages, vibration, eleven access points in the shop | 2.3 GB, 7 text languages, made by Forever Entertainment | two Steam versions side by side: the old one has the whole open land, smithing and armour; the "Extended Edition" (10 or 11 December 2026) has co-op, animals, painting, Spirits 1 |
 
-(Wikipedia, PlayStation, Nintendo, Xbox Wire, UploadVR, news.) **Steam Deck:** "verified" since 15 May 2025. **GeForce NOW:** the game can be streamed (news, 11 February 2020).
+(Wikipedia, PlayStation, Nintendo, Xbox Wire, UploadVR, news.) Steam Deck and streaming: 00, table of the machines.
 
 ## Performance
 

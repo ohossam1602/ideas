@@ -6,35 +6,35 @@
 
 | # | What is liked | P of 987 | N of 1,000 |
 |---|---|---|---|
-| 1 | Hard, but it can be learned | 421 (43 %) | 14 (1 %) |
-| 2 | Survival with depth | 286 (29 %) | 59 (6 %) |
+| 1 | Hard, but it can be learned | 437 (44 %) | 14 (1 %) |
+| 2 | Survival with depth | 294 (30 %) | 59 (6 %) |
 | 3 | The story and its ending | 270 (27 %) | 65 (6 %) |
 | 4 | Tension and atmosphere | 237 (24 %) | 38 (4 %) |
-| 5 | The look of the jungle | 235 (24 %) | 107 (11 %) |
+| 5 | The look of the jungle | 234 (24 %) | 107 (11 %) |
 | 6 | Playing together | 174 (18 %) | 9 (1 %) |
-| 7 | Wounds, illness and looking at the own body | 127 (13 %) | 19 (2 %) |
-| 8 | Sound and voices | 112 (11 %) | 13 (1 %) |
+| 7 | Wounds, illness and looking at the own body | 129 (13 %) | 19 (2 %) |
+| 8 | Sound and voices | 113 (11 %) | 13 (1 %) |
 | 9 | Four needs instead of one hunger | 104 (11 %) | 10 (1 %) |
-| 10 | Set above other survival games | 95 (10 %) | 0 (0 %) |
+| 10 | Set above other survival games | 105 (11 %) | 0 (0 %) |
 | 11 | Worth the money | 88 (9 %) | 3 (0 %) |
-| 12 | Crafting | 82 (8 %) | 17 (2 %) |
-| 13 | The makers, their updates and translations | 83 (8 %) | 3 (0 %) |
-| 14 | Exploring with map and compass | 68 (7 %) | 4 (0 %) |
-| 15 | Building | 68 (7 %) | 13 (1 %) |
+| 12 | Crafting | 83 (8 %) | 17 (2 %) |
+| 13 | The makers, their updates and translations | 85 (9 %) | 3 (0 %) |
+| 14 | Exploring with map and compass | 76 (8 %) | 4 (0 %) |
+| 15 | Building | 71 (7 %) | 13 (1 %) |
 | 16 | The mind that breaks | 57 (6 %) | 6 (1 %) |
 | 17 | Runs well | 43 (4 %) | 0 (0 %) |
-| 18 | Long hours, a second run | 43 (4 %) | 0 (0 %) |
-| 19 | Difficulty settings and modes | 41 (4 %) | 1 (0 %) |
+| 18 | Long hours, a second run | 48 (5 %) | 0 (0 %) |
+| 19 | Difficulty settings and modes | 45 (5 %) | 1 (0 %) |
 | 20 | No zombies, only nature | 33 (3 %) | 0 (0 %) |
 | 21 | Bag and controls | 26 (3 %) | 9 (1 %) |
-| 22 | Spirits of Amazonia | 22 (2 %) | 1 (0 %) |
-| 23 | Something for real life | 17 (2 %) | 1 (0 %) |
-| 24 | Keeping animals | 11 (1 %) | 0 (0 %) |
+| 22 | Spirits of Amazonia | 25 (3 %) | 1 (0 %) |
+| 23 | Something for real life | 23 (2 %) | 1 (0 %) |
+| 24 | Keeping animals | 12 (1 %) | 0 (0 %) |
 
 **What even the disappointed leave standing.** 247 of the 1,000 negative reviews praise something: above all the look of the jungle (107), then the story (65) and the idea of a survival game with depth (59). Hardly any praise the difficulty, which leads the P list. So the same thing, a jungle that kills quickly and explains little, is the first reason to love the game and one of the first to leave it (09, points 4 and 11). 420 P reviews also praise the game as a whole (best of its kind, 10 of 10) without that counting as a point here, and 240 tell a string of deaths as a joke, nearly always with a thumb up: dying is something players like to tell.
 
 ### 1. Hard, but it can be learned
-**What.** P 421 (43 %), N 14 (1 %). 405 P reviews like that the game is hard; 131 say how it works: nothing is explained, you die, and next time you know. The knowledge stays with the player and not with the figure: which mushroom cures parasites, which sound means a snake, that a fire must be under a roof before it rains.
+**What.** P 437 (44 %), N 14 (1 %). 421 P reviews like that the game is hard; 131 say how it works: nothing is explained, you die, and next time you know. The knowledge stays with the player and not with the figure: which mushroom cures parasites, which sound means a snake, that a fire must be under a roof before it rains.
 
 **Why.** Every danger has a sign and a cure, so a death feels like the player's own mistake (P124, P445, P952). Skills in the game rise only slowly, and the enemies do not become weaker; what grows is caution and knowledge (P828, P445).
 
@@ -45,7 +45,7 @@
 **For our game.** Build each danger from three parts: a sign the player can notice, a cure that lies within reach, and a line after death that names the cause but not the cure. Then a hard game reads as fair.
 
 ### 2. Survival with depth
-**What.** P 286 (29 %), N 59 (6 %). Players call it the most thorough or most realistic survival game they know: food goes bad, rain puts out the fire, dirty hands spoil the meal, a wound has to be dressed, sleep on bare ground brings a worm.
+**What.** P 294 (30 %), N 59 (6 %). Players call it the most thorough or most realistic survival game they know: food goes bad, rain puts out the fire, dirty hands spoil the meal, a wound has to be dressed, sleep on bare ground brings a worm.
 
 **Why.** The systems touch each other. A cut attracts infection, infection brings fever, fever eats water, and looking for water brings the next cut (P268, P970). And things from real life work: P30 opened a green coconut with an axe as one would at home, and it gave drink.
 
@@ -77,7 +77,7 @@
 **For our game.** Put the budget for fear into sound and waiting, not into the number of enemies: each danger one clear sound that starts well before it can strike.
 
 ### 5. The look of the jungle
-**What.** P 235 (24 %), N 107 (11 %). It is also what the N reviews praise most often (107). Named are the dense plants, the light through the leaves, rain and running water, and that places look like the real thing.
+**What.** P 234 (24 %), N 107 (11 %). It is also what the N reviews praise most often (107). Named are the dense plants, the light through the leaves, rain and running water, and that places look like the real thing.
 
 **Why.** People who have been in rain forests recognise it: P80 (French Guiana), P224 (Peru), P238 (Borneo), P44 (served in Guyana). In early access the look was named in 42 % of the P reviews, since co-op in 21 %; what was striking in 2018 is taken for granted later.
 
@@ -98,7 +98,7 @@
 **For our game.** Plan jobs that are only possible, or much nicer, for two: treating the other's back, carrying long things, keeping watch. The technique is the hard part: co-op is also the second complaint (09, point 2).
 
 ### 7. Wounds, illness and looking at the own body
-**What.** P 127 (13 %), N 19 (2 %). The player turns and lifts Jake's arms and legs in a close view, finds the leech, the rash or the worm, and treats each with its own thing: ash dressing, honey, maggots, a bone needle.
+**What.** P 129 (13 %), N 19 (2 %). The player turns and lifts Jake's arms and legs in a close view, finds the leech, the rash or the worm, and treats each with its own thing: ash dressing, honey, maggots, a bone needle.
 
 **Why.** Instead of a bar that falls there is something to discover on one's own skin, and it looks unpleasantly real (P843, P970). Even a disappointed player who took the money back praises it (N704).
 
@@ -108,7 +108,7 @@
 **For our game.** Show damage on the body or on the thing itself and let hands mend it. Keep each treatment to two or three moves, and make the tenth quicker than the first, because the same screen is a chore for others (09, point 6). *Not for ours:* the tobacco dressing against snake venom; any other bitter leaf does the same.
 
 ### 8. Sound and voices
-**What.** P 112 (11 %), N 13 (1 %). Praised are the forest's own noise (insects, birds, frogs, rain), the warning sounds of animals, the music, and the voices of Jake and Mia.
+**What.** P 113 (11 %), N 13 (1 %). Praised are the forest's own noise (insects, birds, frogs, rain), the warning sounds of animals, the music, and the voices of Jake and Mia.
 
 **Why.** Here the sound is a tool: whoever turns it off walks into the snake (P410 tells it as a joke, P835 as advice). And there is little music, so each piece means something (P959: a certain piece announces natives or beasts).
 
@@ -128,7 +128,7 @@
 **For our game.** Two or three kinds of need are enough for the same effect, as long as they come from different places. The speed at which they fall should be a slider from the first day (09, point 5).
 
 ### 10. Set above other survival games
-**What.** P 95 (10 %), N 0 (0 %). Mostly The Forest, then The Long Dark, Stranded Deep and Subnautica. The usual sentence: The Forest is for fighting and horror, Green Hell for surviving. The opposite judgement is as strong among the N reviews (09, point 14).
+**What.** P 105 (11 %), N 0 (0 %). Mostly The Forest, then The Long Dark, Stranded Deep and Subnautica. The usual sentence: The Forest is for fighting and horror, Green Hell for surviving. The opposite judgement is as strong among the N reviews (09, point 14).
 
 **Why.** It gives less power. No bombs, no quick victory, more planning (P560, P484).
 
@@ -138,7 +138,7 @@
 **For our game.** Know the one sentence that sets our game apart from its best known neighbour, and put it on the shop page before players compare on their own.
 
 ### 11. Worth the money
-**What.** P 88 (9 %), N 3 (0 %). Many of these bought in a sale. The usual price on Steam is 24.99 dollars; in December 2026 it stood at 2.49. The large additions since 2019 cost nothing extra, which some name as the reason (P142).
+**What.** P 88 (9 %), N 3 (0 %). Many of these bought in a sale. Prices: 03. The large additions since 2019 cost nothing extra, which some name as the reason (P142).
 
 **Why.** Hours for the price, and the feeling of being treated decently.
 
@@ -148,7 +148,7 @@
 **For our game.** A fair middle price and free additions bring thanks for years. A very deep sale also brings buyers who would not like the game: 09 shows what they write.
 
 ### 12. Crafting
-**What.** P 82 (8 %), N 17 (2 %). Things are put on a flat stone and combined by trying; the notebook keeps what worked. Blueprints are also learned by looking at finished things in camps.
+**What.** P 83 (8 %), N 17 (2 %). Things are put on a flat stone and combined by trying; the notebook keeps what worked. Blueprints are also learned by looking at finished things in camps.
 
 **Why.** It follows the logic of the things themselves: stick, rope and stone make an axe, so guessing pays (P578, P124).
 
@@ -158,7 +158,7 @@
 **For our game.** Let players combine freely and write down each success. After the third time a list with "make five" must be there (09, point 3).
 
 ### 13. The makers, their updates and translations
-**What.** P 83 (8 %), N 3 (0 %). 70 P reviews thank the studio for updates, answers and care, 17 for a language of their own. It was strongest before version 1.0 (22 % of the P reviews).
+**What.** P 85 (9 %), N 3 (0 %). 72 P reviews thank the studio for updates, answers and care, 17 for a language of their own. It was strongest before version 1.0 (23 % of the P reviews).
 
 **Why.** Things came as announced and often: Chinese three days after the start (P13, P23), a mended co-op save sent back by mail after 50 hours of play (P289), 21 free additions up to September 2024 (count of the studio, news of 5 September 2024).
 
@@ -168,7 +168,7 @@
 **For our game.** Publish a short road map, keep it, and bring the largest missing language in the first week. A studio that answers is forgiven bugs.
 
 ### 14. Exploring with map and compass
-**What.** P 68 (7 %), N 4 (0 %). The watch shows compass and coordinates; paper maps have to be found, one for each region, and do not show where you are. New regions open with tools: a grappling hook, climbing and diving gear.
+**What.** P 76 (8 %), N 4 (0 %). The watch shows compass and coordinates; paper maps have to be found, one for each region, and do not show where you are. New regions open with tools: a grappling hook, climbing and diving gear.
 
 **Why.** Finding the way is an achievement of the player's own (P489, P635). Many things to find lie off the road.
 
@@ -178,7 +178,7 @@
 **For our game.** Coordinates and landmarks instead of a dot on the map work well, if every place has a silhouette of its own and players may write on the map (missing here: 09, point 24).
 
 ### 15. Building
-**What.** P 68 (7 %), N 13 (1 %). From a lean-to of leaves to houses of mud brick and bamboo, tree houses and floating houses. It is the point of those who stay longest: 13 % of the P reviews with 30 hours and more, 4 % of those with 2 to 10; the median is 63 hours.
+**What.** P 71 (7 %), N 13 (1 %). From a lean-to of leaves to houses of mud brick and bamboo, tree houses and floating houses. It is the point of those who stay longest: 14 % of the P reviews with 30 hours and more, 4 % of those with 2 to 10; the median is 60 hours.
 
 **Why.** You see your work standing in the wild, and with others it becomes a project of its own: P975 is building a road of hanging bridges across the map with a friend.
 
@@ -208,7 +208,7 @@
 **For our game.** Test on the weakest machine named on the shop page, and on a handheld, with large text.
 
 ### 18. Long hours, a second run
-**What.** P 43 (4 %), N 0 (0 %). Players with hundreds of hours who start again, on a harder level, alone after having played together, or without killing. The median is 144 hours.
+**What.** P 48 (5 %), N 0 (0 %). Players with hundreds of hours who start again, on a harder level, alone after having played together, or without killing. The median is 144 hours.
 
 **Why.** Knowledge turns the second run into another game: what was hell becomes a larder (P784).
 
@@ -218,7 +218,7 @@
 **For our game.** A new start needs new places for things. Here they lie where they lay before, and that ends many runs (09, point 23).
 
 ### 19. Difficulty settings and modes
-**What.** P 41 (4 %), N 1 (0 %). Five fixed levels (three until version 1.0) and, since version 1.0, an own mix: natives, big cats, snakes, spiders and sanity can be switched off, and the speed of hunger set. Beside the story there are survival, Spirits of Amazonia and seven short challenges.
+**What.** P 45 (5 %), N 1 (0 %). Five fixed levels (three until version 1.0) and, since version 1.0, an own mix: natives, big cats, snakes, spiders and sanity can be switched off, and the speed of hunger set. Beside the story there are survival, Spirits of Amazonia and seven short challenges.
 
 **Why.** It lets anxious or tired players stay. Some turn every enemy off and just live there (P663, P359).
 
@@ -246,7 +246,7 @@
 **For our game.** A bag as a real object, plus one key that sorts it.
 
 ### 22. Spirits of Amazonia
-**What.** P 22 (2 %), N 1 (0 %). The free second campaign (three parts, January 2021 to March 2022), set before the story: three villages, their trust, their trials. Several find it larger or better than the main story (P455, P564, P606, P457). It is praised by those who stay: 21 of the 22 had played 30 hours or more. The other side: 21 N reviews dislike it (09, smaller complaints).
+**What.** P 25 (3 %), N 1 (0 %). The free second campaign (three parts, January 2021 to March 2022), set before the story: three villages, their trust, their trials. Several find it larger or better than the main story (P455, P564, P606, P457). It is praised by those who stay: 22 of the 25 had played 30 hours or more. The other side: 21 N reviews dislike it (09, smaller complaints).
 
 **Why.** It gives a reason for a lasting base and more places to see (P535, P457).
 
@@ -256,7 +256,7 @@
 **For our game.** People who need help, remember it and open the next region for it are a good engine for a long game. Tasks should tell apart, not only add up points.
 
 ### 23. Something for real life
-**What.** P 17 (2 %), N 1 (0 %). A few players say that the game taught them something, or that it matches what they know from the jungle, the army or a trip.
+**What.** P 23 (2 %), N 1 (0 %). A few players say that the game taught them something, or that it matches what they know from the jungle, the army or a trip.
 
 **Why.** Real plants, real treatments and real mistakes. Others who know the subject find faults (09, point 12).
 
@@ -266,7 +266,7 @@
 **For our game.** Have facts checked by somebody who knows, and let a notebook tell in one line what is true.
 
 ### 24. Keeping animals
-**What.** P 11 (1 %), N 0 (0 %). Capybaras, armadillos and others can be led, penned and bred since 1 August 2022, named since 4 October 2022, and stroking them brings back sanity.
+**What.** P 12 (1 %), N 0 (0 %). Capybaras, armadillos and others can be led, penned and bred since 1 August 2022, named since 4 October 2022, and stroking them brings back sanity.
 
 **Why.** It is the one soft thing in a hard place.
 
@@ -279,29 +279,29 @@
 
 | Point | under 2 h (61) | 2 to 10 h (225) | 10 to 30 h (332) | 30 h and more (369) |
 |---|---|---|---|---|
-| 1. Hard, but it can be learned | 15 % | 34 % | 50 % | 46 % |
-| 2. Survival with depth | 11 % | 26 % | 27 % | 35 % |
+| 1. Hard, but it can be learned | 15 % | 36 % | 52 % | 48 % |
+| 2. Survival with depth | 13 % | 27 % | 27 % | 37 % |
 | 3. The story and its ending | 5 % | 12 % | 31 % | 37 % |
 | 4. Tension and atmosphere | 11 % | 12 % | 25 % | 33 % |
 | 5. The look of the jungle | 11 % | 16 % | 26 % | 29 % |
 | 6. Playing together | 7 % | 15 % | 17 % | 22 % |
-| 7. Wounds, illness and looking at the own body | 3 % | 10 % | 12 % | 17 % |
-| 8. Sound and voices | 2 % | 6 % | 15 % | 13 % |
+| 7. Wounds, illness and looking at the own body | 3 % | 11 % | 12 % | 17 % |
+| 8. Sound and voices | 3 % | 6 % | 15 % | 13 % |
 | 9. Four needs instead of one hunger | 2 % | 6 % | 9 % | 17 % |
-| 10. Set above other survival games | 11 % | 11 % | 11 % | 8 % |
+| 10. Set above other survival games | 11 % | 12 % | 11 % | 9 % |
 | 11. Worth the money | 7 % | 5 % | 12 % | 9 % |
 | 12. Crafting | 5 % | 4 % | 8 % | 12 % |
 | 13. The makers, their updates and translations | 7 % | 7 % | 5 % | 13 % |
-| 14. Exploring with map and compass | 0 % | 2 % | 7 % | 11 % |
-| 15. Building | 0 % | 4 % | 4 % | 13 % |
+| 14. Exploring with map and compass | 0 % | 2 % | 8 % | 12 % |
+| 15. Building | 0 % | 4 % | 4 % | 14 % |
 | 16. The mind that breaks | 0 % | 4 % | 5 % | 8 % |
 | 17. Runs well | 2 % | 3 % | 5 % | 5 % |
-| 18. Long hours, a second run | 0 % | 1 % | 3 % | 8 % |
+| 18. Long hours, a second run | 0 % | 1 % | 3 % | 10 % |
 | 19. Difficulty settings and modes | 2 % | 1 % | 3 % | 8 % |
 | 20. No zombies, only nature | 2 % | 4 % | 3 % | 4 % |
 | 21. Bag and controls | 0 % | 3 % | 2 % | 3 % |
-| 22. Spirits of Amazonia | 0 % | 0 % | 0 % | 6 % |
-| 23. Something for real life | 0 % | 3 % | 1 % | 2 % |
+| 22. Spirits of Amazonia | 0 % | 0 % | 1 % | 6 % |
+| 23. Something for real life | 0 % | 3 % | 2 % | 3 % |
 | 24. Keeping animals | 2 % | 1 % | 0 % | 2 % |
 
 - Up to 10 hours the challenge leads by far, followed by the depth; story, tension, building, crafting and the four needs grow with the time.
@@ -311,60 +311,60 @@
 
 | Point | early access, to 4 Sep 2019 (114) | 1.0 alone, to 6 Apr 2020 (54) | with co-op, from 7 Apr 2020 (819) |
 |---|---|---|---|
-| 1. Hard, but it can be learned | 41 % | 41 % | 43 % |
-| 2. Survival with depth | 31 % | 52 % | 27 % |
+| 1. Hard, but it can be learned | 45 % | 43 % | 44 % |
+| 2. Survival with depth | 31 % | 52 % | 28 % |
 | 3. The story and its ending | 17 % | 39 % | 28 % |
 | 4. Tension and atmosphere | 29 % | 39 % | 22 % |
-| 5. The look of the jungle | 42 % | 35 % | 21 % |
+| 5. The look of the jungle | 42 % | 33 % | 21 % |
 | 6. Playing together | 2 % | 6 % | 21 % |
 | 7. Wounds, illness and looking at the own body | 20 % | 22 % | 11 % |
 | 8. Sound and voices | 13 % | 15 % | 11 % |
 | 9. Four needs instead of one hunger | 13 % | 17 % | 10 % |
-| 10. Set above other survival games | 25 % | 7 % | 8 % |
+| 10. Set above other survival games | 25 % | 7 % | 9 % |
 | 11. Worth the money | 12 % | 9 % | 8 % |
 | 12. Crafting | 14 % | 11 % | 7 % |
-| 13. The makers, their updates and translations | 22 % | 20 % | 6 % |
-| 14. Exploring with map and compass | 4 % | 9 % | 7 % |
+| 13. The makers, their updates and translations | 23 % | 20 % | 6 % |
+| 14. Exploring with map and compass | 5 % | 11 % | 8 % |
 | 15. Building | 6 % | 20 % | 6 % |
 | 16. The mind that breaks | 15 % | 6 % | 5 % |
 | 17. Runs well | 13 % | 4 % | 3 % |
-| 18. Long hours, a second run | 12 % | 0 % | 4 % |
-| 19. Difficulty settings and modes | 1 % | 17 % | 4 % |
+| 18. Long hours, a second run | 12 % | 6 % | 4 % |
+| 19. Difficulty settings and modes | 2 % | 17 % | 4 % |
 | 20. No zombies, only nature | 10 % | 11 % | 2 % |
 | 21. Bag and controls | 6 % | 9 % | 2 % |
 | 22. Spirits of Amazonia | 0 % | 0 % | 3 % |
-| 23. Something for real life | 4 % | 0 % | 1 % |
+| 23. Something for real life | 5 % | 0 % | 2 % |
 | 24. Keeping animals | 0 % | 0 % | 1 % |
 
-Fewer points per review are named later, because the texts became shorter (median length of the P texts: 952 signs in 2018, 303 in 2026). Against that current, the challenge held its share, and playing together came new. The look of the jungle (42 % to 21 %), the comparison with other games (25 % to 8 %) and the makers (22 % to 6 %) fell most. The middle column holds only 54 reviews.
+Fewer points per review are named later, because the texts became shorter (median length of the P texts: 952 signs in 2018, 303 in 2026). Against that current, the challenge held its share, and playing together came new. The look of the jungle (42 % to 21 %), the comparison with other games (25 % to 9 %) and the makers (23 % to 6 %) fell most. The middle column holds only 54 reviews.
 
 ## By language
 
 | Point | English (295) | Chinese (236) | Turkish (48) | Russian (63) | Portuguese (131) |
 |---|---|---|---|---|---|
-| 1. Hard, but it can be learned | 58 % | 19 % | 27 % | 35 % | 45 % |
-| 2. Survival with depth | 34 % | 20 % | 27 % | 27 % | 23 % |
+| 1. Hard, but it can be learned | 58 % | 22 % | 29 % | 38 % | 46 % |
+| 2. Survival with depth | 35 % | 21 % | 27 % | 27 % | 25 % |
 | 3. The story and its ending | 33 % | 12 % | 15 % | 32 % | 27 % |
 | 4. Tension and atmosphere | 30 % | 13 % | 19 % | 22 % | 29 % |
-| 5. The look of the jungle | 30 % | 10 % | 17 % | 29 % | 22 % |
+| 5. The look of the jungle | 30 % | 10 % | 17 % | 29 % | 21 % |
 | 6. Playing together | 18 % | 19 % | 17 % | 13 % | 18 % |
 | 7. Wounds, illness and looking at the own body | 14 % | 9 % | 10 % | 14 % | 9 % |
 | 8. Sound and voices | 16 % | 2 % | 8 % | 17 % | 8 % |
 | 9. Four needs instead of one hunger | 12 % | 7 % | 6 % | 11 % | 5 % |
-| 10. Set above other survival games | 12 % | 5 % | 10 % | 8 % | 12 % |
+| 10. Set above other survival games | 15 % | 5 % | 10 % | 8 % | 12 % |
 | 11. Worth the money | 12 % | 5 % | 8 % | 16 % | 2 % |
-| 12. Crafting | 13 % | 2 % | 6 % | 8 % | 5 % |
-| 13. The makers, their updates and translations | 11 % | 5 % | 6 % | 6 % | 5 % |
-| 14. Exploring with map and compass | 7 % | 2 % | 4 % | 14 % | 5 % |
-| 15. Building | 10 % | 4 % | 2 % | 2 % | 5 % |
+| 12. Crafting | 14 % | 2 % | 6 % | 8 % | 5 % |
+| 13. The makers, their updates and translations | 12 % | 6 % | 6 % | 6 % | 5 % |
+| 14. Exploring with map and compass | 8 % | 4 % | 4 % | 14 % | 5 % |
+| 15. Building | 11 % | 4 % | 2 % | 2 % | 5 % |
 | 16. The mind that breaks | 5 % | 1 % | 4 % | 10 % | 8 % |
 | 17. Runs well | 6 % | 2 % | 2 % | 13 % | 1 % |
-| 18. Long hours, a second run | 7 % | 2 % | 2 % | 2 % | 4 % |
-| 19. Difficulty settings and modes | 5 % | 1 % | 0 % | 3 % | 5 % |
+| 18. Long hours, a second run | 8 % | 2 % | 2 % | 2 % | 4 % |
+| 19. Difficulty settings and modes | 5 % | 1 % | 0 % | 5 % | 5 % |
 | 20. No zombies, only nature | 4 % | 1 % | 0 % | 5 % | 2 % |
 | 21. Bag and controls | 4 % | 2 % | 0 % | 3 % | 0 % |
-| 22. Spirits of Amazonia | 3 % | 2 % | 2 % | 0 % | 0 % |
-| 23. Something for real life | 2 % | 1 % | 0 % | 0 % | 4 % |
+| 22. Spirits of Amazonia | 3 % | 2 % | 2 % | 0 % | 2 % |
+| 23. Something for real life | 3 % | 1 % | 0 % | 2 % | 5 % |
 | 24. Keeping animals | 1 % | 0 % | 0 % | 0 % | 2 % |
 
 Chinese reviews are short and often a joke, so nearly every share is low there; only playing together is as high as elsewhere. Turkish (48) and Russian (63) are small groups.

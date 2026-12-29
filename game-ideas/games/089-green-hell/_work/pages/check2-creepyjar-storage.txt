@@ -1,0 +1,26 @@
+ADDRESS: https://creepyjar.com/en/green-hells-storage-and-transportation-update/
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+**Date:** The Storage and Transportation Update arrives for the PC version of Green Hell on August 28, 2023. The announcement was published August 17, 2023.
+
+**Sled**
+- A heavy-duty transport for objects too big for your Backpack.
+- You can load two different types of Heavy Objects into one Sled.
+- The article gives no materials, capacity, or numbers.
+
+**Elevator**
+- Moves heavy resources to a base's upper floors and Tree Houses.
+- The article describes it as "much easier" than existing transport, but gives no materials, capacity, or numbers.
+
+**Storage constructions**
+- **Shelf:** Universal storage for most Backpack items, except weapons and sticks.
+- **Hanging Shelf:** The first wall add-on, which frees floor space in the house.
+- **Small Storage Basket:** An upgraded Small Stone Stand. Holds Stone, Obsidian Stone, Charcoal, Bone, Plank, and others.
+- **Large Storage Basket:** An upgraded Big Stone Stand. Holds Big Stone, Green Coconut, Mud Brick, and other heavy objects.
+- **Universal Leaf Stand:** Stores both Banana and Palm Leaves.
+- **Universal Log, Stick, and Long Stick Stands:** Also consolidated into single stands.
+- **Bamboo versions:** Every storage construction gets a bamboo variant.
+- **Rope Stand:** Capacity increased. No figures are given.
+
+**Other changes**
+- Storing and removing items takes a single button press each.
+- The animation delay for picking up items is removed.

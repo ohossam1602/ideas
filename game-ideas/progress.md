@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 15 waiting, 1 researching, 10 checking, 15 repairing, 27 done, 0 stuck (2026-12-29 04:31)
+**Now:** 15 waiting, 1 researching, 9 checking, 16 repairing, 27 done, 0 stuck (2026-12-29 04:46)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -98,7 +98,7 @@
 | 086 | Stranded Deep | games/086-stranded-deep | removed |  | 2026-12-25 | Steam 313120; taken off the list by the owner 2026-12-26 |
 | 087 | The Forest | games/087-the-forest | waiting |  | 2026-12-25 | Steam 242760 |
 | 088 | Sons of the Forest | games/088-sons-of-the-forest | waiting |  | 2026-12-25 | Steam 1326470 |
-| 089 | Green Hell | games/089-green-hell | checking |  | 2026-12-29 | Steam 815370; claimed 29.12., began: writing; written 29.12.: 1,988 reviews read whole, 81 pictures, about 108 pages; next: check round 1; check 1: 23 gaps, repair running; check 1: 23 gaps, all mended; next: check round 2 |
+| 089 | Green Hell | games/089-green-hell | repairing |  | 2026-12-29 | Steam 815370; claimed 29.12., began: writing; written 29.12.: 1,988 reviews read whole, 81 pictures, about 108 pages; next: check round 1; check 1: 23 gaps, repair running; check 1: 23 gaps, all mended; next: check round 2; check 2: 10 gaps, repair running |
 | 090 | The Long Dark | games/090-the-long-dark | done |  | 2026-12-29 | Steam 305620; claimed 29.12., began: writing; written 29.12.: 1,995 reviews read whole, 72 pictures, about 114 pages; next: check round 1; check 1: 19 gaps, repair running; check 1: 19 gaps, all mended; next: check round 2; check 2: 9 gaps, repair running; check 2: 9 gaps, all mended; next: check round 3; check 3: 2 gaps, all mended; done 29.12. |
 | 091 | Grounded | games/091-grounded | researching | duet-091-w | 2026-12-28 | Steam 962130; began: writing |
 | 092 | Survival: Fountain of Youth | games/092-survival-fountain-of-youth | removed |  | 2026-12-25 | Steam 1967630; taken off the list by the owner 2026-12-26 |

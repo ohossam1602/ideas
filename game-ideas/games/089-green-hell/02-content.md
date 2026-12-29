@@ -192,7 +192,7 @@ Damage by PinDrop. "Wear": how many hits on wood until it breaks, for a new tool
 | Torch; weak torch; tobacco torch | stick, rope, resin; without resin; with tobacco | 10 | - | - |
 | Bow; bamboo bow | long stick, rope; long bamboo stick, rope | arrow to the head kills | - | - |
 | Arrow; metal arrow | small stick, 2 feathers; plus arrow-head cast and rope | - | - | - |
-| Blowpipe; dart | long bamboo stick, 2 ropes (Pro Game Guides: 1); bamboo stick, fibre, frog venom, one frog for five darts | sleep for three kinds of animal, poison for others | - | - |
+| Blowpipe; dart | long bamboo stick, 2 ropes (Pro Game Guides: 1); bamboo stick, fibre, frog venom, one frog for five darts | sleep for capybara, peccary and tapir, poison for others (Corrosion Hour, before the anteater came); natives only stagger (Corrosion Hour), while the studio says that people too can be made unable to move (April 2023). How an anteater is put to sleep no source says | - | - |
 
 An ore vein has 100 health and gives 2 pieces of ore: two blows of the metal pickaxe, four of the stone one, about fifteen of any axe.
 
@@ -224,7 +224,7 @@ Costs from Mejoress (April 2024) and Bloxodes; where they differ, both. How a dr
 | Fire | Small fire: 6 small sticks, 8 sticks. Campfire: 8 small sticks, 12 (PinDrop 13) sticks, 8 stones, 4 big stones. Stone ring: 8 stones, 4 big stones. Charcoal furnace: 3 bricks. Forge: 5 long sticks, 6 bricks |
 | Water | Collector: 4 long sticks, 4 sticks, 4 ropes, 11 banana leaves. Filter: 2 long sticks, 1 bamboo log, 2 ropes, 3 charcoal, 2 stones. Mud filter with tank: 8 long sticks, 5 bricks, 6 charcoal, 8 stones, 3 big stones, 1 bamboo stick. Shower: 4 logs, 6 long sticks, 4 ropes, 8 bricks, 1 bamboo stick |
 | Food | Dryer (7 places): 7 long sticks, 11 ropes, 11 small sticks, 3 bone hooks. Smoker (3; bamboo 4): 3 long sticks, 6 small sticks, 3 ropes, 3 banana leaves (Bloxodes 4 and 4). Grill rack: 6 long sticks, 2 ropes |
-| Traps for animals | Stone trap: 3 small sticks, 1 big stone, 1 rope. Cage: 6 small sticks, 16 sticks, 4 ropes. Snare: 2 logs, 1 long stick, 8 ropes, 2 sticks. Killer trap: 4 logs, 1 long stick, 7 ropes, 1 stick, 4 small sticks. Fish trap: 27 sticks; large: 50. Prawn trap: 1 bamboo log, 2 ropes. Rod trap: 2 logs, 1 long stick, 4 ropes, 2 small sticks, 1 hook |
+| Traps for animals | Stone trap: 3 small sticks, 1 big stone, 1 rope. Cage: 6 small sticks, 16 sticks, 4 ropes. Snare: 2 logs, 1 long stick, 8 ropes, 2 sticks (Corrosion Hour, 2023: 6 ropes and 8 small sticks more). Killer trap: 4 logs, 1 long stick, 7 ropes, 1 stick, 4 small sticks. Fish trap: 27 sticks; large: 50. Prawn trap: 1 bamboo log, 2 ropes. Rod trap: 2 logs, 1 long stick, 4 ropes, 2 small sticks, 1 hook |
 | Traps for people | Bow trap: 4 long sticks, 5 ropes, 2 sticks, 1 small stick, and an arrow. Spike trap: 12 sticks, 1 small leaf pile |
 | Free house, wood | Frame: 6 logs, 5 long sticks, 4 ropes (TechRaptor in March 2023 still 4, 4 and 4). Wall: 9 long sticks. Doorway: 7. Side doorway: 6. Short wall: 4 sticks, 2 long sticks. Platform: 3 logs, 4 long sticks, 4 ropes (bamboo form read from `008-notebook-platform-materials.jpg`). Platform with notch: 2 logs, 3 long sticks, 1 stick, 3 ropes (same picture). Balcony: 2 logs, 4 long sticks, 6 ropes. Ladder: 2 long sticks, 4 sticks, 4 ropes. Shed: 2 logs, 5 long sticks, 5 ropes. Leaf roof: 16 leaves |
 | Free house, mud | Wall: 8 bricks (N366 counted 9 in 2021). Wall with fireplace: 8. Window wall: 5. Doorway, side doorway, short wall, shed wall: 4 each. Roof: 7; with notch: 5. Mixer: 8 logs, 4 sticks |
@@ -238,17 +238,17 @@ Costs from Mejoress (April 2024) and Bloxodes; where they differ, both. How a dr
 | Where | Drawings |
 |---|---|
 | From the start | hut, small shelters, leaf beds, small fire, stone trap, frames |
-| By taking or making something | mud buildings (mud); forge (iron ore or a brick); spike trap (weak spear); rod trap (fishing rod); frog stretcher (blowpipe or dart); drum (skin of a young tapir) |
+| By taking or making something | mud buildings (mud); forge (iron ore or a brick); spike trap (weak spear); rod trap (fishing rod); blowpipe and darts (bamboo); frog stretcher (blowpipe or dart); animal pen (blowpipe, by a player of August 2022; the first poison dart, by Prodigygamers); drum (skin of a young tapir) |
 | Abandoned village, 46W 26S | dryers, cage trap, campfire, stone ring |
 | Drug lab, 50W 27S | killer trap, grill rack, water collectors, campfire, stone ring |
-| Fishing dock, 51W 19S | water filters, both fish traps |
-| Camp in the bamboo, 52W 17S (Bloxodes 53W 16S) | bamboo smoker; tribal fire starter |
+| Fishing dock, 51W 19S | water filters, both fish traps, campfire, stone ring |
+| Camp in the bamboo, 52W 17S (Bloxodes 53W 16S) | bamboo smoker; tribal fire starter; campfire, stone ring |
 | Western native camp, 47W 17S | weapon rack; tribal fire starter |
 | Lift, 40W 18S | snare trap |
 | Cave by the plane, 40W 24S | log beds |
 | Eastern native camp, 37W 19S | smoker |
 | Anaconda Island, 35W 26S | rod trap, prawn trap, campfire, stone ring |
-| Spirits | collectors and filters: book at the ship; dryers: village of the Mu'agi; smokers: cave at 47W 37S; killer trap: cave at 36W 32S; snare trap: 38W 37S |
+| Spirits | collectors and filters: book at the ship; dryers: village of the Mu'agi; smokers: cave at 47W 37S; killer trap: cave at 36W 32S; snare trap: 38W 37S; cage trap: inside the fence of the friendly village of part 1, near two palms (one player, August 2022; another did not find it there) |
 
 ## Plants
 
@@ -260,7 +260,7 @@ Costs from Mejoress (April 2024) and Bloxodes; where they differ, both. How a dr
 | Plantain lily | white-edged leaves, purple flowers | 2 C, venom -2 | brew venom -4; dressing |
 | Tobacco | tall, pink flowers | - | brew venom -4; dressing |
 | Albahaca | long purple flower on a stem | leaf: food poisoning -2; flower: +1 | brew -3 |
-| Quassia amara | bush with small red flowers | - | brew: fever -15, 10 W |
+| Quassia amara | bush with small red flowers | - | brew: fever -15, 10 W (Bloxodes; other brews give 30 W on PinDrop's list) |
 | Water lily | on ponds | flower 5 C, food poisoning -2 | brew -5 |
 | Monstera | large leaves with holes | fruit 25 C, 15 P, 10 E, 3 S, never rots | flower poisons |
 | Banana | groves, 2 to 5 at once; mind the spider | 25 C each | leaves for roofs |

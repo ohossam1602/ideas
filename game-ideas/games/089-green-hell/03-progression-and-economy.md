@@ -22,7 +22,7 @@ No points, no shop, no money in the game, no levels one buys. What grows: the pl
 
 **Shape of the curve.** Steep at the start, flat after about ten hours. Danger is highest on the first day and does not grow; the player does. That is why the same game is "relentlessly antagonistic" at 4 hours (N868) and one becomes a "forest demon" in ten minutes at 37 (P842).
 
-**Skills** give at most 1.8 times the damage, for two-handed axes 1.5, and spare strength (01, section 13). To reach the top of one needs hundreds of hits; 7.8 % of the players on Steam have (achievement "Making progress"). In reviews skills are seldom mentioned as a reason to go on.
+**Skills** make blows stronger and spare strength (figures: 01, section 13). To reach the top of one needs hundreds of hits; 7.8 % of the players on Steam have (achievement "Making progress"). In reviews skills are seldom mentioned as a reason to go on.
 
 **The kink of the story.** What one builds stays behind, because the way leads on and each new region holds two furnished camps with food (N107). So the largest part of the building game is of no use in the story. Spirits answers this: three villages, each worth a lasting home (P535).
 
@@ -63,7 +63,7 @@ HowLongToBeat was not opened, and Gamepressure gives no figure on purpose. Half 
 
 | Fair | Unfair |
 |---|---|
-| Every death has a cause one could have known (P124, P952; point 1 of 08: P 421) | The needs fall too fast for a day so short (09, point 5: N 205) |
+| Every death has a cause one could have known (P124, P952; point 1 of 08: P 437) | The needs fall too fast for a day so short (09, point 5: N 205) |
 | 21 additions without a price (P142) | Faults that stayed while additions came (09, point 20: N 81) |
 | Levels and an own mix from soft to deadly (P359) | A crash or a doorbell costs hours, since saving is by hand (09, point 9: N 154) |
 | The price in a sale (08, point 11: P 88) | The full price, by 38 N reviews; a second price for the VR game (N428) |

@@ -1,0 +1,21 @@
+ADDRESS: https://www.corrosionhour.com/green-hell-snare-traps/
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+**Green Hell: Snare Trap facts (from the Corrosion Hour article)**
+
+- **Cost:** The article gives no cost in currency or resources. It lists only the crafting materials: 2 Logs, 1 Long Stick, 6 Rope, 2 Sticks, and 8 Small Sticks.
+- **Animals caught:**
+  - Capybara: Common
+  - Peccary: Common
+  - Tapir: Uncommon
+  - Each can be used as a protein source, fat source, for bones, or as livestock.
+- **Alive or dead:** The trap catches animals alive by suspending them by a leg with a slipknot. Attacking a caught animal kills it so it can be harvested. The article says it is "the only trap capable of capturing medium animals alive," and the Bamboo Blowpipe is the only other live-capture method.
+- **How to set it:**
+  - Build it on clear, flat ground.
+  - Place it in a narrow pass, such as a river crossing, log bridge, or cave entrance, or along an animal path.
+  - Setting it near your animal pen reduces how far you must carry live animals.
+  - Bait type does not affect the capture rate.
+  - You can drive animals into the trap by throwing rocks.
+  - Keep a blade on hand to cut a captured animal loose for transport.
+- **Blueprint location:** The prototype snare is at coordinates 40W and 19S, just outside the elevator cave. Add its blueprint to your notebook before crafting.
+- **Dates:** Published May 8, 2023; last modified June 5, 2023.
+- **Game version:** Not stated. The article only mentions the animal husbandry update added by Creepy Jar.

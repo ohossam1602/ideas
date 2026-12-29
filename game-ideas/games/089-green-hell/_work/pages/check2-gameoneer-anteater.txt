@@ -1,0 +1,39 @@
+ADDRESS: https://gameoneer.com/green-hell-introduces-new-animals/?page=login
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+**Source:** Gameoneer (gameoneer.com), "Green Hell Introduces New Animals". The byline dates it April 18, 2024, but the metadata gives a publish date of April 17, 2024 (23:12 UTC).
+
+**Giant anteaters**
+- Typically found near anthills.
+- Use their claws to defend themselves when threatened, dealing serious damage.
+- Can be tamed. An embedded tweet says, "You may tame it, but you can't break its savage spirit."
+- Can be bred and fed at the new feeding trough.
+
+**Anthills**
+- Previously used for gathering ants, or they injured the player if not spotted in time.
+- Now they also lead to anteaters.
+- Players can destroy them, but a new dirt mound spawns nearby, so they can't be removed permanently.
+
+**Armadillos and three-banded armadillos**
+- Added to the breeding list alongside giant anteaters.
+- Need to be fed to breed.
+- Eat insects from the feeding trough.
+
+**Breeding**
+- An earlier animal husbandry update allowed breeding of certain species. This update adds three more.
+- Breeding animals must be fed.
+
+**Composter**
+- A new buildable that also works as a trash can for leaves, spoiled food, and rotten meat.
+- Produces fertilizer that makes plants grow faster.
+- Attracts insects.
+
+**Insects**
+- Gather around the composter.
+- Can be fed to armadillos and anteaters in the new feeding trough.
+
+**Parrots**
+- Players can keep them by luring them to a parrot nest the player builds.
+- While sitting in the nest, parrots leave feathers and eggs that the player can collect.
+- The article doesn't explain how to lure them.
+
+**Not covered:** animal pens, how to catch anteaters or armadillos, and the number of new buildables. The only numbers given are update #20 and the dates above.
