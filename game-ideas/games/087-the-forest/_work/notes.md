@@ -68,10 +68,16 @@ D01 16/20, D02 18, D03 15, D04 14, D05 19, D06 19, D07 16, D08 14, D09 18, D10 1
 - Pictures: only the 16 store pictures; no picture of the bag, the book, the map, the sinkhole, villages, laboratory, big mutants or any menu.
 - The saved achievements page stops after 26 of 45.
 - The makers' long posts stop after a few hundred lines and point to survivetheforest.com and Facebook, not opened: item list, recipes and costs in 02 have gaps.
-- Not found: age rating, length of a day in minutes, cave numbers, costs of most buildings, gamepad and PS4 buttons, crouch key, composer (only a guess), press texts.
+- Not found: age rating, length of a day in minutes, cave numbers, costs of most buildings, gamepad and PS4 buttons, composer (only a guess), press texts; since the first repair also: length of the waiting time between two sleeps, time a plant needs, how much most stores hold, parts of the incendiary spear.
 - 150 remainders of cut reviews were not read (under 90 characters, forms, copies, pasted recipes); all others were.
 - Three titles of search results stand in quotation marks in 00, 08 and 12; `gm quotes` lists them because no page is saved.
 - Facts about other games in 10 come only from reviews of The Forest; their own manuals were not used.
 
 ## State at the end
 - 00 to 12, images and index done; `gm check 087` shows no gap; `gm quotes 087` looked at.
+
+## First repair (2026-12-29)
+- Report checks/087-1.md: all 14 gaps and the small things mended, 37 rows put in with fixes.py after testing, three of them then reworded (skin rack against N560; keycard clue; garden rules moved from 01 to 02).
+- New: 01 "The plain rules in one table", "What is used up and what lasts", sleep rules, joining; 02 "Storing", "Gardens and cages"; 03 fixed limits; 07 keys C (save), Esc, F, Z, X.
+- Searched in all languages (script tmp/rp.py: regex over whole reviews; posts by awk): sleep, wear and repair, gardens, storage, food, difficulty, death, co-op, keys, keycard, worm, carrying limits.
+- No WebSearch used (the questions are not answered by titles). Tools: tmp/edit1.py to edit4.py hold the replacements.

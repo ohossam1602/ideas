@@ -7,23 +7,26 @@ Only what the saved texts name. The full list was looked for on other sites; non
 | Key | Action | Source |
 |---|---|---|
 | W A S D, mouse | walk, look | N478, N9 |
-| Left mouse button | hit, throw, shoot | N297, P253 |
+| Left mouse button | hit, throw, shoot, row | N297, P253, N773 |
 | Right mouse button | block; aim spear or bow | P253, P282; news, 2014-06-16 |
-| Shift | run | P282, P627 |
+| Shift | run; faster on a rope (P220); held while standing still it also eats stamina (N629) | P282, P627 |
 | Space | jump; skips the opening scene | P627, P640 |
-| E | pick up, use, fill in a building part; **hold** to eat or drink | news, 2015-07-29; N318 |
+| E | pick up, use, fill in a building part, let go of a rope and catch it again (P220). **Hold** to eat or drink; at the drying rack a tap puts the meat into the bag, holding eats it; small stones take half a second of holding | news, 2015-07-29, 2016-08-18, 2017-11-18; N318, N520 |
 | I | bag | P253, N478 |
 | B | survival book | P253, P596 |
-| L | lighter; also lights torch, bottle, arrow | P253; news, 2015-09-02 |
+| L | lighter; also lights torch, bottle, arrow. One player of 2022 lights the arrow by holding **F** (P630) | P253, P282; news, 2014-12-01 |
 | Q | walkie-talkie | news, 2014-12-01; P212 |
-| R | change arrows; change the kind of store or seed | P282; news, 2017-03-23, 2016-08-18 |
-| C | in building: remove a ghost, fill corners by itself | news, 2014-07, 2015-02-25 |
+| R | change arrows; change what is put into a store, fire or garden; switch to the larger form of a log or stone holder | P282; news, 2017-03-23, 2016-08-18 |
+| C | save, beside a shelter or bed (N461, 2020); in building: remove a ghost, fill corners by itself | news, 2014-07, 2015-02-25 |
 | G | put down or give | P640 |
+| Esc | menu, way out of the game | N773 |
+| Z | something at a shelter, probably sleep (guess: a player writes "build a temporary shelter, press Z", translated) | P517 |
+| X | the hidden way at the bottom of a lake, by one player (perhaps an own setting) | N744 |
 | 1 to 4 | quick places on the backpack | P640, P718 |
 | Tab | player list, kick and ban for the host | news, 2015-09-18; P298 |
 | Enter | text in co-op | news, 2014-11-10 |
 | F1 | console, after typing `developermodeon` | P493 |
-| Crouch | exists; the key is not named in the sources | news, 2014-10-08 |
+| Crouch | sneak, hide in bushes: Ctrl (one review, N508) | news, 2014-10-08 |
 
 **Gamepad.** Partly supported by the store's own mark. Added in version 0.18, reworked in 0.46, 0.45 and 0.70 (snapping cursor in bag and book, rumble, finer aim; news). The buttons are not found.
 
@@ -55,9 +58,10 @@ View angle, motion blur, colour treatment ("modern" and others), brightness, con
 
 ## Saving
 
-- Only in a shelter, bed or the like that you built, or on the yacht. Several slots since version 0.19.
-- No saving by itself; a crash costs everything since the last one (N313, N973).
+- Only in a shelter, bed or the like that you built, or on the yacht; by hand, with a key of its own, without having to sleep (news, 2014-08-27). Not on a houseboat (P253, N363). Several slots since version 0.19.
+- No saving by itself; a crash costs everything since the last one (N313, N592, N973). Only a server of one's own saves automatically (news, 2018-02-01).
 - Not behind the laboratory door (news, 2016-12-15).
+- The files lie in `AppData\LocalLow\SKS` and in the registry under `HKCU\Software\SKS`; whoever changes the computer for a co-op game must carry both over by hand (N955).
 - Co-op: see 01. Guests' files lie on their own PC only, the host's also in Steam's cloud (P298).
 - A guest who saved near the end could not go on alone without the host (N110, N886).
 
@@ -77,7 +81,7 @@ None as such; see the part on how the game teaches in 01.
 | Dark scenes | sliders exist, not enough for all |
 | Fear of spiders | no switch; one player with that fear froze before the many-legged women (N451) |
 | Violence and nakedness | no switch found |
-| Subtitles | nothing is spoken; menus and book stand in 16 languages; whether the found papers are translated is not found |
+| Subtitles | hardly anything is spoken (see 06), whether those lines have subtitles is not found; menus and book stand in 16 languages; whether the found papers are translated is not found |
 | Colour blindness | not found |
 
 ## What is clumsy

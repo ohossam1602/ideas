@@ -65,7 +65,7 @@ Almost no signs hang in the picture. Bag, book, map and list are things held in 
 
 ## Places as told stories
 
-The yacht is the best example that can be shown (004): teddy, child's drawings, model ship, a magazine called Yacht, one bottle, nobody. Reviews describe the same method elsewhere: bodies pinned up with tennis rackets and balls (P49, P129), old tents by colour of their time (P982), pairs of skeletons at the foot of the shaft (P763), nurseries in the laboratory (P339).
+The yacht is the best example that can be shown (004): teddy, two blank sheets of paper, model ship, a magazine called Yacht, one bottle, nobody. Reviews describe the same method elsewhere: bodies pinned up with tennis rackets and balls (P49, P129), old tents by colour of their time (P982), pairs of skeletons at the foot of the shaft (P763), nurseries in the laboratory (P339).
 
 Section 7 of our rules: cut-up bodies as decoration and naked figures. Blood and horror are fine for us, nakedness is **not for ours**. Replacement: hides, bark plates, clay, woven masks; the tribe's rank is then even easier to read.
 

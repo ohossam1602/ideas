@@ -21,7 +21,7 @@ Examples: thrown into the air by a log cart (N251), stuck in walls (N900), build
 
 ### 3. The base is not needed, and is smashed
 **How often:** 45 of 1,000 (5 %) by a strict list, 18 of 20; in the reading it was the most fully argued point of long reviews (N306, N367, N777, N910, N950 and some thirty more).
-**Why:** everything for the story lies in caves; food comes from suitcases; there is little to store; a big base draws more and worse enemies, who break it while you are away. A tent, a house on water or the plane's roof is better (N306, N317, N450).
+**Why:** everything for the story lies in caves; food comes from suitcases; there is little worth storing (N777), and no chest for it: each store takes one kind only, a cupboard 12 things (12 of 1,000 negative reviews, list S01; N545, N752, N773, N837, N941); a big base draws more and worse enemies, who break it while you are away. The smallest hut (N317, N450), the plane's roof (N306) or a house on water (P282, N301) does better; N450 finds even water and tree houses worthless.
 **Quote:** "building a base is almost totally pointless" (N777)
 **For a new game:** the base must do something for the journey: rest, craft, light, warmth, news, people.
 
@@ -39,7 +39,7 @@ Examples: thrown into the air by a log cart (N251), stuck in walls (N900), build
 
 ### 6. Nobody tells you anything
 **How often:** 60 of 1,000 (6 %); 14 of 20.
-**Why:** no lesson, vague list, hidden systems (tribes' mood, red paint, stews), key things in unmarked places. Many alt-tab to a guide (N961, N585, N351).
+**Why:** no lesson, vague list, hidden systems (tribes' mood, red paint, stews), key things in unmarked places. The best example is the keycard: the photo of a dead body with the card in its hand lies on the ground right before the door that asks for it (N608), while the card is in a cave on the other side of the map (N896, N924). N883 had met a hint earlier but did not see that it meant another cave; N970 found nothing to go by but a task, "explore the wet cave", and "a meaningless picture of a random tree with an X on it". Many alt-tab to a guide (N961, N585, N351).
 **Quote:** "These hidden mechanics are cool and interesting, but they might as well not exist" (N351)
 **For a new game:** hide solutions, not rules. Clues must stand before the obstacle, not at it.
 
@@ -57,8 +57,8 @@ Examples: thrown into the air by a log cart (N251), stuck in walls (N900), build
 
 ### 9. Death costs too much
 **How often:** 26 of 1,000 (3 %); 14 of 20.
-**Why:** back to the plane, pack lost, map white, body values at the start; far bases are then cut off; a lost climbing axe can close the story (N799, N722, N973, N313, N758).
-**Quote:** "When you die the game wipes your map and your passenger list." (N313)
+**Why:** back to the plane, pack lost, map white, body values at the start; far bases are then cut off; a lost climbing axe can close the story (N799, N722, N973, N313, N758). Since version 1.08 the passengers already found at least survive a death in co-op (news, 2018-06-08).
+**Quote:** "When you die the game wipes your map and your passenger list." (N313, May 2018; the list was mended a month later)
 **For a new game:** a loss, yes; never knowledge already earned.
 
 ### 10. Wood, wood, wood
@@ -127,7 +127,7 @@ Examples: thrown into the air by a log cart (N251), stuck in walls (N900), build
 - **The empty snow:** hours of fur hunting for nothing there (N335, N451, N536, N950).
 - **Language list:** a label for traditional Chinese that named a country angered many (N432 with 552 helpful votes, N469, N506); a player from the other side was pleased by it (P317).
 - **Cruelty to animals:** the struggle of the dying animal shown at length (N921).
-- **Sleep that will not come** because of its own clock (N629, N533, N1000).
+- **Sleep that will not come** because of its own clock, which is shown nowhere, and waking in the middle of the night (N436, N533, N629, N837, N933, N955, N965, N1000).
 - **Climbing ropes, cooking without a sign when done** (N933, N540, N605).
 
 ## Updates that made it worse, by the review history

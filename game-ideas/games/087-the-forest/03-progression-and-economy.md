@@ -39,9 +39,9 @@ The world rises with the days whether you are ready or not (table in 01). A Japa
 | Stones | ground | 5, with bag 10 | a fire pit takes 7 (N682) |
 | Leaves | bushes | 120 and more (P627) | plenty |
 | Sap | trunks, collector | not found | glue for upgrades and repair |
-| Cloth | suitcases, villages | not found | rope, armour, torches |
+| Cloth | suitcases, villages | about 100 (N560) | rope, armour, torches |
 | Feathers | shot birds, bird house 10 a time | not found | scarce until bird houses stand; P627: seven are enough |
-| Skins | hunting, traps | armour 10 (news, 2018-08-16) | raccoon is the bottleneck of the warm suit (N793) |
+| Skins | hunting, traps | lizard and stealth armour, ten pieces of each (news, 2018-08-16) | raccoon is the bottleneck of the warm suit (N793) |
 | Bones | burnt bodies | not found | armour, spears, fences |
 | Teeth | enemies hit in the face | not found | upgrades |
 | Coins, watches, circuit boards, tape | suitcases, camps, containers | not found | bombs |
@@ -50,6 +50,10 @@ The world rises with the days whether you are ready or not (table in 01). A Japa
 **Pace.** A log hut of the simple kind took one player 22 trees and 45 trips (N748). "Grind" and its relatives stand in 41 of 1,000 negative reviews; 15 of 20 looked at meant it as a complaint (see 09-10). In co-op the same work is shared and turns into fun: a houseboat in "a matter of 2 minutes" with chainsaws (P477).
 
 **The leak.** Suitcases, the plane and the yacht fill again when a save is loaded (N319, N449, P345). Food is then never short, and farms, traps and drying racks lose their purpose. In reviews this comes up on both sides: as a tip (P345) and as the reason why survival feels empty (N131, N319, N449, N661, N948).
+
+**The limits are fixed.** Each thing has its own number, and an empty bag does not make room for more of another (N540, N752, N773). Named besides the table: rope 3 and booze 5 (N545), medicine 5 (N540), four pieces of each meat (P477). Bags sewn from skins raise single numbers: sticks +10, stones +5, arrows +20 (P282). At home there is no general chest (02, "Storing"), so wealth cannot be heaped up.
+
+**What costs nothing.** Weapons and tools never wear out (N527, N536, P326). A good axe is a gain for ever and nothing drives the player back to the forge; only armour, arrows, light and food are a running cost. N536 draws the conclusion that making simple weapons is pointless.
 
 ## Rewards
 
