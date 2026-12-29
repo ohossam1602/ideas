@@ -162,3 +162,7 @@
 ## Searches (10 of 12 used, 2026-12-29; only titles and addresses are shown, no page opened)
 - titles worth: guided.news "All Endings + Secret ORC Lab & Director Schmector Boss Fight"; tvtropes title quote "All that really matters is that we make the most of the time that we have together..."; gamespot "Mountains out of molehills", early access review "Little acorns"; opencritic 13730; windowscentral "The road to release with game director Adam Brennecke"; gematsu "Grounded coming to PS5, PS4, and Switch on April 16"; windowscentral "final content update and a physical collector's edition"; vgtimes "37 achievements (Xbox)", gamerguides "46 trophies"; shacknews "PC keybindings and controls"; itemlevel "All 5 Lab Entrance Locations"; digitaltrends etc.
 - Pictures: 72 kept (keep.txt, images/index.md written 2026-12-29).
+- Searches 11 and 12 (2026-12-29, last ones): soundtrack/composer -> steam app 2161390, deezer albums 795890221 (2025, Obsidian) and 352796397 (2022, Microsoft Studios Music), "grounded composer explains how the game s music was made to captivate and frighten you" (title only, copy site), mobygames credits; age rating -> esrb.org/ratings/38676/grounded, /39909/grounded-fully-yoked-edition, letsplayindex video on PEGI (titles only, marks not readable).
+
+## State 2026-12-29 (second session)
+- Files 00 to 11 written and quote-checked; 12 next, then gm check, reread, savepart.

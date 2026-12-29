@@ -112,7 +112,7 @@ Short and coloured by meaning: ice splinters for mint (`068-ice-staff-at-night.j
 
 ## Signs of the time
 
-The year is about 1990: thick monitors with green script, cassettes, milk cartons with missing children, muscle toys, and brands that are parodies, not real ones ("Punch-O", "Billy Hogs"). Many players over thirty say: this was my childhood (08-4). Toys as statues do three jobs at once: joke, landmark, climbing frame (`048-frog-figure-in-the-mud.jpg`, `052-cram-bomb-stone-and-toy.jpg`, `050-toy-revolver-in-the-dark.jpg`).
+The year is about 1990: thick monitors with green script, cassettes, milk cartons with missing children, muscle toys, and brands that are parodies, not real ones ("Punch-O", "Billy Hogs"). Many players over thirty say: this was my childhood (08-2). Toys as statues do three jobs at once: joke, landmark, climbing frame (`048-frog-figure-in-the-mud.jpg`, `052-cram-bomb-stone-and-toy.jpg`, `050-toy-revolver-in-the-dark.jpg`).
 
 ## What an artist can take home
 

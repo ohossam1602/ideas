@@ -22,10 +22,10 @@ The mark ° behind a name means: we translated it from a review in another langu
 | Voices | English and, since version 1.4, Japanese | Steam; news, 2024-04-05 |
 | Languages | 16 for texts. No Ukrainian, which is asked for often; players made their own (P447) | Steam, 2026-12-25 |
 | Price | 39.99 US dollars; 15.99 in the winter sale of 2026. During early access 29.99 | Steam, 2026-12-25; news, 2022-09-21 |
-| Add-ons | One is listed (number 2161390). Since October 2022 the soundtrack of Year 1 and 2 is sold on Steam; that this is the add-on is a guess. Every addition to the game itself was free | Steam; news, 2022-10-05 |
+| Add-ons | One is listed (number 2161390). Since October 2022 the soundtrack of Year 1 and 2 is sold on Steam; that this is the add-on is likely (a search for the soundtrack leads to that number), not proven. Every addition to the game itself was free | Steam; news, 2022-10-05 |
 | Achievements | 45 | Steam |
 | Size on disk | 8 GB asked for | Steam |
-| Age rating | not found (looked in the store text and all news) | – |
+| Age rating | The American board ESRB lists "Grounded" (38676) and "Grounded Fully Yoked Edition" (39909), and a video of the British board about its PEGI mark exists; which marks they gave could not be read | addresses only, no page opened |
 
 ## Platforms
 
@@ -35,7 +35,7 @@ The mark ° behind a name means: we translated it from a review in another langu
 | Xbox One, Xbox Series | same days | The old Xbox One had out-of-memory crashes, treated in many patches (news, 2022-06-08, 2023-07-12, 2024-06-18) |
 | PlayStation 4, PlayStation 5, Nintendo Switch | 16 April 2024, together with 1.4 | news, 2024-04-05; day and PS4 also in a headline of Gematsu (title only) |
 
-Cross-play works between all of them (news, 2024-04-05), with a Microsoft account. There was also a boxed collector's edition (headline of Windows Central, title only).
+Cross-play works between all of them (news, 2024-04-05), with a Microsoft account. There was also a boxed collector's edition (headline of Windows Central, title only); the edition with everything is named "Fully Yoked Edition" (address at the ESRB, title only).
 
 **System asked for on PC:** at least Core i3-3225, 4 GB memory, GTX 650 Ti, Windows 10; better Core i7-7700K or Ryzen 5 1600, 8 GB, GTX 1060 6 GB or RX 470 (Steam). What players measured stands in 07.
 

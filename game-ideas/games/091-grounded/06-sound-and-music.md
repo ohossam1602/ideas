@@ -1,6 +1,6 @@
 # Grounded: sound and music
 
-We could not hear anything ourselves (no video, no page could be opened). What stands here comes from players' reviews (numbers) and from the studio's posts ("news"). The composer's name was not found in our sources (looked for: composer, soundtrack, music, in news and reviews). ° = translated by us.
+We could not hear anything ourselves (no video, no page could be opened). What stands here comes from players' reviews (numbers) and from the studio's posts ("news"). The composer's name was not found (looked in news and reviews, and by a web search that shows only titles): an interview exists whose headline says the music was made "to captivate and frighten you" (title only). ° = translated by us.
 
 ## In short
 
@@ -20,7 +20,7 @@ Sound is a tool in this game, not only mood: the player hears danger before the 
 | Berry lab in the hedge | bows to an old game with fighting toads | P938 |
 | The end | song of Marc Rebillet in the credits, "a completely unexpected cherry on top" | P705 |
 
-**Sold apart:** soundtrack "Year 1 / Year 2" on Steam since October 2022 (news, 2022-10-05).
+**Sold apart:** soundtrack "Year 1 / Year 2" on Steam since October 2022 (news, 2022-10-05). Two albums lie on Deezer, one of 2022 by Microsoft Studios Music and one of 2025 by Obsidian Entertainment (titles only).
 
 **Other voices:** "Music is nothing special" (P618). One switches all sound off and enjoys the game more (N68).
 
