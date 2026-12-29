@@ -11,7 +11,7 @@ The comparisons below come from players' reviews of This War of Mine; the number
 | Fallout Shelter | cut-open shelter | 8 |
 | The Long Dark | cold, food, loneliness | 6 |
 | 60 Seconds! | family in a shelter, rationing | 4 |
-| Rimworld, Project Zomboid, Valiant Hearts, Beholder, Mark of the Ninja | see below | 4 each |
+| Rimworld, Project Zomboid, Valiant Hearts, Mark of the Ninja (and Beholder with 3: its fourth word hit, P201, is only the plain word "bystander") | see below | 4 each |
 | Papers, Please; Sheltered | see below | 2 each |
 
 (Counts are reviews in which the name stands, found by the word lists in 12.)

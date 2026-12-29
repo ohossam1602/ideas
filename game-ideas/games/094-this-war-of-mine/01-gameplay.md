@@ -108,7 +108,7 @@ There is no tutorial (P39, P514). A new game with the base set goes like this:
 |---|---|---|
 | Crime wave ("Outbreak of crime") | raids nearly every night for some days (P393); around day 10 or 11 in two games, only after day 30 in another | N56, `040-day-card-crime-wave.jpg`, P233 |
 | Fighting flares up | half of the places are closed (P384); N48 speaks of 75% for ten days or so, without naming the cause | P384, N65, N48 |
-| Winter | rain collectors freeze, snow must be melted with fuel, wood is dear, some places are cut off. It came on day 21 (P66) or about day 25 (N416) and lasts only ten days, says N682; it was over about day 37 (N55) or 39 (P294) | P294, P349, P66, N416, N682, N55 |
+| Winter | rain collectors freeze, snow must be melted with fuel, wood is dear, some places are cut off (N223). It came on day 21 (P66) or about day 25 (N416) and lasts only ten days, says N682; it was over about day 37 (N55) or 39 (P294) | P294, P349, P66, N416, N682, N55 |
 | Shortages | the radio tells which goods have become dear | P230, N55 |
 | Peacekeepers announced | the radio says that the United Nations will come within two weeks: the end is near | P296 |
 

@@ -94,7 +94,7 @@ Twelve in the base set (N12, P137), six more with The Little Ones (P375), one wi
 | Malik, Esma, Adem | radio man, wife, son | broadcasting, reporting | | The Last Broadcast |
 | Anja, Ruben, Zoran | museum story | collecting art | | Fading Embers |
 
-Where a cell says "10 to 12", players give no single figure. In the character editor there are also forester, policeman, pharmacist, photographer, psychologist, computer expert and insurance salesman (P382, P283).
+Where a cell says "10 to 12", players give no single figure; nor do they for Bruno and Marin, whose 10 only follows P875's word that most people have about 10. In the character editor there are also forester, policeman, pharmacist, photographer, psychologist, computer expert and insurance salesman (P382, P283).
 
 **Groups that players like or fear.** In January 2015 there were 7 ready groups (N12); a full list of today's is not found. As their start players name the groups in the table below. Good for fighting: Roman, Bruno, Arica (P954). Hard: old Anton with Cveta (P230, P638).
 
@@ -153,4 +153,4 @@ Costs are shown only for the few that sources name.
 
 ## Achievements
 
-59 on Steam, 38 of them rare; Steam shows all as hidden, so names and shares cannot be listed from its page (Steam, 2026-12-25). In 2016 there were 30 (N158), in November 2019 54 (P423). Names that players mention: "Epilogue: All the way..." (five different epilogues, N547), "Note: Helping children" and "Note: Street Art" of the War Child pack (the makers called both mended, news 2016-11-11; the first still did not work for N872 in May 2025; the second is probably the one for finding all the street art, P226), "No more tears" (a child, P192), "Our playground" (toys for a child; 8.3% had it in October 2022, P662). One player needed over 10 runs and all add-ons for everything (N547); the last ones belong to packs outside the Complete Edition (P908).
+59 on Steam, 38 of them rare; Steam shows all as hidden, so names and shares cannot be listed from its page (Steam, 2026-12-25). In 2016 there were 30 (N158), in November 2019 at least 55 (P423 had 54 and lacked only one, the one for the street art). Names that players mention: "Epilogue: All the way..." (five different epilogues, N547), "Note: Helping children" and "Note: Street Art" of the War Child pack (the makers called both mended, news 2016-11-11; the first still did not work for N872 in May 2025; the second is probably the one for finding all the street art, P226; P423 could not finish it in November 2019, because one drawing on the upper floor of an abandoned hut did not count, and says that in stories of your own no drawing counts), "No more tears" (a child, P192), "Our playground" (toys for a child; 8.3% had it in October 2022, P662). One player needed over 10 runs and all add-ons for everything (N547); the last ones belong to packs outside the Complete Edition (P908).

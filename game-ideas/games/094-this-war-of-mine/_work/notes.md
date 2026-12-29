@@ -305,3 +305,5 @@ Merit codes: ANTI war seen by civilians/anti-war message; EMO moral choices, gui
 5. "... wiki locations list characters endings": tvtropes (game, characters), fandom Fading_Embers, mobygames 70551 / 132149, gamepressure.com/thiswarofmine, wikipedia board game, pocketgamer 074438.
 6. "This War of Mine remake Unreal Engine ... 2027": pcgamer.com "12 years after the original and with its themes more relevant than ever anti war game this war of mine is getting a full remake"; gamingonlinux.com/2026/04/11-bit-studios-are-totally-remaking-this-war-of-mine/; gamemeca "11 bit studios Officially Announces Remake of This War of Mine"; multiplayer.it, pcgames.de, invenglobal, kitguru ("reimagined"), allkeyshop.
 7. "... mobile iOS Android ...": apps.apple.com id982175678 (This War of Mine 17+), id1402080820 (This War of Mine: Stories 17+), toucharcade.com/2019/03/27/this-war-of-mine-stories-mobile.
+
+Final state 2026-12-29: third check (checks/094-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.
