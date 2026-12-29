@@ -38,7 +38,7 @@ In July 2020 this was all the story there was: 15 to 60 minutes (N12, N6; 09).
 | Heat ("sizzle") | in the sandbox by day and near the spilled coals | (news, 2021-10-20, 2022-02-01) | shade, antlion suit, a trinket (Insulating Larva Spike), "Fresh" gear |
 | Gas | in the haze and round stinkbugs | (N554, P589) | gas mask; later one can plug the leaking can with chewing gum and the gas is gone for good (P427) |
 
-Kind rules: when a player does nothing for 60 seconds, hunger and thirst fall by 95 % less (since 1.4.7). A cosy base slows both. A pet weevil halves both. All can be changed in a custom game (section 14).
+Kind rules: when a player does nothing for 60 seconds, hunger and thirst sink 95 % more slowly (since 1.4.7). A cosy base slows both. A pet weevil halves both. All can be changed in a custom game (section 14).
 
 Dirty puddle water can be drunk at need, and one eats something with it to bear it (P168); since 0.13 the Charcoal Canteen cleans it (P288, N897). Home-made smoothies heal and strengthen but give no water at all, while a drop of spilled soda gives water, some health and a little food: one player finds that odd (P844).
 

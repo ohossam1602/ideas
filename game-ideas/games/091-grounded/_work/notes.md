@@ -5,6 +5,11 @@
 
 ## Problems and blockers
 - Web pages can't be opened from this computer (network refuses); only saved Steam material and titles of WebSearch results.
+- news.md cuts every post after ~4,000 characters: full patch lists of 0.10 to 0.14 and 1.0 to 1.4 are missing, also costs of recipes, weapon values, full lists of mutations, suits, trinkets, landmarks.
+- achievements.md holds 26 of 45 names.
+- Own misreading found while checking: "tick" as a creature (P340 speaks only of enemies that kill in two hits); row removed from 02. P394 played 519.5 h (not 530).
+- cnt.py broke on two records without a number; mended.
+- Folders 084, 085, 087, 088 had no finished manual to compare with (2026-12-29).
 
 ## Steam facts read (store.md, achievements.md, review-history.tsv, news.md: all 87 posts read 2026-12-28)
 - news.md stays the source; line numbers of the posts: `grep -n "^### " steam/news.md`. Many long posts are cut in the file (~4,000 characters), so patch lists there are incomplete.
@@ -165,4 +170,4 @@
 - Searches 11 and 12 (2026-12-29, last ones): soundtrack/composer -> steam app 2161390, deezer albums 795890221 (2025, Obsidian) and 352796397 (2022, Microsoft Studios Music), "grounded composer explains how the game s music was made to captivate and frighten you" (title only, copy site), mobygames credits; age rating -> esrb.org/ratings/38676/grounded, /39909/grounded-fully-yoked-edition, letsplayindex video on PEGI (titles only, marks not readable).
 
 ## State 2026-12-29 (second session)
-- Files 00 to 11 written and quote-checked; 12 next, then gm check, reread, savepart.
+- All 13 files written, quote-checked, reread; gm check: form complete, no gaps. savepart run at all six points.

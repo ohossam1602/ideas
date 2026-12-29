@@ -25,6 +25,11 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** the player needs no lesson: he knows what a juice box is, so each find surprises twice, by size and by use. Made by hand, each corner has a purpose (P615, P626, P735).
 
+- "I made a huge zipline from one end of the garden to the other", and sailed over the yard "looking at the garden from above" (P974, 89 h)
+- "It is breathtakingly beautiful and the underwater Lab is totally worth exploring." (P40, 35 h, August 2020)
+
+**For our game:** Choose a place everybody knows and show it from a height nobody has. Build it by hand, keep it small, fill every ten steps.
+
 ### 2. The childhood film that one can play
 
 **How often:** counted about 60 of 525; the shrinking film is named in 86 of 996 good reviews (word search).
@@ -32,6 +37,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** "Honey, I Shrunk the Kids" is the first sentence of many reviews (P1, P22, P510, P720); Russian and Chinese players add their own books and films (P142, P205). One grown-up walked outside after a long evening and wanted to cut the grass (P55).
 
 **Why:** a wish that people carry from childhood is fulfilled exactly, without explaining (P862: "makes me nostalgic in a Deja Vu kinda way").
+
+- "Everyone used to have this type of imagination when we were kids, you have to admit that!" (P54, 62 h)
+
+**For our game:** Look for an old wish of children that no game has yet fulfilled, and tell it in one sentence on the shop page.
 
 ### 3. Together with friends and family
 
@@ -41,6 +50,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** tasks for all skills at once (build, cook, fight, look for things), no blood, settings that let weak players in (P746), and fear is funnier in a group (P567 is even a bad review that tells it). Four fits one family.
 
+- "It's easy enough for kids to play, and it's complex and challenging enough for adults to enjoy." (P66, 95 h)
+
+**For our game:** Work for four different characters in every outing: one looks, one carries, one holds the shield, one builds. And a way in without any account.
+
 ### 4. Fear that is fun: the spiders
 
 **How often:** counted 55 of 525; a word for spider in 274 of 996 good reviews.
@@ -48,6 +61,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** the first wolf spider is told like a war story: heard at night, seen too late, run, scream, laugh (P148 with 1,828 thumbs, P541, P247). "Do you want to? Based on a true story" (P541).
 
 **Why:** the player is small and slow, the enemy known and yet too large; sound tells before sight (06). And one can win in the end: the hunter becomes the hunted.
+
+- "No Jumpscare comes even remotely close to the ones in this game." (P552)
+
+**For our game:** Few frightening creatures, each with a sound, a home and an hour. The first victory over one is a scene of its own.
 
 ### 5. Fear that heals: the arachnophobia slider
 
@@ -57,6 +74,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** the player decides the dose himself, step by step, and nobody loses anything of the game by it.
 
+- "I cannot, even if I try to ignore them, stop looking at the ants in this game." (P170, with a phobia of ants)
+
+**For our game:** A slider for what frightens belongs into the very first menu, with a picture of each step.
+
 ### 6. Fights that are learnt, not bought
 
 **How often:** counted 63 of 525; parry and perfect block in 48 of 996 (word search).
@@ -64,6 +85,11 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** each animal has about three moves (P680); who reads them beats a wolf spider with a pebble axe (P574, P654). Compared with Sekiro (P723) and other hard games. "some of the BEST bosses I've encountered in a survival game" (P707).
 
 **Why:** progress sits in the player's hands; stun and the open moment after it reward courage at once.
+
+- "Figure out perfect blocks and you are good to go." (P728, 391 h)
+- "Having perfect block, parry and attack conditions that are simple and fun." (P386, 94 h)
+
+**For our game:** Three moves for each creature, shown clearly, the same on every level of difficulty; numbers may change, rules not.
 
 ### 7. One becomes what one does
 
@@ -73,6 +99,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** the reward tells the story of what one has done, and any day brings one.
 
+- "typically if you do something enough you end up with a mutation to help you do that thing better or easier" (P654)
+
+**For our game:** Habits in place of points; the player reads in the morning what yesterday has made of him.
+
 ### 8. The base
 
 **How often:** counted 70 of 525 with building and comfort; a word for building or base in 327 of 996.
@@ -80,6 +110,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** a house round the oak, a castle of mushroom brick on the house deck, a hut in a can (P827, P114; picture 067). Things look like what they are made of (P951). The coziness meter "rewards you for slowing down" (P953).
 
 **Why:** the plan stands first as a ghost, so one can dream without cost (P170); parts look good together; the base has a use (raids, comfort, storage).
+
+- "establishing a zipline network to any point of the garden - and more" (P500, 77 h, on what building gives)
+
+**For our game:** First the free plan, then the work; parts that show what they are made of; one use of the house that is not defence.
 
 ### 9. Comforts that others should copy
 
@@ -89,6 +123,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** the dull middle part between two good parts is gone.
 
+- "it automatically pulls out what you need when you craft something" (P433)
+
+**For our game:** These four comforts on the first day: making from chests, building from chests, one key for sorting, moving things with their content.
+
 ### 10. Zip lines and flying down
 
 **How often:** about 20 in our notes (P25, P153, P347, P720, P723, P740, P944, P964).
@@ -96,6 +134,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** the yard becomes an own railway net; floating down on a dandelion tuft is pure joy (P25, P153). Planks travel by themselves (P723).
 
 **Why:** the way is something one has built, so even going home is a small triumph.
+
+- "start using ziplines as soon as you get them" (P800, 88 h)
+
+**For our game:** Let the player build his own ways, and let them be seen from far. The first one after one hour, not after ten.
 
 ### 11. Food and water that don't nag
 
@@ -105,6 +147,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** two rings only, food where one walks, better food as bonus and not as duty.
 
+- "Hunger and thirst mechanics is quite realistic too." (P102, 22 h)
+
+**For our game:** Two needs are enough. Food by the way, better food as a present to oneself.
+
 ### 12. A mystery that carries
 
 **How often:** about 40 of 525 praise the story, about as many call it a pretty side matter (P573, P654, P707).
@@ -112,6 +158,11 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** funny on top, dark below; tapes, camps, blackboards; tears at the end (P290, P427). "Memorable characters and a hilariously ridiculous story" (P524).
 
 **Why:** one clear question from the first minute, and one voice that one gets to know.
+
+- "Predictable story, but fun all the same." (P562)
+- "The story is pretty fun, can be corny, but that's kinda the point." (P964, 268 h)
+
+**For our game:** One question on the first screen, one voice that changes, the rest told by things.
 
 ### 13. Many ways to set the difficulty
 
@@ -121,6 +172,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** the group can be mixed; nobody has to stop because of one spider. (The dark side: own settings cost the achievements, 09-14.)
 
+- "you can actually set early on in the game to degrade slowly or faster" (P222, on hunger and thirst)
+
+**For our game:** All switches on one page, for each player apart, without a price.
+
 ### 14. The look
 
 **How often:** counted within point 1; "graphics" is among the first three words of praise in all languages.
@@ -128,6 +183,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** evening light through grass as if through glass (P951), first days spent only looking (P48), runs well on old machines (P48, P840).
 
 **Why:** clear forms, few materials, strong light; no hunt for the last pore.
+
+- "What I think makes it stand out is the visuals." (P34, 186 h)
+
+**For our game:** One strong idea of light (shining through leaves) is worth more than many details.
 
 ### 15. A game that got finished
 
@@ -137,6 +196,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** in a kind of game where many stay half done, an end is a selling point.
 
+- "I can honestly say this seems more polished than any of its main competitors after years of development on day one of its EA." (P18)
+
+**For our game:** Release little, but whole. Tell four dates a year and keep them.
+
 ### 16. New Game+ for the faithful
 
 **How often:** about 20 good words (P680, P717, P723, P735, P811, P817, P827, P856, P875, P934, P955, P961, P988, P990), against a dozen bad ones.
@@ -144,6 +207,11 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** the first loop feels like a new game: other places, creatures with gifts, teleporters; one plays the seventh (P817: over 750 hours).
 
 **Why:** nearly everything may be kept, so one starts strong and the yard answers.
+
+- "I love the NG + system the devs have added." (P811, 376 h)
+- "keep everything you've built, all your weapons and upgrades and start all over" (P767, 574 h)
+
+**For our game:** A second round is worth making if its rules are new; stop when they are used up.
 
 ### 17. Playgrounds and other people's worlds
 
@@ -153,6 +221,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** the material of the game is good enough to be a toy box.
 
+- "Place most terrain pieces and points of interest, down to each individual blade of grass" (P415)
+
+**For our game:** An editor is a gift for a few and a stage for all: only after the main game stands, with a good shelf for finding.
+
 ### 18. Small animals to love
 
 **How often:** about 15 (P262, P270, P285, P619, P720, P938).
@@ -160,6 +232,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** weevils and aphids "are cute"; one names a baby ant after a dog (P938).
 
 **Why:** rest from fear; proof that not every insect is an enemy.
+
+- "It's cute but not childish" (P348, 294 h)
+
+**For our game:** One small animal that can be touched, in the first quarter of an hour.
 
 ### 19. Suited for children
 
@@ -169,6 +245,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **Why:** a grown-up is not bored and a child not left out.
 
+- "For parents looking for a clean game for their kids, this game is a home run." (P22)
+
+**For our game:** No swearing, no blood, a peaceful mode with the full story.
+
 ### 20. A fair price in a sale
 
 **How often:** counted 30 of 525 advise to buy it in a sale; a word for sale in 58 of 996.
@@ -176,6 +256,10 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 **What they say:** up to half off and more several times a year (P707); for 100 hours even the full price is fine (P705, P817).
 
 **Why:** no other costs come after it.
+
+- "I think this game is worth every cent." (P217, 159 h)
+
+**For our game:** One fair price, few and moderate sales, never paid boxes.
 
 ## Which is worth most?
 

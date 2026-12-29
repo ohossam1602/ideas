@@ -79,34 +79,34 @@ What drops from an animal is only written where a source says so; most give a "c
 | Creature | Temper | Where | Behaviour | Use | Source |
 |---|---|---|---|---|---|
 | Aphid | harmless | grass, climbs plants and trees (P607) | flees; makes honeydew | meat, honeydew, shoes; pet | P142, P607, P427; 008, 072 |
-| Gnat | harmless | flies low, wet places | bumps along | meat; pet since 0.14 | P142; news 2022-08-25 |
+| Gnat | harmless | in the air everywhere | flies without a plan and knocks its head on things (P13) | meat; pet since 0.14 | P142; news 2022-08-25 |
 | Weevil | harmless | grass | small herds (P560) | meat; Weevil Shield; pet | P142, P427 |
 | Tadpole, water boatman | harmless | pond | flee fast, slower since 0.5 | meat; fins | news 2020-12-16; P573 |
-| Grub | harmless | below the ground | must be dug out ("Grub hunting is fun", P25) | leather in the old upgrades | P25, P317 |
+| Grub | harmless | below the ground, only round the oak (N642) | must be dug out ("Grub hunting is fun", P25) | needed for drinks (N642); hide in the old upgrades | P25, P317, N642 |
 | Crow | harmless | lands in the yard, flies off | seen from far; lets feathers fall, which vanish after a while | feather arrows, hat (N684); one player followed it a day in vain (N173) | news 2020-08-26; 004 |
 | Red worker ant | neutral | everywhere, hill | carries food home, follows scents, takes from open stores; one that flees calls soldiers (P42) | parts for the carrying suit; eggs | P42, P607; 034 |
 | Red soldier ant | hunter near the hill; in EA only when hit (P151) | hill and surroundings | comes in groups, red eyes when angry | ? | news 2020-09-30, 2020-10-06; 035 |
 | Black worker and soldier ant | as the red ones, stronger | west, sandbox edge | pile up at the edge of the sand by an error (N630) | Black Ant suit | news 2021-10-20; 036, 037 |
 | Fire ant, worker and soldier | hunters (guess) | upper yard | acid eats armour | club, shield, suit, staff; used for nothing else (P615) | news 2023-05-10; P615; 033 |
-| Ladybug | neutral | grass | trots along, kicks and rams | Ladybug suit | P142, P427 |
-| Ladybird and larva | hunters | upper yard | like the ladybug with a new attack | ? | news 2022-02-01 |
-| Bee | neutral, hunter at the hive | flowerbed, picnic table | flies, stings, flees when hurt | Bee suit, Stinger Spear | news 2021-01-28; 043 |
+| Ladybug | neutral | grass | trots along; angry it kills in two hits (N2) and is a terror at night (P306) | Ladybug suit | P142, P427 |
+| Ladybird and larva | not said | upper yard | cousin of the ladybug | ? | news 2022-02-01 |
+| Bee | neutral, hunter at the hive | flowerbed, picnic table | flies, stings; mostly without a stinger to take (one in five: N541) | Bee suit, Stinger Spear | news 2021-01-28; 043 |
 | Firefly | neutral | night | light in the dark | head lamp | news 2021-01-28 |
-| Moth | neutral until hit (P516) | upper yard, night | new attack forms (N941) | ? | news 2022-12-08 |
+| Moth | neutral until hit (P516) | not said | an own way of fighting (N941) | ? | news 2022-12-08 |
 | Mite | hunter | early parts of the yard | small and weak, counts with spiderlings and water fleas as light foes with own fight music | ? | P142, P159; news 2021-04-27 |
 | Dust mite | hunter | undershed | in the dark | meat loaf° of mites (P427) | P427, P365 |
-| Larva | hunter | holes, hedge | rolls up and jumps; walks far at night | blade with poison, spike | news 2020-08-26, 2020-09-30 |
-| Orb weaver and young | hunter | webs all over the lower yard | turns to the smell of cooking (P42); its web holds people and insects |  web, silk, fang dagger, Spider suit | P42; 018 |
+| Larva | hunter | holes in the ground | walks far at night, stays close by day | blade with poison, spike | news 2020-08-26, 2020-09-30 |
+| Orb weaver and young | hunter | webs all over the lower yard | turns to the smell of cooking (P42); its web holds people and insects | web, silk, fang dagger, Spider suit | P42; 018 |
 | Wolf spider | hunter | sleeps under the oak, in caves, dry grass | hunts at night, hears from afar (range doubled in 0.6), jumps high, knocks down, poison bite, chains of blows | Spider suit; killing many makes immune to its poison (P654) | news 2021-01-28; P55, P427; 021 |
 | Diving bell spider | hunter | under water | swims after divers | ? | news 2024-06-18; 057 |
 | Spiderlings | hunters | dens, web sacs | in crowds | ? | news 2025-04-17 |
 | Black widow and widowlings | hunter | undershed and a few dens | long wind-up, chain of four, strong poison; calls young | Widow suit | P427, N897; 028 |
-| Stinkbug | hunter | lower yard | gas clouds, charge; a new attack since 0.9 | gas arrows, gas mask. Joke of players: the mask needs the bug, the bug needs the mask (N85, P180) | news 2020-09-30, 2021-04-27 |
-| Green shield bug | hunter | upper yard | as the stinkbug, stronger; not drawn by lure traps | ? | news 2025-04-17; 017 |
-| Bombardier beetle | hunter | grass, haze edge | shoots boiling fluid that burns on the ground | ? | news 2020-09-30 |
+| Stinkbug | hunter | lower yard | gas clouds; a new attack since 0.9 | gas arrows, gas mask. Joke of players: the mask needs the bug, the bug needs the mask (N85, P180) | news 2020-09-30, 2021-04-27 |
+| Green shield bug | hunter | upper yard | kin of the stinkbug; not drawn by lure traps | ? | news 2025-04-17 |
+| Bombardier beetle | hunter | lower yard | shoots boiling fluid that burns on the ground | ? | news 2020-09-30 |
 | Mosquito | hunter | near the pond, flowers | dives, sucks blood, follows blood (P95) | needle that heals; most cursed small foe | news 2021-01-28; 041 |
 | Tiger mosquito | hunter | upper yard | faster and stronger; ten at once in a raid (N642) | ? | news 2022-10-05; 042 |
-| Water flea, spiny water flea | hunters | puddles, pond | float and strike | ? | news 2020-08-26, 2022-12-08 |
+| Water flea, spiny water flea | hunters | puddles, pond | since 0.2.1 they stay in the water | ? | news 2020-08-26, 2020-09-04, 2022-12-08 |
 | Koi | hunter | pond | one giant fish; swallows creatures and people; pushes plants aside | scales for a suit and chairs; for some worse than spiders (P264) | news 2020-12-16; 054 |
 | Antlion | hunter | sandbox | hides under the sand, springs out | suit against heat, greatsword | news 2021-10-20; N248 |
 | Roly-poly | not said | not said | rolls up (guess) | Crusty Roly Poly suit | news 2021-10-20 |
@@ -114,9 +114,8 @@ What drops from an animal is only written where a source says so; most give a "c
 | Termite King | not said | the den (guess) | the "unexpected royal guest" of the update (guess) | pipe organ for the base | news 2022-02-01, 2024-04-16 |
 | Black ox beetle | hunter | upper yard | slow tank: over 100 arrows (P427) | hammer, crossbow | news 2022-02-01; P415 |
 | Scarab | not said | upper yard | "shiny" | ? | news 2022-02-01 |
-| Tick | hunter | ? | kills in two hits (P340) | ? | P340 |
 | Wasp, wasp drone | hunters | eastern upper yard | fly most of the time; drones heal the others (less since 1.2.2) and shout | ? | news 2023-04-25, 2023-05-03; N557, N831; 031 |
-| Infected mite, larva, ladybug, gnat, wolf spider | hunters | haze | glow, burst, shoot spores; the ladybug fights in a truly new way (N931) | fungal growths for bombs | news 2021-10-20, 2022-05-18 |
+| Infected mite, larva, ladybug, gnat, wolf spider | hunters | haze | "unique attacks" that fit the illness; the ladybug fights in a truly new way (N931) | fungal growths for bombs | news 2021-10-20, 2022-05-18 |
 | Earthworm, slug | background | – | named in one list (P142 "worms") | – | P142 |
 | TAYZ.T, ARC.R, RUZ.T | hunters | labs | robots: shock, balls of static; the last ones of their kind in the yard give a golden card for sure | only cards and Brainpower, no material (P938) | news 2021-06-30, 2022-05-18 |
 
@@ -137,7 +136,7 @@ Seven bosses in the first run (P415: two in the story, five free), plus a big Bl
 | Mantis (orchid mantis) | own arena among flowers | lure of rare parts, recipe in a hidden note | fast arms, leap, scream that weakens (can be parried since 1.4.7) | 10 of 10 (P498) | not named in our sources; 029 |
 | Wasp Queen (since 1.2) | below the wasp box | no lure: destroy three to five nests, get the message that the wasps are angry, sleep; a dream shows the way (P944, N750) | 90 % of the time in the air, calls drones that heal her, bombs, poison shots; takes less damage the weaker she is (N557) | 8 of 10 (P498); easier than the infected one (P390) | chunks and heads; perhaps the "Bard's Bow", which calls wasps (guess from news, 2023-05-03) |
 | Infected Broodmother (since 1.2.2) | bottom of the haze | needs parts of the first three bosses (P693) | three lives, mines and eggs, fog; each hit takes away more of the player's armour and healing for the rest of the fight and heals her (P735, N934) | 10 of 10 (P498); fifteen tries (P390) | "Blaster of the Moldy Matriarch", suit, trinket, throne, wall mount |
-| Mant°, the ant-man | Undershed Lab | way of the story | double blow, bombs, slam, calls ants, blows himself up | 0 of 10 (P498) | the way to the scientist; 030 |
+| Mant, the ant-man | Undershed Lab | way of the story | double blow, bombs, slam, calls ants, blows himself up | 0 of 10 (P498) | the way to the scientist; 030 |
 | Director Schmector | north-east lab | find the lab | like the Assistant Manager, lasers go up and down | 0 of 10 (P498) | good ending; last defence far easier (N858) |
 | Black Widow (large) | undershed | on the way, can be passed | see above | easy to read (P427) | Widow suit |
 | Ant queens (since 1.4) | bottom of each hill | gift, no fight | 01, section 12 | – | baby ant, twelve pieces of furniture |
@@ -310,7 +309,7 @@ All fresh food spoils, slower on Mild (news, 2020-09-30, 2021-11-08).
 | Baby black ant (1.4) | same | takes half of the damage away | 20 |
 | Baby fire ant (1.4) | same | 25 % more damage | 20 |
 
-They sleep in small houses, wear armour, can be petted and named, follow, and die like others (more health since 1.4.7: "150%"). "Recover Pets" brings lost ones back since 1.4. Bags from P971. Many players find them in the way (09).
+They sleep in small houses, wear hats (N413), can be petted and named, follow, and die like others (more health since 1.4.7: "150%"). "Recover Pets" brings lost ones back since 1.4. Bags from P971. Many players find them in the way (09).
 
 ## 9. Resources
 

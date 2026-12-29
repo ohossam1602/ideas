@@ -72,7 +72,7 @@ Cross-play works between all of them (news, 2024-04-05), with a Microsoft accoun
 | Story | about 40 hours for two (P978), about 50 alone (P631, N858), 66 to 70 with side roads (P615, P347 for two) | players |
 | Half of the story, alone and without hurry | 73 hours (P473) | player |
 | Everything once (100 % on the report card) | 100 to 180 hours; one says 25 hours more after the end (P390) | players |
-| All achievements | 283 hours (P579), 530 hours (P394) | players |
+| All achievements | 283 hours (P579), about 520 hours (P394) | players |
 | New Game+ | no time named by anyone; creatures grow stronger up to about the ninth loop (P680) | players |
 | The story of July 2020 | 15 to 60 minutes (N12, N6) | players |
 

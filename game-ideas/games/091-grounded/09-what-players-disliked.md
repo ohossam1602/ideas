@@ -47,6 +47,11 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Repaired?** Better since 1.4.5: friends on Steam play without the account. The complaints fell but did not end: 122 of the last 240 bad reviews (June 2025 to December 2026) still name it.
 
+- "Sometimes only one person would get kicked and all people would have to leave because they couldn't get back in alone." (N10)
+- "playing Grounded with your friends will have you struggle with desyncs, crashes, disconnects, and rubberbanding" (N247, 81 h)
+
+**For our game:** Playing together is the first thing to build and the first to test (11-1, 11-2).
+
 ### 2. Crashes and faults
 
 **How often:** about 156.
@@ -54,6 +59,11 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 **What happens:** black screen at the start (above all around 1.0, autumn 2022: N311 and neighbours), end of memory after long play, falling through the ground, weapon knocked away and lost in the earth (N432, N977), creatures in rocks and walls (N115), robot outside his lab so that the story stops (N366), blue tarpaulin that swallows people (P930, P944), chests that change wear (N190).
 
 **Why:** many moving bodies and thousands of parts in one open world; long-lived saves carry old faults on.
+
+- "In the one hour I tried playing this morning, the game crashed 7 times" (N25, 9 h, August 2020)
+- "It still randomly crashes constantly." (N59)
+
+**For our game:** Count the moving bodies and set a limit from the start; every thing the story needs comes back to its place by itself.
 
 ### 3. Fights too hard, unfair, long
 
@@ -65,6 +75,11 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Other side:** 63 of 525 good reviews love exactly this fight (08-6). Those had time to learn the moves and mostly a friend beside them.
 
+- "Enemies are all damage sponges" (N590)
+- "You do barely any damage and everything nearly one shots you." (N211, 75 h)
+
+**For our game:** Two attackers at most, clear signs, one step aside (11-4, 11-5).
+
 ### 4. Too much collecting, repair, waiting
 
 **How often:** about 107.
@@ -75,6 +90,11 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Repaired?** Partly: Super Duper, building from chests, cheaper armour in 1.4.7. For one alone it is still long.
 
+- "Now the game is such a grind fest just to keep armor and weapons repaired it has lost the pure fun of exploration" (N96)
+- "Realistically, this should be called 'Grinded'." (N86)
+
+**For our game:** Prices for one player, repair at home in seconds, no waiting clocks (11-8, 11-9).
+
 ### 5. Lost saves, bases, things
 
 **How often:** about 86.
@@ -82,6 +102,11 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 **What happens:** a fault wipes hundreds of hours (N525: also the copies in the cloud); bags of guests are empty after coming back (N37, N47, N802); pets vanish with their load (N729, P680); a base falls when one foot breaks (N290, N939); shared worlds don't open (N592, N757).
 
 **Why:** several kinds of saving (host, guest, cloud, two accounts) that can disagree. Some "lost" worlds are only hidden by the other login state (P647), but nothing on the screen says so.
+
+- "Had a save where a buddy and i were at the end part of the game and the save got corrupted." (N438, 113 h)
+- "All of that grinding and time-wasting for nothing." (N525, 196 h)
+
+**For our game:** One kind of world, four old copies, a sentence when something is hidden (11-3).
 
 ### 6. Too little for the money
 
@@ -93,6 +118,8 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Repaired?** Yes, by content. After 1.0 the price is a side note.
 
+**For our game:** Never ask a full price for a first chapter (11-27).
+
 ### 7. The game does not say where to go
 
 **How often:** about 56; about 28 good reviews name guides or the word "wiki".
@@ -100,6 +127,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 **What they say:** "Want all the Milk Molars? Google." (N630). Which animal gives which part, which wall needs which axe, how to climb the picnic table, how to wake the Wasp Queen, that there is a good ending at all: nothing in the game says it (N750, P944). A switch in one lab opens a door in another without a word (N750). No compass (N137, N745).
 
 **Why:** the makers trust in curiosity, but the hints are one-time notes that a group overhears. A key thing for the main road lies in a black chest under water that one sees only with a lamp (N941).
+
+- "no real direction in the game that lets you know where to find what you need to do" (N144)
+
+**For our game:** Hide the answer, never the question; a list with empty places from the first hour (11-10, 11-11).
 
 ### 8. Boring, always the same
 
@@ -109,6 +140,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** numbers grow on both sides at once; new places bring stronger relatives of old foes, not new rules.
 
+- "The game, once the world is explored, is just boring." (N69, 46 h)
+
+**For our game:** Every hall brings a new act, not a larger number (11-17).
+
 ### 9. Long ways without fast travel
 
 **How often:** about 32.
@@ -116,6 +151,8 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 **What they say:** ten of thirty hours were running (N632); "run, run, run" (N742, translated). Zip lines need towers of jarring height, and "Spending 5 hours grinding resources to build something to save you 20 hours of running is terrible design" (N858). The teleporter comes only in New Game+ (N616, N745).
 
 **Why:** small bag and far materials force the same way again and again.
+
+**For our game:** Each finished area opens one lasting short cut (11-13).
 
 ### 10. Jumping tests
 
@@ -125,6 +162,11 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** controls made for fighting and collecting, not for exact jumps.
 
+- "Jumping feels awful yet they felt the need to include jumping puzzles" (N644, 65 h)
+- "Good game, with bullshit parkour and bullshit enemies" (N400, 160 h)
+
+**For our game:** Jumping tests only as a side way, with ropes to hold on to; a fall costs seconds, not the way back.
+
 ### 11. Raids on the base
 
 **How often:** about 19 (0.13 in May 2022 was the peak; again in 2025 and 2026).
@@ -132,6 +174,11 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 **What they say:** 112 hours of building gone in ten minutes, twice (N987). No ghost plan remains to build it up again (N282). Even on Mild it is not switched off, only in a custom game without achievements (N541, P660). Mosquitoes come to people who have never met one (N642). Nobody explains why they come (P288).
 
 **Why:** the punishment hits the very thing that players love most, and it comes for things one must do (killing for material).
+
+- "If you kill too many of a type of critter, they'll raid your base that you spent hours building" (N541)
+- "112h of resources completely destroyed entirely in 10 minutes." (N987)
+
+**For our game:** A siege has a date, a use and a limit of damage, and it can be switched off freely (11-15).
 
 ### 12. The last defence and the short end
 
@@ -141,6 +188,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** a new kind of play at the last moment, sized for a group, with loss of all built walls at each new try.
 
+- "It feels like the game ultimately does not want you to beat it on your own" (N984)
+
+**For our game:** The end tests what has been practised, in the size of the group, and thanks for more than half a minute (11-16).
+
 ### 13. Bag too small
 
 **How often:** about 14; in good ones about 8 (P524, P618, P646, P680).
@@ -148,6 +199,11 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 **What they say:** eight kinds of weapons for eight kinds of weakness, but no room for them (P510, N684). Home after each quarter of an hour (N632). More room only by golden molars, which are hidden (N897).
 
 **Why:** the bag is a brake for the length of trips; comfort and content pull against each other.
+
+- "Inventory is tiny and CANNOT be expanded." (N98)
+- "managing 100 items with 20 inv spots just gets old" (N141)
+
+**For our game:** Tools on the belt, stuff in the bag, more room with every chapter (11-14).
 
 ### 14. Own settings cost the achievements
 
@@ -157,6 +213,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** one rule for cheating and for comfort.
 
+- "it turns in to a custom game which you can't earn achievements on" (N10)
+
+**For our game:** Comfort never costs anything (11-26).
+
 ### 15. New Game+
 
 **How often:** about 13, plus about 6 in good ones (P600, P615, P639, P706, P762).
@@ -165,13 +225,22 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** two of four loops have new content, the rest is stretched.
 
+- "NG+ Is awful with barely any changes" (N630, 443 h)
+- "have almost no desire to return to pick up the last three achievements" (N803, 86 h)
+
+**For our game:** New rules or none (11-20).
+
 ### 16. Old animals in new paint
 
 **How often:** about 10, plus P404, P415, P990.
 
 **What they say:** after the wolf spider only four foes have a new way of fighting: antlion, moth, rhino beetle, wasp drone (N941). The rest hits once more or explodes.
 
+**Why:** the fight has one answer (block, hit), so a new coat with more health asks nothing new; and families of insects are cheap to make in several colours (the second half is a guess).
+
 **Other side:** N931 and N592 (both bad reviews) say that even the repainted ones feel different, and name the infected ladybug.
+
+**For our game:** Twelve creatures with twelve rules in place of seventy with ten (11-17).
 
 ### 17. Hated foes
 
@@ -184,6 +253,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** each breaks the rule that the game has taught: wait, block, hit. Flyers don't come near, stacks of weakness punish learning.
 
+- "i just want to be able to play the game and not have my bases destroyed by one invincible wasp" (N582)
+
+**For our game:** Flyers come down, weakness fades, no healing by hitting (11-18, 11-19).
+
 ### 18. Made for four, not for one
 
 **How often:** about 20.
@@ -194,6 +267,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** no scaling, and no helper for the single player.
 
+- "i find it inexcusable that there are multiple perks that are rendered useless if you are playing solo" (N858)
+
+**For our game:** Decide early whether one alone is welcome; if yes, scale and give a companion (11-6, 11-7).
+
 ### 19. Pets in the way
 
 **How often:** 5 bad ones that are mainly about it (N675, N684, N709, N729), about 6 in good ones (P680, P699, P844, P930).
@@ -201,6 +278,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 **What they say:** they push builders off bridges, kick booty through the room, stand in the door, open their bag at the wrong moment, vanish with everything in it.
 
 **Why:** solid bodies that stay too near, one key for two things. Eased by patches in 2024, not solved.
+
+- "Just about everything revolving around pets" is on the list of annoyances of N525
+
+**For our game:** An animal must never stand where the player wants to go (11-21).
 
 ### 20. Lines that repeat
 
@@ -210,11 +291,19 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** few lines for frequent acts.
 
+- "I love the goofy setting and while the characters' voice lines do get annoying" (N85)
+
+**For our game:** Many lines, long rests, one slider (11-22).
+
 ### 21. Sound devices taken over
 
 **How often:** 9 (list in 06).
 
 **Why:** the voice chat grabs the microphone at the start of a group game, unasked.
+
+- "The game forces the headset mode on bluetooth headphones, EVEN IF YOU HAVE A SEPARATE MICROPHONE" (N467)
+
+**For our game:** Touch no device before the player has asked for it (11-23).
 
 ### 22. Building that fights back
 
@@ -224,6 +313,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** free placing and a rule of support that is invisible.
 
+- "The building is super finicky" (N71)
+
+**For our game:** Show what bears what; keep the ghost where it was set (11-24).
+
 ### 23. Heroes without choice
 
 **How often:** about 6 (N2, N10, N201).
@@ -232,6 +325,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **Why:** in a game of sixty hours people want to see themselves.
 
+- "There are four different characters to play and they all have their annoying texts but it's impossible to sympathize with them." (N130)
+
+**For our game:** Own face, own clothes, one habit that matters (11-25).
+
 ### 24. Hunting the last per cent
 
 **How often:** about 10, most by faithful players (P390, P537, P707, P762, P805, N524, N750).
@@ -239,6 +336,10 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 **What they say:** golden cards by pure luck, no list of what is missing, progress only shown after the end; some things of the first run can't be made good (N750: the ant queen's card).
 
 **Why:** chance and blindness in place of a last small adventure.
+
+- "This game lacks the ability to check in on achievement progress" (N435, 170 h)
+
+**For our game:** Show what is missing; nothing by luck alone (11-11).
 
 ## What is missing, in the players' words
 

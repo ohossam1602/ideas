@@ -89,7 +89,7 @@ Six states of one animal (01, section 14) with the same skeleton of attacks: fou
 ## Tools, armour, base
 
 - **Every object shows its recipe.** Acorn chests, leaf roofs, sap glue, stems tied with fibre (`007-hoops-in-a-player-base.jpg`, `066-inside-a-grass-house.jpg`).
-- **Suits are the animals worn.** Jaw as helmet, shell as shoulder (`069-burning-blade-pose.jpg`, `017-orange-bug-with-green-shield.jpg` for the living colours); friends know each other from far by them (`059-three-players-at-the-hedge.jpg`).
+- **Suits are the animals worn.** Jaw as helmet, shell as shoulder (`069-burning-blade-pose.jpg`); friends know each other from far by them (`059-three-players-at-the-hedge.jpg`).
 - **Tasted weapons glow.** Orange ember for spicy, ice blue for mint (`010-hoops-with-mint-blade.jpg`, `070-orange-blade-over-black-ants.jpg`); at night the weapon is the lamp of the fight.
 - **Two looks of base.** Early: green planks with holes through which light and, says one, the wind come (`066-inside-a-grass-house.jpg`; P427). Late: warm brick, wood, carpets, trophies, armchairs of shells (`065-furnished-base-at-the-fire.jpg`).
 - **What fans make of it:** a lit town round the trunk of the oak (`067-big-base-around-the-oak.jpg`).

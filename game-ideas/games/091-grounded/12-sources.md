@@ -4,8 +4,8 @@
 
 - **Steam's own data** (store page, 87 news posts, achievements, review history, reviews) were collected on 25 December 2026 and lie in `_work/steam/` and `_work/reviews/`. All 87 posts were read twice, on 28 and 29 December 2026. The copy cuts each post after about 4,000 characters, so the long patch lists (0.10 to 0.14, 1.0 to 1.4) are only known as far as their first pages. For 0.7 and 0.8 the full list stood only on the studio's website.
 - **Players:** 1,993 Steam reviews with text (997 bad, 996 good), all read whole between 28 and 29 December 2026, long ones from the raw file. Numbers: N1 to N997, P1 to P996. Languages: about 713 in English, 664 in simplified Chinese, 150 in Russian, the rest in some twenty others; translations are ours.
-- **Web pages:** none could be opened; the network of this computer refuses all of them. Twelve web searches were made; they show only titles and addresses. What comes from a title is marked "(title only)" in the text and listed below. No statement in this manual rests on a page that was not seen.
-- **Pictures:** 72 of 78 collected ones: shop pictures of the studio and players' public screenshots; the address of each stands in `images/index.md`. Seen first on 13 overview sheets, 27 of them opened singly to read text on the screen.
+- **Web pages:** none could be opened; the network of this computer refuses all of them. Twelve web searches were made; they show only titles and addresses. What comes from a title is marked "(title only)" in the text and listed below. Nothing beyond such a title is taken from these pages.
+- **Pictures:** 72 of 78 collected ones: shop pictures of the studio and players' public screenshots; the address of each stands in `images/index.md`. Seen first on 13 overview sheets, about 27 of them opened singly to read text on the screen.
 - **What memory says** was left out or stands as "(guess)".
 
 ## Which source for what
