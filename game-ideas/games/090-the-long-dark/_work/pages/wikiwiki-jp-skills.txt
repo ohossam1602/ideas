@@ -1,0 +1,12 @@
+ADDRESS: https://wikiwiki.jp/tld-jp/スキル
+READ ON: 2026-12-29 (as given back by WebFetch, translated from Japanese, not the raw page). Points are cumulative.
+FIRE STARTING: L1 0 chance 40 %; L2 20 55 %, burns 10 % longer; L3 50 65 %, +10 %, no tinder needed; L4 100 75 %, +25 %; L5 200 90 %, +50 %, lighting takes half the time. 1 point per fire lit; "Survive the Outdoors!" 5 h 10 points. From L3 a book as fuel = 100 %.
+CARCASS HARVESTING: L2 15 meat 10 % faster; L3 30 25 %, by hand up to 50 % frozen, hide and gut 10 %; L4 50 30 %, 75 % frozen, 20 %; L5 100 50 %, 100 % frozen, 30 %. Points by amount; "Field Dressing Your Kill Vol. 1" 10 h 10 points.
+COOKING: L2 25 +10 % calories; L3 75 +15 %, smashing a can loses nothing, 10 % faster; L4 150 +20 %, 20 % faster, burns 20 % later; L5 350 +25 %, 30 % faster, no food poisoning or parasites from cooked or processed food. 1 point per cooked raw meat, fish or tea; recipe dishes 1; "Wilderness Kitchen" 5 h 10 points.
+ICE FISHING: L2 10 line breaks 8 %; L3 50 10 % faster, 5 %; L4 150 fish +10 % weight, 20 % faster, 3 %; L5 250 +25 %, 30 %, 1 %. 1 point per fish; "The Frozen Angler" 5 h 10.
+RIFLE: L2 10 critical +10 %, repair +2 %; L3 25 steadier 20 %, critical +15, repair +3; L4 50 30 %, +20, damage +10, +4; L5 100 40 %, +30, damage +20, wear halved, +5. 1 point per hit; "Advanced Guns Guns Guns!" 25 h 10 points (to L5), "Frontier Shooting Guide" 4 h 5 points (to L4).
+ARCHERY: L2 15 sway -25 %, damage +10; L3 40 sway -50, critical +15; L4 75 sway -75, critical +25, bleed-out 25 % quicker, wear -50; L5 125 damage +25, critical +50, bleed-out 50 % quicker, can shoot crouched. 1 point per hit or simple arrow made; "Stay on Target" 5 h 10.
+MENDING: L1 success 50 %; L2 25 65 %, 10 % faster; L3 75 75 %, 15 %, +10 % restored; L4 150 85 %, 25 %, +15, kit wear -25; L5 350 100 %, 40 %, +25, -35. 1 point per success; "A Sewing Primer" 5 h 10.
+REVOLVER: L2 10 recoil +25 %, repair +2; L3 25 struggle +10, recoil +35, +3; L4 50 small aim help, struggle +20, recoil +50, +4; L5 100 wear -50 %, medium aim help, struggle +30, recoil +70, +5. 1 point per hit or shot in a struggle; "Small Arms Handbook" 5 h 10.
+GUNSMITHING: L1 made ammunition 20 % condition, parts back 50 %; L2 15 40, 60; L3 30 60, 70; L4 50 80, 80; L5 100 100, 100. Ammunition at 20 % fires only 20 % of the time. 1 point per bullet or powder batch, cartridge, mended firearm; "Practical Gunsmithing" 5 h 10.
+Books in steps of 1 h, progress kept; stops when a need is empty, too dark or ill.

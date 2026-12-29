@@ -1,0 +1,8 @@
+ADDRESS: https://wikiwiki.jp/tld-jp/難易度
+READ ON: 2026-12-29 (as given back by WebFetch, translated from Japanese, not the raw page)
+Pilgrim: attack only if provoked, plenty of items, slow wear, 5 feats, no cougar. Voyageur: animals other than moose don't appear for the first 24 h; 4 feats. Stalker: more wolves and bears, fewer deer and rabbits, fewer items, clothes in worse state at the start; raw or predator meat = parasite risk; 3 feats. Interloper: colder, few animals, sparse loot, no rifles or revolvers, knives and hatchets forged; 2 feats. Misery: Interloper plus constant outdoor temperatures of -20 to -45 degrees C, sharply less loot, many hostile animals, slower movement; no feats, no revival.
+Calories per hour sleeping / passing time: Pilgrim 37.5/62.5; Voyageur 67.5/112.5; Stalker 60/100; Interloper 75/125.
+Start: Pilgrim large kit (fire things, bandages, medicine, cotton and running clothes, tins, water, bedroll, flare, sewing kit). Voyageur average. Stalker fewer, clothes in bad state. Interloper minimal clothing only, no food, water, matches, bedroll. Misery fixed.
+Misery: five stages; 1 and 5 fixed symptoms, 2-4 random (in the end all); stage 5 stops any recovery. Scurvy with time, cougar (add-on) with time.
+Cheat Death: three revivals on Pilgrim, Voyageur, Stalker, Interloper; Misery none.
+Interloper: no choice of the starting map; calmer areas excluded.

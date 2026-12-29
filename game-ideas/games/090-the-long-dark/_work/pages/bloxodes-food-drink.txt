@@ -1,0 +1,97 @@
+ADDRESS: https://bloxodes.com/wiki/the-long-dark/food-drink and /page/2
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page). 136 entries on two pages. No cooking times, no numbers for the buffs. "poison" = food poisoning risk in bad condition below Cooking level 5.
+Name | Type | kcal | kg | Hydration % | Effects | Notes
+Acorns (Cooked - Large Portion) | Food | 320 | 0.25 | 0 | warms when hot | Base
+Acorns (Cooked) | Food | 100 | 0.03 | 0 | warms when hot | Base
+Airline Food - Chicken | Food | 620 | 0.25 | 5 | vit C 29 %; poison | Base
+Airline Food - Vegetarian | Food | 560 | 0.25 | 5 | vit C 73 %; poison | Base
+Animal Fat | Food | 900 | 1 | 0 | poison risk even at level 5 | TFTFT
+Beef Jerky | Food | 350 | 0.1 | -10 | poison | Base
+Canned Corn | Food | 295 | 0.3 | 5 | vit C 52 % | TFTFT
+Canned Ham | Food | 550 | 0.4 | -5 | - | TFTFT
+Canned Pineapple | Food | 295 | 0.4 | 5 | vit C 56 % | TFTFT
+Carrot | Food | 175 | 0.1 | 0 | vit C 9 % | TFTFT
+Cat Tail Stalk | Food | 150 | 0.05 | 0 | vit C 1 %; never decays | Base
+Cereal | Food | 700 | 0.2 | -10 | - | TFTFT
+Chocolate Bar | Food | 250 | 0.1 | -3 | poison | Base
+Condensed Milk | Food | 750 | 0.25 | 25 | vit C 12 %; poison | Base
+Cooked Potato | Food | 250 | 0.15 | -3 | vit C 24 %; warms when hot | TFTFT
+Cured Fish | Food | 900 | 0.2 | -5 | poison | TFTFT
+Cured Meat | Food | 900 | 0.25 | -5 | no parasites; poison | TFTFT
+Dog Food | Food | 500 | 0.3 | 5 | poison | Base
+Dried Apples | Food | 400 | 0.15 | 0 | vit C 4 % | TFTFT
+Energy Bar | Food | 500 | 0.1 | 0 | vit C 4 % | Base
+Granola Bar | Food | 300 | 0.1 | -5 | vit C 2 %; poison | Base
+Ketchup Chips | Food | 300 | 0.1 | -6 | vit C 5 % | Base
+Maple Syrup | Food | 850 | 0.3 | 0 | - | Base
+Military-Grade MRE | Food | 1750 | 0.5 | 5 | vit C 65 %; poison | Base
+Peanut Butter | Food | 900 | 0.5 | -5 | poison | Base
+Pickles | Food | 650 | 0.6 | 5 | vit C 50 % | TFTFT
+Pinnacle Peaches | Food | 450 | 0.5 | 20 | vit C 56 % | Base
+Pork and Beans | Food | 600 | 0.25 | -5 | vit C 2 % | Base
+Salty Crackers | Food | 600 | 0.1 | -20 | - | Base
+Tin of Sardines | Food | 300 | 0.1 | 5 | vit C 3 %; poison | Base
+Tomato Soup | Food | 300 | 0.25 | 10 | vit C 30 % | Base
+Chocolate Bar (4 Days of Night) | Food | 2500 | 0.1 | - | - | event, over
+Pumpkin Pie | Food | 2000 | 0.5 | -5 | - | event, over
+Bear Meat | raw/cooked, per kg | 900/900 | 1/1 | -5/-15 | parasites on Stalker, Interloper unless cooked at level 5 | Base
+Cougar Meat | raw/cooked, per kg | 850/800 | 1/1 | 0/-5 | parasites as bear | TFTFT
+Wolf Meat | raw/cooked, per kg | 800/700 | 1/1 | 0/-10 | parasites as bear | Base
+Moose Meat | raw/cooked, per kg | 900/900 | 1/1 | 0/-5 | - | Base
+Venison | raw/cooked, per kg | 900/800 | 1/1 | 0/-5 | - | Base
+Rabbit | raw/cooked, per kg | 500/450 | 1/1 | 0/-5 | - | Base
+Ptarmigan | raw/cooked, per kg | 500/450 | 1/1 | 0/-5 | - | TFTFT
+Burbot | raw/cooked, whole | 1950/1952.5 | 6/4 | 0/-5 | rare | Base
+Coho Salmon | raw/cooked, whole | 1650/1650 | 5.5/3.7 | 0/-5 | vit C 12/9 % | Base
+Goldeye | raw/cooked, whole | 630/720 | 2.1/1.6 | 0/-5 | rare | Base
+Lake Whitefish | raw/cooked, whole | 575/575 | 2.3/1.5 | 0/-5 | vit C 22/16 % | Base
+Rainbow Trout | raw/cooked, whole | 575/575 | 2.3/1.5 | 0/-5 | vit C 20/15 % | Base
+Red Irish Lord | raw/cooked, whole | 930/900 | 3.1/2 | 0/-5 | rare | Base
+Rockfish | raw/cooked, whole | 1500/1462.5 | 5/3.25 | 0/0 | rare | Base
+Smallmouth Bass | raw/cooked, whole | 1500/1500 | 5/3.3 | 0/-5 | vit C 11/8 % | Base
+Big Bass | raw/cooked, whole | 3750/4313 | 15/15 | 0/-5 | - | WM
+Acorn Bannock | Meal | 250 | 0.05 | -3 | acorn grounds, water, cooking oil, flour; fire (skillet optional) | TFTFT
+Acorn Pancakes | Meal | 750 | 0.15 | -3 | acorn grounds, maple syrup, water, cooking oil; skillet | TFTFT
+Bannock | Meal | 200 | 0.05 | -3 | flour, water, cooking oil; fire (skillet optional) | "Base"
+Breyerhouse Pie | Meal | 1700 | 0.3 | -3 | condition, less fatigue, lower max stamina for a while; ptarmigan, rabbit, venison, water, oil, flour; skillet; card: Hunting Lodge, Broken Railroad | TFTFT
+Broth | Meal | 680 | 0.8 | 5 | ptarmigan, water, salt; pot; also rare loot | "Base"
+Camber Flight Porridge | Meal | 1000 | 0.3 | 0 | condition, higher max condition for a while, eases headache; maple syrup, rose hips, peaches, water, oats; pot; card: Main Hangar kitchen, Forsaken Airfield | TFTFT
+Coastal Fishcakes | Meal | 250 | 0.053 | 0 | stamina and carrying capacity for a while; rainbow trout, potatoes, water, oil, salt; skillet; card: Lonely Lighthouse, Desolation Point | TFTFT
+Dockworker's Pie | Meal | 1500 | 0.3 | -3 | condition, higher max condition and carrying for a while, lower max stamina; potatoes, coho salmon, rockfish, water, oil, salt; skillet; card: Last Resort Cannery Workshop, Bleak Inlet | TFTFT
+Home-made Soup | Meal | 600 | 0.25 | 0 | gift of Grey Mother | WM
+Last Resort Soup | Meal | 800 | 0.35 | 6 | higher max condition for a while, less fatigue; potatoes, broth, salt; pot; from the trader | TFTFT
+Lily's Pancakes | Meal | 1000 | 0.15 | 0 | condition, higher max condition for a while, eases headache; acorn grounds, maple syrup, peaches, water, oil; skillet; card: Grey Mother's house, Mountain Town | TFTFT
+Pancakes | Meal | 500 | 0.15 | -3 | maple syrup, water, oil, flour; skillet | "Base"
+Peach Pie | Meal | 250 | 0.1 | 0 | less fatigue, may give headache; peaches, water, oil, flour; skillet | TFTFT
+Pemmican Bar | Meal | 450 | 0.063 | -6 | carry more, stamina, less fatigue; cured meat, rose hips, animal fat, salt; pot or skillet; from the trader | TFTFT
+Porridge | Meal | 350 | 0.2 | 0 | oats, water; pot | "Base"
+Porter's Soup | Meal | 1200 | 0.4 | 6 | higher max condition and carrying for a while, less fatigue; carrots, cat tail stalks, ptarmigan, broth, salt; pot; from the trader | TFTFT
+Prepper's Pie | Meal | 900 | 0.3 | -3 | condition, stamina, higher max stamina, for a short time carry less; acorn grounds, reishi, prepared burdock, water, oil, salt; skillet; card: Stockpile Prepper Cache or abandoned cache on Interloper, Misery | TFTFT
+Ptarmigan Pie | Meal | 250 | 0.1 | 0 | carry more for a while; ptarmigan, water, oil, flour; skillet | TFTFT
+Ptarmigan Stew | Meal | 750 | 0.35 | 3 | better rest, less fatigue; ptarmigan, broth, flour; pot | TFTFT
+Rabbit Pie | Meal | 250 | 0.1 | 0 | carry more for a while; rabbit, water, oil, flour; skillet | TFTFT
+Rabbit Stew | Meal | 750 | 0.35 | 3 | better rest, less fatigue; rabbit, broth, flour; pot | TFTFT
+Ranger Stew | Meal | 1600 | 0.4 | -3 | condition, higher max condition for a while, better rest, less fatigue; venison, rabbit, potatoes, carrots, broth, flour; pot; card: Foreman's Retreat, Ash Canyon | TFTFT
+Rose Hip Pie | Meal | 225 | 0.1 | 0 | less fatigue, may give headache; rose hips, water, oil, flour; skillet | TFTFT
+Stalker's Pie | Meal | 1600 | 0.3 | -3 | stamina, better rest, for a short time carry less; bear, wolf, acorn grounds, water, oil, salt; skillet; card: frozen corpse near Stairsteps Lake, Hushed River Valley | TFTFT
+Thomson Family Stew | Meal | 900 | 0.35 | 3 | stamina, better rest, less fatigue; canned corn, carrots, potatoes, reishi, broth, flour; pot; card: Community Hall, Thomson's Crossing | TFTFT
+Trout Stew | Meal | 750 | 0.35 | 3 | better rest, less fatigue; rainbow trout, broth, flour; pot | TFTFT
+Vagabond Soup | Meal | 550 | 0.35 | 6 | higher max condition for a while, less fatigue; rabbit, broth, salt; pot; from the trader | TFTFT
+Venison Pie | Meal | 325 | 0.1 | 0 | carry more for a while; venison, water, oil, flour; skillet | TFTFT
+Venison Stew | Meal | 900 | 0.35 | 3 | better rest, less fatigue; venison, broth, flour; pot | TFTFT
+Birch Bark Tea | Drink | 100 | 0.1 | 30 | gives condition in sleep; prepared birch bark, water | Base
+Burdock Tea | Drink | 100 | 0.1 | 30 | against food poisoning, infection, dysentery, parasites; prepared burdock, water | Base
+Cup of Acorn Coffee | Drink | 100 | 0.1 | 30 | less fatigue, slower return; acorn grounds, water | Base
+Cup of Coffee | Drink | 100 | 0.1 | 30 | less fatigue, slower return; tin of coffee, water | Base
+Cup of Herbal Tea | Drink | 100 | 0.1 | 30 | better rest in sleep; tea packet, water | Base
+Go! Energy Drink | Drink | 100 | 0.25 | 30 | stamina for a short time, less fatigue, then headache | Base
+Orange Soda | Drink | 250 | 0.25 | 30 | - | Base
+Reishi Tea | Drink | 100 | 0.1 | 30 | against food poisoning, infection, dysentery, parasites; prepared reishi, water | Base
+Rose Hip Tea | Drink | 100 | 0.1 | 30 | against pain; prepared rose hips, water | Base
+Stacy's Grape Soda | Drink | 250 | 0.25 | 30 | - | Base
+Summit Soda | Drink | 250 | 0.25 | 30 | - | Base
+Water (Potable) | Drink | 0 | 1 | 150 | snow melted, then boiled | Base
+Water (Unsafe) | Drink | 0 | 1 | 150 | can give dysentery; snow melted, not boiled | Base
+Ingredients (20): Acorn Grounds 0.2 kg; Acorns 0.05; Birch Bark 0.05; Burdock Root 0.15; Cooking Oil 0.75 (TFTFT; found, trader, or rendered from animal fat over fire); Herbal Tea 0.01; Old Mill Flour 1.5 (TFTFT); Potato 0.2 (TFTFT); Prepared Acorns 0.05; Prepared Acorns (Large Portion) 0.25; Prepared Birch Bark 0.05; Prepared Burdock 0.15 (275 kcal); Prepared Reishi 0.05; Prepared Rose Hips 0.05; Reishi 0.05; Rose Hip 0.01; Running River Oats 0.8 (TFTFT); Salt 0.25 (TFTFT; kitchens, coastal salt deposits, trader); Salt (Bag) 10 (trader); Tin of Coffee 0.01.
+Animal parts (7): Bear Quarter 10 kg, Cougar 4, Deer 5, Moose 10, Wolf 5, Ptarmigan Carcass 3, Rabbit Carcass 3.
+First aid: Caffeine Pills (less fatigue, slower return, headache), Vitamin-C Pills (less scurvy risk, treats scurvy): both from Sutherland at 400 Trust, TFTFT.

@@ -1,0 +1,90 @@
+ADDRESS: https://bloxodes.com/wiki/the-long-dark/tools-weapons and /page/2
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page). 114 entries.
+Name | Group | kg | What it is for | Wear, numbers | Notes
+Hunting Rifle | Weapon | 4 | bolt-action, 10 rounds | 1.325 % a shot | Base
+Barb's Rifle | Weapon | 4.5 | durable .303, 10 rounds | 1.125 % a shot | TFTFT
+Curator's Rifle | Weapon | 4 | long range, 10 rounds | 1.325 % a shot | TFTFT
+Vaughn's Rifle | Weapon | 3 | light, faster action, 10 rounds | 2 % a shot | TFTFT
+Bunker Rifle | Weapon | 1.5 | compact, 10 rounds | 4 % a shot | TFTFT, trader
+Revolver | Weapon | 1.5 | 6 rounds | 1 % a shot | Base
+Forester's Revolver | Weapon | 1.5 | 6 rounds, durable | 0.75 % a shot | TFTFT
+Hunter's Revolver | Weapon | 1.75 | 6 rounds, longer range | 1 % a shot | TFTFT
+Warden's Revolver | Weapon | 1.25 | 6 rounds, light, quick draw | 1 % a shot | TFTFT
+Survival Bow | Weapon | 0.5 | craftable, arrows used again | 2 % a shot | Base
+Bushcraft Bow | Weapon | 0.5 | crafted | 1.6 % a shot; damage +25 % | TFTFT, trader blueprint
+Sport Bow | Weapon | 0.35 | light, more durable | 1.25 % a shot | TFTFT
+Woodwright's Bow | Weapon | 0.75 | crafted at a master workbench | 1 % a shot | TFTFT
+Distress Pistol | Weapon | 0.4 | flare shells, drives predators off | 4 % a shot | Base
+Noisemaker | Weapon | 0.2 | thrown; lures or frightens | damage 50 | Base
+Stone | Weapon | 0.15 | stuns rabbits and ptarmigan, distracts | none | Base
+Shotgun | Weapon | 4 | single-shot break-action, slugs | - | WM
+Bear Spear | Weapon | 4 | braced against the bear; broken 3.75, head 0.5 | - | WM
+Simple Arrow | Ammunition | 0.15 | - | wear per hit: snow 4 %, flesh 24, wood 30, stone or metal 55 | Base
+Fire Hardened Arrow | Ammunition | 0.1 | small game | snow 7.5 %, flesh 47.5, wood 59.5, stone or metal 100 | Base
+Manufactured Arrow | Ammunition | 0.15 | damage +12.5 % | snow 2 %, flesh 12, wood 15, stone or metal 27.5; broken: no use | TFTFT, trader
+Rifle Ammunition | Ammunition | 0.02 | - | - | Base
+Revolver Ammunition | Ammunition | 0.02 | - | - | Base
+Flare Shell | Ammunition | 0.05 | distress pistol | - | Base
+Hunting Knife | Tool | 0.5 | harvest, craft | - | Base
+Improvised Knife | Tool | 0.75 | forged | - | Base
+Survival Knife | Tool | 0.75 | rare trader knife | - | TFTFT
+Cougar Claw Knife | Tool | 0.6 | cutting and defence | - | TFTFT
+Hatchet | Tool | 1.5 | wood, furniture, crafting | - | Base
+Improvised Hatchet | Tool | 1.75 | forged | - | Base
+Hacksaw | Tool | 1 | metal, saplings | - | Base
+Heavy Hammer | Tool | 2 | forge, breaking furniture | - | Base
+Prybar | Tool | 1 | locked containers, car doors | - | Base
+Simple Tools | Tool | 1 | craft and repair | - | Base
+Quality Tools | Tool | 0.75 | craft and repair faster | - | Base
+Woodworking Tools | Tool | 1.5 | furniture; fixed at Last Resort Cannery, Miner's Folly, the Concentrator, Langston Mine entrance | - | Base
+Whetstone | Tool | 0.1 | sharpens blades | - | Base
+Firearm Cleaning Kit | Tool | 0.1 | mends rifle and revolver; trader from 300 trust, not on Interloper, Misery | - | Base
+Sewing Kit | Tool | 0.1 | clothes; trader from 300 trust | - | Base
+Bolt Cutters | Tool | 1.5 | chains, gates | - | WM
+Can Opener | Cooking | 0.25 | opens tins without spilling | - | Base
+Cooking Pot | Cooking | 1 | melts, boils, cooks | - | Base
+Cooking Skillet | Cooking | 1 | cooks | - | TFTFT
+Recycled Can | Cooking | 0.15 | melts, boils, simple cooking | - | Base
+Insulated Flask | Cooking | 0.2 | keeps drinks warm | - | Base
+Cardboard Matches | Fire | 0.005 | common starter | - | Base
+Wood Matches | Fire | 0.008 | rarer starter | - | Base
+Firestriker | Fire | 0.1 | starter without matches | - | Base
+Magnifying Lens | Fire | 0.1 | lights a fire in clear weather outside | - | Base
+Accelerant | Fire | 0.1 | helps the fire catch | - | Base
+Tinder: Tinder Plug, Newsprint, Newsprint Roll, Stack of Papers, Cash, Cat Tail Head | Fire | 0.05-0.1 | tinder | - | Base
+Stick | Fuel | 0.15 | - | - | Base
+Reclaimed Wood | Fuel | 0.25 | also for craft | - | Base
+Cedar Firewood | Fuel | 0.5 | burns shorter than fir | - | Base
+Fir Firewood | Fuel | 1 | burns longer | - | Base
+Coal | Fuel | 0.3 | hot, long | - | Base
+Firelog | Fuel | 2 | long | - | Base
+Book | Fuel | 0.5 | - | - | Base
+Lantern Fuel | Fuel | 0.5 | lamp or accelerant | - | Base
+Storm Lantern | Light | 1 | fuel light, a little warmth | - | Base
+Spelunker's Lantern | Light | 1 | saves fuel, dimmer | - | TFTFT
+Flashlight | Light | 1 | works in the aurora, drives predators off then | - | Base
+Miner's Flashlight | Light | 1.25 | larger battery | - | TFTFT
+Crank Light | Light | 1 | hand crank, no battery | - | WM
+Flare | Light | 0.25 | light, lights fires, keeps wolves away | - | Base
+Marine Flare | Light | 0.25 | short; scares wolves and timberwolves | - | Base
+Torch | Light | 0.3 | light, carries fire | - | Base
+Bedroll | Sleep | 1 | +5 °C | - | Base
+Improvised Down Bedroll | Sleep | 1.1 | +8 °C | - | TFTFT
+Bear Skin Bedroll | Sleep | 3 | +12 °C; may deter wolves | - | Base
+Fishing Tackle | Fishing | 0.02 | hook + line; also sews | - | Base
+Fishing Tip-Up | Fishing | 0.3 | fishes by itself | - | Base
+Lures (simple, acorn, casing, wire) | Fishing | 0.01 | better odds | - | Base; wire TFTFT
+Fishing Bait | Fishing | 0.05 | larger fish | - | Base
+Snare | Other | 0.3 | rabbits | - | Base
+Mountaineering Rope | Other | 5 | marked cliffs | - | Base
+Charcoal | Other | 0.1 | map | - | Base
+Spray Paint | Other | 0.54 | marks | - | Base
+Jerry Can | Other | 3.3 | kerosene | - | Base
+Car Battery | Other | 15 | transmitters; hacksaw -> scrap lead | - | Base
+Can of Gunpowder | Other | 0.5 | ammunition, fire | - | Base
+Handheld Shortwave Radio | Other | 0 | caches and transmitters in an aurora; from the Field 31 Operation Memo, Forsaken Airfield Control Tower | - | TFTFT
+Replacement Fuse | Other | 0.2 | transmitters | - | TFTFT
+Wires | Other | 0.1 | transmitters, lures | - | TFTFT
+Camera | Other | 0 | one per world, control panel in the Weather Station Bunkhouse, Sundered Pass | - | TFTFT
+Travois | Other | 1 | folded sledge | - | TFTFT
+Research books, 0.5 kg each: A Sewing Primer (Mending); Advanced Guns Guns Guns!, Frontier Shooting Guide (Rifle); Field Dressing Your Kill, Vol. I (Carcass Harvesting); Practical Gunsmithing; Small Arms Handbook (Revolver); Stay on Target (Archery); Survive the Outdoors! (Fire Starting); The Frozen Angler (Fishing); Wilderness Kitchen (Cooking).

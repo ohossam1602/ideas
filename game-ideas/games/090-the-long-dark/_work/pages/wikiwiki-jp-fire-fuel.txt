@@ -1,0 +1,7 @@
+ADDRESS: https://wikiwiki.jp/tld-jp/着火剤
+READ ON: 2026-12-29 (as given back by WebFetch, translated from Japanese, not the raw page)
+STARTERS (bonus to chance): cardboard matches +0 % (20 a box), wood matches +5 % (12 a box), firestriker +15 % (about 2 % wear a use, not mendable), magnifying lens +5 % (sunny day only, no wear), flare +5 %, torch +5 %.
+TINDER: plug, cattail head, birch bark, cash 0.05 kg; newsprint, papers -> 2 plugs, roll -> 4.
+ACCELERANT +40 %: accelerant (once), gunpowder 0.10 kg a use, lantern fuel 0.30 l a use.
+FUEL: burn time | temperature | chance: stick 7.8 min | +1 °C | +15 %. Book 18 min | +2 | +35 %. Cedar 60 min | +6 | +15 %. Fir 90 min | +8 | 0. Firelog 120 min | +3 | +7 %. Reclaimed wood 30 min | +3 | -5 %. Coal 60 min | +20 | can't start a fire.
+A fire holds at most 12 hours; warmth capped at 80 °C, only coal goes beyond; forge needs 150 °C or more.

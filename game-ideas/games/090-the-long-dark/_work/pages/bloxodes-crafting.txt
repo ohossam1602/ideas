@@ -1,0 +1,61 @@
+ADDRESS: https://bloxodes.com/wiki/the-long-dark/crafting-recipes and /page/2
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page). 97 recipes on two pages.
+Item | Materials | Where, tool | Time | Notes
+Bandage (2) | 1 cloth | anywhere | 10 min | Base
+Old Man's Beard Wound Dressing | 3 old man's beard lichen | anywhere | 15 min | Base
+Prepared Birch Bark | 2 birch bark | anywhere | 5 min | Base
+Prepared Burdock | 1 burdock root | anywhere | 15 min | Base
+Prepared Reishi Mushrooms | 2 reishi | anywhere | 15 min | Base
+Prepared Rose Hips | 24 rose hips | anywhere | 15 min | Base
+Prepared Acorns | 1 acorns | anywhere | 10 min | Base
+Prepared Acorns (Large Portion) | 4 prepared acorns | anywhere | 1 min | Base
+Acorn Grounds | 4 cooked acorns or 1 large portion | anywhere, heavy hammer | 10-15 min | Base
+Tinder Plug (2 or 4) | 1 newsprint (2), 1 newsprint roll (4), 1 stack of papers (2) or 1 stick (2) | anywhere | 5-10 min | Base
+Torch | 3 sticks, 1 cloth, 0.10 l lantern fuel | anywhere | 15 min | Base
+Fire Hardened Arrow (3) | 5 sticks, 5 crow feathers | burning fire, knife or hatchet | 22-45 min | Base
+Fishing Tackle | 1 hook, 1 line | anywhere | 10 min | Base
+Improvised Head Wrap | 2 cloth | anywhere, sewing kit or tackle | 30-48 min | Base
+Improvised Hand Wraps | 4 cloth | anywhere, sewing kit or tackle | 37 min-1 h | Base
+Improvised Down Bedroll | 1 bedroll, 3 cloth, 10 ptarmigan down | anywhere, sewing kit or tackle | 3-6 h | TFTFT
+Improvised Insulation | 4 cloth, 5 ptarmigan down | anywhere, sewing kit or tackle | 1-2 h | TFTFT
+Carved Figurine (bear, cougar, wolf) | 1 cedar | anywhere, woodworking tools | 4 h each | Base
+Decorative Art (2 designs) | 2 fir, 1 cedar, 1 reclaimed wood | anywhere, woodworking tools | 5 h | Base
+Decorative End Table | 6 cedar | anywhere, woodworking tools | 5 h | Base
+Furniture Workbench | 10 cedar | anywhere, woodworking tools | 4 h | Base
+Hook (3) | 1 scrap metal | work bench | 10-20 min | Base
+Line (2) | 1 cured gut | work bench | 15 min | Base
+Snare | 1 cured gut, 1 reclaimed wood | work bench | 15-30 min | Base
+Simple Fishing Lure | 1 scrap metal | work bench | 15-30 min | Base
+Fishing Lure (acorn, casing or wire) | 1 scrap metal, 1 crow feather, 1 acorns, casing or wires | work bench | 25-50 min | Base; wire TFTFT
+Fishing Tip-Up | 2 sticks, 1 cloth, 1 scrap metal, 1 tackle | work bench | 20-40 min | Base
+Improvised Crampons | 4 scrap metal, 2 cured leather | work bench | 2-4 h | Base
+Survival Bow | 1 cured maple sapling, 2 cured guts | work bench, knife or hatchet | 5-10 h | Base
+Bushcraft Bow | 2 GREEN birch saplings, 2 cured guts | work bench, knife or hatchet | 5 h | TFTFT
+Arrow Shaft (3) | 1 cured birch sapling | work bench, knife or hatchet | 30-60 min | Base
+Simple Arrow | 1 arrowhead, 1 shaft, 3 crow feathers | work bench | 45-90 min | Base
+Rabbitskin Hat | 3 cured rabbit pelts, 1 gut | work bench, sewing kit or tackle | 3.5-5.6 h | Base
+Rabbitskin Mitts | 4 cured rabbit pelts, 2 guts | work bench, sewing kit or tackle | 5-8 h | Base
+Deerskin Boots | 2 cured deer hides, 4 guts | work bench, sewing kit or tackle | 12.5-20 h | Base
+Deerskin Pants | 3 cured deer hides, 4 guts | work bench, sewing kit or tackle | 12.5-20 h | Base
+Wolfskin Coat | 4 cured wolf pelts, 4 guts | work bench, knife or hatchet | 25-50 h | Base
+Bearskin Coat | 2 cured bear hides, 4 guts | work bench, knife or hatchet | 30-60 h | Base
+Bear Skin Bedroll | 2 cured bear hides, 5 cloth, 6 guts | work bench, knife or hatchet | 17.5-35 h | Base
+Moose-Hide Cloak | 1 cured moose hide, 4 guts | work bench, knife or hatchet | 16.7-33.3 h | Base
+Moose-Hide Satchel | 1 cured moose hide, 2 guts | work bench, sewing kit or tackle | 10-16 h | Base
+Bear Hide Rug | 1 cured deer hide, 1 cured bear hide, 2 guts | work bench, quality tools | 8 h | Base
+Travois | 1 cured deer hide, 2 guts, 4 cured maple saplings | work bench, knife or hatchet | 3-6 h | TFTFT
+Cougar Hide Wrap | 1 cured cougar hide, 2 guts | work bench, sewing kit or tackle | 11.7-18.7 h | TFTFT
+Wolfskin Hat | 1 cured wolf pelt, 2 guts | work bench, knife or hatchet | 16.7 h | TFTFT
+Wolfskin Pants | 4 cured wolf pelts, 3 guts | work bench, knife or hatchet | 29.2 h | TFTFT
+Arrowhead (2) | 1 scrap metal | forge, heavy hammer | 1 h | Base
+Improvised Knife | 3 scrap metal, 1 cloth | forge, heavy hammer | 3 h | Base
+Improvised Hatchet | 5 scrap metal, 1 cloth | forge, heavy hammer | 4 h | Base
+Cougar Claw Knife | 1 cougar claw, 3 scrap metal, 1 cured leather | forge, heavy hammer | 3.7 h | TFTFT
+Bullet (6) | 1 scrap lead | ammunition forge | 1 h | Base
+Can of Gunpowder | 1 stump remover, 1 dusting sulfur, 2 charcoal | ammunition work bench | 30 min | Base
+Rifle Ammunition | 1 bullet, 1 rifle casing, 0.01 kg gunpowder | ammunition work bench | 5 min | Base
+Revolver Ammunition | 1 bullet, 1 revolver casing, 0.01 kg gunpowder | ammunition work bench | 5 min | Base
+Noisemaker | 1 recycled can, 1 cloth, 0.10 kg gunpowder | ammunition work bench | 30 min | Base
+FURNITURE WORKBENCH, all with woodworking tools, yield 1:
+Square Table 8 fir 7 h; Round Table 12 fir 9 h; Rustic Table 10 fir 8 h; Coffee Table 6 fir 4 h; Rustic End Table 6 cedar 2 reclaimed 6 h; Rustic Chair 4 cedar 2 reclaimed 4 h; Rustic Stool 4 fir 2 h; Rustic Bench 10 cedar 2 reclaimed 8 h; Dresser 10 cedar 4 reclaimed 8 h; Wide Dresser 16 fir 6 reclaimed 11 h; Rustic Shelf 8 cedar 6 h; Tall Rustic Shelf 10 cedar 8 h; Display Shelf 12 fir 4 reclaimed 10 h; Rustic Closet 18 fir 3 reclaimed 2 scrap metal 9 h; Tall Rustic Closet 24 fir 4 reclaimed 2 scrap metal 10 h; Rustic Cupboard 10 fir 2 reclaimed 1 scrap metal 8 h; Rustic Storage Box 8 cedar 6 h; Rustic Storage Trunk 9 fir 4 h; Mounted Fish (Coho Salmon, Burbot, Rockfish, Goldeye, Rainbow Trout, Red Irish Lord, Smallmouth Bass, Lake Whitefish) 1 fir + the raw fish 4 h each; Wide Display Shelf 18 fir 4 reclaimed 11 h; Rustic Display Shelf 10 fir 2 reclaimed 9 h; Rustic Bed 10 cedar 12 cloth 2 guts 12 h; Work Bench 15 cedar 1 workbench vice 18 h.
+TFTFT: Framed Photo 1 fir + 1 photo 2 h; Meat Curing Box 10 fir 8 kg salt 6 h; Framed Hockey Jersey 2 fir 1 scrap metal 1 jersey 4 h; Quilted Bed 12 fir 10 cloth 6 guts 16 down 20 h; Hide Couch 15 fir 4 deer hides 16 down 5 guts 16 h; Hide Chair 8 fir 2 deer hides 8 down 3 guts 13 h; Bear Hide Bed 18 fir 4 guts 1 bear hide 16 down 24 h.

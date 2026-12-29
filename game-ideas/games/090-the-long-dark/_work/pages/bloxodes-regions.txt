@@ -1,0 +1,20 @@
+ADDRESS: https://bloxodes.com/wiki/the-long-dark/regions
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page). Page title "All 16 Regions and Maps in The Long Dark and Where to Start", updated 2026-11-01. No sizes, no word on how the page was made.
+Region | Difficulty | Features and dangers | Connections
+Mystery Lake | Beginner | Inland lake, rail corridor, cabins, fishing; deer, rabbits, wolves, bears | Forlorn Muskeg (direct); Coastal Highway and Bleak Inlet via The Ravine; Pleasant Valley via Carter Hydro Dam and Winding River; Mountain Town via a cave near Trapper's Homestead
+Coastal Highway | Intermediate | Frozen bay, lakeside road, townsite, fishing camp | Mystery Lake and Bleak Inlet via The Ravine; Pleasant Valley via Cinder Hills Coal Mine; Desolation Point via Crumbling Highway (Old Island Connector) and Abandoned Mine No. 3
+Pleasant Valley | Advanced | Open farmland, long exposed routes, blizzards; wolves and bears off the roads | Timberwolf Mountain (direct); Coastal Highway via Cinder Hills; Mystery Lake via Carter Hydro Dam and Winding River; Blackrock via Keeper's Pass South and North
+Desolation Point | Intermediate | Compact coast, old whaling ship, processing plant, forge | Coastal Highway via Old Island Connector and Abandoned Mine No. 3
+Timberwolf Mountain | Advanced | High mountain, summit route, harsh weather, long climbs | Pleasant Valley via a rope climb near Prepper's Abandoned Cache; Ash Canyon via Echo Ravine or a cave east of Deer Clearing; Blackrock via a cave near Foreman's Clearcut
+Forlorn Muskeg | Advanced | Wide bog, railway, weak ice, little shelter | Mystery Lake via the rail tunnel; Broken Railroad (direct); Mountain Town via Marsh Ridge; Bleak Inlet via a transition cave
+Broken Railroad | Intermediate | Short railway, Maintenance Yard, hunting lodge | Forlorn Muskeg (direct); Transfer Pass via the Far Range Branch Line (requires Tales)
+Mountain Town | Beginner | Milton's houses in a mountain basin | Mystery Lake via a cave near Trapper's Homestead; Forlorn Muskeg via Marsh Ridge; Hushed River Valley via a cave between the Trailer and Spruce Falls Bridge
+Hushed River Valley | Advanced | Remote multi-level valley, cliffs, caves, waterfalls | Mountain Town via a cave between the Trailer and Spruce Falls Bridge
+Bleak Inlet | Advanced | Industrial coastline, timberwolves, steep ground, cannery | Forlorn Muskeg via a transition cave; Mystery Lake and Coastal Highway via The Ravine
+Ash Canyon | Advanced | Deep canyon, steep plateaus, rope bridges, few buildings | Timberwolf Mountain via Echo Ravine or a cave east of Deer Clearing
+Blackrock | Intermediate | Hilly terrain, prison, frequent blizzards, timberwolves | Pleasant Valley via Keeper's Pass South and North; Timberwolf Mountain via a transition cave
+Transfer Pass (TFTFT) | Intermediate | Quiet railway depot, the hub to the Far Territory | Broken Railroad via the Far Range Branch Line; Forsaken Airfield by mountain road; Zone of Contamination via the railroad at Immutable Hesitation; Sundered Pass by the northern road and a collapsed-tunnel bypass
+Forsaken Airfield (TFTFT) | Advanced | Broad valley, abandoned airfield, long roads, frequent glimmer fog | Transfer Pass by mountain road; Zone of Contamination and Sundered Pass via a shared transition cave south-east of Fallow Dugout
+Zone of Contamination (TFTFT) | Advanced | Open-pit mine, toxic zones, mine gases | Transfer Pass via the railroad at Immutable Hesitation; Forsaken Airfield and Sundered Pass via a shared cave near Enduring Waterfall
+Sundered Pass (TFTFT) | Advanced | Cold mountain pass, steep terrain, avalanches, timberwolves | Transfer Pass by the road past the collapsed tunnel; Forsaken Airfield and Zone of Contamination via a shared transition cave
+First trip to the Far Territory must be made on foot. Mystery Lake is recommended as the easiest start; Timberwolf Mountain and Bleak Inlet for later. Mountain Town a friendly start. The first Tale starts at the control tower on Forsaken Airfield.

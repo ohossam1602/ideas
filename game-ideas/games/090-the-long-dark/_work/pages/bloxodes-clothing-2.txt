@@ -1,0 +1,24 @@
+ADDRESS: https://bloxodes.com/wiki/the-long-dark/clothing/page/2
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page). 21 entries; with page 1 all 107.
+Name | Slot | Warmth °C | Windproof °C | Waterproof % | Protection % | Weight kg | Notes
+Astrid's Boots | Outer feet | 1 | 1 | 30 | 5 | 1 | WM
+Chemical Boots | Outer feet | 2 | 3 | 60 | 5 | 2 | TFTFT; against toxic runoff; Langston Mine, Trader may sell
+Combat Boots | Outer feet | 1.5 | 1 | 20 | 10 | 2 | Base; loot
+Deerskin Boots | Outer feet | 2.5 | 2 | 50 | 7 | 2 | Base; crafted (Work Bench, Sewing Kit, 2 Cured Deer Hides, 4 Cured Guts)
+Insulated Boots | Outer feet | 3 | 2 | 50 | 4 | 1.5 | Base; loot
+Leather Shoes | Outer feet | 1 | 0.5 | 10 | 2 | 0.5 | Base; loot
+Mackenzie's Boots | Outer feet | 1 | 1 | 30 | 5 | 1 | WM
+Mountaineering Boots | Outer feet | 2.5 | 2 | 40 | 5 | 1 | WM
+Mukluks | Outer feet | 2.5 | 2 | 40 | 5 | 1.5 | Base; loot, remote shelters and cabins
+Running Shoes | Outer feet | 1 | 0.5 | 0 | 1 | 0.5 | Base; loot
+Ski Boots | Outer feet | 3 | 4 | 30 | 10 | 4 | Base; loot; sharply limits sprinting
+Trail Boots | Outer feet | 1 | 1 | 30 | 5 | 1 | Base; loot
+Work Boots | Outer feet | 2 | 1 | 5 | 7 | 1.5 | Base; loot; noticeable sprint penalty
+Ballistic Vest | Accessory | 0 | 0 | 0 | 50 | 6 | Base; Blackrock Prison, beside a corpse in Cell Block C; reduces struggle damage, limits sprinting
+Crampons | Accessory | 0 | 0 | 100 | 3 | 0.5 | Base; rope climbs and weak ice; beside the Technical Backpack in Ash Canyon's Gold Mine, sometimes in the Timberwolf Mountain Tail Section backpack
+Foreman's Tool Belt | Accessory | 0 | 0 | 0 | 0 | 0.2 | TFTFT; carried tools weigh less; Langston Mine after Buried Echoes
+Improvised Crampons | Accessory | 0 | 0 | 100 | 3 | 0.75 | Base; crafted (Work Bench, 4 Scrap Metal, 2 Cured Leather); can spawn on Interloper
+Improvised Insulation | Accessory | 2 | 1 | 0 | 1 | 0.25 | TFTFT; crafted (anywhere, Sewing Kit, 4 Cloth, 5 Ptarmigan Down)
+Moose-Hide Satchel | Accessory | 0 | 0 | 0 | 0 | 0.25 | Base; crafted (Work Bench, 1 Cured Moose Hide, 2 Cured Guts); also at the Mysterious Signal Fire, Hushed River Valley (not Interloper)
+Security Chief's Rifle Holster | Accessory | 0 | 0 | 0 | 0 | 0.25 | TFTFT; rifle weighs less; Bunker Omega's kitchen after Signal Void; not on Interloper
+Wool Ear Wrap | Accessory | 1 | 0.5 | 20 | 1 | 0.25 | Base; loot

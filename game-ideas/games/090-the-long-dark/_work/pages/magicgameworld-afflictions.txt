@@ -1,0 +1,8 @@
+ADDRESS: https://magicgameworld.com/?p=8349
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page). Page of 2017-08-01, last changed 2023-11-05.
+Hypothermia: temperature meter empty; sets in "a little under 2 in-game hours later". Doubles cold damage, more exhaustion. Cure: "You'll need to spend 24 continuous hours without the temperature meter draining completely to cure it."
+Blood loss: animal attacks. Bandage (1 cloth).
+Frostbite: wet or frozen clothing on a body part, or a part too long outside. Risk meter; at 100 % -10 % maximum condition, "cannot be cured by any means."
+Sprains: wrist: no weapons, no climbing; ankle: no sprint. Painkillers or rose hip tea, or several hours of rest.
+Cabin fever: most of the last six days indoors. Not before: Pilgrim never, Voyageur 50 days, Stalker 25, Interloper 0. Cure: time outdoors; sleep in snow shelters, cars, fishing huts.
+Parasites: bear or wolf meat. -1 % maximum condition each day, faster exhaustion. Antibiotics or reishi tea once per 24 h: Stalker 10, Interloper 20. Pilgrim, Voyageur none.

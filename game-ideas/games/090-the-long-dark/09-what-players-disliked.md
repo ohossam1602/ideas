@@ -107,7 +107,7 @@
 - "The fact you've taken years to get the episodes out and then made paid dlc before releasing episode 5 is a joke." (N679, 71 h, January 2023, 257 helpful)
 - "Then they stopped work on the main game and moved onto DLC, leaving the main game unfinished." (N935, 246 h, April 2026, 222 helpful)
 
-**Patches.** Free parts came with each paid one, among them base decorating (December 2024). A second paid add-on, "Iron Road", started on 27 October 2026 as early access at 24.99 dollars; one review already counts it among the faults (N992).
+**Patches.** Free parts came with each paid one, among them base decorating (December 2024). For 2027 the studio plans to put cooking, trader and handheld radio of the add-on into the base game (news of 8 December 2026). A second paid add-on, "Iron Road", started on 27 October 2026 as early access at 24.99 dollars; one review already counts it among the faults (N992).
 
 **For our game.** No paid add-on before everything sold is delivered. Then one add-on, finished on the day it is sold, that takes nothing from the base game.
 
@@ -212,7 +212,7 @@
 ### 13. The price
 **What.** N 102 (10 %), P 5 (1 %). 83 N reviews say too dear, not worth it or only in a sale; 28 blame a price that was raised.
 
-**When.** 30 % in 2017. On 5 May 2017 the price went from 19.99 to 34.99 dollars, after a countdown of 22 days on the studio's page that ended in a date (N217, N219). In 2024-25, with deep sales, only 3 % name the price.
+**When.** 30 % in 2017. On 5 May 2017 the price went from 19.99 to 34.99 dollars, after a countdown of 22 days on the studio's page that ended in a date (N217, N219). (In September 2021 the studio itself wrote that the price had been 29.99 since August 2017 and would now rise to 34.99: 03, section 6.) In 2024-25, with deep sales, only 3 % name the price.
 
 **Why.** The rise came before the thing it was for: three months before the first episodes, almost nine years before the last.
 
@@ -396,7 +396,7 @@
 
 **When.** 7 % from 5 to 20 hours, 8 % in 2017 to 2019.
 
-**Why.** They punish what is sensible: staying in during a storm, eating what one has shot (N491, N265). They serve the balance, and one sees it.
+**Why.** They punish what is sensible: staying in during a storm, eating what one has shot (N491, N265). They serve the balance, and one sees it. The rules behind them: cabin fever counts about 18 of 24 hours indoors over six days and spares the first 25 or 50 days on the middle levels, parasites exist only from Stalker up (01, section 10).
 
 - "* Although I haven't played survival yet, cabin fever is a ridiculous and artificial constraint." (N491, 83 h, October 2020, 496 helpful)
 - "For some reason, if you're tired you increase your risk of getting a sprain." (N664, 27 h, December 2022)
@@ -473,7 +473,7 @@
 | Look disliked | 20 | 5 | dated and coarse (N96, N257); light once finer than now (N1); stiff faces (N398) |
 | Too dark | 19 | 1 | black interiors, few matches (N451); P61 praises just that |
 | Slow, stutter, heat | 17 | 12 | stutter in mines even on newer cards (P760) |
-| Mods broken, no support for them | 17 | 2 | support was announced on 7 December 2021 and is still missed (N984) |
+| Mods broken, no support for them | 17 | 2 | support was announced on 7 December 2021 and is still missed (N984); "first steps" are planned for 2027 (news of 8 December 2026) |
 | Sound and voices | 16 | 4 | voice actors sound bored (N243); the lines for cold and hunger repeat (P416) |
 | Achievements and challenges | 12 | 5 | don't fire on old saves (N902); own rules don't count (N432) |
 | Bears and moose | 6 | 2 | eight shots for a bear (N92) |

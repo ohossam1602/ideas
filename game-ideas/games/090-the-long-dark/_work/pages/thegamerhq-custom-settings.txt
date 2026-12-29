@@ -1,0 +1,64 @@
+ADDRESS: https://thegamerhq.com/2020/03/21/custom-settings-the-long-dark/
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page; page of March 2020: later settings missing)
+ROWS group|setting|Pilgrim|Voyageur|Stalker|Interloper|meaning
+Start|Baseline Resource Availability|Very High|High|Medium|Low|how much is in the world; on Low no rifle, revolver, hunting knife, hatchet
+Start|Starting Time of Day|Noon|Random|Random|Random|hour of the start
+Start|Starting Weather|Clear|Random|Random|Random|weather at the start
+Start|Indoor Spawns Permitted|Yes|Yes|No|No|may the run start inside a building
+Start|Survivor Monologue|Yes|Yes|Yes|Yes|the figure speaks about its state
+Environment|Length of Day Multiplier|1x|1x|1x|1x|1x = a day of two real hours
+Environment|Weather Variability|Low|Medium|High|Very High|how often the weather turns
+Environment|Blizzard Frequency|Low|Medium|High|Very High|can be off
+Environment|World Gets Colder Over Time|None|Low|Medium|High|slow fall of the air temperature
+Environment|Wind Variability|Medium|Medium|Medium|Medium|how often the wind turns
+Environment|Aurora Frequency|Medium|Medium|Medium|Medium|how often the aurora comes
+Environment|Fire Overcomes Ambient Air Temp|Yes|Yes|No|No|any fire lifts the air above freezing
+Health|Calorie Burn Rate|Low|Medium|High|Very High|hunger
+Health|Thirst Rate|Low|Medium|Medium|High|thirst
+Health|Fatigue Rate|High|High|High|Medium|tiredness
+Health|Freezing Rate|Low|Medium|High|Very High|cold
+Health|At-Rest Condition Recovery Rate|High|High|High|Medium|healing asleep
+Health|Condition Recovery Rate|High|High|High|Medium|healing awake
+Health|Hypothermia Recovery Time|Low|Medium|High|Very High|length of the cure
+Health|Frostbite Rate|Low|Medium|High|Very High|speed of frostbite
+Health|Cabin Fever|No|Yes|Yes|Yes|on or off
+Health|Intestinal Parasites|No|No|Yes|Yes|on or off
+Health|Dysentery|Yes|Yes|Yes|Yes|on or off
+Health|Sprains|Yes|Yes|Yes|Yes|on or off
+Health|Food Poisoning|Yes|Yes|Yes|Yes|on or off
+Health|Broken Ribs|Yes|Yes|Yes|Yes|on or off
+Health|Rest as a Resource|Yes|Yes|Yes|Yes|no sleep beyond a full rest bar
+Health|Fires Prevent Freezing|Yes|Yes|No|No|near a fire the warmth bar can't run out
+Health|Wake Player When Freezing Near a Fire|Yes|Yes|No|No|
+Health|Birch Bark Tea Crafting|Yes|Yes|Yes|Yes|
+Gear|Item Decay Rate|Low|Medium|High|Very High|speed of wear and rot
+Gear|Loose Item Availability|Very High|High|Medium|Low|things lying about
+Gear|Empty Container Chance Modifier|None|None|Medium|High|
+Gear|Stick, Branch, and Stone Respawn Frequency|Very High|High|Medium|Low|
+Gear|Starting Gear Allocation|Very High|High|Medium|Low|
+Gear|Rifle Availability|Yes|Yes|Yes|No|
+Gear|Revolver Availability|Yes|Yes|Yes|No|
+Gear|Harvestable Plant Availability|High|High|High|High|
+Gear|Reduce Container Item Density|None|None|Low|High|
+Wildlife spawns|Fish Spawn Chance|High|High|High|Medium|
+Wildlife spawns|Wolf Spawn Chance|Low|Medium|Very High|High|
+Wildlife spawns|Timberwolf Spawn Chance|Low|Medium|Very High|High|
+Wildlife spawns|Deer Spawn Chance|Very High|High|Medium|Low|
+Wildlife spawns|Rabbit Spawn Chance|Very High|High|Medium|Low|
+Wildlife spawns|Bear Spawn Chance|Low|Medium|Very High|High|
+Wildlife spawns|Moose Spawn Chance|Low|Medium|Very High|High|
+Wildlife spawns|Time to Wildlife Respawn|Medium|Medium|Medium|Medium|
+Wildlife spawns|Reduce Wildlife Population Over Time|None|Low|Medium|High|
+Wildlife spawns|Wolf Spawn Distance|Medium|Close|Close|Close|close = one may stand near the door
+Wildlife spawns|Predator Grace Period|No|Yes|No|No|no wolves or bears for 24 hours
+Wildlife behaviour|Wildlife Smell Range|Low|Medium|High|High|
+Wildlife behaviour|Scent Increase from Meat and Blood|Medium|Medium|Medium|Medium|
+Wildlife behaviour|Passive Wildlife|Yes|No|No|No|attack only when provoked
+Wildlife behaviour|Wildlife Attacks During Rest|No|Yes|Yes|Yes|
+Wildlife behaviour|Wolf Fear|Medium|Medium|Medium|Medium|how readily a wolf flees
+Wildlife behaviour|Timberwolf Morale|High|Medium|Low|Low|high = morale falls faster
+Wildlife behaviour|Wildlife Detection Range|Medium|Medium|Medium|Medium|
+Struggle|Struggle Bonus|High|Medium|Low|None|help in the struggle
+Struggle|Struggle Condition Damage Modifier|None|None|None|High|
+Struggle|Struggle Clothing Damage Modifier|Low|Low|Low|High|
+Struggle|Struggle Damage Severity|Low|Medium|High|Very High|bleeding, sprains and the like

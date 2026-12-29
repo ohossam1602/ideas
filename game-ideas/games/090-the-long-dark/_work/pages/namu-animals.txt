@@ -1,0 +1,12 @@
+ADDRESS: https://en.namu.wiki/w/%EB%8D%94%20%EB%A1%B1%20%EB%8B%A4%ED%81%AC/%EB%8F%99%EB%AC%BC
+READ ON: 2026-12-29 (as given back by WebFetch, both parts, not the raw page)
+WOLF 3-6 kg meat, 2 guts, 1 pelt, ~800 kcal/kg. Revolver up to 2 shots. Bleed-out head/chest/other/foot: rifle instant/instant/1 h/2 h; bow instant/40/45 min/1 h; flare instant/30/35/40 min; revolver 1 h/1.5/2/2.5 h. Aurora wolf sees 1.5 times as far. Tainted (poisoned) wolf attacks 10 s after noticing, gives guts and pelt, no meat.
+TIMBERWOLF packs 2-5, overlapping 8-10. 4-7 kg, 2 guts, 1 pelt. Heavy hammer 15 % to break morale, 5 % instant kill.
+BEAR 30-40 kg meat, 10 guts, 1 hide, ~900 kcal/kg (~31,500 a bear). 4-5 body or 1-2 head hits rifle or bow. Bleed-out head/neck/body/hip/foot: rifle 1 h/1.5/4/6/8 h; bow 45 min/1 h/6 h 15/4/4 h; flare 30/45/50 min/2 h 20/2 h 20; revolver 1 h 20/2 h/5 h 20/8/10 h 40. Instant kill chance: rifle and bow 15/10/5/3/3 %; revolver 3/2/1/0/0.
+MOOSE 30-40 kg, 12 guts, 1 hide. Rifle/bow 2 head or neck, 4-5 body; revolver 25-30 body, may flee after 6; does not bleed. Attack ~50 % condition; ribs 120 h.
+DEER stag 11-13 kg, doe 7-9 kg, 2 guts, 1 hide, ~880 kcal/kg. Bleed-out head/neck/chest/other/foot: rifle instant/instant/45 min/1/4 h; bow 20 min/instant/25/40 min/2 h; revolver instant/20 min/1 h/1 h 20/5 h 20. Ravaged carcass 0.5-2 kg.
+RABBIT 0.5-1.5 kg, 1 gut, 1 pelt, ~500 kcal/kg. Snare: 1 reclaimed wood + 1 cured gut.
+PTARMIGAN up to 5 a nest; 0.8-1.5 kg meat, 4 feathers; plucking 30 min; fire arrow kills birds within ~30 cm.
+FISH kcal/kg: lake whitefish 250 (2-3 kg), smallmouth bass 300 (over 5 kg possible), coho ~1,000 [per fish or kg unclear], rockfish 2.5-4.5 kg, red Irish lord 1.5-3 kg, goldeye under 1 kg, Big Bass 15 kg 4,313 kcal. Line breaks 1 % at Ice Fishing 5.
+CROWS circle over carcasses and corpses on clear calm days; 0-5 feathers at a corpse, grow back; cawing near bears.
+COUGAR Part 5, off by patch 28 June 2024, back with Part 6. Only bow, revolver, rifle kill. If gravely hurt, 10 s to strike back. 3-4 kg meat, 2 guts, hide, 1 claw. Level 1 -> attacked 2 -> killed 3 (three cougars). Back after ~3 days; level sinks one step per 5 days. The longer in a region the wider its range. Noisemaker into its cave resets the clock. 11 regions with 3 places each; none in Broken Railroad, Coastal Highway.

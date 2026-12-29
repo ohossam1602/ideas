@@ -1,0 +1,8 @@
+ADDRESS: https://wikiwiki.jp/tld-jp/道具（アイテム）
+READ ON: 2026-12-29 (as given back by WebFetch, translated from Japanese, not the raw page; "v1.94-v2.85 era")
+Rifle 1.333 % a shot (half at level 5); revolver 1 %; flare pistol 4 %, drives off all but the cougar, no bleeding; bow 2 %; stones. Rifle ammunition about 100-200 rounds on all maps, revolver 300+ by level.
+Simple arrow wear: 3 % snow, 5 % stuck in snow, 27 % in an animal, 46 % rock, 100 % rock within 2 m. Manufactured: double durability, +12.5 % damage.
+Below 20 % a tool may break. Hatchet harvest 1 h -> fir + 2 metal; hacksaw 1 h -> 2 metal. Milling machine (Bleak Inlet, Blackrock) mends knives, hatchets, hacksaws with 1 metal.
+Survival knife: double durability. Cougar claw knife: 10 % faster skinning.
+Storm lantern 4 h per litre [bloxodes: none]; flashlight only in the aurora; flare 1 h; marine flare 15 min; torch 1 h at 100 %.
+Snare: rabbit check every 12 h, sometimes breaks. Lures: rare fish chance x5/x8/x10, waiting +20/50/75 %. Bait +30 % size. Bedroll 0.2 % a day, 1.644 % per day of use, mend 2 cloth; harvest 10 cloth. Bearskin bedroll 0.274 / 2.4 %. Sewing kit, whetstone, cleaning kit 5 % a use (20 uses). Pot 2.0 l, 20 % faster, -10 % when something burns. Flask 0.8 l, one fixed per region.
