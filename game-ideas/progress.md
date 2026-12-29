@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 13 waiting, 1 researching, 8 checking, 14 repairing, 32 done, 0 stuck (2026-12-29 22:48)
+**Now:** 12 waiting, 2 researching, 8 checking, 14 repairing, 32 done, 0 stuck (2026-12-29 22:48)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -96,7 +96,7 @@
 | 084 | Subnautica | games/084-subnautica | waiting |  | 2026-12-25 | Steam 264710 |
 | 085 | Raft | games/085-raft | waiting |  | 2026-12-25 | Steam 648800 |
 | 086 | Stranded Deep | games/086-stranded-deep | removed |  | 2026-12-25 | Steam 313120; taken off the list by the owner 2026-12-26 |
-| 087 | The Forest | games/087-the-forest | waiting |  | 2026-12-25 | Steam 242760 |
+| 087 | The Forest | games/087-the-forest | researching | duet-087 | 2026-12-29 | Steam 242760; began: writing |
 | 088 | Sons of the Forest | games/088-sons-of-the-forest | researching |  | 2026-12-29 | Steam 1326470; claimed 29.12., began: writing |
 | 089 | Green Hell | games/089-green-hell | done |  | 2026-12-29 | Steam 815370; claimed 29.12., began: writing; written 29.12.: 1,988 reviews read whole, 81 pictures, about 108 pages; next: check round 1; check 1: 23 gaps, repair running; check 1: 23 gaps, all mended; next: check round 2; check 2: 10 gaps, repair running; check 2: 10 gaps, all mended; next: check round 3; check 3: 7 small gaps, all mended; done 29.12. |
 | 090 | The Long Dark | games/090-the-long-dark | done |  | 2026-12-29 | Steam 305620; claimed 29.12., began: writing; written 29.12.: 1,995 reviews read whole, 72 pictures, about 114 pages; next: check round 1; check 1: 19 gaps, repair running; check 1: 19 gaps, all mended; next: check round 2; check 2: 9 gaps, repair running; check 2: 9 gaps, all mended; next: check round 3; check 3: 2 gaps, all mended; done 29.12. |
