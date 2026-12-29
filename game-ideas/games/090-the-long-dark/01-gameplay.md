@@ -33,7 +33,7 @@ So one *walks* in slow time and *works* in fast time. A 300-metre walk costs a f
 
 ## 4. The four needs and Condition
 
-Four round icons sit at the lower left: **warmth, fatigue, thirst, hunger**. Each empties by itself. Arrows beside an icon show how fast it falls or rises (jp beginner). An empty need does not kill at once, it eats Condition:
+Four round icons sit at the lower left: **warmth, fatigue, thirst, hunger** (`images/039-tired-sign-turns-red.jpg`). Each empties by itself. Arrows beside an icon show how fast it falls or rises (jp beginner). An empty need does not kill at once, it eats Condition:
 
 | Need empty | Condition lost per game hour | Dead from full health in | What else it does |
 |---|---|---|---|
@@ -86,7 +86,7 @@ Four round icons sit at the lower left: **warmth, fatigue, thirst, hunger**. Eac
 
 On Interloper days start near -10 °C and are often at -20 to -30 after some weeks (jp Interloper); on Misery it stays between -20 and -45 °C (jp difficulty). The summit of Sundered Pass can reach -45 to -50 °C (jp Tales).
 
-**Wind** is a second cold. It takes degrees off, slows you when you walk against it, wears clothes, blows out torches and matches, puts out or shortens fires (nine or ten minutes left in strong wind) and carries your smell (jp hints; namu difficulty). The studio changed the world so that **real objects give shelter** (31 July 2015): a rock, a wall, a fallen trunk, the lee side of a bluff. An icon at the top shows when you stand sheltered (jp hints). The wind turns, so a good fire place can go bad.
+**Wind** is a second cold. It takes degrees off, slows you when you walk against it, wears clothes, blows out torches and matches, puts out or shortens fires (nine or ten minutes left in strong wind) and carries your smell (jp hints; namu difficulty). The studio changed the world so that **real objects give shelter** (31 July 2015): a rock, a wall, a fallen trunk, the lee side of a bluff. An icon at the top, a shield with a spiral, shows when you stand sheltered (jp hints; `images/038-aurora-night-with-rifle-and-signs.jpg`). The wind turns, so a good fire place can go bad.
 
 **Buildings.** Places entered through a loading screen have their own constant temperature and no wind. Open huts, caves with a wide mouth, cars and porches follow the outside, with a bonus: car +3 °C and wind-tight, snow shelter about +15 °C against the air (jp hints; namu facilities). On hard levels even a house can be below freezing.
 
@@ -107,9 +107,9 @@ On Interloper days start near -10 °C and are often at -20 to -30 after some wee
 
 ## 7. Weather and aurora
 
-- Weather moves in patterns with warning signs: wind rises, sky closes, birds fall silent when predators are near (news 17 September and 31 July 2015). A **blizzard** means sight of a few metres, strong wind chill and wear on clothes; players describe dying within sight of a hut (P131). Animals go away: bears return to the den (namu difficulty). How often storms come is a setting that rises with the level (section 15).
+- Weather moves in patterns with warning signs: wind rises, sky closes, birds fall silent when predators are near (news 17 September and 31 July 2015). A **blizzard** means sight of a few metres (`images/004-milton-tower-in-blizzard.jpg`), strong wind chill and wear on clothes; players describe dying within sight of a hut (P131). Animals go away: bears return to the den (namu difficulty). How often storms come is a setting that rises with the level (section 15).
 - **Fog** hides everything without cold. **Glimmer fog** (add-on, far regions, by day) brings insomnia after a longer stay.
-- **Aurora.** On some nights, between about 19 and 7 h (namu), green light runs over the sky and electricity wakes: lamps, computers with old messages, radios, the elevator in Cinder Hills mine, the machine bench. It also makes loose wires deadly (they kill in about a second, N563), and it turns wolves and bears into glowing ones that see one and a half times as far (namu animals) and don't fear torch or flare. They do keep away from electric light: a flashlight works in the aurora only and holds them off in its bright mode (blox, jp hunting). So the most useful night is also the most dangerous one.
+- **Aurora.** On some nights, between about 19 and 7 h (namu), green light runs over the sky and electricity wakes: lamps, computers with old messages, radios, the elevator in Cinder Hills mine, the machine bench. It also makes loose wires deadly (they kill in about a second, N563), and it turns wolves and bears into glowing ones that see one and a half times as far (namu animals) and don't fear torch or flare. They do keep away from electric light: a flashlight works in the aurora only and holds them off in its bright mode (blox, jp hunting). So the most useful night is also the most dangerous one. Pictures: `images/047-lamp-wakes-over-the-rails.jpg`, `048`, `009`, and `050` for the flashlight.
 
 ## 8. Fire, step by step
 
@@ -137,7 +137,7 @@ Matches burn about 20 seconds as a light (gameplay.tips). A flare lasts 1 hour, 
 ## 9. Water, food, cooking
 
 - **Water** is made from snow: melt (about 20 game minutes for half a litre), then boil (about 20 more, jp beginner). Melted only, it is *unsafe* and can bring dysentery. Tablets purify one litre each. The water in toilet tanks can be drunk at once. It can't be scooped from holes in the ice.
-- **Cooking happens in real time in the world** since 14 June 2018: put meat on a stone by the fire, or a pot or a can on the plate, and walk away. A ring over it shows the state. Too early is undercooked and dangerous, too late is a black lump, water boils dry. Bigger pieces take longer. *Times:* a kilo of meat took players 1 h 30 to 1 h 45 in June 2018 (N306, N309); on 20 June 2018 half a kilo was cut to half the time, and on 27 August times went back near the old ones. A table of today's times was not found. A pot is 20 % faster than a can (jp tools), Cooking skill makes it 10 to 30 % faster.
+- **Cooking happens in real time in the world** since 14 June 2018: put meat on a stone by the fire, or a pot or a can on the plate, and walk away. A ring over it shows the state (six plates in use: `images/037-cooking-on-six-plates.jpg`). Too early is undercooked and dangerous, too late is a black lump, water boils dry. Bigger pieces take longer. *Times:* a kilo of meat took players 1 h 30 to 1 h 45 in June 2018 (N306, N309); on 20 June 2018 half a kilo was cut to half the time, and on 27 August times went back near the old ones. A table of today's times was not found. A pot is 20 % faster than a can (jp tools), Cooking skill makes it 10 to 30 % faster.
 - **Spoiling.** Everything has a condition in percent. Raw meat loses 20 to 30 % a day indoors and 2 to 3 % outside in the snow (jp hints, hard level), so a pile of meat before the door is the larder. Cooking raises raw meat by about 50 points (yekbot). Smell of meat *on the ground* does not draw animals, that in the pack does (forum, June 2017).
 - **Food poisoning** by condition of the food: 75 % and more is safe except raw meat and fish; 20 to 75 % carries a small risk; below 20 % most is risky. Raw even at 100 %: fish 50 %, wolf 55, rabbit 60, bear 70, deer and moose 75 % (jp illness). With Cooking level 5 cooked and tinned food is safe in any state, but on Misery it isn't.
 - **Parasites** (Stalker and up): meat of wolf, bear and cougar, also cooked, until Cooking level 5.
@@ -197,14 +197,14 @@ Exact distances are not published; players report being followed by wolves from 
 | **Ptarmigan** (add-on) | small flocks near a nest on high ground, flies up | - | stone, arrow |
 | **Crow** | circles over carcasses and the dead | - | can't be hunted; feathers lie below: the player's signpost |
 | **Deer** | grazes, flees from you and from wolves | any noise | arrow or bullet; bleeds out in 45 minutes to hours; may be driven into a wolf |
-| **Wolf** | wanders fixed paths. Notices, growls, **stalks** at a walk, then **charges**. Hunts rabbits and deer | bright fire, torch or flare held up (it circles and comes back), thrown stone, torch or flare, a shot, flare gun (sure), dropped meat as bait, a door. Marksmen near a fire often see it flee when aimed at | rifle in chest or head at once; revolver 1 to 2 hits; else it bleeds out |
+| **Wolf** | wanders fixed paths. Notices, growls, **stalks** at a walk, then **charges**. Hunts rabbits and deer | torch or flare held up (it circles and comes back), a fire only in part since 2019 (below), thrown stone, torch or flare, a shot, flare gun (sure), dropped meat as bait, a door. Marksmen near a fire often see it flee when aimed at | rifle in chest or head at once; revolver 1 to 2 hits; else it bleeds out |
 | **Timberwolf** | howls, gathers a pack of 2 to 5, circles and bites in turns. The pack has a **morale bar** | shots, stones, torches, marine flares lower the bar; empty means retreat; doors | like the wolf; no struggle, but a bite each time |
 | **Bear** | walks between den and food ground. Notices, comes slowly, then charges from close by | *not* fire. Flare gun, houses, cars, a ledge | 1 to 2 head or 4 to 5 body hits; bleeds out in 1 to 8 hours; you follow the blood |
 | **Moose** | rare, alone, among trees with stripped bark. Lowers its head and snorts first | distance; hardly anything else | 2 head or neck, 4 to 5 body hits; does not bleed out |
 | **Cougar** (add-on) | comes after a number of days, holds a marked territory, stalks unseen, leaps | nothing lasting; get away | several hits; does not bleed out |
 | **Poisoned wolf** (add-on) | in the Zone of Contamination; attacks about 10 s after noticing | little | gives no meat |
 
-(blox wildlife, jp hunting, namu animals.) *Fire and wolves changed:* until 2019 a fire was nearly sure safety; since version 1.64 (December 2019) wolves no longer flee from it and may attack beside it. *Wolves at the door* leave after 1 to 2 hours.
+(blox wildlife, jp hunting, namu animals. Pictures: rabbit in the hands `images/040`, bear `041` and `042`, wolf `043`, wolves driven off by a flare `044`.) *Fire and wolves changed:* until 2019 a fire was nearly sure safety; since version 1.64 (December 2019) wolves no longer flee from it and may attack beside it. *Wolves at the door* leave after 1 to 2 hours.
 
 **The cougar's clock.** From a first day a chance of 50 % each day, sure on the last: days 30 to 33 on Voyageur, 20 to 23 on Stalker, 10 to 12 on Interloper, 5 to 7 on Misery, never on Pilgrim (jp Tales). Scratched trees, carcasses and tracks mark it, and the map shows its ground. Fighting or killing it widens the ground up to three cougars in one region; about five days without contact shrink it again. It can be switched off in new games except on Misery.
 

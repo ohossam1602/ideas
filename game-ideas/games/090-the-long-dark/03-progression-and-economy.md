@@ -147,4 +147,4 @@ P = of 996 satisfied reviews, N = of 998 disappointed ones; the two are samples 
 - Decay as a cost must be told: a coat that rots in a house nobody entered feels like theft (P861).
 - One product with one price. Every split cost trust (09, points 5 and 13).
 
-The full proposals for our game stand in 11 (written later).
+The full proposals for our game stand in 11.

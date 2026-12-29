@@ -40,6 +40,8 @@ The land is an invented island, **Great Bear**, off the coast of northern Canada
 | **Zone of Contamination** (Tales) | 5 December 2023 | open pit, green haze, rusty works | Langston Mine, the Concentrator, Enduring Waterfall | gas, toxic runoff that eats shoes, poisoned wolves | wolves can't be eaten; tins from the mine |
 | **Sundered Pass** (Tales) | 24 June 2024 | "a dramatically vertical region that reaches deeply into the spine of the Far Territory" (news) | weather station, Last Lonely House, mountain hamlet, barn near the top | avalanches, ropes, below −40 °C | camera, third tale |
 
+**Pictures** (in `images/`; *guess* = recognised by a landmark, not proven): Mystery Lake `011`, `012`, `013` (guess), its dam `014` (guess); coast `026` (guess); Pleasant Valley `028`, `029` (guess); Desolation Point `025`, `033` (guess); Timberwolf Mountain `017` (guess); Forlorn Muskeg `022`, `023`, `024` (guess); Mountain Town `001` to `004`, `006`, `009`, `010`, and `005`, `007` (guess); Blackrock `030`; Perseverance Mills `032` and the radio telescope `031` (guess). None of the other regions. How each looks is told in 04, section 5.
+
 **Link zones:** the Ravine (Mystery Lake, Coastal Highway, Bleak Inlet), Winding River (dam to Pleasant Valley), Crumbling Highway (Coastal Highway to Desolation Point), Keeper's Pass North and South (Pleasant Valley to Blackrock), Far Range Branch Line (Broken Railroad to Transfer Pass).
 
 **Who borders whom** (blox):

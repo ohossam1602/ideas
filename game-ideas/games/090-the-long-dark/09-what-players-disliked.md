@@ -633,4 +633,29 @@ The Turkish group is small (49) and shaped by the fault of December 2020. Chines
 
 ## The press
 
-To be filled by the writer.
+As in 08, critics stand apart from players. Averages, magazines and dates of the good words are in 08; this table holds what they blame.
+
+| Magazine | Date and version | Score | What it blames |
+|---|---|---|---|
+| PC Gamer | 4 August 2017, PC | 85 of 100 | errands in the story (point 11), wolves (10), work shown only as a bar that fills (20) |
+| Game Informer | 14 August 2017, PlayStation 4 | 7.25 of 10 | bugs (3), a weak story, a wife one never gets to know (2) |
+| GameSpot | 16 August 2017 | 6 of 10 | jerky figures (17), equal things don't lie together in the pack (22), no jump (19), few things to make (21), a hero who only fetches (11) |
+| NEOsite | 16 August 2017 | 6 of 10 | technical state (3); advises to wait for a sale and patches |
+| Destructoid | 21 August 2017, PC | 7.5 of 10 | two episodes that are too long (11), film scenes that turn to silent text (17), stilted talk (2) |
+| Unnamed on Metacritic | 25 August 2017, PC | 78 of 100 | advises to leave the story aside |
+| PSX Brasil | 22 August 2017 | 82 of 100 | technical faults, trouble in the story |
+| KonsoliFIN | 7 September 2017 | none | clumsy lessons in the story |
+| CGMagazine | 7 October 2020, Switch | 6 of 10 | survival rules that have aged |
+| Cubed3 | 27 December 2025, Switch | 5 of 10 | low frame rate, tiny cursor, unclear menus (22), nothing explained (24), an add-on sold before the end (5) |
+| GameIndustry.com | 27 April 2026, Episode Five | 4.5 of 5 | a long film that explains everything (17), carrying coal by hand, a hurried last stretch (7) |
+| iXBT.games | early May 2026, the whole story | none | about ten hours lost to finding the way (24), rescues that repeat (11), gas and sneaking in Episode Five (7) |
+
+- "thinly-veiled fetch quests, which grind the story to a halt." (PC Gamer, on what survivors ask for)
+- "miserable to deal with, spoiling the pensive mood of the game." (PC Gamer, on the wolves)
+- "However, it's brought down by some bugs and a story mode that leaves much to be desired." (Game Informer)
+- "Bugs and a rough story weaken what is, at its core, a great survival game." (GameSpot)
+- "these first two felt overly long and tedious." (Destructoid, on the first two episodes)
+- "feels more tedious than tense" (Cubed3, on the survival mode)
+- "kind of dull, and it's definitely longer than it needs to be." (GameIndustry.com, on the explaining film)
+
+**Press and players side by side.** On the story, the errands, the wolves and the faults they agree. The heaviest complaints of the players are missing in the reviews of 2017, since most of them concern what came after: the years between the episodes (1), the add-ons (5), the sequel (16) and the forum (4). On Episode Five they part: the two reviews we found are friendly or mixed, while 72 % of the N reviews of 2026 blame it. A third article, by Aftermath (10 April 2026), stands behind a pay wall and was not read.

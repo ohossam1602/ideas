@@ -16,7 +16,7 @@
 | Length | survival endless; story 23.5 hours, with extras 55.5, all 247.6 (howlongtobeat, quoted by cheatbook 2026); by the studio Episodes One to Four 30 hours, Five 12 to 15 |
 | Sales | 3.3 million by September 2019, 5 million by 2021 (Wikipedia); "nearly 10-million players" (studio, 29 April 2022) |
 | At once on Steam | record 14,878 on 2 April 2026; 3,490 on 25 December 2026 |
-| Scores | Metacritic: PC 77, PS4 75, Xbox One 76, Switch 76; OpenCritic 78 (read December 2026); Steam 89 % positive of 126,591 reviews |
+| Scores | Metacritic: PC 77, PS4 75, Xbox One 76, Switch 76; OpenCritic 77 or 78 (two readings, December 2026); single magazines in 08 and 09, "The press"; Steam 89 % positive of 126,591 reviews |
 | Awards | Webby Awards 2018: best writing, best strategy or simulation (Wikipedia) |
 | Age rating | not found in an open source |
 | Languages | 19, voices in English |
@@ -72,7 +72,7 @@ Survival Mode is praised for atmosphere (31 % of satisfied reviews), look (28 %)
 
 ## Not for ours
 
-Pork tins, stimulant syringes and pills, the bar in Episode Five, the magic signs of the Darkwalker, the ghostly autumn event. Each is marked with a clean replacement in 02 (sections 2, 3, 6, 9, 11). The game has no gambling, no paid chance and no love scenes in the sources read; alcohol was not found among its things.
+Pork tins, stimulant syringes and pills, the bar in Episode Five, the magic signs of the Darkwalker, the ghostly autumn event: each is marked with a clean replacement in 02 (sections 2, 3, 6, 9, 11). Molly's cigar and the hero's past drinking: 04 (section 15) and 05 (section 12). The game has no gambling, no paid chance and no love scenes in the sources read; alcohol was not found among the things one can carry.
 
 ## The files
 

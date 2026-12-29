@@ -39,15 +39,18 @@ Full pad support since 15 June 2015, gyro and touch through Steam Input; one fix
 
 | Place | Shows | When |
 |---|---|---|
-| Lower left | four round icons: warmth, fatigue, thirst, hunger; arrows for speed up or down; under them the bar of Condition | always, or only when something changes (option "Contextual") |
+| Lower left | four rings that run empty: thermometer (warmth), eye (fatigue), drop (thirst), stomach (hunger); small arrows under a ring for how fast it falls, a plus when it rises; an empty need becomes a red smear; under them the bar of Condition with a heart (`037`, `038`, `039`) | always, or only when something changes (option "Contextual") |
 | Middle | a small dot; near a thing its name and what a click does; a ring that fills during jobs | when aiming at something |
-| Lower right | ammunition or light left | with the thing in hand |
-| Upper middle | shelter from wind | when sheltered |
-| Edge | lines of smell, slope sign, weak ice, risk of an illness with its percent | when true |
+| Lower right | cartridges in the gun as strokes with the number in the pack beside them (ten strokes and "24" in `038`), or the bar of the burning torch (`037`) | with the thing in hand |
+| Lower right, in the corner | a small weight: load; red when it is too much (`038`, `039`), white in `001` | when it matters |
+| Upper middle | a shield with a spiral: shelter from wind (`001`, `038`) | when sheltered |
+| Upper left | a small house with the key [Y] inside a house (`037`), presumably for moving furniture (guess) | indoors |
+| Over the thing | choices with a mouse sign each, for instance the two over a caught rabbit (`040`) | when one must choose |
+| Place not seen in a picture | lines of smell, slope sign, weak ice, risk of an illness with its percent | when true |
 | Lower middle | sprint bar | while sprinting; it vanishes before it is full, which some regret (N145) |
 | During a pack fight | morale bar of the timberwolves | then only |
 
-(jp hints and beginner; news 17 September 2015, 22 October 2019. The places of the two "edge" and "lower right" signs are from descriptions, not from a picture: the picture writer should check them.) No minimap, no compass, no arrow to a goal, no clock, no damage numbers. (Episode Five of the story is an exception: its map shows the player and marks tasks, news 8 April 2026.) The voice of the figure tells cold, hunger and pain so that one can play with an almost empty screen.
+(jp hints and beginner; news 17 September 2015, 22 October 2019; places by the pictures in `images/` whose numbers stand in the table. Sprint bar and morale bar are in none of them.) No minimap, no compass, no arrow to a goal, no clock, no damage numbers. (Episode Five of the story is an exception: its map shows the player and marks tasks, news 8 April 2026.) The voice of the figure tells cold, hunger and pain so that one can play with an almost empty screen.
 
 **Style of the screens.** Flat white icons on dark, wide spaces, thin letters. The look was redrawn on 22 September 2014, on 17 September 2015 (words became icons), 20 April 2016 (radial menu, shorter status), and 7 June 2017 (all screens, larger tiles for the pad), with smaller changes on 7 December 2020 (choice of regions, crafting).
 

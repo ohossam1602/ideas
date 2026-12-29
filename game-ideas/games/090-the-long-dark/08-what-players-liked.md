@@ -308,7 +308,7 @@
 **For our game.** Five short winters with one task each, one to three hours long, as a second way to play.
 
 ### 26. The paid add-on and new regions
-**What.** P 18 (2 %), N 7 (1 %). "Tales from the Far Territory": three regions, three tales, recipes, sledge, trader, camera. Praised almost only by those with many hours (12 of 18 from 300 on).
+**What.** P 18 (2 %), N 7 (1 %). "Tales from the Far Territory": four regions (one of them a small junction), three tales, recipes, sledge, trader, camera. Praised almost only by those with many hours (12 of 18 from 300 on).
 
 **Why.** Who knows the old land by heart gets new land and a reason to walk (P659, P869). Others found it thin or too early (09, point 5).
 
@@ -462,4 +462,32 @@ Chinese reviews are short and turn on one thing, being alone. Russian ones name 
 
 ## The press
 
-To be filled by the writer.
+Critics are counted apart from players here; none of these voices is in the figures above. The average on Metacritic is 77 for the PC version (16 critics) and on OpenCritic 77 (54 reviews, 69 % of the critics recommend the game; an earlier reading gave 78). Steam players stand at 89 %. Several critics wrote in August 2017, on two episodes and the survival mode together, and praise the second far more than the first.
+
+| Magazine | Date and version | Score | What it praises |
+|---|---|---|---|
+| PC Gamer | 4 August 2017, PC | 85 of 100 | the painted look, the sound, the simulation; to choose how to spend a day is to it more engaging than ticking off tasks |
+| Game Informer | 14 August 2017, PlayStation 4 | 7.25 of 10 | hard but satisfying wilderness; finds the challenges the best of the three modes |
+| GameSpot | 16 August 2017 | 6 of 10 | northern lights, sunsets, the unforgiving survival mode with its levels |
+| Destructoid | 21 August 2017, PC | 7.5 of 10 | the free survival mode, the joy of discovery, music that turns threatening in dangerous places |
+| GRYOnline.pl | 6 August 2017 | 8.5 of 10 | slow exploring and learning, for those who like that |
+| CGMagazine | 22 September 2017, PlayStation 4 | 8 of 10 | the true feeling of cold |
+| LEVEL (Czech) | 29 September 2017, PC | 100 of 100 | the balance between play and truth |
+| Niche Gamer | 28 January 2019 | 8 of 10 | slow and thoughtful |
+| GamingTrend | 12 November 2019 | 85 of 100 | story and survival together |
+| Nintendo Life | Switch | 8 of 10 | strong mood, though hard work |
+| Nintendo World Report | 6 October 2020, Switch | 8 of 10 | progress by trial and error |
+| GameIndustry.com | 27 April 2026, Episode Five | 4.5 of 5 | a worthy close; the steam train; Astrid's work as a doctor; two heroes in turn |
+| iXBT.games (Russian) | early May 2026, the whole story | none | a survival story that has an end; the engine; the villain's voice |
+
+- "a hand-painted art style that lends it a peculiar, ethereal beauty." (PC Gamer, 85)
+- "Deep, brutal, and hauntingly atmospheric, The Long Dark is a survival game done right." (PC Gamer, 85)
+- "The wilderness is satisfyingly unforgiving." (Game Informer, 7.25)
+- "Its survival sandbox is where The Long Dark truly shines as brightly as its auroras." (Destructoid, 7.5)
+- "the perfect survival game for Canadian kids who grew up with frozen toes" (CGMagazine, 8)
+- "The Long Dark is an onerous experience, but a memorably and powerfully atmospheric one." (Nintendo Life, 8)
+- "absolutely earns its place as the conclusion to Wintermute," (GameIndustry.com, 4.5 of 5)
+
+Articles without a score say the same. NPR (27 May 2018) hears the wind and the steps as the real teller: "The sound is story." It likes the open ends of the then unfinished tale. VICE (27 October 2017) calls the wilderness the main character.
+
+**Press and players side by side.** Both put mood, look and sound first (points 1, 2, 4) and hold the survival mode above the story (point 22). The long play (12), the calm (14) and the tales of a run (7), which players praise, hardly appear in the passages we read from critics. Calm and long play grow with the hours (table above), which a review written after a week doesn't have (guess).
