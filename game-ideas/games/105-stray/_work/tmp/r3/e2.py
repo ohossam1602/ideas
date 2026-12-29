@@ -1,0 +1,27 @@
+exec(open('/home/claude/run/game-ideas/games/105-stray/_work/tmp/r3/e1.py').read().split("R2='''")[0])
+ed('02-content.md',[
+ ('tip a board that leans on the wall, roll a barrel under the lit window and climb it, tip a second board, pull the battery out of a box on the left wall: the second fan stops','tip a board that leans on the wall, in by the lit window, roll a barrel through the room as a step, tip a second board from the opposite house, pull the battery out of a box on the left wall: the second fan stops'),
+ ('knock over the stacks of books, open the safe behind them.','knock over the stacks of books, open the safe.'),
+ ('In the tower: lead them up the ramp till they are stuck, then over the fence and on by barrel and hanging beams. Four narrow planks: lure them to one side, run over on the other.','In the tower: open the fence door, run back, lead them up the ramp till they are stuck, then over the fence and on by barrel and hanging beams. Four narrow ways: lure them down on the right, run over on the left.'),
+ ('Last room: a floating barrel to the switch, a second switch; the first sets off the alarm.','Last room: over a floating barrel to the far side; one switch on each side of the door, the first sets off the alarm, and one must run round the room to the second.'),
+ ('free the second walking robot, set both on the side buttons and a barrel on the third: battery. Way back into the flat: between two turning drones, a box in the hall. Club: change the strange drink for a lever with the two robots right of the stage, set it into the console, press the left and right light buttons, up to the VIP room','free the second walking robot, set both on the side buttons and a barrel on the third: battery. Way back into the flat: between two turning drones, a box in the hall. Club: change the strange drink for a lever with the two robots right of the stage, set it into the console on the left; leap on the tube that sinks and wait until a robot turns the lever back and it rises; upstairs press the left and right light buttons, over to the VIP room'),
+ ('leap on three cameras, and a robot in the yard gives a cassette','leap on the three cameras of the Residence, and a robot by the tree gives a cassette'),
+ ('its switch frees the way to B-12. Two yards: be seen or meow, into a cell, round the block, out through the tall grass, lock (first one drone, then two in one cell). Truck: keys from its door, final switch behind the fence, back and after it','its switch ends the guard on B-12; fetch him when the circling drone is away. Push bricks off a bin: Clementine breaks a window with one. Two yards: be seen or meow, into a cell, round the block, out (in the first through tall grass), lock; first one drone, then two in one cell. Truck: turn the keys in its door, over the fence, final switch, back and after it'),
+ ('1. A first alley with two stairs. At each the Zurks come from one side: change to the other.','1. A first alley with two stairs. At each the Zurks come from one side: zigzag, change to the other.'),
+ ('They always start from the same places, so the run can be learnt (PowerPyx).','PowerPyx advises one or two runs just to learn from where they come.'),
+ ('two runs. First through a door on the left, over a long walkway, past a second group on the stairs, then the one of three ways where no Zurk moves, till a drop on to a pipe ends it. The last one follows when B-12 has burnt out.','two runs. The first begins at a switch among the sacs: through the door on the left, over the walkway in the middle, along the side of the stairs past a second group, then the way where no Zurk moves, till a drop on to a pipe ends it. The last one follows when B-12 has burnt out: only run, away from where they come.'),
+])
+ed('04-art-and-look.md',[
+ ('- Plaster that comes off in sheets, rust under paint, torn posters over older posters, wet cobbles, corrugated iron, wood with peeling lacquer (`021-slums-square-with-balcony-robot.jpg`, `047-napping-on-the-sofa-robot.jpg`, `057-two-robots-on-the-kerb.jpg`).','- Plaster that comes off in sheets, rust under paint, torn posters over older posters, tiles, corrugated iron, wet stone (`021-slums-square-with-balcony-robot.jpg`, `047-napping-on-the-sofa-robot.jpg`, `057-two-robots-on-the-kerb.jpg`).'),
+ ('striped bags, carpets, thermos flasks, plants in tins, lucky cats, fans, tube televisions, washing. Chinese players know them as Hong Kong and China (P744).','striped bags, carpets, pots with plants, tube televisions, washing (`003-grandma-dialogue-box.jpg`, `051-momo-in-his-flat.jpg`), lucky cats. Chinese players know them as Hong Kong and China (P744).'),
+ ('balls roll, cushions give way.','balls roll.'),
+])
+ed('05-story-and-characters.md',[
+ (' None of them can be visited again once the cat has gone on (guess for all but the Slums\' people, whose quarter shuts after chapter 7).',''),
+ ('| Polite, eager, homesick; talks for both |','| Helpful, curious, without memory at first; talks for both |'),
+ ('| Curious, stubborn, tender, now and then a pest. Never','| Tough, curious, affectionate, now and then a pest. Never'),
+ ('| Clever, secretive, explosive |','| Clever, secretive |'),
+ ('| Wise, slow, at peace |','| Wise, kind, misses his friends |'),
+ ('| Friendly, poor | Plays eight pieces |','| Street musician; lets the cat sleep beside him | Plays eight pieces |'),
+ ('| Greets at the bridge of Antvillage | - | Leads on | - |','| Greets at the bridge of Antvillage | - | None | - |'),
+])

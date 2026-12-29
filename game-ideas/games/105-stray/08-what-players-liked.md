@@ -1,6 +1,6 @@
 # Stray: What players liked
 
-**Basis.** 1,997 Steam reviews with text, all read in full, in every language, and coded one by one (26 to 28 December 2026): 998 positive ones (**P**) and 999 negative ones (**N**). Two more that hold only one word (M1, "boring") or a cat face with "meow" (MP1) are counted apart. **Both groups are samples**: 1,000 of the 177,026 positive and 1,000 of the 5,075 negative reviews, the most helpful of ten equal periods from July 2022 to December 2026. A figure therefore says how often a point stands in these reviews, not in all. P and N are never added up. One review can stand in several points. A second reader coded a sample of 323 again: about 3 % of the codes were wrong and 1 to 2 % missing, so a share here and in 09 can be off by about three points in a hundred. Every count with its review numbers is in `_work/counts.md`, the rules are in `_work/tmp/r2/scheme.md`.
+**Basis.** 1,997 Steam reviews with text, all read in full, in every language, and coded one by one (26 to 28 December 2026): 998 positive ones (**P**) and 999 negative ones (**N**). Two more that hold only one word (M1, "boring") or a cat face with "meow" (MP1) are counted apart. **Both groups are samples**: 1,000 of the 177,026 positive and 1,000 of the 5,075 negative reviews, the most helpful of ten equal periods from July 2022 to December 2026. A figure therefore says how often a point stands in these reviews, not in all. P and N are never added up. One review can stand in several points. A second reader coded a sample of 323 again: about 3 % of the codes were wrong and 1 to 2 % missing; two more found 4 to 6 % wrong and 1 % or less missing in twelve further points (308 and 205 reviews). So a share here and in 09 can be off by about three points in a hundred. Every count with its review numbers is in `_work/counts.md`, the rules are in `_work/tmp/r2/scheme.md`.
 
 "P340" and "N9" are our own review numbers. Hours are hours played when the review was written, "helpful" is the number of votes for it, "(translated)" marks words from another language.
 
@@ -13,7 +13,7 @@
 | 5 | Atmosphere | 327 (33 %) | 62 (6 %) |
 | 6 | A world of robots with lives of their own | 282 (28 %) | 46 (5 %) |
 | 7 | Music and sound | 251 (25 %) | 50 (5 %) |
-| 8 | Small details, made with love | 228 (23 %) | 6 (1 %) |
+| 8 | Small details, made with love | 230 (23 %) | 5 (1 %) |
 | 9 | What a cat may do | 196 (20 %) | 28 (3 %) |
 | 10 | Poking around | 167 (17 %) | 23 (2 %) |
 | 11 | Calm | 149 (15 %) | 4 (0 %) |
@@ -68,7 +68,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Choose a hero whose body players know, and study the real animal until owners nod. Small useless movements (stretching, sneezing, turning round before lying down) count for more than a further skill.
 
 ### 4. It moves people
-**What.** P 342 (34 %), N 11 (1 %). They wept, were near tears or call it moving and sad; what B-12 does at the end is named again and again. The share doubles from 2022 to 2026. After the story it is the point with the widest gap between the two groups: 11 N reviews say so.
+**What.** P 342 (34 %), N 11 (1 %). They wept, were near tears or call it moving and sad; what B-12 does at the end is named again and again. After the story it has the widest gap between the two groups.
 
 **Why.** The cat cannot speak and cannot mourn in words, so the player does it. Friends stay behind one after the other, each with one short sentence. A helpless animal in danger does the rest.
 
@@ -111,7 +111,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Let the player collect the music by finding it, and let somebody in the world perform it. An invented babble for all voices is cheap, needs no translation, and P231 calls it one of the loveliest things about the game.
 
 ### 8. Small details, made with love
-**What.** P 228 (23 %), N 6 (1 %). "You can feel" that the makers love cats and their world: purring on the loading screen (P39), paw prints in paint (P58), hair on end with fright and eyes that shine back (P3), cameras that nod when one meows at them (P245), robots who fall over the cat (P427).
+**What.** P 230 (23 %), N 5 (1 %). "You can feel" that the makers love cats and their world: purring on the loading screen (P39), paw prints in paint (P58), hair on end with fright and eyes that shine back (P3), cameras that nod when one meows at them (P245), robots who fall over the cat (P427).
 
 **Why.** The details lie where a player tries something for fun. The game has an answer ready, and players tell others about it.
 
@@ -138,7 +138,6 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **Why.** A small body turns an ordinary house into a climbing frame, and there is a find at the end of nearly every way up: a memory, a can for the vending stall, a badge, a pillow. There is no map and no marker, and part of the players love that (P710); others get lost (09, point 14).
 
 - "It really makes you want to explore every nook and cranny of the city and embrace the cat life." (P186, 10 h, April 2023, 122 helpful)
-- "Being able to fit in small spaces, hop around the signs and pipes above the city, meow as much I felt like." (P777, 8 h, December 2025, 98 helpful)
 - "Stray trusted me as a player. It stripped away clutter and let the world speak for itself" (P710, 5 h, September 2025, 135 helpful)
 - "It was fun to be able to go to places where one could never go in a game with a human hero." (P233, translated from Japanese, 6 h, July 2023, 18 helpful)
 
@@ -272,7 +271,6 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 - "This game is really helping me get through the loss of my own kitty." (P822, 2 h, March 2026, 158 helpful)
 - "I was so moved by this game that I adopted my own rescue cat a month after playing it." (P996, 15 h, December 2026, 15 helpful)
 - "It felt as if my cat had slipped into the screen and said goodbye to me." (P88, translated from Chinese, 14 h, October 2022, 1,895 helpful)
-- "This game also helped me to mourn my cat, who left not long ago." (P835, translated from French, 5 h, April 2026, 13 helpful)
 
 **For our game.** Leave the animal without a name and let players choose its coat. Treat its danger with care, because some people play in mourning.
 
@@ -310,7 +308,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 
 ## Smaller praise and wishes
 
-- **Wish for more:** 101 P reviews ask for a longer game, an add-on or a second part. P22 and P40 want a mode without a story, only strolling with other cats; P672 wants to walk through the city after the end.
+- **Wish for more:** 101 P reviews (09, point 2). P22 and P40 want a mode without a story, only strolling with other cats.
 - **Good cause:** a few P reviews mention money for cat charities (P27, P161). It is true in a small way: the Nebraska Humane Society gave out copies for gifts of 5 dollars and took in about 8,000 dollars, and the publisher paid for a charity walk that brought 6,500 (GamesRadar, January 2023).
 - **Fans' own additions:** coats of the players' own cats (P79, P498), a photo mode (P649), VR (P563).
 
@@ -327,8 +325,8 @@ By hours played, share of the P reviews of each column:
 | 5. Atmosphere | 27 % | 26 % | 29 % | 39 % |
 | 6. A world of robots with lives of their own | 12 % | 22 % | 28 % | 32 % |
 | 7. Music and sound | 21 % | 17 % | 23 % | 29 % |
-| 8. Small details, made with love | 23 % | 18 % | 20 % | 27 % |
-| 9. What a cat may do | 29 % | 19 % | 16 % | 23 % |
+| 8. Small details, made with love | 25 % | 19 % | 19 % | 27 % |
+| 9. What a cat may do | 29 % | 19 % | 15 % | 23 % |
 | 10. Poking around | 12 % | 16 % | 15 % | 20 % |
 | 13. The meow and the purr | 12 % | 9 % | 13 % | 18 % |
 | 15. B-12 | 4 % | 9 % | 7 % | 12 % |
@@ -348,7 +346,7 @@ By year, share of the P reviews of each year:
 | 5. Atmosphere | 32 % | 28 % | 23 % | 39 % | 42 % |
 | 6. A world of robots with lives of their own | 20 % | 27 % | 23 % | 36 % | 31 % |
 | 7. Music and sound | 36 % | 26 % | 17 % | 27 % | 26 % |
-| 8. Small details, made with love | 29 % | 15 % | 19 % | 23 % | 32 % |
+| 8. Small details, made with love | 30 % | 16 % | 19 % | 23 % | 31 % |
 | 9. What a cat may do | 23 % | 15 % | 20 % | 18 % | 26 % |
 | 10. Poking around | 16 % | 17 % | 14 % | 15 % | 21 % |
 | 11. Calm | 9 % | 9 % | 14 % | 19 % | 21 % |

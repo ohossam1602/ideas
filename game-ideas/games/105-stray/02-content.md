@@ -23,32 +23,64 @@ Everything the game holds, as lists. Spoilers. Places and ways come from the cha
 | No. | Name | Place and look | What one has to do | New here |
 |---|---|---|---|---|
 | 1 | Inside the Wall | Overgrown ruins of concrete in daylight, huge pipes, waterfalls | Play with the three cats, sleep, follow them; fall | Walking, jump sign, rubbing, scratching, drinking |
-| 2 | Dead City | Empty night streets, blue haze, single lamps, neon arrows | Climb house by house towards a lit flat; stop two fans, roll a barrel, tip boards; first swarm | Bucket, fan, paint can, barrel, tipping boards, Zurks |
-| 3 | The Flat | A dark flat full of old screens and cables, a hidden laboratory with a white capsule for a robot's body | Answer the computer by walking on its keys; four batteries; open the bookcase; put the drone's body together; out by code 3748; ride down in a bucket to the picture of a beach | B-12, bag, light, talk, codes, memories, riding in a bucket |
-| 4 | The Slums | A quarter of piled up houses round a broken lift; red and orange lamps, plants, washing, shops, roofs with string lights | Calm the frightened robots; show the postcard; find Momo; bring him the three note books of his friends; free: music, cans, poncho | An open quarter, trade, showing things, sleeping places, side tasks |
-| 5 | Rooftops | Shaky roofs, cranes, a half-built tower full of red growth, a radio mast | Carry the transceiver to the top: lead swarms astray, shut them in, roll barrels, survive until the lift comes, plug in | Luring by meow, gates, turning beams, waiting among enemies |
-| 6 | The Slums, part 2 | The same quarter, new scenes | Meet Momo in the bar; hear Zbaltazar by radio; open Seamus's secret room (2511); have the tracker mended by Elliot; go out by the great door with Seamus | People have moved and talk anew; nothing new to collect (PowerPyx) |
-| 7 | Dead End | A drain, flooded yards, a lonely house in the dark | Slide, flee, ride a cart; find Doc; light the generator with a fuse; burn the way home side by side with him; father and son meet | The Defluxor, a partner who fights along |
-| 8 | The Sewers | Round tunnels in lamplight, then halls of flesh with egg sacs and eyes | Raft with Momo; open the water gate; Momo holds a door and stays; through nests, two switches, alarm; B-12 burns out; carry him and run | Eggs, body horror, carrying the friend; the weapon is lost |
+| 2 | Dead City | Empty night streets, blue haze, single lamps, neon arrows | Climb house by house towards a lit flat; first swarm | Bucket, fan, paint can, barrel, tipping boards, Zurks |
+| 3 | The Flat | A dark flat full of old screens and cables, a hidden laboratory with a white capsule for a robot's body | Answer the computer; put the drone's body together; get out; ride down in a bucket to the picture of a beach | B-12, bag, light, talk, codes, memories, riding in a bucket |
+| 4 | The Slums | A quarter of piled up houses round a broken lift; red and orange lamps, plants, washing, shops, roofs with string lights | Show the postcard; find Momo; bring him the three note books of his friends; free: music, cans, poncho | An open quarter, trade, showing things, sleeping places, side tasks |
+| 5 | Rooftops | Shaky roofs, cranes, a half-built tower full of red growth, a radio mast | Carry the transceiver through the swarms to the top and plug it in | Luring by meow, gates, turning beams, waiting among enemies |
+| 6 | The Slums, part 2 | The same quarter, new scenes | Meet Momo in the bar; hear Zbaltazar by radio; find the tracker in Seamus's secret room; go out by the great door with Seamus | People have moved and talk anew; nothing new to collect (PowerPyx) |
+| 7 | Dead End | A drain, flooded yards, a lonely house in the dark | Flee; find Doc and bring back his current; burn the way home side by side with him; father and son meet | The Defluxor, a partner who fights along |
+| 8 | The Sewers | Round tunnels in lamplight, then halls of flesh with egg sacs and eyes | Raft with Momo, who stays behind at a door; through the nests; B-12 burns out; carry him and run | Eggs, body horror, carrying the friend; the weapon is lost |
 | 9 | Antvillage | A village in rings round a huge pillar in a round shaft, water falling, vines, soft light | B-12 remembers that he was human and is silent for a while; climb to Zbaltazar at the top; free: three plants for Malo | A place almost without danger, the great turn of the story |
-| 10 | Midtown | A metro station, then a shining shopping street with a turning hologram, police gates, a block of flats, a factory, a club | Find Clementine; worker's jacket and helmet for Blazer; steal the atomic battery; sneak back into her sealed flat; read her four clues; get into the club and up to the VIP room; be betrayed | Sentinels, cones of light, boxes as cover, disguise by a helper. The longest chapter |
-| 11 | Jail | A decayed prison with galleries, a yard with cells and grass, sky on faulty screens | Swing the cage open; bring Clementine her keys; free B-12 behind lasers; lock drones into cells; flee in a truck; start the metro alone | Playing without B-12, trapping Sentinels, a chase by truck |
-| 12 | Control Room | White, clean, empty like an airport; silent robots who clean | Open the door together; wake the screens by walking over the keys; scratch free three consoles; carry B-12 to the last panel; go out | No enemy; scratching, walking over keys, pushing down and carrying come back once more |
+| 10 | Midtown | A metro station, then a shining shopping street with a turning hologram, police gates, a block of flats, a factory, a club | Find Clementine; dress as a worker for Blazer; steal the atomic battery; read the four clues in her sealed flat; find her in the club; be betrayed | Sentinels, cones of light, boxes as cover, disguise by a helper. The longest chapter |
+| 11 | Jail | A decayed prison with galleries, a yard with cells and grass, sky on faulty screens | Get out of the cage; free Clementine and B-12; flee in a truck; start the metro alone | Playing without B-12, trapping Sentinels, a chase by truck |
+| 12 | Control Room | White and clean like an airport lounge (NamuWiki); silent robots who clean | Open the door together; wake three consoles; carry B-12 to the last panel; go out | No enemy; scratching, walking over keys, pushing down and carrying come back once more |
 
 The look of each place in detail, and which of them we know from pictures: 04.
 
 **Which places connect.** Chapters 4, 6 and the end of 7 are the same quarter. The great door by the burning barrel leads to Dead End, the door past Morusque to the Sewers. Everything else is a one-way journey upwards. How large the places are: NamuWiki gives about 450 metres across for the whole city; a map does not exist in the game, and guides made by others draw one (gamepressure names a page, not opened).
+
+### How the riddles go, step by step
+
+By PowerPyx; chapters 1 and 9 have none. Codes and their clues: below. The free finds stand in the lists.
+
+| Chapter | Steps |
+|---|---|
+| 2 | Over barrels in the green water. Before the pipes, fetch the bucket on the right, carry it up one level and drop it into the fan. Push one paint can off its platform: that makes a way to the next roof. Push the second off the ledge above: it breaks the window below, the way in. After the chase: tip a board that leans on the wall, in by the lit window, roll a barrel through the room as a step, tip a second board from the opposite house, pull the battery out of a box on the left wall: the second fan stops |
+| 3 | Stand on the keyboard, once for each line. Four batteries for the slots under the computers: one on the top shelf (by the stool), one on the middle table; a leap on the switch on the right lets a trolley roll, which brings the third and frees the fourth in the corner. The bookcase opens. From the white capsule up to the shelf, push down the box, lay the small body that falls out in the lit spot. Keys for the first door; for the second light up the side room: the code stands behind a paint can |
+| 4 | Meow at the sign while the robot on the laundry roof throws paint: the can falls and brings out the owner; take the detergent; Azooz gives a cable for it; Grandma knits the poncho from it; Elliot wants the poncho (needed only in chapter 6). Library: keys from the note on the bed, knock over the stacks of books, open the safe. Zbaltazar's old flat: pull the battery of the air conditioner on the roof, in by its shaft. Three note books to Momo: transceiver |
+| 5 | Call a swarm by meowing, draw it back, cross the gap on the beams. One beam turns far enough only when one jumps on it a second time. Double gate: a press on the lock changes which door is open; the first draws the Zurks into the fenced middle, a second and a quick leap over the gap shut them in. In the tower: open the fence door, run back, lead them up the ramp till they are stuck, then over the fence and on by barrel and hanging beams. Four narrow ways: lure them down on the right, run over on the left. Call the lift, run rings round the edge of the roof till it is down, by the boxes on to its top and in |
+| 6 | Follow Momo closely, or he stands still. He pulls a board from the vent of Seamus's flat; show Seamus the note book of his father; pull down the picture on the far left, type the code; tracker from the white box on the shelf; show it to Seamus, take it to Elliot, bring it back |
+| 7 | Doc gives a fuse: out by the window, along the cable to the generator, power on, hold out while Doc's lamp kills. Way back: clear the fence with the beam; push one barrel to the door, roll the other to the far end, up into the vent; a leap on the switch powers the gate; burn the Zurks that leap on Doc while he shuts it |
+| 8 | Water gate: from the raft to the right, round the room by the pipes, run through the sacs, press the switch, run a circle to shake off the swarm, back to the raft. Momo holds the next door up: over barrels to the small gap below it. Last room: over a floating barrel to the far side; one switch on each side of the door, the first sets off the alarm, and one must run round the room to the second. After the last flight touch B-12 a few times to wake him; a console stops the fan |
+| 10 | Clementine: her address stands on the back of the picture: Residence, third floor, flat 5, marked by three green and five red dots; in by a small gap. Clothes: leap on the three cameras of the Residence, and a robot by the tree gives a cassette; play it in the back of the clothes shop, take the jacket in front. In the bar push a crate of bottles on the sleeping robot; he goes back to work; climb into his box, be carried into the hat shop, take the helmet. Both to Blazer, who takes the cat into the factory in a box. Factory: walk behind the moving cubes; roll a barrel through the lasers; free the second walking robot, set both on the side buttons and a barrel on the third: battery. Way back into the flat: between two turning drones, a box in the hall. Club: change the strange drink for a lever with the two robots right of the stage, set it into the console on the left; leap on the tube that sinks and wait until a robot turns the lever back and it rises; upstairs press the left and right light buttons, over to the VIP room |
+| 11 | Swing the cage left and right until it has struck the metal on the left twice. Keys from the wall to Clementine. Past lasers by boxes and vents to a booth: its switch ends the guard on B-12; fetch him when the circling drone is away. Push bricks off a bin: Clementine breaks a window with one. Two yards: be seen or meow, into a cell, round the block, out (in the first through tall grass), lock; first one drone, then two in one cell. Truck: turn the keys in its door, over the fence, final switch, back and after it |
+| 12 | Lead the platform robot to the square on the floor left of the door; press the panel twice; leap on the robot, scratch the wires. Walk over the keys of the three middle rows till every screen is blue. Three consoles: leap on the first and scratch it; push the metal plate off the second from behind; the third at the front, right of the window, low down. Lay B-12 into the panel of the roof |
 
 ### Dangers
 
 | Chapter | Enemies | What one has to know |
 |---|---|---|
 | 2 Dead City | Zurks, first chase | About one minute down an alley. For the award one must come through untouched (09, point 15) |
-| 5 Rooftops | Zurks on the way up and on the roof | To be lured and shut in; at the end run in circles until the lift comes |
-| 7 Dead End | Zurks, second chase; later around Doc's house | Down a drain with a way left, middle and right, ending on a cart. It is the one that fails with mouse and keyboard (09, point 10). PowerPyx finds it easier than the first, many players the other way round |
+| 5 Rooftops | Zurks on the way up and on the roof | Steps: table above |
+| 7 Dead End | Zurks, second chase; later around Doc's house | It is the one that fails with mouse and keyboard (09, point 10). PowerPyx finds it easier than the first, many players the other way round |
 | 8 The Sewers | Eggs, eyes, swarms; last chase | On the last flight the cat carries B-12, who is switched off; the bag, the lamp and the weapon are out of use. After it no Zurk comes again |
 | 10 Midtown | Sentinels in the factory, then in the Residence; Peacemakers at the gates | Nothing hunts in the streets. The factory has two checkpoints, the second at the way out (P741) |
 | 11 Jail | Sentinels, up to two at a time; truck chase | In the first hall being seen does no harm (PowerPyx); guess: the story needs the cat to run |
+
+**The first chase, piece by piece** (P741, P682, PowerPyx). It starts where the cat begins to run; that is also the checkpoint.
+
+1. A first alley with two stairs. At each the Zurks come from one side: zigzag, change to the other.
+2. Four Zurks wait below the third stairs: keep to the right wall.
+3. A second alley, where Zurks fall from above: change from the right to the left when the first one falls.
+4. The last quarter: zigzag, partly luck. It ends with a leap through a window.
+
+On the narrow way past the first shop slowing down a little makes far fewer of them catch hold (P682, who does not say between which steps it lies). PowerPyx advises one or two runs just to learn from where they come.
+
+**The second**, chapter 7 (PowerPyx): slide into the drain; round the first groups left or right, or over them by a leap in the middle; up one side of the stairs, let them follow, down the other side and through a small gap below; up a wall, over the water by beams and pipes (push one beam right, then left); from a wall on to a cart that rolls the rest by itself.
+
+**In the Sewers** (PowerPyx): two runs. The first begins at a switch among the sacs: through the door on the left, over the walkway in the middle, along the side of the stairs past a second group, then the way where no Zurk moves, till a drop on to a pipe ends it. The last one follows when B-12 has burnt out: only run, away from where they come. P682 uses open edges now and then, above all at the switch among the eggs: many leap past and fall.
+
+**The truck**, chapter 11: over the fence and after it in zigzag under slow fire, then a leap on to its back (PowerPyx).
 
 ### The Slums, place by place
 
@@ -209,7 +241,7 @@ Six of the hidden ones come with the story, so they need no skill. Paper bag, me
 |---|---|
 | The cat | The hero. See 01 and 05 |
 | Three other cats | Black, white with orange, orange with white (`030-the-three-other-cats.jpg`). Chapter 1 only |
-| Companions | The robots of the city; about two dozen have names we found (05) |
+| Companions | The robots of the city; about two dozen have names we found (05). By P413 they stay in their places; only in Midtown a few walk about |
 | Peacemakers | Police robots who block and question |
 | Sentinels | Armed drones, from chapter 10 |
 | Helpers | Robots in the control room who only work on and do not answer (TV Tropes) |

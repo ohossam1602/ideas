@@ -283,11 +283,13 @@ All pages lie in `_work/pages/` (one file each, list in `12-sources.md`). Where 
 | Exact rules of Zurks: how many may cling, seconds until death, seconds of shaking | gamepressure (also its page on healing), PowerPyx, Gamer Guides, TV Tropes, reviews |
 | Exact rules of Sentinels: size of the cone, time from blue to red, number of shots | gamepressure, PowerPyx, Gamer Guides (one hit; no times), reviews (P10: 1 to 2 hits) |
 | Defluxor: seconds of use and cooling (only N160: about 5 s) | the same |
-| Longest stretch between two save points; number of save files (P224: 3, P131 and N760: 1) | guides, PCGamingWiki |
+| Longest stretch between two save points (players: P131 more than an hour, N649 up to 20 minutes for a slow player when climbing); number of save files (P224: 3, P131 and N760: 1) | guides, PCGamingWiki |
 | Pictures of the option menus, exact names and order of options, field of view | PCGamingWiki, PCGamesN, gamepressure, Overclock3D (texts only); no new pictures could be fetched |
 | Keys on Switch; the pause key of the keyboard | Magic Game World, EIP Gaming, Gamenguides, Mejoress, Nintendo Life |
 | Sound: a Zurk alone and a warning before the swarm, the violet beam, a Sentinel at blue, yellow and red, eggs, the alarm; the loudness of music under a talk | A Sound Effect (read three times), Laced Records (two pages), TechRaptor, TallyMan Gaming 3 to 14 (a story, so only a hint), word search in all reviews. To be heard only in the game |
 | Which piece plays in which scene | VGMdb gives all 70 titles; laid to the chapters by title and order, marked (g) in 06. "Roberto is Out" fits nowhere. Laced Records, Gamer Reverie, Sputnikmusic name no scenes |
+| Order of the "narrow way past the first shop" among the steps of the first chase (P682); how the cat holds B-12 when it carries him | PowerPyx chapters 2 and 8, P741; key lists of 07 |
+| Why Zbaltazar stays; looks of Clementine | NamuWiki, TallyMan Gaming 10 and 11, TheGamer, TV Tropes, two GDC papers |
 | Look of chapters 3, 5, 7, 9, the factory and the metro | No picture; 04 rests on TallyMan Gaming, PowerPyx, TheGamer, Kotaku, and says so. Colours of Doc's house, the factory halls and the laboratory of chapter 3 are named nowhere |
 | Chapters of pictures 012, 029, 049, 050, 053, 058 | Neither picture nor player's title says it |
 | Real number of copies sold | Wikipedia (none), Steam Page Analyzer (estimate), levvvel.com (nothing) |
@@ -300,4 +302,8 @@ All pages lie in `_work/pages/` (one file each, list in `12-sources.md`). Where 
 | Pictures of a Sentinel, Doc, Clementine, Guardian, Antvillage, factory, menus | not among the 66 candidates |
 | Edge's interview (2021) and essay (2022) | paid magazine, not opened |
 
-Blockers: `gm page`, `gm add` and `gm sources` cannot get online on this computer; pages were read by WebFetch (a small model's retelling), so wording from pages is only safe where it stands in quotation marks. More pages were read than the 60 that were meant (about 150 with check 1 and its repair), because the memories were spread over many. Files `_work/pages/tallyman-*-look.txt` are second readings for look and sound.
+Blockers: `gm page`, `gm add` and `gm sources` cannot get online on this computer; pages were read by WebFetch (a small model's retelling), so wording from pages is only safe where it stands in quotation marks. More pages were read than the 60 that were meant (about 150 with check 1 and its repair), because the memories were spread over many. Files `_work/pages/tallyman-*-look.txt` are second readings for look and sound; `check2-*.txt` and `repair2-*.txt` are the pages of the second check and the second repair (29 December 2026), the latter eight PowerPyx chapters read again step by step.
+
+Second repair, done: the riddles and chases step by step stand in 02 (after "Which places connect" and in "Dangers"); 01 keeps only the kinds. 08 and 09 are now mended by hand, so `build.py` must not run any more. Cutting: chapter table, riddle examples, ten "How often" paragraphs (and half of an eleventh) that the tables at the end of 09 show, and fourteen quotes that said the same as their neighbours went out. The whole still grew, from 38,400 to about 39,300 words by `gm check`, because the steps, the Steam Deck and the sources weigh more.
+
+Last check (29 December 2026, checks/105-3.md): 3 small gaps, all mended; codes of 23 reviews corrected; `counts.md` is the count that holds. The game is done. Not sampled a second time: points 4, 10, 11 and 14 to 25 of 09 and 10, 11 and 13 to 25 of 08. The steps of the riddles rest on PowerPyx and on one second guide (GameActuality).

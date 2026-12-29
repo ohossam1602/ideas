@@ -68,7 +68,7 @@ P67	+i +g +a ho ga ea in ju li +x hb bu lg +l bo +u
 P68	+g +w +s +r +e +G
 P69	+a
 P70	wm +G
-P71	+s +g +r +u re +l li sh ax pe bu
+P71	+s +g +r +u re +l li sh ax pe bu +V
 P72	+c +a +u +g +V +s +d sh +q +m lk
 P73	+c +k +V +w +s +p +a +x
 P74	+n
@@ -149,7 +149,7 @@ P148	ju ga bu ch vo +c +g +u +V +e +y +a +m
 P149	+g +a +y sh ho ju ms +V +w
 P150	+y
 P151	+c +d +k
-P152	+c +G +g +s +x +i
+P152	+c +G +g +s +x +i +V
 P153	bo ga fe st +e +g +u +o +i +a +V
 P154	+w
 P155	+a +s +c tr
@@ -383,7 +383,7 @@ P382	+g +u +s +p +o
 P383	+s +c +l
 P384	ga +g +k +m
 P385	+s +g +V ea +p
-P386	+s +g +z +q +l li wm +x
+P386	+s +g +z +q +l wm +x
 P387	+s +u +g +L
 P388	zu +G
 P389	+L +G
@@ -510,7 +510,7 @@ P509	+g +k +x +c
 P510	+g +u +s +p sh +o
 P511	+s +y +g sh
 P512	+s +g +c +m
-P513	+y +z +s +r li
+P513	+y +z +s +r
 P514	+q +g +a pr sh
 P515	+s +g +n
 P516	+c +q +y en +b
@@ -605,13 +605,13 @@ P604	+c +G wm
 P605	+g +u +a +w wm +V
 P606	+G cd +s wm
 P607	+w +g +e
-P608	+c +g +x +V +a +k +u +i
+P608	+c +g +x +a +k +u +i
 P609	+o +s +y +e +G +c
 P610	cd co ms +e +r
 P611	+c +b +r +w wm +G +a
 P612	li ju en pr sh ga re +g +w +c +r +o +u lk +y
 P613	+y +s +b +g +G +z +l +V +r +u +m
-P614	+c +k +t +s cu +w +a +g +m +v
+P614	+c +k +t +s cu +w +a +g +m +v +V
 P615	+s +y +k +x +V +G
 P616	+g +i +u +G +c sh
 P617	+y +V +g +s +u +p sh
@@ -628,7 +628,7 @@ P627	+G +s +m +r
 P628	+g +v +a +w +i bo +G
 P629	+w +s +c +a
 P630	+c +u +a +g +V +i
-P631	+a +g +s +y +b +t dx +d pr +x wm +r +G
+P631	+a +g +s +y +b +t +d pr +x wm +r +G
 P632	+c +w +V +x +s +y +G +k +a
 P633	+a +b rw lo sa op +w +g +k ju +s li +i hb
 P634	+w +g +a +r +q +G +i +V wm
@@ -640,7 +640,7 @@ P639	+a +y
 P640	+g +G +u bu +l +p +s +n +o
 P641	+G sh +q
 P642	+a +s +g +w +r +l +y +c sh +u
-P643	pr +a +g +c +k +m +u +s ju cam sh +h ho +x en +q +y
+P643	pr +a +g +c +k +m +u +s ju cam sh +h ho +x en +q +y +V
 P644	+g +s +u +a +G
 P645	+c +i +w +k +b +y +s +a +r +V +m
 P646	+i +s +g
@@ -659,7 +659,7 @@ P658	+c +k +g +a +s +b +u +y sh li +r wm +G +V +i
 P659	+s +m +g +n +G
 P660	+c +G
 P661	+c +b +r +G ac
-P662	+a +r +w +x +s +u +q +V +G
+P662	+a +r +w +x +s +u +q +G
 P663	+G +o +m +k +g +y
 P664	+G +t +s +g lk bu sh wm +a +d pr
 P665	+G +u +a +t +i +s +g +r +q +y
@@ -685,11 +685,11 @@ P684	+G +g +s +u +o
 P685	+c +g +V
 P686	+G +y +a +g +e
 P687	+g +w +x +i +s +y +b +u ea sh cam +G +V +a
-P688	+w +g +c +s +u +q +y +G cam +V
+P688	+w +g +c +s +u +q +y +G +V
 P689	+c +s +z +G
 P690	+c +s +x +g +G
 P691	+g +r +q +G
-P692	+s +c +w +g +u +a +b li +x +k +r +y +i +m
+P692	+s +c +w +g +u +a +b li +x +k +r +y +i +m +V
 P693	+G +s +g +d +m
 P694	+c +y +b sh
 P695	+q +t +a +w +u +n +V +g +c +y +x
@@ -820,7 +820,7 @@ P819	+G +g +s +r +c
 P820	+g +a +u +v +l +z +d +s +y +c +i +G +b
 P821	+s +b +y +g +V +k +u +o +p +G +w +r lg +m
 P822	+L +y
-P823	+c +k +V +g lo cam ms sa st rw +s sh +y +m
+P823	+c +V +g lo cam ms sa st rw +s sh +y +m
 P824	+G +s +g +t +u +d
 P825	+g +a +c +i st fe rp pz en ga
 P826	+a +g +V +t +x +c sh +G +m +s
@@ -847,7 +847,7 @@ P846	+G +a +s
 P847	+g +y sh +s +G
 P848	+d ac +s +a +g +x +k +G
 P849	+L +a +r +u +z +G
-P850	+q +a +V +k +x +G +l +c +s
+P850	+q +a +k +x +G +l +c +s
 P851	+b +g +a +y +G +s sh
 P852	+a +o +s +k +m +q +w +x pz ju bu cam li hb +c +y +G +i
 P853	+y +b
@@ -908,7 +908,7 @@ P907	+s +x +d +a +r +u +b +y +q +V +g
 P908	+G +v +x +z +y wm
 P909	+G +g +c +s +u +o +y
 P910	+G +v
-P911	dx so +s +r +d +t
+P911	so +s +r +d +t
 P912	+G +k +s +a
 P913	+G +c +w +V +b +k +m +t +L +o +y +g +s
 P914	+i +c +w +g +u +a +x +s +r +b +y +V ea ga +q wm +k +m
@@ -932,7 +932,7 @@ P931	+q +x +g +s +a +G +y +V +i
 P932	+i +g +a +c +k cu ga ho +r +u +y +m
 P933	+g +y +a +s
 P934	+c +k +g +a +b +V sh +x +G ea +m
-P935	+G +x +s +r +g +o +y co +p sh +a
+P935	+G +x +s +r +g +o +y co +p sh +a +k
 P936	+G +g +s sh
 P937	+q wm +G
 P938	+G +g +k
@@ -941,7 +941,7 @@ P940	+a +g +i +s +G
 P941	+G +g +a +u +m +q +c +r +x +i
 P942	+y +G
 P943	+G +y +w +q +s sh +g
-P944	+G +V +w +z +c +u +s dx bu +x +g +a
+P944	+G +V +w +z +c +u +s bu +x +g +a co
 P945	+i +g +w +k +c +t +s +a +V sh ga re me wm +m +x
 P946	+c ms sh +G
 P947	+G +y +e +r

@@ -56,28 +56,26 @@ The drone sits in the backpack from chapter 3 on and comes out when needed. It c
 6. **reminds** of the present task. Pressed again it says the same thing again and never shows a way (N409, P915);
 7. **burns Zurks** in chapters 7 and 8 with the Defluxor.
 
-It cannot be hurt by enemies. In some passages it is asleep, dead tired or taken away: then the bag, the light and all talk are shut too (end of the Sewers, beginning of Antvillage, first half of the Jail).
+It cannot be hurt by enemies. In some passages it is switched off, silent or taken away: then the bag, the light and all talk are shut too (end of the Sewers, beginning of Antvillage, first half of the Jail).
 
 **Talking.** Stand at a robot, press the talk key. Boxes with one or two sentences appear beside the head (`003-grandma-dialogue-box.jpg`); a key turns the page, another ends the talk. There are no answers to choose. Instead one opens the bag and **shows a thing** to the robot: a postcard, a note book, a broken part. That is the only question the player can ask, and the answers soon repeat (N563).
 
 ## 5. Riddles
 
-All are solved in the room or the quarter where they stand. The kinds, with one example each:
+All are solved in the room or the quarter where they stand. Step by step: 02. The kinds and their chapters:
 
-| Kind | Example |
-|---|---|
-| Stop a fan | Drop a bucket into it, or pull out its battery (chapters 2, 4, 8) |
-| Make a stair | Walk into a barrel and roll it; push over a board; hang on a beam until it turns (2, 5, 7) |
-| Feed a machine | Four batteries into four slots under the computers (3) |
-| Find a code | 3748 behind a paint can (3); 1283 behind a picture in the bar (4); 2511 from the hands of four clocks (6); 8542 in a back room of a shop (10) |
-| Break something | A paint can through a roof window (2), three police cameras by jumping on them (10) |
-| Distract | Paint on the laundry's window brings the owner out (4); loud music in the changing room (10) |
-| Be carried | Climb into a box and let a robot take you through the door (10) |
-| Trap | Lure Zurks behind a fence, throw the switch (5); lure Sentinels into a cell and lock it (11) |
-| Three buttons | Two walking robots and a barrel as weights (10) |
-| Work together | B-12 opens the lid, the cat tears the wires (12) |
+- **Stop a fan** by a thing dropped into it, by its battery or by a console (2, 4, 8).
+- **Make a stair** out of barrels, boards and beams that turn (2, 5, 7).
+- **Feed a machine**: batteries, a fuse (3, 7).
+- **Find a code** in the picture, clock or writing that hides it (3, 4, 6, 10).
+- **Break something** by pushing it down or leaping on it (2, 10).
+- **Distract** a person with noise or a spilt pot of paint (4, 10).
+- **Be carried** through a door in a box (10).
+- **Trap** the enemies behind a gate or in a cell (5, 11).
+- **Weights on buttons** (10).
+- **Work together**: B-12 opens the lid, the cat tears the wires (12).
 
-Fetching chains join them (09, point 11). The longest in the Slums: paint falls → detergent → cable → poncho → Elliot repairs the tracker → Seamus. The longest in Midtown: cameras → cassette → jacket; bottles → box → helmet; both to Blazer.
+Fetching chains join them (09, point 11); the longest runs through chapters 4 and 6, from a pot of paint to the mended tracker.
 
 ## 6. Zurks
 
@@ -90,7 +88,7 @@ Pale round animals the size of a rat with one glowing eye (`008-zurks-chase-in-t
 - **Eggs.** Pale sacs in the Sewers (`052-wall-of-eyes-sewers.jpg`). They hatch when the cat comes near; keeping away keeps them shut (gamepressure). Under the violet beam they burst and let a Zurk out (Gamer Guides).
 - **The large eyes** in the walls follow the cat. They do not hurt it, but by NamuWiki and a player's retelling (TallyMan Gaming) they seem to call the swarms. The game itself never explains them (09, point 24).
 
-**The four chases** and the other places where they wait: 02, table of dangers.
+**The chases**, piece by piece, and the other places where they wait: 02, Dangers.
 
 ## 7. The Defluxor
 
@@ -115,7 +113,7 @@ Flying police drones from chapter 10 on.
 - **Paths.** They fly fixed lines or turn on the spot, so the riddle is to read the rhythm.
 - **Pursuit.** Seen, they follow and fire slowly; one hit kills by Gamer Guides, one or two by a player (P10). Behind a corner or in a box one is safe, because breaking the line of sight calms them (Gamer Guides); they search the last place they saw, then go back (gamepressure). A player saw them stay away from their round for good (N477).
 - **They cannot be destroyed.** In the Jail they can be locked in: be seen, run into the cell, round the block or through high grass, out, throw the lock. One, then two at a time.
-- Places and checkpoints: 02, table of dangers.
+- Places and checkpoints: 02, Dangers.
 
 Two other kinds of police exist: **Peacemakers**, robots in uniform who question and turn away but do not shoot, and cameras, which nod when one meows at them (P245) and of which three in Midtown can be broken.
 
@@ -142,9 +140,9 @@ By PowerPyx (chapters 1 and 2) and players' accounts; the minutes are guesses.
 | 2 to 5 | Morning light, a butterfly on the sleeping cat (`009-sleeping-cat-with-butterfly.jpg`), green ruins. The hero follows the others through a gorge of concrete and plants | Walk, run, the jump sign; drink from a puddle; scratch a tree with both triggers |
 | 5 | The cats jump over a pipe. It gives way. The cat hangs by its claws, then falls (`011-cat-clinging-to-the-pipe.jpg`) | What is at stake |
 | 6 to 7 | Dark; the cat limps for a while (P458, N761); the others call from above and grow fainter (P289). A door opens by itself (P167) | Follow the light |
-| 7 to 11 | Dead City: bin, awning, fence; barrels in green water; a bucket carried in the mouth and dropped into a fan; two paint cans pushed off a ledge, the second through a roof window. Neon arrows show the way; watching cameras turn after the cat, and nod when it meows (P195, P245) | Climbing in earnest, first riddles, "somebody helps me" |
+| 7 to 11 | Dead City up to the bucket and the two paint cans (steps: 02). Neon arrows show the way; watching cameras turn after the cat, and nod when it meows (P195, P245) | Climbing in earnest, first riddles, "somebody helps me" |
 | 11 to 13 | A room with rugs, then something small scurries through the dark. It looks harmless, then there are many | Fear by lights in the dark |
-| 13 to 15 | The first chase, about a minute, over stairs and round corners, through a window at the end | Run, swing, shake off. The first death for most (guess) |
+| 13 to 15 | The first chase, about a minute, over stairs and through two alleys to a window (02, Dangers) | Run, swing, shake off. The first death for most (guess) |
 
 Then follows a climb without enemies to a flat with a glowing computer. The first friend, B-12, comes only there; the first robot who talks after about 40 minutes (N25).
 
@@ -152,7 +150,7 @@ Then follows a climb without enemies to a flat with a glowing computer. The firs
 
 - **A key is shown at the thing itself**, the first time and every time. There is no tutorial page.
 - **Each means appears first without danger**: barrels, buckets and fans in the quiet part of Dead City, the light on the generator while Doc does the shooting.
-- **Light leads.** Lamps that answer a meow (section 3), neon arrows, single lamps, coloured signs and cables (P587: "no yellow paint", translated). Orange doorways are safe, cold empty light is not (guess from the pictures).
+- **Light leads.** Lamps that answer a meow (section 3), neon arrows, single lamps, coloured signs and cables. Orange doorways are safe, cold empty light is not (guess from the pictures).
 - **Sound leads** by fixed noises at fixed places (06).
 - **B-12 repeats** the aim.
 - **Where it fails:** nobody says that music lures the clothes seller (P324), that one must walk close behind Momo or he stands still (PowerPyx), or that brushing boxes makes noise (P413).

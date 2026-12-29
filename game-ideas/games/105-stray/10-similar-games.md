@@ -41,7 +41,7 @@ Team of Fumito Ueda; about nine years of work (Wikipedia).
 ### 5. Rain World
 Hunted and hunter in a ruined, foreign world (PCGamesN).
 - **Better:** the enemies are animals: "they are concerned with their own survival." They hunt each other and can be fooled with bait or turned against each other; deadly rain drives the hero from shelter to shelter.
-- **Worse:** very hard, "hundreds of deaths". Nothing for Stray's audience.
+- **Worse:** very hard, "hundreds of deaths"; uneven save points and vague steering are blamed too (Wikipedia). Nothing for Stray's audience (guess).
 - **Learn:** Zurks know only one thing, to run at the cat. Give swarms two more wishes (light, food, sleep), and a chase becomes a riddle. Players who want a wilder Stray name it (N305, N548, N591, P832).
 
 ### 6. NieR: Automata
@@ -60,7 +60,7 @@ Playdead.
 Asobo; more than a million copies in the first year or so (Wikipedia).
 - **Better:** its rats are Zurks with a full set of rules: they shun light, up to 5,000 at once, and one can part them, lure them, set them on others. Light is a means over the whole game.
 - **Worse:** cruel, tied to a path, instant death when caught.
-- **Learn:** Stray takes its lamp away after an hour. Here one sees how much play lies in "swarm fears light" if one builds on it (N295 names it).
+- **Learn:** Stray takes its lamp away in less than an hour (guess; 01, section 7). Here one sees how much play lies in "swarm fears light" if one builds on it (N295 names it).
 
 ### 9. Half-Life 2
 Valve.

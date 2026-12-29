@@ -4,7 +4,7 @@
 
 - **Steam's own data** (store page, news, achievements, reviews) were collected on 25 December 2026; they lie in `_work/steam/` and `_work/reviews/`.
 - **Players:** 1,997 Steam reviews with text, all read and coded by a teammate between 26 and 28 December 2026 (998 positive, 999 negative; see the head of 08). Facts that only players name carry their number in the text.
-- **Web pages** were read on 28 December 2026 with a reading tool that gives back what a small language model wrote from the page, not the page itself. Many were stored copies of the months before. So long lists were compared across several guides, and only passages that came back as word-for-word quotes stand in quotation marks. What each page gave is saved in `_work/pages/`. TallyMan Gaming's entries 3, 4, 6 and 8 to 14 were read a second time for look and sound (files `tallyman-*-look.txt`); they tell the game as a story, so moods and noises in them can be the player's own.
+- **Web pages** were read on 28 December 2026 with a reading tool that gives back what a small language model wrote from the page, not the page itself. Many were stored copies of the months before. So long lists were compared across several guides, and only passages that came back as word-for-word quotes stand in quotation marks. What each page gave is saved in `_work/pages/`. TallyMan Gaming's entries 3, 4, 6 and 8 to 14 were read a second time for look and sound (files `tallyman-*-look.txt`), 3, 8, 11 and 14 a third time by the second check on 29 December (`check2-tallyman-*.txt`); they tell the game as a story, so moods and noises in them can be the player's own.
 - **Pictures:** 8 from the Steam store, 51 from players' public screenshots on Steam; address of each in `images/index.md`. No new pictures could be fetched in this sitting.
 
 ## Steam
@@ -152,6 +152,11 @@
 | https://en.wikipedia.org/wiki/A_Plague_Tale:_Innocence | 2026-12-28 | For file 10 |
 | https://wireframe.raspberrypi.com/articles/the-curious-mind-of-the-stray | 2026-12-28 | An essay on the meaning, not used |
 | https://wireframe.raspberrypi.com/articles/exploring-un-fur-miliar-territory-in-stray | 2026-12-28 | Animation, city, robots, 60 frames |
+| https://kotaku.com/the-tragic-sidequests-from-nier-automata-s-machine-vill-1821606653 | 2026-12-29 | For file 10: the fate of Pascal's village |
+| https://opencritic.com/game/4111/rain-world | 2026-12-29 | For file 10: score of Rain World |
+| https://wikiwand.com/en/Rain_World | 2026-12-29 | For file 10: Wikipedia's text on Rain World, what is blamed |
+
+Read once more on 29 December 2026 with exact questions (files `repair2-*.txt`): PowerPyx chapters 2, 3, 5, 7, 8, 10, 11 and 12 (steps of the riddles and chases in 02), A Sound Effect, Laced Records on composing, NamuWiki, TallyMan Gaming entry 10. As a second guide for the same steps the third check read https://www.gameactuality.com/guide-stray-full-walkthrough/ (file `check3-gameactuality.txt`).
 
 ## Refused, empty or left alone
 

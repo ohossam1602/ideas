@@ -42,7 +42,7 @@ The soundtrack is the one add-on on Steam (number 2086160, SteamDB); no add-on w
 | Steam reviews | 97 % positive; 177,026 positive and 5,075 negative | Steam, 25 December 2026 |
 | Players at one moment more than four years later | 787 | Steam, 25 December 2026 |
 | Copies sold | The makers have published no number. One site estimates 3.2 to 6.4 million on Steam alone from the number of reviews and says that it can be wrong by half or double | Steam Page Analyzer, December 2026 |
-| PlayStation | Most downloaded PS4 and PS5 game of July 2022 in North America; most players of any title in the first twelve months of the new PlayStation Plus | PlayStation Blog by way of Wikipedia; GAMINGbible, June 2023 |
+| PlayStation | Most downloaded PS4 and PS5 game of July 2022 in North America; on PlayStation Plus: 03 | PlayStation Blog by way of Wikipedia |
 
 P378 speaks of 2.5 million copies in the first month and names two sources; we could not open either, so take it as a player's word.
 
@@ -73,7 +73,7 @@ A ginger cat falls out of the green ruins where it lives with three other cats i
 
 **Ten minutes.** Reach a new corner of a district. Talk to a robot by way of B-12, get a wish (warm clothes, a note book, a repaired part). Climb to a flat or a shop, find the thing, a memory or a sheet of music on the way. Bring it back; a door opens. Or, in a corridor chapter: two or three small riddles, a swarm, a quiet view, a ride in a bucket.
 
-**Whole game.** Twelve chapters, always upward. Quiet and loud take turns: ruin, chase, flat, open quarter, chase, open quarter, chase with a weapon, sewer, quiet village, open quarter with sneaking, prison, control room. Friends are won and left behind one after the other. Memories complete B-12's past; the last one says who he was. Then the roof opens.
+**Whole game.** Twelve chapters, always upward. Quiet and loud take turns: ruin, chase, flat, open quarter, chase, open quarter, chase with a weapon, sewer, quiet village, open quarter with sneaking, prison, control room. Friends are won and left behind one after the other. Memories complete B-12's past: in Antvillage he learns who he was, in the control room how all died. Then the roof opens.
 
 ## For our studio at a glance
 

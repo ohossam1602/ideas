@@ -16,7 +16,7 @@ The game has no growth in numbers: no points, levels, skills, shops with prices 
 | Chapter 7 | Defluxor | until the end of 8, less than an hour (guess) |
 | Chapter 10 | Boxes against Sentinels, being carried | 10 |
 | Chapter 11 | Locking in Sentinels | 11 |
-| Chapter 12 | Nothing new: walking over keys, scratching, carrying B-12 | - |
+| Chapter 12 | Nothing new | - |
 
 So there is **no skill that the player builds up**. New things replace old ones. Fans like the change (08, point 21: P 66), others miss a thing to get better at (part of 09, point 3: N 252).
 
@@ -29,7 +29,7 @@ So there is **no skill that the player builds up**. New things replace old ones.
 | Video Games Chronicle | under 5 h | - | roughly double |
 | PC Gamer / Push Square / GamesRadar | 6 to 8 h / 7 to 10 h / 6 to 10 h, by how much one looks around | | |
 | Players' reviews | 4 to 6 h | 7 to 10 h | 10 to 12 h |
-| In one go | under 2 h for the award; 1 h 20 to 1 h 50 in reviews (P371, P72, P986); 1 h 45 (TrueAchievements); records just under 1 h (Laced Records) | | |
+| In one go | under 2 h for the award; 1 h 20 to 1 h 50 in reviews (P371, P72, P986); 1 h 45 (TrueAchievements); records just under 1 h (Laced Records). Scenes do not count for the award: playing time less about ten minutes (P682) | | |
 
 The rhythm of the chapters (loud = pursued or sneaking):
 
@@ -51,7 +51,7 @@ The two quarters hold the greatest share of the time and nearly all side tasks.
 
 **Losing and catching up.** How the game saves: 07. A closed quarter is reached again only by the chapter menu, which always starts the chapter at its beginning (P899). Guides agree that all collected things stay on the same save, so nothing is lost for good (PowerPyx, GamesRadar). Players who had to restart a chapter because of the dead light gun tell otherwise: sheets, codes and things were gone (N559, N711, P380). A list shows how many memories are missing in each chapter, but nothing shows badges or places to scratch (N750, PowerPyx).
 
-**Two runs for everything.** Most need one slow run with collecting and one new fast run (P103, P258). Rare awards by share of owners: under two hours 2.6 %, scratch in each chapter 4.4 %, all badges and one hour of sleep 5.5 % each (Steam, 25 December 2026).
+**Two runs for everything.** Most need one slow run with collecting and one new fast run (P103, P258). Rare awards: 02, Achievements.
 
 ## What players find fair and unfair
 

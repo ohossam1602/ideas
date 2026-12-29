@@ -6,7 +6,7 @@ Main sources: talks with the makers of the sound (A Sound Effect; Laced Records,
 
 **Yann van der Cruyssen** wrote the music and much of the sound; **Raphaël Monnin** was sound designer at the studio. They used no separate sound program such as Wwise or FMOD but Unreal's own means with tools they built (A Sound Effect). Prize: best sound design for an indie game 2023 (Game Audio Network Guild); BAFTA nominations for music and for sound (Wikipedia).
 
-**The aim:** "a soft ambient approach with many small details" instead of a "spectacular" one (A Sound Effect). The composer: "It's not possible to develop subtle details if too many elements are heavy and obvious." (Laced Records). The two men worked on each place for players who put the pad down and listen.
+**The aim:** "a soft ambient approach with many small details" instead of a "spectacular" one (A Sound Effect). The composer: "It's not possible to develop subtle details if too many elements are heavy and obvious." (Laced Records).
 
 ## Music
 
@@ -20,7 +20,7 @@ Main sources: talks with the makers of the sound (A Sound Effect; Laced Records,
 - In the Slums and Midtown there are several lists of pieces with conditions, pauses and ranks. A deed starts a piece, or one fades in after a silence. "Two different players will not necessarily hear the same music at the same time."
 - A piece that was broken off goes on where it stopped, it does not begin again.
 - Often the game chooses silence, because music has just played or the moment is small. When nothing had sounded for a while, a very short piece was tried out; the testers liked it.
-- Radios in Midtown carry the same music that lies under the scene; walking up to one turns the score into a sound in the room.
+- Where a radio or player sounds in the scene, as in the clothes shop, its music takes the place of the score (Laced Records). In some places one can switch the tune (P824).
 - **Sleeping places start hidden pieces.** Lying down is thus a way to listen. An hour of sleep was once to unlock a secret piece; now it gives an award.
 - **Chases.** P147 finds the first one tense and strange. The composer starts from a tune "that is not necessarily fast-paced"; the team often asked for more action. Several tracks are tied to one tempo, and that gave trouble: "The tunes would go out of sync, and sometimes we didn't understand why."
 - He did not want constant fear in the Zurks' nests: "I think music is allowed to speak about the environment."
@@ -52,7 +52,7 @@ Only the makers' few words and the titles say where a piece plays. **(g)** = our
 
 ## The cat
 
-- **Meow.** About fifteen kinds (grumpy, inviting, quiet ...); the game picks one by the situation. Most often one hears the cat of the French game maker Eric Chahi. Own recordings were hard ("It was tricky"), so sound libraries fill the gaps; pitch, length and tone were matched to make one voice.
+- **Meow.** About fifteen kinds (grumpy, inviting, quiet ...); the game picks one by the situation. Most often one hears the cat of the French game maker Eric Chahi. Own recordings were hard ("It was tricky"), so sound libraries fill the gaps; all of them were changed in pitch, length and tone.
 - **Steps, leaps, landings** were recorded on 28 grounds, among them concrete, dirt, carpet, water, wood, tile, plastic and metal (A Sound Effect). Puddles, metal, piano keys and computer keys can be told apart by ear (P12). Scratching has its own sound for each material.
 - **Small moves** when it is left alone and in film scenes were performed by Raphaël Monnin himself.
 - **Purring** when it sleeps, on the loading picture too (P39), on PS5 with a gentle trembling in the pad.
@@ -61,13 +61,13 @@ Only the makers' few words and the titles say where a piece plays. **(g)** = our
 
 ## The robots
 
-No voices of actors and no real words. The makers first tried modem noises and letters set together; it broke whenever the text changed. The final voices are real speech, among others that of the composer and his parents, cut into tiny pieces and sent through a long chain of effects. A few numbers (pitch, course) make a person of them; important people have pieces of their own. B-12's voice is made another way. So 16 languages need one recording only.
+No voices of actors and no real words. The makers first tried modem noises and letters set together; it broke whenever the text changed. The final voices are real speech, among others that of the composer and his parents, cut into tiny pieces and sent through a long chain of effects. Most robots share one stock of voices and differ by a few values such as the course of the pitch; important people have samples of their own. B-12's voice is made another way. So 16 languages need one recording only.
 
 Players like the babble (P231, P957 thinks of *Animal Crossing*) or call it a walkie-talkie (N977); N230 finds it annoying.
 
 ## The city
 
-- Backgrounds were recorded in Japan, Korea and France, some in the quiet spring of 2020, and people were removed from them.
+- Backgrounds were recorded in Japan, Korea and France, some in France during the lockdown of 2020, and every human sound was taken out by hand.
 - No wide loops, because they would turn with the camera. The level is searched at the start for things that may sound, and each sounds from its own place.
 - **A drip or an air conditioner always sounds exactly the same**: the same noise at the same corner. One recognizes the alley by ear without knowing why.
 - Beside these fixed sounds far ones come now and then at random, so that the place stays "unpredictable and more interesting, in comparison with constant room tones." (Laced Records)
@@ -114,7 +114,7 @@ Looked for in the talks above, twelve entries of TallyMan Gaming, the guides, Te
 
 ## What players and papers say
 
-20 N reviews dislike the sound, some the robots' babble, some the music ("annoying", N116). Bugs: no sound over headphones (N554), a sound that does not stop (N230). Praise by players and papers: 08.
+20 N reviews dislike the sound (09, smaller complaints). Bugs: no sound over headphones (N554), a sound that does not stop (N230). Praise by players and papers: 08.
 
 ## For our game
 

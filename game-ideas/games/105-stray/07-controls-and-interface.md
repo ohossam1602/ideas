@@ -18,7 +18,7 @@ Keys from Magic Game World (pads), EIP Gaming, Gamenguides and Mejoress (keyboar
 | Bag and memories | Tab | cross up | cross up |
 | B-12, help | 1 | cross down | cross down |
 | Torch | 2 | cross left | cross left |
-| Pages in the bag; choose; leave | 1, 2; R; Tab | LB, RB; rest not given | L1, R1; rest not given |
+| Pages in the bag; choose; leave | 1, 2; R; Tab | LB, RB; X; B (N265) | L1, R1; square; circle (guess from the Xbox pad) |
 | Camera behind the cat | middle mouse button | press right stick | R3 |
 | Pause | not found | not listed | Options |
 
@@ -63,7 +63,7 @@ On Switch the keys were not found in any page we opened; the picture of Switch 2
 | Gauge of the Defluxor | Chapters 7 and 8 | Beside B-12 in the air |
 | Cones of light | From chapter 10 | Blue, yellow, red on the floor: display and light in one |
 | Name of the chapter | At its start | In robot writing with a line of plain text (PC Gamer names it as the key to the cipher) |
-| Name of a robot | At the first meeting | B-12 names them |
+| Name of a robot | At the first meeting | B-12 names them. Before the first talk the sign reads "Meet" (P289, translated) |
 | Bag | On the key | A page with things that can be shown, a page with memories by chapter. It shows how many are missing |
 | Save sign | At a checkpoint | One small icon; leaving the game shows how many minutes would be lost (P131) |
 
@@ -74,7 +74,7 @@ No tutorial pages. Keys are shown at the first use and always after that. B-12 r
 ## Saving
 
 - The game saves by itself at set points of the story and at some deeds, such as handing over a sheet of music (N532, one player). Not by hand, not at each find (N188, P823), so finds since the last point are lost on dying or leaving (N188, P633).
-- The longest stretch between two points: not found as a number. Players lost half an hour of collecting (P633).
+- The longest stretch between two points: not found as a number. P131 once played for more than an hour before the game saved, P633 lost half an hour of collecting.
 - Several files: P224 counts three, P131 and N760 one. The start of a new game for the 2-hour award asks for a new file (PowerPyx, TrueAchievements), so more than one must be possible; the number stays open.
 - Chapter menu: any reached chapter, always from its start. Collected things stay, the bag of the running story does not (N663).
 - After a death a short loading time on PC and PlayStation, a long one on Switch (Nintendo Life, Shacknews).
