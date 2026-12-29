@@ -12,17 +12,17 @@
 | 2 | The look | 279 (28 %) | 105 (11 %) |
 | 3 | Hard and fair | 237 (24 %) | 23 (2 %) |
 | 4 | Sound and music | 196 (20 %) | 52 (5 %) |
-| 5 | Being alone | 181 (18 %) | 26 (3 %) |
+| 5 | Being alone | 180 (18 %) | 26 (3 %) |
 | 6 | Makers who keep building | 158 (16 %) | 3 (0 %) |
 | 7 | Every run a tale | 148 (15 %) | 4 (0 %) |
 | 8 | A world to explore | 145 (15 %) | 24 (2 %) |
-| 9 | The story mode | 145 (15 %) | 61 (6 %) |
+| 9 | The story mode | 144 (14 %) | 61 (6 %) |
 | 10 | It feels true | 142 (14 %) | 9 (1 %) |
 | 11 | Nature as the foe, no zombies | 141 (14 %) | 20 (2 %) |
 | 12 | Long play, coming back | 132 (13 %) | 1 (0 %) |
 | 13 | Fear and tension | 129 (13 %) | 14 (1 %) |
 | 14 | Calm | 123 (12 %) | 16 (2 %) |
-| 15 | Planning and scarce goods | 118 (12 %) | 11 (1 %) |
+| 15 | Planning and scarce goods | 117 (12 %) | 11 (1 %) |
 | 16 | Weather, cold and northern lights | 116 (12 %) | 12 (1 %) |
 | 17 | Worth the price | 86 (9 %) | 2 (0 %) |
 | 18 | Hunting, crafting and cooking | 76 (8 %) | 13 (1 %) |
@@ -81,7 +81,7 @@
 **For our game.** Record real wind, snow at three temperatures and old houses; music only at sunrise, on finding, and at the end of a run.
 
 ### 5. Being alone
-**What.** P 181 (18 %), N 26 (3 %). To be alone is not only borne but sought. Chinese reviews name it in 31 %, and make a saying of it: not the cold beats you, but loneliness.
+**What.** P 180 (18 %), N 26 (3 %). To be alone is not only borne but sought. Chinese reviews name it in 31 %, and make a saying of it: not the cold beats you, but loneliness.
 
 **Why.** No voices, no missions in survival, and traces of people who are gone (P256). Some use it to rest from people (P195, P664); others feel it as the real foe (P190, P284, P298). 68 P reviews all the same wish for a companion (09, point 28).
 
@@ -126,7 +126,7 @@
 **For our game.** One valley, twenty places that can be told apart in fog, other finds in each run (11, *Keep*).
 
 ### 9. The story mode
-**What.** P 145 (15 %), N 61 (6 %). The search of a pilot for a woman lost in the snow is liked for its people, its voices and its slow telling. Only 8 of the 231 reviews first written in early access name it; they must have been changed later, for it did not exist then.
+**What.** P 144 (14 %), N 61 (6 %). The search of a pilot for a woman lost in the snow is liked for its people, its voices and its slow telling. Only 8 of the 231 reviews first written in early access name it; they must have been changed later, for it did not exist then.
 
 **When.** 22 % in 2018-19 and 20 % in 2020-21, the years of the remade first two episodes and of the third.
 
@@ -192,7 +192,7 @@
 **For our game.** Evenings by the stove as part of the play, and a winter without beasts under its own name (11, improvements 2 and 31).
 
 ### 15. Planning and scarce goods
-**What.** P 118 (12 %), N 11 (1 %). One match, one tin, one hour of daylight: whether to go now or wait is the real play.
+**What.** P 117 (12 %), N 11 (1 %). One match, one tin, one hour of daylight: whether to go now or wait is the real play.
 
 **Why.** Each thing has two uses and a weight. Holding still costs too (P138).
 
@@ -319,7 +319,7 @@
 | 2. The look | 27 % | 20 % | 28 % | 32 % | 35 % |
 | 3. Hard and fair | 14 % | 16 % | 23 % | 29 % | 34 % |
 | 4. Sound and music | 20 % | 11 % | 21 % | 24 % | 24 % |
-| 5. Being alone | 15 % | 17 % | 18 % | 20 % | 21 % |
+| 5. Being alone | 14 % | 17 % | 18 % | 20 % | 21 % |
 | 6. Makers who keep building | 12 % | 7 % | 18 % | 19 % | 22 % |
 | 7. Every run a tale | 15 % | 18 % | 18 % | 12 % | 8 % |
 | 8. A world to explore | 6 % | 9 % | 13 % | 21 % | 22 % |
@@ -329,7 +329,7 @@
 | 12. Long play, coming back | 3 % | 5 % | 9 % | 14 % | 34 % |
 | 13. Fear and tension | 6 % | 9 % | 12 % | 12 % | 22 % |
 | 14. Calm | 3 % | 6 % | 9 % | 17 % | 26 % |
-| 15. Planning and scarce goods | 1 % | 6 % | 16 % | 10 % | 18 % |
+| 15. Planning and scarce goods | 1 % | 6 % | 16 % | 10 % | 17 % |
 | 16. Weather, cold and northern lights | 10 % | 7 % | 17 % | 11 % | 7 % |
 | 17. Worth the price | 6 % | 8 % | 9 % | 5 % | 12 % |
 | 18. Hunting, crafting and cooking | 6 % | 4 % | 9 % | 9 % | 7 % |
@@ -416,7 +416,7 @@ The mood is named less in 2022 to 2025 and rises again in 2026. What was news in
 | 2. The look | 40 % | 8 % | 30 % | 14 % | 34 % |
 | 3. Hard and fair | 34 % | 11 % | 18 % | 2 % | 34 % |
 | 4. Sound and music | 24 % | 6 % | 24 % | 12 % | 26 % |
-| 5. Being alone | 13 % | 31 % | 14 % | 0 % | 20 % |
+| 5. Being alone | 13 % | 31 % | 13 % | 0 % | 20 % |
 | 6. Makers who keep building | 21 % | 5 % | 16 % | 14 % | 20 % |
 | 7. Every run a tale | 17 % | 12 % | 21 % | 2 % | 10 % |
 | 8. A world to explore | 19 % | 7 % | 15 % | 7 % | 18 % |
@@ -426,7 +426,7 @@ The mood is named less in 2022 to 2025 and rises again in 2026. What was news in
 | 12. Long play, coming back | 29 % | 2 % | 6 % | 2 % | 12 % |
 | 13. Fear and tension | 22 % | 5 % | 9 % | 7 % | 13 % |
 | 14. Calm | 16 % | 6 % | 12 % | 14 % | 14 % |
-| 15. Planning and scarce goods | 17 % | 2 % | 9 % | 5 % | 21 % |
+| 15. Planning and scarce goods | 16 % | 2 % | 9 % | 5 % | 21 % |
 | 16. Weather, cold and northern lights | 12 % | 8 % | 11 % | 12 % | 15 % |
 | 17. Worth the price | 13 % | 3 % | 8 % | 14 % | 9 % |
 | 18. Hunting, crafting and cooking | 7 % | 2 % | 11 % | 5 % | 13 % |

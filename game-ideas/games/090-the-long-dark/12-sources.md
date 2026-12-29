@@ -42,7 +42,7 @@
 
 ## Web pages
 
-123 addresses, all read on 29 December 2026. The number in brackets is the file they serve.
+127 addresses, all read on 29 December 2026. The number in brackets is the file they serve.
 
 ### Official pages of the studio
 
@@ -217,7 +217,7 @@
 
 - Calories burned by walking, sprinting, climbing, chopping; cooking times of today; how fast meat and tins spoil since May 2025; what the voyage to Cauldron Island costs since 8 December 2026; odds of the wolf fight; ranges of sight, hearing and smell in metres; life points of animals and harm of weapons; what "low" to "very high" of the own rules means in numbers.
 - Size of the single regions; frame rates on Switch.
-- The full list of the studio's plans for 2027 (our copy of the news of 8 December 2026 is cut).
+- Prices and dates of the season pass that the studio announced for 2027.
 - Voices of Molly, Jace, Atwood and Donner; date and length of the second album.
 - When and by what players die; a source for the layoffs that players claim.
 - Pictures of menus, pack, map, radial menu and crafting; of moose, cougar and living deer; of the four regions of *Tales* and of Iron Road.

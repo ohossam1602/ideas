@@ -93,11 +93,11 @@ All aids stand in one menu, *Options → Accessibility*, since 6 October 2021. *
 
 ## 6. Tutorials and hints
 
-Survival mode has loading-screen tips, the voice, icons and one or two warnings; story mode teaches by tasks (01, section 20). There is no list of rules inside the game that explains, for instance, Well Fed or cabin fever before they strike (N307 "Game physically explains nothing, not even controls or mechanics.").
+How the game teaches: 01, section 20. There is no list of rules inside the game that explains, for instance, Well Fed or cabin fever before they strike (N307 "Game physically explains nothing, not even controls or mechanics.").
 
 ## 7. Saving
 
-- **Survival:** by itself at doors, sleep, change of region, afflictions; five places for runs, one state each; no save on quitting (01, section 16).
+- **Survival:** only by itself, one state for each run (01, section 16).
 - **Story:** by hand and by itself.
 - Saves lie under `AppData\Local\Hinterland\TheLongDark`, on Linux in `Hinterland/TheLongDark` of the data folder; Steam Cloud and Xbox Cloud carry them over (PCGamingWiki).
 - Weak spots reported: power cut while saving (N391), saves that fail at huts (mended December 2024), old runs that new versions can't read; for those the "Time Capsule" branches on Steam (since 23 September 2019).

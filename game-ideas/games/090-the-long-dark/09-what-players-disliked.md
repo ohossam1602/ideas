@@ -4,14 +4,14 @@
 
 **Two warnings about time.** A review carries the date of its first writing, but many were rewritten years later: 98 N reviews that blame Episode Five were first written before it came out on 31 March 2026. "Early access" means here every review first written before 1 August 2017, when the game was small and had no story: 240 N. 161 of them still carry Steam's mark for it; the other 79 have lost it, presumably because they were changed later (guess). Where a complaint belongs mainly to that time, the point says so.
 
-"Mended?" compares the complaint with the 375 news posts the studio put on Steam up to 16 December 2026.
+"Mended?" compares the complaint with the 375 news posts the studio put on Steam up to 16 December 2026. The numbers of the points are only addresses: point 4 rose to the second place by size in the last check and kept its number.
 
 | # | Point | N of 998 | P of 996 | Mended? |
 |---|---|---|---|---|
 | 1 | Waiting for the story | 428 (43 %) | 51 (5 %) | the last episode came on 31 March 2026, more than eight years after the first two |
 | 2 | The story, its people and its talk | 275 (28 %) | 38 (4 %) | Episodes One and Two were made anew (December 2018); the rest stands |
 | 3 | Bugs and lost progress | 250 (25 %) | 40 (4 %) | many fixes; vanishing sledges and one jammed door still reported in 2025 and 2026 |
-| 4 | How the studio treats its players | 233 (23 %) | 12 (1 %) | one apology (December 2022), one animal taken back (June 2024) |
+| 4 | How the studio treats its players | 318 (32 %) | 13 (1 %) | one apology (December 2022), one animal taken back (June 2024) |
 | 5 | Paid add-ons before the end was there | 208 (21 %) | 9 (1 %) | the add-on was completed on 2 December 2024, two years after its start |
 | 6 | Boring and always the same | 176 (18 %) | 37 (4 %) | partly: new regions, tales and tools |
 | 7 | Episode Five and the ending | 174 (17 %) | 11 (1 %) | bugs yes (April 2026), the story no |
@@ -42,7 +42,7 @@
 **Three waves of anger** stand behind the figures: spring and summer 2017 (countdown, price, first two episodes), December 2022 (paid add-on, split into two programs, survival games wiped) and April 2026 (Episode Five).
 
 ### 1. Waiting for the story
-**What.** N 428 (43 %), P 51 (5 %). 368 N reviews blame broken dates and the years between the episodes, 187 call the game unfinished or hold the long early access against it. Story mode was part of the promise when the game went on sale in September 2014. The studio's own posts show the slide: "starting this Spring" was said in December 2015, the first two of five episodes came on 1 August 2017, the other three were to follow "over the remainder of 2017, and into 2018". They came on 22 October 2019, 6 October 2021 and 31 March 2026. For the last one the studio named late 2024, then the end of 2025. Early buyers remember a promise of eight episodes and a second season (N92; not in the Steam news).
+**What.** N 428 (43 %), P 51 (5 %). 368 N reviews blame broken dates and the years between the episodes, 187 call the game unfinished or hold the long early access against it. Story mode was part of the promise when the game went on sale in September 2014. The studio's own posts show the slide: "starting this Spring" was said in December 2015, the first two of five episodes came on 1 August 2017, the other three were to follow "over the remainder of 2017, and into 2018". They came between October 2019 and March 2026 (02, section 3). For the last one the studio named late 2024, then the end of 2025. Early buyers remember a promise of eight episodes and a second season (N92; not in the Steam news).
 
 **When.** The share stays at 34 to 43 % until 2019, sinks to 28 % in 2020-21 and climbs to about two thirds in 2024-25 and 2026. Of the 240 reviews first written in early access 100 complain of it.
 
@@ -58,14 +58,14 @@
 ### 2. The story, its people and its talk
 **What.** N 275 (28 %), P 38 (4 %). 264 N reviews find the story, its plot or the whole mode weak, 74 the people, their talk and their faces. A pilot, Will Mackenzie, and his former wife, the doctor Astrid Greenwood, crash in the Canadian north, are parted, and look for each other over five episodes. Players miss a reason to care: persons speak in riddles (P734, translated), the villain is only evil (N954), questions stay open.
 
-**When.** 48 of the 240 reviews from early access name it too, though the mode did not exist then: they were changed later. In 2026 61 % name it. Few players see much of the story: of those whom Exophase follows 27.3 % finished Episode One, 11.9 % Two and 1.6 % Five (03, section 5).
+**When.** 48 of the 240 reviews from early access name it too, though the mode did not exist then: they were changed later. In 2026 61 % name it. Few players see much of the story: about a quarter of those counted finished Episode One (03, section 5).
 
 **Why.** Survival and an urgent rescue pull against each other: nobody sews trousers while a friend is dying (N255). Much of the story is told in talks and films, little through what one does (N451).
 
 - "There's a setting, but there's no story." (N451, 30 h, May 2020, 144 helpful)
 - "Just a lot of dialogue to explain that the power went out because space got angry." (N946, 53 h, April 2026, 30 helpful)
 
-**Patches.** On 17 December 2018 the "Redux" gave Episodes One and Two new dialogue, full voices and freer order of tasks, and wiped running story games. 22 N reviews blame just that: work on the old instead of the new. Some miss the harsher old woman of the first version (P363).
+**Patches.** The "Redux" of 17 December 2018 (05, section 7) made Episodes One and Two anew and wiped running story games. 22 N reviews blame just that: work on the old instead of the new. Some miss the harsher old woman of the first version (P363).
 
 **For our game.** Let the winter tell the story, with no rescue against the clock (11, improvement 18).
 
@@ -84,11 +84,11 @@
 **For our game.** Three rotating saves, an "I am stuck" button, a box for lost things (11, improvement 16), and a test of each release in every language of Windows.
 
 ### 4. How the studio treats its players
-**What.** N 233 (23 %), P 12 (1 %). 200 N reviews speak of broken promises, arrogance or slow work, 81 of deleted threads and bans in the forums.
+**What.** N 318 (32 %), P 13 (1 %). 285 N reviews speak of broken promises, greed, arrogance or slow work, 81 of deleted threads and bans in the forums.
 
-**When.** Only 5 % of those with under 5 hours, 44 % of those with 300 and more: it is the anger of regulars. Bans are named by 17 % in 2024-25.
+**When.** Only 9 % of those with under 5 hours, 54 % of those with 300 and more: it is the anger of regulars. Bans are named by 17 % in 2024-25.
 
-**Why.** Players who had waited for years asked about it and were shut out (N898, N908, N922). Under N772, N773 and N774 (May 2024) the studio itself answers that the writer was caught up in "a clean-up of the community forums, where several chronically abusive and toxic members had to be removed" (answer under N774). N785 quotes the studio's founder on the last episode: some don't like it, he does, and there will be no second version.
+**Why.** Players who had waited for years asked about it and were shut out (N898, N908, N922). Others lost their trust in every further promise and say that they will not buy the next game on one (N297, N363, N985). Under N772, N773 and N774 (May 2024) the studio itself answers that the writer was caught up in "a clean-up of the community forums, where several chronically abusive and toxic members had to be removed" (answer under N774). N785 quotes the studio's founder on the last episode: some don't like it, he does, and there will be no second version.
 
 - "Please stop banning and silencing people for making criticism of your game." (N912, 112 h, March 2026, 1,499 helpful)
 - "One can see from the pace of updates that they care for their staff. A pity I am not staff but a customer." (N690, translated from Chinese, 7 h, March 2023, 63 helpful)
@@ -212,14 +212,14 @@
 ### 13. The price
 **What.** N 102 (10 %), P 5 (1 %). 83 N reviews say too dear, not worth it or only in a sale; 28 blame a price that was raised.
 
-**When.** 30 % in 2017. On 5 May 2017 the price went from 19.99 to 34.99 dollars, after a countdown of 22 days on the studio's page that ended in a date (N217, N219). (In September 2021 the studio itself wrote that the price had been 29.99 since August 2017 and would now rise to 34.99: 03, section 6.) In 2024-25, with deep sales, only 3 % name the price.
+**When.** 30 % in 2017. On 5 May 2017 the price went from 19.99 to 34.99 dollars, after a countdown of 22 days on the studio's page that ended in a date (N217, N219). (A later word of the studio differs: 03, section 6.) In 2024-25, with deep sales, only 3 % name the price.
 
 **Why.** The rise came before the thing it was for: three months before the first episodes, almost nine years before the last.
 
 - "It's fun, but it ain't $35 fun." (N33, 94 h, January 2015)
 - "A big sale was had, roll up, roll up last chance to buy before launch they said" (N219, 230 h, May 2017, 40 helpful)
 
-**Patches.** 90 % off on 24 April 2025, called an experiment by the studio; the price in the store was 19.99 dollars in December 2026. In August 2026 the studio wrote of raising it again for later add-ons (as quoted by N984), and on 26 October 2026 of "some planned increases to general TLD product pricing across the board" (news).
+**Patches.** 90 % off on 24 April 2025, called an experiment by the studio; the price in the store was 19.99 dollars in December 2026. On 28 August 2026 the studio wrote "we haven't been charging enough for our games" and that it was "considering increasing the price of Survival Mode", without a cost for those who own it (its diary), and on 26 October 2026 of "some planned increases to general TLD product pricing across the board" (news).
 
 **For our game.** One price from the first day to the last (11, improvement 29).
 
@@ -233,7 +233,7 @@
 - "Whenever you change a core mechnic of a game, you need to tell your player base how the new mechanic works" (N306, 342 h, June 2018, 30 helpful)
 - "It feels like an out of place video game boss in an otherwise delightfully indifferent world." (N826, 249 h, December 2024, 97 helpful)
 
-**Patches.** Since 23 September 2019 the "Time Capsule" starts older versions on Steam, without support. The cougar was withdrawn on 27 June 2024 and came back changed on 2 December 2024.
+**Patches.** Since 23 September 2019 the "Time Capsule" starts older versions on Steam, without support. The cougar was withdrawn and came back changed (01, section 12).
 
 **For our game.** A running game keeps the rules it began with (11, improvement 28).
 
@@ -378,7 +378,7 @@
 ### 26. Sprains, cabin fever and other ills
 **What.** N 43 (4 %), P 12 (1 %). Sprained ankles on gentle slopes, cabin fever after a day inside, worms from well-cooked wolf.
 
-**Why.** They punish what is sensible: staying in during a storm, eating what one has shot (N491, N265). They serve the balance, and one sees it. The rules behind them: cabin fever counts about 18 of 24 hours indoors over six days and spares the first 25 or 50 days on the middle levels, parasites exist only from Stalker up (01, section 10).
+**Why.** They punish what is sensible: staying in during a storm, eating what one has shot (N491, N265). They serve the balance, and one sees it. The rules behind them stand in 01, section 10.
 
 - "* Although I haven't played survival yet, cabin fever is a ridiculous and artificial constraint." (N491, 83 h, October 2020, 496 helpful)
 - "For some reason, if you're tired you increase your risk of getting a sprain." (N664, 27 h, December 2022)
@@ -453,7 +453,7 @@
 | Look disliked | 20 | 5 | dated and coarse (N96, N257); light once finer than now (N1); stiff faces (N398) |
 | Too dark | 19 | 1 | black interiors, few matches (N451); P61 praises just that |
 | Slow, stutter, heat | 17 | 12 | stutter in mines even on newer cards (P760) |
-| Mods broken, no support for them | 17 | 2 | support was announced on 7 December 2021 and is still missed (N984); first steps are planned for 2027 (bloxodes on the news of 8 December 2026) |
+| Mods broken, no support for them | 17 | 2 | support was announced on 7 December 2021 and is still missed (N984); first steps are planned for 2027 (studio, diary of December 2026) |
 | Sound and voices | 16 | 4 | voice actors sound bored (N243); the lines for cold and hunger repeat (P416) |
 | Achievements and challenges | 12 | 5 | don't fire on old saves (N902); own rules don't count (N432; true of feats, not of Steam achievements: jp) |
 | Bears and moose | 6 | 2 | eight shots for a bear (N92) |
@@ -473,7 +473,7 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 1. Waiting for the story | 14 % | 30 % | 49 % | 53 % | 49 % |
 | 2. The story, its people and its talk | 4 % | 19 % | 29 % | 34 % | 38 % |
 | 3. Bugs and lost progress | 23 % | 15 % | 20 % | 27 % | 41 % |
-| 4. How the studio treats its players | 5 % | 13 % | 17 % | 32 % | 44 % |
+| 4. How the studio treats its players | 9 % | 16 % | 26 % | 44 % | 54 % |
 | 5. Paid add-ons before the end was there | 9 % | 13 % | 19 % | 28 % | 28 % |
 | 6. Boring and always the same | 29 % | 31 % | 16 % | 13 % | 8 % |
 | 7. Episode Five and the ending | 0 % | 0 % | 12 % | 30 % | 36 % |
@@ -515,7 +515,7 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 1. Waiting for the story | 34 % | 40 % | 43 % | 34 % | 28 % | 40 % | 66 % | 64 % |
 | 2. The story, its people and its talk | 21 % | 25 % | 27 % | 35 % | 35 % | 15 % | 12 % | 61 % |
 | 3. Bugs and lost progress | 17 % | 19 % | 24 % | 26 % | 34 % | 33 % | 14 % | 30 % |
-| 4. How the studio treats its players | 23 % | 25 % | 18 % | 18 % | 13 % | 17 % | 36 % | 43 % |
+| 4. How the studio treats its players | 24 % | 31 % | 27 % | 26 % | 20 % | 30 % | 51 % | 51 % |
 | 5. Paid add-ons before the end was there | 10 % | 9 % | 6 % | 9 % | 9 % | 42 % | 48 % | 18 % |
 | 6. Boring and always the same | 35 % | 28 % | 24 % | 25 % | 11 % | 7 % | 12 % | 9 % |
 | 7. Episode Five and the ending | 6 % | 18 % | 2 % | 21 % | 18 % | 8 % | 6 % | 72 % |
@@ -550,7 +550,7 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 | 1. Waiting for the story | 42 % | 43 % |
 | 2. The story, its people and its talk | 20 % | 30 % |
 | 3. Bugs and lost progress | 18 % | 27 % |
-| 4. How the studio treats its players | 24 % | 23 % |
+| 4. How the studio treats its players | 29 % | 33 % |
 | 5. Paid add-ons before the end was there | 9 % | 25 % |
 | 6. Boring and always the same | 30 % | 14 % |
 | 7. Episode Five and the ending | 9 % | 20 % |
@@ -583,7 +583,7 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 | 1. Waiting for the story | 45 % | 39 % | 49 % | 29 % | 42 % |
 | 2. The story, its people and its talk | 26 % | 28 % | 42 % | 14 % | 23 % |
 | 3. Bugs and lost progress | 18 % | 30 % | 30 % | 61 % | 23 % |
-| 4. How the studio treats its players | 28 % | 26 % | 20 % | 8 % | 14 % |
+| 4. How the studio treats its players | 35 % | 35 % | 38 % | 10 % | 19 % |
 | 5. Paid add-ons before the end was there | 24 % | 13 % | 26 % | 12 % | 20 % |
 | 6. Boring and always the same | 22 % | 11 % | 14 % | 4 % | 22 % |
 | 7. Episode Five and the ending | 13 % | 20 % | 33 % | 8 % | 17 % |
@@ -609,7 +609,7 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 | 27. Things wear out too fast | 5 % | 2 % | 5 % | 0 % | 1 % |
 | 28. Alone without wanting it | 2 % | 7 % | 3 % | 0 % | 5 % |
 
-The Turkish group is small (49) and shaped by the fault of December 2020. Chinese reviews name wiped runs (11 %) and getting lost (9 %) more often than the others, Russian ones the story (42 %) and Episode Five (33 %), English ones the studio (28 %).
+The Turkish group is small (49) and shaped by the fault of December 2020. Chinese reviews name wiped runs (11 %) and getting lost (9 %) more often than the others, Russian ones the story (42 %) and Episode Five (33 %). English, Chinese and Russian ones blame the studio about equally (35 to 38 %).
 
 ## The press
 

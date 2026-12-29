@@ -127,7 +127,7 @@ Praise names wind, snow, creaking wood, the wolf far off, seldom music. P138 set
 
 ## 9. Options
 
-Separate sliders for sound, music and voice; subtitles and captions; a filter for eating noises and one for swearing (07, section 5). Missing: a switch for the figure's complaints alone, and any picture for sounds that warn. A deaf player gets the growl only by the smell and wolf signs (guess; no source tells how good the captions are).
+The sliders, captions and filters stand in 07, section 5. Missing: a switch for the figure's complaints alone, and any picture for sounds that warn. A deaf player gets the growl only by the smell and wolf signs (guess; no source tells how good the captions are).
 
 ## 10. What to learn
 

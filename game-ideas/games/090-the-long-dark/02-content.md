@@ -38,7 +38,7 @@ The land is an invented island, **Great Bear**, off the coast of northern Canada
 | **Transfer Pass** (Tales) | 5 December 2022 | small quiet rail junction | station, unused warehouse | none by beasts | hub to the three far regions, no glimmer fog (jp) |
 | **Forsaken Airfield** (Tales) | 5 December 2022 | broad cold valley, runway | control tower, main hangar with forge, terminal, Bunker Omega | long open ways, glimmer fog, few animals | first tale starts here |
 | **Zone of Contamination** (Tales) | 5 December 2023 | open pit, green haze, rusty works | Langston Mine, the Concentrator, Enduring Waterfall | gas, toxic runoff that eats shoes, poisoned wolves | wolves can't be eaten; tins from the mine |
-| **Sundered Pass** (Tales) | 24 June 2024 | "a dramatically vertical region that reaches deeply into the spine of the Far Territory" (news) | weather station, Last Lonely House, mountain hamlet, barn near the top | avalanches, ropes, below −40 °C | camera, third tale |
+| **Sundered Pass** (Tales) | 24 June 2024 | "a dramatically vertical region that reaches deeply into the spine of the Far Territory" (news) | weather station, Last Lonely House, mountain hamlet, barn near the top | avalanches, ropes, timberwolves, below −40 °C | camera, third tale |
 
 How each region looks, with its pictures: 04, section 5.
 
@@ -94,7 +94,7 @@ Lengths by the studio unless marked. The plot, people and endings stand in 05.
 | 2 *Luminance Fugue* | the same | Mackenzie | Mystery Lake, Muskeg, Broken Railroad, dam | see above | help a hunter, kill the Old Bear, cross the dam in the aurora |
 | 3 *Crossroads Elegy* | 22 October 2019 | Astrid | Pleasant Valley | 5 h + 2 to 4 h side tasks | nurse the sick, carry three survivors, last out a storm |
 | 4 *Fury, Then Silence* | 6 October 2021 | Mackenzie | Blackrock | 7 to 10 h, 60 min of film | prisoner of convicts, sabotage, escape |
-| 5 *The Light at the End of All Things* | 31 March 2026 | Astrid, Mackenzie | Perseverance Mills, wilds, Suzuki radio telescope, railway | 12 to 15 h | reach the mill town, find the cause of the lights, the end |
+| 5 *The Light at the End of All Things* | 31 March 2026 | Astrid, Mackenzie | Perseverance Mills, Perseverance Wilds, Desperation Bay with the stranded ship, Suzuki radio telescope and its geothermal field, railway | 12 to 15 h | reach the mill town, find the cause of the lights, the end |
 
 **Episode One.** Prologue in the hangar (choose one of three kits). *Survive the crash:* bandage, fire in the cave, water, sleep, climb out by a log and a root wall, past two ponds with rabbits, wolves and a radio tower. *Grey Mother:* bring wood for 12 hours of fire and 8,000 kcal of food; she gives a bowl of home-made soup a day. *The tunnel:* convict bus, blocked road. *Stolen heirloom:* a wounded convict at the farm (pull the knife out or kill him), a key, the manager's note with the vault's code, a deposit box. *Leave:* climbing gear, a map, down the cliff by rope with at most 35 kg. **Side tasks:** Survival Basics (three mends, three each of three remedies, a rabbit by snare; gives two patterns), hidden caches in Milton (3), Highway Robbery, Spare Supplies (12,000 kcal and 24 pieces of fuel), The Last One (a pearl to a grave), bank keys 7, 13, 20 (jp, vgtimes).
 
@@ -132,7 +132,7 @@ Lengths by the studio unless marked. The plot, people and endings stand in 05.
 
 A hit in head or neck of a bear by rifle or bow kills at once in 15 or 10 of 100 cases.
 
-**Fish** (whole, raw/cooked kcal are in section 9): *common* lake whitefish, rainbow trout, smallmouth bass (Mystery Lake, Pleasant Valley, Timberwolf Mountain), coho salmon (Coastal Highway); *rare since June 2023* burbot, goldeye, red Irish lord, rockfish; *story* Big Bass.
+**Fish** (whole, raw/cooked kcal are in section 9): *common* lake whitefish; smallmouth bass (Mystery Lake, Pleasant Valley, Timberwolf Mountain); rainbow trout and coho salmon (Coastal Highway, jp); *rare since June 2023* burbot, goldeye, red Irish lord, rockfish; *story* Big Bass.
 
 ## 5. Weapons, tools, light, fuel
 
@@ -221,7 +221,7 @@ A hit in head or neck of a bear by rifle or bow kills at once in 15 or 10 of 100
 | **Fishing** | | | | |
 | Fishing Tackle | 0.02 | hook + line; also sews |  | Base |
 | Fishing Tip-Up | 0.3 | fishes by itself |  | Base |
-| Lures (simple, acorn, casing, wire) | 0.01 | better odds |  | Base; wire Tales |
+| Lures (simple, acorn, casing, wire) | 0.01 | a rare fish comes 5 to 10 times as often (jp) |  | Base; wire Tales |
 | Fishing Bait | 0.05 | larger fish |  | Base |
 | **Other** | | | | |
 | Snare | 0.3 | rabbits |  | Base |
@@ -398,7 +398,7 @@ A hit in head or neck of a bear by rifle or bow kills at once in 15 or 10 of 100
 | Ammunition bench with small forge | cannery (Bleak Inlet), prison (Blackrock) | the workshop door opens in an aurora |
 | Milling machine | beside both | aurora; 1 scrap metal mends a blade, saw or gun to 100 % |
 | Furniture work bench | built by the player | woodworking tools from the cannery, Miner's Folly, the Concentrator or the mine gate |
-| Fire places | stoves with 1, 2 or 6 plates, fire barrels, fireplaces | fuel |
+| Fire places | stoves with 1, 2 or 6 plates, fire barrels (these don't scare wolves, namu), fireplaces | fuel |
 
 **Curing times on the floor of a house, in days** (jp): gut 5, leather 5, rabbit pelt 3, deer hide 5, wolf pelt 7, moose and cougar hide 10, bear hide 12, birch sapling 4, maple sapling 6.
 
@@ -685,7 +685,7 @@ All three together, and a walk through all regions, took one player 150 days on 
 
 A talk gives +2, a special request +25; tiring him with talk costs 10 to 15. Gifts lie in the box at 50, 100, 150 and 200 (food or clothes), 300 (a tool), 400 (medicine), 500 (rifle or revolver, up to Stalker). From 350 most prices fall by a quarter to a half.
 
-**Special requests** begin at about 100 trust (after 5 to 7 swaps, Steam thread): fetch papers of a friend, Wyatt, from prepper bunkers whose kinds he describes by hints. They open manufactured arrows and a Mackinaw jacket, the wolfskin hat, aviator cap and survival knife, the bunker rifle and the bushcraft bow, one after the other.
+**Special requests** begin at about 100 trust (after 5 to 7 swaps, Steam thread): fetch papers of a friend, Wyatt, from prepper bunkers whose kinds he describes by hints. They open manufactured arrows and a Mackinaw jacket, the wolfskin hat, aviator cap and survival knife, the bunker rifle and the bushcraft bow, one after the other. On Interloper and Misery there are no arrows, knife and rifle among them (namu).
 
 **All swaps found** (namu merchant, copy of 20 December 2026; "none" = no lower price). The studio made swaps that ask for batteries cheaper on 16 December 2024, and on 27 May 2025 it brought in peaches, carrots and potatoes and changed some costs, so older guides differ; since 8 December 2026 goods under 50 % condition are refused in his requests (news):
 
@@ -799,8 +799,8 @@ A talk gives +2, a special request +25; tiring him with talk costs 10 to 15. Gif
 | Don't Starve | 10 days without an empty hunger bar |
 | Living Off the Land | 25 days on hunted, fished and gathered food |
 | Silent Hunter; Pacifist | 50 days without a gun; 25 days without a kill |
-| Waste Not, Want Not; Wrapped in Furs; Resolute Outfitter | 10 deer wholly used; dressed in skins; every slot at 100 % |
-| It was THIS Big!; Expert Angler; Tackle Box | a fish of 5 kg; the 4 rare fish; 3 of 4 lures |
+| Waste Not, Want Not; Wrapped in Furs; Resolute Outfitter | 10 deer wholly used; sleep in a bearskin bedroll in wolfskin coat, deerskin boots and rabbitskin mitts; every slot at 100 % |
+| It was THIS Big!; Expert Angler; Tackle Box | a fish of 5 kg; the 4 rare fish; a set of 3 lures made in one run |
 | Stone-Age Sniper; Hot Shot | a rabbit by stone at 25 m; 25 rabbits by fire-hardened arrows |
 | Natural Healer; Happy Harvester | three natural remedies; 25 each of four plants |
 | Penitent Scholar; Skilled Survivor | read all books; all skills at 5 |

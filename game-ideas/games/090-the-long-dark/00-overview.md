@@ -61,7 +61,7 @@ What the studio plans for the base game in 2027: 03, section 8.
 
 ## How it was received, in short
 
-Survival Mode is praised for atmosphere (31 % of satisfied reviews), look (28 %) and hard fairness (24 %), and 80 of 998 disappointed reviews set it above the story. The story divides: waiting for it (43 % of disappointed reviews), its plot, people and talk (28 %), the last episode (17 %). The third fault line is money: a paid add-on before the story was finished (21 %). Figures in 08 and 09.
+Survival Mode is praised for atmosphere (31 % of satisfied reviews), look (28 %) and hard fairness (24 %), and 80 of 998 disappointed reviews set it above the story. The story divides: waiting for it (43 % of disappointed reviews), its plot, people and talk (28 %), the last episode (17 %). The third fault line is money: a paid add-on before the story was finished (21 %). The fourth is trust: 32 % blame the way the studio treats its players. Figures in 08 and 09.
 
 ## What this game shows a designer
 

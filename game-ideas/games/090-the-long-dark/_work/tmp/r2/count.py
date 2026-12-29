@@ -18,7 +18,8 @@ P9=[('Waiting for the story','wa un'),('The story, its people and its talk','st 
 P8=[('Atmosphere','+a'),('The look','+g'),('Hard and fair','+h'),('Sound and music','+u'),('Being alone','+l'),('Makers who keep building','+d'),('Every run a tale','+E'),('A world to explore','+x'),('The story mode','+s'),('It feels true','+r'),
 ('Nature as the foe, no zombies','+z'),('Long play, coming back','+e'),('Fear and tension','+t'),('Calm','+q'),('Planning and scarce goods','+n'),('Weather, cold and northern lights','+w'),('Worth the price','+p'),('Hunting, crafting and cooking','+c'),('Levels and custom rules','+m'),
 ('Runs well on weak machines','+o'),('Survival mode above the story','+S'),('It comforts and moves','+y'),('Freedom, no hand-holding','+f +k'),('Small details','+V'),('Challenges and feats','+j'),('The paid add-on and new regions','+b')]
-P9.sort(key=lambda x:-len(sel(x[1],N))); P8.sort(key=lambda x:-len(sel(x[1],P)))
+P9.sort(key=lambda x:-len(sel(x[1],N))); _d=[x for x in P9 if x[1]=='dv fb']; assert _d; P9.remove(_d[0]); P9.insert(3,_d[0])  # keeps number 4, other files point to it
+P8.sort(key=lambda x:-len(sel(x[1],P)))
 P9=[(i+1,t,c) for i,(t,c) in enumerate(P9)]; P8=[(i+1,t,c) for i,(t,c) in enumerate(P8)]
 SUB=[('wa','story late, broken dates, years between episodes'),('un','unfinished, long in early access as a reproach'),('st','story, plot, writing or the mode bad'),('ch','people, dialogue, scenes bad'),('bu','bugs'),('sl','progress blocked'),('cr','crash, no start, black screen'),('sv','saved game lost, or no saving at will'),('lr','loot or region reset, things vanish'),
 ('dv',"makers' behaviour"),('fb','bans and deleting in the forums'),('dl','paid add-on as such'),('dd','add-on thin, late or faulty, or its new things bad'),('sp','game split into separate products'),('e5','Episode Five bad'),('en','ending bad'),('bo','boring'),('rp','the same again and again'),('sm','map and finds always the same'),

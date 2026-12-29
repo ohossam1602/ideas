@@ -4,7 +4,7 @@
 
 **The example used throughout.** A river valley with nine houses. In late autumn the ferry breaks loose and the only road is snowed in. Until the ice breaks up, nobody comes and nobody leaves. The player is the **ferry keeper**, who knows boats and ropes but not the winter forest. The one clear wish: *when the ice breaks, a light burns in every house.* Every rule also works with another place and trade.
 
-**The gap** (10, last section): an end one can reach, quiet without monsters, a home that grows, a winter that changes. The four pillars below are built from it.
+**The gap** that 10 names in its last section is what the four pillars below are built from.
 
 ## Keep as an idea
 

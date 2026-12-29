@@ -1,0 +1,3 @@
+ADDRESS: https://steamdb.info/patchnotes/4588650
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+v1.71, 20 January 2020. "Wolves will no longer attack immediately after completing a Crafting or Harvesting action, while near a fire." "Fixed an issue that allowed Timberwolves to become hostile, regardless of game mode settings." "Tea will no longer remain hot forever." "User can longer perform Fix or Repair actions when in the dark, as intended." "Torches pulled from fires will now properly randomize their condition."

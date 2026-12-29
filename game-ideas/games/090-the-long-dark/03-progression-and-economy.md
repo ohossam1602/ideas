@@ -96,12 +96,12 @@ Only 26 of 87 are in our copy; 74 of the 87 are "rare" (under 10 %). Exophase, w
 |---|---|
 | The Long Dark | survival and all five episodes |
 | Survival Edition | survival alone; the story can be added |
-| Tales from the Far Territory (complete since 2 December 2024) | 4 regions, 3 tales, cougar, trader, camera, cooking, sledge |
+| Tales from the Far Territory | see 00 |
 | Iron Road (early access since 27 October 2026) | Cauldron Island and the train, in steps over 18 to 24 months |
 | Soundtracks, three volumes | the third 9.99 |
-| announced for 2027 | a paid season pass with two map packs, Perseverance Mills and the Suzuki telescope (bloxodes on the news of 8 December 2026) |
+| announced for 2027 | a paid season pass that brings the land of Episode Five into survival mode in two map packs: Perseverance Mills (with the Wilds, Desperation Bay and the railway) and the Suzuki telescope (with the geothermal field, Blackrock Foothills and Mine); also more for the trader, things for the home and music. No price yet; a plan is promised for February or March (studio, diary of December 2026) |
 
-Owners from before the split kept both halves. The first announced plan for *Tales* was 6 parts in 12 months; it took 24. Every part also brought something free for owners without the add-on: new spread of finds, visor notes, crampons, fishing, scurvy, Misery, Cheat Death, furniture.
+Owners from before the split kept both halves. *Tales* took two years instead of one (09, point 5). Every part also brought something free for owners without the add-on: new spread of finds, visor notes, crampons, fishing, scurvy, Misery, Cheat Death, furniture.
 
 **Other sources of money:** the Canada Media Fund paid for early prototypes; boxed editions for consoles (Skybound, 4 September 2018); Xbox Game Preview; given away free at Epic on 19 December 2020 (N984; P523). A film was announced on 31 July 2017; no later word was found.
 
@@ -121,11 +121,11 @@ Owners from before the split kept both halves. The first announced plan for *Tal
 | 2 April 2026 | 14,878 at once on Steam, the record; "over 500,000 new Steam players" in the month of the 90 % sale | news |
 | 25 December 2026 | 3,490 at that moment; 126,591 Steam reviews, 89 % positive | store data |
 
-Team: about 8 (September 2014), nearly 25 (2016), nearly 40 (2019), more than 60 (April 2022) by the studio's posts; 40 is a player's figure for 2024 (N817). Layoffs are claimed by players; no source for them was found.
+Team: 00, by the studio's posts; 40 is a player's figure for 2024 (N817). Layoffs are claimed by players; no source for them was found.
 
 ## 8. Updates as a way of living
 
-About 375 posts in twelve years, over 150 updates by September 2019. The pattern: named survival updates every few months from 2014 to 2021, episodes every two to four years, paid parts since. Several times running games were lost or left behind: 26 November 2014, 7 June 2017, December 2018 (story), 5 December 2022; since 23 September 2019 old versions can be started as "Time Capsule". For Survival Mode in 2027 the studio names, free for owners: a shotgun, a crank lamp, frontier cooking, the trader, the handheld radio, Cheat Death as a setting at the start, first steps toward mods (news 8 December 2026; bloxodes).
+About 375 posts in twelve years, over 150 updates by September 2019. The pattern: named survival updates every few months from 2014 to 2021, episodes every two to four years, paid parts since. Several times running games were lost or left behind: 26 November 2014, 7 June 2017, December 2018 (story), 5 December 2022; since 23 September 2019 old versions can be started as "Time Capsule". For Survival Mode in 2027 the studio names, free for owners: a shotgun, a crank lamp, frontier cooking, the trader, the handheld radio, Cheat Death as a setting at the start, a better main menu, finer own rules, work on the consoles, a clean-up of bugs and first steps toward mods (studio, diary of December 2026). The list is not final; the full plan is promised for late January.
 
 ## 9. What players find fair or unfair
 
@@ -133,7 +133,7 @@ About 375 posts in twelve years, over 150 updates by September 2019. The pattern
 |---|---|---|---|
 | one's own mistake kills, not the game | 237 P (24 %) | waiting years for a story already paid | 428 N (43 %) |
 | updates for years without paying again | 158 P (16 %) | paid add-ons before the story was finished | 208 N (21 %) |
-| planning with scarce goods | 118 P (12 %) | too dear, or the price raised | 102 N (10 %) |
+| planning with scarce goods | 117 P (12 %) | too dear, or the price raised | 102 N (10 %) |
 | worth the price (a quarter of them speak of a sale) | 86 P (9 %) | too hard, luck, one death | 89 N (9 %) |
 | levels and own rules | 69 P (7 %) | nothing left later | 145 N (15 %) |
 | feats and challenges | 37 P (4 %) | things wear out too fast | 36 N (4 %) |
