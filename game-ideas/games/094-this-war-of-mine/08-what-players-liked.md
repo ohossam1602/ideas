@@ -26,15 +26,15 @@ The sample is not the crowd: 94% of all 98,532 Steam reviews are positive (Steam
 ## The points
 
 ### 1. Moral choices that hurt
-- **What exactly:** you must choose between your people's life and somebody else's. The answer comes as begging, silence, an empty house, a depressed friend. The old couple of the Quiet House is the scene most often retold.
+- **What exactly:** you must choose between your people's life and somebody else's. The answer comes as begging, silence, an empty house, a depressed friend. The old couple of the Quiet House comes up most: 113 of 1,997 reviews name the couple or the house, 56 the supermarket (word hits, see 12).
 - **How often:** 574 of 999.
 - **Why:** nobody tells you what is right; the game "constantly offers straightforward but difficult choices" (P247), and the deed is done by your own click. Need makes good people do bad things, and players notice it in themselves.
 - **Quotes:** "I stole from an old couple to feed my starving group. Then felt guilty and restarted the game." (P898) "It feels too real, and what's worse is that it makes me feel like I'm trash." (P808)
 - **For a new game:** let need grow until the wrong way looks sensible, then show the person who pays. No points, no lecture.
 
 ### 2. War seen by civilians
-- **What exactly:** no soldiers, no missions; hunger, cold and fear. Many call it the best argument against war they have met in a game.
-- **How often:** 376 of 999, most of them in 2022 (42) and 2025 (43).
+- **What exactly:** no soldiers, no missions; hunger, cold and fear. Players praise it as an argument against war.
+- **How often:** 376 of 999, the highest years are 2022 (42) and 2025 (43).
 - **Why:** it is a view that nearly no other game takes; and real wars make it present. Ukrainian players write that they play it differently now (P828, P930, P966).
 - **Quotes:** "This War of Mine flips the script on war games." (P834) "Unfortunately, I've experienced similar events in real life, and I can say with confidence: the developers captured the atmosphere with remarkable authenticity." (P886)
 - **For a new game:** look for the person whom the usual game leaves out.
@@ -68,7 +68,7 @@ The sample is not the crowd: 94% of all 98,532 Steam reviews are positive (Steam
 - **For a new game:** a strong drawing style ages better than realism (a review of 2026 still calls it fresh, P929).
 
 ### 7. Stories and fates
-- **What exactly:** biographies, letters, visitors, the closing texts, and the three story episodes. Father's Promise makes players cry.
+- **What exactly:** biographies, letters, visitors, the closing texts, and the three story episodes. Father's Promise made P671 cry.
 - **How often:** 113 of 999.
 - **Why:** the player makes half of the story himself; the end names every person.
 - **Quotes:** "The narrative was totally gripping, and I got a little teary-eyed reading the epilogue stories about my survivors." (P42) "I wasn't mentally prepared for Amelia's story." (P754)
@@ -124,7 +124,7 @@ The sample is not the crowd: 94% of all 98,532 Steam reviews are positive (Steam
 
 ## What negative reviews still praise
 
-Many negative reviews begin with praise for idea, look and mood: N10, N52, N300 and N349 are examples. "every aspect of the game superbly executed", writes N300, and gives a thumbs down only because it is too depressing. So the idea is not in dispute; the long run is.
+Negative reviews, too, praise idea, look and mood: N10, N52, N300 and N349 do. "every aspect of the game superbly executed", writes N300, and gives a thumbs down only because it is too depressing. So the idea is not in dispute; the long run is.
 
 ## Press, apart from players
 

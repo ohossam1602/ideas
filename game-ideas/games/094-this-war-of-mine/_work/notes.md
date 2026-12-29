@@ -6,6 +6,7 @@ Started 2026-12-28. Sources: only what is saved in _work (see LOCAL.md).
 - [x] contact sheets  - [x] keep.txt (59 pictures)  - [x] files 00-12 (all 13 written, read twice, checks run 2026-12-28)
 
 ## Problems and blockers
+- First repair, 2026-12-29: the 13 gaps of check 094-1 tested against the whole reviews and mended; no web search used. Still open, because the saved material holds no answer: an exact raid rule (reviews contradict each other), whether a third rat trap can be built (P393 against N6, N144, N177, N413, N562), whether freezing in a warm house is mended (last report N935, March 2026), the name of the country (P537 and P619 spell it differently), Anton's fate.
 - Outside websites and new pictures refused by the network settings; work rests on saved Steam texts, 1,998 saved reviews and 69 candidate pictures.
 - So missing: press reviews, team size, age rating, PCGamingWiki's list of keys and settings, official full lists of places, people, recipes and prices. The 2026 remake is known from search titles only (7 of 12 searches used).
 - Steam hides all 59 achievements: no names, no use of the shares.

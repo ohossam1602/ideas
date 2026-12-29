@@ -79,7 +79,7 @@ The comparisons below come from players' reviews of This War of Mine; the number
 ### 13. Deadlight
 - **Better:** not found; N200 liked it a lot.
 - **Worse:** it stuttered for P16, this one does not.
-- **Worth learning:** many see a likeness only in the picture (P39, P196, P283); N56 even calls this game a clone of it. P196 names what makes the difference: the pencil effect. One strong drawing idea is enough to be told apart. In play the two have nothing in common, says P30.
+- **Worth learning:** three players see a likeness only in the picture (P39, P196, P283); N56 even calls this game a clone of it. P196 names what makes the difference: the pencil effect. One strong drawing idea is enough to be told apart. In play the two have nothing in common, says P30.
 
 ## The same house: board game and successors
 

@@ -11,7 +11,7 @@ How to read the sources: "N12" is a negative and "P34" a positive Steam review o
 | Release | 14 November 2014 on PC | Steam; news 2024-11-19 |
 | Developer, publisher | 11 bit studios (Poland), both; known before for the Anomaly series (P196); the retail box also carries the mark of Deep Silver | Steam; picture `022-retail-box-art.jpg`; news 2025-08-05 |
 | Team size | not found (Steam texts and all reviews searched) | |
-| People named | Aleksander Kauch (lead game programmer), Grzegorz Mazur (lead programmer, plays the guitar pieces), Piotr Musiał (music), Tomasz Kisilewicz (project lead of the second story, lead artist of the third), Meg Jayanth (writer, second story), Łukasz Orbitowski (audio drama behind the first story) | news 2019-06-04, 2015-03-27, 2018-11, 2019-08-06, 2017-11-14 |
+| People named | Aleksander Kauch (lead game programmer), Grzegorz Mazur (lead programmer, plays the guitar pieces), Piotr Musiał (music), Tomasz Kisilewicz (project lead of the second story, lead artist of the third), Meg Jayanth (writer, second story), Łukasz Orbitowski (audio drama behind the first story), Przemysław Marszał (art director), Michał Drozdowski (designer, P153) | news 2019-06-04, 2015-03-27, 2018-11, 2019-08-06, 2017-11-14, 2019-11-14 |
 | Engine | the studio's own Liquid Engine, also used for Frostpunk | news 2019-03-07 |
 | Platforms | Windows and Linux on Steam now; also Android, iOS, PlayStation, Xbox, Nintendo Switch; PlayStation 5 and Xbox Series since 10 May 2022 | Steam; news 2016-10-13, 2020-11-13, 2022-05-10 |
 | Price | 19.99 US dollars, on sale for 1.99 on the day we read it | Steam, 2026-12-25 |
@@ -22,10 +22,11 @@ How to read the sources: "N12" is a negative and "P34" a positive Steam review o
 | Languages | 12 text languages on Steam; sound English. There are no spoken dialogues (P20, P39) | Steam |
 | Length | one war is about 40 to 45 days in the game (N204, P158, P916); players give about 7 hours (P843), about 9 (N682) and about 10 hours (P619, P752) for one run | reviews |
 | Sold and played | 2.5 million copies on Steam (3 April 2018); 4.5 million in all (3 April 2019); over 9 million sold (January 2024); over 10 million people have played it (19 November 2024) | news of these dates |
+| How far players come | over 21% have reached the end of the war with all the people they started with; over 100,000 Steam users have played more than 100 hours. A few days after the release only 11% survived the whole game (P93, a player on early figures) | news 2024-11-19; P93 |
 | Players at one moment | 505 (Steam, 2026-12-25, 00:30) | Steam |
 | Steam reviews | 92,400 positive, 6,132 negative: 94% positive (2026-12-25) | Steam |
 | Metacritic | 83 (shown on Steam, 2026-12-25) | Steam |
-| Prizes named by the makers | IGF Audience Award, SXSW Cultural Innovation Award, Games for Change, best simulation of 2014 by Game Informer, AbleGamers accessible mainstream indie game of 2014, over 100 others | news 2019-04-03 and winter 2014/15 |
+| Prizes named by the makers | IGF Audience Award, SXSW Cultural Innovation Award, Games for Change, best simulation of 2014 by Game Informer, AbleGamers accessible mainstream indie game of 2014, over 100 others; special recognition by Amnesty International, October 2024 | news 2019-04-03, 2015-01-09, 2015-02-04, 2024-10-28 |
 | Outside games | shown at the Imperial War Museum in London and the Museum of Modern Art in New York; since the end of 2022 "supplementary material" of Poland's Ministry of Education | news 2024-11-19 |
 | Remake | several magazines headline in 2026 that 11 bit studios is remaking the game; no page opened, no date proven | search results only, see 12 |
 
@@ -55,7 +56,7 @@ You look after two to four ordinary people who hide in a shelled house in the be
 
 ## Where it is strong and where it is weak
 
-- Strongest: the first run. "It's fail hard or win hard." (P578). Many say that the first game without a guide is the real one (P877, P960, P990).
+- Strongest: the first run. "It's fail hard or win hard." (P578). Four players say in nearly the same words that the first game without a guide is the real one (P696, P877, P960, P990).
 - Weakest: the second half of a run and every later run. 294 of 998 negative reviews and 71 of 999 positive ones call it repetitive or boring in the long run (our count). When the shelter runs well, danger and moral pressure both fall away (P311, P882, P965).
 - Technical state: crash and black-screen reports run from 2014 to November 2026 (291 of 998 negative reviews name bugs).
 - For a designer the most useful lesson: feeling comes from need. Where need ends, feeling ends.
