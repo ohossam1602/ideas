@@ -16,7 +16,7 @@ Everything the game holds, as lists. Spoilers. Rules stand in 01. State: version
 | Weapons and tools that do damage | 40, of which 35 below | PinDrop |
 | Kinds of animals | 23 with health, plus fish, birds, insects | PinDrop, Bloxodes |
 | Kinds of plants and mushrooms with a use | 29 | Bloxodes |
-| Foods | about 301 states of food and 64 drinks and soups; some 55 values below | PinDrop, Steam discussion of 2018 |
+| Foods | about 301 states of food and 64 drinks and soups; some 80 of them with values below | PinDrop, Bloxodes, Steam discussion of 2018, Game Rant |
 | Things with at least one place to find them | 444; 506 lie there at the start of each game, 1,237 more places are filled by chance (crates, bags, nests) | PinDrop |
 | Achievements | 68, all named below | Steam, Exophase, Vandal |
 | Free additions after 1.0 | 21 by the studio's count | news, 5 September 2024 |
@@ -42,19 +42,19 @@ Players give three maps for the story (P316), four (N611) and eight in all (P962
 | Place | Where | What is there |
 |---|---|---|
 | Pond, start | 46W 30S | clean stream near by, plants, first tortoises |
-| Abandoned tribe village | 46W 26S | roofs that keep off rain, first bowl for the brew, map A; plans of dryer, cage trap, campfire, stone ring |
+| Abandoned tribe village | 46W 26S | roofs that keep off rain, first bowl for the brew, map A |
 | Painted rock | 46W 24S | a sign on the way |
-| Drug lab of a cartel (`020-drug-lab-under-tin-roof.jpg`) | 50W 27S | the only metal pot and the only wooden spoon (Bilibili), microwave with a "snowman" packet, parrot calendar to save, notes, bamboo; plans of killer trap, grill rack, water collector |
-| Wharf, fishing dock, beach hut | 51W 19S; 53W 16S | beds, hammock, fish traps, water filter plan, bamboo smoker plan; many players' favourite home (P431, N608) |
+| Drug lab of a cartel (`020-drug-lab-under-tin-roof.jpg`) | 50W 27S | the only metal pot and the only wooden spoon (Bilibili), microwave with a "snowman" packet, parrot calendar to save, notes, bamboo |
+| Wharf, fishing dock, beach hut | 51W 19S; 53W 16S | beds, hammock, fish traps; many players' favourite home (P431, N608) |
 | Coast | 55W 26S | "William", a ball with a face, a joke about a film |
 | Abandoned jeep | 44W 17S | story: fuel can. Survival: grappling hook, large canteen (the only one, Bilibili) |
 | Native camp | 47W 17S | tribal fire starter, ash; dangerous |
-| Lift with generator | 40W 18S | needs the fuel; snare trap plan in the cave |
+| Lift with generator | 40W 18S | needs the fuel; cave below |
 | Illegal gold mine | 40W 15S | grappling hook at 40W 14S, calendar, sack of gold (1 kg) on a table |
-| Crashed plane | 40W 24S | small cave with the plan of the log bed |
+| Crashed plane | 40W 24S | small cave with a log bed, tins, dried beef |
 | Ropes, then Lambda-2 | 42W 25S; 41W 26S | stone circle with the second bowl |
 | Collapsed bridge | 37W 20S | notes |
-| Refugee camp on Anaconda Island (`056-camp-with-giant-snake.jpg`, guess) | 35W 26S | diaries, a map, caiman; plans of prawn trap, rod trap, campfire |
+| Refugee camp on Anaconda Island (`056-camp-with-giant-snake.jpg`, guess) | 35W 26S | diaries, a map, caiman |
 | Airport (`048-airport-radio-room.jpg`) | 29W 22S | radio, key, climbing gear, map B, calendar, "snowman" |
 | Sink hole ("cenote") | 27W 24S | diving gear |
 | Ceremonial place | 23W 33S | stone circle |
@@ -65,7 +65,7 @@ Players give three maps for the story (P316), four (N611) and eight in all (P962
 | Great village (`054-great-village-by-day.jpg`) | 32W 35S | fourth bowl, end of the way; ficus leaves on the ground |
 | Village Mia called from | 31W 53S | tutorial and visions |
 
-(PinDrop, Knoef, Steamah, Bloxodes, news.) The notebook marks 19 places with coordinates; the award "Cartographer" needs 60, most of which no open list names.
+(PinDrop, Knoef, Steamah, Bloxodes, news.) The drawings for buildings that are learnt at these places stand under "Buildings". The notebook marks 19 places with coordinates; the award "Cartographer" needs 60, most of which no open list names.
 
 ## The story, step by step
 
@@ -215,11 +215,11 @@ An ore vein has 100 health and gives 2 pieces of ore: two blows of the metal pic
 
 ## Buildings
 
-Costs from Mejoress (April 2024) and Bloxodes; where they differ, both. The bamboo form of a building usually takes the same numbers of bamboo parts and is not listed again. Four differ: bamboo dryer 3 long bamboo sticks, 14 bamboo sticks, 7 ropes; bamboo smoker 4 long, 13 (Mejoress 14) short, 6 ropes, 5 banana leaves; stand for bamboo sticks 2 long, 2 short, 3 ropes; small bamboo shelter 2 bamboo logs, 8 long bamboo sticks, 9 ropes, 26 palm leaves.
+Costs from Mejoress (April 2024) and Bloxodes; where they differ, both. How a drawing is learnt: table below. The bamboo form of a building usually takes the same numbers of bamboo parts and is not listed again. Four differ: bamboo dryer 3 long bamboo sticks, 14 bamboo sticks, 7 ropes; bamboo smoker 4 long, 13 (Mejoress 14) short, 6 ropes, 5 banana leaves; stand for bamboo sticks 2 long, 2 short, 3 ropes; small bamboo shelter 2 bamboo logs, 8 long bamboo sticks, 9 ropes, 26 palm leaves.
 
 | Group | Building: cost |
 |---|---|
-| Shelters | Hut: 3 long sticks, 8 sticks, 1 rope, 13 palm leaves. Small: 2 logs, 8 long sticks, 9 ropes, 26 palm leaves (PinDrop, Bloxodes; Mejoress 6 and 29). Medium bamboo: 24 long bamboo sticks, 10 or 14 ropes, 59 palm leaves, plan in the "scorpion cave". Medium: 6 logs, 10 long sticks, 11 ropes, 48 palm leaves, only in a challenge |
+| Shelters | Hut: 3 long sticks, 8 sticks, 1 rope, 13 palm leaves. Small: 2 logs, 8 long sticks, 9 ropes, 26 palm leaves (PinDrop, Bloxodes; 6 long sticks by three other guides, one of them with 29 leaves). Medium bamboo: 24 long bamboo sticks, 10 or 14 ropes, 59 palm leaves, plan in the "scorpion cave". Medium: 6 logs, 10 long sticks, 11 ropes, 48 palm leaves, only in a challenge |
 | Beds | Leaf bed: 10 palm or 10 banana leaves. Log bed: 4 logs, 8 sticks, 6 long sticks, 8 palm leaves |
 | Fire | Small fire: 6 small sticks, 8 sticks. Campfire: 8 small sticks, 12 (PinDrop 13) sticks, 8 stones, 4 big stones. Stone ring: 8 stones, 4 big stones. Charcoal furnace: 3 bricks. Forge: 5 long sticks, 6 bricks |
 | Water | Collector: 4 long sticks, 4 sticks, 4 ropes, 11 banana leaves. Filter: 2 long sticks, 1 bamboo log, 2 ropes, 3 charcoal, 2 stones. Mud filter with tank: 8 long sticks, 5 bricks, 6 charcoal, 8 stones, 3 big stones, 1 bamboo stick. Shower: 4 logs, 6 long sticks, 4 ropes, 8 bricks, 1 bamboo stick |
@@ -231,7 +231,24 @@ Costs from Mejoress (April 2024) and Bloxodes; where they differ, both. The bamb
 | Stores | Log stand: 6 long sticks, 4 ropes. Long sticks: 4 and 2. Sticks: 3 and 3. Small sticks: 4 sticks, 2 ropes. Leaves: 3 long sticks, 2 ropes. Ropes: 4 and 4. Small basket: 12 sticks, 4 ropes. Large basket: 18 sticks, 6 ropes. The small one holds stone, obsidian, charcoal, bones and planks, the large one big stones, green coconuts and mud bricks; shelves take most of what fits the bag, but no weapons and sticks (Creepy Jar, August 2023). Box: 10 sticks, 2 bricks, 2 planks. Weapon rack: 7 long sticks, 4 ropes |
 | Garden and stable | Small planting box: 4 sticks, 4 planks. Large: 4 sticks, 4 logs. Beehive: 4 long sticks, 2 ropes, 16 sticks, 2 bricks |
 
-**Without costs in any open source** (names from the news): triangular frame, floating frame, triangular floating frame, tree house frame, tree platform frame, climbing rope, footbridge, door; sledge, lift, shelf, hanging shelf; fence, palisade, gate, lookout platform; animal pen, feeding trough, water trough, trough for insects, frog stretcher, composter, parrot nest; pottery table, drums in the village; Eternal Flame; workbench with table, chair, bench, night stand, paintings, trophies, rope, leaf and bone ornaments; armour stand, arrow holder, torch stand, torch holder. PinDrop's crafting calculator holds them, but only as an interactive page.
+**Without costs in any open source** (names from the news): triangular frame, floating frame, triangular floating frame, tree house frame, tree platform frame, climbing rope, footbridge, door; sledge, lift, shelf, hanging shelf; fence, palisade, gate, lookout platform; animal pen, feeding trough, water trough, trough for insects, frog stretcher, composter, parrot nest; pottery table, drums in the village; Eternal Flame; workbench with table, chair, bench, night stand, paintings, trophies, rope, leaf and bone ornaments; armour stand, arrow holder, torch stand, torch holder. PinDrop's crafting calculator holds most of them, but only as an interactive page; three more guides of 2018 to 2026 know only the older ones.
+
+**Where the drawings are learnt** (Bloxodes; two Chinese guides on Bilibili, 2023 and 2024; Steamah):
+
+| Where | Drawings |
+|---|---|
+| From the start | hut, small shelters, leaf beds, small fire, stone trap, frames |
+| By taking or making something | mud buildings (mud); forge (iron ore or a brick); spike trap (weak spear); rod trap (fishing rod); frog stretcher (blowpipe or dart); drum (skin of a young tapir) |
+| Abandoned village, 46W 26S | dryers, cage trap, campfire, stone ring |
+| Drug lab, 50W 27S | killer trap, grill rack, water collectors, campfire, stone ring |
+| Fishing dock, 51W 19S | water filters, both fish traps |
+| Camp in the bamboo, 52W 17S (Bloxodes 53W 16S) | bamboo smoker; tribal fire starter |
+| Western native camp, 47W 17S | weapon rack; tribal fire starter |
+| Lift, 40W 18S | snare trap |
+| Cave by the plane, 40W 24S | log beds |
+| Eastern native camp, 37W 19S | smoker |
+| Anaconda Island, 35W 26S | rod trap, prawn trap, campfire, stone ring |
+| Spirits | collectors and filters: book at the ship; dryers: village of the Mu'agi; smokers: cave at 47W 37S; killer trap: cave at 36W 32S; snare trap: 38W 37S |
 
 ## Plants
 
@@ -274,20 +291,43 @@ Costs from Mejoress (April 2024) and Bloxodes; where they differ, both. The bamb
 | Marasmius haematocephalus | small, red and white, in caves; since 28 January 2021 | 5 C, 2 E, fever -1, costs 10 to 15 W, dried 40 |
 | Geoglossum viride | green, coral-like, in one cave | poison; the "cave mushroom" of the story |
 
-## Food from animals
+## Other food
+
+Newest figures first: PinDrop, version 2.9.5. A dash means "none named".
 
 | Food | Fat | Protein | Remark |
 |---|---|---|---|
 | Tapir: raw, cooked, smoked, dried, soup | 30, 24, 22, 21, 26 | 100, 80, 75, 70, 90 | S -5, +5, +4, +3 |
+| Tapir: burnt, spoiled | 15, 21 | 50, 70 | S -2, -4; spoiled always poisons |
 | Capybara: cooked, smoked, dried, soup | 20, 18, 17, 22 | 68, 64, 60, 72 | |
-| Peccary: cooked, soup | 16, 15 | 60, 65 | smoked 56 protein, 15 fat (2018); *not for ours* |
-| Tortoise soup | 5 | 10 | the shell is the pot |
+| Peccary: cooked, soup | 16, 15 | 60, 65 | raw 20 fat (Game Rant); smoked 15 and 56 (2018); *not for ours* |
+| Tortoise soup | 5 | 10 | 5 C; the shell is the pot |
 | Mud turtle soup | 52 | - | fattest food |
-| Bone brew | 10 | 15 | food values of 2018 (N818 confirms protein and fat in 2025); 30 W, fever -3, poisoning -3 |
-| Honey, eggs, larvae, crab, snail | not found | not found | crab and snail raise sanity |
-| From the first people's camps: tins, coffee (15 E), tea (8 E), sweets, nuts, painkillers | bag of nuts 32 | | found, not made |
+| Bone brew | 10 | 15 | 2018 (N818 confirms both in 2025); 30 W, fever -3, poisoning -3 |
+| Bag of nuts | 32 | - | found at the docks; Game Rant has 28, and 5 S |
 
-(PinDrop, Steamah, Emm-Archives.) Every soup adds 30 water. **From a list of 5 September 2018** (Steam discussion; early version; its values for peccary and for capybara soup are still today's, its cooked capybara has 60 protein where PinDrop has 68), protein first: jaguar cooked 36, as soup 40 and 5 fat; arowana cooked 31, smoked 26; peacock bass smoked 22, as soup 28; piranha cooked 22, smoked 18, as soup 24; soup of mouse 12, rattlesnake 15, macaw 13, larvae or maggots 8; goliath spider cooked 12 and 5 sanity less. Cooked meat of capybara, peccary and jaguar gave 15 energy, cooked fish 10, smoked fish 8, soups 5 to 15. The other values stand only in PinDrop's interactive planner.
+Every soup adds 30 water.
+
+**From older lists,** which may have changed since (the list of 2018 agrees with PinDrop for peccary and for capybara soup, but has 60 protein for cooked capybara):
+
+| Food | Fat | Protein | Other | Source |
+|---|---|---|---|---|
+| Jaguar or puma (one kind of meat in the files): cooked, soup | -, 5 | 36, 40 | 15 E, 12 E | Steam discussion, 5 September 2018 |
+| Arowana: cooked, smoked | - | 31, 26 | 10 E, 8 E | same |
+| Peacock bass: smoked, soup | - | 22, 28 | 8 E, 12 E | same |
+| Piranha: cooked, smoked, soup | - | 22, 18, 24 | 10 E, 8 E, 12 E | same |
+| Soup of mouse, rattlesnake, macaw, larvae or maggots | - | 12, 15, 13, 8 | 5 E; macaw 12 E | same |
+| Goliath spider, cooked | - | 12 | S -5 | same |
+| Mushroom soup; fruit brew | - | - | 2 to 5 C; 5 C | same |
+| Green iguana, cooked | - | 28 | | Entrafun, June 2025 |
+| Egg, raw or boiled | 10 | 10 | boiled 1 S; bird nests | Game Rant, August 2022 |
+| Small tin (tuna) | 10 | 15 | 15 C (our reading); docks, drug lab | same |
+| Large tin (sausages) | 15 | 30 | cave of the plane, drug lab | same |
+| Dried beef | 26 | 36 | cave of the plane | same |
+| Crisps | 14 | - | 27 C, 5 S; drug lab | same |
+| Coffee; tea | - | - | 15 E; 8 E | Steamah |
+
+In 2018 cooked capybara, peccary and jaguar gave 15 energy, and soup 12 to 15. Crab and snail raise sanity (Emm-Archives). **Not found:** honey, prawn, crab and snail in figures, armadillo, caiman, anteater, stingray, small fish, sweets. They stand only in PinDrop's interactive planner, which does not come back as text (asked twice).
 
 ## Animals to hunt and keep
 

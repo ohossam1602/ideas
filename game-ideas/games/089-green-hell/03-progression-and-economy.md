@@ -43,7 +43,7 @@ No points, no shop, no money in the game, no levels one buys. What grows: the pl
 
 HowLongToBeat was not opened, and Gamepressure gives no figure on purpose. Half of the negative reviewers had played less than 10.6 hours, half of the positive ones less than 20.4 (sample, README of the reviews).
 
-**One day** (42 real minutes by PinDrop's figures, 30 by a mod's page, 24 by players; 01, section 4) holds three chores: water about once, food twice, sleep once. In the first ten hours they fill it; later they take a few minutes, and the time goes into ways and wood.
+**One day** (its real length is open: 01, section 4) holds three chores: water about once, food twice, sleep once. In the first ten hours they fill it; later they take a few minutes, and the time goes into ways and wood.
 
 **Where players stop**, by achievements that everyone must pass (25 December 2026): first tool 82 %, first night 67 %, tutorial 41 % (it can be left out in co-op and survival, so it says less). Players name 6 to 7 % for the endings (N941, N999, P907); Steam's page as read by us gives no share below 7.1 %, which fits. Among the keener players on Exophase it is 13 to 14 % for each ending and 1.7 % for the end of Spirits (02, "Achievements").
 

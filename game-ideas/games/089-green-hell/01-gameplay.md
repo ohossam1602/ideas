@@ -48,7 +48,7 @@ Players find the step between easy and normal too large (N477, N574), and name t
 
 ## 4. Time, light and weather
 
-- **Length of a day.** Sources differ. PinDrop: a game hour takes 125 real seconds by day and 85 at night; with twelve hours each that makes about 25 minutes of light and 17 of night, 42 in all (our sum; it fits the times in which PinDrop's four values run dry). Players measured about 24 minutes, one minute an hour, of which 16 to 18 stay after sleeping (P783, N596). A mod that changes the speed of time (tested with version 2.5.2) names 20 real minutes of day and 10 of night as the values of the game itself, 30 in all; P242 also found about 20 minutes of light. So the length lies between 24 and 42 minutes, and only a stopwatch in the game can settle it. In 2018 the night was made longer (news, 7 September 2018).
+- **Length of a day.** Sources differ. PinDrop: a game hour takes 125 real seconds by day and 85 at night; with twelve hours each that makes about 25 minutes of light and 17 of night, 42 in all (our sum; it fits the times in which PinDrop's four values run dry). Players measured about 24 minutes, one minute an hour, of which 16 to 18 stay after sleeping (P783, N596). A mod that changes the speed of time (tested with version 2.5.2) names 20 real minutes of day and 10 of night as the values of the game itself, 30 in all; P242 also found about 20 minutes of light, N434 only some ten. So the length lies between 24 and 42 minutes, and only a stopwatch in the game can settle it; the other files point here. In 2018 the night was made longer (news, 7 September 2018).
 - **Light.** Darkest just after dusk and before dawn; around midnight the moon is bright enough to build and hunt (P46). The watch glows (P204).
 - **Seasons.** A dry and a rainy one since 26 October 2018 (news). In the rainy one water troughs fill by themselves (Prodigygamers), rivers swell and fires are harder to start; in the dry one the way to water is longer (GamingBolt).
 - **Rain** fills every open bowl, washes the body, puts out open fires after about 15 seconds (PinDrop) and stops drying racks (Bloxodes).
@@ -90,7 +90,7 @@ The watch shows four rings: fat (green), carbohydrates (yellow), protein (red), 
 **Dirt** (since 1 April 2019) comes from skinning, mud, droppings, chopping and sleeping on the ground. Whoever eats with dirty hands may catch parasites, and dirt on a wound may infect it. River, rain or shower wash it off (Gamepressure, P783).
 
 **Food.**
-- Raw meat: half of all meals bring parasites. Cooked, smoked and dried is safe. Burnt gives about two thirds of cooked. Spoiled meat always poisons (PinDrop).
+- Raw meat: half of all meals bring parasites; raw red crab, angelfish and discus bring food poisoning instead. Cooked, smoked and dried is safe. Burnt gives about two thirds of cooked. Spoiled meat always poisons (PinDrop).
 - Order of keeping, example tapir: raw 20 game hours, cooked 2 days, smoked 4, dried 5.2 (PinDrop). A soup in its bowl never spoils, and never burns either, but in an open bowl it can't be packed into the bag (P783, P680). Only the clay bottle from the pottery table (since 29 March 2022) holds soup on the way (Bilibili). A large vessel, such as a pot or tortoise shell, gives two servings (P191).
 - Spoiled fruit becomes fertilizer, spoiled meat breeds maggots, which are medicine (section 7).
 - Unknown plants: the first bite writes the effect into the notebook, good or bad.
@@ -105,7 +105,7 @@ The achievement counts twelve: fever, food poisoning, infection, insomnia, lacer
 | Scratch, abrasion | falls, rough ground | red scrape | leaf bandage | may become infected |
 | Laceration, deep cut | cats, natives, caiman, falls | bleeding gash, drop sign | ash or honey dressing; jungle ants close it like stitches, which costs sanity | health runs out, then infection |
 | Infection | dirty or uncovered wound; a bandage that ran out (N675) | black and green flesh, fever | maggots first, then ash or honey dressing | fever rises, death |
-| Venom | rattlesnake, scorpion, two spiders, centipede, stingray, dart frog, spike tree | skull with a number | tobacco dressing (3 levels less on the notebook page of `014-notebook-venom-wound.jpg`); lily leaf raw 2, brewed 4; tobacco brew 4 | health falls and does not come back until it is gone; death |
+| Venom | rattlesnake, scorpion, two spiders, centipede, stingray, dart frog, spike tree | skull with a number | tobacco dressing (3 levels less on the notebook page of `014-notebook-venom-wound.jpg`); lily leaf raw 2, brewed 4; tobacco brew 4; painkillers too, by one player (P191) | health falls and does not come back until it is gone; death |
 | Fever | venom, infection, poisoned water | thermometer | bone brew 3 levels, painkillers 5, quassia brew 15; white-red mushroom 1; sleep | strength and water vanish quickly (P783). Ten levels at most (news, 25 June 2021) |
 | Food poisoning | raw roots, bad mushrooms, spoiled food | vomiting | water lily flower 2, albahaca leaf 2, their brews 5 and 3, bone brew 3, charcoal 1 (costs 5 sanity) | each bout costs food and water; one level goes every 60 game minutes |
 | Parasites | bad water, raw meat, dirty hands | stomach with a number | orange cup mushroom 1, blue mushroom 2, guanabana 2 | never go by themselves; hunger grows |
@@ -135,7 +135,7 @@ A number from 100 down, shown as a ring round a brain at the lower left.
 
 (Numbers for food: PinDrop, Bloxodes; human flesh: Steamah.) How much a leech costs per minute was not found; one player's joking list says 2 (N543). A low mind also makes the body weaker and healing slower (GamingBolt).
 
-**What happens:** below 40 voices whisper and then shout that Jake is weak and will not live; below 20 warriors appear who are not real, but whose blows count (Steamah). Hit, they burst into red mist, and nothing can be taken from them (P18; `016-unreal-warriors-out-of-the-fog.jpg`). In co-op they can't harm a friend who is sane (news, 15 December 2020). The lead artist says that the idea came from the books of the walker Ed Stafford (Game Developer).
+**What happens:** below 40 voices whisper and then shout that Jake is weak and will not live; below 20 warriors appear who are not real, but whose blows count (Steamah; an undated early guide, Yekbot, names 80 and 50). Hit, they burst into red mist, and nothing can be taken from them (P18; `016-unreal-warriors-out-of-the-fog.jpg`). In co-op they can't harm a friend who is sane (news, 15 December 2020). The lead artist says that the idea came from the books of the walker Ed Stafford (Game Developer).
 
 ## 9. Finding the way
 
@@ -146,11 +146,11 @@ A number from 100 down, shown as a ring round a brain at the lower left.
 
 ## 10. Gathering, bag and crafting
 
-- **One thing, one hand movement.** Small things go into the bag, logs, big stones, mud bricks and animals on the shoulder. Three logs at a time (N366).
-- **Breaking things down** is the secret of the first day: a big stone struck becomes small ones, a long stick becomes sticks, a coconut two bowls, a bone needles. It is found in the menu of the right mouse button ("harvest"), and many never find it (N141, N491).
+- **One thing, one hand movement.** Small things go into the bag, logs, big stones, mud bricks and animals on the shoulder. Three logs at a time (N366) or five long sticks (N755).
+- **Breaking things down** is the secret of the first day: a big stone struck becomes five small ones, a long stick two sticks, a stick two small ones, a long bamboo stick two bamboo sticks, a bone two needles (Yekbot), a coconut two bowls. It is found in the menu of the right mouse button ("harvest"), and many never find it (N141, N491).
 - **Bag** with five parts: weapons and tools; sticks and ropes; materials, pots and armour; food; fire tools. The first, second and last count pieces: four weapons or tools and a knife; ten sticks, ten small sticks, ten ropes; four planks or fire tools and three fibres (TechRaptor, 2023; ropes also N692). The others have squares into which things are fitted and turned (P347).
-- **Crafting** happens on a flat stone in the bag view. Things are laid down, and if they fit together a name appears. No recipe has to be unlocked: whoever knows it may make it at once, and the notebook writes it down (P783). Since 16 November 2021 several at once.
-- **Blueprints** for buildings are different: they come from the start, from looking at a finished thing in a camp (22 such places, PinDrop), or from holding a material for the first time.
+- **Crafting** happens on a flat stone in the bag view. Six things at most are laid down (Gamepressure), and if they fit together a name appears. No recipe has to be unlocked: whoever knows it may make it at once, and the notebook writes it down (P783). Since 16 November 2021 several at once.
+- **Blueprints** for buildings are different: they come from the start, from looking at a finished thing in a camp (22 such places, PinDrop; list: 02, "Buildings"), or from holding a material for the first time.
 - **Quality.** Tools last longer when the crafting skill is higher (P18, P266).
 - **Things left lying** vanish after a time (news, 5 September 2019), those from a felled tree after a few days (news, 23 May 2023). Stands, baskets and boxes keep them.
 - **Trees grow back** unless the stump is destroyed (news, 15 December 2020).
@@ -160,14 +160,14 @@ A number from 100 down, shown as a ring round a brain at the lower left.
 1. Make a tool. The simplest: hand drill, one stick and one small stick. It needs at least half of the strength (TechRaptor).
 2. Choose "use", put tinder into it (dry leaf, fibre, bird nest). Without tinder nothing glows.
 3. Put the ember into a small fire (6 small sticks, 8 sticks) or a campfire (8 small sticks, 12 or 13 sticks, 8 stones, 4 big stones).
-4. Feed it. Stick 1 game hour, charcoal and plank 4 each, leaves and feathers a third to a half (PinDrop). A ring of stones makes it last 1.2 times as long. Without feeding, a small fire burns 12 game hours (15.3 with the ring), a campfire 20 (Steamah); a player speaks of 15 to 25 real minutes (P606).
+4. Feed it. In game hours: charcoal and plank 4 each; stick, bamboo stick and droppings 1; small stick, rope, wooden spoon, small pile of leaves, a leaf of molineria, tobacco or ficus 0.5; feather, bird nest, fibre, dry leaf 0.3 (PinDrop). A ring of stones makes it last 1.2 times as long. Without feeding, a small fire burns 12 game hours (15.3 with the ring), a campfire 20 (Steamah); a player speaks of 15 to 25 real minutes (P606).
 5. A roof above, or rain ends it.
 
 A dead fire leaves 3 charcoal, which give ash, filters and food for the furnace. A fire cooks, boils, calms the mind, lights, lowers the risk of worms in a bed beside it (Bloxodes), and calls natives (section 15).
 
 ## 12. Building
 
-- **How.** Choose the drawing in the notebook, set the pale outline (green fits, red doesn't), carry the material to it piece by piece. Several outlines may stand at once (since 23 January 2023).
+- **How.** Choose the drawing in the notebook, set the pale outline (white fits, yellow asks to clear the plants first, red doesn't; Rutab, 2019), carry the material to it piece by piece. Several outlines may stand at once (since 23 January 2023).
 - **Kinds of house** (`007-floating-house-on-lake.jpg`, `009-large-camp-bamboo-wood-and-mud.jpg`, `010-tree-house-against-blue-sky.jpg`). Ready small shelters; free houses of frames with walls, doors, platforms, balconies, ladders; triangles; mud brick; tree houses of two floors on the largest trees; platforms on smaller trees; floating frames on water; hanging bridges between them. Three floors at most (news, 21 February 2023).
 - **Material** is chosen at the same drawing: a platform may be wood, bamboo, mud, palm or banana leaf (`008-notebook-platform-materials.jpg`).
 - **Roof and bed are two things.** A roofed shelter or a platform saves the game, a bed gives sleep.
@@ -234,7 +234,7 @@ Two groups. The **Yabahuaca** and, in Spirits, the villages of the Mu'agi, Un'ga
 | Warrior | 100 | 2 m | weapon in the hand, throws stones, dodges |
 | Hunter | 80 | 2 m | bow from a distance, runs off to shoot again |
 | Spearman | 120 | 3 m | thrusts, taunts, blocks |
-| Thug (Spirits, large camps, Ritual of Flame) | 350 | 3 m | two-handed axe, each blow throws one down; no death by one arrow |
+| Thug (Spirits, large camps, Ritual of Flame) | 350 | 3 m | two-handed axe, each blow throws one down; no death by one arrow, for his heavy mask stops hits on the head (TV Tropes) |
 
 (PinDrop; behaviour from the patch notes of 2019 to 2024.) They do the damage of their weapon.
 
@@ -292,7 +292,7 @@ Each animal can be named. **Bees:** stun the queen with a torch at a wild nest, 
 | Mode | What is lost |
 |---|---|
 | One player, story | Load the last save, which the player makes by hand: hours can be gone (P2, P705, N434) |
-| Together | Nothing is loaded. Back at the last sleeping or saving place, with less health and the needs half full; things lie where one fell, food spoils, weapons and fire tools are nearly broken, part of the rest is gone (news, 7 April 2020; Gamepressure; Steam discussion, 2022; P407, N432). Whether things of the story can be lost: no by that discussion, yes by N299 |
+| Together | Nothing is loaded. Back at the last sleeping or saving place, with less health and the needs half full; things lie where one fell, food spoils, weapons and fire tools are nearly broken, part of the rest is gone (news, 7 April 2020; Gamepressure; Steam discussion, 2022; P407, N432). Whether things of the story can be lost: no by that discussion, possible by N299 |
 | Survival alone | By a player of November 2022 the same as in the story: only loading an earlier save helps, on every level. Whoever wants to wake at the last bed plays a shared game by invitation, even without guests; that explains players who seem to be alone and tell of it (N365, N286; guess) |
 | Green Hell | the whole game |
 

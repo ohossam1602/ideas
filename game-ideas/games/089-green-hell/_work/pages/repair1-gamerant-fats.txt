@@ -1,0 +1,18 @@
+ADDRESS: https://gamerant.com/green-hell-how-to-get-fats/
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+Article of 14 August 2022. Gives fat, protein, carbohydrates, energy, sanity; no water values; no numbers for the unnamed snacks. (Stored copy of 2026-12-02.)
+| Food | Nutrients stated | Preparation | Where found |
+| Brazil nut | 35 fat | Harvest from the tree, then eat | Bottom of brazil nut trees |
+| Unknown (raffia) nut | 15 fat | Eaten directly, no harvest needed | Sometimes falls from raffia palm trees |
+| Coconut | Same fat raw or cooked; cooked also restores energy and sanity (no fat number given) | Harvest by hitting with a stone axe or axe; eat raw or cooked | Coconut palm trees |
+| Peccary meat (raw) | 20 fat; reduces sanity and causes parasites | Eat raw | Hunted |
+| Peccary meat (cooked) | 16 fat | Cook | Hunted |
+| Capybara meat | 20 fat (cooked); very high in protein | Cook | Hunted |
+| Tapir meat | 24 fat (cooked); heaviest meat at 2.8 kg raw | Cook | Hunted |
+| Egg | 10 fat, 10 protein; boiling adds 1 sanity | Eat raw or boil | Bird's nests |
+| Small can (tuna) | 10 fat, 15 protein and carbohydrates | Consume as found | Fishing docks, drug facility |
+| Large can (sausages) | 15 fat, 30 protein | Consume as found | Plane crash cave, drug facility |
+| Chips | 14 fat, 27 carbohydrates, +5 sanity | Consume as found | Drug facility |
+| Beef jerky | 26 fat, 36 protein | Consume as found | Plane crash cave or a cave on Map 1 |
+| Bag of nuts | 28 fat, +5 sanity | Consume as found | Fishing docks |
+| Snacks (unnamed) | High fat, higher carbohydrates, no protein | Consume as found | Old overturned jeep, fishing dock, drug facility |

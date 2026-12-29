@@ -87,7 +87,7 @@
 ### 5. Needs that drain too fast
 **What.** N 205 (20 %), P 36 (4 %). Jake is hungry again a few minutes after a whole pig; four food values, sleep and strength all ask at once (197 N). 19 N find day or body too fast, 7 that food rots too quickly.
 
-**Why.** A day lasts about 24 minutes by players (P783, N596), 30 by a mod's page, about 42 by the figures in the game's files (01, section 4), so a real day's meals fall into less than an hour. Most ask for slower needs; a few find three kinds of food value needless in themselves (N83, N566).
+**Why.** By every source a whole day passes in well under an hour of real time (01, section 4), and all its meals fall into it. Most ask for slower needs; a few find three kinds of food value needless in themselves (N83, N566).
 
 - "you can feed 10 grown men until they are full. No wonder that the local natives try to kill this eternally hungry creature" (N104, 8 h, August 2019, 434 helpful, translated)
 - "a man with a metabolic rate 10.000x the normal human." (N170, 6 h, April 2020)

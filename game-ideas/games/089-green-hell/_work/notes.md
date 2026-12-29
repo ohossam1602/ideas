@@ -52,7 +52,7 @@ From the 1,988 Steam reviews read in full (N1 to N1000 negative, P1 to P987 posi
 ### Building and crafting
 - Most buildings want logs by fours, one carries three (N239, N329, N366). A mud wall needs nine bricks, the mixer gives eight (N366, 2021).
 - Weight limit 50 (N239, N248). Bag with five boards: weapons, long things, fire, food, small things (N248). At most ten ropes (N692, P606).
-- Sledge since August 2023: 9 logs or 30 long sticks (N755, 2025), but 18 logs, 40 long sticks or 20 large stones by P680 (2024): contradiction, check.
+- Sledge since August 2023: 9 logs or 30 long sticks (N755, November 2024), but 18 logs, 40 long sticks or 20 large stones by P680 (2024): contradiction, check.
 - Height limit: three frames (N402, 2021), three floors (P360), four storeys (N742, 2024).
 - Crafting stone: things are laid down and combined. Trick: up to 30 logs carried through the crafting panel (P239). One arrow = stick and two feathers, one at a time until batch crafting of November 2021 (N239, N345, N390, P347).
 - Small stones come from breaking big ones; many never find out (N141, N491, N596).
@@ -207,8 +207,12 @@ All from `_work/steam/news.md` (198 posts, read whole, oldest to newest, 2026-12
 ## Open points and blockers
 
 - `pindrop.gg` was asked a second time: its calculator covers 80 recipes and 118 of 129 constructions, but only one building comes back as text; for footbridge and floating frame it has no cost itself. So the costs of buildings added since 2022 are still missing (names in 02). The studio's own post on sledge and lift names no costs and no load.
-- Still not found: about 240 food values, about 20 recipes, eight of the 15 plants that grow, time limits of the challenges, warriors in each wave of the Ritual of Flame, which fixed level uses which speed of the needs, saves on the hardest level, option ranges, pad buttons, sanity lost by a leech, gain of each skill level, size of the land in metres, coordinates of the villages in Spirits, whether food rots while nobody plays, budget of the game.
+- Still not found: more than 200 food values (honey, crab, snail, prawn, armadillo, caiman, anteater among them), about 20 recipes, time limits of the challenges, warriors in each wave of the Ritual of Flame, which fixed level uses which speed of the needs, saves on the hardest level, option ranges, most pad buttons (six are known, 07), when the autosave of the patch notes works, sanity lost by a leech, gain of each skill level, size of the land in metres, coordinates of the villages in Spirits, whether food rots while nobody plays, budget of the game.
 - Not found for 04 to 06: how the jungle and the sounds were made; full wording of visions, talks and recordings (only first lines); the exact assignment of our vision pictures to the four visions; the scenes of the 39 pieces of music. No film could be watched and no sound heard.
-- Length of a day: sources differ (01, "Time"). Whether the real Mia lives: open on purpose, players argue (05).
+- Length of a day: 24 (players), 30 (a mod's page) or 42 (PinDrop) real minutes; all stand in 01, section 4, the other files point there. Only a stopwatch in the game can settle it. Whether the real Mia lives: open on purpose, players argue (05).
 - Failed at their site: magicgameworld.com/?p=38551, wemod.com, last.fm. The Fandom wiki, which would hold most of the missing lists, refuses programs and was not opened. No page of PCGamingWiki came up.
-- What a player alone in survival mode loses on death stands in no source clearly (01, section 19).
+- Dying alone in survival mode: one discussion of November 2022 says that only an earlier save helps (01, section 19); no second source.
+- Food values of 2018 and 2022 and the list of the 15 plants (2019) come from one page each; the manual gives their dates.
+- **Players' name:** 029 and 079 were dropped, 055 and 081 covered. Working copies in `_work/sheets/` and `_work/view/` (made before) may still show it.
+- Searches of the first repair brought nothing on: costs of buildings since 2022, warriors in each wave, a full pad list, ranges of the options. reddit.com can't be searched from here.
+- Not used: `rulespal.com`, a board game of the same name whose owner isn't named.

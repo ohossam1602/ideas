@@ -1,0 +1,3 @@
+ADDRESS: https://creepyjar.theymes.com/hc/en/greenhell/articles/how-to-find-my-player-logs-save-files-11
+READ ON: 2026-12-29 (as given back by WebFetch, not the raw page)
+Help centre of the studio. Player.log in AppData, LocalLow, Creepy Jar, Green Hell. Save files under 815370, remote: SP for one player, MP for several, "slots are numbered 0 to 3". Guests' saves in the Coop folder. Settings2.sav beside them. No other articles listed.

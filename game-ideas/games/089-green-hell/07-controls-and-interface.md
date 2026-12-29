@@ -1,6 +1,6 @@
 # Green Hell: controls and interface
 
-Keys from Magic Game World (keyboard), Corrosion Hour, the news and players; options from the news, the shop page and P429, a player who lists them (2022). No page showed the option menus as pictures, so names and ranges are those of the sources. State: 2.9.5.
+Keys from Magic Game World (keyboard), Corrosion Hour, the news, three Steam discussions (2019, 2022, 2023) and players; options from the news, the shop page and P429, a player who lists them (2022). No page showed the option menus as pictures, so names and ranges are those of the sources. State: 2.9.5.
 
 ## Keys on the keyboard
 
@@ -15,21 +15,21 @@ Keys from Magic Game World (keyboard), Corrosion Hour, the news and players; opt
 | Block | R |
 | Throw a stone | G |
 | Drop what one carries, close, put into a store | Q |
-| Bag | Tab |
-| Notebook | N |
+| Bag; body view | Tab; then the magnifying glass at the right (P783), or C and the magnifying glass |
+| Notebook; map | N; M (Steam discussion, 2023) |
 | Watch (hold, or switch); its faces | F; mouse wheel |
 | Radio | T (hold) |
 | Wheel with crafting, notebook, body view and more | C (hold, or switch) |
 | Weapons | 1 to 4 |
-| Take a whole stack in the bag | Alt (P705, P506) |
+| Take a whole stack in the bag | hold Alt and drag (P705, P506; discussions of 2022 and 2023); not for things on the ground |
 | Lay straight on the crafting stone | left Ctrl and click (news, 29 March 2022) |
-| Sort the bag | a key of its own, named only in the key menu (P698) |
+| Sort the bag | hold Y, a short press does nothing (discussions of 2019 and 2022; P698 found it only in the key menu) |
 | Frame counter | the key left of 1 (news, 27 February 2019) |
 | Pause | Escape |
 
 All keys can be changed (since 17 September 2018); several updates put them back (P419; news, 22 November 2021).
 
-**Pad.** Since 4 December 2019, reworked on 22 April 2021 with different layouts for fighting, fishing, bow and stones; throwing lies on the pressed right stick. On an Xbox pad the wheel opens with the View button and a stone is thrown with Y (TechRaptor, 2023). A full list of buttons was not found. On Steam the pad counts as "partial" support: a cursor must be moved through bag and body view. Players lost that cursor on Steam Deck and handhelds (N847, N877); Steam's plain pad template cured it (P868), and the layout of 4 February 2026 was made for it.
+**Pad.** Since 4 December 2019, reworked on 22 April 2021 with different layouts for fighting, fishing, bow and stones; throwing lies on the pressed right stick. On an Xbox pad the wheel opens with the View button and a stone is thrown with Y (TechRaptor, 2023); the cross pressed down sorts the bag (Steam discussion, December 2019, before the rework); LT belongs to the bow and B closes the window of a talk (news, 28 July and 3 February 2021). A full list of buttons was not found. On Steam the pad counts as "partial" support: a cursor must be moved through bag and body view. Players lost that cursor on Steam Deck and handhelds (N847, N877); Steam's plain pad template cured it (P868), and the layout of 4 February 2026 was made for it.
 
 ## What is on the screen
 
@@ -79,8 +79,9 @@ What others think of it: bag 08, point 21, and 09, point 13.
 - By hand, at a roofed shelter, a platform or a fixed place: a parrot calendar on the wall at drug lab, gold mine, airport and medical tents (Knoef). A bed alone does not save, a hammock neither (N205, N344).
 - "Save and quit" in the pause menu since 9 December 2021, not in a fight.
 - **No automatic save** one could rely on (N873, P705). The patch notes name an autosave twice, in survival (1 October 2019) and in shared games (11 June 2021), but no source says when it works.
-- Four places for games alone and four for shared ones (news, 18 June 2020). Saved games can be deleted since 25 June 2020. Steam Cloud since 6 February 2019.
+- Four places for games alone and four for shared ones (news, 18 June 2020; numbered 0 to 3 in the files, help pages of the studio). Saved games can be deleted since 25 June 2020. Steam Cloud since 6 February 2019.
 - Together: a save by the host also keeps the guests' bags; the slot can't be changed.
+- One player warns: whoever saves at the camp and then takes "Save and quit" as well gets two saves, one of which spoilt the other (Steam discussion, February 2025).
 - Faults in saving: 09, point 9 and "Bugs".
 
 ## On other machines
