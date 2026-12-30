@@ -56,7 +56,7 @@ Clean, thick, toy-like shapes in strong flat colours under warm light; "charming
 | `027-pink-spaceship-at-larrys-garage.jpg` | Angular ship in pink and yellow, neon sign | In black space colours may be louder than on the island |
 | `033-space-fighter-and-cow-suit.jpg` | Slim green-white fighter | Fast things are slim and pointed, carriers are blocks (compare `058-space-hotel-ring-road-delivery-ship.jpg`) |
 | `037-three-space-suits-with-ghost-pet.jpg` | Three suits with lamps and stripes | Lights on the body keep a figure readable in the dark |
-| `042-ancient-trial-machine-with-glyphs.jpg` | Stone machine with glowing signs and beams | Old material with new light tells "wise ancestors" without a word |
+| `042-ancient-trial-machine-with-glyphs.jpg` | A great stone hand on a column with a lever, glowing signs, a beam behind a round gate | Old material with new light tells "wise ancestors" without a word |
 | `056-hungry-pizza-boy-in-a-back-room.jpg` | One eater between towers of boxes | A hidden still life rewards those who open doors |
 | `052-office-whiteboard-rocket-drawing.jpg` | Office of the makers with a drawn rocket | A plain drawing inside the world is the best advertisement for the next update |
 | `045-three-friends-on-swings-winter.jpg` | The same square with snow, lamps, tree | A winter dress changes ground, crowns and fences, never the ways: cheap and known at once |

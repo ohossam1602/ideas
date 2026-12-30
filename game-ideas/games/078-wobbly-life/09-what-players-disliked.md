@@ -168,7 +168,8 @@
 
 **What exactly.** Two players report in November and December 2026 that foreign code ran on their PC through the Workshop or an invitation; one lost mail and other accounts. An older one had an alarm of the virus scanner (N146, 2022).
 **How often.** 3 of 861, but the heaviest harm of all.
-**Why:** Maps made with Unity can carry program parts (guess). No note of the makers speaks of it up to 1.2; the only security item in the notes is a Unity patch in 1.0.0.3 (news, 2025-10-03). The three reports are players' words and were not checked.
+**Why:** Maps made with Unity can carry program parts (guess). The three reports are players' words and were not checked.
+**What the makers say and did.** They know it. With version 1.2 they write: "We’re aware of the recent rise in malicious Workshop uploads and have introduced new measures to help prevent them", and ask everybody to report what looks suspicious (news, 2026-11-20). What the measures are is not told. One day later N843 is angry that mods were removed, so something did happen; N854 still warns on 1 December 2026, after the measures. An older Unity security patch came with 1.0.0.3 (news, 2025-10-03).
 **Voices.** "Got hacked when joining someone under the 'steam workshop' setting." (N833, +9).
 **For a new game.** Players' maps as pure data, never as code; and none for children's accounts without a check.
 

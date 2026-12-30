@@ -14,7 +14,7 @@ Marks as in `00-overview.md`: (news, date) = makers' post; N / P + number = our 
 | Rule | Detail | Source |
 |---|---|---|
 | Walk | Slow; no sprint. Jumping is faster than walking | N737 (2026), N811, P619 |
-| Jump | Many jumping puzzles. Update 0.9.5 (July 2024) mended faults so that jumps come more reliably; players still report jumps that fail and slippery landings in 2026 | news, 2024-07-24; N764, N790 |
+| Jump | Many jumping puzzles. Update 0.9.5 (July 2024) mended faults so that jumps come more reliably; in May 2026 N764 still reports that the jump key fails half the time and that one slides off clean pipes | news, 2024-07-24; N764 |
 | Two arms | Each arm has its own button. While you hold it, the arm stretches forward; the hand sticks to whatever it touches until you let go. "Everything can be dual-wielded!!" (P478) | P611, P281 |
 | Easy Grab | Since 0.8.0 (October 2022) the arm moves by itself towards a near object. Can be switched off since 0.8.1 | news |
 | Buttons | Doors of trucks, trunks, machines and lifts have real buttons that must be pushed with the hand. The most hated movement of the game: the hand grips the wall beside it (N346, N351, P883) | reviews |
@@ -32,10 +32,11 @@ Marks as in `00-overview.md`: (news, date) = makers' post; N / P + number = our 
 1. **No inventory.** Everything is carried in the hands, laid on a truck or tied to nothing at all.
 2. **Load is loose.** It slides, falls out in bends and flies away in a crash. Slow cars are safer for goods, fast ones win against the clock (P417). Doors of the big helicopter stay open, so things fall out (P281, P946, N705).
 3. **Distance deletes.** When you move too far away, loose things disappear (N608, P467, P610).
-4. **Water deletes** most things that sink (N705, P463).
+4. **Water deletes** most things that sink: it is enough when the water would reach over your head (N705, P463). N705 adds "UNLESS you have certain late game items"; which ones: not found.
 5. **Quest things** came back at the place of finding in one player's experience (P421); many others had to repeat the whole search (N292, N354, N602). Both are reported; no patch note settles it.
-6. **Props** bought in shops are never kept. There is no limit how many you buy (news, 2021-03-31).
-7. **Food cannot be eaten.** It is a toy (P419, P479, N60).
+6. **Museum pieces** glow yellow and must be carried like everything else. Only the rescue helicopter holds them safely in flight (N816); with a plane one needs a friend as holder or the propeller hat (P267); P235 brought one by hot-air balloon and truck.
+7. **Props** bought in shops are never kept. There is no limit how many you buy (news, 2021-03-31).
+8. **Food cannot be eaten.** It is a toy (P419, P479, N60).
 
 ## 4. Money
 
@@ -55,7 +56,7 @@ Prices and pay: `03-progression-and-economy.md`.
 | Seats | Friends sit inside or hold on outside. Pets do not get in properly (N521, N561), although one player's snake followed in a car (P295) |
 | Driving | Left-hand traffic (P467). Cars slip and turn very sharply; many find them the worst part, others funny. The handbrake was rebuilt in 0.8.0 for "cool skids" |
 | Damage | Since 0.8.0 (October 2022): body bends, windows break, in the end the car explodes. Joe's Repairs mends for free, near the paint shops |
-| Flying | Planes and helicopters go where you look (P108, P109). Since 0.6.6 (September 2021) helicopters can hover. Aircraft burst easily (N661, P781); the flying saucer cannot be destroyed (P297) |
+| Flying | In spring 2021 planes and helicopters simply flew where you looked (P108, P109). Since 0.6.6 (news, 2021-09-09) the helicopter steering is improved and helicopters can hover; how planes are steered today: not found. Aircraft burst easily (N661, P781); the flying saucer cannot be destroyed (P297) |
 | Boats | New water physics since 0.7.5 (April 2022): yacht, speedboat, tug, fishing boats |
 | Own car | Bought cars are called at telephone boxes with a key sign and at the garage of the house (P220, P417). Colour can be changed, parts cannot (N608) |
 | Weather | Lightning can strike cars and carried things: they burst or disappear (N665, N827, N154) |
