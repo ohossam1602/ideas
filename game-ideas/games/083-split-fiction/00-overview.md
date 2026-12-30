@@ -22,10 +22,11 @@
 | Players | two, no more, no less; on one machine or online, also across machines | Steam |
 | Second person | plays free with the Friend's Pass | Steam news 2025-02-20 |
 | Length | 12 to 16 hours, all achievements about 20 | 03, section 2 |
-| Age rating | 15 in Korea (P634°); others not found (web pages not reachable, 30 December 2026) | review |
+| Age rating | 15 in Korea (P634°); labels "Violence" and "Blood" seen by a player at IGN (P418°); others not found (web pages not reachable, 30 December 2026) | review |
 | Languages | 7 with voices, 11 with text | Steam |
 | Needs | 85 GB; from GTX 970 (1080p, 30 pictures, low) to RTX 3070 (1440p, 60, high) | Steam news 2025-02-27 |
-| Steam Deck | verified | Steam news 2025-02-27 |
+| Steam Deck | verified; the progress travels between PC and Steam Deck through the Steam cloud | Steam news 2025-02-27 |
+| Also listed | Remote Play Together, Family Sharing | Steam, 2026-12-25 |
 
 **Is it the right game?** Yes: the owner's list names "Split Fiction", number 2001120. It is the third game of the studio for two, after A Way Out (2018) and It Takes Two (2021). The Steam news of this game also carries posts about the collection and about the next game, It Takes Another Two (planned for 2028).
 

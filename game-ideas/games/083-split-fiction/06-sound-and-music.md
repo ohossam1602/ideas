@@ -13,9 +13,9 @@ Good craft, few tunes that stay. 46 of 999 positive reviews praise music or soun
 | Science fiction | electronic, fast techno, synthesizer beats | Gustaf Grefberg | track list; P1, P121 |
 | Fantasy | lutes, woodwinds, softer | Jonatan Järpehag | track list; P121 |
 | Night club, songs, party | dance music, one sung piece | John Walden (with Grefberg) | track list |
-| Mixed places (dragons, the Hydra story, last fight) | both composers write together | both | track list, tracks 17 to 21, 26, 28, 33 |
+| Mixed places (dragons, the Prisoner, Ghost Town, last fight) | both composers write together | both | track list, tracks 17, 18, 19, 21, 26, 28, 33 |
 
-This is a simple and strong rule: **each writer has their own composer, and where the two worlds meet, the two composers write together.** The track list proves it: the dragon chapter, the moment when the two become friends, is the first with both names on most tracks (17, 18, 19, 21).
+This is our reading of the list, a simple and strong rule, though the makers keep it only in part: **each writer has their own composer, and where the two worlds meet, the two composers write together.** Against it: in chapter 8, where both worlds really meet, tracks 30, 31 and 32 are by Grefberg alone; he also wrote for fantasy places (27 An Ominous Welcome, 42 Mountain Hike, 44 The Legend of the Sandfish), and Järpehag wrote 41 Birthday Cake from Mio's childhood. For it: the dragon chapter, the moment when the two become friends, is the first with both names on most tracks (17, 18, 19, 21).
 
 ## 3. The 45 tracks as a map of the game
 
@@ -34,7 +34,7 @@ From the Steam news of 2025-04-11.
 | Split | 30 System Failure, 31 Worlds Apart, 32 Cross Section, 33 Final Showdown, 34 In memory of Blake Hudson |
 | Extra and side stories | 35 Terraform, 36 In Love (club song), 37 Train Heist, 38 Train Conductor, 39 Kites, 40 Slopes of War, 41 Birthday Cake, 42 Mountain Hike, 43 Moon Market, 44 The Legend of the Sandfish, 45 The Prince (the notebook) |
 
-What this shows: each side story has its own piece, though it lasts only minutes; the first boss, the robot, the motorbike and the dance have their own too. A small world gets a full identity by one tune.
+What this shows: eight of the twelve side stories have their own piece, though they last only minutes (none is named after Farmlife, Gameshow, Collapsing Star and Space Escape); the first boss, the robot, the motorbike and the dance have their own too. A small world gets a full identity by one tune.
 
 ## 4. Music that changes with the play
 

@@ -83,7 +83,7 @@ P107° praises them "for parents, teachers or players with special needs" (trans
 | Inviting | through the Steam friends list, no second program | loved after the troubles with It Takes Two (P3°, P31°, P235°, P630°) |
 | Other machines | by EA friends list and account | works (P61); who is banned by EA is shut out (N377) |
 | Chapter list | every finished part and side story, fine steps | good for prizes (P960, P659, P624°) |
-| Save | alone, automatic, one line of progress | a few lost all (N311°, N326); no hand save (N464°) |
+| Save | alone, automatic, one line of progress | one lost all (N326), four more lost parts or start over each time (N311°, N871°, N409°, N982°); no hand save (N464°); on Steam the progress goes into the cloud (Steam news 2025-02-27) |
 | Achievements | Steam's own list, 20 | 02, section 9 |
 
 ## 6. Hands and body

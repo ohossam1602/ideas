@@ -19,7 +19,7 @@
 | 9 | Bosses all alike | 54 | 5 |
 | 10 | Homages felt as theft | at least 17 | not counted |
 | 11 | Unequal roles, false cooperation | 27 and 29 | 5 |
-| 12 | Crashes, lines that break, lost progress | 61, 27, 6 | 6 |
+| 12 | Crashes, lines that break, lost progress | 61, 27, 5 | 6 |
 | 13 | Buttons, aiming, camera, unfair hits | 65 | 21 |
 | 14 | The science-fiction worlds look alike | 43 | 7 |
 | 15 | Price too high for the length | 54 | 3 |
@@ -142,7 +142,7 @@
 
 ### 9. Bosses all alike
 
-**What exactly:** dodge, each uses the power once, hit, a button to finish; three times over. Rader takes up to half an hour.
+**What exactly:** dodge, each uses the power once, hit, a button to finish; three times over. Rader takes up to half an hour, must be beaten three times (N902, N545°, N314°), and if both die his whole bar is full again (N84°, N902).
 
 **How often:** 54 of 998.
 
@@ -182,9 +182,11 @@
 
 ### 12. Crashes, lines that break, lost progress
 
-**What exactly:** crash at the start or in the middle; very few pictures a second in the last third; the line breaks; in six cases everything is gone.
+**What exactly:** crash at the start or in the middle; very few pictures a second in the last third; the line breaks; one player lost everything after 14 hours (N326), one a finished chapter twice (N311°), one was thrown back to the same place five times or more (N871°), and two say they start over each time they come back (N409°, N982°).
 
-**How often:** 61 technique, 27 line, 6 progress; 50 positive reviews praise the smooth running.
+**How often:** 61 technique, 27 line, 5 progress; 50 positive reviews praise the smooth running.
+
+**Bugs that stop the pair:** at the start of Rush Hour Zoe can't catch the hook, still not mended in September 2026 (N864); the motorbike scene hangs at times (N802°); a flower planted in the wrong colour in the Moon Market can't be changed back, and in the fight with Dark Mio one stays stuck in the enemy's view if the ball is destroyed (N884°, October 2026; loading the last save point helps).
 
 **Why:** two full pictures at once, and the last chapter draws two worlds for each. The pair stops when one machine stops.
 
@@ -296,7 +298,7 @@
 
 Six in ten had played ten hours or more, so most of them saw nearly everything and still say no. Reasons named for stopping early: the start is dull (point 8), it crashes (point 12), sickness (16), a missing language (19), a partner who can't keep up (6), insects (N825°). Reasons for stopping late: tired of jumping (3), the dragon chapter and the two inner worlds (7). Only 27.9 % of the owners have the achievement for the end of the story (Steam, 2026-12-25).
 
-**Did updates make it worse?** No review says so. The one update with a list (2025-03-17) only repairs. What did change is the comparison: the later a review was written, the more often the writer had bought It Takes Two first (our impression, not counted), and the share of good reviews sinks from 98 to about 94 % (03, section 7).
+**Did updates make it worse?** One review of the 998 says so: "they censored the cursing arabic phone call" (N357, October 2025; N221° tells of the scene, in which somebody swears in Arabic). Our notes hold no maker's post about this change. The one update with a list (2025-03-17) only repairs. What did change is the comparison: the later a review was written, the more often the writer had bought It Takes Two first (our impression, not counted), and the share of good reviews sinks from 98 to about 94 % (03, section 7).
 
 ## What the refusals have in common
 

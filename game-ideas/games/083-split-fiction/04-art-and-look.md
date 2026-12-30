@@ -18,7 +18,7 @@ This is the best tool of the whole art and easy to copy.
 | Partner dot in the other half | pink | green | `027-neon-revenge-both-on-walls-partner-dots.jpg` |
 | Space armour, gun, shot | red | blue | `005-final-dawn-red-and-blue-guns.jpg` |
 | Legend clothes | red scarf | green coat, teal scarf | 001 |
-| Dragons | red-orange, winged | blue-grey, horned, armoured | 001, `003-dragon-realm-one-flies-one-climbs.jpg` |
+| Dragons | red-orange, winged | blue-grey, horned, armoured, with blue wings that stay folded | 001, `003-dragon-realm-one-flies-one-climbs.jpg` |
 | Animal shapes | blue ape with violet tail tip | brown tree man with green leaves | `008-hopes-of-spring-ape-and-tree.jpg` |
 | Teeth | red-white-blue hair (right half: see note) | green-yellow hair | `043-birthday-cake-two-teeth.jpg` |
 

@@ -7,7 +7,7 @@
 - **The sample** holds as many bad as good reviews, taken from ten equal periods, the most helpful ones first. On Steam only 3 of 100 are bad. So the counts show weight inside each group, never a share of all buyers.
 - **Counts** ("our tally") were made while reading (lists with every review number: `_work/tally-neg.md`, `_work/tally-pos.md`) and are lower limits. Word searches are named as such.
 - **Not trusted:** P108, P125°, P126, P434°, P483° and P640° describe scenes or functions nobody else knows and read as if written by a machine; nothing rests on them. P796 is quoted only as "one player says".
-- **Web pages:** none could be opened; the network of this computer refuses them. Twelve web searches were made on 30 December 2026. They show only titles and addresses; what comes from there is marked "search title".
+- **Web pages:** none could be opened; the network of this computer refuses them. Twelve web searches were made for the first version and six more for the first repair, all on 30 December 2026. They show only titles and addresses; what comes from there is marked "search title".
 - **Pictures:** 53 kept: 10 shop pictures and 43 public screenshots of players; the address of each stands in `images/index.md`. All were seen on overview sheets, unclear ones singly. Colour values in 04 were measured in these files.
 - **Memory:** what we only know in general was left out or marked "guess" or "own knowledge, not checked" (only in 10).
 
@@ -16,7 +16,7 @@
 | Subject | Best source here | Trust |
 |---|---|---|
 | Dates, sales, platforms, needs | Steam news and shop | high |
-| Names of chapters and levels | track list of 2025-04-11, search titles of walkthroughs, N10°, N884°, N559°, P56° | high for names, middle for the order in chapters 5 and 6 |
+| Names of chapters and levels | track list of 2025-04-11, search titles of walkthroughs, N10°, N884°, N559°, P56° | high for names, middle for the order in chapters 4, 5, 6 and 8 |
 | What one does in a level | players: N10°, N214, N527°, N884°, P56°, P64°, P68°, P71°, P121, P204°, P473°, P504°, P529°, P647°, P752°, P932°, P964° | good; single scenes rest on one or two people |
 | Rules (falling, saving, skipping) | N117°, N844°, P7°, P30, P212°, P235°, P659, P495° | good; contradictions are named in 01 |
 | Story | P235°, P659, P932°, N527°, N40°, P496°, N686, N748°, pictures 019, 024, 042 | good for the frame, thin for the wording |
@@ -42,9 +42,9 @@
 | 2024-12-13 | first announcement | 00 |
 | 2025-01-24 | road to the launch | 01 |
 | 2025-01-27 | side stories: what they are, game jams, way back through the portal | 02, 05 |
-| 2025-02-13 | who are Mio and Zoe | 02, 05 |
+| 2025-02-13 | who are Mio and Zoe; Zoe's sword on the dragon | 02, 05 |
 | 2025-02-20 | Friend's Pass, trial, cross-play | 01, 03 |
-| 2025-02-27 | PC needs, wide screens, helps, Steam Deck, no EA program | 03, 04, 07 |
+| 2025-02-27 | PC needs, wide screens, helps, Steam Deck, progress in the cloud, no EA program | 01, 03, 04, 07 |
 | 2025-03-03, 2025-03-06 | start times; start, trial until Mr. Hammer | 01 |
 | 2025-03-14 (two) | what critics say (only a film link); 2 million copies | 03 |
 | 2025-03-17 | update notes | 02 |
@@ -71,10 +71,10 @@ Of the walkthrough pages we noted the ending of the address, not always the whol
 
 | Page | What the title or address shows | Used for |
 |---|---|---|
-| sportskeeda.com, one page for each level (chapter 2: rush-hour, play-me-techno, hello-mr-hammer, streets-neon, parking-garage, the-getaway-car, big-city-life, flipped-cityscapes, gravity-bike, skyscraper-climb, head-of-the-crime-syndicate; chapter 3: underlands, lord-evergreen, heart-forest, mother-earth, walking-stick-doom, silly-monkey, halls-ice, the-ice-king; chapter 4: toxic-tumblers, factory-entrance, factory-exterior, infiltration, test-chambers, run-gun, the-overseer, the-escape; chapter 5: water-temple, dragon-riders-unite, the-dragon-slayer, craft-temple, royal-palace, treasure-temple, treasure-traitor, dragon-souls, into-storm, might-dragons, megalith-s-wrath; chapter 6: prison-courtyard, down-the-rabbit-hole, hydration-facility, waste-depot, cell-blocks, execution-area, the-prisoner; chapter 7: an-ominous-welcome, ghost-town, light-dark, spiritual-guides, mosaic-memories, the-hydra; chapter 8: a-warm-greeting, split-up, worlds-apart, cross-section) | names of all levels and their chapter | 02 |
+| sportskeeda.com, one page for each level (chapter 2: rush-hour, play-me-techno, hello-mr-hammer, streets-neon, parking-garage, the-getaway-car, big-city-life, flipped-cityscapes, gravity-bike, skyscraper-climb, head-of-the-crime-syndicate; chapter 3: underlands, lord-evergreen, heart-forest, mother-earth, walking-stick-doom, silly-monkey, halls-ice, the-ice-king; chapter 4: toxic-tumblers, factory-entrance, factory-exterior, infiltration, test-chambers, run-gun, the-overseer, the-escape; chapter 5: water-temple, dragon-riders-unite, the-dragon-slayer, craft-temple, royal-palace, treasure-temple, treasure-traitor, dragon-souls, into-storm, might-dragons, megalith-s-wrath; chapter 6: prison-courtyard, down-the-rabbit-hole, hydration-facility, waste-depot, cell-blocks, execution-area, the-prisoner; chapter 7: an-ominous-welcome, ghost-town, light-dark, spiritual-guides, mosaic-memories, the-hydra; chapter 8: a-warm-greeting, split-up, worlds-apart, cross-section) | names of levels and their chapter (not all: chapters 4, 6 and 8 have more, see deltiasgaming.com) | 02 |
 | sportskeeda.com ... list-main-quests-side-stories-split-fiction; all-side-missions-split-fiction | lists exist | 02 |
 | gamertweak.com/split-fiction-chapters-and-levels-list | list exists | 02 |
-| deltiasgaming.com (guides on single levels, on Rader; ranking of bosses and of side stories) | names | 02 |
+| deltiasgaming.com (guides on single levels, on Rader; ranking of bosses and of side stories; one page for each level of chapters 4 to 8. Beyond the names above: chapter 4 the-dropship, gun-upgrade, soaring-desperados, system-fail-safe-mode; chapter 5 a-serpentine-path; chapter 6 prison-ship, handy-drones, pinball-lock, maximum-security; chapter 8 a-new-perspective, face-to-face, outside-the-box, fight-a-god, final-showdown-rader-boss-fight; for chapter 7 no new name. Bosses: the-conductor, giant-crab-duck-demon. Page numbers 164487 Might of Dragons, 164680 Into the Storm, 164893 Megalith's Wrath, as seen by the checker. Also: all bench locations, all side story locations) | names; order of the end of chapter 5 | 02 |
 | powerpyx.com; dotesports.com; escapistmagazine.com; gameriv.com; vgtimes.com; ensigame.com; gaming.net; psnprofiles.com/guide/21784; bo3.gg | guides on side stories, places of the doors, number of chapters, trophies, hardest bosses | – |
 | nme.com ... length-chapters-3844126; nme.com ... reviews-3843724 | length, collected marks | – |
 | gamesradar.com | the game starts as the highest rated one of 2025 on Metacritic | 00, 03, 08 |
@@ -94,7 +94,7 @@ Of the walkthrough pages we noted the ending of the address, not always the whol
 | Press reviews and their marks | Metacritic, OpenCritic, the magazines above |
 | Age marks of Europe and America | pegi.info, esrb.org |
 | Date and differences of the Switch 2 version | Nintendo's shop, Nintendo Life |
-| Exact order of the levels in chapters 5 and 6; content of Freedom Fighters, Lord Evergreen, Craft Temple, Treasure Temple, Dragon Souls | the walkthrough pages in section 5 |
+| Exact order of the levels in chapters 4, 5, 6 and 8; content of Freedom Fighters, Lord Evergreen, The Dropship, Gun Upgrade, Soaring Desperados, System Fail Safe Mode, Craft Temple, Treasure Temple, Dragon Souls, Prison Ship, Handy Drones, Face-to-Face | the walkthrough pages in section 5 |
 | Places of the twelve doors and six benches, the lift code of the secret level | the same |
 | Button lists, pictures of the option menu | pcgamingwiki.com, the maker's help pages |
 | Pictures of chapter 8, of the notebook, the club, the motorbike and the menus | press kit, walkthroughs |
@@ -107,4 +107,4 @@ All: not found (web pages not reachable, 30 December 2026).
 
 ## 7. Pages needed
 
-If somebody can open pages later, these ten bring most: (1) the level list at gamertweak.com, (2) powerpyx.com on side stories and trophies, (3) the walkthrough of chapters 5, 6 and 8, (4) PCGamingWiki, (5) OpenCritic page 18192, (6) three press reviews with arguments, (7) the PEGI entry, (8) the maker's page on accessibility, (9) the Nintendo page of the Switch 2 version, (10) the wiki or Wikipedia article for the story and for the makers.
+If somebody can open pages later, these ten bring most: (1) the level list at gamertweak.com, (2) powerpyx.com on side stories and trophies, (3) the walkthrough of chapters 4, 5, 6 and 8 (deltiasgaming.com has one page for each level, and one each for all benches and all doors of the side stories), (4) PCGamingWiki, (5) OpenCritic page 18192, (6) three press reviews with arguments, (7) the PEGI entry, (8) the maker's page on accessibility, (9) the Nintendo page of the Switch 2 version, (10) the wiki or Wikipedia article for the story and for the makers.

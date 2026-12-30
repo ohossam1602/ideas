@@ -26,22 +26,22 @@
 
 The look and the story have higher numbers than some points above them. We put first what makes this game different from others and what a new game can use.
 
-**Which places are named?** Reviews in which the words stand (word search in ten languages over all 1,997 reviews; praise and blame together):
+**Which places are named?** Reviews that speak of the place, for better or worse (word search in more than ten languages over all 1,997 reviews; then every hit was read and only those kept that mean the place; the reviews not trusted, 12, section 1, are left out; good for "about", since a review that uses other words is missed):
 
 | Place | In positive | In negative |
 |---|---|---|
-| Farmlife with pigs and sausages | 56 | 29 |
-| Dragons | 49 | 26 |
-| Gameshow with the bomb, "Cold Potato" | 24 | 9 |
-| Moon Market with cats and potions | 23 | 23 |
-| Birthday Cake with the teeth | 15 | 12 |
-| Pinball | 14 | 8 |
-| Collapsing Star | 14 | 5 |
-| Telephone and robot test on the motorbike | 13 | 8 |
-| Monkey King's dance | 12 | 22 |
-| Notebook with drawings | 10 | 7 |
+| Farmlife with pigs and sausages | 42 | 31 |
+| Dragons (the whole of chapter 5) | 47 | 23 |
+| Birthday Cake with the teeth | 17 | 16 |
+| Gameshow with the bomb, "Cold Potato" | 18 | 8 |
+| Moon Market with cats and potions | 15 | 10 |
+| Telephone and robot test on the motorbike | 13 | 10 |
+| Monkey King's dance | 9 | 14 |
+| Pinball | 13 | 8 |
+| Notebook with drawings | 13 | 7 |
+| Collapsing Star | 13 | 6 |
 
-So a farm joke of a quarter of an hour is remembered more than any of the big worlds.
+So a farm joke of a quarter of an hour is remembered as often as the whole dragon chapter (73 and 70 reviews). The Monkey King is the only one of the ten that more people of the bad side name than of the good side.
 
 ## Players
 

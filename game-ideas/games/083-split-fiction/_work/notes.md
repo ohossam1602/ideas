@@ -275,3 +275,32 @@ Side stories: opposite genre rule (P1, N28°). ch2 fantasy: Legend of the Sandfi
 ## Unreliable (machine-written) reviews, not used for facts: P125 ("AI review series"), P434, P483, P640; P796 only as "a player claims".
 ## Tools of mine: _work/tmp/all.json (all reviews joined), ctx.py, show.py, count.py
 - UNRELIABLE too: P108 (goat wizard), P126 (cowboys): invented scenes. P121 good: Mio drives, Zoe's phone defuses a bomb.
+
+## First repair: NOT FINISHED (paused by the owner, 30 December 2026, 17:22 UTC)
+
+The repairer was stopped about seven minutes in, in the middle of its last steps, and wrote no report. The lead then compared the files with `tools/state/snap/083/` (the copy from before the repair) and changed nothing in the manual.
+
+**Text is in place, as far as the files show (not looked over since):**
+
+| Gap | Where it was changed |
+|---|---|
+| 1 missing levels of chapter 4, grenade launcher, doubt about the order | 02 (sections 1, 2, chapters 4 and 6, "not found" list), 12 |
+| 2 end of chapter 5, wings and sword of Zoe's dragon | 02 (chapter 5, section 5), 04, 12 |
+| 3 steps of chapter 8 | 02 (chapter 8) |
+| 4 last boss | 02 (section 5), 01 (section 7), 09 (bosses) |
+| 5 turning points and last sentence | 05, 02 (Hydra), images/index.md (019) |
+| 6 four side stories | 02 (section 3) |
+| 7 bomb, motorbike, Monkey King, data scene, fish | 02 (chapters 2 and 3), 01 (section on the telephone) |
+| 8 killing each other, cloud, Remote Play Together | 01 (sections on death, playing together, saving), 00, 02 |
+| 9 rule of the two composers | 06 (sections 2 and 3) |
+| 10 update that made it worse, lost progress | 09 (point 12 and "Did updates make it worse?"), 01 |
+| 11 counts of places | 08 (table and the sentence below it; more places were counted again than the report asked for) |
+| 12 side stories come from the other author | 02 (section 1), 01 (loops) |
+
+**Left for whoever goes on:**
+1. Nothing was tested after the last changes: read the changed sentences (`gm changes 083`) against their sources.
+2. 03, 10 and 11 were not touched. Look there for the same matters (numbers of places from 08, the last boss, saving, the last picture: 05 no longer teaches "no word").
+3. `gm quotes 083` shows 4 to look at: two right quotes tied to the wrong number (02), the sentence read from picture 019 and one translation (05).
+4. `gm check 083` said "The form is complete" after the stop, and all files are whole.
+5. Write the closing section of `checks/083-1.md` (one line for each gap), take the NOT FINISHED line away, then state `checking` and check round 2.
+- The repairer's scripts are `_work/tmp/fix02.py`, `fixrest.py`, `fix3.py` (all three have run); `_work/tmp/before/` holds the files from before.

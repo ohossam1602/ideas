@@ -13,7 +13,7 @@ Two people, always two, run, jump and swing side by side through worlds that two
 | Ten seconds | jump, dash, hook on, land; the game pulls the jump to the right spot (N47°, N454) |
 | One minute | reach a closed way, look at both halves of the screen, find the thing in your own colour, use the ability, let the other through, the other does the same for you (N250, N446, P550) |
 | Ten minutes | a new trick is shown safely, used three or four times, mixed with one more thing, then a chase or a small fight; perhaps a bench with a view or a door to a side story |
-| One hour | one or two levels and a boss or a side story of the other genre |
+| One hour | one or two levels and a boss or a side story from the other author |
 | Whole game | eight chapters: SF and fantasy in turns, then the head of each author, then both worlds at once (02) |
 
 ## 3. The first fifteen minutes, step by step
@@ -42,7 +42,7 @@ Minutes are estimates by us (guess), the order comes from players and the maker'
 | Grapple | a hook sign appears in one's own colour; press to swing | players miss a rail to slide on as in It Takes Two (N28°) |
 | Slide | long slopes with jumps and side steps | liked as "controlled speed" (P71°) |
 | Fall | long dives into the deep | liked (P71°) |
-| Hit or shoot | depends on the chapter | aim help can be set (N214, P293) |
+| Hit or shoot | depends on the chapter | aim help can be set (N214, P293). The weapons and tools also work against the partner: the two can hit and even kill each other (P497, N802°, P214, P278); since death costs nothing, this is a joke, not a loss |
 | Hold or hammer a button | to lift a shield, speed up or come back to life sooner (N384) | can be changed to "hold" (N575, P30) |
 
 Movement is praised as smooth and quick (P71°, P729) and blamed for doing too much by itself (N214, N13°, N56, N472).
@@ -87,7 +87,7 @@ The most important invention of the game. The picture is always split for both p
 | One reaches the next save point alone | the other appears there too | N250 |
 | One dies in a boss fight | comes back after some seconds; hammering a button makes it faster | N384, P659 |
 | Both are dead in a boss fight | back to the last mark on the boss's life bar, usually two to four per boss (N117°); one case: marks at 17/20 and 5/20, nothing between (N844°) | N844°, P495° |
-| Last boss | some say the whole bar starts anew (N84°); others don't mention it: not certain | N84° |
+| Last boss | both dead: the whole bar starts anew, whatever stage was reached. Two players say so (N84°, N902); P495° says of all bosses that a bitten bar never fills up again to 100 % | N84°, N902, P495° |
 | Same place fails again and again | the game quietly moves the pair on (one voice, P334°) | P334° |
 
 **No price:** no lives, no lost things. Effect: easy laughter (P575°, P690°), but for others no tension (N197, N171, N123: "just stand still and 90% of the bosses you win eventually").
@@ -122,7 +122,7 @@ Many say that Mio gets more and better toys, mostly from chapter 5 on: N33, N83�
 - No choice of difficulty (N116, N169, N963, N844°), only helps in the settings (07, section 4).
 - **For people who play a lot:** too easy; 121 of 998 negative reviews in our tally.
 - **For people who rarely play:** harder than It Takes Two; 81 negative reviews and at least 52 positive ones say so (tally). Steep places: run and gun in chapter 4 (N229), kites (N474°), Gameshow (P212°), Dragon Slayer (N844°), Hydra (N559°: three hours with a beginner), all driving and flying.
-- **With children:** seven to nine years old managed parts (P181, P94°, N855° gave up in chapter 3), thirteen was fine (P961°), a daughter played it 323 hours (P748). But blood, a beheading, pigs in the mincer and drilled teeth: P634° says no for small children; rated 15 in Korea (P634°). Official age marks: not found (web pages not reachable, 30 December 2026).
+- **With children:** seven to nine years old managed parts (P181, P94°, N855° gave up in chapter 3), thirteen was fine (P961°), a daughter played it 323 hours (P748). But blood, a beheading, pigs in the mincer and drilled teeth: P634° says no for small children; rated 15 in Korea (P634°); P418° has seen the labels Violence and Blood on the game's page at IGN. Official age marks: not found (web pages not reachable, 30 December 2026).
 - The pair counts more than the game: a big gap in skill is the most frequent cause of trouble (P442°, P562°, P684°, P212°).
 
 ## 11. Playing alone
@@ -141,6 +141,8 @@ There is no computer partner, no search for strangers, and one person can't star
 | Within Steam? | no EA program and no EA login; invitation through the friends list. Loved by many (P3°, P31°, P212°, P235°, P630°) | Steam news 2025-02-27 |
 | Achievements for the friend? | none, say N144, N419, P61, P235°, P633; P176 got some: not certain, most likely none | |
 | Family sharing? | the store lists it; one player used it until the pass was added to the same account, then only the trial opened (N269) | store, N269 |
+| Remote Play Together? | the store lists it (Steam's way to let a friend join a game for one sofa over the line: own knowledge, not checked); no player tells of it | store, 2026-12-25 |
+| Carry on on another machine? | on Steam yes: the progress goes into the cloud, for example from the PC to the Steam Deck and back | Steam news 2025-02-27; store |
 | Is the line stable? | mostly yes; 27 negative reviews tell of breaks or jumps in our tally; high delay hurts the dance (N599°), otherwise the timing is forgiving (P546) | |
 | Voice? | none in the game; stickers can be sent during films (P325°) | |
 
@@ -148,15 +150,15 @@ There is no computer partner, no search for strangers, and one person can't star
 
 - **Films** can be skipped (N214, N280, N400, P575°); the opening apparently not (N824, N887). Spoken lines on the way jump on when both press a key (P204°). The talk can be switched off (N117°, N190). The credits (13 to 15 minutes) can't be skipped (N177, N275°, N462).
 - **Hard places:** a help in the accessibility menu jumps to the next section (P212°, P7°, N855°). It works with very fine steps. Others did not find it or say it doesn't exist (N864, N718°, N939°): it is hidden too well.
-- **Playing again:** every finished part and side story can be started from a chapter list with fine steps (P30, P960, P659), so achievements need no second full run (P624°).
+- **Playing again:** every finished part and side story can be started from a chapter list with fine steps (P30, P960, P659), so achievements need no second full run (P624°). P235° found the steps too large: the running game saves often, the chapter list jumps only to bigger blocks.
 - **Changing roles:** by starting a chapter anew and choosing the other figure (P155°). The side of the screen can't be changed: Mio is always left (N553). This matters on a sofa, where Zoe's player may sit on the left.
-- **Saving:** automatic only; no save by hand (N464°). A few lost everything (N311°, N326).
+- **Saving:** automatic only; no save by hand (N464°). On Steam the progress goes into the cloud (section 12). One player lost everything after 14 hours (N326), one the same chapter twice (N311°), one was thrown back to the same place five times or more (N871°), two say they start over each time they come back (N409°, N982°).
 
 ## 14. Ten minutes that show the game: the motorbike
 
 1. Zoe and Mio flee from the police on one motorbike, over streets and house walls (P68°, P121).
 2. Mio steers between missiles (left half); in the right half Zoe sees only her hand and a telephone (P121, P336°).
-3. The telephone wants a number, then a code, then "Are you human?" with pictures and twisted letters (P336°, P355°, N937°).
+3. With the telephone Zoe must stop a bomb (P121, P204°, N232°). It wants a number, then a code, then "Are you human?" with pictures and twisted letters (P336°, P355°, N937°).
 4. Mio's player shouts for more speed, Zoe's player laughs and curses. If either fails, both start again a few seconds back.
 5. The joke works because the danger is real on the left and silly on the right, and because everybody knows such tests from daily life. Even people who dislike the game keep it as their best memory (N10°, N84°, N232°, N995°).
 

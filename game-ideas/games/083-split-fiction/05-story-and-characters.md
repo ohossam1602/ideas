@@ -28,9 +28,9 @@ Two unknown authors, Mio (science fiction) and Zoe (fantasy), hope for a contrac
 | Look | short dark hair, red and pink | red-blond hair, green |
 | Voice | Kaja Chan | Elsie Bennett |
 
-Sources: Steam news 2025-02-13 and 2025-03-20; P932°, N748°, P983° (twin), P235°; pictures 001, 024, 036. The first names are those of the director's daughters (Steam news 2025-02-13).
+Sources: Steam news 2025-02-13 and 2025-03-20; P932°, N748°, P983° (twin), P235°; pictures 001, 024, 036. Mio's father is Blake Hudson (019; track 34). The first names are those of the director's daughters (Steam news 2025-02-13).
 
-**Rader**, owner of the house. Twenty years of work in the machine (N538°). Wants ideas without the people. Promises Mio money for her father's treatment if she gives in (N527°). Gets more and more frantic, and at last steps into the machine himself as a self-made god (P752°, P68°).
+**Rader**, owner of the house. Twenty years of work in the machine (N538°). Wants ideas without the people. At first he acts worried and wants to get the two out; when they find out his plan he turns on them (N356°). Promises Mio money for her father's treatment if she gives in (N527°). Gets more and more frantic, and at last steps into the machine himself as a self-made god (P752°, P68°).
 
 **His staff and the other authors** are only at the edge. N95 and N263 miss other people to meet: "the lack of other characters for 99% of the run time" (N95).
 
@@ -45,20 +45,20 @@ Sources: Steam news 2025-02-13 and 2025-03-20; P932°, N748°, P983° (twin), P2
 | 3 Hopes of Spring | wake up the forest, stop the Ice King | Zoe enjoys, Mio hurries | first hints of the sister in Zoe's stories (N972 noticed them at once) |
 | 4 Final Dawn | break into a weapon factory; free a giant octopus | first real help | the octopus stands for Mio's father, tied to machines (N28°, N96°, P932°) |
 | 5 Dragon Realm | raise the last dragons, beat the evil one | they talk on benches, nearly friends; goodbye to the dragons (031) | loss and letting go |
-| 6 Isolation | escape from a prison in Mio's head | Zoe stands by her | Dark Mio: the hard self she built to need nobody (P932°, P752°) |
-| 7 The Hollow | through an underworld in Zoe's head | "I am your light" (P608° tells of a friend calling this; translated) | parents as a two-headed centipede (N96°); guilt as Hydra; at the end she meets Ella and her own young self (N686, P932°) |
-| 8 Split | Rader tears them apart, then fights both | each now walks alone in the other's kind of world and calls for her | none left; both are free |
+| 6 Isolation | escape from a prison in Mio's head | Zoe leads the fight and breaks Dark Mio; Mio takes her in her arms, and from this moment they are best friends (P71°, P68°) | Dark Mio: a robot version of herself, all anger, the hard self she built to need nobody (N314°, P68°, P932°, P752°) |
+| 7 The Hollow | through an underworld in Zoe's head | now Mio leads: in the belly of the Hydra Zoe falls to the ground, hurt, and Mio runs to her in warm white light (P71°); Zoe shoots the arrow of light, Mio calls "Let go!", meant for the arrow and for the guilt (P68°). P608° tells of a friend who kept calling that he was the light | parents as a two-headed centipede (N96°); guilt as Hydra; at the end she meets Ella, who tells her that it wasn't her fault, and her own young self (N686, N314°, P932°) |
+| 8 Split | Rader tears them apart, then fights both | each walks alone in her own kind of world (Zoe in fantasy, Mio in science fiction: P504°, P647°) until they see each other again | none left; both are free |
 | Epilogue | machine broken; Rader is taken away | friends | book at the grave |
 
 **The side stories are doors into childhood.** They are unfinished ideas from the authors' young years; a birthday cake with the name MIO and a glowing 5 (016), a notebook with a prince, pigs that want to fly. After each they talk about where the idea came from (Steam news 2025-01-27). N892 finds that these talks stay on the surface.
 
 ## 5. The end
 
-1. The machine is failing; Rader comes in and is beaten in a fight where the dividing line itself is the weapon.
+1. The machine is failing; Rader comes in as a self-made god ("See your maker!", P68°) and is beaten in a fight where the dividing line itself is the weapon. One must beat him three times; he throws the bosses of all earlier fights at the two (N902; 02, section 5).
 2. **Rader is arrested** (N40°, N266°); N28° recalls that by then his own board was about to send guards for him. What becomes of the firm, the staff and the other authors is not told, and many ask (P983°, who even missed the arrest).
 3. The two walk out through a park in autumn light (042).
-4. **Later:** Mio stands at the grave of her father and weeps (024). The stone reads "Loving Father", with the first name Blake as far as readable, April 1969 to December 2025 (019). Zoe hands her the first printed copy of the book "Split Fiction" by Mio Hudson and Zoe Foster. P496° cried together with a friend at this moment.
-5. **Last sentence** as players repeat it: "Only by being a friend can you have a friend" (P891°, P315°, P605°, translated in our words from Chinese).
+4. **Later:** Mio stands at the grave of her father and weeps (024). The stone reads "Loving Father", the name Hudson with the end of the first name (Blake: track 34 is called "In memory of Blake Hudson"), April 1969 to December 2025, and the last sentence of the game (019). Zoe hands her the first printed copy of the book "Split Fiction" by Mio Hudson and Zoe Foster. P496° cried together with a friend at this moment.
+5. **Last sentence:** "... only way to have a friend is to be one". It stands on the father's stone (readable in 019; the first word is cut off), and players repeat it (P891°, P315°).
 
 So the money for the father came too late or not at all, and no miracle saves him. The game says this only in a picture. That is brave and quiet; but it comes after a very loud last fight and lasts two or three minutes (guess).
 
@@ -111,5 +111,5 @@ The two stay friends. A few players wish for a kiss or a couple (tally 4 negativ
 4. Two hidden stories need equal room: tell them in turns, not one after the other.
 5. One quiet minute after every loud one; benches are perfect for it.
 6. Let the villain be right about one thing.
-7. Keep the last picture: no word, a book, a stone, two people.
+7. Keep the last picture: a book, two people, a stone with one sentence on it.
 8. If the figures are makers of something (authors, cooks, builders), show the work so well that the player would buy it.
