@@ -4,7 +4,7 @@ How to read this file: N and P numbers are players' reviews on Steam (N = does n
 
 ## 1. The whole game at a glance
 
-- **8 chapters, 12 optional side stories, 1 secret level.** "There are eight chapters across Split Fiction with four of them having optional levels known as Side Stories", three in each (P1; the count of twelve also P41°, P529°). Another player counts "two prologues, seven main parts and twelve side stories, plus a hidden level" (P975°, translated); that is the same number if the two openings together make chapter 1.
+- **8 chapters, 12 optional side stories, 1 secret level.** P1 counts eight chapters and says that four of them hold three side stories each; the total of twelve is also given by P41° and P529°. Another player counts "two prologues, seven main parts and twelve side stories, plus a hidden level" (P975°, translated); that is the same number if the two openings together make chapter 1.
 - **The worlds take turns:** one science-fiction world from Mio's stories, one fantasy world from Zoe's, and so on (P344°, N15°). In chapter 8 both exist at once.
 - **A side story always has the other genre:** a fantasy door in a science-fiction chapter and the other way round (P1, N28°, P876).
 - **No side stories in the last three chapters** (N10°): they end after about 60 to 70 % of the game (P482), which players noticed and regretted (P587).
@@ -21,7 +21,7 @@ How to read this file: N and P numbers are players' reviews on Steam (N = does n
 | 7 | The Hollow | Fantasy, Zoe's own mind | shining owl: light and walkable light plates | hanging fish with tentacles: pulls things | none | the Hydra |
 | 8 | Split | both at once | cross and change the two worlds | cross and change the two worlds | none | Rader in many stages |
 
-Sources of the table: chapter and level names from the soundtrack list, whose tracks 02 to 33 run in the order of the story (Steam news, 2025-04-11), from the search titles (12-sources.md, section 5) and from N10°, N884°, N559° and P56°, who name chapters by number; abilities from N10°, N83°, N442°, N299, N614, N735, P71°, P473° and the Steam news of 2025-02-13.
+Sources of the table: chapter and level names from the soundtrack list, whose tracks 02 to 33 run in the order of the story (Steam news, 2025-04-11), from the search titles (12-sources.md, section 5) and from N10°, N884°, N559° and P56°, who name chapters by number; abilities from N10°, N83°, N442, N299, N614, N735, P71°, P473° and the Steam news of 2025-02-13.
 
 ## 2. The chapters one by one
 
@@ -48,7 +48,7 @@ The order of the levels inside a chapter is given as far as the soundtrack list,
 |---|---|---|---|---|
 | Rush Hour | cross a street of flying cars; Zoe hooks on with the gravity whip (N864) | each clears the way for the other: gravity path for Mio, whip points for Zoe | the abilities | 030 |
 | Play Me Techno | night club with a heavy beat (Steam news 2025-04-11) | walk through a crowd and to the first boss | music as part of the place | none |
-| Hello Mr. Hammer | first boss, a hammer man full of hammer jokes (N729) | dodge, then use both abilities on him (P545° of the general boss pattern: section 5) | first boss; here the free trial ends (Steam news 2025-02-20) | none |
+| Hello Mr. Hammer | first boss, a hammer man full of hammer jokes (N729) | dodge, then use both abilities on him (general boss pattern: section 5) | first boss; here the free trial ends (Steam news 2025-02-20) | none |
 | Streets of Neon | on foot through the lower city | open each other's gates | painted walls, station, sliding on rails between trains (N744°) | 027, 044 |
 | Parking Garage | the robot Parking Attendant wants unpaid parking tickets and throws hover cars (store text; N729, N527°) | dodge cars and throw them back (the throwing is a guess from Zoe's ability) | comic boss out of Mio's daily trouble (N197) | none |
 | The Getaway Car | flight in a car, police behind (N527°); up and down are inverted while it lasts (N113) | one drives, one helps (N113) | first vehicle | none |
@@ -58,38 +58,38 @@ The order of the levels inside a chapter is given as far as the soundtrack list,
 | Skyscraper Climb | up the outside of a tower | gravity walls and whip points in turns | height | 002 |
 | Head of the Crime Syndicate | last boss, a woman who leads the gang (N729) | section 5 | end of the first big world | 050 |
 
-**What players say.** "At first it looks promising with cyber ninjas mission full of action and drive" (N442°). Changing gravity among the cars makes some lose their way (N10°).
+**What players say.** "At first it looks promising with cyber ninjas mission full of action and drive" (N442). Changing gravity among the cars makes some lose their way (N10°).
 
 ### Chapter 3: Hopes of Spring (shape changers)
 
 **Place.** An enchanted forest that freezes: bright green glades, then red leaves on blue trees, then a pink and white palace of ice (pictures 008, 013, 021, 026, 029, 037, 052).
 
-**The two abilities.** Each has two animal or nature shapes beside the human one and changes at any time. Mio: a big ape that smashes and climbs, and an otter that swims (Steam news 2025-04-11: "Otter and Fairy dream team"; N884°). Zoe: a small flying fairy and a walking tree that can pull and grow plants (N10°, P64°).
+**The two abilities.** Each has two animal or nature shapes beside the human one and changes at any time. Mio: a big ape that smashes and climbs, and an otter that swims (Steam news 2025-04-11 speaks of an "Otter and Fairy dream team"; also N884°). Zoe: a small flying fairy and a walking tree that can pull and grow plants (N10°, P64°).
 
 | Level | What the two do | What they must do together | New here | Picture |
 |---|---|---|---|---|
 | The Underlands | first steps in the new shapes, partly under water | Zoe makes water plants grow so that Mio as otter can hide from a big biting fish (P68°) | hiding | 008, 021 |
 | Lord Evergreen | meeting with a lord of the wood (name from the search titles) | details not found | | none |
-| Heart of the Forest | one player steers the will of the forest while the other walks through it: "excellent" for N10° | one is the world, one is the figure | the asymmetric form "one moves the figure, one moves the surroundings" (P71°) | none |
+| Heart of the Forest | one player steers the will of the forest while the other walks through it: "excellent" for N10° | one is the world, one is the figure | the uneven form in which one moves the figure and the other the surroundings (P71° names it as one of three kinds of cooperation) | none |
 | Mother Earth | Zoe becomes Mother Earth and moves mechanisms to let Mio through (P473°) | constant calling: "now", "wait" | the same idea, bigger | none |
 | Walking Stick of Doom | ride on or fight around a giant walking thing; the makers later improved its help texts (Steam update 2025-03-17) | details not found | big machine or creature that both serve (guess from the name) | none |
 | Silly Monkeys | cheeky monkeys throw dirt (N802°); then the Monkey King asks for a dance: copy his moves | both dance; about ten minutes (N7°) | copying game without music help (P759°) | 041 |
 | Halls of Ice | snow, ice and a pushing puzzle that N6° calls the hardest thinking task of the game; a door lock (N10°, N45) | push blocks from two sides | the only block puzzle | 013, 026 |
 | The Ice King | the king who wants to cover the world in ice (N537) is a small cat: "Pet me or die" (P348°, translated), "Slay" (N729) | section 5 | the frightening boss is a joke | 023, 029, 052 |
 
-**What players say.** Many call this the first chapter that feels like real cooperation (N774, P473°). The Monkey King divides them: "The Monkey King's dance goes on and on" is the sense of N6°, N7°, N319°, N599° and N939°; P1 names it among the best surprises.
+**What players say.** Many call this the first chapter that feels like real cooperation (N774, P473°). The Monkey King divides them: too long and dull for N6°, N7° and N319°, impossible to skip for N939°, unplayable with a slow line for N599°; P1 names it among the best surprises.
 
 ### Chapter 4: Final Dawn (space soldiers)
 
 **Place.** Green poisoned industrial halls, a weapons factory, laboratories, then the open sea (pictures 005, 045).
 
-**The two abilities.** Both have the same kind of gun, one red, one blue: "Red gun shoots red target, and blue gun shoots blue target" (N56). Later both get jetpacks (N537, N10°). It is the only chapter where the two are the same, and N442° names this as a fault.
+**The two abilities.** Both have the same kind of gun, one red, one blue: "Red gun shoots red target, and blue gun shoots blue target" (N56). Later both get jetpacks (N537, N10°). It is the only chapter where the two are the same, and N442 names this as a fault.
 
 | Level | What the two do | What they must do together | New here | Picture |
 |---|---|---|---|---|
 | Toxic Tumblers | cross poisoned ground; one holds a shield against the acid rain (N10°) | walk close together under the shield | shelter that moves | none |
 | Factory Entrance, Factory Exterior | shoot robots with coloured shields (N56) | call colours; each can only hurt their own | colour duty | 005 |
-| Infiltration | sneak in; laser beams that both must step through (N6°); a cardboard box as in Metal Gear (P218, P997°) | timing | stealth jokes | none |
+| Infiltration | sneak in; laser beams that both must step through (N6°); a box to hide in as in Metal Gear (P997°; P44° too; the level is a guess) | timing | stealth jokes | none |
 | Test Chamber | rooms that turn like a cube, Portal joke with the cake (P230°, P69°) | one turns or stands on switches, the other goes on (guess from the Portal likeness) | room as puzzle | none |
 | Run & Gun | side view, shooting and jumping as in Contra and Mega Man, with jetpacks (N10°, N884°) | cover both heights | the hardest shooting: "random difficulty spikes, particularly in chapter 4 run and gun sections" (N229) | none |
 | The Overseer | boss of the factory; a boss in old arcade style comes in this part (N28°) | section 5 | | none |
@@ -101,7 +101,7 @@ The order of the levels inside a chapter is given as far as the soundtrack list,
 
 **Place.** Green rock towers, broken bridges, temples, a palace, a treasure hall, floating rocks in evening light (pictures 001, 003, 004, 031, 032, 033, 039, 046, 047, 051).
 
-**The two abilities.** Each raises a dragon. As babies the dragons ride in backpacks: Mio's bag is open so that the wings can spread, Zoe's bag has a hole for the tail (P204°, picture 051). They grow three times or so (number not found) until one can ride them; the growth changes the size of the levels more than the play (N10°). Mio's dragon glides, flies and spits acid; Zoe's dragon climbs ivy and rolls into things (N83°, N214, N442°).
+**The two abilities.** Each raises a dragon. As babies the dragons ride in backpacks: Mio's bag is open so that the wings can spread, Zoe's bag has a hole for the tail (P204°, picture 051). They grow three times or so (number not found) until one can ride them; the growth changes the size of the levels more than the play (N10°). Mio's dragon glides, flies and spits acid; Zoe's dragon climbs ivy and rolls into things (N83°, N214, N442).
 
 | Level (order inside the chapter only partly proven) | What the two do | What they must do together | Picture |
 |---|---|---|---|
@@ -118,7 +118,7 @@ The order of the levels inside a chapter is given as far as the soundtrack list,
 | Might of Dragons | both on their dragons against the evil dragon who destroys the land (N537); Mio swings a big sword from the saddle (P68°) | section 5 | 047 |
 | Farewell | the two dragons fly off; the authors look after them | quiet end | 031, 033 |
 
-**What players say.** The most loved creatures and the most criticised difference: "That's what you get for the dragon of Zoe... somersault?" is the sense of N83°; N442° "spent 3 hours rolling as a dragon"; P704 and P624° loved the dragons most. Length and sameness of the chapter: N10°, N6°.
+**What players say.** The most loved creatures and the most criticised difference: N83° mocks that Mio's dragon flies and spits acid while Zoe's can only somersault; N442 "spent 3 hours rolling as a dragon"; P704 and P624° loved the dragons most. Length and sameness of the chapter: N10°, N6°.
 
 ### Chapter 6: Isolation (Mio's own mind)
 
@@ -133,11 +133,11 @@ The order of the levels inside a chapter is given as far as the soundtrack list,
 | Hydration Facility | water: Mio as a boat carries Zoe (P473°) | one carries, one jumps | none |
 | Waste Depot | rubbish machines and lasers | rotating rods: a puzzle one does not see through at once (N10°) | none |
 | Cell Blocks, Maximum Security | sneaking and hacking; one player shoots with a long-range gun to protect the other (N10°) | watcher and runner | none |
-| Pinball | one player is the ball, the other the flippers: "one controls the ball, the other the surroundings" (P158) | N10°, N299, P473°, P647° and many more name it the best idea before the end | 007 |
+| Pinball | one player is the ball, the other works the flippers and the machine around it: "my girlfriend controlled the ball and I controlled the environment" (P158; picture 007) | N10°, N299, P473°, P647° and many more name it the best idea before the end | 007 |
 | Execution Area | an arena with a giant robot (picture 025, guess) | section 5 | 025 |
 | The Prisoner, Dark Mio | first the machine, then Mio's own dark self (P752°) | section 5 | none |
 
-**What players say.** From here on there are no side stories (N10°). Mio's player has several toys, Zoe's one: "I just sit while the other player plays the game" (N735).
+**What players say.** From here on there are no side stories (N10°). Mio's player has several toys, Zoe's one: "literally i just sit while the other player plays the game" (N735).
 
 ### Chapter 7: The Hollow (Zoe's own mind)
 
@@ -149,11 +149,11 @@ The order of the levels inside a chapter is given as far as the soundtrack list,
 |---|---|---|---|
 | An Ominous Welcome | arrival; cold and without colour | stay in the light | 017 |
 | Ghost Town | ghosts that must be made harmless in time (N15°) | one lights, one acts | none |
-| Light in the Dark | the two lose each other; "I am your light", a player's friend shouted and ran to find him (P608°, translated) | find each other | 053 |
+| Light in the Dark | the two lose each other; a player tells how the friend kept shouting that he is the light and searched for him (P608°) | find each other | 053 |
 | Spiritual Guides | the owl and the fish | light bridge and pull | 053 |
 | Mosaic of Memories | pictures of Zoe's family; a floor picture of a house (picture 017) | details not found | 017 |
 | The centipede | a stone centipede with two heads comes alive, is a friend, and then the two players are the centipede, one head each (P647°) | swing and climb over glowing rock: out of step means death (P813, N10°, N28°) | 049 |
-| The Hydra | a snake with many heads; running and jumping on it (N442°), into its belly (P71°), at last a shot of light into its heart (N314°) | section 5 | 011, 018 |
+| The Hydra | a snake with many heads; running and jumping on it (N442), into its belly (P71°), at last a shot of light into its heart (N314°) | section 5 | 011, 018 |
 
 **What players say.** The centipede is among the best-loved minutes of the game (N10°, N299, N611°, P647°) but is hard for people who fear insects (N593°, N825°; P647° screamed and laughed).
 
@@ -164,14 +164,14 @@ The order of the levels inside a chapter is given as far as the soundtrack list,
 | Level | What happens | Rule | Picture |
 |---|---|---|---|
 | System Failure (soundtrack), A Warm Greeting, Split Up | the calm start, each alone | the partner can be heard but not reached | none |
-| Worlds Apart | "Same place, two renderings": a plain post in science fiction is a springy mushroom in fantasy; empty space here is water to swim in there (P71°); one pushes a container in the other's world so that she can step on the mushroom (P504°) | each sees what the other needs | none |
+| Worlds Apart | one place is drawn twice: a plain post in science fiction is a springy mushroom in fantasy; empty space here is water to swim in there (P71°); one pushes a container in the other's world so that she can step on the mushroom (P504°) | each sees what the other needs | none |
 | Cross Section | the dividing line moves, tilts and turns; the two step across it into the other's picture; a war ship crosses the line and becomes a dragon (P504°, P529°) | the line is a door | none |
 | | two views of one place at once, one along and one across (P964°); at one time four pictures turn around each other: a pond of biting fish, a pond with lily leaves, a grinder, space ships (N844°) | attention | none |
 | | rain drops that are each a door (P967°) | | none |
 | Final Showdown | Rader enters the machine himself and fights in many stages (section 5); from outside the picture one player moves the world of the other (P932°) | everything learned about the line | none |
-| Epilogue | they walk out; later Zoe gives Mio the printed book at the grave of Mio's father (P496) | | 019, 024, 042 |
+| Epilogue | they walk out; later Zoe gives Mio the printed book at the grave of Mio's father (P496°) | | 019, 024, 042 |
 
-**What players say.** By far the most praised part, even by people who don't recommend the game (08-1; 47 negative reviews in our tally). Its fault is that it is short: "sadly too short, not nearly enough to play" (N884°, translated).
+**What players say.** By far the most praised part, even by people who don't recommend the game (08-2; 47 negative reviews in our tally). Its fault is that it is short: "sadly too short, not nearly enough to play" (N884°, translated).
 
 ## 3. The twelve side stories
 
@@ -179,25 +179,25 @@ A side story starts at a glowing door beside the path; the figures call it out (
 
 | Chapter | Side story | Genre | What the two do | Together or against each other | Picture | Liked or not |
 |---|---|---|---|---|---|---|
-| 2 | The Legend of the Sandfish | Fantasy (desert) | call and flee giant sand fish, slide a boat over the sand; big pots one can stand in (update 2025-03-17) | together | 010 | "wonder of Dune" for P69°; "ripoff" for N405 |
+| 2 | The Legend of the Sandfish | Fantasy (desert) | call and flee giant sand fish, slide a boat over the sand; big pots one can stand in (update 2025-03-17) | together | 010 | a joy for friends of the film Dune (P69°), a "dune ripoff" for N405 |
 | 2 | Farmlife | Fantasy (toy farm) | two pigs: one flies on rainbow farts, one stretches on a spring; at the end they go through the mincer and play on as sausages, roll, get ketchup and end as hot dogs (P582, P479°, P123, N590) | together | 006 | the most loved joke of the game (P621, P683, N82, N110°); too cruel for small children says P634°. Meat of pigs as a joke: not for ours, see section 11 |
 | 2 | Mountain Hike | Fantasy (northern giants) | walk and jump over a sleeping or walking giant's body and nose ring (N6°), "you just walk in a straight line" (N125) | together | none | least liked of the fantasy ones (N6°, N28°, N125) |
-| 3 | Train Heist | SF | wing-suit flight between two walls of parted sea and a train robbery (N53, P56°) | together | none | P1, P56° |
-| 3 | Gameshow | SF | a cruel TV show: throw a ticking bomb to each other through six rooms in a row (P212°) | together, exact | none | funniest or worst: P624° against P212° and N290°; achievement "Cold Potato" 1.8 % |
+| 3 | Train Heist | SF | wing-suit flight between two walls of parted sea and a train robbery (N53, P56°) | together | none | liked: P1, P56° |
+| 3 | Gameshow | SF | a cruel TV show: throw a ticking bomb to each other through six rooms in a row (P212°) | together, exact | none | funniest (P624°) or most hated (P212°, N290°); achievement "Cold Potato" 1.8 % |
 | 3 | Collapsing Star | SF | a station around a dying star; every few seconds it bursts and one must be in the shadow; it ends in a black hole (N73, P158, P68°) | together | 009, 040 | favourite sight of many (P218, P504°, P647°, P68°); P158 hated it |
 | 4 | Kites | Fantasy (floating islands) | fly kites through rings; miss one and the next is hardly possible (N474°); each ring is a save point (P590°) | together | none | the hardest fantasy side story (N474°, N629°, N944°, P680) |
 | 4 | Moon Market | Fantasy (night market of witches and cats) | the only place to stroll freely (N26, N280): mix potions, turn into things, make the partner a chair and sit on it, paint and find cats, plant flowers, light a Dark Souls fire (P64°, P204°, P473°, N884°) | together, no hurry | 020, 022, 028, 036, 048 | praised by both camps (N10°, N26, N84°, N884°, P708°). Magic: not for ours as it is, see section 11 |
-| 4 | Notebook (music title "The Prince") | Fantasy (pencil drawing) | figures drawn in pencil on lined paper; the unseen writer changes his mind, crosses out, draws again; later the drawing becomes solid (P64°, P204°, P473°) | together | none | most admired idea (P58°, P693°, P830°, P647°); "you only watch the writer perform" says N10° |
+| 4 | Notebook (music title "The Prince") | Fantasy (pencil drawing) | figures drawn in pencil on lined paper; the unseen writer changes his mind, crosses out, draws again; later the drawing becomes solid (P64°, P204°, P473°) | together | none | most admired idea (P58°, P693°, P830°, P647°); N10° finds that one only watches the writer perform |
 | 5 | Slopes of War | SF | snowboard down a mountain under fire, tricks for points (Steam news 2025-01-27, P807) | against each other | none | one of the few duels; points can be won by dying on purpose (N151) |
-| 5 | Space Escape | SF | walk weightless outside a station while the air runs out (P148, N53, P56°) | together | none | P41° for the silence; P148 "almost ran out of patience" |
-| 5 | Birthday Cake | Mio's childhood, candy land | two teeth with toothpaste hair fight sugar and a dentist (P828°, N53); the cake says "5 MIO" (picture 016) | together | 016, 043 | P828°, N28° ("I wished it were a main level"); drilled teeth scared a parent (P634°) |
+| 5 | Space Escape | SF | walk weightless outside a station while the air runs out (P148, N53, P56°) | together | none | P41° for the silence; P148 and partner nearly ran out of patience |
+| 5 | Birthday Cake | Mio's childhood, candy land | two teeth with toothpaste hair fight sugar and a dentist (P828°, N53); the cake says "5 MIO" (picture 016) | together | 016, 043 | P828°; N28° wished it were a main level; drilled teeth scared a parent (P634°) |
 
-How sure is the chapter of each? Proven by players: Moon Market in 4 (N884°), Notebook and Moon Market in the third world after the opening, Gameshow in the second (N10°), Train Heist inside a fantasy chapter (P1). The others follow from the rule "opposite genre, three each" and from what the guides' titles list; the exact doors were not found.
+How sure is the chapter of each? Proven by players: Moon Market in 4 (N884°), Notebook and Moon Market in the third world after the opening, Gameshow in the second (N10°), Train Heist inside a fantasy chapter (P1). The others follow from the rule (opposite genre, three in each) and from what the guides' titles list; the exact doors were not found.
 
 ## 4. The secret level: Laser Hell
 
 - Five rooms full of moving laser beams (P972: "the Secret Level with the 5 Laser Rooms"); one touch kills. It needs a special long jump (P251°).
-- It is reached from the start of the game by a hidden code in the lift of the publisher's house (search titles: "how to unlock ... Laser Hell"; the exact code was not opened and is **not found**).
+- It is reached from the start of the game by a hidden code in the lift of the publisher's house (search titles of guides on how to unlock it; the exact code stood on pages that could not be opened: **not found**).
 - It gives no achievement, and players are thankful for that (P251°). Two good friends reached room 1 together and room 2 alone (P251°). P459° gave up.
 - Who beats it gets a message from the head of the studio (P851°). The first pair was invited to Sweden to see the next game (search titles of PC Gamer, Kotaku, VGC and Shacknews, March 2025). Even some of the makers could hardly do it (search title PC Gamer).
 
@@ -217,7 +217,7 @@ How sure is the chapter of each? Proven by players: Moon Market in 4 (N884°), N
 | Megalith, evil dragon | 5 | melt with acid, ram by rolling; air battle at the end | N214, N53 |
 | Pinball boss, the Prisoner | 6 | one inside, one outside the machine | P473° |
 | Dark Mio | 6 | comes straight after; one player sees through the enemy's eyes and steers from there (N884°, P486°); in the last push the screen asks both to hammer the button, but Mio is on the enemy's side, so Mio's player must stop. Many died again and again before they saw it (P752°, N305°) | |
-| Hydra | 7 | run and jump on it, many heads; light arrow into the heart; Zoe's sister says she must forgive herself | N442°, N314° |
+| Hydra | 7 | run and jump on it, many heads; light arrow into the heart; Zoe's sister says she must forgive herself | N442, N314° |
 | Rader | 8 | five to seven stages (N356° five, N365° seven), up to thirty minutes (N580); three weapons that feel alike, among them a rotating gun and a sword (N760); the split of the picture changes all the time; some say that the whole bar starts again when both die (N84°) | |
 
 ## 6. Kinds of play in the game

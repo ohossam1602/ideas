@@ -267,3 +267,4 @@ Side stories: opposite genre rule (P1, N28°). ch2 fantasy: Legend of the Sandfi
 ## Web searches (12 used, 2026-12-30, titles and addresses only, no page opened) -> list in 12-sources.md
 ## Unreliable (machine-written) reviews, not used for facts: P125 ("AI review series"), P434, P483, P640; P796 only as "a player claims".
 ## Tools of mine: _work/tmp/all.json (all reviews joined), ctx.py, show.py, count.py
+- UNRELIABLE too: P108 (goat wizard), P126 (cowboys): invented scenes. P121 good: Mio drives, Zoe's phone defuses a bomb.
