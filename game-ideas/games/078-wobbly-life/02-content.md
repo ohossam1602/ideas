@@ -42,7 +42,7 @@ Wobbly Island is one connected land with a snow mountain in the middle, sea roun
 | **Caves** | Flower cave, crystal cave, pond cave (platforms, one direction), golf cave (from the golf course), jungle cave with three or more puzzles, cave maze with a ball. Each has gems or pieces for the museum |
 | **Ice Cave** | Very slippery; slides for a fast way down; own museum collection |
 | **Laboratory in the mountain** | Test rooms, science machine job, shrinking machine with the giant hamster, rocket books, a sneaking part with robots ("space sneaking robot level", N407), a note on climate change (P26) |
-| **Sewers** | Four parts, entered through manholes in village, Paradise Island and elsewhere. Valves, frog jumps over rising water, water machines, monsters. The fourth is the hated one (N388, N422, N764) |
+| **Sewers** | Four parts, entered through manholes in village, Paradise Island and elsewhere. Valves, frog jumps over rising water, monsters. The fourth is the hated one (N388, N422, N764) |
 | **Dream world** | Reached by lying down in the "Sleepy Sleeper 3000" at Pine Design Furniture. Cloud land and the castle of the Sleep King (`5`) |
 | **Haunted House** | Named in a patch note of 0.9.2; ghost pet belongs to another place. Content: not found |
 
@@ -107,7 +107,7 @@ Announced as wishes only, not in the game: police work, prison, shop owner, bank
 
 | Thing | Detail |
 |---|---|
-| **Races** | Kart, dock, city (one lap since 0.3.0), jet ski, biplane through rings, to Farm Island (0.6.6), hoverboard, space race (flag on the map in space) |
+| **Races** | Kart, dock, city (one lap since 0.3.0), jet ski, biplane through rings, to Farm Island (0.6.6), hoverboard, a race in space (guess by the chequered flag on the map in a picture) |
 | **Sport** | Golf with own balls and clubs, football with goals, hockey and air hockey, bowling (pins must be set and balls fetched by hand, N30, P805), tennis court at a mansion |
 | **Play** | Swings, slides, trampolines, bouncy castles large and small, hot tubs, paddling pools, inflatables, showers, fireworks machines, musical instruments, treadmill, rides |
 | **Travel** | Train, subway, bus, zip lines; **parachute travel**: four places of "Perfect Parachutes" fly you for a fee over a place you choose (0.9.1); wormhole gates in space (guess by the picture) |
@@ -123,7 +123,7 @@ About a hundred jobs and missions by the store; named in the sources:
 | **Aliens' pizza** | Pizza job at midnight | Jetpack and alien suit |
 | **Flying saucer** | Find UFO parts; listen to beeps at telescopes | UFO, UFEgg. The beeps have no picture for the deaf (P281) |
 | **Ancient Trials** (0.7.5) | Help the archaeologists behind the door | Hoverboard, armour |
-| **Sword in the river°** | Only in a thunderstorm the sword can be pulled in the jungle river; carry it over half the map | Knight things. Lightning can destroy it on the way (N154, N504, P847) |
+| **Sword in the river°** | Only in a thunderstorm the sword can be pulled in the jungle river; carry it over half the map | A prize of the knight kind (guess). Lightning can destroy it on the way (N154, N504, P847) |
 | **Ghost pet°** | Two pearls, blue and green, from temple and cave to a secret place in the mine before the mine clock ends | Ghost. Fail once: both pearls gone (N354) |
 | **Detective Buck** (0.8.0; two more in 0.9.1) | Cases at the police station: lost sandwich, cat, cheese and others. One case a day | Praised by N560. Players hang in the third case, a cat that nobody finds under the trees (N661), and in the cheese case (P757) |
 | **Lost Sandwich, Desert Island** | Named in patch notes | - |
@@ -132,7 +132,7 @@ About a hundred jobs and missions by the store; named in the sources:
 | **Sleepy Sleeper 3000** | Dream world, section 5 | sofa car, cloud outfit or moon boots |
 | **Deep in the Sewers** (0.9.4) | Main mission in four sewers; favour for Louie, a "delicious (but toxic) recipe" | Sewer Monster outfit |
 | **Rocket science in the jungle** (0.9.4) | Help the engineers | Rocket outfit; N440 calls it luck; day count mended in 1.2 |
-| **Observatory** | Glasses, stars | - |
+| **Observatory** | No mission proven: on a clear night one looks at the stars (news, 2021-11-18) | - |
 | **Giant crab** | A giant dancing crab (P297, P889) | detail not found |
 | **Crystal animal°** | Jumping course without check-points (N752) | detail not found |
 | **Old man's boot** | Marina (P579) | - |
@@ -150,7 +150,7 @@ Told by N697 and N459; the words are ours.
    - Picture puzzle; pieces snap in at wrong places too.
 5. For the **sofa car** go up once more with a light bulb.
 
-No check-points between the parts (N367). Many of the angriest reviews of the game are about this hour.
+No check-points between the parts (N367). Many of the angriest reviews of the game are about this mission.
 
 ## 6. Missions in space (1.0)
 
@@ -182,7 +182,7 @@ Many go on only the next day, and much of the time is flying to somebody and bac
 | **Snowmen** (winter) | every 10 crushed | winter clothes |
 | **Toxic barrels** | counted since 0.4.5 | not found |
 
-**Pieces that come only out of treasure maps** (by luck): crown, fossils (one a trilobite), wheel, dinosaur leg, spear (city); jungle: ancient mask and five more; mountain: bone and others; clubs and necklaces of cave people, dinosaur dung, uranium with "less than 1 %" (N688, N726, N799, N814, P847, P917). Players count between 10 (P797) and 15 (N577) such pieces.
+**Pieces that come only out of treasure maps** (by luck): **city:** crown, fossil, wheel, dinosaur leg, spear; **jungle:** six, one of them the ancient mask; **mountain in the north:** five, among them a bone (all by N688 and N799). Place not told: a trilobite (N814), clubs and necklaces of cave people, dinosaur dung (N726), a piece with uranium whose chance is under 1 % by P917. Players count between 10 (P797) and 15 (N577) such pieces.
 
 **How the detector works:** hold it, walk in the red circle, beeps get faster; since 0.7.6 a light and since 0.9.1 a shake of the pad say the same. Dig with key 2 or d-pad left. Harder maps have a better chance.
 
@@ -192,9 +192,9 @@ Many go on only the next day, and much of the time is flying to somebody and bac
 
 | Group | Names found |
 |---|---|
-| Work | Pizza van, ambulance, fire engine, garbage truck, taxi, newspaper van, ice-cream truck, lorry with trunk, forklift, tractor, plough and seeder trailers, combine harvester, water balloon tank, building machines, rubble machines |
+| Work | Pizza van, ambulance, fire engine, garbage truck, taxi, newspaper van, ice-cream truck, lorry with trunk, forklift, tractor, plough and seeder trailers, combine harvester, water balloon tank, vehicles for building and demolition (not named) |
 | Road | Estate car, pick-up, jeep, sports car, monster truck, bus, camper van (enter inside), quad, scooter, motor chopper (won, not bought), go-kart, lawnmower, Formula Wobbly (sandbox racetrack) |
-| Odd | Jelly Car, sofa car, caveman car, tomato cannon, rocket car, rocket dragster, toxic car, rocket bike (sandbox since 1.2), space hopper, hamster ball, bouncy ball, bob sled, shopping cart |
+| Odd | Jelly Car, sofa car, caveman car, tomato cannon, rocket car, rocket dragster, rocket bike (sandbox since 1.2), space hopper, hamster ball, bouncy ball, bob sled, shopping cart |
 | Rail | Train, subway, roller coaster |
 | Air | Biplane, sea plane, jet, helicopters small and big, hot-air balloon, glider, hoverboard, UFO, UFEgg, weather drone, parachute |
 | Water | Jet ski, speedboat, yacht, Super Yacht, tugboat, large and small fishing boat, hovercraft, bumper boat |
@@ -224,7 +224,7 @@ Bought in the pet shop or first found, then still paid for (N661, N705). Up to t
 
 | Pets named |
 |---|
-| Dog, big cat (own move since 0.8.1), parrot, penguin, snail, SpiderBurger (burger on legs), dinosaur, golf ball, snake, frog (new model 0.9.5), Gemmy, Gnome, Hedgehog, Outlet Monster (four winners of a contest), ghost, trash monster, "Doktor Auge" (a fish that costs $1,000, N223), five space pets (title only) |
+| Dog, big cat (own move since 0.8.1), parrot, snail, SpiderBurger (burger on legs), dinosaur, golf ball, snake, frog (new model 0.9.5), Gemmy, Gnome, Hedgehog, Outlet Monster (four winners of a contest), ghost, trash monster, "Doktor Auge" (a fish that costs $1,000, N223), five space pets (title only) |
 
 The **Unspeakable** pet, a guest figure after a YouTuber (guess), was exchanged for a plain frog; buyers were angry (N548, P737). You can lay a pet into a bed at home or at grandma's so that it does not follow (makers' answer to N29).
 
@@ -271,7 +271,7 @@ Lists for 0.6.0, 0.7.0, 0.8.0, 0.9.1 and 0.9.6 are cut off or were never given.
 
 ## 12. Props
 
-Prop shops since 0.5.5: food, fruit, coffee and cake, fast food, meat and others. Clothes are sold in six different shops (news, 2022-08-03). Toys in the world: toy helicopter, rocking horse, horse on a stick (0.2.0), surfboards and hatching sea turtles as decoration on Paradise Island (0.7.5, 0.7.6), swimming rings, trampolines. Other objects: fire extinguisher (flies like a rocket, P359), oxygen bottle, TNT, bombs, balloons, buckets, sofas, televisions, instruments, inflatables, candy canes, telescope, torches. Bombs from the ground do not all explode: one museum piece looks like a bomb and does not (P235).
+Prop shops since 0.5.5: food, fruit, coffee and cake, fast food, meat and others. Clothes are sold in six different shops (news, 2022-08-03). Toys in the world: toy helicopter, rocking horse, horse on a stick (0.2.0), surfboards and hatching sea turtles as decoration on Paradise Island (0.7.5, 0.7.6), swimming rings, trampolines. Other objects: fire extinguisher (flies like a rocket, P359), TNT and bombs, balloons, buckets, sofas and beds, instruments, inflatables, candy canes, telescopes. Bombs from the ground do not all explode: one museum piece looks like a bomb and does not (P235).
 
 ## 13. Achievements
 

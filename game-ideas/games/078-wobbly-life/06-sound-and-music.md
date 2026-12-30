@@ -21,7 +21,7 @@ No recording could be listened to for this manual. Everything comes from the mak
 
 ## 2. Voices
 
-Figures do not speak words. They babble in small bubbling sounds; text stands in the box. For N652 this noise grates. No spoken language had to be translated, so 11 languages came with text alone.
+Figures do not speak words. They babble in small bubbling sounds; text stands in the box. P578 likes to listen to these noises and to the emotes; for N652 they grate, and there is no slider for them alone. No spoken language had to be translated, so 11 languages came with text alone.
 
 ## 3. Sounds of the world
 
@@ -38,13 +38,17 @@ Figures do not speak words. They babble in small bubbling sounds; text stands in
 | Cow hit by a car | was silent, got a sound | news, 2022-06-24 |
 | Rain on snow and earth | changes with the place | news, 2022-06-24 |
 | Vehicles, pets | own volume sliders since 0.5.0 | news, 2021-02-11 |
+| Train in the tunnel and when getting in and out, rocket car | faults in the sound mended | news, 2020-11-09, 2021-03-31, 2021-09-09 |
+| Eating | there is none; P419 wishes for one button with a bite sound that makes the food vanish | P419 |
+| Quiz on Wobbly TV | for P820 the question tune went on without end and the screen stayed blurred | P820 |
 
 ## 4. What players say
 
 | | Number | Voices |
 |---|---|---|
 | **Liked** | 16 of 998 positive writers in own words, 10 more in tick lists; one negative writer too (N275 "nice music") | "And the music? Fantastic!" (P480); "Peak Musik" (P693) |
-| **Not liked** | few | too loud at the start (P805); music "so bad" (N637); repeats too often (P389); none outside jobs (P633); babble (N652) |
+| **Sounds liked** | a few | "making every crash and bounce satisfying" (P713); fits the soft bodies (P404, P421, P443) |
+| **Not liked** | few | too much at once (N776: "overstimulating"); too loud at the start (P805); music "so bad" (N637); repeats too often (P389); none outside jobs (P633); babble (N652) |
 
 Music is rarely named: people laugh, shout and talk over it.
 
@@ -56,3 +60,5 @@ Music is rarely named: people laugh, shout and talk over it.
 4. **Quiet music for walking** with long pauses would fill the empty city (P633, `09`).
 5. Start soft: the first sound must not frighten.
 6. Babble voices save money and languages; offer a slider for them alone.
+7. **Crashes should sound soft** (pillow, wood, rubber), since the player hears hundreds an hour (idea of ours, not proven for this game).
+8. Offer a quiet mode for ears that are quickly tired: fewer sounds at once, no sudden loud ones (N776).

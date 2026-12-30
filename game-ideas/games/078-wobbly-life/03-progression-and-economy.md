@@ -52,7 +52,7 @@ The order is free. A player who wants to can walk to the temple in the first hou
 | Presents | cash or clothes | P281 |
 | Missions | mostly things instead of money; N661 complains about that | N661 |
 
-A table of pay for every job: not found. A job pays more when it is done better (`01`, section 9).
+A table of pay for every job: not found. A job pays more when it is done better (`01`, section 9). One player says that the same job done again and again pays less each time (P813); nobody else confirms it.
 
 ### What goes out
 

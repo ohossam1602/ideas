@@ -112,7 +112,7 @@
 
 **What exactly.** 47 fish and 10 to 15 museum pieces come by chance, with doubles without end; jobs pay little.
 **How often.** 40 of 861, share doubled; 20 positive writers too.
-**Why:** The long goals are chance and not skill. No help grows with the number of tries.
+**Why:** The long goals are chance and not skill. No help grows with the number of tries; N688, after a week on the maps, asks for exactly that ("pity timer").
 **Voices.** "completely random on whether you get a new artifact, junk or an artifact you already got" (P919). "3 hours and didnt get the artifact yet, guess it needs a decade." (N846). N665's hand hurt from fishing.
 **For a new game.** Every map leads to a missing piece; the way is the work. See `11`.
 

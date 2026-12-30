@@ -1,7 +1,7 @@
 # Notes: Wobbly Life (078)
 
 ## State
-- Files 00 to 12 written; last: `gm check`, own second reading.
+- Files 00 to 12 written, `gm check` without gaps, all quotes looked at, own second reading done (names without proof taken out of 02: penguin, toxic car, oxygen bottle).
 - Read: order, brief, lead notes, instructions, steam/store.md, achievements.md (cut: only 26 of 68 names), review-history.tsv, news.md whole (72 posts; long ones cut at ~4,000 signs by the collector, so ends of patch notes v1.0, 0.9.6, 0.9.5, 0.9.4, 0.9.1, 0.9.0, 0.8.0, 0.7.x, 0.6.0, 0.5.5 are missing).
 
 ## Facts from news.md (date = post)

@@ -16,7 +16,7 @@
 | 6 | Makers who go on giving | 201 (20 %) | - |
 | 7 | Laughter | 159 (16 %) | 6 r |
 | 8 | A fair price | 102 (10 %) | - |
-| 9 | The cute look | 99 (10 %) | 13 r |
+| 9 | The cute look | 99 (10 %) | 14 r |
 | 10 | "GTA for kids" | 87 (9 %) | 17 name GTA, mostly as a disappointed comparison |
 | 11 | Soft bodies and real things | 71 (7 %) | - |
 | 12 | Four on one screen | 54 (5 %) | - |
@@ -96,7 +96,7 @@ No press review could be opened, so this file holds players only.
 ### 9. The cute look
 
 **What exactly.** Round, bright, readable; dot eyes.
-**How often.** About 99 of 998; 13 negative writers praise it, 7 dislike it (N204, N458, N545, N791, N812, N860, N463).
+**How often.** About 99 of 998; 14 negative writers praise it, 7 dislike it (N204, N458, N545, N791, N812, N860, N463).
 **Why:** It is friendly to small children and does not disturb adults (P417). It runs on weak machines.
 **Voices.** "They're bright and bouncy and make you feel good." (P304, +163).
 **For a new game.** A calm, thick toy style is enough; put the effort into signs and light (`04`).

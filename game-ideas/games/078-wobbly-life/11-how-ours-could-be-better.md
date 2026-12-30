@@ -76,7 +76,7 @@ Answers 09-7 and 09-18. A code of three pictures (fish, boat, star) lets friends
 Answers 09-8. After a failed start the game opens with the lowest settings and says in one sentence what it did.
 
 ### 15. Search that rewards the way
-Answers 09-10. A map names the piece and gives three hints: a picture, a sound, a shadow. The work is reading the land and bringing the piece home. No doubles: what you have found once is not laid out again.
+Answers 09-10. A map names the piece and gives three hints: a picture, a sound, a shadow. The work is reading the land and bringing the piece home. No doubles: what you have found once is not laid out again. That goes further than the rising chance N688 asks for.
 
 ### 16. Fish by knowledge
 Answers 09-10. Every kind has a place, a time and a food. Who watches the water and reads the book catches it at the third try, not at the eightieth.
@@ -103,7 +103,7 @@ Answers 09-17. Maps are built inside the game from given parts and hold data onl
 Answers 09-19. Six in the free world, four on one screen. More only in party rounds.
 
 ### 24. Every sign for eye, ear and hand
-Answers the points of the deaf and the colour-blind players (P281). Beeps have rings, colours have shapes, warnings shake the pad.
+Answers 09-2 for those who hear or see less: P281, deaf and colour-blind, fails at beeps and sauces that look alike. Beeps have rings, colours have shapes, warnings shake the pad.
 
 ### 25. A warm last evening
 Answers 09-1. When the village is full of what you built, the people invite you to a feast with everything you did on the walls. After it the game goes on.

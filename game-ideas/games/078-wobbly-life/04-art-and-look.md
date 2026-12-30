@@ -45,6 +45,27 @@ Clean, thick, toy-like shapes in strong flat colours under warm light; "charming
 
 **Meaning of colours:** yellow = job, hands, artifact; green = goal flag, money, success; orange = danger and fire; turquoise = "gravity here"; green to red = easy to hard (`013-treasure-hunt-map-board-prices.jpg`).
 
+## 4b. How places are built: twelve small studies
+
+| Picture | What is there | What makes it work |
+|---|---|---|
+| `019-arcade-hall-with-bowling-lanes.jpg` | Hall with lanes, machines, palms, rides for children | One pattern on the floor and one odd light colour are enough to say "arcade". The machines themselves are simple boxes |
+| `048-wobbly-mine-entrance-night.jpg` | Wooden gate in the mountain, miner with lamp before it | The giver of the job stands beside the door in work clothes: person, place and sign are one group |
+| `044-van-full-of-money-at-the-atm.jpg` | Two cash machines beside a clothes shop | Earning and spending lie ten steps apart |
+| `009-space-station-space-port.jpg` | Hexagon plates, chequered rockets | The hexagon belongs to space alone; on the island nothing has that form, so one knows at once where one is |
+| `027-pink-spaceship-at-larrys-garage.jpg` | Angular ship in pink and yellow, neon sign | In black space colours may be louder than on the island |
+| `033-space-fighter-and-cow-suit.jpg` | Slim green-white fighter | Fast things are slim and pointed, carriers are blocks (compare `058-space-hotel-ring-road-delivery-ship.jpg`) |
+| `037-three-space-suits-with-ghost-pet.jpg` | Three suits with lamps and stripes | Lights on the body keep a figure readable in the dark |
+| `042-ancient-trial-machine-with-glyphs.jpg` | Stone machine with glowing signs and beams | Old material with new light tells "wise ancestors" without a word |
+| `056-hungry-pizza-boy-in-a-back-room.jpg` | One eater between towers of boxes | A hidden still life rewards those who open doors |
+| `052-office-whiteboard-rocket-drawing.jpg` | Office of the makers with a drawn rocket | A plain drawing inside the world is the best advertisement for the next update |
+| `045-three-friends-on-swings-winter.jpg` | The same square with snow, lamps, tree | A winter dress changes ground, crowns and fences, never the ways: cheap and known at once |
+| `049-island-from-the-sky-with-dragster.jpg` | The whole island from above | Rings of white, green, grey and sand round one peak: whoever sees it once finds the way |
+
+**Animals and pets** are two or three smooth bodies with one mark: tongue and eyes (`024-frog-pet-unspeakable-close.jpg`), flippers (`057-small-white-bird-like-animal.jpg`), strong feathers (`008-pet-shop-with-parrot.jpg`). **Fish** are fat and as big as their catcher (`054-catch-of-the-day-on-the-pier.jpg`), so that they look good in the hand.
+
+**Water** in `017-fishing-from-the-boat.jpg` is bright near the shore and dark in the deep; the makers rebuilt it in April 2022. N458 still calls it bad.
+
 ## 5. Light and weather
 
 - Sun with soft long shadows by day. Night is never black: violet and blue, so that children are not afraid and see the way (`014-winter-night-snow-tracks.jpg`).
@@ -73,17 +94,21 @@ White rounded letters, dark see-through plates, large pictures as buttons (`004-
 
 | Date | Change |
 |---|---|
-| 2020-11 | moving snow line |
+| 2020-11 | moving snow line, distance of view can be set |
+| 2021-02 | ground pictures made new, splashes |
+| 2021-09 | rounder helicopters, new beds and bins |
+| 2021-12 | new grass |
 | 2022-04 | new water with sea bottoms and reefs |
+| 2022-06 | night light and shadows adjusted, rain splashes on things and not through them |
 | 2022-10 | nearly every model gone over, new arcade, mall and shops (0.8.0) |
 | 2022-12 | new blasts and wind |
-| 2024-12 | temple, grass without flat pictures, brightness and contrast to choose |
+| 2024-12 | dozens of new people with small scenes; faster jungle; temple, grass without flat pictures, brightness and contrast to choose |
 | 2026-08 | sharper picture on Switch 2 |
 
 ## 9. What players say
 
-**Liked:** 99 of 998 positive writers praise the look as cute, colourful or charming; P417 says it speaks to children and adults alike.
-**Disliked:** plain blocks appear early in the distance, and P467 calls them ugly; the city is empty; "very childish" (N637). Little speaks of the picture in negative reviews: it is not the reason why people leave.
+**Liked:** 99 of 998 positive writers praise the look as cute, colourful or charming; P417 says it speaks to children and adults alike; P681 calls it "a wonderful comic book like theme". 14 negative writers like it as well (N28, N166, N782 among them).
+**Disliked:** plain blocks appear early in the distance, and P467 calls them ugly; the city is empty; "very childish" (N637). To N791 it is "just straight up bare bones"; N545 finds it twenty years old; N736 calls picture details and screen design rough. Seven negative writers dislike the look. All in all little is said of the picture in negative reviews: it is not the reason why people leave.
 
 ## 10. What can be learnt
 
