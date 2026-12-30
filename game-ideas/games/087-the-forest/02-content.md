@@ -46,7 +46,7 @@ One fixed map, a wooded peninsula closed by sea with an unseen wall (N303, N763)
 
 ## Caves
 
-The caves carry numbers 1 to 10 in players' lists, plus one marked "HC" (P425) and three on the sea floor from version 1.10. P326 counts them as four linked systems with 15 or 16 mouths outside and three in the wall of the sinkhole, plus one that leads to its bottom. Which number belongs to which cave is not found, apart from a few hints: Cave 7 is "extremely long" (translated) and led one player by diving to "Timmy's door" (translated), surely that of the laboratory (guess; N160, 2016), and N330 names it together with the sinkhole; one player came to Cave 4 by way of Cave 2 (N804); the bodies of some lawyers lie in the depths of Cave 6 (news, 2016-04-28).
+The caves carry numbers 1 to 10 in players' lists, plus one marked "HC" (P425) and three on the sea floor from version 1.10. P326 counts them as four linked systems with 15 or 16 mouths outside and three in the wall of the sinkhole, plus one that leads to its bottom. Which number belongs to which cave is not found, apart from a few hints: Cave 7 is "extremely long" (translated) and led one player by diving to "Timmy's door" (translated), surely that of the laboratory (guess; N160, 2016), and N330 names it together with the sinkhole; one player came to Cave 4 by way of Cave 2 (N804); Cave 2 has a waterfall (news, 2015-01-15) and a wall for the climbing axe (news, 2015-03-17); the bodies of some lawyers lie in the depths of Cave 6 (news, 2016-04-28).
 
 | Cave | Mouth | What lies in it | Source |
 |---|---|---|---|
@@ -137,7 +137,7 @@ Mushroom jokes and pills as snacks: medicine is fine; a joke about getting high 
 | Flare gun, flares | light, signal, fire | front of the plane, boxes |
 | Dynamite | trees, rock, enemies | village, caves |
 | Flashlight, batteries | light | katana cave, suitcases |
-| Rebreather, air tanks | diving; the tanks refill the breather's air (P282). The tanks that explode are others, see 01, "The way to the end", step 6 | diving cave, yacht |
+| Rebreather, air tanks | diving; it puts itself on under water and must be taken off by hand (N933); the tanks, also found in certain caves and cannibal camps, refill its air (P282), but none can be taken out of the bag while diving (N827). The tanks that explode are others, see 01, "The way to the end", step 6 | diving cave, yacht |
 | Map, compass | see 01 | first cave |
 | Pot | boil water, stew | villages, yacht |
 | Cassette player, tapes | music, energy | yacht, caves |

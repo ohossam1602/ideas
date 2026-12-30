@@ -86,3 +86,5 @@ D01 16/20, D02 18, D03 15, D04 14, D05 19, D06 19, D07 16, D08 14, D09 18, D10 1
 - Report checks/087-2.md: all 6 gaps and the small things mended by tmp/edit-r2.py and edit-r2b.py (rows tested first at the whole reviews and posts, some reworded).
 - Searched once more in all reviews: numbers of caves (only N160, N330, N804), place of the bars (P463, P265), coming back into a game (N338, N546, N684, N832, N995), warm suit, drowning, awards. Found beyond the report: awards for killing a shark (P782) and with the coffee machine (N817), so 10 awards stay unknown, not 12; N338 came back in 2018.
 - Coffee machine: N817 speaks of its award, not of a building; 02 corrected.
+
+Final state 2026-12-30: third check (checks/087-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.
