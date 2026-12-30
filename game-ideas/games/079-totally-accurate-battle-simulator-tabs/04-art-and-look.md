@@ -35,6 +35,7 @@ Each fighter is slightly different by chance: tall, small, thick, long arms, tin
 | Tribal | orange | green to turquoise | red and yellow leaves, violet-grey rock | `011-tribal-field-wide.jpg`, `028-tribal-forest-with-stumps.jpg` |
 | Farmer | wheat yellow | light blue | brown wood, warm windows | `050-cannon-shot-on-the-farm.jpg` |
 | Farmer in winter | blue snow | deep blue with stars | yellow lamps | `037-winter-farm-at-night.jpg` |
+| Medieval 2 (guess) | light green grass, red-brown path | turquoise | grey stone, blue pointed roofs, brown root | `024-fairy-castle.jpg`, `058-crow-and-purple-catapult.jpg`, `047-shield-bearer-behind-boards.jpg` |
 | Ancient, town | white and pale grey | strong blue | blue domes, lime green bushes | `048-archers-in-the-white-town.jpg` |
 | Ancient, temples | meadow green | blue | sand stone, pink and violet flowers | `044-temple-hill-with-flowers.jpg` |
 | Viking | dark blue ice | pale turquoise | white cracks and snow | `026-viking-wedge-on-the-ice.jpg` |
@@ -71,8 +72,8 @@ A map is small and has three parts: an open middle for the fight, a few things i
 | Group | Sign | Picture |
 |---|---|---|
 | Tribal | bare skin, bone, wood, skull helmets | `033-spears-after-the-volley.jpg`, `045-shamans-on-the-roofs.jpg` |
-| Farmer | straw, boards, forks, hoods | `047-shield-bearer-behind-boards.jpg` |
-| Medieval | cross on the shield, hood, crown | `010-king-in-the-crowd.jpg` |
+| Farmer | pitchfork, long scythe, wheelbarrow, bale of hay (tools by the unit list in 02; only the fork is seen in a picture) | `013-pitchfork-shadows.jpg` |
+| Medieval | cross on the shield, crown; the archers wear hoods | `010-king-in-the-crowd.jpg`, `021-hooded-archer-close.jpg`, `016-victory-minotaur-hug.jpg` |
 | Ancient | crested helmet, round shield | `002-tree-giant-on-the-hill.jpg` |
 | Viking | round shield, fur boots, ship with dragon head | `006-viking-shield-wall.jpg` |
 | Dynasty | horned helmet, wide coat, cloth dragon | `009-red-victory-selfie.jpg`, `052-two-dragons-from-above.jpg` |
@@ -89,7 +90,7 @@ There are few fixed movements. The body is a doll with joints; the game pulls it
 
 - Walking like a drunk, knees soft, arms dangling (P750).
 - The weapon leads, the body follows. A large sword turns its owner round.
-- Hits throw people in high bows; a crowd bursts apart (`010-king-in-the-crowd.jpg`).
+- Hits throw people in high arcs; a crowd bursts apart (`010-king-in-the-crowd.jpg`).
 - Dead bodies fall loose, get crosses for eyes and stay lying (`040-king-over-the-fallen.jpg`).
 - Eyes blink (P176).
 

@@ -50,7 +50,7 @@ Bad reviews are only 2% of all (3,381 of 156,563, Steam, 2026-12-25). Press: no 
 
 ### 6. Own work and saves vanish
 
-- **What:** units, maps and campaigns made in many hours are gone after a new installation, a new computer or an update. A fault of its own: secret units that were found are locked again at the next start (N74, N199, N749, N781, N901, N972).
+- **What:** units, maps and campaigns made in many hours are gone after a new installation, a new computer or an update. A fault of its own: secret units that were found are gone or locked again: at the next start (N781, N972), after an update (N74), or without a named moment (N199, N749, N901).
 - **How often:** 82 of 1,000. In 12 of them the work is still there but can no longer be opened, seen or placed (N221, N237, N324, N372, N376, N499, N626, N634, N689, N696, N727, N846).
 - **Quotes:** "all my 600+ custom content that I made MYSELF are GONE all because I uninstalled the game" (N83). "ONLY campaign progress is saved via steam cloud" (N723).
 - **Why:** own things lie only on the computer, and nobody says so. In April 2021 a fault also deleted normal saves (mended by news 2021-04-30).
@@ -100,7 +100,7 @@ Bad reviews are only 2% of all (3,381 of 156,563, Steam, 2026-12-25). Press: no 
 ### 12. Left alone after the release
 
 - **What:** the last new content came in January 2024, small and only for the Unit Creator; the Hero Unit was cancelled; "we're not making any more updates to TABS in the foreseeable future" (news 2025-06-17).
-- **How often:** 47 of 1,000. A few of them wrote before the release about slow updates (N33, N248).
+- **How often:** 51 of 1,000. A few of them wrote before the release (N176 and N248 about slow updates, N33 that the makers had left the game for another one).
 - **Quotes:** "Game has been quietly abandoned by Landfall, as it tends to crash upon adding new things." (N316) "they abandoned it after a year of release" (N398).
 - **Why:** the project had become too hard to work in, and the team wanted new games (news 2022-03-14). N94, a known modder, says the makers "simply burnt out" and had reached the limit of patches on the consoles, so that they can't update any more; no post of the makers confirms the limit. P811 and P859 blame the tangled code.
 - **For a new game:** keep the inner order of the project clean from the start; end with a well-made last patch.
@@ -176,6 +176,7 @@ Bad reviews are only 2% of all (3,381 of 156,563, Steam, 2026-12-25). Press: no 
 | A long licence agreement that must be accepted before one may play: fear for one's data (N388, April 2022); the makers may close the access at any time (N656, May 2024) | 2 of 1,000 | short, plain and only what the game needs |
 | No blood, no lost limbs | 2 of 1,000 (N480, N517); far more like it so (08-14) | leave it out |
 | Too much fantasy and magic after the first groups | 1 of 1,000 (N407) | trades and machines instead of spells |
+| About 600 MB of players' maps on the disk that were never ordered and stay after the game is removed | 1 of 1,000 (N671) | load only what the player picks, and tidy up |
 | Faces with one eye or many eyes disgust, and can't be switched off | 1 of 1,000 (N971) | a switch for calm faces |
 | Units that look different and act alike | 5 of 1,000 (N144, N218, N551, N679, N945) | fewer figures, each with its own habit |
 
@@ -195,9 +196,11 @@ Bad reviews are only 2% of all (3,381 of 156,563, Steam, 2026-12-25). Press: no 
 | When | What | Source |
 |---|---|---|
 | April 2019 | early access without the alpha units | N1, N3, N10, N14 |
+| December 2019 | most units lost so much life that they fell after one or two hits, shooters and the soldiers' sense became stronger, and many levels came with a tight budget and shooters all round (translated). One player's view; the saved patch notes of October to December 2019 name only small changes of life for single units | N95; news 2019-10-14, 2019-11-06, 2019-12-09 |
 | February 2020 | levels that allow only one group, probably Dynasty (date of the review; the next content update came on 21 February) | N106 |
 | May and June 2020 | controller screen blocks the start | N156, N160 |
 | December 2020 | Unit Creator: some could not start the game or lost speed | N210, N220 |
+| February 2021 | the editor for own units no longer opens and the saved units are gone | N237 (17 February) |
 | April 2021 | saves deleted, achievements broken; Good and Evil too strong | N266, N268, N475 |
 | later (seen first in February 2022) | berserkers stronger, old levels not changed | N373, N477, N915 |
 | January 2024 | neon update breaks own and downloaded units | news 2024-01-23 |

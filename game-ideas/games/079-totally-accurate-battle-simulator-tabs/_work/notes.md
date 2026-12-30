@@ -99,13 +99,18 @@
 - Mended: gaps 1 to 15 of checks/079-1.md and the small things; new sections in 02 (mods from outside, Hero Unit, hidden parts table, things of the alpha), 09-21, 11-20, 11-21.
 - WebSearch in this repair: 0 (nothing outside could be opened).
 
+## Dec 30, second repair (after check 2)
+- WebSearch: 0. All five gaps and the small things tested against reviews, news and pictures, then mended; list in checks/079-2.md, "Repaired".
+- 016: the hooded figures carry bows (same as 021), so they are archers, no farmers; index, keep and 04 corrected.
+- The Chinese date of the phone edition: P705 and P707 (three days apart) contradict each other; no date found.
+
 ## Problems and blockers
 - All outside websites and new pictures are refused by the network settings: no press review, score, wiki, guide, roadmap or press kit read. Scores, age rating and sales are "not found"; team size only as one player's belief (N404).
 - Achievement page saved with 26 of 64 achievements.
 - What the Twitch link does, which objects open the Good and Evil maps, and in which campaigns own units are shut out: not found (reviews and news searched).
 - No full unit list: 110 of 139 units named, group of many units is a guess (star in 02); 8 of 16 Legacy units, most of Good and Evil and half of the secret units not proven by name.
 - Level names: only about ten known.
-- Pictures: no main menu, campaign list, placing bar, Evil map, Vampire; four places in pictures have no proven name (024, 032, 040, 041).
+- Pictures: no main menu, campaign list, placing bar, Evil map, Vampire; three places in pictures have no proven name (032, 040, 041); 024, 047 and 058 are named Medieval 2 as a guess only.
 - Keys for up/down and the second slow motion, and controller buttons, not found.
 - Long news posts were shortened by the collector (some balance lists cut).
 - Counts: one reader; words-only counts are marked as such.

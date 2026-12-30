@@ -246,7 +246,7 @@ P152 counts one to three maps for each group (May 2020) and more than 20 simulat
 | Farmer | wheat field, crooked wooden houses, a shelf with tomatoes | news 2019-11-01; picture `050-cannon-shot-on-the-farm.jpg` |
 | Farmer in winter | the same farm at night with snow, fairy lights, water mill; opens when you find a snow globe (N231) | news 2020-12-07, 2020-12-11; picture `037-winter-farm-at-night.jpg` |
 | Medieval 1 | two fields joined by a large stone bridge over water, a tower with a secret | P144, P72 |
-| Medieval 2 | large open field before a big castle | P144 |
+| Medieval 2 | large open field before a big castle; most likely (guess) the grey one with blue pointed roofs and a giant brown root in `024-fairy-castle.jpg`, `058-crow-and-purple-catapult.jpg` and `047-shield-bearer-behind-boards.jpg`; no unit can be set inside it (news 2019-10-24) | P144 |
 | Ancient 1 | with a hole in which the catapult sticks | P4 |
 | Ancient 2 | with buildings, statues in the way | P15; news 2019-10-25 |
 | (pictures of the Ancient maps) | a white town with blue domes and narrow streets; a hill of temples behind a meadow. Which one is 1 or 2 was not found | `048-archers-in-the-white-town.jpg`, `044-temple-hill-with-flowers.jpg` |
@@ -261,7 +261,7 @@ P152 counts one to three maps for each group (May 2020) and more than 20 simulat
 | Legacy | church, trees with a hole below; 16 hidden units | P671; news 2020-08-24 |
 | Good | white and gold castle on a cloud with waterfalls | picture `027-good-map-cloud-castle.jpg` |
 | Evil | no picture and no description found | news 2021-04-01 |
-| Fairy castle, green forest clearing, cave hall with statues | seen in pictures; names not found | `024-fairy-castle.jpg`, `040-king-over-the-fallen.jpg`, `032-cave-hall-of-statues.jpg` |
+| Green forest clearing, cave hall with statues | seen in pictures; names not found | `040-king-over-the-fallen.jpg`, `032-cave-hall-of-statues.jpg` |
 | 21 Simulation maps | grey grid with walls, a maze, an arena, a castle to defend | news 2020-02-21; P144, P152; picture `018-many-eyed-wobbler.jpg` |
 
 The western town shows the signs SALOON and GUNS TOBACCO (picture `005-wild-west-duel.jpg`). **Not for ours**: replace with TEA HOUSE and HATS.
@@ -278,7 +278,7 @@ The western town shows the signs SALOON and GUNS TOBACCO (picture `005-wild-west
 | P578 (2023) | 11 campaigns, two of them secret |
 | P450 (2022) | Legacy, Good, Evil and Secret are "unlockable" |
 
-It fits together like this (guess): the three hidden maps are the winter farm, Good and Evil; the two campaigns that come with them are Good and Evil; Legacy opens through its 16 units. Which object opens Good and which Evil: not found.
+It fits together like this (guess): the three hidden maps are the winter farm, Good and Evil; the two campaigns that come with them are Good and Evil; Legacy opens through its 16 units. Which object opens Good and which Evil: not found. The one hint at a place that was found comes from P223: "check the doors under the bridges, they are already open" (translated). Whether it means a hidden map is a guess; the review is of December 2020, before Good and Evil came (April 2021), unless its text was changed later.
 
 ## Creators
 
@@ -312,7 +312,7 @@ Besides the workshop there are mods that change the game itself. They don't come
 |---|---|
 | Way in | extra programs must be installed first; P817 (2025) names BepInExPack, SLMACore and TGCore. N441 calls this very inconvenient, N819 too hard, N698 found it a headache (all translated) |
 | What they add | new weapons and mechanics (N441); P817 recommends AnimalKingdom, HiddenUnits (with an Egyptian map) and Holiday |
-| The makers' view | not punished; P223 says that they support it (2020, translated) |
+| The makers' view | not punished; P223 says that they support it (2020, translated), and the makers themselves name "external mods that will keep the game fresh forever" (news 2024-01-17) |
 | Danger | own units built with parts of a mod break or vanish when the mod is gone (N796, P661); many faults come with them (P661) |
 | How alive | very active at the end of 2025 (P859); for N765 the game lives only on mods now, P875 played 200 more hours with them (both translated) |
 

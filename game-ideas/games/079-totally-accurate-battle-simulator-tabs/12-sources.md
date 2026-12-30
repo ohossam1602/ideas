@@ -24,7 +24,7 @@ All read between 25 and 30 December 2026. The network settings of this computer 
 
 ## Reviews counted by reading
 
-The first count of these lists was too low (found by the check of 30 December 2026). So all 999 numbered bad reviews were read whole again on that day and each was put to every point it raises, also in passing. Then a word list was made for each point that finds every counted review; its other hits were looked at once more. "Hits" is what the list below finds, "Count" what means the point.
+The first count of these lists was too low (found by the check of 30 December 2026). So all 999 numbered bad reviews were read whole again on that day and each was put to every point it raises, also in passing. Then a word list was made for each point that finds every counted review; its other hits were looked at once more. "Hits" is what the list below finds, "Count" what means the point. After the second check four reviews were added to 09-12 (N176, N261, N297, N645).
 
 | Point | Hits | Count | Bad reviews (N) |
 |---|---|---|---|
@@ -37,7 +37,7 @@ The first count of these lists was too low (found by the check of 30 December 20
 | Strength out of balance (09-9) | 104 | 59 | 18, 20, 26, 27, 36, 37, 45, 79, 95, 106, 125, 128, 141, 146, 151, 164, 166, 178, 196, 209, 216, 224, 252, 254, 273, 274, 307, 387, 394, 397, 405, 425, 475, 496, 520, 558, 597, 611, 677, 679, 706, 710, 719, 731, 735, 758, 797, 811, 831, 858, 908, 915, 928, 929, 934, 945, 946, 977, 981 |
 | Better to watch than to play (09-10) | 109 | 63 | 23, 25, 56, 57, 78, 88, 96, 104, 121, 127, 140, 166, 169, 196, 197, 320, 336, 358, 364, 414, 434, 444, 448, 464, 475, 494, 503, 505, 523, 534, 541, 548, 592, 595, 605, 662, 686, 687, 711, 720, 735, 737, 745, 760, 772, 787, 793, 799, 805, 815, 825, 843, 871, 877, 878, 884, 904, 932, 940, 949, 951, 955, 989 |
 | No orders, soldiers without sense (09-11) | 147 | 62 | 13, 18, 20, 21, 24, 25, 31, 36, 57, 77, 124, 138, 144, 164, 166, 176, 205, 209, 258, 261, 274, 277, 287, 308, 344, 352, 372, 386, 411, 425, 427, 456, 461, 469, 498, 512, 558, 559, 562, 572, 600, 617, 627, 661, 713, 719, 735, 755, 761, 817, 830, 831, 852, 903, 913, 928, 934, 935, 945, 953, 959, 995 |
-| Left alone, no more updates (09-12) | 98 | 47 | 33, 63, 73, 79, 94, 110, 111, 248, 292, 316, 317, 332, 376, 397, 398, 404, 410, 412, 416, 424, 440, 459, 510, 597, 603, 624, 654, 688, 691, 714, 729, 763, 765, 767, 776, 800, 809, 819, 821, 845, 850, 864, 899, 961, 977, 986, 994 |
+| Left alone, no more updates (09-12) | 98 | 51 | 33, 63, 73, 79, 94, 110, 111, 176, 248, 261, 292, 297, 316, 317, 332, 376, 397, 398, 404, 410, 412, 416, 424, 440, 459, 510, 597, 603, 624, 645, 654, 688, 691, 714, 729, 763, 765, 767, 776, 800, 809, 819, 821, 845, 850, 864, 899, 961, 977, 986, 994 |
 | Camera, controls, menus (09-13) | 75 | 42 | 3, 13, 40, 54, 93, 114, 118, 122, 124, 132, 150, 183, 196, 239, 253, 261, 287, 328, 354, 426, 556, 568, 627, 631, 644, 647, 672, 713, 728, 757, 798, 803, 854, 857, 859, 863, 903, 921, 924, 963, 964, 975 |
 | Old free version was better, or shown things missing (09-14) | 47 | 30 | 1, 3, 8, 10, 14, 26, 27, 28, 29, 32, 42, 50, 54, 60, 65, 89, 108, 111, 122, 123, 132, 143, 289, 332, 416, 440, 464, 557, 814, 979 |
 | Creators too narrow or faulty (09-15) | 73 | 28 | 8, 79, 94, 110, 111, 186, 196, 207, 247, 326, 336, 398, 424, 440, 506, 604, 633, 638, 645, 647, 670, 684, 733, 754, 776, 795, 857, 996 |

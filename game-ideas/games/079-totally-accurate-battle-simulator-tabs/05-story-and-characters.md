@@ -2,9 +2,9 @@
 
 ## Is there a story?
 
-No. Several players say so plainly: "No story anywhere" (P45), "not a story, just levels" (P926, translated). No text, no film and no speech between the levels is mentioned in any of the 1,998 reviews read or in the 110 posts of the makers.
+None that is told, only hints. Several players say so plainly: "No story anywhere" (P45), "not a story, just levels" (P926, translated). No text, no film and no speech between the levels is mentioned in any of the 1,998 reviews read or in the 110 posts of the makers.
 
-A player who knows the inside of the game writes that the makers once tried to add a background story, gave up, and that Good and Evil are what is left of it: "both Fantasy factions are product of this lore that we'll never know" (N94).
+A player who knows the inside of the game writes that the makers once tried to add a background story, gave up, and that Good and Evil are what is left of it: "both Fantasy factions are product of this lore that we'll never know" (N94). The same review adds that scraps of it can be found in various places. N739 (2024) sees a little story too, or rather clues, few but present (translated), and P108 finds that the background tale rests on the maps and leaves room for imagination (translated). Six good reviews tick "Some lore" in a ready-made list (P191, P502, P557, P563, P763, P770). Which places hold the clues was not found; the hall of stone figures (`032-cave-hall-of-statues.jpg`) may be one (guess).
 
 ## Beginning and end
 
@@ -64,5 +64,5 @@ The makers talk to the players in the same light tone. They let a player's drawi
 
 ## What it means for a new game
 
-- A story isn't needed for the first hours; it is missed later. "It needs a funny campaign with story in short segments" (N914). N94 dreams of a second part with a real story, P108 of background tales.
+- A story isn't needed for the first hours; it is missed later. "It needs a funny campaign with story in short segments" (N914). N94 dreams of a second part with a real story, P108 of background tales (and adds that the maps by now give something of the kind).
 - One sentence before and one after each battle would be enough to give the clumsy heroes a name and a reason.

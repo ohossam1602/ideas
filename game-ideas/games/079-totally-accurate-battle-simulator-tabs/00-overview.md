@@ -11,7 +11,7 @@ How to read the sources: N1 to N1000 are saved negative Steam reviews, P1 to P99
 | Developer and publisher | Landfall (landfall.se); the phone version was ported and published by XD (news 2022-07-23) | Steam store, 2026-12-25 |
 | Team size | not proven; one player believes "only around 13" people (N404, May 2022). The makers name no number in the saved posts | |
 | Engine | Unity, named by players only | P817, N948 |
-| Platforms | Windows, Mac; Xbox (preview at Christmas 2019, full version autumn 2021), Epic, Nintendo Switch (3 November 2022), PlayStation (5 September 2023), phones as "TABS Pocket Edition" (7 August 2025) | Steam store; news 2020-01-09, 2020-11-11, 2021-10-05, 2022-11-03, 2023-08-22, 2025-08-07 |
+| Platforms | Windows, Mac; Xbox (preview at Christmas 2019, full version autumn 2021), Epic, Nintendo Switch (3 November 2022), PlayStation (5 September 2023), phones as "TABS Pocket Edition" (App Store and Google Play 7 August 2025; in China earlier, by P705, P707 and N781 between autumn 2024 and March 2025, guess) | Steam store; news 2020-01-09, 2020-11-11, 2021-10-05, 2022-11-03, 2023-08-22, 2025-08-07 |
 | Price on PC | 19.99 USD, on 25 December 2026 lowered to 6.79 USD | Steam store, 2026-12-25 |
 | Add-on | one: BUG DLC, a free and a paid version | Steam store; news 2020-04-01 |
 | Genre | Steam says Indie, Simulation, Strategy. In practice a battle sandbox with puzzle-like campaign levels | Steam store, 2026-12-25 |
@@ -60,6 +60,6 @@ You get a map cut in two, a red side and a blue side, and a sum of money. You bu
 
 ## In short for our studio
 
-- The great strength is a toy that makes people laugh without a story, without levels to earn and without reading.
+- The great strength is a toy that makes people laugh without a told story, without levels to earn and without reading.
 - The great weaknesses: it gets boring (191 of 1,000 bad reviews use such words), and more than about 100 soldiers slow down even strong computers (N252, N783, N903).
 - Parts we would not copy: spells, healers with magic, gods as fighters, a potion seller and the tobacco sign of the western town. Each is marked in 02 with a clean replacement.

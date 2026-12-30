@@ -118,7 +118,7 @@ The two sides can have different goals. The Wild West campaign has "a few Win Co
 There is no switch for difficulty in the reviews or news. P15 and P44 speak in April 2019 of "three different difficulties"; most likely they mean the first three campaigns, The Introduction, The Adventure and The Challenge (guess). How hard it is depends on the level and on chance.
 
 - Easy: "You can beat the majority of levels just by spamming one of three or four overpowered units" (N558). Zeus and Jarl (N706), the Reaper (N394), the hwacha (N946) and dragons (P640) are named.
-- Hard: levels with one unit against one (N126), levels where you have a quarter of the enemy's money (P578), and the last three campaigns Legacy, Good and Evil (P958). P640 found Good and Evil easy.
+- Hard: levels with one unit against one (N126), levels where you have a quarter of the enemy's money (P578), and the last three campaigns Legacy, Good and Evil (P958; N125 says that most levels of Good and Evil need restarts and luck, translated). P640 found Good and Evil easy.
 - Uneven: "one level is simple the next is ridiculous" (N311, second half of the Wild West campaign).
 - Made harder by a patch: berserkers became stronger, but the early levels of The Introduction with them stayed as they were (N373, N477, N915). N460 could not pass level 17 of The Introduction.
 

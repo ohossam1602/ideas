@@ -32,7 +32,7 @@ Since July 2024 the game explains two ways of choosing units on PC: "traditional
 
 A controller, wheel or joystick that is plugged in can block the start screen with "press A" for keyboard players (N156, N160; news 2020-06-05). The start option `-disablegamepad` helps (news 2020-07-10). N859 reports the same trouble in December 2025, five years later.
 
-**Steam Deck:** the campaign runs, one player finished it there (P653); in the sandbox another gets about 2 pictures a second (N804).
+**Steam Deck:** the campaign runs, one player finished it there (P653); in the sandbox another gets about 2 pictures a second (N804). On Linux through Proton N435 reports hard crashes after every level or two, N993 less than one picture a second after about a minute, even in the menu.
 
 ## Other platforms
 
@@ -40,7 +40,7 @@ A controller, wheel or joystick that is plugged in can block the start screen wi
 |---|---|---|
 | PlayStation 4 | only 30 units on the field, no choice to change it | N795 |
 | Switch | no such limit, but gaps in the clothes | N795 |
-| Phone ("TABS Pocket Edition") | ported and published by XD, planned as a pay-once edition with as much of the Steam version as possible (news 2022-07-23); online play; own content was promised for the start (news 2025-06-24). In China 18 yuan, far fewer functions than on PC, effects "two different worlds"; the player-against-player circle of the phone game is named as the one unfriendly part of the community (P968, August 2026, translated). N781 on the other hand finds that it beats the PC version throughout (March 2025, translated) | news 2022-07-23, 2025-06-24, 2025-08-07; P705, P968, N781 |
+| Phone ("TABS Pocket Edition") | ported and published by XD, planned as a pay-once edition with as much of the Steam version as possible (news 2022-07-23); online play; own content was promised for the start (news 2025-06-24). In China it was very likely out before the release of 7 August 2025 (guess): P705 already sends readers to the shop TapTap for it in October 2024, P707 says three days later that it is about to come out, and N781 compares it with the PC version in March 2025. There 18 yuan, far fewer functions than on PC, effects "two different worlds"; the player-against-player circle of the phone game is named as the one unfriendly part of the community (P968, August 2026, translated). N781 on the other hand finds that it beats the PC version throughout (March 2025, translated) | news 2022-07-23, 2025-06-24, 2025-08-07; P705, P968, N781 |
 | Mac | fewer settings and strong blur | N803 |
 
 ## The screen while placing

@@ -40,7 +40,7 @@ Known from patch notes:
 | Composer | Karl Flodin, by the same search titles | search 2026-12-30 |
 | The bard | a trail of music notes follows him; a unit makes music on the field | news 2019-12-09 |
 
-Opinions differ. For: P73, P210, P260, P317 ("good, varied", translated), P617 ("Music slaps"). Against: P38 calls it monotonous and gives 6 of 10, he would like it faster and more aggressive; P35 advises to play own epic music with it.
+Opinions differ. For: P73, P210, P260, P317 ("good, varied", translated), P617 ("Music slaps"). Against: P38 calls it monotonous and gives 6 of 10, he would like it faster and more aggressive; P35 advises to play own epic music with it. N261 is the hardest: sounds "either painfully repetitive or utterly nonsensical", the music an "insipid, repetitive loop".
 
 ## How sound helps the play
 
