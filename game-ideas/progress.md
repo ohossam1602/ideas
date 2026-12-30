@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 9 waiting, 1 researching, 8 checking, 15 repairing, 35 done, 0 stuck (2026-12-30 21:47)
+**Now:** 8 waiting, 2 researching, 8 checking, 15 repairing, 35 done, 0 stuck (2026-12-30 21:47)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -90,7 +90,7 @@
 | 078 | Wobbly Life | games/078-wobbly-life | waiting |  | 2026-12-25 | Steam 1211020 |
 | 079 | Totally Accurate Battle Simulator (TABS) | games/079-totally-accurate-battle-simulator-tabs | waiting |  | 2026-12-25 | Steam 508440 |
 | 080 | Pummel Party | games/080-pummel-party | waiting |  | 2026-12-25 | Steam 880940 |
-| 081 | It Takes Two | games/081-it-takes-two | waiting |  | 2026-12-25 | Steam 1426210 |
+| 081 | It Takes Two | games/081-it-takes-two | researching | duet-081-w | 2026-12-30 | Steam 1426210; began: writing |
 | 082 | Unravel Two | games/082-unravel-two | removed |  | 2026-12-25 | Steam 1225570; taken off the list by the owner 2026-12-26 |
 | 083 | Split Fiction | games/083-split-fiction | repairing | checklist-083 | 2026-12-30 | Steam 2001120; claimed 30.12., began: writing; written 30.12.: 1,997 reviews read whole, 53 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps |
 | 084 | Subnautica | games/084-subnautica | done | checklist-084 | 2026-12-30 | Steam 264710; claimed 30.12., began: writing; written 30.12.: 2,036 reviews read whole, 51 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2; check 2: 9 gaps (second repair); check 2: 9 gaps, all mended; next: check round 3; check 3: PASS, 6 small corrections put in; 51 pictures, web pages not reachable; open points in _work/notes.md; done |
