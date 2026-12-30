@@ -125,7 +125,7 @@ About a hundred jobs and missions by the store; named in the sources:
 | **Ancient Trials** (0.7.5) | Help the archaeologists behind the door | Hoverboard, armour |
 | **Sword in the river°** | Only in a thunderstorm the sword can be pulled in the jungle river; carry it over half the map | Knight things. Lightning can destroy it on the way (N154, N504, P847) |
 | **Ghost pet°** | Two pearls, blue and green, from temple and cave to a secret place in the mine before the mine clock ends | Ghost. Fail once: both pearls gone (N354) |
-| **Detective Buck** (0.8.0; two more in 0.9.1) | Cases at the police station: lost sandwich, cat, cheese and others. One case a day | Praised by N560. Players hang in "case 3: the cat" (N661) and "cheese" (P757) |
+| **Detective Buck** (0.8.0; two more in 0.9.1) | Cases at the police station: lost sandwich, cat, cheese and others. One case a day | Praised by N560. Players hang in the third case, a cat that nobody finds under the trees (N661), and in the cheese case (P757) |
 | **Lost Sandwich, Desert Island** | Named in patch notes | - |
 | **Bobble Brothers, lost cow, bank** (0.9.1) | Side missions. In the bank you slip past guards and lasers | The bank is one of the hardest places (N408, N467, N519, N625) |
 | **Weather Station** | Help the Wobbly Climate Club | leads to the clouds (0.9.1 is called "Up in the clouds") |
@@ -163,8 +163,8 @@ No check-points between the parts (N367). Many of the angriest reviews of the ga
 | **Moo in space** | A cow lost in space; search ring on the map (P372) |
 | **Lost Glasses, Coffee Robot, crash site** | Named in 1.0.0.3 |
 | **Alien tests** | At least four rooms; count balls, first all, then one colour; hints are a single picture (P847) |
-| **Space crystal** | A game of "red light, green light" (P847) |
-| **"A Moon in Space"** | title of a guide only |
+| **Space crystal** | A children's game of stop and go: move only while nobody looks (P847) |
+| **A Moon in Space** | known only as the title of a guide |
 | **Mosquito piece** | Shrink yourself to get it (1.0.0.3) |
 
 Many go on only the next day, and much of the time is flying to somebody and back (N723).
@@ -243,7 +243,31 @@ Three slots: hat, top, pants; hair, glasses and beard use the hat slot (P422, N4
 | With a function | propeller hat, gadget hat, jetpack, moon boots, cloud pack, treasure backpack, magic cape, space helmets |
 | Hair | long, bushy, afro, bowl cut, plaits, daisy chain |
 
-**Not for ours:** pipe (tobacco) and devil costume; a bubble blower and a dragon are clean replacements. The wizard with "potions and spells" too: a tinkerer with odd inventions could sell the same double jump and finder.
+### New clothes by update (as far as the patch notes list them)
+
+| Update | New pieces |
+|---|---|
+| 0.1.1, 2020-07 | Suit |
+| 0.2.0, 2020-08 | Hazmat costume, news round clothes, bushy eyebrows, long hair, monocle, big nose, sombrero, clown hat, suit pants, pipe |
+| 0.3.0, 2020-09 | Viking hat, fried egg hat, chicken costume, big crown, explorer outfit, mummy outfit |
+| 0.4.0, 2020-11 | Farmer's outfit, pyjamas, boxing set, snorkel set, vampire |
+| 0.4.5, 2020-12 | Snowman, Santa, Mrs Claus, elf, jester hat, laurel, rice farmer, burger hat, face mask, wispy moustache, Christmas jumpers, propeller hat |
+| 0.5.0, 2021-02 | Miner, bee, rainbow girl, pineapple, crocodile, raincoat, dangling tongue hat, cheap angel, Kappa, bow, flower |
+| 0.5.5, 2021-03 | Barrel, knight, tree, disguise glasses, plant pot, gnome, googly eyes, cyborg visor, flat cap, backwards cap, star glasses |
+| 0.6.5, 2021-08 | Archaeologist, T. rex, caveman, gold pants, amulet shirt, ancient mask |
+| 0.6.6, 2021-09 | Mushroom hat, wavy hair with daisy chain, paper bag hat, saucepan hat, chopsticks hair, treasure chest top, camouflage, toga, VR goggles, monkey |
+| 0.7.1, 2021-12 | Robber outfit, candy cane jumper, Christmas tree jumper and costume, reindeer, bauble shirt, pudding, cracker, roast dinner hat |
+| 0.7.5, 2022-04 | Candle hat, disco clothes, afro hair, spaghetti hat, Ancient Trial armour, toaster hat, fishing clothes, sweatpants, gemstone hat, Ocean Collection outfit |
+| 0.7.6, 2022-06 | Sheep cardigan, cow costume, dressing gown, umbrella hat, bunny ears |
+| 0.7.7, 2022-08 | Construction gear, bowl cut, pizza slice hat, frog face hat, giant top hat, axolotl hat, cardboard box, kimonos, frilled shirts, bushy hair, plaits, farm hat with pigtails, striped T-shirt, dungarees skirt, ski helmet |
+| 0.8.1, 2022-12 | Ripped jeans, beanies, ice block shoes, pumpkin hat, vest, turtle neck |
+| 0.9.4, 2024-03 | Nine outfits and pieces, five of them from the contest |
+| 0.9.5, 2024-07 | Present Wizard outfit, mayor's outfit, magic cape |
+| 1.0, 2025-09 | Space clothes; only the space captain's pants are named |
+
+Lists for 0.6.0, 0.7.0, 0.8.0, 0.9.1 and 0.9.6 are cut off or were never given.
+
+**Not for ours:** pipe (tobacco) and vampire; a bubble blower and a dragon are clean replacements. The wizard with "potions and spells" too: a tinkerer with odd inventions could sell the same double jump and finder.
 
 ## 12. Props
 
