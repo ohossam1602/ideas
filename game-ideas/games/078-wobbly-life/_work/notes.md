@@ -1,6 +1,7 @@
 # Notes: Wobbly Life (078)
 
 ## State
+- Files 00 to 12 written; last: `gm check`, own second reading.
 - Read: order, brief, lead notes, instructions, steam/store.md, achievements.md (cut: only 26 of 68 names), review-history.tsv, news.md whole (72 posts; long ones cut at ~4,000 signs by the collector, so ends of patch notes v1.0, 0.9.6, 0.9.5, 0.9.4, 0.9.1, 0.9.0, 0.8.0, 0.7.x, 0.6.0, 0.5.5 are missing).
 
 ## Facts from news.md (date = post)
@@ -29,6 +30,10 @@
 ## Problems and blockers
 - achievements.md is cut at 26 of 68 names.
 - news.md texts are cut at about 4,000 signs each.
+- No website could be opened (network refuses them); WebSearch gave titles only, 12 of 12 used.
+- The posts never give prices or pay; both had to be taken from pictures and reviews.
+- `gm` must be called by its full address, the relative one is refused.
+- A wrong line on Workshop protection in 1.2 stood in 02 and 09 for a while; the patch note says nothing of it, so it was taken out.
 
 ## Negative reviews: all 861 read whole (with cut-off ends)
 Dates = first writing; texts may be edited later (N120, N140 2022 speak of the space update; N282 2023-06 of the sewers). Tally = tmp/themes.py -> tmp/neg-counts.txt (one review can count in several themes).
@@ -73,5 +78,5 @@ Complaints inside positives (read): online lag 23; job timers 11 (one likes them
 - P670: all 120 presents -> Propeller Hat; 50 space presents -> Wizard's spaceship. P584 150 presents (2024-04). P812: dream kingdom reward moon boots instead of cloud outfit. P917: uranium artifact <1%. P919: 100% on 2024-03-31, then museum achievement. P797: 100% in 99 h; about 500 fish. P810 about 200 h. P821 rocket car at shipping dock. P285 container near docks. P889 giant crab secret. P902..; P967/P777: always start at the house (or granny). P998: a toddler deletes saves. P885 no progress transfer between platforms. P894 BepInEx. P849 Backrooms mode in the arcade (mod). P897 R3 = sandbox menu. P968 crashes with crossplay; P970 code entry.
 ## Pictures: 59 kept (17 store, 42 players'). 18 left out as posed jokes, cheats, doubles.
 Facts read from pictures: maps $25/$50/$75; house $1000, four uses; viking helmet $200; minimap time + weather sign; hint "2 Turn Off Gadget Hat"; "Gears down" key C / d-pad; "Press A to join!"; job badge upper left, clock on top; "Health: 100" asteroid defence; "Larry's Garage" in space; "Wobbly Delivery" ship; hotel; Steve leads the expedition; Jelly Man line "Would you go grab some jelly for me?"; Wobbly Mine; Magic Motors; Joe's Repairs; emotes "Need Help", heart; sums $30 $38 $50 on bags; sandbox "Menu R".
-## WebSearch: 10 of 12 used (titles only)
+## WebSearch: 12 of 12 used (titles only)
 - mcvuk.com: "Thomas Dunn on making Wobbly Life, listening to the community and leaving room for players to make their own fun"; tech4gamers interview; mobidictum: Curve Games and RubberBand Games collaborate (Up in the Clouds); gamespress: film and TV with Prime Universe Films; metacritic switch publisher Curve Digital, Curve Games; opencritic 18648; nintendolife and cubed3 reviews; esrb 40539; pcgamer 1.0; windowscentral 'best kids game on Xbox'; grindnstrat 'Space Artifact Guide - All Three Collections'; patchcrazy 'all 5 space pets', 'rocket bike secret vehicle', 'big spender jacket secret outfit', 'multidimensional block secret outfit'; gamerblurb 'A Moon in Space'; gamepur jetpack; steamdb soundtrack app 3106460.

@@ -75,7 +75,7 @@ Advertisements look for astronauts. You pay, answer questions, pass gravity room
 | **Jelly Man** | small man before a blue house | first client, first secret | polite, secretive |
 | **Steve** | explorer clothes | leader of the expedition | self-important: "I'm Steve and I'm in charge of this expedition." |
 | **Detective Buck / Biff** | detective clothes (guess) | cases on the island / in space | always needs help |
-| **Louie** ("Gooey Louie") | monster in green waste | frightens at the power plant, later a friend with bad taste | favourite: sold as a plush figure |
+| **Louie** ("Gooey Louie") | monster in green waste | frightens at the power plant, later a friend with bad taste | favourite: the players chose his name in spring 2021 (news, 2021-04-17); sold as a plush figure, as is the Jelly Man (news, 2026-02-13) |
 | **Present Wizard** | wizard clothes, wagon | hid the presents, sells hints | "a small fee" |
 | **Sleep King** | not found | owner of the dream castle | - |
 | **The Collector** | robot | museum in space | mysterious |
@@ -106,7 +106,7 @@ Advertisements look for astronauts. You pay, answer questions, pass gravity room
 | Wizard, spells, crystal ball | An old parcel driver who lost all parcels and has a radio finder |
 | Bank break-in | A lost purse must be brought back into the closed bank without waking the guard |
 | Love film in the cinema | A film on the sea or on building a bridge |
-| Vampire, devil-like clothes | Animals, trades, food |
+| Vampire clothes | Animals, trades, food |
 
 ## 6. What can be learnt
 

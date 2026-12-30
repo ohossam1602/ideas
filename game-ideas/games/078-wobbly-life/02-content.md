@@ -81,7 +81,7 @@ First time a job is done well it gives an achievement; most give clothes after s
 | **Farm: plough, seed, harvest** | Three jobs in a row by tractor, seeder, combine | 0.4.0 | harvest is liked; money bags get in the way (N705) |
 | **Mining** | Ride down, break gems, carry up before time ends | 0.5.0 | best pay for one (P479: mine to buy the $10,000 villa) |
 | **Woodcutter** | Fell trees, bring logs | 0.6.0 | too much handling for the time (N521) |
-| **Science Machine** | Solve a code of colours or parts at the machine | 0.6.0; easier 0.6.6 | machine slow (N249) |
+| **Science Machine** | Solve a code of colours or parts at the machine | 0.6.0; slightly improved 0.6.6 | machine slow (N249) |
 | **Fire Fighter** | Drive the engine, put out fires, jungle fires with the Water Balloon Tank | 0.6.0, tank 0.6.6 | one player's fire never went out (N423) |
 | **Jet flights°** | "you may even find yourself flying a jet" | 0.6.0 | detail not found |
 | **Wonderful Wobbly Quiz** | Quiz in the studio of Wobbly TV, questions about the game (P156) | 0.6.0 | quiz master outfit |
@@ -250,7 +250,7 @@ Three slots: hat, top, pants; hair, glasses and beard use the hat slot (P422, N4
 | 0.1.1, 2020-07 | Suit |
 | 0.2.0, 2020-08 | Hazmat costume, news round clothes, bushy eyebrows, long hair, monocle, big nose, sombrero, clown hat, suit pants, pipe |
 | 0.3.0, 2020-09 | Viking hat, fried egg hat, chicken costume, big crown, explorer outfit, mummy outfit |
-| 0.4.0, 2020-11 | Farmer's outfit, pyjamas, boxing set, snorkel set, vampire |
+| 0.4.0, 2020-11 | Farmer's outfit, pyjamas, boxing set, snorkel set, vampire, traffic cone hat, wizard hat |
 | 0.4.5, 2020-12 | Snowman, Santa, Mrs Claus, elf, jester hat, laurel, rice farmer, burger hat, face mask, wispy moustache, Christmas jumpers, propeller hat |
 | 0.5.0, 2021-02 | Miner, bee, rainbow girl, pineapple, crocodile, raincoat, dangling tongue hat, cheap angel, Kappa, bow, flower |
 | 0.5.5, 2021-03 | Barrel, knight, tree, disguise glasses, plant pot, gnome, googly eyes, cyborg visor, flat cap, backwards cap, star glasses |
@@ -271,7 +271,7 @@ Lists for 0.6.0, 0.7.0, 0.8.0, 0.9.1 and 0.9.6 are cut off or were never given.
 
 ## 12. Props
 
-Prop shops since 0.5.5: food, fruit, coffee and cake, fast food, meat, "few more". Other objects: fire extinguisher (flies like a rocket, P359), oxygen bottle, TNT, bombs, balloons, buckets, sofas, televisions, instruments, inflatables, candy canes, telescope, torches. Bombs from the ground do not all explode: one museum piece looks like a bomb and does not (P235).
+Prop shops since 0.5.5: food, fruit, coffee and cake, fast food, meat and others. Clothes are sold in six different shops (news, 2022-08-03). Toys in the world: toy helicopter, rocking horse, horse on a stick (0.2.0), surfboards and hatching sea turtles as decoration on Paradise Island (0.7.5, 0.7.6), swimming rings, trampolines. Other objects: fire extinguisher (flies like a rocket, P359), oxygen bottle, TNT, bombs, balloons, buckets, sofas, televisions, instruments, inflatables, candy canes, telescope, torches. Bombs from the ground do not all explode: one museum piece looks like a bomb and does not (P235).
 
 ## 13. Achievements
 
@@ -321,7 +321,7 @@ Missing: 42. Reviews name three of them by content: $10,000 in the bank (N105, P
 | 0.5.5 | 2021-03-31 | Prop shops, emote wheel, tutorial, storm weather, house scene | Jelly job repeatable |
 | 0.6.0 | 2021-07-01 | Mountain laboratory, woodcutter, science, fire, quiz, contest vehicles | Worlds with four figures each; shops with own goods; side-by-side split screen. Many savegames were lost at this change |
 | 0.6.5 | 2021-08-10 | Museum, treasure hunting | - |
-| 0.6.6 | 2021-09-09 | Sleeping, fireworks, balloon tank | Helicopters hover |
+| 0.6.6 | 2021-09-09 | Sleeping, fireworks, balloon tank, Treasure Collection, bouncy castles, race to Farm Island | Helicopters hover; buttons easier to press; time and weather saved |
 | 0.7.0 | 2021-11-18 | Paradise and Mansion Island, ice cream, taxi, air rescue, golf | Physics Precision |
 | 0.7.1 | 2021-12-09 | Candy canes | flying clothes off in the flower cave |
 | 0.7.5 | 2022-04-14 | Ancient Trials, caves, fishing, disco, boats | new water; burger easier |
@@ -338,6 +338,6 @@ Missing: 42. Reviews name three of them by content: $10,000 in the bank (N105, P
 | **1.0** | 2025-09-18 | Space | End of early access, higher price |
 | 1.0.0.3 | 2025-10-03 | - | Gravity room easier, fewer asteroids |
 | **1.1** | 2026-08-27 | - | Crossplay, invite codes |
-| **1.2** | 2026-11-20 | Winter again | achievements work again, sewer money fault closed, new steps against harmful Workshop files, own keyboard for each player when naming a pet |
+| **1.2** | 2026-11-20 | Winter again | achievements work again, sewer money fault closed, own keyboard for each player when naming a pet |
 
 The long patch notes were cut by the collector after about 4,000 signs, so small points at their ends are missing.

@@ -58,7 +58,8 @@ No macOS version (N746).
 | Weakest months | April to June 2024 (94 %, after the sewers), October and November 2026 (94 and 93 %, after crossplay) | review history; reasons in `09` |
 | Strongest month | September 2025: 1,187 positive reviews (release of 1.0) | review history |
 | Players at one moment | 808 on Steam, 25 December 2026, night | Steam community page |
-| Copies sold | not found | - |
+| Copies sold | not found; a page asks "How many copies has Wobbly Life sold?" (title only) | WebSearch |
+| Success of 1.0 | titles only: "Rubber figure open world Sandbox game makes a smash hit debut on Steam", first place in the charts (Notebookcheck); called the greatest Steam hit of the autumn (PC Games, translated) | WebSearch |
 | Critics | Metacritic, OpenCritic, Nintendo Life and Cubed3 have pages on the game (titles only). Scores: not found | WebSearch |
 | Time to see everything | 99 hours for all achievements (P797, shortly before 1.0); "about 200 hours" (P810, after 1.0); "20 hours" for the essentials with two players in early 2022 (P244) | reviews |
 | Hours when reviewing (our sample) | half of the 861 negative writers had under 9 hours, half of the 998 positive ones under 33 | our count |
