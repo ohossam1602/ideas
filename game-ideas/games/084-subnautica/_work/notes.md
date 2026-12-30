@@ -5,7 +5,8 @@
 - [x] store.md, achievements.md (17, names hidden), review-history.tsv, news.md read in full (91 posts, long ones cut by the collector)
 - [x] reviews: ALL read (1,086 negative, 950 positive, plus second halves). Tallies: _work/tmp/themes.txt (negative), themes-pos.txt (positive); count with count.py [positive]
 - [x] pictures: 51 kept (30 Dec 2026), all 12 sheets + single views looked at; left out: jokes with faces, creatures and tools of mods (dark blue giant with "heart hands"), fan art, one black-white edit
-- [ ] a few WebSearches; [ ] files 00-12 (write one after the other); [ ] gm check, gm quotes
+- [x] 10 WebSearches used (30 Dec 2026), titles only: soundtrack, achievements, sales, age rating, mobile (8 July 2025 iOS/Android), Switch/PS5, press scores, no guns (Kotaku, MCV), similar games, zones
+- [x] files 00, 01, 02, 03 written and quotes checked; [ ] 04-12; [ ] gm check 084; [ ] last reading as a designer
 
 ## Problems and blockers
 - Web pages can't be opened here (30 Dec 2026). Only saved _work + WebSearch titles.
@@ -13,9 +14,18 @@
 - news.md: the collector cut long posts (end missing on several, e.g. 2018-01 launch has only the trailer post; 2.0 notes end mid-sentence; loot system 2015-02-24 ends at "con").
 
 ## Pages needed (what only an outside page could tell)
+- exact recipes, seeds, small fish, module lists, crush depths per step, size of bag, length of a day: Subnautica Wiki (subnautica.fandom.com) or wikily.gg/subnautica
+- names and shares of the 17 achievements: steamcommunity.com/stats/264710/achievements or trueachievements.com
+- age ratings: esrb.org/ratings/35858/subnautica and pegi.info
+- press reviews and scores: opencritic.com/game/5437, metacritic.com (PC Gamer, IGN, Game Informer, GamesRadar, Destructoid)
+- why no guns; design talk: kotaku.com "Revulsion with real guns inspired developer ...", mcvuk.com, gdcvault.com "The Design of Subnautica"
+- key list and option menus: pcgamingwiki.com/wiki/Subnautica
+- sales with date: dualshockers.com, twinfinite.net (5 million copies, near 10 million players)
+- composer credits: subnautica.fandom.com/wiki/Subnautica_OST
+- Freedom mode: is air off or on; time capsules: open or closed today: wiki, forum of the makers
 
 ## Facts from store.md (2026-12-25)
-Released 23 Jan 2018; dev+pub Unknown Worlds; 29.99 USD, now 7.49 (75 % off); Win+Mac; single-player, full controller, VR supported, cloud, 17 achievements, 1 DLC (1619300 = soundtrack, guess: news 2021-04-30); Metacritic 87; 346,142 recommendations; 3,123 in game; 374,395 pos / 11,197 neg = 97 %; 23 languages, voices English only. Min: Haswell 2 cores 2.5 GHz, 4 GB, HD 4600, 20 GB. Rec: 4 cores 3.2, 8 GB, GTX 550 Ti 2 GB. Flashing-light warning. VR: SteamVR, keyboard or gamepad required.
+Released 23 Jan 2018; dev+pub Unknown Worlds; 29.99 USD, now 7.49 (75 % off); Win+Mac; single-player, full controller, VR supported, cloud, 17 achievements, 1 DLC (1619300 = soundtrack, guess: news 2021-04-30); Metacritic 87; 346,142 recommendations; 3,123 in game; 374,395 pos / 11,197 neg = 97 %; 27 languages (counted again), voices English only. Min: Haswell 2 cores 2.5 GHz, 4 GB, HD 4600, 20 GB. Rec: 4 cores 3.2, 8 GB, GTX 550 Ti 2 GB. Flashing-light warning. VR: SteamVR, keyboard or gamepad required.
 Studio: founded Charlie Cleveland & Max McGuire, roots in 2003 Half-Life mod Natural Selection; team spread over world, office San Francisco.
 Review months: dips Dec 2016-Feb 2017 (89-90 %), Feb 2018 (88 %: 873 neg), Jul 2025 (91 %: 249 neg), Aug 2025 95; peak May 2026 14,070 pos (Subnautica 2 EA?).
 

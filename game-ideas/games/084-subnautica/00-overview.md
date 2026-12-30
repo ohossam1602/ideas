@@ -17,7 +17,7 @@ How to read the marks in this manual: **P** or **N** with a number is one collec
 | Later platforms | Nintendo Switch together with the second game (May 2021); iOS and Android on 8 July 2025 | search results, titles only (12) |
 | Last updates | 2.0 "Living Large" 13 December 2022; "2025 Patch" 12 August 2025; security fix 3 October 2025 | news |
 | Engine | Unity, with a terrain engine of their own made of small cubes ("voxel terrain engine") | news 2015-01-21, 2019-11-05 |
-| Price | 29.99 USD, on sale at 7.49 USD (25 December 2026). Doubled on 5 January 2021 (N599, N628), with more rises in single countries later; see 03 | Steam |
+| Price | 29.99 USD, on sale at 7.49 USD (25 December 2026). Raised on 5 January 2021 from about 25 USD, in Russia doubled (P451, N598, N599); more rises in single countries later, see 03 | Steam |
 | Add-ons | one: the soundtrack, 9.99 USD since 7 May 2021, before that part of the game | news 2021-04-30 |
 | Genre | underwater adventure with survival, crafting and building; many players also call it horror | Steam; 243 of 950 positive reviews praise the fear |
 | Camera | first person, seen through a diving mask when a mask is worn (picture 001) | pictures |
