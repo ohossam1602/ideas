@@ -1,0 +1,15 @@
+crowded: keys E/Q	\bpress(ing)? [EQRFTB]\b|\b[EQRF] (key|button)|клавиш|кнопк|按键|按E|右键|左键|右鍵|\btab\b|shift|ctrl|space ?bar|пробел|ЛКМ|ПКМ|botón|botão|\btecla|tuş|ボタン|キー
+crouch/lunge/sprint	crouch|crawl|lunge|sprint|присе|蹲|冲刺|衝刺|しゃが|agach|çömel|웅크
+emote	emote|\bdance|表情|动作|эмоц|танц|gestos|bailes|baile|dan[cç]a|emotes|이모트|감정 ?표현|エモート
+passport/customise	passport|паспорт|护照|護照|pasaporte|passaporte|여권|パスポート
+custom run/mini run	custom (run|match|game)|mini run|自定义|кастомн|personalizad|カスタムラン|커스텀|özel
+steam deck/controller	steam ?deck|controller|gamepad|手柄|геймпад|джойстик|mando|controle\b|コントローラ|패드|\bkol\b
+tomb/idol/gold	tomb|idol|golden|古墓|黄金|金宾|идол|золот|\bdorad|dourad|미라|金の
+temple/hot spring/tree	hot spring|温泉|источник|jacuzzi|джакузи|온천
+revive	reviv|resurrect|复活|復活|復活|воскре|возрод|canland|diril|부활|wiederbel|ressuscit
+unconscious/carry	unconscious|passed? out|knocked|carry(ing)?|晕|昏迷|背着|扛|сознани|тащи|bayıl|desmai|inconscient|desmay|기절|업고|気絶|担
+scout report/credits	credits|scout report|结算|титр|отчет|cr[eé]ditos|エンディング|엔딩|결말|结局|隐藏结局|secret end|true end|final (verdad|secreto)|скрыт.{0,5}концовк|концовк|gizli son
+snowstorm	blizzard|snow ?storm|暴风雪|暴風雪|寒风|метел|вьюг|буря|ventisca|nevasca|tormenta de nieve|눈보라|吹雪|schneesturm|kar f[ıi]rt
+wind	\bwind\b|大风|刮风|狂风|强风|ветер|ветр|viento|vento|바람|強風|突風|r[uü]zg[aâ]r
+rain	\brain|下雨|雨\b|ливень|дожд|lluvia|chuva|비가|スコール|ya[gğ]mur
+lava	lava|岩浆|熔岩|лав[аыеу]\b|magma|용암|溶岩

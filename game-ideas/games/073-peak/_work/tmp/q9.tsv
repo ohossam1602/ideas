@@ -1,0 +1,11 @@
+mirage/oasis	mirage|oasis|海市蜃楼|オアシス|мираж|оазис
+winterberry/napberry/fruits	winterberry|napberry|scorchberr|berrynana|kingberr|clusterberr|crispberr|黄雪莓|绿脆莓|绿脆梅|脆莓|毒苹果|apple|ma[cç][aã]s? |manzana|яблок|りんご|사과
+bone/diving	hallucinat|trip\b|drug|наркот|致幻|drogas?|kokain
+umbrella tree/redwood	redwood|секво|红杉|giant tree|big tree|大树
+wasp/ants	\bants?\b|муравь|蚂蚁
+bell tower/lamp	\bbell|钟|колокол|灯柱|鐘
+laser/spikes/mace	laser|spike|mace|激光|地刺|摆锤|шип[ыоа]|лезви|trap(s|ped)?\b|陷阱|ловушк|armadilh|trampas
+jokes kill friend	throw.{0,20}(friend|him|her) off|push(ed|ing)? (me|him|my)|推(下|队友)|踹|скину|столкн
+amulet/gem	amulet|gem\b|gems|宝石|勋章|талисман|амулет|самоцвет|medallion|медальон
+wizard hat etc	crab|astronaut|space ?suit|wizard|mummy|螃蟹|краб
+airport elevators	airport|机场|機場|аэропорт|aeropuerto|aeroporto|空港|공항

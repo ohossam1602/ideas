@@ -1,0 +1,21 @@
+Berries	berr(y|ies)|浆果|莓|果子|野果|ягод|bayas?\b|frutas?\b|열매|베리|果実|木の実|beeren|meyve|jag[oó]d|owoc
+Mushrooms	mushroom|shroom|蘑菇|菌子|菇|гриб|hongo|seta|cogumelo|버섯|きのこ|キノコ|pilz|mantar|grzyb|champignon
+Coconut	coconut|椰子|кокос|\bcocos?\b|코코넛|ココナッツ|kokos|hindistan c|noix de coco
+Banana	banana|香蕉|банан|pl[aá]tano|바나나|バナナ|banane|muz\b
+Honeycomb/bees	\bbees?\b|honey|hive|蜜蜂|蜂|蜂蜜|蜂窝|蜂巢|пчел|пчёл|улей|мёд\b|мед\b|abejas?|abelhas?|colmena|favo de mel|벌집|꿀|ハチ|bienen|\bar[ıi]lar|pszczo
+Egg	\begg|蛋|яйц|huevo|\bovos?\b|계란|달걀|たまご|卵|yumurta|jajk
+Scout cookies/trail mix/granola/airline food	cookie|granola|trail mix|airline food|饼干|餅乾|航空餐|飞机餐|能量棒|печенье|печенья|батончик|самол[её]тн.{0,6}ед|galleta|biscoito|쿠키|クッキー|kurabiye|ciastk|keks
+Marshmallow/hot dog	marsh?mallow|棉花糖|маршм|зефир|malvavisco|bomb[oó]n|마시멜로|マシュマロ|hot ?dog|хот-?дог|热狗|熱狗|핫도그|ホットドッグ|sosis|сосиск
+Cannibalism	cannibal|каннибал|吃(掉)?队友|吃人|烤鸡|烧鸡|canibal|식인|人肉|共食い|roast(ed)? chicken|frango|pollo|kanibal|yamyam|치킨|курин|курица|куриц
+Fortified milk	milk|牛奶|молок|leche\b|\bleite|우유|ミルク|süt\b|mleko
+Tick	\bticks?\b|蜱|клещ|garrapat|carrapat|진드기|マダニ|ダニ|zecke|kene\b|kleszcz
+Spider	spider|蜘蛛|паук|паук|araña|aranha|거미|クモ|spinne|örümcek|pająk|araign
+Zombie	zombie|зомби|僵尸|殭屍|zumbi|zombi|좀비|ゾンビ
+Beetle	beetle|甲虫|жук|escarabaj|besouro|딱정벌레|カブトムシ|käfer|böcek|chrząszcz
+Scorpion/antlion/cactus	scorpion|antlion|cactus|cacti|蝎子|蚁狮|仙人掌|скорпион|кактус|муравьин|escorpi[oó]n|escorpi[aã]o|전갈|선인장|サボテン|サソリ|akrep|kakt[uü]s
+Tornado/tumbleweed	tornado|tumble ?weed|龙卷风|龍捲風|风滚草|торнадо|смерч|перекати|huracán|furac|토네이도|회전초|竜巻|hortum
+Geyser	geyser|间歇泉|гейзер|g[eé]iser|간헐천|間欠泉|gayzer
+Jellyfish/urchin	jelly ?fish|urchin|水母|海胆|медуз|морск.{0,4}еж|[ёе]ж[аи]?\b|medusa|erizo|[aá]gua.?viva|ouri[cç]o|해파리|성게|クラゲ|ウニ|denizanas
+Capybara	capy|水豚|卡皮巴拉|капиба|capiba|carpincho|카피바라|カピバラ|kapibar
+Looker/mimic/yeti	looker|mimic|мимик|模仿|伪人|偷看|yeti|йети|미믹
+Exploding plants/poison ivy	explod|взрыв|爆炸|poison ivy|ядовит.{0,8}(раст|цвет|плющ)|毒藤|荆棘|刺|thorn|шип|колюч|espin|가시|とげ|dorn|diken|kolc
