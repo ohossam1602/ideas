@@ -1,12 +1,12 @@
 # Subnautica: what players liked
 
-**Basis.** 950 good reviews with text from Steam, December 2014 to December 2026, all read whole (273 of them from before the release in January 2018). "Counted" is our own tally while reading; one review can stand in several points, so the figures show weight, not exact shares. ° marks what we translated. On Steam the game stands at 374,395 good to 11,197 bad reviews (97 % good, 25 December 2026).
+**Basis.** 950 good reviews with text from Steam, December 2014 to December 2026, all read whole (273 of them from before 2018, 286 from before the release on 23 January 2018; in the table "before" and "after" part at 1 January 2018). "Counted" is our own tally while reading; one review can stand in several points, so the figures show weight, not exact shares. Points 10, 11, 12 and 14, the translator and the wish for a partner were completed on 30 December 2026 by a word search in many languages, reading the passage round each hit. The others hold only reviews that make a real point of the matter, so read them as "at least": passing words of praise ("great soundtrack") are not in them. ° marks what we translated. On Steam the game stands at 374,395 good to 11,197 bad reviews (97 % good, 25 December 2026).
 
 **Press.** The pages could not be opened (web pages not reachable, 30 December 2026). Proven is only: 87 on Metacritic (shown on the Steam page), two headlines seen in the search list, and that PC Gamer, Game Informer and bit-tech have tests online (12). GamesRadar's headline puts fear first, like the players: "I haven't felt this petrified in a video game since Resident Evil 7" (title only). Niche Gamer's is "It's Better Down Where it's Wetter" (title only). Their arguments are therefore missing here, and everything below comes from **players**.
 
 ## In one table
 
-| Rank | Point | Counted of 950 | Before release | After |
+| Point | What | Counted of 950 | Before 2018 | After |
 |---|---|---|---|---|
 | 1 | Fear without a horror game | 243 | 40 | 203 |
 | 2 | Beauty of the world | 229 | 74 | 155 |
@@ -17,11 +17,13 @@
 | 7 | A house and boats of one's own | 51 (base) | 14 | 37 |
 | 8 | Growth that changes what you can do | 40 | 2 | 38 |
 | 9 | Fair, light making of things | 28 | 11 | 17 |
-| 10 | Overcoming one's own fear | 26 | 6 | 20 |
-| 11 | Works for people who dislike the genre | 21 | 0 | 21 |
-| 12 | Being alone, no weapons, respect for life | 18 and 13 | 8 | 23 |
-| 13 | A maker who listens | 56 (early access), 76 (memorial for a fan) | 49 | 83 |
-| 14 | Gifts to strangers: time capsules | 15 | 0 | 15 |
+| 10 | Overcoming one's own fear | 43 | 9 | 34 |
+| 11 | Works for people who dislike the genre | 25 | 0 | 25 |
+| 12 | Being alone, no weapons, respect for life | 39 and 24 | 17 | 46 |
+| 13 | A maker who listens | 56 (early access), 88 (memorial for a fan) | 50 | 94 |
+| 14 | Gifts to strangers: time capsules | 27 | 0 | 27 |
+
+Points 1 to 7 stand in the order of their numbers. From 8 on we put first what helps a designer most: by number alone point 12 would come after 6, points 10 and 8 after 7, and the time capsules (27) next to making things (28), before point 11. Point 13 is about the makers, not about play, and stands apart.
 
 Story rose from 6 to 121 mentions once the end was built in. Before that, players loved the place alone.
 
@@ -87,7 +89,7 @@ Story rose from 6 to 121 mentions once the end was built in. Before that, player
 
 **Why:** the player makes the connection, so it feels like an own discovery. The story waits: whoever does not answer the radio stays longer (P310°, P540°). And it turns: the monster of the plan is a dying mother who asks for help (05).
 
-- "What is a wave without the ocean?" This farewell of the Emperor is quoted again and again (P371, P658, P932)
+- "What is a wave without the ocean?" This farewell of the Emperor stands, whole or in part, in eight of the 950 reviews (P371, P470°, P585, P588°, P725°, P831°, P891°, P932)
 - "trust me, it's worth the read and you'll see yourself searching for new PDAs to learn more" (P410)
 
 **For a new game:** one clear hope after two hours, and take it away in front of the player (P249 names the message "rescue is coming" as the moment that changed everything).
@@ -96,7 +98,7 @@ Story rose from 6 to 121 mentions once the end was built in. Before that, player
 
 **What exactly:** animals that can be told apart by ear; silence; few pieces of music at the right time (06).
 
-**How often:** 74 of 950; besides it many bad reviews praise it (N421, N882).
+**How often:** 74 of 950 make a point of it, about a hundred more praise it in passing (word search, hits read in short). Bad reviews praise it, too (for example N421, N436, N882).
 
 **Why:** the ear sees farther than the eye in dark water.
 
@@ -147,7 +149,7 @@ Story rose from 6 to 121 mentions once the end was built in. Before that, player
 
 **What exactly:** people who are afraid of deep water tell how they went on: first with the lamp, then with the boat, at last alone in the dark.
 
-**How often:** 26 of 950, 13 more say it gave comfort in hard times or tell of childhood (own estimate from 3 and 14 mentions).
+**How often:** 43 of 950, among them some who only write that the game can help with it (P90, P215). Besides, 3 tell of comfort in hard times and 14 of childhood.
 
 **Why:** the player gets stronger outside the screen, too. The game gives them all the time they want.
 
@@ -160,7 +162,7 @@ Story rose from 6 to 121 mentions once the end was built in. Before that, player
 
 **What exactly:** reviews that begin by saying that the writer does not like survival games, and then praise this one.
 
-**How often:** 21 of 950, all after release.
+**How often:** 25 of 950, all since January 2018.
 
 **Why:** there is an aim and an end, one always knows roughly why one collects; hunger is mild; no enemies at night, no other players.
 
@@ -173,20 +175,20 @@ Story rose from 6 to 121 mentions once the end was built in. Before that, player
 
 **What exactly:** no partner, no gun, killing gives nothing. One observes, evades, uses habits.
 
-**How often:** 18 like the loneliness, 13 the calm or the lack of guns.
+**How often:** 39 like the loneliness, 24 the calm or the lack of guns.
 
 **Why:** alone, each sound counts; without a gun, each animal stays a riddle. The makers left weapons out on purpose (title of an interview in Kotaku, 12); P261 likes that the reason is told in the game itself.
 
 - "This game is amazing and multiplayer would cheapen its impact." (P285, 822 readers found it helpful)
 - P908: it does not teach people to destroy or to rob, it teaches respect for nature° (320 readers)
 
-**For a new game:** if killing pays nothing, players begin to look. **Contradiction:** 79 good reviews wish for playing together all the same (09, point 11).
+**For a new game:** if killing pays nothing, players begin to look. **Contradiction:** 112 good reviews wish for playing together all the same (09, point 11).
 
 ### 13. A maker who listens
 
 **What exactly:** three years of open work with a feedback key (F8), monthly posts, a public task board. And after the death of a Chinese fan who had translated the game alone, the makers put a memorial for this fan into the game (P226, P286, P634).
 
-**How often:** 56 praise the open development, 39 of them during it; 76 mostly Chinese reviews honour the translator.
+**How often:** 56 praise the open development, 39 of them during it; 88 mostly Chinese reviews honour the translator.
 
 **Why:** people saw their hints built in. A small, honest sign from the makers was answered with thousands of buyers' loyalty (guess).
 
@@ -198,11 +200,12 @@ Story rose from 6 to 121 mentions once the end was built in. Before that, player
 
 **What exactly:** whoever ends the game packs a box with a message, a picture and a few things; it turns up in somebody else's sea.
 
-**How often:** 15 of 950, all warm.
+**How often:** 27 of 950, all since the release: 23 tell of a capsule they left or found, 4 only praise or name the idea (P634, P677, P794, P813). Nearly all are warm. P943° was bitter about a first capsule full of posters and toys and was healed by three better ones; P506° left an empty one, because those found had held no tools. Among the bad reviews N696 and N1031° like the capsules, N683 doesn't.
 
 **Why:** after 30 lonely hours a human hand reaches out. P445 was moved to tears on the rocket, understanding at last who had once sent the gear that was needed most°; P511 filled the box with mineral water, remembering what had been missing most at the beginning°.
 
-- Bad side: P943 opened the first one full of joy and found posters and soft toys° (three better ones followed); N683 dislikes getting late things and hints at the plot so early
+- P696 found seven in forty hours and kept playing despite a fear of the deep, in order to leave one for the next person°
+- Bad side: N683 dislikes getting late things and hints at the plot so early; P450 loaded an older save, and the capsule with the stasis rifle was gone°
 
 **For a new game:** one gift per finished game, checked words, useful things only.
 
@@ -217,10 +220,11 @@ Story rose from 6 to 121 mentions once the end was built in. Before that, player
 | The tree in the cave | P464, P445 | peace in the most dangerous place |
 | Meeting the Emperor | P371, P658 | giant, but gentle |
 | Last evening before the rocket | P932, P298, P326 | tidying up a home one leaves; P326 stayed for ever° |
+| Lift-off | P293°, P315°, P380° | switches closed by one's own hand, a countdown, a blow from the old wreck, then silence and a voice |
 
 ## What we learn from the order
 
 1. The first four points are **one**: a place so strong that it makes afraid, happy and curious at once. No system stands among them.
 2. The systems (7, 8, 9) are praised because they **serve** the way down.
-3. People remember single moments, not hours. The game has about seven of them.
+3. People remember single moments, not hours. The game has about eight of them.
 4. "You will only play this for the first time once!" (P557); 17 wish they could forget it and start anew. A game that lives by discovery has little to give the second time. That is no fault, if the first time is 30 hours long.

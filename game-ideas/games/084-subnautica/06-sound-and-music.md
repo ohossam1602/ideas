@@ -1,6 +1,6 @@
 # Subnautica: sound and music
 
-Sound is, by the players' own words, half of the fear and half of the beauty. 74 of 950 positive reviews name sound or music as a strong point (counted while reading), and even the angry reviews of February 2018 praise it, because their anger was about the firing of the man who made it. We could not listen; everything here comes from texts.
+Sound is, by the players' own words, half of the fear and half of the beauty. 74 of 950 positive reviews make a point of sound or music (counted while reading; about a hundred more praise it in passing, by a word in a list or a ticked box), and even the angry reviews of February 2018 praise it, because their anger was about the firing of the man who made it. We could not listen; everything here comes from texts.
 
 ## 1. Who made it
 

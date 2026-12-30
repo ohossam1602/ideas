@@ -23,7 +23,7 @@
 - key list and option menus: pcgamingwiki.com/wiki/Subnautica
 - sales with date: dualshockers.com, twinfinite.net (5 million copies, near 10 million players)
 - composer credits: subnautica.fandom.com/wiki/Subnautica_OST
-- Freedom mode: is air off or on; time capsules: open or closed today: wiki, forum of the makers
+- Time capsules: do new ones still arrive today; saving: one slot for each game or for each mode (N1031 against N903); when exactly the illness begins: wiki, forum of the makers. (Air in Freedom is settled: needed, P346, P343, N289.)
 
 ## Facts from store.md (2026-12-25)
 Released 23 Jan 2018; dev+pub Unknown Worlds; 29.99 USD, now 7.49 (75 % off); Win+Mac; single-player, full controller, VR supported, cloud, 17 achievements, 1 DLC (1619300 = soundtrack, guess: news 2021-04-30); Metacritic 87; 346,142 recommendations; 3,123 in game; 374,395 pos / 11,197 neg = 97 %; 27 languages (counted again), voices English only. Min: Haswell 2 cores 2.5 GHz, 4 GB, HD 4600, 20 GB. Rec: 4 cores 3.2, 8 GB, GTX 550 Ti 2 GB. Flashing-light warning. VR: SteamVR, keyboard or gamepad required.
@@ -411,11 +411,19 @@ rest-negative-07..09 read: ALL NEGATIVE TEXTS READ (1,086 portions + all second 
 - P932/P371 quote of the Emperor's farewell (English as typed).
 
 ## Tally of positives (950; before 2018: 273) - counted by hand while reading, one review can stand in several
+(First count. Newer numbers for the small points: section "First repair" at the end.)
 fear/horror as a strong point 243; beauty 229; exploring/curiosity 189; atmosphere 128; story 127; wish for multiplayer in a positive 79; honour for the Chinese fan translator 76; sound/music 74; good early access 56; base building 51; progress/unlocking 40; crafting 28; overcame own fear 26; "not my genre, but" 21; play blind 20; liked being alone 18; wish to forget and replay 17; time capsules 15; childhood 14; calm/peaceful 13; real divers praise 11; Titan jokes 8; co-op mod 7.
 
 ## Last quote test (30 Dec 2026): what stays shown and why
 - 00 "news 2015-09-10" is the explanation of a mark; 00, 08, 12: titles of web pages seen in the search list (title only); 01 "over O2, food or water" stands in P164, named in the same sentence; 06 "bored of watching you die" stands in P883, named in the same cell.
 
 ## For the checker
-- Not proven and marked so: bag size, day length, exact recipes, achievement names, age rating, key list, composer, press arguments, whether air counts in Freedom, whether time capsules still arrive.
+- Not proven and marked so: bag size, day length, exact recipes, achievement names, age rating, key list, composer, press arguments, whether time capsules still arrive.
 - Own tallies: _work/tmp/themes.txt and themes-pos.txt, counted by _work/tmp/count.py.
+
+## First repair (30 Dec 2026)
+- All 12 gaps of checks/084-1.md mended; each row looked up in the reviews and news first. Changed against the checker's ready rows: "players take out all but one cell" is one player's advice (P634); "one slot for each mode" is N1031 alone, N903 began a second game beside the first; debris of the Aurora strikes on the way up, before the orbit (P315), P293 only says that the rocket seemed to fall; "at 1,400 m" for the vehicle left behind is not in N1031 ("at great depth").
+- Further wrong citations found on the way and mended: N871 (no word on a list of tasks), N978 (only supposes a setting for autosave), N656 (zones no longer load, not a save inside a wall), N1015 (enzyme recipe missing when one drives through the arch), Warper "at any place" (P634: only in its own area), P933 against P295 on lost tools.
+- Counts: small tallies were too low in general, because side remarks had not been noted. Completed by word search in many languages, the passage round every hit read, lists in _work/tmp/themes.txt and themes-pos.txt (block "added in the first repair"), state before in *-before-repair1.txt, counted by count.py. New: positive: capsules 27, fear overcome 43, dislikes the genre 25, likes being alone 39, calm or no guns 24, wish for a partner 112, translator 88. Negative: saving 126, bag 33, weapons 47, needs 32, story 42, base 30, Cyclops 17, price 29, fear 16, languages 12, keys 9, mods 23.
+- Not completed, so lower limits: fear, beauty, curiosity, atmosphere, story, sound (74 make a point of it, about 100 more in passing), base, growth, making; bugs, crashes, hidden recipes (a test since 2018 found about 7 more than 109), grind, slump, map, VR, stutter.
+- The split "before/after" in both tables is 1 January 2018, not the release day (386 bad and 286 good before the release).

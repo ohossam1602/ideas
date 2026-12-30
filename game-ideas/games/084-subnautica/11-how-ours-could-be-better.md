@@ -42,7 +42,7 @@ As a common example we use **"Under the White"** (working title): *Forty years a
 ## Improvements
 
 ### 1. The game saves, you never do
-Quietly at each hearth, every three minutes, and when one leaves. Five older states with picture, place and time; the last one is never overwritten before the new one is proved sound. If the program finds you inside a wall or under the ground when loading, it puts you at the last hearth and says so. Test: pull the plug 200 times; nobody may lose more than three minutes. (answers 09-2)
+Quietly at each hearth, every three minutes, and when one leaves. Five older states with picture, place and time; the last one is never overwritten before the new one is proved sound. If the program finds you inside a wall or under the ground when loading, it puts you at the last hearth and says so. After loading, time stands still until the first key press. Test: pull the plug 200 times; nobody may lose more than three minutes. (answers 09-2)
 
 ### 2. Luck may help, never block
 What the way needs lies at two fixed places **and** comes nearer: after 40 minutes without progress a trader's basket, a letter or the animal's nose points to it. Only extras (colours, second ways, small comforts) lie by chance. (answers 09-3)

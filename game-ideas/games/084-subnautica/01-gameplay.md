@@ -15,9 +15,9 @@ You are a diver alone on an ocean planet. The aim changes as you learn more:
 | Then | get rid of the illness that keeps the gun locked for you | ruins in the deep, a voice in your head |
 | Last | build a rocket and leave | recipe sent to the captain's cabin of the Aurora |
 
-There is no list of tasks anywhere (P776, N871). The aims are never forced: the story waits as long as you leave the radio unanswered, and players use that to stay longer in a quiet stretch (P310, P540).
+There is no list of tasks anywhere (P776°). The aims are never forced: the story waits as long as you leave the radio unanswered, and players use that to stay longer in a quiet stretch (P310, P540).
 
-**You win** when the rocket "Neptune" lifts off. **You can't lose** in the normal mode: after death you wake in the last base or pod (section 12). Only in Hardcore is the game over, and the save is deleted (P346).
+**You win** when the rocket "Neptune" lifts off. **You can't lose** in the normal mode: after death you wake in a base, the Cyclops or the pod (section 12). Only in Hardcore is the game over, and the save is deleted (P346).
 
 ## 2. The four modes
 
@@ -25,15 +25,15 @@ Chosen at the start of a game. "The game environment is the same for all 4 types
 
 | | Survival | Freedom | Hardcore | Creative |
 |---|---|---|---|---|
-| Air | yes | see note | yes, **no warnings** when it runs low (news 2020-08-06) | no limit |
+| Air | yes | yes (P346, P343) | yes, **no warnings** when it runs low (news 2020-08-06) | no limit |
 | Food and water | yes | **no** | yes | no |
 | Dangerous animals | yes | yes | yes | yes, even at the map's edge (P295) |
-| Death | wake up again, lose part of the bag | the same (guess) | one life, save deleted (P346, P472) | none (P155) |
+| Death | wake up again, lose part of the bag | wake up again: "No perma death" (P164, 2016); what is lost: probably the same (guess) | one life, save deleted (P346, P472) | none (P155) |
 | Materials needed | yes | yes | yes | **no**, everything known from the start |
 | Story | yes | yes | yes | **no** (P155, P552) |
 | Saving | any time by hand | any time | only by leaving to the main menu (P472) | any time |
 
-Note: P164 (2016) writes that Freedom has no worry "over O2, food or water"; P360, P552 and N469 speak only of hunger and thirst being off. We tell it as: hunger and thirst off for sure; whether air was ever off, not settled.
+Note: Freedom needs air, but no food and no water. One player lists after a run in each mode what one needs in Creative, Freedom, Survival and Hardcore: "nothing, oxygen, oxygen + food + water and oxygen + food + water + only 1 life" (P346, October 2018). Another: hunger and thirst are off, "but you still have to watch your oxygen" (P343, September 2018). N289° (November 2016) says the same, and P360, P552 and N469 too speak only of hunger and thirst being off. P164 alone (May 2016) writes "no worry over O2, food or water".
 
 **Changing after the start:** not offered in the menu (N878). Players do it with the developers' command line (P360 went to Freedom after 20 to 30 hours to be less stressed and didn't regret it) or by changing one number in a text file of the save (P144, 2016). Using commands blocks achievements in that save (N497, N756, P748). On difficulty within Survival there is no choice at all (N374).
 
@@ -65,7 +65,7 @@ What comes in the first hours by itself: the PDA warns that the ship's engine wi
 
 Advice that players repeat to new ones: only the tank you wear is refilled; a spare one must be filled first by putting it on at the surface (P295, P870).
 
-**Deeper water uses more air.** A mask called Rebreather lessens that (N646). How strong the effect is: not found (web pages not reachable, 30 December 2026). There is **no** diver's illness, no slow way up, no pressure on the body itself; one swims freely at 1,300 m if the air lasts. This was a choice for fun: "You know what, to hell with realism!" (translated, P354); N515 finds it absurd.
+**Deeper water uses more air.** A mask called Rebreather lessens that; N646° needs it from about 200 m down. How strong the effect is: not found (web pages not reachable, 30 December 2026). There is **no** diver's illness, no slow way up, no pressure on the body itself; one swims freely at 1,300 m if the air lasts. This was a choice for fun: "You know what, to hell with realism!" (translated, P354); N515 finds it absurd.
 
 **Food in detail** (P155, P295, P750, notes from 2016 to 2024):
 
@@ -83,9 +83,9 @@ Advice that players repeat to new ones: only the tank you wear is refilled; a sp
 |---|---|---|
 | Heat | lava zones, hot vents | Reinforced Dive Suit (news 2016-09-22); the Seamoth and Cyclops can burn too |
 | Radiation | sea round the Aurora after the blast | Radiation Suit, or mend the leaks in the engine room: three game days later it is gone for good (P183, P295) |
-| Illness (Kharaa) | you have it from the start of your stay (section 6 of file 05) | nothing until the end. It costs no health; the hand gets green blisters (picture 050) and scanning yourself shows it |
+| Illness (Kharaa) | you find out when you scan yourself at the gun island. P295° writes that whoever comes near this island is infected for sure, P287° that one catches it soon after landing; whether you had it before: not settled (steps 7 and 9 in section 3 of file 05) | nothing until the end. It costs no health; the hand gets green blisters (picture 050) and scanning yourself shows it |
 
-**Do the needs wear out as a game?** Yes, on purpose. After the first evenings a few melon plants feed you for good (P312: eight plants), a filter machine makes water. Praised as "a background concern" (P542) and blamed as a chore: 28 of 1,086 negative reviews complain about eating and drinking.
+**Do the needs wear out as a game?** Yes, on purpose. After the first evenings a few melon plants feed you for good (P312: eight plants), a filter machine makes water. Praised as "a background concern" (P542) and blamed as a chore: 32 of 1,086 negative reviews complain about eating and drinking.
 
 ## 5. Air, pressure and light: the three locks
 
@@ -126,7 +126,7 @@ Going deeper than allowed: a deep groan, creaking, the hull cracks and loses str
 ## 7. Scanner, recipes, wrecks
 
 1. **Scan everything.** Hold the scanner on a plant, animal, wreck piece or yourself until a ring is full. Moving away starts it anew (P776). Living things add a page to the data bank, with hints that are truly useful: which animal likes metal, what a plant is good for (P634, P354).
-2. **Pieces ("fragments").** A big device needs several of its pieces, for example the Cyclops hull, bridge and engine, three of each (N485, P158). When you have them, the recipe is yours. What later pieces of a known device give: not found in our sources.
+2. **Pieces ("fragments").** A big device needs several of its pieces, for example the Cyclops hull, bridge and engine, three of each (N485, P158). When you have them, the recipe is yours. Later pieces of a device you already know give titanium: the same five or six things lie about everywhere and become in time "a seemingly endless supply of titanium" (N809), so a double find is never worthless.
 3. **Data boxes.** Small sealed boxes in wrecks with a finished recipe.
 4. **Where.** Mostly in wrecks since April 2016 (news 2016-04-05). The place of a wreck is fixed, what lies inside is mixed up anew in part: "Some minor elements of the world are randomized (starting location, placement of resource nodes, and distribution of certain blueprints), but otherwise, the game's world is 100% hand-crafted" (P542). Same view in P181, P544, P547, N646, N1013, N1058; N346 and P142 say everything is always in the same place, which holds for the map, the wrecks and the story.
 5. **Consequence.** One can miss an important recipe for dozens of hours, and nothing says so. This is the biggest complaint on play (09-3).
@@ -160,7 +160,7 @@ Rules:
 - Storage: small wall lockers with a name label, big lockers, a floating box, a box one carries and puts down, the pod's box, boxes in the vehicles, 4 modules in the Seamoth. Trash bins really delete things (news 2017-01-26).
 - Things you drop stay for ever where you dropped them; P246 found a repair tool again after 14 hours.
 
-23 negative reviews complain about the small bag; P354 calls sorting lockers the "heart and soul"° of life in the base; P737 counted 20 full boxes and still searched.
+33 negative reviews complain about the small bag; P354 calls sorting lockers the "heart and soul"° of the game; N737 had "almost 20 storage devices full of every type of supply" when the end asked for much of everything, and was spared most of the gathering.
 
 ## 10. Building a base
 
@@ -170,18 +170,18 @@ Rules:
 
 P363 suspects that the number is shared by all bases of a game; nobody else says so, so treat it as an error of this player or a fault.
 
-**Power.** No power, no air, no light, no machine (news 2016-04-05).
+**Power.** No power, no air, no light, no machine (news 2016-04-05). Single machines can't be switched off to save it; when it runs short, no air is made, the light goes dim and the same warning comes again and again (N809, 2023).
 
 | Source | Fuel | Good for | Weak side |
 |---|---|---|---|
 | Solar panel | sun | the shallows; two carry 2 to 4 rooms (P634) | nothing at night, weak in the deep |
 | Bioreactor | any plant or animal | everywhere; lasts very long on small fish, mushrooms, eggs (P634) | must be filled by hand |
-| Thermal plant | heat of vents | the deep; power for ever | only near heat; in the lava prison one is not enough (P634); N464 measured only 50 °C beside lava |
+| Thermal plant | heat of vents | the deep; power for ever | only near heat; in the lava prison one is not enough (P634); N464° measured 50 °C on lava and at most 71 °C on the lava of the lava zone, so the machine never ran at full strength |
 | Nuclear reactor | uranium rods | big late base | needs rare ore; two rods last to the end (P634), another says a week (N696) |
 
 Power Transmitters lead it over distance.
 
-**What a base is for.** Air station, storage, charging, repair and paint of the vehicles, farm, map room, bed, beauty. **What it is not needed for:** the story can be finished with two or three rooms (N887, P611). Nothing ever attacks a base (P190), and once the Cyclops floats it can do nearly everything a base does (N739, N743, P776). 19 negative reviews call base building pointless or limited; 51 positive ones love it.
+**What a base is for.** Air station, storage, charging, repair and paint of the vehicles, farm, map room, bed, beauty. **What it is not needed for:** the story can be finished with two or three rooms (N887, P611). No animal sets out to attack a base (P190°, N299°); but by a fault some swim through its walls, and an Ampeel can then hurt you inside (P776°), and whoever fights inside makes the base leak (P158°, 2016). Once the Cyclops floats it can do nearly everything a base does (N739, N743, P776). 30 negative reviews call base building pointless, limited or clumsy; 51 positive ones love it.
 
 ## 11. Vehicles
 
@@ -193,7 +193,9 @@ Power Transmitters lead it over distance.
 | Weak | battery, bag space | thin shell, 200 m at first | slow, sinks, gets stuck indoors | slow, wide, hungry for power, draws giants |
 | Can be given | – | 4 modules | 6 places in all (P221); two of them the arms (guess) | 6 modules (news 2017-08-21) |
 
-**Rules they share.** Energy cells run down and are swapped or charged in the Moonpool or on the Cyclops. Damage by bumps, bites and pressure; welded by hand from outside. Seamoth and PRAWN can **not** be repaired while they hang in the dock by some reports (N435, N1040), though the makers' post says that docking repairs, charges and modifies (news 2016-08-23): so expect charging for sure, repair not. A vehicle left alone is not safe: animals push and bite it (N642, N761, N809).
+**Rules they share.** Energy cells run down and are swapped or charged in the Moonpool or on the Cyclops. Damage by bumps, bites and pressure; welded by hand from outside. Seamoth and PRAWN can **not** be repaired while they hang in the dock by some reports (N435, N1040), though the makers' post says that docking repairs, charges and modifies (news 2016-08-23): so expect charging for sure, repair not (N696, December 2021: the moonpool "won't even repair my ride"). A vehicle left alone is not safe: animals push it deeper until it bursts (N642), and they follow a driven one up to the surface (N1057°).
+
+**In the dock.** In the Moonpool the storage of a docked vehicle can't be opened, nor the modules and energy cells of a docked PRAWN; in the dock of the Cyclops most of this works (N435, February 2018). The Moonpool can't be turned (N435), and one of its holding arms blocks the torpedo hatch of a docked Seamoth (N491, 2019).
 
 **If you die**, the vehicle stays where it is with everything in it (P295). If that is 1,200 m down, you need a second one to fetch the first. **If it is destroyed**, its goods are lost; of a sunken Cyclops the wreck stays on the ground and one can swim in and take out modules and gear (news 2017-04-28).
 
@@ -202,7 +204,9 @@ Power Transmitters lead it over distance.
 | System | Effect |
 |---|---|
 | Speeds: slow, standard, flank | faster = louder = seen from farther; flank speed heats the engine and sets it on fire after about 20 seconds (N368), even with the efficiency module (P634) |
-| Silent running | quiet for a short time, costs power (news 2017-06-21) |
+| Silent running | quiet at any speed. In June 2017 it held for a short time and then had to recover (news 2017-06-21); since August 2017 there is no waiting time any more, nor for the shield (news 2017-08-21). No sure help: a Ghost Leviathan and a Sea Dragon attacked N784 (2023) even so |
+| What can hurt it | since August 2017 middle-sized animals no longer can; the post names Lava Lizard, Bone Shark and Stalker (news 2017-08-21). Giants such as Reaper, Ghost Leviathan and Sea Dragon are not on that list, nor are the Lava Larvae, which drink the power; rocks and fire do harm, too |
+| Energy | six cells. P634's advice before a long walk: lights and engine off, five of the six cells taken out, because something down there (a Ghost Leviathan or an electric eel, perhaps a fault of the game) had once drained them all |
 | Engine off, lights off | full quiet; giants lose interest and "ignore" you (P491). N784 had a Ghost Leviathan and a Sea Dragon circle for hours all the same |
 | Shield | throws back attacks for a moment and shakes off the energy-eating Lava Larvae (N456°) |
 | Decoy, sonar, danger map, fire suppression | modules |
@@ -217,9 +221,9 @@ The boat says of itself that it needs a crew of three (N93, P373, P424): players
 
 | | Survival | Hardcore |
 |---|---|---|
-| Where you wake | last base, Cyclops or pod you were in; pod if there is none (P164, P372) | nowhere |
-| What you lose | materials in the bag: "random items and amounts from your inventory" (P164, 2016), all of them (P295, 2018); those picked up since the last visit home are the ones at risk (guess from "Inventory saved", P158) | everything |
-| What you keep | tools and worn gear (P295), recipes, story, base, stored goods | – |
+| Where you wake | base (P164, 2016: "closest base"; N550, 2020), main base or pod (P776°, 2024), Cyclops (N478°, 2018) | nowhere |
+| What you lose | materials in the bag: "random items and amounts from your inventory" (P164, 2016), all of them (P295°, 2018; P776°, 2024). At risk is what you picked up since you last entered pod, base or Cyclops: the game keeps the bag as it was then (P158°, 2016; N118, 2016: "you lose everything you collected that outing when you die. Your inventory is secured in your pod or base."). That is what "Inventory saved" on the screen means | everything |
+| What you keep | tools and worn gear (P295°), recipes, story, base, stored goods. P933 (2026) says otherwise: the base stays, but "you'll have to rebuild all your tools and vehicles" | – |
 | Vehicle | stays where you left it | – |
 
 Many simply load the last save instead (P295 advises it). N537 finds death too cheap ("You just respawn"), N989 and P933 find it too dear: far down it costs the bag **and** the vehicle, and with it hours.
@@ -236,25 +240,25 @@ Most animals ignore the player; **only few attack without a reason, and mostly o
 | Stalker | a diver in the kelp; **metal** | bites; but loves scrap metal, carries it about, loses teeth on it | throw it scrap or a fish and pick up the tooth (P190, P137); a cut of the knife |
 | Gasopod | nearness | lets out gas pods that burst green and burn | leave; or gather the pods for torpedoes |
 | Sand Shark | diver over sand | lies under sand, jumps | keep off the ground |
-| Bone Shark | light and movement (guess) | bites divers and boats | perimeter shock; outrun |
+| Bone Shark | light and movement (guess) | bites divers and small boats; the Cyclops is immune since August 2017 (news 2017-08-21) | perimeter shock; outrun |
 | Biter, Bleeder | nearness | nibble in groups; suck the arm in dark places | one or two cuts |
 | Ampeel ("Shocker") | nearness | shocks, hurts boats and even people inside a base (P776) | distance |
 | Mesmer | nearness | holds the diver as if hypnotised (news 2016-10-27); one player almost drowned by it (N642) | look away and swim (guess) |
 | Snake of the Jellyshroom caves | diver near its mushroom | hides in the big mushrooms and shoots out (P426, P293) | keep off the mushrooms |
 | Crabsquid | **lamps** and running machines | a shock wave switches off all electric things; hits | switch the lamps off: then it doesn't see you (P886°) |
-| Warper | the ill diver, at any place | appears out of nothing, pulls you **out of your vehicle** beside it, cuts | keep moving and don't look at it (one voice, P634); a hit makes it leave; after the cure it does nothing any more (P295) |
+| Warper | the ill diver, inside its own area (P634°) | appears out of nothing, pulls you **out of your vehicle** beside it, cuts; one blow can kill (N478°, 2018) | keep moving and don't look at it (one voice, P634); a hit makes it leave; after the cure it does nothing any more (P295) |
 | Reaper Leviathan | anything that moves near its place | seizes the Seamoth, shakes it, bites; roars before | stay outside its few places; perimeter shock (scares "all but the largest", so no sure help); stasis rifle |
 | Ghost Leviathan | boats and divers in its area; noise | hits the hull again and again (P296, N784) | silent running, engine off, leave the area |
 | Sea Dragon | things near the lava | spits fire balls, grabs the PRAWN, through walls by some reports (P363, P813) | keep to the walls, go at slow speed |
-| Lava Larva | running engines | hangs on the hull and drinks the power | shield, or go out and pull them off by hand (P398) |
-| Crab on land | you, on the islands and in the wreck | jumps at you, little harm (P634) | knife; throw it away with the cannon |
+| Lava Larva | running engines | hangs on the hull and drinks the power | shield, or "manually get out and scrape them off" (P401) |
+| Crab on land | you, on the islands and in the wreck | jumps at you, little harm (P634) | throw it away with the cannon; the knife hardly reaches it (P472) |
 | Sea Treader | nothing; walks its way in a herd | stamps, throws up rock | keep beside it: the rock holds ore |
 | Reefback, rays, birds | nothing | peaceful | – |
 | Cuddlefish | your hand signs | follows, stays, plays, eats a treat, gives a "high five" with its arms (news 2017-09-14) | – |
 
-**Killing.** Possible for all but useless: "you get no benefits (no achievements, no materials, no resources) from killing the larger leviathan-class creatures" (P542). It takes a stasis rifle to freeze the beast and hundreds of cuts with a knife (P634, P511), or gas pods around a frozen one. The makers left out guns on purpose; the game explains it with company law after a massacre (N374, P261). 33 negative reviews miss weapons, 13 positive ones praise their lack.
+**Killing.** Possible for all but useless: "you get no benefits (no achievements, no materials, no resources) from killing the larger leviathan-class creatures" (P542). It takes a stasis rifle to freeze the beast (N511) and hundreds of cuts with a knife (P634°), or gas pods around a frozen one. The makers left out guns on purpose; the game explains it with company law after a massacre (N374, P261). 47 negative reviews miss weapons or a real fight, 24 positive ones praise their lack.
 
-**Do animals come back?** Killed ones do since May 2016 (news 2016-05-06), small fish only slowly (P929, P145: near a base the water can be fished empty). Leviathans mostly don't (P542), one player saw new Ghost Leviathans after killing three (N1057), one a new Sea Dragon after half a minute (P333).
+**Do animals come back?** Killed ones do since May 2016 (news 2016-05-06), small fish only slowly (P929, P145: near a base the water can be fished empty; P929 bred fish and let them out near the base to fill it again). Leviathans mostly don't (P542), one player saw new Ghost Leviathans after killing three (N1057), one a new Sea Dragon after half a minute (P333).
 
 **Do ores come back?** Most say no (N725, N748, N751, N1055, P929). Two say yes (N550, P95), one saw only titanium come back in the form of new scrap (P269). No one ever ran out: "the game world is filled TO THE BRIM" (P269).
 
@@ -279,7 +283,7 @@ Most animals ignore the player; **only few attack without a reason, and mostly o
 - The best food plants stand on the Floating Island: marblemelon, lantern tree, "bread tree"° and "purple potato"° (P295; in the English game probably Bulbo Tree and Chinese Potato: guess).
 - **Alien Containment**, a tank of room size: fish put in breed if there are two of a kind; eggs hatch into small forms of the big animals; a hatch lets you swim inside; stacked tanks hold more (news 2016-02-25, P159, P333).
 - **Trap.** The Gravsphere, called grav trap by players, pulls fish, pods and scrap to itself; with metal in it, it becomes a machine for Stalker teeth (P543°).
-- **Pet.** The Cuddlefish hatches from one of a few hidden eggs. Leaving it behind at the end is one of the most told moments (P445, P932).
+- **Pet.** The Cuddlefish hatches from one of a few hidden eggs. Leaving it behind at the end is one of the most told moments (P315°, P407, P932°).
 
 ## 16. Finding the way
 
@@ -307,8 +311,9 @@ Sun, several moons, an eclipse by a huge moon now and then (news 2016-01-14, P36
 
 ## 18. Saving
 
-- **By hand**, in the pause menu, one state per game. No earlier states, no copy.
-- **No autosave.** 109 negative reviews are about lost time; the latest cases date from 2026 (N1033, N1050, N1061, N1063, P884). One review speaks of a setting for it (N978); nobody else found one.
+- **By hand**, in the pause menu, one state per game (N530, N544, N1073°); a new game gets a state of its own (N903). N1031° (2026) writes that each **mode** has only one slot; nobody else says so, so it stays open whether two Survival games can stand side by side. No earlier states, no copy; careful players copy the save outside the game (N976, N634).
+- **The game already runs while the loading picture is still up.** N1031° (April 2026): play goes on when the loading is only half through, so a save made just before a death can't be mended any more. N583 (2020) lost a Hardcore run while loading, with full health and in a safe place: "Before the loading screen even ends I get a Game over screen". For ours: time stands still until the player presses a key.
+- **No autosave.** 126 negative reviews are about lost time; the latest cases date from 2026 (N1033, N1050, N1061, N1063, P884). N978° supposes there may be a setting for it; nobody found one.
 - Save and Quit are two buttons. Leaving asks first and shows how old the last save is: "last save 40 minutes ago" (N1050).
 - When you enter a base, "Inventory saved" stands on the screen. That is about what you keep at death, not about the game (N180, P158).
 - Cloud saves came with 2.0; not between shops.
@@ -322,11 +327,11 @@ Sun, several moons, an eclipse by a huge moon now and then (news 2016-01-14, P36
 | Gun island | any boat; purple tablet lies there | no |
 | Laboratory in the Lost River | vehicle for 800 m; purple tablet | way in is hard to find (P359, P632) |
 | Lava thermal plant | vehicle for 1,200 m, heat suit; tablets | bring what is needed for tablets, or swim back 15 to 30 minutes (N632, N659, P357) |
-| Prison of the Emperor | blue tablets, about 1,400 m | if you have no printer with you, a long way back (N659) |
+| Prison of the Emperor | blue tablets, about 1,400 m | if you have no printer with you, a long way back (N659). **The way out goes one way only:** in the Emperor's tank one can no longer jump out of the water and has to take the new gate (N1031°); it leads into the sea below the gun (P295°), and the vehicle stays behind in the deep (N1031°). A fault to avoid (one loses the boat without having been asked) and at the same time a short way to the gun |
 | Enzyme | five plants from five zones | one can plant or carry them ahead; a teleporter helps |
-| Rocket | recipe from the captain's cabin; late ore (kyanite); one part whose recipe N469 got only by building the Cyclops | N469, who had left the Cyclops out, was stopped here after 70 hours and knew nobody else with that trouble; P706 on the other hand finished with the Cyclops alone |
+| Rocket | recipe from the captain's cabin; late ore (kyanite); one part whose recipe N469 got only by building the Cyclops | N469, who had left the Cyclops out, was stopped here after 70 hours and knew nobody else with that trouble; P706° finished with the Cyclops as the only vehicle, but had called it up by command at the start and kept a small base for charging, so this doesn't contradict N469 |
 
-**Truly locked out** one is only by faults: PRAWN stuck in the floor of an alien hall, a save made inside a wall (P410, N656), the Emperor frozen (N813, N827, N1020), the recipe for the enzyme not given (N550, N1015). Remedy by the players: the command line, Unstuck, pushing the suit with a cannon (P531, P634).
+**Truly locked out** one is only by faults: PRAWN stuck in the floor of an alien hall, a save made inside a wall (P410), zones that no longer load (N656), the Emperor frozen (N813, N827, N1020), a recipe needed for the end not given (N550; N1015: the enzyme, when one drives through the arch in a vehicle). Remedy by the players: the command line, Unstuck, pushing the suit with a cannon (P531, P634).
 
 ## 20. How the game teaches itself
 
@@ -355,7 +360,7 @@ Sun, several moons, an eclipse by a huge moon now and then (news 2016-01-14, P36
 
 **Mods** fill the gaps the makers left; the list shows the wishes: quick slots, crafting from boxes, autosave, map, lockers that say what they hold, more light, real VR hands (P335, P438, P722). Updates 2.0 and August 2025 broke most of them for a time.
 
-**Time capsules.** Before lift-off you fill a capsule with a few things, a photo and a text; it can appear in other people's worlds. Loved (15 positive reviews tell of one): a stranger's stasis rifle, food at 700 m that saved a life (P296), a scanner to go on discovering the world with (P696). Problems: late items spoil an early player (N683). Whether new ones still arrive is unclear: P735 (February 2024) writes that the makers must approve each one and that nothing new had passed for six years, P696 (August 2023) that it was closed; P943 (October 2026) still found four.
+**Time capsules.** Before lift-off you fill a capsule with a few things, a photo and a text; it can appear in other people's worlds. Loved: 27 positive reviews speak of them, 23 of these of one they left or found: a stranger's stasis rifle (P450, P675), food at 700 m that saved a life (P296), three ion power cells (P357), a scanner to go on discovering the world with (P696). Problems: late items spoil an early player (N683), some hold only posters and toys (P943), and after loading an older save a capsule can be gone (P450). Whether new ones still arrive is unclear: P735 (February 2024) writes that the makers must approve each one and that nothing new had passed for six years, P696 (August 2023) that it was closed; P943 (October 2026) still found four.
 
 ## 23. Physics and faults that belong to play
 

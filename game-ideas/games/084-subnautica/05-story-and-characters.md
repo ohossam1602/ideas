@@ -33,17 +33,17 @@
 | 4 | The Aurora's engine explodes. The captain dies aboard. Before that he had ordered everybody to meet on land and given the command to the officer **Keen** in pod 19 | PDA countdown; notes |
 | 5 | On the Floating Island nobody waits. Keen and **Yu** were the only ones who came; Yu swam off to look for others, Keen went after her; his last note says that both are lost at sea and that rescue data was sent to the Aurora. You find the Degasi base and learn that people were here before | voice notes |
 | 6 | The passing ship **Sunbeam** answers. It promises to pick you up on the island with the strange tower. A countdown runs (about half an hour, P295). You wait on the beach, the ship comes, the tower fires, **and the ship bursts in the sky like a firework** (P293, P943) | the great scene of the game: "the Sunbeam moment shocked me" (N882). It can't be saved (P634) |
-| 7 | You enter the gun. The off switch refuses: only a healthy being may use it, and **you are infected** | scene; scanner shows it |
+| 7 | You enter the gun. The off switch refuses: only a healthy being may use it, and **you are infected** (P295°: scanning yourself on this island already shows it, and coming near it infects you for sure) | scene; scanner shows it |
 | 8 | A voice speaks in your head: "Who are you?"° (P347) | picture and sound |
 | 9 | You go down: Degasi base 2, base 3, Lost River. In the ruined laboratory you read all about the germ and the captive. Your hand breaks out in green blisters (picture 050) | notes, scene |
 | 10 | Lava. In the thermal plant you find the way to make blue tablets. The Sea Dragon guards the deep | – |
 | 11 | **The prison.** A huge building with an aquarium. In it the Sea Emperor, giant, old and gentle. She doesn't ask for freedom for herself, only for her children: make the hatching enzyme (P295, P371) | she speaks in your thoughts |
-| 12 | You fetch five plants from five zones, print the enzyme, put it in the machine. Five young hatch, swim round their mother, then leave through a gate into the open sea. On their way they let out the pure enzyme: you touch it and are **healed** | scene |
+| 12 | You fetch five plants from five zones, print the enzyme, put it in the machine. Five young hatch, swim round their mother, then leave through a gate into the open sea. On their way they let out the pure enzyme: you touch it and are **healed**. You follow them through the gate, because the tank no longer lets you jump out of the water (N1031°), and come out in the sea below the gun (P295°); the vehicle you came with stays in the deep | scene |
 | 13 | The mother dies. Her last words in our translation from the Chinese text (P658): my children are swimming to safety; I thank you; their freedom is the end of my life; what will death be like? Perhaps I shall be dust, water, a part of a tiny creature of this newborn planet; goodbye, my friend | scene |
 | 14 | You scan yourself: clean. Warpers let you pass. You **switch the gun off** | – |
 | 15 | A rescue team outside had sent the plans of a rocket to the captain's cabin of the Aurora, with the door code, because no ship can land (P347). You build the **Neptune** stage by stage | craft |
 | 16 | You say goodbye: tidy the base, release the fish, play once more with the Cuddlefish, who can't come with you. You may leave a **time capsule** for others | free play |
-| 17 | Lift-off. In space you hear the Emperor once more, then the company, to whom you now owe a huge **debt** (P347, P651, P704). The exact words and the sum: not found (P946 jokes of three trillion credits) | voice, black humour |
+| 17 | **Lift-off, played by your own hand.** Inside the rocket you close the switches one after the other (P293°, P295°) and may fill the time capsule. A countdown runs from ten (P315°). On the way up, floating debris of the Aurora strikes the rocket: for a moment P315 believed to be back in the lifepod, and P293 feared the rocket would fall. Then it reaches its orbit and all is calm; P380 looks back at the water world that had become a home°. You hear the Emperor once more, then the company, to whom you now owe a huge **debt** (P347, P651, P704). The exact words and the sum: not found (P946 jokes of three trillion credits) | voice, black humour |
 
 **The Emperor's farewell**, as two players typed it from the game (small differences): "What is a wave without the ocean? A beginning without an end? They are different, but they go together. Now you go among the stars, and I fall among the sand. We are different, but we go together." (P932; P371 has "among the dirt"; in the game probably "dust": guess)
 
@@ -102,11 +102,11 @@ One bitter voice: N93 mends the radio, follows every call and finds that of livi
 
 ## 8. A story outside the story: the translator
 
-76 of the 950 positive reviews, nearly all Chinese, thank a fan with the net name "Not worried about food and drink's Live"°, who made the first Chinese texts for the game, without pay, up to a death from cancer on 15 March 2017 (P226 and others). The makers put a memorial for this fan into the Emperor's prison and into the credits (P634, P286, P226). Players say thanks with the Emperor's farewell: "We are different, but we go, together." (P585). For many Chinese players this is the heart of the game. What it teaches: honour the people who carry a game to others, inside the game itself.
+88 of the 950 positive reviews, nearly all Chinese, thank a fan with the net name "Not worried about food and drink's Live"°, who made the first Chinese texts for the game, without pay, up to a death from cancer on 15 March 2017 (P226 and others). The makers put a memorial for this fan into the Emperor's prison and into the credits (P634, P286, P226). Players say thanks with the Emperor's farewell: "We are different, but we go, together." (P585). For many Chinese players this is the heart of the game. What it teaches: honour the people who carry a game to others, inside the game itself.
 
 ## 9. What players say about the story
 
-| Good (127 of 950 positive reviews) | Weak (24 of 1,086 negative reviews) |
+| Good (127 of 950 positive reviews) | Weak (42 of 1,086 negative reviews) |
 |---|---|
 | gives survival an aim and an end (P472, P344) | thin; "it's all been done before" kind of old race and plague (N451, N286) |
 | found, not told (P542, P561) | can be missed or heard in the wrong order (P357, N1031) |

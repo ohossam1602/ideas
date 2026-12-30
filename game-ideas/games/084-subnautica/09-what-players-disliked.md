@@ -1,32 +1,32 @@
 # Subnautica: what players disliked
 
-**Basis.** 1,086 bad reviews with text from Steam, 17 December 2014 to 22 December 2026, all read whole: 384 from before the release (23 January 2018), about 700 after it. "Counted" is our own tally while reading; one review can stand in several points. ° marks what we translated. On Steam bad reviews are 3 % of all (11,197 of 385,592, 25 December 2026), so these are the voices of few, but most of them had played long: half had at least 23 hours when they wrote, after the release at least 28. They are mostly people who liked the game and then met something that broke it.
+**Basis.** 1,086 bad reviews with text from Steam, 17 December 2014 to 22 December 2026, all read whole: 384 from before 2018, 386 from before the release (23 January 2018), 700 after it; in the table "before" and "after" part at 1 January 2018. "Counted" is our own tally while reading; one review can stand in several points. Saving (in point 2), points 8, 12, 13, 14, 16, 17 and 18 and the languages and keys in 19 were completed on 30 December 2026 by a word search in many languages, reading the passage round each hit; the other figures hold what was noted while reading, so read them as "at least". ° marks what we translated. On Steam bad reviews are 3 % of all (11,197 of 385,592, 25 December 2026), so these are the voices of few, but most of them had played long: half had at least 23 hours when they wrote, after the release at least 28. They are mostly people who liked the game and then met something that broke it.
 
 **Press.** The pages could not be opened (web pages not reachable, 30 December 2026), so no fault named by the press is proven here. All points come from **players**.
 
 ## In one table
 
-| Nr | Point | Counted of 1,086 | Before release | After | State today |
+| Nr | Point | Counted of 1,086 | Before 2018 | After | State today |
 |---|---|---|---|---|---|
 | 1 | Bugs that spoil or end the game | 252 | 60 | 192 | many repaired in 2022, not all |
-| 2 | Hours lost: crash, one saved state, no autosave | 109 + 127 crashes | 27 + 109 | 82 + 18 | unchanged, only cloud copies |
+| 2 | Hours lost: crash, one saved state, no autosave | 126 + 127 crashes | 32 + 109 | 94 + 18 | unchanged, only cloud copies |
 | 3 | Hidden recipes, no guidance | 109 | 14 | 95 | unchanged |
 | 4 | The second half: slow, long ways, grind | 58 + 64 + 31 | 7 | 146 | unchanged |
 | 5 | No map | 45 | 5 | 40 | unchanged, by choice |
 | 6 | Virtual reality that is none | 81 | 17 | 64 | only fans' mods help |
 | 7 | Stutter, late appearing ground | 81 | 56 | 25 | better |
-| 8 | Bag and boxes | 23 | 2 | 21 | hardly changed |
+| 8 | Bag and boxes | 33 | 4 | 29 | hardly changed |
 | 9 | Too little to do, no second run | 62 + 6 | 33 | 35 | grown until 2018 |
 | 10 | Behaviour of the companies | 77 + 61 | 24 (written or changed later) | 114 | – |
-| 11 | Nobody to play with | 54 | 24 | 30 | fans' mod; the second game has it |
-| 12 | No weapons, no real enemy | 33 | 16 | 17 | by choice |
-| 13 | Hunger and thirst | 28 | 4 | 24 | can be switched off |
-| 14 | Story thin, end weak | 24 | 2 | 22 | – |
-| 15 | Updates that broke mods | 22 | 0 | 22 | – |
-| 16 | Building without need, clumsy Cyclops | 19 + 12 | 8 | 23 | larger rooms since 2022 |
-| 17 | Price | 18 | 1 | 17 | – |
-| 18 | Too frightening, too strict | 11 | 0 | 11 | – |
-| 19 | Gamepad, language, keys | 13 + 9 + 5 | 14 | 13 | new input in 2025 |
+| 11 | Nobody to play with | 54 (and 112 good reviews) | 24 | 30 | fans' mod; the second game has it |
+| 12 | No weapons, no real enemy | 47 | 23 | 24 | by choice |
+| 13 | Hunger and thirst | 32 | 6 | 26 | can be switched off |
+| 14 | Story thin, end weak | 42 | 9 | 33 | – |
+| 15 | Updates that broke mods | 23 | 0 | 23 | – |
+| 16 | Building without need, clumsy Cyclops | 30 + 17 | 11 | 36 | larger rooms since 2022 |
+| 17 | Price | 29 | 7 | 22 | – |
+| 18 | Too frightening, too strict | 16 | 2 | 14 | – |
+| 19 | Gamepad, language, keys | 13 + 12 + 9 | 16 | 18 | new input in 2025 |
 
 (Counts with a plus can overlap, so they must not be added.)
 
@@ -47,9 +47,9 @@
 
 ### 2. Hours lost: crash, one saved state, no autosave
 
-**What exactly:** the game never saves by itself (one voice claims a setting for it, N978°; nobody else). There is one state per game, no older one. "Save" and "Quit" are two buttons. Whoever crashes loses all; whoever saves in a bad moment has lost for good (N1073: the suit burns again and again).
+**What exactly:** the game never saves by itself (N978° supposes there may be a setting for it; nobody found one). There is one state per game, no older one. "Save" and "Quit" are two buttons. Whoever crashes loses all; whoever saves in a bad moment has lost for good (N1073°: the suit burns again and again). Play even goes on while the loading picture is still up (N1031°), and N583 died in Hardcore behind it.
 
-**How often:** 109 of 1,086 on saving, 82 of them after release; crashes 127, mostly before 2018.
+**How often:** 126 of 1,086 on saving, 94 of them since 2018; crashes 127, mostly before 2018.
 
 **Why:** the world is large and changes everywhere, saving takes noticeable time (guess); the makers warned instead of solving it. The "Inventory saved" message on entering a base even deceives (N180).
 
@@ -57,7 +57,7 @@
 - "Game seems fun until it closes all by itself and you discover there is no auto save and you just lost HOURS!!!" (N1063)
 - "Welp there went 40 minutes of progress." (N1050, who stopped then)
 
-**For a new game:** save quietly every few minutes and on leaving, keep five older states, never overwrite the last good one.
+**For a new game:** save quietly every few minutes and on leaving, keep five older states, never overwrite the last good one, and let time stand still after loading until the player presses a key.
 
 ### 3. Hidden recipes, no guidance
 
@@ -65,7 +65,7 @@
 
 **How often:** 109 of 1,086, 95 after release. **The largest complaint about play itself.** Good reviews name it too (P115, P925).
 
-**Why:** in September 2016 the makers moved recipes from open ground into wrecks, so that wrecks pay (01). Chance decides part of the places. The makers' wish not to lead the player by the hand was applied to the necessary things as well as to the extras.
+**Why:** in April 2016 the makers moved most pieces from open ground into wrecks (news 2016-04-05), so that wrecks pay (guess). In August 2016 even the multipurpose room was cut into pieces (N270). Chance decides part of the places. The makers' wish not to lead the player by the hand was applied to the necessary things as well as to the extras.
 
 - "After playing 4 hours I still have no fucking clue what to do." (N653)
 - "It is so easy to miss something crucial and then you're just swimming around, wasting time because you don't know what you're meant to do." (N676)
@@ -85,6 +85,7 @@
 - "This game peaks in the early-mid game." (N559)
 - "Not from start to mid-game." (N670, on where the experience was good)
 - N702: a single stress is tension, repeated stress is annoyance°
+- N1031: in the last great hall the way out leads through a gate one can't refuse, on the far side of the world from the own vehicle, "because the developer needs us to make a detour" (translated)
 
 **For a new game:** each new depth needs a short way home. Keep one new verb for the last third. Show all needs of the end early.
 
@@ -130,7 +131,7 @@
 
 **What exactly:** nothing stacks, large things take four to six squares, one makes each thing singly and waits for the picture; no making out of boxes; one looks for a thing in twenty lockers.
 
-**How often:** 23 of 1,086, 21 after release. And the mods that good players install (more quick slots, making from boxes, list of stores: P335, P438) do away with exactly this.
+**How often:** 33 of 1,086, 29 since 2018. And the mods that good players install (more quick slots, making from boxes, list of stores: P335, P438) do away with exactly this.
 
 **Why:** a small bag makes each trip a decision. That works for the first ten hours and is only work later.
 
@@ -173,7 +174,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **What exactly:** no way to play with a friend.
 
-**How often:** 54 of 1,086, and 79 of 950 good reviews. The most frequent **wish** of all.
+**How often:** 54 of 1,086, and 112 of 950 good reviews. The most frequent **wish** of all that we counted.
 
 **Why:** the game itself wakes it up: a boat that is said to need three people (P373°), large empty rooms. The makers had once thought of it and gave it up, since the team was small (P179°).
 
@@ -186,7 +187,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **What exactly:** a knife at the start, a knife at the end; killing gives nothing. Others say the reverse: with stasis rifle and knife everything dies, and the talk of peace is not honest.
 
-**How often:** 33 of 1,086.
+**How often:** 47 of 1,086. Against it stand 24 good reviews that praise the calm or the lack of guns.
 
 **Why:** the makers wanted a game without guns (title in Kotaku, 12). But they gave drills, fists and torpedoes and no word on what one should do **instead**.
 
@@ -199,7 +200,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **What exactly:** drinking every quarter of an hour in the first hours; later only a chore.
 
-**How often:** 28 of 1,086. Only four good reviews praise mild needs.
+**How often:** 32 of 1,086. Four good reviews praise mild needs.
 
 **Why:** the needs run on when the player has long solved the riddle.
 
@@ -211,7 +212,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **What exactly:** much text to read, few people; the cure is so quiet that one overlooks it (P594°); the last task is a delivery round; the end is a short flight.
 
-**How often:** 24 of 1,086; also good reviews (P548°, P598, P920°).
+**How often:** 42 of 1,086, 9 of them from before 2018, when the story was missing or half built; also good reviews (P548°, P598, P920°).
 
 **Why:** the writer came late and had to hang the story on finished places (05).
 
@@ -224,7 +225,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **What exactly:** the big update of December 2022 and the patch of August 2025 broke the fans' additions; in October 2025 the old version was switched off, too.
 
-**How often:** 22 of 1,086, 18 of them from August 2025 on.
+**How often:** 23 of 1,086, 18 of them from August 2025 on.
 
 **Why:** the patch brought changes from the phone version and little that players on PC noticed; the reason for closing the old version was security (news 2025-10-03).
 
@@ -235,9 +236,9 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 ### 16. Building without need, clumsy Cyclops
 
-**What exactly:** two or three rooms are enough; nothing demands a large base; parts can't be turned (N329, N435). The Cyclops is slow, blind, burns at full speed and is empty after 1,000 metres (N559).
+**What exactly:** two or three rooms are enough; nothing demands a large base; parts can't be turned (N329, N435), a docked boat can be neither repaired nor emptied in the Moonpool (N435, N1040°). The Cyclops is slow, blind, burns at full speed and is empty after 1,000 metres (N559).
 
-**How often:** 19 on building, 12 on the Cyclops.
+**How often:** 30 on building, 17 on the Cyclops.
 
 **Why:** the wish to build was served with more parts, not with more reasons.
 
@@ -249,7 +250,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **What exactly:** raised in January 2021, in some countries doubled or more later.
 
-**How often:** 18 of 1,086, 17 after release.
+**How often:** 29 of 1,086: 18 on the rise or the height in their country, 11 say that the game isn't worth its price (6 of these from before 2018).
 
 **Why:** the player compares with the price of yesterday, not with the worth of the game; and a rise years after release brings nothing new with it (N599°, N864°, N910°).
 
@@ -262,7 +263,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **What exactly:** people with fear of the deep who had not been warned, and loss of the bag far from home.
 
-**How often:** 11 of 1,086; more simply never write one (guess).
+**How often:** 16 of 1,086; more simply never write one (guess). N261° has a horror of clusters of small holes, couldn't eat for two days after half an hour of play, and asks for a warning on the shop page.
 
 **Why:** the shop page shows a colourful adventure; there is no switch for the fear.
 
@@ -275,7 +276,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **What exactly:** pads that don't work, wrong names of buttons, slots that push each other (07); weak translations (N535°).
 
-**How often:** 13, 9 and 5.
+**How often:** 13, 12 and 9.
 
 **Why:** the pad was put on top of a game made for the mouse (2016), so buttons do two jobs at once; on the Mac the button table of Windows is used (N826). Texts were translated by volunteers at first (05).
 
@@ -300,13 +301,13 @@ What achievements say, as told by players: 53 % had built the Seamoth, 33 % the 
 | Update | What players missed afterwards |
 |---|---|
 | 2016 | digging tool for the ground taken out (N95, N226, N227) |
-| September 2016 | recipes and the large room put into pieces in far places: "Putting needed fragments in those odd places is a terrible design choice." (N270) |
-| April 2017 | the Cyclops can be damaged and burns (P217) |
+| August 2016 (PRAWN update) | the multipurpose room put into pieces, needed pieces in far places: "Putting needed fragments in those odd places is a terrible design choice." (N270) |
+| April 2017 | the Cyclops can be damaged and burns (P217°); since August 2017 middle-sized animals no longer harm it (news 2017-08-21) |
 | December 2022, August 2025 | mods broken (point 15) |
 
 ## What we learn from the order
 
-1. The first two points are **craft**, not design: 252 and 109 reviews could have been avoided without a new idea.
+1. The first two points are **craft**, not design: 252 and 126 reviews could have been avoided without a new idea.
 2. Points 3 and 4 are the price of the strength: freedom without a net. The answer is a net one doesn't see.
-3. What the makers left out on purpose (map, weapons, friends) costs 132 mentions in all, hardly more than the save problem alone (109). A clear "no" is affordable, a lost evening isn't.
-4. Only 1 in 100 complains about fear, the riskiest idea of the game.
+3. What the makers left out on purpose (map, weapons, friends) costs 146 mentions in all, not much more than the save problem alone (126). A clear "no" is affordable, a lost evening isn't.
+4. Only 1 or 2 in 100 complain about fear, the riskiest idea of the game.
