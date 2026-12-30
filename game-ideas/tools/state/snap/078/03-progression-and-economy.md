@@ -21,7 +21,7 @@ Marks as in `00-overview.md`: (news, date) = makers' post; N / P + number = our 
 |---|---|---|
 | 1. Jelly job | Start of the game | 84.8 % of owners have it |
 | 2. First timed job (pizza) | - | 48.7 % |
-| 3. $1,000 in the bank | about 25 to 30 bags of $30 to $50 (our sum) | 43.1 % |
+| 3. $1,000 in the bank | about 20 to 33 bags of $30 to $50 (our sum) | 43.1 % |
 | 4. First house in the village | $1,000 | 40.0 %; scene with grandma |
 | 5. First pet | shop or find, then pay | 34.6 % |
 | 6. Temple | walk in; no price | 35.0 % |
@@ -44,12 +44,13 @@ The order is free. A player who wants to can walk to the temple in the first hou
 | A single large bag | $265 | `047-lost-money-bag-worth-265.jpg`; from which job: not found |
 | **Mining** | best for one player | P479, P540 |
 | **Newspaper** | "best money" when mastered | P214, P401, N472 |
-| Burger | steady, because nothing must be driven | P90, P125 |
+| Burger | steady, because nothing must be driven | P125 |
 | Harvest | many bags at once, awkward to collect | N705 |
 | Taxi | per guest, also after the time is over | N605 |
 | Rescue by helicopter | same pay, much less time | P244 |
 | Treasure | coins, bars and goblets sold at treasure and pawn shops | news, 2021-08-10 |
 | Presents | cash or clothes | P281 |
+| Fish | worth stands in the Fishing Book; the sums: not found | news, 2022-06-24 |
 | Missions | mostly things instead of money; N661 complains about that | N661 |
 
 A table of pay for every job: not found. A job pays more when it is done better (`01`, section 9). One player says that the same job done again and again pays less each time (P813); nobody else confirms it.
@@ -99,7 +100,7 @@ Space Credits come only from space jobs, say the makers (news, 2025-08-29); 1.0.
 | Something hidden in the middle of a job or of a timed race | cars, clothes, pets; P420 likes it, no list found | P420 |
 | Temple | explorer and mummy clothes | N159; came with the temple (news, 2020-09-15) |
 | Museum collection complete | the costume of that collection | news, 2022-04-14, 2024-07-24 |
-| Whole museum | opening party, mayor's outfit | news, 2024-07-24 |
+| Whole museum | opening day with a special reward, probably the mayor's outfit (guess) | news, 2024-07-24 |
 | All presents | propeller hat | P670 |
 | All fish | Super Yacht | N674 |
 | All space presents | Wizard's spaceship | P670 |
@@ -117,7 +118,7 @@ Won vehicles are better than bought ones (P479). Pets are the exception that ang
 | Museum pieces from maps | 10 to 15 pieces come only by chance; N665 spent more than seven hours on hard maps on the mountain, P847 opened more than ten for the crown |
 | No protection | the same piece or fish can come again and again; no count that raises the chance (N674, N665) |
 
-P919 asks for the obvious repair: the wizard shows missing presents, so somebody should show missing pieces. Nothing of the kind exists by 1.2.
+P919 asks for the obvious repair: the wizard shows missing presents, so somebody should show missing pieces. By 1.2 the museum only names the region ("I think this artifact can be found in the jungle", P231), never the place, and P231 wants a dearer map with a sure find. How each collection is filled: `02`, section 7.
 
 ## 7. Waiting times and limits
 
@@ -128,7 +129,7 @@ P919 asks for the obvious repair: the wizard shows missing presents, so somebody
 | Many space missions | next step on the next day (N723) |
 | Rocket outfit | next day; the count was broken until 1.2 |
 | Alien pizza | about midnight to 12:30 (P136) or 1:00 (P495) |
-| Newspaper | a waiting time before the next round (N657) |
+| Newspaper | the cannon needs a pause between two papers (N657, translated) |
 | Houses | one |
 | Pets | three |
 | Players | four |
@@ -155,7 +156,7 @@ P919 asks for the obvious repair: the wizard shows missing presents, so somebody
 | Sale | 16.24 $ on 25 December 2026 |
 | Phones | 9.99, started at 8.99, no advertisements |
 | Switch | £19.99; Switch 2 as upgrade pack |
-| Reaction | 102 of 998 positive writers call the price fair or cheap, 50 of 861 negative ones too high. Share of price complaints: 5.0 % of the negatives before 1.0, 8.0 % after it |
+| Reaction | 64 of 998 positive writers call the price fair, cheap or worth it, 3 say the opposite (all 102 word hits read); 49 of 861 negative ones find it too high. Share of price complaints: 5.0 % of the negatives before 1.0, 7.5 % after it |
 | Length of early access | five years and two months; the end was moved twice (news, 2021-07-01, 2022-03-07) |
 | Keeping people | winter events, contests for clothes, pets, cars (won designs come into the game), previews |
 | Goods | plush figures, board game, box with stickers and map, goods with a YouTuber |

@@ -80,7 +80,7 @@ No press review could be opened, so this file holds players only.
 ### 7. Makers who go on giving
 
 **What exactly.** Large free updates from 2020 to 2026, contests whose winners appear in the game, answers to single players.
-**How often.** 201 of 998 speak of updates or the makers. 109 of them praise; 55 only wait or wish; 27 judge nothing; 10 complain (P34, P255, P413, P502, P518, P564, P614, P710, P853, P970), mostly that updates come too seldom: the makers "sleep the whole day" (P710, translated).
+**How often.** 201 of 998 speak of updates or the makers. 109 of them praise; 55 only wait or wish; 27 judge nothing; 10 complain (P34, P255, P413, P502, P518, P564, P614, P710, P853, P970), mostly that updates come too seldom: the makers "sleep the whole day" (P710, translated). P970 (October 2026) complains of one update by name: since crossplay came, this player no longer gets into open games without a code.
 **Why:** People see their wishes arrive: the light of the metal detector came after a deaf player had asked in a review (P281), its shake after another player's request (news, 2023-10-17). Some came back to their text later only to praise more (P133, P211).
 **Voices.** "The amount of love the devs continually pour into this game is truly amazing." (P258, +60). "Coolest dev" (P670).
 **For a new game.** Answer, name the player's wish in the patch note, and finish what you say you will look into: the makers' word of 2021 on a steady camera is still quoted five years later (N773, `09`, point 6).
@@ -89,7 +89,7 @@ No press review could be opened, so this file holds players only.
 
 **What exactly.** Any car, any road, any roof, no blood, no police, no crime as a task.
 **How often.** 87 of 998 name GTA; 63 of them mean a GTA for children or without violence, the others the free map or the feeling. 17 negative writers do so, too, and mostly say it does not reach it (N26, N736).
-**Why:** Children know the famous name from videos and elder siblings; parents look for a clean form of that freedom.
+**Why:** Children know the famous name from videos and elder siblings (guess); parents look for a clean form of that freedom.
 **Voices.** "Basically GTA Online without the griefers and toxicity." (P315, +45). "it is pretty much GTA for kids" (P310, +108).
 **For a new game.** The wish behind the comparison is freedom, not crime. Taking other people's cars is still a grey spot (P706 jokes about it): lending with a wave and a thank-you is cleaner.
 
@@ -137,7 +137,7 @@ No press review could be opened, so this file holds players only.
 
 **What exactly.** Nobody bleeds, nobody of the island can be hurt (N608), no text or voice with strangers.
 **How often.** 41 of 998. Five praise the missing chat by name (P388, P464, P754, P851, half of P281); ten others miss a chat with friends. P515 finds the game "a little too violent".
-**Why:** Parents can leave the room.
+**Why:** Parents can leave the room. That holds for what is said and shown inside the game, not for who comes in: players also tell of kicks, theft and hackers, and no report button is named anywhere (`09`, point 14).
 **Voices.** "There's no violence which is so incredibly refreshing." (P352, +86). "I love how you can play online with no chat, so it is safer for users." (P464, +87).
 **For a new game.** Keep ready phrases with pictures; add "Thanks", "Sorry", "Yes", "No" (wish of P281).
 
@@ -173,6 +173,14 @@ No press review could be opened, so this file holds players only.
 **Voices.** "Game runs like a dream though" (N737). "poorly optimized. looks like crap yet runs like crap" (N557).
 **For a new game.** Test on a family laptop first, with four pictures and in rain. If the PC becomes slow, the clock must become slow, too (N230). More in `04`, section 9.
 
+## How players found the game: through videos
+
+**How often.** 13 of the 1,859 writers say that they or their child came to the game through videos: six positive (P322, P365, P420, P648, P767, P900) and seven negative (N38, N171, N210, N217, N536, N561, N665). All 47 reviews with words for videos or video makers were read. P386 watched some, too, but came through friends and had found the game boring in them.
+**Why:** The joke can be seen in a few seconds, without rules and without language (guess). The makers build on it: hats for three video makers (Spycakes, OB, Camodo Gaming; news, 2020-12-03), the very ones whom N38 and N171 had watched, and goods with a fourth (news, 2025-10-24). Whether any video was paid for: not told.
+**Voices.** "They made me want to buy the game. Do not regret my purchase." (P365). P767 bought it for a son who had seen videos, and writes: "I've laughed every time."
+**The other side.** Who comes from a video compares the game with its best minutes: "Games that are fun to watch but not fun to play" (N171; more in `09`, point 11). Videos are also the guide that the game itself lacks (N21, P248, P310, P707, P964), and two fans warn that they spoil the secrets (P228, P736).
+**For a new game.** Mishaps that are clear at a glance advertise themselves. But the shop's own film should also show an ordinary job from start to end, so that nobody expects a world in which everything works (N536, N766). Do not tie the game to one video maker: the exchange of the guest pet for a frog made buyers angry (N548, P737).
+
 ## What the positive writers still complain about
 
 | Complaint | P of 998 |
@@ -183,7 +191,9 @@ No press review could be opened, so this file holds players only.
 | Only four players | 11 |
 | A chat is missing | 10 |
 | No crossplay (before August 2026) | 9 |
+| Crossplay that fails or shuts out (since then) | 3 (P961, P968, P970) |
 | No bag, no direct way to the bank | 6 |
 | Motion sickness | 4 |
+| Hackers, no way to report them | 1 (P947) |
 
 These are the same points as in `09`, so they are not the grumbling of people who dislike the game.

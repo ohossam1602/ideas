@@ -27,7 +27,7 @@ Expedition leader **Steve** leads the diggers in the jungle. In the temple you s
 
 ### Something strange in the mountain (0.6.0, 2021)
 
-For a year the doors in the mountain were closed. Behind them scientists work on a rocket, code machines and a **shrinking ray**; as a tiny figure you cross their tables and meet a hamster as large as a house. A sneaking part leads past robots. You free or find three scientists (N42 did not reach the third; what they say: not found). A rocket test with fighter jets belongs to it (patch note 2021-07-04). P444 names the shrink level among the best surprises of the world.
+For a year the doors in the mountain were closed. Behind them scientists work on a rocket, code machines and a **shrinking ray**; as a tiny figure you cross their tables and meet a hamster as large as a house. A sneaking part with robots may belong here (guess: N407 says only "space sneaking robot level"). There are at least three scientists; N42 never got to the third (what they want: not found). A "Rocket Test" with books and pizza on a table is named in a patch note (news, 2021-07-04). Slowness is punished there (N837). P444 names the shrink level among the best surprises of the world.
 
 ### Pizza for somebody up there
 
@@ -35,7 +35,7 @@ A pizza order at midnight leads to a field with a flying saucer. The guests are 
 
 ### Detective Buck (0.8.0, 2022; two more cases 0.9.1)
 
-All detectives of the police are on holiday. Buck gives you one "strange case" a day: a lost sandwich, a cat, a cheese. How the single cases end: not found.
+All detectives of the police are on holiday. Buck gives you one of his "strange cases" a day. Proven are a cat (N661) and a cheese (P757). A mission "Lost Sandwich" exists, too, but no source says that it is his (news, 2022-12-01). How the single cases end: not found.
 
 ### Up in the clouds (0.9.1, 2023)
 
@@ -43,7 +43,7 @@ The furniture shop shows a bed called Sleepy Sleeper 3000. You fall asleep and w
 
 ### Climate Club, Bobble Brothers, bank
 
-The Weather Station wants balloons caught. The Bobble Brothers and a lost cow need help; the cow can fly, and sank in the sea for N737. In the bank somebody sends you in at night past guards and lasers. The makers say "break into" (news, 2023-10-17); N625 calls it the bank "unheist", so perhaps something is brought back instead of stolen (guess). For ours: only that form, bringing something back.
+The Weather Station wants balloons caught. The Bobble Brothers and a lost cow need help; the cow can fly, and sank in the sea for N737. In the bank you slip past guards and lasers (who sends you, and at what hour: not found). The makers say "break into" (news, 2023-10-17); N625 calls it the bank "unheist", so perhaps something is brought back instead of stolen (guess). For ours: only that form, bringing something back.
 
 ### Deep in the Sewers (0.9.4, 2024)
 
@@ -51,7 +51,7 @@ Manholes open. Four sewers with valves, frog jumps over rising water and big cre
 
 ### The Present Wizard and the opening of the museum (0.9.5, 2024)
 
-The man who hid all presents admits it and sells hints. His own lost clothes are the last collection. When the museum is full, the island holds an opening day; the mayor's outfit is yours. This is the nearest thing to an ending on the island. N845 found the gift poor.
+The man who hid all presents admits it and sells hints. His own lost clothes are the last collection. When the museum is full, the island holds an opening day with a special reward that the makers keep secret, probably the mayor's outfit (guess). This is the nearest thing to an ending on the island. N845 found the gift poor.
 
 ### Space (1.0, 2025)
 
@@ -63,8 +63,8 @@ Advertisements look for astronauts. You pay, answer questions, pass gravity room
 4. **Professor Peats** teaches gardening on a rock.
 5. A **space cow** is lost: "Moo in space".
 6. **The Collector**, a mysterious robot, builds a museum and lacks pieces.
-7. **Aliens** test you in at least four rooms; a crystal plays stop-and-go with you.
-8. P847, P453 name black holes, robots and a large space crystal as an enemy to beat. How the last mission ends: not found. A picture that a player calls "the last Battle" shows a giant robot head in the sea (`images/059-giant-robot-head-in-the-sea.jpg`); whether it belongs to the game is not proven.
+7. **Aliens** test you in at least four rooms (news, 2025-10-03; P847).
+8. **The space crystal** has to be beaten, and it is beaten by the children's game of stop and go (P847): walk while nobody looks, stand still when the eyes turn to you. Picture `images/059-giant-robot-head-in-the-sea.jpg`, called "the last Battle" by its player, probably shows this very scene (guess): a giant robot with red eyes stands in a night sea and holds a turquoise crystal, the player faces it on a bare path, and at the lower right a small yellow walking figure stands on the screen like a sign for "walk now". If that is right, the space story ends not with a fight but with a playground game. What comes after it: not found. P453 also names "Meteor blasters, robots, and OH MY! BLACK HOLES" as things that space holds, without a word on what they do.
 
 ## 3. Characters
 
@@ -92,7 +92,7 @@ Advertisements look for astronauts. You pay, answer questions, pass gravity room
 | Means | Detail |
 |---|---|
 | One sentence at a time | box, drawn portrait, babble; go on with space |
-| Short scenes | opening, first house, museum opening, dream; they cannot be lost any more after quitting (mended 0.8.1) |
+| Short scenes | opening, first house, museum opening, dream; in two missions, Lost Sandwich and Desert Island, quitting in the middle of a scene locked the mission until 0.8.1 (news, 2022-12-01) |
 | To Do list | next step of every mission, on the map screen (0.8.0) |
 | World as teller | doors closed for a year, rocket long before space, white board, films in the cinema |
 | Rumours in patch notes | "There is a rumor going around ..." (news, 2021-09-09): the makers never say where things are |
@@ -106,7 +106,8 @@ Advertisements look for astronauts. You pay, answer questions, pass gravity room
 | Wizard, spells, crystal ball | An old parcel driver who lost all parcels and has a radio finder |
 | Bank break-in | A lost purse must be brought back into the closed bank without waking the guard |
 | Love film in the cinema | A film on the sea or on building a bridge |
-| Vampire clothes | Animals, trades, food |
+| Vampire and devil clothes | Animals, trades, food |
+| A painting that, by the words of N275, "mocks God" (which one: not found) | No pictures that play with anybody's faith |
 
 ## 6. What can be learnt
 

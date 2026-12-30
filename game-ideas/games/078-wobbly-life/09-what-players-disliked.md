@@ -21,11 +21,11 @@
 | 11 | Only for children | 22 (3 %) | - | - |
 | 12 | Only good with friends | 20 (2 %) | about 20 | - |
 | 13 | Keys and pads | 20 (2 %) | - | - |
-| 14 | Rude strangers, theft of money | 18 (2 %) | - | - |
+| 14 | Strangers: kicks, theft, hackers, no report button found | 18 (2 %); hackers apart: 2 | hackers: 1 | - |
 | 15 | Space | 12 (1 %) | - | new |
 | 16 | Slow updates, long early access | 12 (1 %) | - | - |
 | 17 | Security of players' maps | 3 | - | two of them in November and December 2026 |
-| 18 | No play between machines | 10 | 9 | mended August 2026 |
+| 18 | No play between machines; since August 2026 it does not work reliably | 10 before, 5 since | 9 before, 3 since | possible since August 2026, not reliable |
 | 19 | Only four players, no chat | in others | 11 and 10 | - |
 | 20 | Achievements did not count | 6 | - | August to November 2026, mended |
 
@@ -45,8 +45,8 @@
 **How often.** 97 of 861; 11 positive writers as well.
 **Why:** The clocks were made for skilled adults, the look promises a game for small children. A soft body makes each try a matter of chance. Nothing lowers the difficulty.
 **Voices.** "Timed jobs are crazy hard for kids" (N32, 161 hours). "THERE ARE NO FLAMING CHECKPOINTS!!!" (N367). "It is simply NOT FUN" (N790, 97 hours). N407: the own child "had a meltdown" at the robot level.
-**Other side.** P62 finds the tight clocks right: "never boring" because of them (translated).
-**What changed.** Burger easier (April 2022), ice cream easier (August 2022), science machine slightly improved (September 2021), gravity room and asteroids easier (October 2025). Dream castle and sewers: no easing found.
+**Other side.** P62 finds the tight clocks right: "never boring" because of them (translated). P304, who generally hates timed quests, finds that this game "does them well" and leaves room for mistakes.
+**What changed.** Burger easier (April 2022), ice cream easier (August 2022), science machine slightly improved (September 2021), gravity room and asteroids easier (October 2025). Dream castle and sewers: no easing found. In September 2025 the makers answered N657 (translated) that many questions about finding the way and about the difficulty for single players had been noted, and that they would see whether it can be improved later; up to 1.2 no note names a step.
 **For a new game.** Clock off as an option for everybody. Pay less for slow work, never nothing (idea of N608). A checkpoint after every hard part.
 
 ### 3. Steering, grabbing, buttons, driving
@@ -70,7 +70,7 @@
 ### 5. Bugs, above all things that vanish
 
 **What exactly.** Quest pieces sink or disappear in a car, bags fly away when the van is touched, people of a mission vanish, heads stick in ceilings.
-**How often.** 84 of 861 name bugs or faults of the game; 8.3 % before 1.0, 13.7 % since. Read again one by one: 38 of them tell of things, cars, people or the own figure that vanish, sink, stick or are flung away, and seven more reviews counted under other points do so (N154, N162, N515, N521, N688, N702, N737): 45 in all. The other 46 only say "bugs" (N59, N70, N121, N307, N821) or name something else, such as a mission that does not go on (N282, N583, N701) or an unanswered end of a job (N716).
+**How often.** 84 of 861 name bugs or faults of the game; 8.3 % before 1.0, 13.7 % since. Read again one by one: 38 of them tell of things, cars, people or the own figure that vanish, sink, stick or are flung away, and seven more reviews counted under other points do so (N154, N162, N515, N521, N688, N702, N737): 45 in all. The other 46 only say "bugs" (N59, N70, N121, N307, N821) or name something else, such as a mission that does not go on (N282, N583, N701), an unanswered end of a job (N716) or a prize that never came: N313 had found all presents and got nothing, and so had P489, a positive writer (both August 2023).
 **Why:** Everything is a loose body, and far things are deleted to save power. In this game a lost thing is lost work of half an hour.
 **Voices.** "I HAD FIFTY MONEY BAGS AND THEY ALL FLEW IN DIFFERENT DIRECTIONS!!!" (N195). "my car glitched an over $4,000 went flying" (N507, after 13 hours). A piece fell into water after lightning struck (N505, N665).
 **What changed.** Repairs in every update; museum pieces got better protection against falling through the world (July 2024).
@@ -87,7 +87,7 @@
 
 ### 7. Online: delay, no way in
 
-**What exactly.** All guests feel a delay between key and movement; joining fails; the connection breaks and money is lost.
+**What exactly.** All guests feel a delay between key and movement; joining fails; the connection breaks and money is lost. Play between different machines stands in point 18.
 **How often.** 67 of 861 and 23 of 998. Since crossplay came (August 2026) 16 of 70 negative reviews speak of it.
 **Why:** Two reasons stand side by side. (1) One player's PC is the host for all; only this player has no delay (news, 2021-11-18: the host "will have the physics priority"; N275, N449). (2) By N260, who read it in the game's forums, and N275 the makers add an own delay to the input so that nothing stutters; the result is a second or more even within one house. With jumps to the second that is deadly. "Improved network input delay" stands in a patch note (news, 2021-08-10); it was never removed.
 **What is missing.** Play over the home network (makers' answer to N295; N276, P772) and Steam's Remote Play Together (N451, N656, N777, P108).
@@ -112,7 +112,7 @@
 
 ### 10. Grind and luck
 
-**What exactly.** 47 fish and 10 to 15 museum pieces come by chance, with doubles without end; jobs pay little.
+**What exactly.** 47 fish and 10 to 16 museum pieces come by chance, with doubles without end; jobs pay little.
 **How often.** 40 of 861, share doubled; 20 positive writers too.
 **Why:** The long goals are chance and not skill. No help grows with the number of tries; N688, after a week on the maps, asks for exactly that ("pity timer").
 **Voices.** "completely random on whether you get a new artifact, junk or an artifact you already got" (P919). "3 hours and didnt get the artifact yet, guess it needs a decade." (N846). N665's hand hurt from fishing.
@@ -122,9 +122,9 @@
 
 **What exactly.** Adults feel cheated by the many good reviews.
 **How often.** 22 of 861.
-**Why:** The shop page does not say it plainly; videos show the funniest minutes.
+**Why:** The shop page does not say it plainly; videos show the funniest minutes: "Games that are fun to watch but not fun to play" (N171). N210 liked the videos and then felt too old for the game; trailer and videos "made it seem like you could do pretty much anything" (N536); N766 was led astray by the film on the shop page. How many came through videos: `08`, section on videos.
 **Voices.** "this is a children's game and that wasn't obvious from the store page" (N693). N201 gives an adult two hours of play and a child sixty.
-**For a new game.** "For families" on the first line.
+**For a new game.** "For families" on the first line, and a film that shows ordinary minutes, too.
 
 ### 12. Only good with friends
 
@@ -136,19 +136,19 @@
 
 ### 13. Keys and pads
 
-**What exactly.** Player one is forced to the keyboard, or the pad opens a second player by mistake; not all keys can be changed; other pads than Xbox ones do badly.
+**What exactly.** Player one is forced to the keyboard, or the pad opens a second player by mistake; not all keys can be changed; other pads than Xbox ones do badly by the word of N652, although the store page lists DualShock and DualSense support (Steam, 2026-12-25). On a Steam Deck in its dock two pads steered one figure (N666).
 **How often.** 20 of 861.
 **Why:** One hidden switch (`07`, section 4).
 **Voices.** "I have to get up, walk to the desk and press Spacebar." (N601). "FORCES player one to use keyboard & mouse" (N703).
 **For a new game.** Ask by picture at the start who holds what.
 
-### 14. Rude strangers, theft of money
+### 14. Strangers: kicks, theft, hackers, no report button found
 
-**What exactly.** Being thrown out at once, thrown into the sea, robbed of bags. Some also complain about the tone in the game's chat groups outside.
-**How often.** 18 of 861.
-**Why:** Bags belong to whoever carries them, and an open world is one click away; N28 landed there by accident.
+**What exactly.** Being thrown out at once, thrown into the sea, robbed of bags. Three writers speak of hackers or cheats: P947 (August 2026, 615 hours, a fan) calls the game "full of Hackers" and asks for a reporting system, N797 (September 2026) names hackers as one of two reasons for leaving, N470 (July 2024) wants the protection against cheats mended. What these hackers do is not told. Outside the game N347 (October 2023) advises against its chat group because of a rude tone, and one player (N859, December 2026; a single voice, not proven) warns that the young audience is not safe enough from strangers in the outside chat group.
+**How often.** 18 of 861, the two voices on the chat group among them. The hackers are counted apart: 2 of 861 and 1 of 998.
+**Why:** Bags belong to whoever carries them, and an open world is one click away; N28 landed there by accident. The game gives little to defend oneself with: the host can kick (news, 2020-09-15), but no report button and no block list are named in any saved post or review. For bad names the makers give phone players an e-mail address (news, 2026-08-20); with 1.2 they ask to report suspicious Workshop uploads (news, 2026-11-20) and do not say how. And the contests for clothes, pets and vehicles take their entries in the outside chat group (news, 2021-04-20, 2021-12-02, 2022-09-01, 2023-11-01), which leads children there (our conclusion).
 **Voices.** "If You Even Think About Playing With Others Don't They Will Kick You" (N837). "I cant join any lobbies everyone just kicks me" (N644).
-**For a new game.** Own money goes to the own account; friends only as the standard.
+**For a new game.** Own money goes to the own account; friends only as the standard; report and block inside the game, with pictures; contests that need no outside chat (`11`, improvement 26).
 
 ### 15. Space
 
@@ -175,14 +175,13 @@
 **Voices.** "Got hacked when joining someone under the 'steam workshop' setting." (N833, +9).
 **For a new game.** Players' maps as pure data, never as code; and none for children's accounts without a check.
 
-### 18. No play between machines
+### 18. No play between machines, and since August 2026 not a reliable one
 
-**How often.** 10 of 861, 9 of 998, all before August 2026.
-**What exactly.** Cousins on console and PC could not meet.
-**Why:** Families own mixed machines.
-**What changed.** Since 1.1 it works with a code; phones stay among themselves. When Nintendo had not yet passed version 1.2, Switch and PC were parted again (N795).
+**How often.** Missed by 10 of 861 and 9 of 998, all before August 2026. Since it came, five negative writers (N795, N803, N804, N807, N828) and three positive ones (P961, P968, P970) report trouble with it; five positive ones are glad of it (P950, P952, P956, P960, P996).
+**What exactly.** First cousins on console and PC could not meet. Since 1.1 (27 August 2026) they can, with a code; phones stay among themselves. It does not work reliably: it is "broken half the time" (N807, 26 September); for N828 (30 October) it does not work at all, although it was the way in which this couple mainly wanted to play; N803 and P968 tell of crashes, P961 of many faults with a friend on a console; N804 asks why only the Japanese version cannot do it; P970 (8 October) no longer gets into open games without a code. When Nintendo had not yet passed version 1.2, Switch and PC were parted again (N795).
+**Why:** Families own mixed machines. Why it fails: not told by the makers; versions of different age are one cause (N795).
 **Voices.** "I got the game to play with my friend on Xbox, cant play with him since there is no crossplay." (N509).
-**For a new game.** Plan it from the first day; let neighbouring versions play together.
+**For a new game.** Plan it from the first day; let neighbouring versions play together; keep the open list beside the code.
 
 ### 19. Only four players, no chat
 
@@ -210,7 +209,7 @@
 | February 2022 | 93.5 % (302 of 323), the lowest month of all | no common reason: ten reviews were saved, most of one line; one lost savegame (N117), one black screen (N111) |
 | April to June 2024 | 94.1 to 94.6 % | Sewers: too hard, water clock (N402, N408, N422, N436) |
 | Since September 2025 | normal, but new tone | higher price, buggy start of space (N662, N682), sickness |
-| October, November 2026 | 94.7 and 93.7 % | crossplay: joining fails, achievements dead, pads (N806, N818, N819, N839) |
+| October, November 2026 | 94.7 and 93.7 % | crossplay: joining fails, achievements dead, pads (N806, N818, N819, N828, N839) |
 
 ## Why people stopped
 
@@ -220,7 +219,7 @@
 | The first clock could not be beaten with a child | point 2 |
 | "Saw everything" after two hours, no secret found | point 1 |
 | Savegame gone | point 4 |
-| Friend could not join | point 7 |
+| Friend could not join | points 7 and 18 |
 | All bought, only luck left | point 10 |
 
 108 of the 861 gave the game back.

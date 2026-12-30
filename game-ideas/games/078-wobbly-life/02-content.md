@@ -44,7 +44,7 @@ Wobbly Island is one connected land with a snow mountain in the middle, sea roun
 | **Laboratory in the mountain** | Test rooms, science machine job, shrinking machine with the giant hamster, a rocket (P467), a note on climate change (P26). "Everything Is Hard There And They Punish You For Taking To Long", and you do not start again where you would like to (N837). A sneaking part with robots may lie here, too (guess: N407 says only "space sneaking robot level") |
 | **Sewers** | Four parts, entered through manholes in village, Paradise Island and elsewhere. Valves, frog jumps over rising water, monsters. The fourth is the hated one (N388, N422, N764). One player writes that the sewers need a permit before one may enter, as space does (P892, translated); nobody else says so |
 | **Dream world** | Reached by lying down in the "Sleepy Sleeper 3000" at Pine Design Furniture. Cloud land and the castle of the Sleep King (`5`) |
-| **Haunted House** | Named in a patch note of 0.9.2; at least one person with a mission star stands there (news, 2023-12-01). The ghost pet belongs to another place. Content: not found |
+| **Haunted House** | Named in a patch note of 0.9.2: on a person there a mission star showed "when it shouldn't", and that was mended (news, 2023-12-01). So a person stands there; a mission is not proven. The ghost pet belongs to another place. Content: not found |
 
 ### 1d. Space (1.0, 18 September 2025)
 
@@ -77,17 +77,17 @@ First time a job is done well it gives an achievement; most give clothes after s
 | **Air Rescue** | The same by helicopter in places without road | 0.7.0 | two to three minutes to another island (N617, N737) |
 | **Garbage** | Collect trash at chance places, press it | start; more pay 0.3.0 | some spots need jumping (N560) |
 | **Power plant** | Carry barrels of toxic waste, feed or avoid Louie | 0.2.0 | too much for one (N328) |
-| **Newspaper** | Drive the van; a cannon shoots papers at targets | 0.2.0; round on Paradise Island 0.7.6 | "impossible" alone for many, yet the best pay (P214, P401). The rule changed: at first all papers of a long round counted, in February 2021 ten were enough (P76); newer reviews say that again every house on the round must get its paper, or there is no pay (P577, March 2024; N657, September 2025) |
+| **Newspaper** | Drive the van; a cannon shoots papers at targets | 0.2.0; round on Paradise Island 0.7.6 | "impossible" alone for many. With friends the round on Paradise Island is the best pay (P401); "the postal delivery job" is the best without any condition for P214; N472 finds it good, but very easy to spoil. The rule changed: at first all papers of a long round counted, in February 2021 ten were enough (P76); newer reviews say that again every house on the round must get its paper, or there is no pay (P577, March 2024; N657, September 2025) |
 | **Farm: plough, seed, harvest** | Three jobs in a row by tractor, seeder, combine | 0.4.0 | harvest is liked; money bags get in the way (N705) |
-| **Mining** | Ride down, break gems, carry up before time ends | 0.5.0 | best pay for one (P479: mine to buy the $10,000 villa) |
+| **Mining** | Ride down, break gems, carry up before time ends | 0.5.0 | best pay when you play alone (P401; P479: mine to buy the $10,000 villa; P540); N472 finds it "painfully long" |
 | **Woodcutter** | Fell trees, bring logs | 0.6.0 | too much handling for the time (N521) |
 | **Science Machine** | Solve a code of colours or parts at the machine | 0.6.0; slightly improved 0.6.6 | machine slow (N249). P328 names "making fuel for spaceships" (translated) among the jobs of 2022; probably this one (guess) |
 | **Fire Fighter** | Drive the engine, put out fires, jungle fires with the Water Balloon Tank | 0.6.0, tank 0.6.6 | one player's fire never went out (N423) |
 | **Jet flights°** | "you may even find yourself flying a jet" | 0.6.0 | detail not found |
 | **Wonderful Wobbly Quiz** | Quiz in the studio of Wobbly TV, questions about the game (P156) | 0.6.0 | quiz master outfit |
-| **Treasure hunting** | Buy a map ($25, $50, $75), search the red circle with a beeping detector, dig, sell or bring to the museum | 0.6.5 | loved by some, main grind for others |
+| **Treasure hunting** | Buy a map ($25, $50, $75) from one of three sellers (news, 2021-08-10; by N688 in the city, on the mountain in the north and in the jungle, each with own pieces), search the red circle with a beeping detector, dig, sell or bring to the museum | 0.6.5 | loved by some, main grind for others |
 | **Ice cream** | Build sundaes, sauces by colour | 0.7.0; easier 0.7.7 | hard alone; colours alike for the colour-blind (P281) |
-| **Taxi** | Guests to flags | 0.7.0 | start in Paradise Island, village, city or in any taxi. Every guest pays |
+| **Taxi** | Five guests (N605) to flags | 0.7.0 | start in Paradise Island, village, city or in any taxi. Every guest pays |
 | **Disco** | Step on squares in rhythm | 0.7.5 | "the only accessible job and fun one" beside harvest (N560); too long, a miss counts more than a hit (N737) |
 | **Fishing** | Reel in fish from piers and boats in seven waters, carry the catch to the shop | 0.7.5; ice lake and book 0.7.6 | the longest grind of the game, see section 2b |
 | **Recycling → Construction → Demolition** | Rubble to building material; lay walls with sacks and hammer; knock them down | 0.7.7 | demolition is a favourite (P938, P342) |
@@ -143,17 +143,17 @@ About a hundred jobs and missions by the store; named in the sources:
 | **Flying saucer** | Find UFO parts; listen to beeps at telescopes | UFO, UFEgg. The beeps have no picture for the deaf (P281) |
 | **Ancient Trials** (0.7.5) | Help the archaeologists behind the door | Hoverboard, armour |
 | **Sword in the river°** | Only in a thunderstorm the sword can be pulled in the jungle river; carry it over half the map | A prize of the knight kind (guess). Lightning can destroy it on the way (N154, N504, P847) |
-| **Ghost pet°** | Two pearls, blue and green, from temple and cave to a secret place in the mine before the mine clock ends | Ghost. Fail once: both pearls gone (N354) |
+| **Ghost pet°** | Two pearls, blue and green, from temple and cave to a secret place in the mine before the mine clock ends (three minutes by N154) | Ghost. Fail once: both pearls gone (N354). By P317 there is a third thing to fetch on the way that is not needed for the ghost; what it is for: not told |
 | **Detective Buck** (0.8.0; two more in 0.9.1) | Cases at the police station; proven are a cat (the third task, N661) and a cheese (P757). Number and names of the others: not found. One case a day | Praised by N560. N661 looked under every tree and found no cat; P757 hung in the cheese case for a long time and misses hints |
 | **Lost Sandwich** and **Desert Island** | Two missions, each with an own giver and a scene (news, 2022-12-01). What they ask: not found. Whether the sandwich is one of Buck's cases: not told | Until 0.8.1 leaving the game in the middle of the scene locked the mission |
-| **Bobble Brothers, lost cow, bank** (0.9.1) | Side missions. In the bank you slip past guards and lasers | The bank is one of the hardest places (N408, N467, N519, N625) |
+| **Bobble Brothers, lost cow, bank** (0.9.1) | Side missions. In the bank you slip past guards and lasers | The bank is one of the hardest places (N408, N467, N519, N625). Whether it can be robbed is told in two ways (N581 against N674), see `05` |
 | **Weather Station** | Help the Wobbly Climate Club | leads to the clouds (0.9.1 is called "Up in the clouds") |
 | **Sleepy Sleeper 3000** | Dream world, section 5 | sofa car, cloud outfit or moon boots |
 | **Deep in the Sewers** (0.9.4) | Main mission in four sewers; favour for Louie, a "delicious (but toxic) recipe" | Sewer Monster outfit |
 | **Rocket science in the jungle** (0.9.4) | Help the engineers | Rocket outfit; N440 calls it luck; day count mended in 1.2 |
 | **Observatory** (Paradise Island) | There is a mission about the observatory's glasses (news, 2024-01-16: "observatory glasses not showing after the mission is completed"). Perhaps it is the "Lost Glasses" mission named in 1.0.0.3 (guess). Its steps: not found. On a clear night one looks at the stars (news, 2021-11-18) | - |
 | **Giant crab** | A giant dancing crab (P297, P889) | detail not found |
-| **Crystal animal°** | Jumping course without check-points (N752) | detail not found |
+| **Crystal animal°** | N752 (April 2026) ran a jumping course without check-points "for the crystal animal" (translated); so the animal is the prize, probably a pet (guess) | It may lie on the island or in space: not told |
 | **Old man's boot** | Marina (P579) | - |
 
 ## 5. The dream world step by step (0.9.1)
@@ -192,7 +192,7 @@ Many go on only the next day, and much of the time is flying to somebody and bac
 
 | Collection | Size and rule | Prize |
 |---|---|---|
-| **Presents** on the island | The number grew: 100 (2022), 125, 130 (N199); 120 named in one guide title (P670); 150 (P584, 2024). Each holds money or clothes. Since 0.9.5 the Present Wizard shows a missing one in his crystal ball for a fee | **Propeller hat** (flying) |
+| **Presents** on the island | The number grew: 100 (2022), 125, 130 (N199); 120 named in one guide title (P670); 150 (P584, 2024). Each holds money or clothes. Since 0.9.5 the Present Wizard shows a missing one in his crystal ball for a fee | **Propeller hat** (flying; P670, P889). Fault: N313 and P489 (both August 2023) had found all and got no prize. N472 (July 2024) speaks of two pieces of clothing as the prize; with 0.9.5 came "content for completing the Museum and finding all the presents" (news, 2024-07-24), so more than the hat may wait today (guess) |
 | **Space Presents** | 50 (P670) | Wizard's spaceship |
 | **Museum** | See the table "How each collection is filled" below. A piece glows yellow. Number of all pieces: not found | A costume for a collection (news, 2021-08-10, 2022-04-14, 2024-07-24); at the end an opening day with a special reward that the makers keep secret, probably the mayor's outfit (guess: it is new in the same update). N845 finds the reward poor |
 | **Space Museum** | "All Three Collections" by a guide's title; 12 pieces by the web address of another ("all-12-emporium-museum-artifacts"; pages not opened, so whether the 12 are all: not proven) | money, detail not found |
@@ -211,7 +211,7 @@ Many go on only the next day, and much of the time is flying to somebody and bac
 | Cave Collection | 0.7.5, 2022-04-14 | Gems and crystals from "the deepest depths" of the caves (news) |
 | Ocean Collection | 0.7.5 | Fished out of the sea (news); a boat full of fish for one piece (N816) |
 | Ice Cave Collection | 0.8.1, 2022-12-01 | In the Ice Cave on the mountain |
-| Sewer pieces | 0.9.4, 2024-03-25 | Four pieces (news). N608 speaks of a "sewer hunt" of the same kind as the treasure hunt |
+| Pieces of the sewer update | 0.9.4, 2024-03-25 | "four new missing artifacts" (news); that they lie in the sewers is a guess. N608 speaks of a "sewer hunt" of the same kind as the treasure hunt |
 | Wizard Collection | 0.9.5, 2024-07-24 | The Wizard's own clothes for his statue; the last collection. It gives a costume with "a few surprising tricks" (news) |
 
 - **The museum gives one hint:** at an empty place it names the region, such as "I think this artifact can be found in the jungle" (P231). The spot itself is never told.
@@ -220,7 +220,7 @@ Many go on only the next day, and much of the time is flying to somebody and bac
 - **Faults:** a chest can lie under the ground or between containers, or open so that its content falls under the ground (P518); others appear on steep slopes, beaches or in the sea (N814).
 - **Named pieces beyond the maps:** snowflake (snow mountain; its way stayed blocked for N661), seashell (jungle, P281), flower (news, 2021-12-09), ring (rarer since 0.7.5, news, 2022-04-14), and a "mosquito artifact" that one can carry into the Shrinking Machine (news, 2025-10-03; whether it belongs to the island or to space: not told).
 
-**Pieces that come only out of treasure maps** (by luck): **city:** crown, fossil, wheel, dinosaur leg, spear; **jungle:** six, one of them the ancient mask; **mountain in the north:** five, among them a bone (all by N688 and N799). Place not told: a trilobite (N814), clubs and necklaces of cave people, dinosaur dung (N726), a piece with uranium whose chance is under 1 % by P917. Players count between 10 (P797) and 15 (N577) such pieces; one alone takes about an hour of maps (N577), all together about 10 hours (N816), about 20 hours with cheats that speed everything up (N726).
+**Pieces that come only out of treasure maps** (by luck): **city:** crown, fossil, wheel, dinosaur leg, spear; **jungle:** six, one of them the ancient mask; **mountain in the north:** five, among them a bone (all by N688 and N799). Place not told: a trilobite (N814), clubs and necklaces of cave people, dinosaur dung (N726), a piece with uranium whose chance is under 1 % by P917. Players count between 10 (P797) and 15 (N577) such pieces, N688's list gives 16 (five, five and six); one alone takes about an hour of maps (N577), all together about 10 hours (N816), about 20 hours with cheats that speed everything up (N726).
 
 **How the detector works:** hold it, walk in the red circle, beeps get faster; since 0.7.6 a light and since 0.9.1 a shake of the pad say the same. Dig with key 2 or d-pad left. Harder maps have a better chance.
 
@@ -239,7 +239,7 @@ Many go on only the next day, and much of the time is flying to somebody and bac
 | Space | Small fighters, cargo ships, delivery ship, Wizard's spaceship, personal ship |
 | Winners of the drawing contest | in the game since 0.6.0; names not found |
 
-Shops: a normal car shop and **Magic Motors** on Paradise Island for the dear ones. Found vehicles are often better than bought ones (P479). A player's list of prices: not found.
+Shops: a normal car shop and **Magic Motors** on Paradise Island for the dear ones. Found vehicles are often better than bought ones (P479). A player's list of prices: not found. The address of a guide speaks of a "mysterous crystal ship" that can be unlocked (address only, page not opened, see `12`); no vehicle of that kind is named in the saved sources.
 
 ## 9. Houses
 
@@ -258,7 +258,7 @@ Shops: a normal car shop and **Magic Motors** on Paradise Island for the dear on
 
 ## 10. Pets
 
-Bought in the pet shop or first found, then still paid for (N661, N705). Up to three (N586, N737); names are filtered (P84, P901).
+Bought in the pet shop or first found, then still paid for (N661, N705). Up to three (N586, N737), of which only one can stay in the house (P479, July 2023); names are filtered (P84, P901).
 
 | Pets named |
 |---|

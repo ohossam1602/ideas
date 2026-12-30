@@ -28,6 +28,7 @@
 - Full release was postponed: 2021-07-01 (one more year), 2022-03-07 (before summer 2023), in fact Sept 2025.
 
 ## Problems and blockers
+- N859 holds an unproven accusation against real people. The manual tells only the lesson from it (young players need protection from strangers in outside chat groups); the wording was taken out of checks/078-2.md and our own helper files. The collected raw reviews (`_work/reviews/`) were left as they were.
 - achievements.md is cut at 26 of 68 names.
 - news.md texts are cut at about 4,000 signs each.
 - No website could be opened (network refuses them); WebSearch gave titles only, 12 of 12 used.
@@ -37,6 +38,10 @@
 - First repair: many figures of 08 were word hits and stood as opinions; all hits were read, the excluded ones stand by number in tmp/read_counts.py.
 - First repair: no website could be opened; 4 of 4 WebSearch used (titles only; nothing on Lost Glasses, Buck's cases or the last space mission; new: addresses that speak of 12 space museum pieces); steps of missions, key list, prices and names of pieces stay open for that reason.
 - Correction (first repair): the line on Workshop protection in 1.2 was right after all. It stands in the running text of the post of 2026-11-20, just before the patch list, and is told again in 02 and 09.
+
+- Second repair, 2026-12-30: review N859 is a single, unproven accusation against real people. By the lead's order the manual gives only the lesson (09 point 14, 11 improvement 26). Its full text still stands in the collected reviews (`_work/reviews/`), in `_work/tmp/open2.txt` and `_work/tmp/r2_rows.py` and in the check report 078-2.md, outside what a repairer may change: the lead must decide what is published.
+- Second repair: no search and no page was used. Still open for that reason: whether the game has a way to report or block players, what the Workshop measures are, what the walking figure in picture 059 means, whether the bank can be robbed (N581 against N674).
+- Second repair, corrections to the check: 13 writers came through videos, not 12 (N665, too); N828 does not call crossplay the reason to buy, but the way this couple wanted to play; N797 names two reasons, not only hackers; P952 is glad of crossplay, P961 has trouble with it (both not in the report).
 
 ## Negative reviews: all 861 read whole (with cut-off ends)
 Dates = first writing; texts may be edited later (N120, N140 2022 speak of the space update; N282 2023-06 of the sewers). Tally = tmp/themes.py -> tmp/neg-counts.txt (one review can count in several themes).

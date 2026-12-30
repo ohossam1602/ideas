@@ -43,7 +43,7 @@ The furniture shop shows a bed called Sleepy Sleeper 3000. You fall asleep and w
 
 ### Climate Club, Bobble Brothers, bank
 
-The Weather Station wants balloons caught. The Bobble Brothers and a lost cow need help; the cow can fly, and sank in the sea for N737. In the bank you slip past guards and lasers (who sends you, and at what hour: not found). The makers say "break into" (news, 2023-10-17); N625 calls it the bank "unheist", so perhaps something is brought back instead of stolen (guess). For ours: only that form, bringing something back.
+The Weather Station wants balloons caught. The Bobble Brothers and a lost cow need help; the cow can fly, and sank in the sea for N737. In the bank you slip past guards and lasers (who sends you, and at what hour: not found). The makers say "break into" (news, 2023-10-17); N625 calls it the bank "unheist", and N581 (April 2025) writes of 37 hours of trying to rob the bank "just to find that it's not possible"; so perhaps something is brought back instead of stolen (guess). N674 on the other hand names robbing banks "for easy cash" among the jokes of the game, without telling how. For ours: only that form, bringing something back.
 
 ### Deep in the Sewers (0.9.4, 2024)
 
@@ -51,7 +51,7 @@ Manholes open. Four sewers with valves, frog jumps over rising water and big cre
 
 ### The Present Wizard and the opening of the museum (0.9.5, 2024)
 
-The man who hid all presents admits it and sells hints. His own lost clothes are the last collection. When the museum is full, the island holds an opening day with a special reward that the makers keep secret, probably the mayor's outfit (guess). This is the nearest thing to an ending on the island. N845 found the gift poor.
+The man who hid all presents admits it and sells hints. (Before he came, N313 and P489 had found every present and got no prize, August 2023.) His own lost clothes are the last collection. When the museum is full, the island holds an opening day with a special reward that the makers keep secret, probably the mayor's outfit (guess). This is the nearest thing to an ending on the island. N845 found the gift poor.
 
 ### Space (1.0, 2025)
 
@@ -64,7 +64,7 @@ Advertisements look for astronauts. You pay, answer questions, pass gravity room
 5. A **space cow** is lost: "Moo in space".
 6. **The Collector**, a mysterious robot, builds a museum and lacks pieces.
 7. **Aliens** test you in at least four rooms (news, 2025-10-03; P847).
-8. **The space crystal** has to be beaten, and it is beaten by the children's game of stop and go (P847): walk while nobody looks, stand still when the eyes turn to you. Picture `images/059-giant-robot-head-in-the-sea.jpg`, called "the last Battle" by its player, probably shows this very scene (guess): a giant robot with red eyes stands in a night sea and holds a turquoise crystal, the player faces it on a bare path, and at the lower right a small yellow walking figure stands on the screen like a sign for "walk now". If that is right, the space story ends not with a fight but with a playground game. What comes after it: not found. P453 also names "Meteor blasters, robots, and OH MY! BLACK HOLES" as things that space holds, without a word on what they do.
+8. **The space crystal** has to be beaten, and it is beaten by the children's game of stop and go (P847): walk while nobody looks, stand still when the eyes turn to you. Picture `images/059-giant-robot-head-in-the-sea.jpg`, called "the last Battle" by its player, probably shows this very scene (guess): a giant robot with red eyes stands in a night sea and holds a turquoise crystal, the player faces it on a bare path, and at the lower right a small yellow figure in full stride is drawn on the screen. That may be a sign for "walk now", or only the game's sign for loading or saving, which games often show in that corner (general knowledge); none of our other pictures has it, so this stays open. If the picture shows that scene, the space story ends not with a fight but with a playground game. What comes after it: not found. P453 also names "Meteor blasters, robots, and OH MY! BLACK HOLES" as things that space holds, without a word on what they do. (That review is dated May 2023, two years before space, so its text was changed later.)
 
 ## 3. Characters
 

@@ -66,8 +66,8 @@
 
 ### 9. Amazing Frog
 
-- **Better there:** nothing named in the reviews.
-- **Worse there:** P8 finds Wobbly Life the best of this kind; P124 adds that here one collects.
+- **Better there:** a great variety of missions, so that P8 finds it better for playing alone (translated).
+- **Worse there:** P8 still finds Wobbly Life the best of this kind, to be played with a friend; P124 adds that here one collects.
 - **Worth learning:** a soft figure alone is not enough; collecting and jobs hold the people.
 
 ### 10. Lego Island

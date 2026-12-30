@@ -42,8 +42,8 @@ The order is free. A player who wants to can walk to the temple in the first hou
 | Ordinary job | about $30 for 5 to 10 minutes | N526 |
 | Bags seen in pictures | $30, $38, $50 | `035-truck-full-of-money-bags.jpg`, `038-money-bag-worth-50-in-hand.jpg` |
 | A single large bag | $265 | `047-lost-money-bag-worth-265.jpg`; from which job: not found |
-| **Mining** | best for one player | P479, P540 |
-| **Newspaper** | "best money" when mastered | P214, P401, N472 |
+| **Mining** | best when you play alone; "painfully long" by N472 | P401, P479, P540 |
+| **Newspaper** | with friends the best, namely the round on Paradise Island (P401); P214 calls it the best without a condition; easy to spoil (N472) | P401, P214, N472 |
 | Burger | steady, because nothing must be driven | P125 |
 | Harvest | many bags at once, awkward to collect | N705 |
 | Taxi | per guest, also after the time is over | N605 |
@@ -101,7 +101,7 @@ Space Credits come only from space jobs, say the makers (news, 2025-08-29); 1.0.
 | Temple | explorer and mummy clothes | N159; came with the temple (news, 2020-09-15) |
 | Museum collection complete | the costume of that collection | news, 2022-04-14, 2024-07-24 |
 | Whole museum | opening day with a special reward, probably the mayor's outfit (guess) | news, 2024-07-24 |
-| All presents | propeller hat | P670 |
+| All presents | propeller hat; N313 and P489 (August 2023) got nothing for all of them | P670, P889 |
 | All fish | Super Yacht | N674 |
 | All space presents | Wizard's spaceship | P670 |
 | Winter: every 10 candy canes or snowmen | winter clothes | news |
@@ -115,7 +115,7 @@ Won vehicles are better than bought ones (P479). Pets are the exception that ang
 | Task | Work | Proof |
 |---|---|---|
 | Fish book, 47 kinds | about 500 fish (P797), 600 to 750 (N674); N665 fished two hours in the deep sea without one violet fish landed |
-| Museum pieces from maps | 10 to 15 pieces come only by chance; N665 spent more than seven hours on hard maps on the mountain, P847 opened more than ten for the crown |
+| Museum pieces from maps | 10 to 16 pieces come only by chance (P797, N577, N688); N665 spent more than seven hours on hard maps on the mountain, P847 opened more than ten for the crown |
 | No protection | the same piece or fish can come again and again; no count that raises the chance (N674, N665) |
 
 P919 asks for the obvious repair: the wizard shows missing presents, so somebody should show missing pieces. By 1.2 the museum only names the region ("I think this artifact can be found in the jungle", P231), never the place, and P231 wants a dearer map with a sure find. How each collection is filled: `02`, section 7.
@@ -131,7 +131,8 @@ P919 asks for the obvious repair: the wizard shows missing presents, so somebody
 | Alien pizza | about midnight to 12:30 (P136) or 1:00 (P495) |
 | Newspaper | the cannon needs a pause between two papers (N657, translated) |
 | Houses | one |
-| Pets | three |
+| Pets | three, one of them in the house (P479) |
+| Pearls for the ghost pet | three minutes in the mine (N154) |
 | Players | four |
 | Savegames | 5 worlds with 4 figures each |
 | Winter event | December into January, taken away in January; 2026 from 20 November |
@@ -158,6 +159,7 @@ P919 asks for the obvious repair: the wizard shows missing presents, so somebody
 | Switch | £19.99; Switch 2 as upgrade pack |
 | Reaction | 64 of 998 positive writers call the price fair, cheap or worth it, 3 say the opposite (all 102 word hits read); 49 of 861 negative ones find it too high. Share of price complaints: 5.0 % of the negatives before 1.0, 7.5 % after it |
 | Length of early access | five years and two months; the end was moved twice (news, 2021-07-01, 2022-03-07) |
+| Finding people | through video makers: 13 of 1,859 writers say that they or their child came that way (numbers in `08`, section on videos). Hats for three of them (news, 2020-12-03), a guest pet (news, 2021-11-18; that it is one: guess) and goods with a fourth (news, 2025-10-24, 2026-03-09) fit to that |
 | Keeping people | winter events, contests for clothes, pets, cars (won designs come into the game), previews |
 | Goods | plush figures, board game, box with stickers and map, goods with a YouTuber |
 

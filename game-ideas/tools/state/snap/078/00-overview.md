@@ -17,7 +17,7 @@ How to read this manual: **(Steam)** = Steam store page, read 2026-12-25. **(new
 | Engine | Unity (the mod tools run in the Unity editor; 1.0.0.3 contains a Unity security patch); sound with FMOD ("fmod banks") | news, 2023-02-08, 2023-12-01, 2025-10-03 |
 | Genre | Open-world sandbox with ragdoll figures, jobs, missions and collecting | Steam |
 | Camera | Third person, behind the figure; no first-person view (N521 and P400 ask for one) | pictures; reviews |
-| Players | 1 to 4, online or on one split screen | Steam |
+| Players | 1 to 4, online or on one split screen. Not offered: play over the home network and Steam's Remote Play Together (see `01`, section 10) | Steam; makers' answer to N295; N777 |
 | Crossplay | Yes since 1.1 (27 August 2026) between PC, Xbox One/Series, PS4/PS5, Luna, Switch 1/2; phones only among themselves | news, 2026-08-27, 2026-07-22 |
 | Platforms | see the table below | |
 | Price on Steam | 24.99 USD; on 25 December 2026 in a sale for 16.24 USD | Steam |
@@ -39,13 +39,13 @@ How to read this manual: **(Steam)** = Steam store page, read 2026-12-25. **(new
 | Xbox One / Series | named by players from February 2022 on (N112, P281). Exact day: not found | Right after 1.0 a strong input delay on Xbox Series (N663); the makers answered that a mend was coming |
 | PlayStation 4 / 5 | named by players from December 2023 on (P537). Exact day: not found | - |
 | GeForce Now | 1 March 2024 (news) | streams the PC version |
-| Nintendo Switch | 29 May 2025, £19.99 (news) | The Space Update of September 2025 was announced for "PlayStation, Xbox, and Steam only" (news, 2025-06-09). In August 2026 it was praised as something new on Switch 2. So Switch 1 may still have no space (guess) |
+| Nintendo Switch | 29 May 2025, £19.99 (news) | The Space Update of September 2025 was announced for "PlayStation, Xbox, and Steam only" (news, 2025-06-09). In August 2026 the makers list space under the heading "What’s New on Switch 2?" (news, 2026-08-20). So Switch 1 may still have no space (guess) |
 | Nintendo Switch 2 | 20 August 2026; owners of the Switch version pay for an upgrade pack | Better picture, aims at 60 frames, 4 players; GameShare (one owner lends to three), GameChat (voice and video); savegames move over from Switch 1 |
 | Android / iOS | 20 August 2026; 9.99 USD / EUR (8.99 at launch) | "exactly the same content as the PC version"; always needs the internet; no chat; no ads, no purchases; crossplay only between the two phone systems; a controller works; Android 13 with 4 GB or iPhone 12 and newer |
 | Google Play Games on PC | 20 August 2026 | The Android version on a PC, plays with phones |
 | Amazon Luna | named in the crossplay list of 1.1 | - |
 | On a disc or card | pre-orders from 11 July 2025 | with a sticker sheet and a map of the island |
-| Steam Deck, Linux | no own version | Runs with Proton (P180); "Verified" by a player's word (P771); about 60 frames, hiccups in the city (P281) |
+| Steam Deck, Linux | no own version | Runs with Proton (P180); "Verified" by a player's word (P771); about 60 frames, hiccups in the city (P281); "runs fantastically" (P942, August 2026). On a Steam Machine N802 (September 2026) got about 5 frames with two children on one screen |
 
 No macOS version (N746).
 
@@ -55,7 +55,7 @@ No macOS version (N746).
 |---|---|---|
 | Steam reviews | 36,440 positive, 1,076 negative: 97 % positive | review interface, 2026-12-25 |
 | By year | 2020: 97.2 %; 2021: 96.4; 2022: 96.7; 2023: 96.7; 2024: 96.2; 2025: 97.3; 2026: 96.5 % | review history, added up |
-| Weakest months | April to June 2024 (94 %, after the sewers), October and November 2026 (94 and 93 %, after crossplay) | review history; reasons in `09` |
+| Weakest months | February 2022 (93.5 %, the lowest of all; no common reason in the reviews), November 2026 (93.7 %) and October 2026 (94.7 %, both after crossplay), April to June 2024 (94.1 to 94.6 %, after the sewers), July 2021 (94.3 %, after the new save system) | review history; reasons in `09` |
 | Strongest month | September 2025: 1,187 positive reviews (release of 1.0) | review history |
 | Players at one moment | 808 on Steam, 25 December 2026, night | Steam community page |
 | Copies sold | not found; a page asks "How many copies has Wobbly Life sold?" (title only) | WebSearch |
@@ -76,10 +76,10 @@ Beside the game there are plush figures, a board game with eight jobs (news, 202
 
 ## What makes it special
 
-- **A crime game's freedom without crime.** 87 of the 998 positive reviewers compare it with GTA, nearly always as "GTA for kids". You may take any car, drive on every surface and blow things up, but nobody bleeds and nothing is lost except time.
+- **A crime game's freedom without crime.** 87 of the 998 positive reviewers compare it with GTA, in 63 cases as a GTA for children or without violence. You may take any car, drive on every surface and blow things up, but nobody bleeds and nothing is lost except time.
 - **Everything is a thing.** Money, pizza, patients, fish and museum pieces are bodies in the world. That makes the comedy and also the worst anger (see `08`, `09`).
 - **A parent's game.** 86 positive and 36 negative writers name an own child or young relative they play with. Four on one screen, no text chat, pictures instead of words.
-- **Much more hidden than shown.** The map looks like a job board; behind it lie long secret chains. 246 positive writers speak of secrets, exploring or discovering.
+- **Much more hidden than shown.** The map looks like a job board; behind it lie long secret chains. About 240 positive writers speak of secrets, exploring or discovering.
 
 ## The three loops
 

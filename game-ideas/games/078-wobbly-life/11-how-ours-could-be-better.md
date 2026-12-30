@@ -14,7 +14,7 @@ Nothing here is a copy: names, figures, places, tunes and missions of Wobbly Lif
 | Four on one screen, also while online | families |
 | One price, no shop inside, no advertisements | trust of parents |
 | No text chat with strangers; ready phrases with pictures | safe |
-| Contests whose winners appear in the game | bond with players |
+| Contests whose winners appear in the game; entries come in through the game itself, not through an outside chat (improvement 26) | bond with players |
 | Closed doors that open a year later | talk among players |
 
 ## Drop
@@ -107,6 +107,17 @@ Answers 09-2 for those who hear or see less: P281, deaf and colour-blind, fails 
 
 ### 25. A warm last evening
 Answers 09-1. When the village is full of what you built, the people invite you to a feast with everything you did on the walls. After it the game goes on.
+
+### 26. Strangers only with a grown-up's yes, and help within two presses
+Answers 09-14, 09-17 and 08-14. By all that was found, a host in Wobbly Life can only kick; P947, a fan, asks for a reporting system; and one player (N859, not proven) warns that the young audience is not safe enough from strangers in the outside chat group. For a studio whose players are children this belongs in the first version:
+
+- **Closed door as the standard.** Alone or with invited friends. Open games are switched on once by a grown-up, with a step that a small child cannot do by chance, and can be switched off again at any time.
+- **Report.** In the pause menu stands every player with a picture and two buttons, "Report" and "Never again". Reporting asks one question with four pictures: bad name, breaks the game, is mean, something else. The game itself adds the last minute of events; the child writes nothing. A person looks at it, and the child gets an answer and a thank-you.
+- **Block.** "Never again" works at once and for good, on every machine: the two do not meet in any game any more. The list stands in the menu, where parents can read it.
+- **Cheats.** Money, flying and thrown objects are checked by rules that the guest's machine cannot change (improvement 12); who breaks them drops out by itself, before anybody must report.
+- **People who watch.** Reports go to trained and checked grown-ups who are paid for it, with a fixed time for the answer. Complaints about these helpers go to somebody else.
+- **Safe contact.** Inside the game only ready phrases with pictures. Contests, news and help work without any outside chat group: a drawing is sent from the menu, with a grown-up's yes, and shown without name and age. If there is an outside group at all, it is for grown-ups, and the game does not send children there.
+- **A page for parents.** Five sentences in the menu and in the shop: who can see my child, who can join, who can write (nobody), how to report, how to close the door.
 
 ## On phones
 

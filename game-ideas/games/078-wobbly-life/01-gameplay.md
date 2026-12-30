@@ -42,7 +42,7 @@ Marks as in `00-overview.md`: (news, date) = makers' post; N / P + number = our 
 
 - A job ends with a **bag** on the ground, its sum in green above it. Whoever carries it to a **cash machine (ATM)** has it on their account. Bags from $30 to $50 are usual in the pictures.
 - Anybody can bank any bag. Friends help or steal (P706, N614). There is no other way to give money to a child or friend than leaving them the bag (N561).
-- A bag can burn time, sink, get lost in a wall, or vanish when the connection breaks (N507: more than $4,000 gone; N672).
+- A bag can burn time, sink, get lost in a wall, or vanish when the connection breaks (N672). N507 lost more than $4,000 when the car glitched on the way to the bank.
 - A lost bag has no sign on the map (P553).
 - **Space Credits** are the only money in space; Wobbly Dollars are worth nothing there and the other way round (news, 2025-08-29).
 
@@ -76,7 +76,7 @@ Prices and pay: `03-progression-and-economy.md`.
 | Job givers | Stand still in work clothes with a yellow "!" over the head; the job begins at once. To quit you must walk back to them or fail (P281) |
 | Mission givers | A star over the head; stars on the map since 0.8.0 |
 | Passers-by | Stand, say one line. Few are walking about: "dead" and "empty" are frequent words. 0.9.6 added "dozens of new NPCs" with little scenes |
-| Drivers | Follow the road, stop at lights, get angry after a crash |
+| Drivers | Follow the road, stop at lights, get angry after a crash. They do not stop for a car that you parked in the road, but ram it to a wreck (N661) |
 | Guards in the bank | Walk with torches; players say they also see you from behind (N467, N737) |
 | Clients | Patients lie where they fell and must be pushed in by hand; the ambulance has a button on its side (N587) |
 | Grandma | Kicks you out, stays at home, can be hugged and says "I believe in u" (P83); shows a scene when you buy the first house |
@@ -111,7 +111,7 @@ The single jobs stand as a table in `02-content.md`.
 |---|---|
 | Alone | Even alone the network host is your own PC |
 | Split screen | 2 to 4 on one PC, side by side or one above the other (option since 0.6.0). Each has an own map, field of view and purse. Works while online too: free places are filled |
-| Online | Up to 4. Public or friends only; kick and invite in the pause menu. Since 1.1 also with an invite code. One player's PC is the host: only this player has no delay |
+| Online | Up to 4. Public or friends only; kick and invite in the pause menu. Since 1.1 also with an invite code, and between machines, which does not work reliably (`09`, point 18). One player's PC is the host: only this player has no delay. Against rude strangers there is only the kick; no report button and no block list were found (`09`, point 14) |
 | Talk | No text, no voice. Emote wheel (since 0.5.5): ready words and pictures such as "Need Help", heart, "How do I get down from here?"; more were added later (P281). Parents praise it as safe, others miss a chat |
 | Whose progress? | A **world** keeps missions, house story, museum. A **figure** keeps money, clothes, vehicles, house (news, 2021-07-01). A guest's finds go to the host's museum (P568). Some quests count only for the player who did the act (N687, N764, P847) |
 | More than four | Only with mods (P787, P847) |

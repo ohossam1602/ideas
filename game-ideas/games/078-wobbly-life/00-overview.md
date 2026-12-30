@@ -18,7 +18,7 @@ How to read this manual: **(Steam)** = Steam store page, read 2026-12-25. **(new
 | Genre | Open-world sandbox with ragdoll figures, jobs, missions and collecting | Steam |
 | Camera | Third person, behind the figure; no first-person view (N521 and P400 ask for one) | pictures; reviews |
 | Players | 1 to 4, online or on one split screen. Not offered: play over the home network and Steam's Remote Play Together (see `01`, section 10) | Steam; makers' answer to N295; N777 |
-| Crossplay | Yes since 1.1 (27 August 2026) between PC, Xbox One/Series, PS4/PS5, Luna, Switch 1/2; phones only among themselves | news, 2026-08-27, 2026-07-22 |
+| Crossplay | Yes since 1.1 (27 August 2026) between PC, Xbox One/Series, PS4/PS5, Luna, Switch 1/2; phones only among themselves. It is not reliable yet: between 30 August and 30 October 2026 eight players report trouble with it (N795, N803, N804, N807, N828, P961, P968, P970), five are glad of it (`09`, point 18) | news, 2026-08-27, 2026-07-22; the reviews named |
 | Platforms | see the table below | |
 | Price on Steam | 24.99 USD; on 25 December 2026 in a sale for 16.24 USD | Steam |
 | Purchases inside the game | none; one paid add-on on Steam: the soundtrack | Steam; news, 2025-10-30 |
@@ -26,6 +26,7 @@ How to read this manual: **(Steam)** = Steam store page, read 2026-12-25. **(new
 | Voices | none found; the figures babble (see `06`) | reviews |
 | Achievements | 68; only 26 names could be saved, see `02` | achievements page |
 | Workshop / mods | Steam Workshop, for the arcade mode, made with Unity | news, 2023-02-08 |
+| Other Steam features | Steam Cloud, Family Sharing, Remote Play on TV, trading cards; support for DualShock and DualSense pads | Steam, "Categories" |
 | Size | 2 GB | Steam |
 | Minimum PC | Windows 10, i7-6700, 8 GB, GTX 1060 | Steam |
 | Recommended PC | Windows 11, i7-13700K, 16 GB, GTX 1650 | Steam (a curious pair: the "recommended" graphics card is named beside a much stronger processor) |
@@ -55,7 +56,7 @@ No macOS version (N746).
 |---|---|---|
 | Steam reviews | 36,440 positive, 1,076 negative: 97 % positive | review interface, 2026-12-25 |
 | By year | 2020: 97.2 %; 2021: 96.4; 2022: 96.7; 2023: 96.7; 2024: 96.2; 2025: 97.3; 2026: 96.5 % | review history, added up |
-| Weakest months | February 2022 (93.5 %, the lowest of all; no common reason in the reviews), November 2026 (93.7 %) and October 2026 (94.7 %, both after crossplay), April to June 2024 (94.1 to 94.6 %, after the sewers), July 2021 (94.3 %, after the new save system) | review history; reasons in `09` |
+| Weakest months | February 2022 (93.5 %, the lowest of all; no common reason in the reviews), November 2026 (93.7 %) and October 2026 (94.7 %, both after crossplay), April to June 2024 (94.1 to 94.6 %, after the sewers), July 2021 (94.3 %, after the new save system). August 2020 (94.4 %, 34 to 2) is as low as May 2024, but rests on only 36 reviews | review history; reasons in `09` |
 | Strongest month | September 2025: 1,187 positive reviews (release of 1.0) | review history |
 | Players at one moment | 808 on Steam, 25 December 2026, night | Steam community page |
 | Copies sold | not found; a page asks "How many copies has Wobbly Life sold?" (title only) | WebSearch |
@@ -64,7 +65,7 @@ No macOS version (N746).
 | Time to see everything | 99 hours for all achievements (P797, shortly before 1.0); "about 200 hours" (P810, after 1.0); "20 hours" for the essentials with two players in early 2022 (P244) | reviews |
 | Hours when reviewing (our sample) | half of the 861 negative writers had under 9 hours, half of the 998 positive ones under 33 | our count |
 
-Beside the game there are plush figures, a board game with eight jobs (news, 2026-07-17), a film and series deal (press title only) and goods with the YouTuber Arazhul (news, 2025-10-24).
+Beside the game there are plush figures, a board game with eight jobs (news, 2026-07-17; its advert says "swap controllers for dice", so it is **not for ours**; clean replacement: each player chooses the length of the own step, a long one costs more), a film and series deal (press title only) and goods with the YouTuber Arazhul (news, 2025-10-24). Video makers are a proven way by which players find the game: `08`, section on videos.
 
 ## The game in five sentences
 

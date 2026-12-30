@@ -46,7 +46,7 @@ Figures have no health bar; only the station in Asteroid Defence shows "Health: 
 
 **What players miss here:** which way one is looking on the map (N705; N661 wants an arrow in place of a round head), a mark for lost money (P553), a road line for fire, ambulance and taxi (N737), larger icons and an easy way to find a goal (N657, N639), a name for clothes, the online delay as a number (P108).
 
-**What the makers answered** (September 2025, translated from Chinese): the points on the map and on finding the way are noted, "we will see whether we can improve it later" (to N639, N657), and on the arrow "we will next think of ways to solve this" (to N661). Up to 1.2 no note names a change; nothing of it is promised work.
+**What the makers answered** (September 2025, translated from Chinese): the points on the map and on finding the way are noted, "we will see whether we can improve it later" (to N639, N657), and on the arrow "we will next think of ways to solve this" (to N661). The answer to N657 notes the difficulty for single players, too (`09`, point 2). Up to 1.2 no note names a change; nothing of it is promised work.
 
 ## 3. Menus
 
@@ -55,7 +55,7 @@ Figures have no health bar; only the station in Asteroid Defence shows "Health: 
 | **Main menu** | view of the island with your figure and pet; play, arcade, options. Since 1.1 a field for the invite code |
 | **World and figure** | up to 5 worlds with 4 figures each (P453) |
 | **Way of play** | alone; online for friends; online for all. N28 landed among strangers without having noticed, a bad surprise for a first hour |
-| **Large map** | names on hovering (0.7.5), used by several split-screen players at once, To Do list with switches for every mission (0.8.0) |
+| **Large map** | closes only with M again, not with Esc (N149 in 2022, N521 in 2024); names on hovering (0.7.5), used by several split-screen players at once, To Do list with switches for every mission (0.8.0) |
 | **Shop / wardrobe** | tabs Hats, Tops, Pants; pictures instead of words; big figure turns; Back and Buy. Order "newest first" and a button for chance clothes since 0.9.4. Names of clothes are not shown (N705). A wardrobe hangs only at home, not in the shop (N737) |
 | **House sale board** | price, four uses, Back / Sell / Buy |
 | **Job boards** | burger strips, treasure board in four pictures |
@@ -83,7 +83,7 @@ Every player sets the own field of view with the options button of the own pad (
 
 Not possible: play over the home network (makers' answer to N295) and Steam's Remote Play Together (N451, N656, N777).
 
-Faults: all signs shrink with the picture, so that the map icons become very small (N563); the game can become slower with each player while the job clock runs on (N230); more than two pads fail for some (N703); after 1.1 dozens of "press A to join" messages (N819); pads other than the Xbox kind badly supported (N652).
+Faults: all signs shrink with the picture, so that the map icons become very small (N563); the game can become slower with each player while the job clock runs on (N230); more than two pads fail for some (N703); after 1.1 dozens of "press A to join" messages (N819); pads other than the Xbox kind badly supported by the word of N652, although the store page lists DualShock and DualSense support (Steam, 2026-12-25). With a Steam Deck in its dock both pads of N666 (September 2025) steered player one, and every menu had three marked lines at once; the known advice, P1 Gamepad off and one person on the keyboard, does not help where there is no keyboard.
 
 ## 6. Help for beginners and access for all
 
@@ -97,15 +97,16 @@ Faults: all signs shrink with the picture, so that the map icons become very sma
 | Colour-blind | ice cream sauces hard to tell apart (P281); no option found |
 | Reading | pictures in shops, short sentences; nothing is read aloud (N702) |
 | One-handed play | two mouse buttons at once are needed for most loads; no "keep holding" switch found |
+| Strangers | The choice is alone, friends or public; the host can kick (news, 2020-09-15). No report button and no block list were found in posts and reviews; P947 (August 2026) asks for a reporting system. For bad names the makers give phone players an e-mail address (news, 2026-08-20). For Switch 2 they point to the console's parental controls (news, 2026-08-20). See `09`, point 14 |
 | Chat | none, on purpose, on every machine except the console's own on Switch 2 |
 
 ## 7. Saving
 
 - By itself; no save button is named anywhere.
 - On PC the last 20 states are kept since 0.7.7 (August 2022) in a folder under AppData\LocalLow\RubberBandGames; the player must copy files by hand.
-- You always begin at your house or at grandma's, not where you left (P967, P777).
+- You always begin at your house or at grandma's, not where you left (P967). At every start P777 (July 2025) must also wait through the same help texts on zip lines, telephone boxes and cash machines and finds no way to skip them.
 - Worlds of friends: missions and museum belong to the host's world, clothes and money to your figure.
-- No moving of progress between machines (P885), except from Switch to Switch 2.
+- No moving of progress between different systems (P885, from PlayStation to PC), except from Switch to Switch 2. Between two PCs there is Steam Cloud (Steam, 2026-12-25): N167 (August 2022) removed the "cloud saves" to get rid of freezes, and P281's mouse and pad speed travels that way between PC and Steam Deck, to the player's annoyance. In September 2021 the makers had still written that saves are "stored locally on your computer" (answer to N67).
 - To be safe, leave by the menu: the makers believed in April 2021 that losses come "because of the way you close down the game" (answer to P122). Later they saw it only on laptops (news, 2021-12-09). N336 (October 2023) found that Windows' own real-time protection refused the game the writing of its files.
 - Lost savegames are the subject of 84 of 861 negative reviews, see `09`.
 
