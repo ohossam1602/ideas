@@ -29,7 +29,7 @@ How to read the sources: N12 and P34 are player reviews on Steam in our saved se
 
 ## The game in five sentences
 
-Up to eight cartoon figures with silly hats walk over a board, roll a die and try to reach a treasure chest with enough keys to buy the goblet inside. After every round all of them play one short minigame, and its ranking decides who gets keys and weapons and who moves first in the next round (P2, P268). The weapons are used on the board: a boxing glove, a rocket to ride, a remote-controlled eggplant that explodes, a portal that swaps two figures. Whoever is hit loses health, whoever dies loses keys and wakes up in a graveyard far from the goal (P14, news 2024-09-25). When somebody has enough goblets or the turns are used up, an awards show hands out a few last goblets, and the last one ends up in a cage over a swamp (P268, picture 035).
+Up to eight cartoon figures with silly hats walk over a board, roll a die (not for ours, see 11) and try to reach a treasure chest with enough keys to buy the goblet inside. After every round all of them play one short minigame, and its ranking decides who gets keys and weapons and who moves first in the next round (P2, P268). The weapons are used on the board: a boxing glove, a rocket to ride, a remote-controlled eggplant that explodes, a portal that swaps two figures. Whoever is hit loses health, whoever dies loses keys and wakes up in a graveyard far from the goal (P14, news 2024-09-25). When somebody has enough goblets or the turns are used up, an awards show hands out a few last goblets, and the last one ends up in a cage over a swamp (P268, picture 035).
 
 ## What is special about it
 

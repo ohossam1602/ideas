@@ -69,9 +69,9 @@ Steam store.md, achievements.md, review-history.tsv, news.md (45 posts): read wh
 - Not found anywhere in the saved material: official name of the desert board, name of the flooded board, what one does in Swift Shooters, Cannon Circle and Traffic Theft, damage of shotgun and wrecking ball, amount healed, prices of clothes, full list of keys, composer, five achievements (saved list is cut off).
 - The saved patch notes are shortened, so the ends of some long lists are missing.
 - Turn length is solved: a rule of the room (N675, P198, P475, N955, pictures 008 and 009).
-- Unsolved contradictions: date of the buggy Twitch board (news 15 April 2021; P334 calls the update three days old on 18 June 2021); where the dead come back (news: farthest from the goal; P620: nearest place); keys for a chest (N212 says 20, all others 40); lowest number of the die (P92 and P638 say 1, most 0); tie rule (N223 against N411, N818, P483 and two pictures).
+- Unsolved contradictions: date of the buggy Twitch board (news 15 April 2021; P334 calls the update three days old on 18 June 2021); where the dead come back (news: farthest from the goal; P620: nearest place); keys for a chest (N212 says 20, all others 40); whether a plain hit costs keys (P14 yes; P207 and N323 can be read that way; N212, P574, P621, N666 name only death; news 2020-06-25 doesn't settle it); lowest number of the die (P92 and P638 say 1, most 0); tie rule (N223 against N411, N818, P483 and two pictures).
 - P550, P580 and P584 look machine-written and contradict the patch notes; not used for facts.
-- First repair, 2026-12-30: also not found in the saved material: why the picture jerks on some computers, what the bots' level changes and whether it can be changed during a match, health after a revival, which minigames need the arrow keys (N684). No web search was made in the repair (none would have opened a page).
+- First repair, 2026-12-30: also not found in the saved material: why the picture jerks on some computers, whether the bots' level changes their play on the board and whether it can be changed during a match, health after a revival, which minigames need the arrow keys (N684). No web search was made in the repair (none would have opened a page).
 
 ## First repair (2026-12-30)
 
@@ -79,3 +79,8 @@ Steam store.md, achievements.md, review-history.tsv, news.md (45 posts): read wh
 - Points 2b and 2c of LOCAL.md were searched in all reviews (`_work/tmp/ctx.py`) and the news: end and saving of a match, limits of items and keys, difficulty, loss at death, joining, keys and buttons, first quarter of an hour, animation, technical quality, what looks dated, marks "not for ours".
 - Recounted with word lists (`_work/tmp/recount.py`): awards 11, bots with approval 35, ugly look 22, jerky pictures 20, remote play 7 against 7.
 - Copies of the files before the repair: `_work/tmp/bak/`. Don't run `_work/tmp/mk12.py` any more: it would overwrite the corrected tables in 12.
+
+## Second repair (2026-12-30)
+
+- Five gaps of `checks/080-2.md` looked up in the whole reviews and the saved news and mended, with the small things: keys lost by a plain hit now stand as open (01, 03); the way back before July 2024 (01, 09); bots' level (01, news 2018-09-27); swap made faster on 19 September 2019 (02, 04, 09); points in tens, shop, N7 (01, 02, 06).
+- Searched for later complaints that the swap is slow: none but N38. No web search.

@@ -23,7 +23,7 @@ The lobby shows for which number of players a board is meant (pictures 008, 009:
 
 ## The spaces
 
-Key, health, item, reaper (not for ours, see 11), goal, Weapons Cache and event spaces; effects are in 01. All are eight-sided plates with a coloured sign (pictures 001, 002, 003). A special recruit space with its own message is mentioned once in a patch note (news 2023-08-28); what it does was not found.
+Key, health, item, reaper (not for ours, see 11), goal, Weapons Cache and event spaces; effects are in 01. All are eight-sided plates with a coloured sign (pictures 001, 002, 003). A special recruit space with its own message is mentioned once in a patch note (news 2023-08-28); what it does was not found. The note compares its message with the one at the chest, with a speaker's name and picture, so the reaper space may be meant, where the little reaper speaks (guess; P14, P356).
 
 ## Items
 
@@ -37,7 +37,7 @@ All 15 slots of the bar can be seen in picture 003. Every item is used up once; 
 | **Beehive** | thrown within a range, bees sting | 10 damage (P526); hit only one of several on a shared space (N100); its effect wasn't clear to N1; too weak for P300 |
 | **Remote Controlled Eggplant** | rolls freely over the whole board, steered by the player, then explodes; not tied to the paths | works against several at once (achievement The Trifecta); there is a time limit that isn't explained (N546); made no noise while rolling (P488); once locked all keys (N184) |
 | **Rocket Skewer** | ride a rocket along the path, spear everybody on the way, then roll as usual | 10 spaces (P48); takes health and keys of the victims (N315); the strongest item for N315; took wrong ways (N246, N542); on 25 September 2024 the reckoning of the shortest path was changed, above all for boards with pathing spaces (news); whether that cured the pirate board is not found |
-| **Swap Portal** | swaps places with a chosen player | unlimited range (P526); no roll afterwards (N100, P161); the swap itself takes long to watch (N38); too strong or spoiling the game for N2, N151, N675, N767, P93, P97 |
+| **Swap Portal** | swaps places with a chosen player | unlimited range (P526); no roll afterwards (N100, P161); the swap itself took long to watch (N38, January 2019) and was made faster on 19 September 2019 (news); too strong or spoiling the game for N2, N151, N675, N767, P93, P97 |
 | Magnet | pulls keys from others | N151, P642; more than two targets crashed the game (N513) |
 | Health pack | heals the user | amount not found; the usual prize of the weak (N651, N821) |
 | **Cactus** suit | a costume that stops the next attack, swap or demand of the reaper, then falls off | attack: N675; swap: N5, P683; reaper: only since April 2023 (news) |
@@ -141,4 +141,4 @@ Board mode and minigames only, each solo or in teams of 2v2, 3v3, 4v4, 2v2v2 or 
 
 ## What was announced and never seen here
 
-A colour-blind mode, promised in 2018 according to N414, is missing for N432 in 2022 and P616 in 2023. A longer look at the maps before the first turn, a practice round and an in-match shop were asked for, but don't appear in any patch note.
+A colour-blind mode, promised in 2018 according to N414, is missing for N432 in 2022 and P616 in 2023. A longer look at the maps before the first turn, a practice round and a shop on the official boards were asked for, but don't appear in any patch note; an item shop exists only in the example board of the editor (news 2023-08-28).

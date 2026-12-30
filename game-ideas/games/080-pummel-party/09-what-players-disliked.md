@@ -68,11 +68,11 @@ So connection and repetition got better, controls and waiting never did.
 
 ### 6. Lost connections
 
-- **What exactly:** dropping out, not getting into the friend's room, host leaves and all is over, no way back until July 2024.
+- **What exactly:** dropping out, not getting into the friend's room, host leaves and all is over; until July 2024 no way back into a running match, only a new room and the saved game for the whole group (N88, N133).
 - **How often:** 101 of 999, among them crashes that throw one out of the match. Raw hits in positive ones: 22. Seven more complaints (N11, N36, N78, N79, N80, N532, N607) are about the host, whose computer sees everything first and wins.
 - **Why:** players connect directly to one another's computers (P161, P362), so one bad line hurts all. The longer the match, the likelier a loss.
 - **Quotes:** "It is very annoying when playing with friends and it constantly disconnects, and the entire game is lost and we are forced to restart." (N53). "In 90 minutes of playing we had 4 disconnects from different players." (N88)
-- **State:** better, not mended. Rejoining came on 28 July 2024 (news, P702). Later still: whole lobby thrown out in round 28 (N831, August 2025), a returned player became somebody else (N781, N825, 2025), drops in summer 2026 (N941, N934, N955), waiting until the minigame is over (P939).
+- **State:** better, not mended. In April 2020 a match could still hang for good at the die of a player who had dropped out (P184). Rejoining came on 28 July 2024 (news, P702). Later still: whole lobby thrown out in round 28 (N831, August 2025), a returned player became somebody else (N781, N825, 2025), drops in summer 2026 (N941, N934, N955), waiting until the minigame is over (P939).
 - **For a new game:** rejoining from the first day; when the host goes, another takes over; the match saves after each turn.
 
 ### 7. Waiting
@@ -144,7 +144,7 @@ So connection and repetition got better, controls and waiting never did.
 ### 15. The present box and the swap portal
 
 - **What exactly:** a present can take one to the goal, or lock one up for rounds. The portal takes away in one move what somebody has walked for several rounds.
-- **How often:** 14 of 999 on presents. Portal: at least six in our reading find it too strong (N2, N5, N151, N675, N767, N978), N38 only too slow to watch; P93 and P97 advise to switch it off, too.
+- **How often:** 14 of 999 on presents. Portal: at least six in our reading find it too strong (N2, N5, N151, N675, N767, N978), N38 only too slow to watch (January 2019, made faster in September 2019); P93 and P97 advise to switch it off, too.
 - **Why:** the victim could have done nothing against it; the winner did nothing for it.
 - **Quotes:** "The warps/present boxes completely break any balancing this game might've had." (N767)
 - **For a new game:** strong things need a warning and an answer: one turn of announcement, one way to defend.

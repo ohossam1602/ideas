@@ -57,7 +57,7 @@ The rocket leaves a fireball, the giant laser a beam as wide as a street (004, 0
 - **Seen in the pictures:** arms up or hanging head on the result screen (026, 030), a rider on the rocket (004), bodies lying about after the last brawl (037).
 - **Told by reviews and news:** figures jump against the die (P599), get stars over the head when stunned (N244), roll as limp dolls (P268), end as a stain of blood (P268). With the poison barrel head and hands swell up (news 2020-03-26). Since 25 September 2024 the rider tilts properly on the rocket (news).
 - **Praise:** P100 finds the animations really funny to watch, P209 good.
-- **Blame:** "Animations are slow and incredibly bare-bones" (N76); limp (N448); ugly and boxy (N132); the worst 3D animations and physics ever seen (N757); too few of their own (P139). Above all they take time: N38 waits for each swap, N148 reckons 10 to 20 minutes per match for the killer's walk, N212, N225 and N711 find moves and board events too slow, N580 sees even bots play their whole turn.
+- **Blame:** "Animations are slow and incredibly bare-bones" (N76); limp (N448); ugly and boxy (N132); the worst 3D animations and physics ever seen (N757); too few of their own (P139). Above all they take time: N38 waited long for each swap (January 2019; made faster in September 2019, news), N148 reckons 10 to 20 minutes per match for the killer's walk, N212, N225 and N711 find moves and board events too slow, N580 sees even bots play their whole turn.
 - **For an artist:** a funny pose costs one second. Everything seen more than ten times a match has to be short or skippable.
 
 ## Speed and technical quality

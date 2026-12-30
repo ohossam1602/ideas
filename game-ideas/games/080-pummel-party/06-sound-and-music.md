@@ -38,7 +38,7 @@ The best list is by P488, who likes the game. It and others together:
 4. Spaces make no sound when passed; collecting an item has neither a sound nor an effect worth the name (P488, N584).
 5. Punches that land can't be heard, so one doesn't know whether one has hit (N76). N244 sees only stars over the head of the victim.
 6. Puppets neither scream when dying nor cheer when winning (P10, N500). There are no voices at all (N249, N942).
-7. No announcer and no catchphrases, the thing N7 misses most when he compares it with the well-known model.
+7. No transitions and no catchphrases: the sound is what put N7 off most when he compared it with the well-known model.
 
 "There's a remarkable feeling of sounds missing, and the whole thing feels a little bit cheap as a result." (N521)
 

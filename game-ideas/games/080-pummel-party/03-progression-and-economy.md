@@ -8,7 +8,7 @@ There are two layers. Inside a match, keys, items and goblets come and go and ar
 
 | Thing | Where it comes from | What it is good for |
 |---|---|---|
-| Keys | 6 down to 0 after each minigame (01); key spaces; own reaper spaces, when others land there; dropped keys of a dead player; magnet; rocket | open a chest: 40 in the standard rules; probably pay for a cannon on the pirate board (guess, from half a sentence in P12) |
+| Keys | 6 down to 0 after each minigame (01); key spaces; own reaper spaces, when others land there; dropped keys of a dead player (whether a plain hit makes one drop some, too, is open, see 01); magnet; rocket | open a chest: 40 in the standard rules; probably pay for a cannon on the pirate board (guess, from half a sentence in P12) |
 | Items | places 1 to 3 (4 in big groups); item spaces; Weapons Cache; the start in changed rules | attack, move, protect |
 | Goblets | chests; the Arcade Challenge; escape in Pummel Prison; three awards at the end | win the match; become money for clothes afterwards |
 | Health | 30 at the start (P14, P92), how many after a death isn't told; health spaces; health pack | stay alive, that is, keep the keys |
