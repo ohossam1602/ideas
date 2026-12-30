@@ -30,3 +30,31 @@
 - achievements.md is cut at 26 of 68 names.
 - news.md texts are cut at about 4,000 signs each.
 
+## Negative reviews: all 861 read whole (with cut-off ends)
+Dates = first writing; texts may be edited later (N120, N140 2022 speak of the space update; N282 2023-06 of the sewers). Tally = tmp/themes.py -> tmp/neg-counts.txt (one review can count in several themes).
+### Facts
+- Presents: propeller hat reward for all; the number rose with updates: 100 -> 101 (N163), 125 -> 130 (N199); 81 (N74); 110+ (N472). Last present counted twice, no reward (N313).
+- Legendary sword: only in a thunderstorm, in the lake; must be carried over half the map; lightning can delete it (N154, N504 waits for thunder, N288 sword in the jungle, island sinks).
+- Ghost pet: 2 pearls/orbs (blue + green) from jungle temple and cave; carry to secret place in the mining job before time runs out (3 minutes); else both despawn (N154, N354, N665: 33 min for blue-green ball).
+- Money = bags, carried by hand/vehicle to an ATM (N206, N214, N463 bag ~50$, N195 fifty bags flew, N507 4000$ lost, N494, N672 disconnect = money lost); others can bank your money (N614); no sharing except the bag at the moment of pay (N561).
+- Job pay ~$30 for 5-10 min (N526); good payers: miner, newspaper (N472). Taxi pays delivered guests even on fail (N605). Timer runs on in pause and with map open (N605, N149).
+- Time limits: $10000 achievement (N105).. pizza; 4 minutes (N560 garbage, N700 most 4 min), air rescue 2-3 minutes to another island (N617, N737). Fishing: 47 species, 7 biomes, Super Yacht for the full book, right stick + triggers, colour rarity purple=rare (N674, N665).
+- Jobs' complaints: newspaper impossible solo (N328,N329,N560,N657 cooldown), ambulance button on the side (N587), patients loading in heli (N443), ice cream (N82,N346), painter/statue over-paint (N560), science machine (N249 hat), disco: missed count double (N737), space disco no finish (N716,N820).
+- Dream castle/Sleep King: alarm clock timer, no checkpoints (N352,N359,N367,N459,N500,N522,N697 stage by stage: errands -> bridge of 4 things; shop with free invitation; kitchen: 10 of ingredients into pot; parkour with alarm clock and 4 banana peels; puzzle; sofa car for the light bulb).
+- Sewers: 4 'queen' levels? 4th valve/frog-jump level rising water (N388, N402 paradise island one, N422, N764 'fourth queen sewer jumping quest').
+- Bank mission: guards see you from behind, lasers' hitbox (N408,N467,N497,N519,N625,N737).
+- Jelly car: collect parts, trampolines make you faint; steering wheel vanished 3 times (N448, N77, N226 wheel).
+- Alien clothes/jetpack: pizza into a truck/UFO at 12:00 (N472, N481). Rocket outfit (N440).
+- Space: 1500 Wobbly dollars training fee, quiz + tests (N858); own currency, dear, slow jobs (N649); next-day waiting (N723); cadet 2 robot chip bug (N701); mine money bug (N670); worms in mine (N837); 'robot sneaking level' too hard (N407).
+- Pets: only 3 allowed (N586,N737); Doktor Auge = goldfish? $1000 no rename (N223); cannot ride in vehicles (N521,N561); pet put to bed at home/granny (maker N29). Unlocked pets must still be bought (N661,N705). 'Unspeakable' pet swapped for a frog (N548).
+- One house? 'cant get 2 house' (N222). House: sleep, spawn cars, wardrobe; no furnishing (N561,N608,N705).
+- Can't climb (N150,N496,N608), no sprint (N737 jumping quicker), deep water = drown/respawn (N459,N654,N705 unless late items).
+- NPCs can't be hit or grabbed (N608). Vehicles sink, explode; lightning hits cars (N827).
+- Mods/cheats: N726 cheated; BepInEx broken (N747). Arcade mods crash (N267,N406). Workshop malware: N833 (2026-11), N854 (2026-12) RCE. N843 mods removed.
+- Settings: E key can't be bound (N450,N549), arrow/AZERTY (N629,N832), 1.0 'keyboard controls not configurable' (N638) against 0.9.1 'Key rebinding': maybe only partly. Controller: P1 gamepad option (maker N94,N99); player 1 forced keyboard (N703,N735?), Continue only with space bar (N601).
+- No Remote Play Together (N451,N656,N777). No LAN (maker N295). Windows only (N746). Family Sharing yes on store now (N47 2021 said no).
+- Prices named: 9.99/10 € early (N140,N88), 14.99 € (N31), 17 € (N421,N462), 25 $/€ (N140,N629,N693), 144 zł (N668), 66 yuan (N617,N657), 1000 rub (N659).
+- Maker answers: Tom; Optimize Physics switch (N4); bobbing option promised 2021-04 (N25), never came by 2026-06 (N773); save guide; Xbox series input delay fix (N663).
+- Achievements did not unlock on Steam from about August to November 2026 (N805-N809); fixed in 1.2 (news).
+- 1.2 not on Switch at once -> no crossplay meanwhile (N795).
+- Sound: bubbly talk noise (N652), grandma's opening; font Comic Sans (N860).
