@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 9 waiting, 1 researching, 9 checking, 15 repairing, 34 done, 0 stuck (2026-12-30 17:01)
+**Now:** 9 waiting, 1 researching, 8 checking, 16 repairing, 34 done, 0 stuck (2026-12-30 17:15)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -92,7 +92,7 @@
 | 080 | Pummel Party | games/080-pummel-party | waiting |  | 2026-12-25 | Steam 880940 |
 | 081 | It Takes Two | games/081-it-takes-two | waiting |  | 2026-12-25 | Steam 1426210 |
 | 082 | Unravel Two | games/082-unravel-two | removed |  | 2026-12-25 | Steam 1225570; taken off the list by the owner 2026-12-26 |
-| 083 | Split Fiction | games/083-split-fiction | checking | checklist-083 | 2026-12-30 | Steam 2001120; claimed 30.12., began: writing; written 30.12.: 1,997 reviews read whole, 53 pictures (web pages not reachable); next: check round 1 |
+| 083 | Split Fiction | games/083-split-fiction | repairing | checklist-083 | 2026-12-30 | Steam 2001120; claimed 30.12., began: writing; written 30.12.: 1,997 reviews read whole, 53 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps |
 | 084 | Subnautica | games/084-subnautica | done | checklist-084 | 2026-12-30 | Steam 264710; claimed 30.12., began: writing; written 30.12.: 2,036 reviews read whole, 51 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2; check 2: 9 gaps (second repair); check 2: 9 gaps, all mended; next: check round 3; check 3: PASS, 6 small corrections put in; 51 pictures, web pages not reachable; open points in _work/notes.md; done |
 | 085 | Raft | games/085-raft | repairing | duet-085-c2 | 2026-12-29 | Steam 648800; began: writing; written 29.12.: 1,992 reviews read, 72 pictures (web pages not reachable); next: check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended; next: check round 2; check 2: 4 gaps (second repair) |
 | 086 | Stranded Deep | games/086-stranded-deep | removed |  | 2026-12-25 | Steam 313120; taken off the list by the owner 2026-12-26 |
