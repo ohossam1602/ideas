@@ -14,6 +14,7 @@
 ## Tally
 
 ## Problems and blockers
+- **State at the end (2026-12-30): done.** Check 1: 12 gaps, check 2: 8 gaps, all mended; check 3: PASS, its six rows put in. No outside page could be opened. Whoever works with open web access can settle: how king and queen, clockwork bull, burrower and Joy fight, the exact steps of the other boss fights, names and places of all 25 minigames, keys for crouch, slam and menu, the option menus, the way to several achievements, team size, voice actors, press reviews, and the maker's own words on the elephant scene.
 - Websites can't be opened on this computer (lead's note): work rests on saved Steam material, reviews, pictures, and search result titles.
 
 ### negative-01 (N1-N128) read

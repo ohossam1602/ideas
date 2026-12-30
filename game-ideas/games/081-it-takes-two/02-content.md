@@ -42,7 +42,7 @@ Level names seen in guides as search titles: Vacuum Tower, Underpass, Under Volt
 | Caught by squirrels | dark hollow with crates, bulbs, chalk board | get free | squirrels in human clothes lock them in a room with wasps, then use them against the nest | 022, 008; N238 |
 | Shooting range | painted wall with targets in a root cave | learn sap and match | first shooter part | 003 |
 | Test jar° | copper chamber with glass; panel with four picture buttons (flash, face, whirl, nut) and a big START | one is locked in, the other must press in a certain way until the door opens (N918) | a riddle as black humour. **Not for ours** in this form | 028; N238, N918 |
-| Beetle ride | a big beetle promised nectar carries them to the nest | fly through the swarm | ride on an animal; the beetle hits the nest and dies | N272, N601, N972; 038 |
+| Beetle ride | a big beetle promised nectar carries them to the nest (a guide on the "giant beetle" exists, address only: perhaps he has to be caught or fought first, guess) | fly through the swarm | ride on an animal; the beetle hits the nest and dies | N272, N601, N972; 038 |
 | Wasp nest | halls of the nest, lit from inside | reach the queen | sticking and exploding whole crowds; one pair had to play this part three times because nothing was saved | P42, P599, N773; 007, 012 |
 | Glowing river | cave under the tree, black water, jellyfish as steps | cross | things that shine are safe steps; one player took 20 minutes | 034; P338 |
 | Raft | lid of a barrel | sail through mines | Cody motor and rudder, May shooter | P231 |

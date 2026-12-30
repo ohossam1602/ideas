@@ -7,7 +7,7 @@
 - **The sample** holds as many negative as positive ones, from ten equal periods, the most helpful first. On Steam only 5 of 100 are negative. So the counts show weight inside each group, not a share of all buyers.
 - **Counts:** "own count" = tally made while reading, portion by portion (in `_work/notes.md`), rounded; "keyword hits" = a word was only counted. The number for the elephant in positive reviews (99 of 994) was counted again one by one, because the single Chinese sign for elephant also stands in the words for partner, impression, imagination and chess.
 - **Pictures:** 59 kept of 66 candidates: 8 from the store page, 51 from players' public screenshots; left out were 7 doubles. All were looked at on contact sheets, 24 also singly, larger.
-- **Web pages:** none could be opened; the network of this computer refuses them. Twenty-one web searches were made (twelve while writing, six in the two checks, three in the first repair); they show only titles and addresses.
+- **Web pages:** none could be opened; the network of this computer refuses them. Twenty-four web searches were made (twelve while writing, nine in the three checks, three in the first repair); they show only titles and addresses.
 
 ## 2. Pages used, with address
 
@@ -29,8 +29,8 @@
 | https://twinfinite.net/2021/03/it-takes-two-burrower/ | a boss called Burrower |
 | https://www.ppe.pl/poradniki/210479/it-takes-two--boss-kwiat-joy.html | Joy is a flower boss |
 | https://twinfinite.net/guides/it-takes-two-chess-king-queen-boss-beat/ (seen in check 2) | king and queen are a chess boss |
-| blog.audiokinetic.com (address not kept; seen in check 2) | "Unfreezing a Town with Story and Transitions", Kristofer Eng and Gustaf Grefberg: probably about the sound of the snow town (guess) |
-| more guides on twinfinite.net (addresses not kept) | a "giant octopus" boss, the "Moon Baboon" boss, the wasp queen |
+| https://www.audiokinetic.com/learn/videos/Ep0JO-m7G30 (seen in checks 2 and 3) | "Unfreezing a Town with Story and Transitions", Kristofer Eng and Gustaf Grefberg: probably about the sound of the snow town (guess). Two more pages on the sound of this game, content not read: https://asoundeffect.com/it-takes-two-game-audio-score/ , https://blog.audiokinetic.com/behind-the-sound-of-it-takes-two-a-qa-with-the-hazelight-audio-team |
+| more guides on twinfinite.net (addresses not kept) | a "giant octopus" boss, the "Moon Baboon" boss, the wasp queen, a "giant beetle" (twinfinite.net/guides/it-takes-two-giant-beetle/, seen in check 3) |
 | gamepur.com and segmentnext.com (addresses not kept) | guides on how to beat the Bull boss; a way through The Attic |
 | gamertweak.com (address not kept) | a guide on how to beat the Tool Box boss |
 | screenrant.com, giga.de (addresses not kept) | a ranking of the minigames; a video of all 25 |

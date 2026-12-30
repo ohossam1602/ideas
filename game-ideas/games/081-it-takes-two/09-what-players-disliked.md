@@ -70,7 +70,7 @@ Many of these 1,000 say in the same breath that the game is excellent: they puni
 
 ### 10. Huge downloads for languages
 - **What:** 23 to 30 GB of new voices in November and December 2022 for everybody, twice.
-- **How often:** about 17 of 1,000, all within weeks.
+- **How often:** about 17 of 1,000, all within weeks (13 about size and time, 2 about the missing Chinese voices, 2 about what the update broke).
 - **Quote:** "Languages should be OPTIONAL full stop." (N289).
 - **Why:** slow lines, small disks, and the own language (Chinese, Turkish, Russian) wasn't even among them (N281, N835).
 - **For a new game:** languages as packs of their own.
