@@ -6,7 +6,7 @@
 |---|---|---|
 | Minecraft | 59 | freer world, no home that travels |
 | Subnautica | 49 | better sea and story, but alone |
-| The Forest | 26 | better danger and fights |
+| The Forest | 30 | better danger and fights |
 | Don't Starve | 21 | more variety, own style |
 | ARK | 14 | larger, taming |
 | 7 Days to Die | 9 | defence |

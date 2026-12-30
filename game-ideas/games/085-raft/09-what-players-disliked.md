@@ -75,7 +75,7 @@
 ### 9. The price
 
 **What exactly:** too dear for the content (2018 to 2022), then raised in some countries in 2026 without new content.
-**How often:** about 47 of 999; about 9 on the rise of 2026.
+**How often:** about 47 of 999; 8 of them on the rise of 2026 (and P909, P947, P980 among the good ones).
 **Why:** few hours of new things per money, and the old price is remembered (N910, N914, N598).
 **Quotes:** "Shockingly bad value for the price." (N80).
 **For a new game:** never raise a price in silence; pair it with a visible gift.

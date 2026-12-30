@@ -124,7 +124,7 @@ The curve is upside down: the first hour is the hardest (P377, P507, P559), the 
 | Sale | Bought once, no paid extras, no season pass, no boxes for money (store page, 2026-12-25) |
 | Price | 19.99 dollars; sales of 33 % are common (13.39 on 2026-12-25), 50 % was seen (P848) |
 | Early access | four years, all updates free |
-| Price rise | in some countries about double in spring 2026 without new content; about 9 bad reviews name it (N910, N912, N914, N927, N938, N939, N973, N994, N999) |
+| Price rise | in some countries about double in spring 2026 without new content; 8 bad reviews name it (N598, N910, N912, N913, N914, N927, N938, N939) and 3 good ones (P909, P947, P980); N973, N994 and N999 only call the price too high |
 | Expansion | The Deep, early 2027; price not found |
 | Extras | plush toys in 2022; charity sale for whales and dolphins in 2021 with 15 % of the sales, 100,000 dollars at most (news) |
 | Mods | not official; players use them for missing comfort such as crafting from chests (N579, P473, P854) |

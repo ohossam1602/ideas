@@ -74,7 +74,7 @@
 **How often:** about 75 of 993.
 **Why:** players saw the game grow from a small toy to a whole journey for one price (P150, P190, P234, P737).
 **Quotes:** "Raft is one of the better early access releases on steam" (P185). "The developers value quality over quantity" (P405).
-**For a new game:** show small steps often. The same team also earned anger for silence, see 09-13.
+**For a new game:** show small steps often. The same team also earned anger for silence, see 09-10.
 
 ### 10. Music and sound
 

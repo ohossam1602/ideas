@@ -3,6 +3,7 @@
 State 2026-12-29: ALL DONE, second repair done as well (4 gaps of checks/085-2.md, see its section Repaired); first repair done too (10 gaps of checks/085-1.md, 40 rows, small things). News, all 1,992 reviews, 72 pictures and the 13 files are finished; gm check shows no gap, gm quotes all found.
 
 ## Problems and blockers
+- **State at the end (2026-12-30): done.** Check 1: 10 gaps, check 2: 4 gaps, all mended; check 3: PASS, its six rows put in. No outside page could be opened, and the saved news posts are cut at about 4,000 characters. Whoever works with open web access can settle: full lists of recipes, fish, trader goods and prices, which blueprint lies in which story place (above all the lever for all engines), the codes of the story places, names of the later playable people, the rest of the 104 achievements, whether Unstuck reaches a raft that is far away, where the metal detector is found, cold on the snow island, sales, age rating, press scores, full key list and console buttons, and the composer.
 - Websites can't be opened from this computer (network refusal). Only Steam facts, news, reviews and candidate pictures that were saved. No wiki, no press, no PCGamingWiki.
 - achievements.md holds only 26 of the 104 achievements (the page was saved cut). The rest must come from news and reviews.
 - news.md: the long posts (Update 9, 10, 12, 13, 1.0, devblogs) are cut after about 4,000 signs, so the changelogs of the biggest updates are incomplete.
