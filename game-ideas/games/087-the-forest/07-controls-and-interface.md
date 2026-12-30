@@ -42,7 +42,7 @@ Only what the saved texts name. The full list was looked for on other sites; non
 
 | Sign | Meaning |
 |---|---|
-| Bars and signs (where they stand is not seen in the saved pictures) | health, stamina, energy, armour, stomach, water |
+| Bars and signs: at the bottom right by P463 (2020), the health bar at the bottom left by P265 (2017, a tale); not seen in the saved pictures | health, stamina, energy, armour; a stomach for food, a drop for water (P463) |
 | Eye | hidden or seen, while crouching |
 | Red at the edges | hurt; grey in co-op means down |
 | Frost at the edges, blue skin | cold |

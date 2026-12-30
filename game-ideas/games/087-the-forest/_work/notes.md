@@ -68,7 +68,7 @@ D01 16/20, D02 18, D03 15, D04 14, D05 19, D06 19, D07 16, D08 14, D09 18, D10 1
 - Pictures: only the 16 store pictures; no picture of the bag, the book, the map, the sinkhole, villages, laboratory, big mutants or any menu.
 - The saved achievements page stops after 26 of 45.
 - The makers' long posts stop after a few hundred lines and point to survivetheforest.com and Facebook, not opened: item list, recipes and costs in 02 have gaps.
-- Not found: age rating, length of a day in minutes, cave numbers, costs of most buildings, gamepad and PS4 buttons, composer (only a guess), press texts; since the first repair also: length of the waiting time between two sleeps, time a plant needs, how much most stores hold, parts of the incendiary spear.
+- Not found: age rating, length of a day in minutes, cave numbers (only hints for 2, 4, 6 and 7), costs of most buildings, gamepad and PS4 buttons, composer (only a guess), press texts; since the first repair also: length of the waiting time between two sleeps, time a plant needs, how much most stores hold, parts of the incendiary spear.
 - 150 remainders of cut reviews were not read (under 90 characters, forms, copies, pasted recipes); all others were.
 - Three titles of search results stand in quotation marks in 00, 08 and 12; `gm quotes` lists them because no page is saved.
 - Facts about other games in 10 come only from reviews of The Forest; their own manuals were not used.
@@ -81,3 +81,8 @@ D01 16/20, D02 18, D03 15, D04 14, D05 19, D06 19, D07 16, D08 14, D09 18, D10 1
 - New: 01 "The plain rules in one table", "What is used up and what lasts", sleep rules, joining; 02 "Storing", "Gardens and cages"; 03 fixed limits; 07 keys C (save), Esc, F, Z, X.
 - Searched in all languages (script tmp/rp.py: regex over whole reviews; posts by awk): sleep, wear and repair, gardens, storage, food, difficulty, death, co-op, keys, keycard, worm, carrying limits.
 - No WebSearch used (the questions are not answered by titles). Tools: tmp/edit1.py to edit4.py hold the replacements.
+
+## Second repair (2026-12-30)
+- Report checks/087-2.md: all 6 gaps and the small things mended by tmp/edit-r2.py and edit-r2b.py (rows tested first at the whole reviews and posts, some reworded).
+- Searched once more in all reviews: numbers of caves (only N160, N330, N804), place of the bars (P463, P265), coming back into a game (N338, N546, N684, N832, N995), warm suit, drowning, awards. Found beyond the report: awards for killing a shark (P782) and with the coffee machine (N817), so 10 awards stay unknown, not 12; N338 came back in 2018.
+- Coffee machine: N817 speaks of its award, not of a building; 02 corrected.

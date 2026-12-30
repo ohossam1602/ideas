@@ -161,7 +161,9 @@ Raft  \braft\b
 | Changing the difficulty | not possible after the start (P722, N686); by typed console yes (P493) | gives both |
 | Whether sleepers are attacked | no (N357, 2018; N965, 2026); in early versions yes (P37, 2014; P119, 2015) | takes the later ones as the rule |
 | What a garden yields | plenty, seeds come back (P436); nothing comes back (N682); nearly useless (N773) | gives all three |
-| Joining a running game | not possible (N736, N905); in 2016 strangers came "anytime" (P139) | takes the later ones as the rule |
+| Joining a running game | friends: not possible (N736, N905), mostly not after a drop (N412), possible (N338, N832, N995); strangers in public rooms: yes (P139 of 2016, N360 of 2018, N475 of 2020, N782 of 2024) | gives both |
+| Where the bars stand | bottom right (P463, 2020); health at the bottom left (P265, 2017) | gives both |
+| Relighting a torch | needs new cloth each time (P282, N502); not if it is put out in time (P578) | gives both |
 | Damage between friends | cannot be switched off (N837); can (P674) | gives both |
 | Lizard skins | can be stored nowhere (N560); the makers built a skin rack for them (news, 2016-08-04) | follows the makers |
 | Boss | under a minute (P975); 30 tries (P432) | gives both |
@@ -178,8 +180,8 @@ One long review, P949, reads as if written by a machine. Its figures on money an
 |---|---|
 | Age rating | store page, search 5 |
 | Length of a day in minutes; length of the waiting time between two sleeps; time a plant needs | reviews and posts, "minutes" near "day" and "night" |
-| 19 of 45 achievements with shares; 14 of them without any name | achievements page (cut), reviews |
-| Which number belongs to which cave | reviews, posts |
+| 19 of 45 achievements with shares; 10 of them neither named nor told of | achievements page (cut), reviews |
+| Which number belongs to which cave (hints only for 2, 4, 6 and 7, see 02) | reviews, posts |
 | Costs of most buildings; amounts for the warm suit, bone arrows, incendiary spear, spear bag; how much most stores hold | reviews, posts |
 | Full list of gamepad buttons | reviews, posts, store page |
 | Composer of the music | reviews, posts, search 7 |

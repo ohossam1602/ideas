@@ -21,7 +21,7 @@ Examples: thrown into the air by a log cart (N251), stuck in walls (N900), build
 
 ### 3. The base is not needed, and is smashed
 **How often:** 45 of 1,000 (5 %) by a strict list, 18 of 20; in the reading it was the most fully argued point of long reviews (N306, N367, N777, N910, N950 and some thirty more).
-**Why:** everything for the story lies in caves; food comes from suitcases; there is little worth storing (N777), and no chest for it: each store takes one kind only, a cupboard 12 things (12 of 1,000 negative reviews, list S01; N545, N752, N773, N837, N941); a big base draws more and worse enemies, who break it while you are away. The smallest hut (N317, N450), the plane's roof (N306) or a house on water (P282, N301) does better; N450 finds even water and tree houses worthless.
+**Why:** everything for the story lies in caves; food comes from suitcases; there is little worth storing (N777), and no chest for it: each store takes one kind only (the log sled a few), a cupboard 12 things (12 of 1,000 negative reviews, list S01; N545, N752, N773, N837, N941); a big base draws more and worse enemies, who break it while you are away. The smallest hut (N317, N450), the plane's roof (N306) or a house on water (P282, N301) does better; N450 finds even water and tree houses worthless.
 **Quote:** "building a base is almost totally pointless" (N777)
 **For a new game:** the base must do something for the journey: rest, craft, light, warmth, news, people.
 
@@ -81,7 +81,7 @@ Examples: thrown into the air by a log cart (N251), stuck in walls (N900), build
 
 ### 13. Co-op: lost connections and strange saves
 **How often:** connection and co-op faults 72 of 1,000 (7 %), 14 of 20; lost saves or gear 52 (5 %), 19 of 20.
-**Why:** the host's machine carries all; each must save alone; no return into the game after a drop; servers lose buildings (N110, N412, N546, N662, N784, N840). Chinese players tell of it most (N391, N412, N425, N472, N832).
+**Why:** the host's machine carries all; each must save alone; often no return into the game after a drop, or one at the start point with only the starting gear (N995); servers lose buildings (N110, N412, N546, N662, N784, N840). Chinese players tell of it most (N391, N412, N425, N472, N832).
 **Quote:** "why ... does every ... player have to save in multiplayer or they individually get rolled back?" (N840, shortened)
 **For a new game:** one save for all, by itself, and a way back in at any time.
 

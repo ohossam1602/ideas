@@ -20,7 +20,7 @@
 | Killed outright, for example by a shark | no second chance, "instant death" (translated) | P326 |
 | Later deaths, alone | game over, load the last save | P345 |
 | Hard survival mode | the third knock-out is the end | P282 |
-| Co-op | a partner can lift you up, free of charge; if nobody comes you wake at the plane without your backpack and must fetch it from where you fell | P477, N973, N682 |
+| Co-op | a partner can lift you up, free of charge; if nobody comes you wake at the plane without your backpack and must fetch it from where you fell; who drowns loses it for good (N722) | P477, N973, N682, N722 |
 | Co-op, further loss | the map turns white again, strength and athleticism fall back to the start; weapons lose their upgrades (told in 2016 and 2024); whoever falls again at the plane may do so in front of waiting enemies | N973, N722, N905, N751; N152, N778; N682, N793 |
 | Permanent death (typed code) | the save is deleted | news, 2016-06-09 |
 
@@ -40,7 +40,7 @@ What everybody who has played takes for granted. Details stand in the sections n
 | Where does food come from? | suitcases and crates, hunting, berries, own beds of plants; see "The body" and 02, "Gardens and cages" | P477, P436 |
 | Can the difficulty be changed? | not in the menus once the game has begun; the typed console can do it | P722, P493 |
 | What is lost at death? | alone: the time since the last save. Together: backpack until fetched, map, body values; see the table above | P345, N973 |
-| How do others join? | by invitation, public list or own server, before the game is loaded; see "Playing together" | N905, N736 |
+| How do others join? | by invitation, from the public list or on a server; strangers also come into a running public game, while bringing a friend in or back in mid-game often fails; see "Playing together" | N475, N782, N905, N736, N412 |
 | When is it over? | when one of two endings is chosen; the second lets you play on. With the typed permanent death or the third fall in hard survival it is over at once | N458, P282; news, 2016-06-09 |
 
 ## The body
@@ -52,7 +52,7 @@ What everybody who has played takes for granted. Details stand in the sections n
 | Stamina | each swing, running | short rest | players carry soda as a quick refill (P640) |
 | Fullness | time, work | snacks, meat, berries, stew | kills since version 0.14 (news, 2015-02-25) |
 | Water | time | pond water boiled in a pot, rain collector, waterskin, soda, blueberries | unboiled pond water hurts (P253, P477; in 2016 it only made the hero groan, N175); a pot held out in the rain fills with clean water (news, 2015-03-17; P640); since November 2017 boiled water can go into the waterskin (news, 2017-11-18); streams cannot be used for drinking (N540) |
-| Warmth | night, rain at night, water, snow | fire, torch, clothes, moving | frozen and standing still for 8 seconds = damage (news, 2017-02-01) |
+| Warmth | night, rain at night, water, snow | fire, torch, clothes, moving | frozen and standing still for 8 seconds = damage (news, 2017-02-01); a lit torch in the hand is enough after rain or a swim (P578) |
 | Cleanliness | blood on the skin | water, rain | long bloody = infected: weaker running; aloe cures it (P640, P253) |
 | Strength | not eating enough | swinging weapons | up to 75 % more damage (P640); shown with a decimal and an arrow (news, 2017-10-06) |
 | Athleticism | weight | running, diving | starts at 20 (P640); longer runs and longer breath |
@@ -97,7 +97,7 @@ What cannibals notice:
 What cannibals do:
 
 - **Watch and test.** They stand behind trees, step nearer when you step back, make false charges, hit once and run to see your answer (P88, P149, P949). Who runs is chased; who stands still or runs at them makes them unsure (P230).
-- **Fight as a group.** One draws the eye, another comes from behind (P326); they climb trees, roll, duck, jump from stones; later ones throw fire (P149, P254).
+- **Fight as a group.** One draws the eye, another comes from behind (P326); since November 2017 further enemies keep their distance or run off when the player is already surrounded (news, 2017-11-18); they climb trees, roll, duck, jump from stones; later ones throw fire (P149, P254).
 - **Care for each other.** The unhurt drag the wounded out of danger (news, 2014-06-16; P773). If the leader falls, the others mostly run (P640; one type, the ones in skin masks, does not).
 - **Fight each other.** Tribes hunt, kill and eat members of other tribes (news, 2014-08-27); surface people fight the cave people (P98).
 - **Live.** Some sleep by day at home (news, 2014-07-22; P654), though one player always found the villages empty (N296); they pray before their effigies, walk fixed routes (news, 2014-07-22; P149, P627). They turn up above all in the morning and the evening (P640, P628).
@@ -139,7 +139,7 @@ Building big speeds this up: enemies look at large bases more often (news, 2017-
 
 **Armour** is worn in pieces. Each skin or bundle of bones fills one coloured field of the armour display; a hit uses up a piece. Strong pieces can be laid over weak ones (news, 2017-10-06). It is seen on the hero's own arm (picture 005-cave-mouth-with-partner.jpg). Critics say it is gone within seconds (N303, N933).
 
-**Upgrades.** Glue made of tree sap plus teeth (more damage), feathers (faster) or glass, stuck on by hand, up to 30 pieces per weapon with falling effect (news, 2015-03-17). P254 advises 30 teeth on the skull club; N812 finds the sum of it worthless because speed and damage are traded.
+**Upgrades.** Glue made of tree sap plus teeth (more damage), feathers (faster) or glass, stuck on by hand, up to 30 pieces per weapon with falling effect (news, 2015-03-17); all of them can be taken off again (news, 2016-08-04). P254 advises 30 teeth on the skull club; N812 finds the sum of it worthless because speed and damage are traded.
 
 **Stealth.** Crouch, use bushes, wear lizard skin with leaves; an eye on the screen shows seen or unseen. The cassette player can be stuck to a tree or a trap and draws enemies there with its music (news, 2014-12-18; P391).
 
@@ -150,7 +150,7 @@ Building big speeds this up: enemies look at large bases more often (news, 2017-
 | Axes, clubs, katana, bows and all tools | never wear out, never need mending | N527, N536, P326 |
 | Spears, arrows | can be picked up again; arrows vanish if the animal is skinned first; a fire or poison arrow comes back as a plain one | P282, P627 |
 | Armour | each hit eats a piece; it is remade, not mended | N965, N536, N303 |
-| Torch | burns out; each lighting needs new cloth | N502, P282 |
+| Torch | burns out, then needs new cloth; put out in time, as soon as one is warm, it can be lit again later (P578) | N502, P282, P578 |
 | Lighter | goes out by itself, but never runs empty | N502, N465 |
 | Flashlight, chainsaw | batteries, fuel | P282, P253 |
 | Fires | leaf fire and bonfire burn out, the stone pit does not; see 02, "Buildings" | P627 |
@@ -177,7 +177,7 @@ Day and night turn by themselves; how many minutes a day lasts is not found (sea
 **Sleep** is the most important rule of all, and the game does not explain it:
 
 1. **Who sleeps is safe.** Enemies near by do not attack and are gone in the morning (N357, 2018; N965, 2026). In the early versions sleepers did wake to a siege (P37, 2014; P119, 2015). So "defend your base at night", as the store text has it, hardly ever happens: one lies down instead (N357).
-2. **It is not always allowed.** The hero must be tired enough (N965), and after each sleep a waiting time runs, whose length is shown nowhere (N837). One player reckons it at a day and a half, so that only every second night can be skipped (N933); on the first day it ends when the first night is nearly half over (N1000). It drifts away from the real night (N302, N629, N533).
+2. **It is not always allowed.** The hero must be tired enough (N965), and after each sleep a waiting time runs, whose length is shown nowhere (N837). One player reckons it at a day and a half, so that only every second night can be skipped (N933); on the first day it ends when the first night is nearly half over (N1000). It does not keep step with the real night (N629), and late in a game it can jump or be wiped at each loading, a bug (N533).
 3. **It lasts a fixed time.** The hour of waking cannot be chosen (N965); who lies down early wakes in the middle of the night (N955, N837).
 4. **It is hardly needed.** Energy also comes back with food; one player found no harm in never sleeping (N813).
 5. **In co-op all must lie down at once** (news, 2016-01-21).
@@ -188,7 +188,7 @@ Day and night turn by themselves; how many minutes a day lasts is not found (sea
 
 | Setting | What changes |
 |---|---|
-| Peaceful | no enemies above ground, but they are in the caves (P456, P493; N965 speaks of the boss as the only enemy). The mode is not peaceful to the end: the last fight cannot be avoided (N965). Bones lie in three places only (P254), so armour is hard to come by (N965) |
+| Peaceful | no enemies above ground, but they are in the caves (P456, P493; N965 speaks of the boss as the only enemy). The mode is not peaceful to the end: the last fight cannot be avoided (N965). Bones lie in three places only: outside the chainsaw cave, at the bottom of the sinkhole and in the laboratory (P254), so armour is hard to come by (N965) |
 | Normal | as described |
 | Hard | more and tougher enemies that hit harder, big mutants more often and in groups, slower healing, fewer animals, weaker fire, bag no longer stops time (news, 2016-11-03, 2016-11-14, 2017-01-19, 2017-02-01, 2017-05-18) |
 | Hard survival | fewer animals and suitcases, harsher poison, fire and infection; three to five blows kill an unarmoured hero (news, 2017-10-20; P282); fewer birds and turtles, and dried meat makes thirsty (news, 2017-11-18) |
@@ -199,7 +199,7 @@ The setting is chosen on the title screen at the start of a game and cannot be c
 ## Playing together
 
 - Up to 8 by invitation, open lobby or own server (P298, N599). Each starts in an own seat of the plane and sees the crash from there (news, 2016-09-08); a guest therefore may miss what the errand is (N604), and in later scenes stands beside the host who plays them (P934).
-- **Joining:** the host opens a room, for invited friends only, with a password or on the public list (P139, P195, N611). Two players say that nobody can be invited or join once the game runs (N736, N905). Who drops out mostly cannot come back: the host has to save, go back to the menu and invite everybody again (N412). Playing alone in a closed room is possible, too (P277).
+- **Joining:** the host opens a room, for invited friends only, with a password or on the public list (P139, P195, N611). In a public room strangers come in while the game runs (P139, 2016; N360, 2018; N475, 2020; N782, 2024); they start at the plane, and some groups wall them in there (N360, N782). With friends it is unsure: two players say that nobody can be invited or join once the game runs (N736, N905). By N412 (2019) whoever drops out mostly cannot come back, so the host has to save, go to the menu and invite everybody again. Others did come back: in the last cave, but at its very beginning (N338, 2018); again and again, two hours of twelve spent on it (N832, 2024); at the start point with only the starting gear (N995, 2026). Playing alone in a closed room is possible, too (P277).
 - **Loot:** important finds and snacks are there for each player; meat and logs are not (P477). To hand things over, put them on the metal tray from the plane and hold it out, or use shelves (P253; news, 2015-12-22). Weapons can go over the tray since January 2017 (news, 2017-01-19). Some things pass only one at a time (N793, N751), some not at all (P253, N778).
 - **Hurting each other** is possible; one option makes it stronger (news, 2019-01-23), but the plain damage cannot be switched off by N837, while P674 says it can.
 - **Talking:** walkie-talkie (Q) or typed text. It occupies a hand (N410, N970).
@@ -236,7 +236,7 @@ Places by P326, checked against P298, N306, N256, P216, P339, N608.
 | 3. Pool | dive with the rebreather; last camp and save **before** the door | nothing can be saved behind it (news, 2016-12-15); about 20 minutes back (N570) |
 | 4. Laboratory | walk through ruined rooms, find Timmy dead in a machine | in co-op one player can trigger scenes while others are far away (P644, N886) |
 | 5. Megan | touch the girl; she changes; fight | players were thrown out of the room, frozen or set outside the map (N430, N525, N526, N568, N650); one save threw its owner into the void just before the fight (N397); a flare from close by pushed one into the floor (N741) |
-| 6. The fight | keep moving, shoot, burn; a bag full of spears is enough for one player (N314); explosives work but are hard to place (P339) | armour is gone fast; one attack kills (N905); after death the boss keeps the lost health (N975); some wake in a sick bed nearby, as planned (news, 2017-08-09), others at the plane without gear (N393, N518, N691, N833) |
+| 6. The fight | keep moving, shoot; a bag full of spears is enough for one player (N314); burning bottles do it too (P432, 2019), though the boss was made more resistant to them (news, 2016-12-20); explosives work but are hard to place (P339). Nitrogen tanks standing in this last part of the game explode when hit and help to kill big enemies faster (news, 2017-10-06); whether any stands in the boss's room is not found | armour is gone fast; one attack kills (N905); after death the boss keeps the lost health (N975); some wake in a sick bed nearby, as planned (news, 2017-08-09), others at the plane without gear (N393, N518, N691, N833) |
 | 7. The machine | lay Megan in it: it fails, a card drops | a player froze in this scene (N691); in 2017 the card did not appear for one player (N218) |
 | 8. Long tunnel and wall | door with the new card, climb down, squeeze through a crack | keys were mixed up while climbing, jumping instead helped (N256); at a crack the game hung or fell back to the menu (N313, N318, N793) |
 | 9. Lift and control room | centre panel shoots, hidden panel on the right shuts down (P326) | players fell out of the lift under the world (N322, N350, N628, N645, N749) |
