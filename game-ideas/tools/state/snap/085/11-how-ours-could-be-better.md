@@ -49,7 +49,7 @@ The last chapter is sailed, not jumped: bring your own home through a storm chan
 Dull tools work slower and look worn; a whetstone or a quiet evening at the bench makes them new. A tool can carry its name and its scratches. (answers 09-11)
 
 ### 6. Falling is a story, not a fine
-Whoever falls wakes on deck, wet and tired; the bag floats as a buoy near the place for one day. (answers 09-8)
+Whoever falls wakes on deck, wet and tired; the bag floats as a buoy near the place for one day. Hunger and thirst stay exactly as they were, never better, so that dying is no free meal; and who only wants to go home gets a way of its own, such as a line that pulls you back to the raft. (answers 09-8, 09-5)
 
 ### 7. An opponent that grows with you
 First it bites, then it learns the new armour and seeks other ways, then it can be fed, led and at last becomes a guard of the raft. (answers 09-7, 08-7)
@@ -96,6 +96,9 @@ One price, no silent rise, a small free piece every month, a public list of know
 ### 21. Comfort from the first start
 Calm sea switch, brightness, text size, real pause, all languages checked by a native speaker. (answers 09-20)
 
+### 22. An alarm for eyes, ears and hands
+Every danger to the home speaks in three ways: a sound that grows with the size of the raft, a small sign at the edge of the screen that points to the place, and a shake of the phone or controller. A bell that players hang up themselves rings where something bites. Each of the three can be switched on or off, so the game can be played in full without sound. (answers 09-21)
+
 ## On phones
 
 | Topic | Raft's way | Better for phones |
@@ -104,6 +107,7 @@ Calm sea switch, brightness, text size, real pause, all languages checked by a n
 | Session | an evening | one stream of debris = three minutes, then a clear stopping point |
 | View | first person | third person or a slant view from above on the raft; the whole home is seen |
 | Screen | bars, hotbar with ten places | five places, bars only when they fall |
+| Sound | the shark's bite is only heard | every danger also as a sign and a shake, so that play works with the sound off (09-21) |
 | Building | hammer menu | drag tiles from a tray, two fingers turn |
 | Chores | one press each | one swipe over all plots or grills |
 | Net play | long joint sessions | visiting a friend's raft, leaving a gift in the net, two-player trips by code |

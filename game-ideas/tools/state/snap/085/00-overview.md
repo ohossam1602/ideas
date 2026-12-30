@@ -10,7 +10,7 @@ How to read this manual: **N123** is a negative and **P123** a positive Steam re
 | Which game exactly | The full game by Redbeet Interactive, Steam number 648800. The free early build on itch.io is its forerunner; "Raft" games on phones are other products (P871 played one of them and says it had almost nothing in it) | Steam; N598, P13, P33, P88, P871 |
 | Developer | Redbeet Interactive, Sweden | Steam; news, 2022-01-13 |
 | Publisher | Axolot Games (the makers of Scrap Mechanic) | Steam; news, 2018-09-07; P71 |
-| How it began | A project of university students (P2, P293, P605). A free early build stood on itch.io (P13, P33, P88; N598 dates the build to 2017, P623 saw videos of it in 2016 or 2017) | reviews |
+| How it began | A project of university students (P2, P605). The tellers differ: P293 speaks of the final project of five people who finished in 2017 and founded the firm in 2018, P714 of three people in 2016, P481 of a game jam entry. A free early build stood on itch.io (P13, P33, P88; N598 dates the build to 2017, P623 saw videos of it in 2016 or 2017) | reviews |
 | First sale, early access | 2018-05-24 (the first reviews are from 2018-05-23 and 24) | news, 2018-05-24 |
 | Version 1.0 | 2022-06-20, "The Final Chapter" | news; Steam |
 | Consoles | PlayStation 5 and Xbox Series X/S on 2024-12-04, as a surprise release | news, 2024-12-04 |
@@ -23,7 +23,7 @@ How to read this manual: **N123** is a negative and **P123** a positive Steam re
 | Price | 19.99 US dollars, on sale for 13.39 on 2026-12-25. Players report 14.99 to 19.99 at the start (N42 says 15 dollars, N66 19.99 euros) and a rise in some countries in 2026 (Brazil from 36.99 to 67.99, N910, N914) | Steam; reviews |
 | Genre on Steam | Adventure, Indie, Simulation; in plain words: survival, collecting and building at sea with a story | Steam |
 | Camera | First person, third person with the comma key since 2018-11-08 | news |
-| Players | Alone or together online. The box says no number; players name up to 8 (P580, P610, P924), more than 5 not advised (P346) | Steam; reviews |
+| Players | Alone or together online. The box says no number; players name up to 8 (P491, P580, P610; P924 calls it the official number and says that mods allow more), 10 (P318, 2021) or 4 (P142, 2019); P346 heard of no limit but advises no more than 5 | Steam; reviews |
 | Languages | 12 text languages (English, French, Italian, German, Spanish, Japanese, Korean, Polish, Brazilian Portuguese, Russian, Simplified Chinese, Swedish); voices only in English | Steam |
 | Age rating | not found (store page, news and reviews searched; rating pages can't be opened here) | - |
 | Length | Story 20 to 50 hours: 20 to 25 h quickly in a pair (N995: 20 h, P777: 21 h, P714: 25 h), 20 to 30 h (P656), 40 to 50 h with every island on the way (P387, P623), 80 h (P554). All achievements 72 h (P484), 120 h (P871), 141 h (P792), about 266 h (P957) | reviews |
@@ -33,7 +33,7 @@ How to read this manual: **N123** is a negative and **P123** a positive Steam re
 
 | Number | Value | Source |
 |---|---|---|
-| Sold copies | not found. No official number is in the news or reviews | news and reviews searched |
+| Sold copies | No official number found. One player writes that it sold more than a million in its first year, 2018 (P703, without a source) | news and reviews searched |
 | Recommendations on Steam | 327,106 | Steam, 2026-12-25 |
 | Reviews on Steam, all | 355,674 good, 27,011 bad = 93 % good | Steam, 2026-12-25 |
 | Players in the game at once | 6,851 on 2026-12-25 at 00:29 | Steam |

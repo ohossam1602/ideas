@@ -26,7 +26,7 @@ Long quiet with waves, wind and wood; now and then a soft piece of music; sharp 
 
 | Sound | What it tells | Note |
 |---|---|---|
-| Biting and cracking wood | the shark is at a tile | the most important sound of the game. It gets lost on rafts of more than about 15 tiles and behind your back (N728, N809) |
+| Biting and cracking wood | the shark is at a tile | the most important sound of the game. It gets lost on rafts more than about 15 tiles long and behind your back (N728, N809); no sign on the screen replaces it for people who hear badly or play without sound (N387, N51). See 09-21 |
 | Wings and cry | a gull sits on the crop | players shoot by ear (P356) |
 | Squeak in the dark | lurker jumps | P222 |
 | Scream from above | screecher, later also when hit (2018-10-16) | - |
@@ -56,7 +56,7 @@ In-game voice chat came with 1.1 (beta 2024-12-04, all 2026-03-10). It started b
 
 1. Silence is part of the score: it makes the shark's bite loud.
 2. Give each danger one sound that is never used elsewhere.
-3. Make the danger sound louder with the size of the base, or repeat it with a bell or a light at the place.
+3. Make the danger sound louder with the size of the base, or repeat it with a bell or a light at the place, and show it on the screen too (11, improvement 22).
 4. Let players set how often music plays; share it with friends at the same moment.
 5. Cassettes as finds are a cheap, loved reward.
 6. Voice every note only if there is money for even quality; else let the text speak.

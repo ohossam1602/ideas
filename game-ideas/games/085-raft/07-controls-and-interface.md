@@ -52,7 +52,7 @@ P715, who plays left-handed on another key layout, calls the key setting badly m
 | Names | over friends | can be hidden (2018-07-26) |
 | Save sign | lower right corner | small icon (news, 2018-08-15) |
 
-No map, no compass, no quest text, no clock on the screen. The receiver is a real thing on the raft, and recipe papers hang on a real wall. This keeps the world whole, but it means walking to look.
+No map, no compass, no quest text, no clock on the screen. The receiver is a real thing on the raft, and recipe papers hang on a real wall. This keeps the world whole, but it means walking to look. A battery does not show how full it is either: you must take it out of the machine into the bag (N230, 2020; N979, 2026).
 
 ## 4. Menus
 

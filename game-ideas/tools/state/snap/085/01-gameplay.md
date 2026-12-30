@@ -20,15 +20,15 @@ Three bars stand at the lower left: thirst, hunger, health. A dial for air appea
 | Need | How it falls | How it is filled | What happens at the end |
 |---|---|---|---|
 | Thirst | All the time; players on Normal drink about every two minutes at first (N110) | Five cups of fresh water fill the bar (N847). Also watermelon, coconut, milk from the bucket, smoothies | Bar glows red, walking slows down a lot (N809), then health falls |
-| Hunger | All the time; about a potato every two minutes (N110), 22 potatoes and beets a day (N1, 2018) or 16 fish and 30 drinks a day on Normal (N343, 2021) | Potato or beet very little (about 5 %, N483), small fish about a fifth, big fish up to two thirds in three bites (N127), steak about 20 % (N483) to a third (N127) | As thirst |
+| Hunger | All the time; about a potato every two minutes (N110), 22 potatoes and beets a day (N1, 2018) or 16 fish and 30 drinks a day on Normal (N343, 2021) | Potato or beet very little (about 5 %, N483), small fish about a fifth, big fish up to two thirds in three bites (N127), steak about 20 % (N483) to a third (N127). A full meal is at least eight potatoes by N918 (April 2026) and more than twenty raw beets by N551 | As thirst |
 | Bonus part of both bars | Falls first; the bars themselves wait until it is gone | Dishes from the cooking pot and smoothies from the juicer add a coloured end piece (yellow for food, blue for drink; picture 072). An example: a grilled catfish gives 3 × 30, the dish made of it 40 plus 50 bonus (N207, a text that already speaks of the last chapter; most recipes were rebalanced on 2022-06-29) | - |
 | Health | Shark, animals, falls, hunger, thirst, poison | By itself in some minutes when food and water are good (about 5 minutes, N229); healing salve is quicker | Down on the ground |
 | Air | Under water only; short, one ore dive takes most of it (N485) | Come up. The oxygen bottle gives about 30 seconds more (N875) and wears out | Health falls |
-| Sleep | No bar. Nobody must sleep (P499) | Bed or hammock skips the night and sets the place where you wake after death | Sleeping costs food and water (N809); the loss was cut on 2018-06-29 |
+| Sleep | No bar. Nobody must sleep (P499) | Bed or hammock skips the night, heals faster (N918) and sets the place where you wake after death | Sleeping costs food and water (N809); the loss was cut on 2018-06-29 |
 
 Sea water can be drunk but does harm (P968 died of it; the exact loss was not found); it is fresh only after a purifier. Food never rots (N137). There is no illness and no cold, not even on the snow island (P207; notes searched).
 
-**How far the modes differ:** the makers balance hunger and thirst by mode. One player measured 26 minutes between Easy and Hard for the time you live without food and water (N251). On 2018-11-08 the fall was made a little gentler for all.
+**How far the modes differ:** the makers balance hunger and thirst by mode. One player measured 26 minutes between Easy and Hard for the time you live without food and water (N251). N886 (January 2026) had to eat or drink about every one and a half minutes on the high modes. On 2018-11-08 the fall was made a little gentler for all.
 
 ## 3. Modes and difficulty
 
@@ -39,12 +39,12 @@ The mode is picked when a world is made and can't be changed later (N188 in 2020
 | Hunger and thirst | none | as Easy | slow | medium; many call it too fast | fast |
 | Building | everything free, flying with N ("noclip") | normal | normal | normal | normal |
 | Shark | there, takes no damage (2018-06-29) | does not attack | bites the raft about every 5 minutes, about 5 bites kill you (P225) | about every 3 minutes (P225); others say 7 to 10 (N82) or 10 (N110); 3 bites kill | more often and at random times; needs 5 hits instead of 4 to be driven off; after a kill several may come |
-| Number of sharks | 1 | 1 | 1 | 1 | 2 (N172, N321), 3 (N330, P142, P258), "up to 5" by hearsay (P225) |
+| Number of sharks | 1 | 1 | 1 | 1 | 2 (N172, N321), 3 (N330, P142, P258), up to 4 (P559), "up to 5" by hearsay (P225) |
 | Other animals | none | passive; but the late enemies and bosses still attack (N477, N482) | weak | medium | more damage |
 | Shark bait | - | not needed | normal | normal | lasts 30 % longer |
 | Death alone | - | things stay | things stay (N133, P35, P411) | about two thirds of the things are gone, tools that stay lose about two thirds of their life (N485, N594, N957) | you can't stand up by yourself; only a friend can carry you to a bed (N485, P99, P411) |
 | Achievements | don't count (2018-05-25) | count | count | count | count; none is tied to a mode (P605) |
-| Islands | not loaded any more (2022-06-29) | yes | yes | yes | yes |
+| Islands | none since 2018-06-01 (no debris, no abandoned rafts either); since 2022-06-29 the game no longer loads them all in the background | yes | yes | yes | yes |
 
 Friendly fire can be switched on and off for a world (P387, P556, P739).
 
@@ -87,7 +87,7 @@ Nearly everything eats planks: fires under purifier, grill and furnace, tools, e
 | Research table | Put one piece of a material on it: it is used up and counts for all recipes that need it. When all parts of a recipe are known, click to learn it (P41, P606) |
 | Blueprints | A blueprint found on an island goes to the research table by itself (since 2019-12-03; before you had to lay it on the table). The paper can be thrown away afterwards (P604) |
 | Learned stays learned | Even when the table is gone (P41); shared by the whole crew |
-| Wear | Every tool, weapon, tank, flipper, light and armour has a wear bar and is gone at zero. **Nothing can be repaired** |
+| Wear | Every tool, weapon, tank, flipper, light and armour has a wear bar and is gone at zero (only the zipline tool wears so slowly that N903 never used one up). **Nothing can be repaired** |
 | Tiers | plastic or wood → stone or scrap → metal → titanium. P225: each weapon tier doubles the damage |
 | Stack sizes | 20 for most goods (N169, N716) |
 
@@ -97,7 +97,7 @@ The makers call it Bruce (news, 2018-07-26 and later). It is there from the firs
 
 | Behaviour | Detail |
 |---|---|
-| Circles the raft | It belongs to the raft, not to you. If the raft lies far from the reef, you dive in peace (N17, P377) |
+| Circles the raft | It belongs to the raft, not to you. If the raft lies far from the reef, you dive in peace (N17, P377). It also swims into story places and disturbs the boss fight there on Hard (N172, 2019) |
 | Bites the raft | At intervals (see modes) it holds on to a tile at the edge, shakes it and rips it off after some seconds, with everything that stands on it. Chests, engines and plots are gone, not dropped (N903, N956). A big plot on four tiles is lost with one (P623) |
 | Driving it off | Three to four stabs with the spear; the tile is damaged and can be repaired with the hammer for one or two planks (P356, N728) |
 | Bites you | As soon as you are in the water near the raft. Three bites on Normal |
@@ -105,10 +105,10 @@ The makers call it Bruce (news, 2018-07-26 and later). It is there from the firs
 | Killing it | Wooden spear about 30 stabs (two spears), metal spear 15, machete 8 (P225, 2020). A bow from above works, but the shark dives deeper when hit (2018-06-11); arrows into the open mouth are stronger (N518) |
 | Loot | 1 head (hat, trophy, or fuel) and about 4 steaks |
 | Coming back | 180 seconds after its death (since 2018-07-26; before 100, at first 60 seconds). Players still measure one to four minutes (N274, P225). N804: leaving part of the body uncollected makes it wait longer |
-| Shark bait | Made with small fish; thrown into the water it keeps the shark busy for about a minute (N104, N728). It lasts longer beside a raft that lies still (P606) |
+| Shark bait | Made with small fish; thrown into the water it keeps the shark busy for about a minute (N104, N728). N728 saw it mostly ignored. Laid beside a raft that lies still it is never used up, so the shark can be stabbed there again and again (P606, 2023; P207 did the same on Hard in 2020) |
 | Tiles it can't bite | Reinforced foundations are untouchable since 2018-11-08 and metal ones "should no longer" be bitten since 2019-12-03. Price about one metal ingot and two nails (N903) |
 | A trap | If only the outer ring is reinforced, it goes for soft tiles in the middle (P225, N718) |
-| Sound | On a raft of more than about 15 tiles you do not hear the bite any more (N728, N809) |
+| Sound | On a raft more than about 15 tiles long you may not hear the bite any more (N728); what is behind your back is nearly silent (N809), and the nets sound much like it (N458). Nothing on the screen shows the attack (N51, N387) |
 | Tables turned | Late in the game it is food on call, and its head is worn as a hat (picture 035) |
 
 ## 7. Other animals and enemies: how they act
@@ -149,10 +149,10 @@ What they drop and how much they can take stands in `02-content.md`.
 | Streamer | Shows the wind | - |
 | Throwable anchor | One use, thrown from the hand; lost afterwards | made with stone (P356) |
 | Stationary anchor | Winch, 3 × 3 tiles, over a hole; as often as you like; a turn on the winch lowers or lifts it (picture 018) | lowest level only |
-| Advanced anchor | Made with titanium; can be dropped from the engine controls | blueprint from Temperance (N579); taller than one floor (N987) |
+| Advanced anchor | Made with titanium; can be dropped from the engine controls | blueprint from Temperance, the second-to-last place (N579; N811 puts it on the last island); taller than one floor (N987) |
 | Engine | Pushes the raft where it points; forward and back, so wrong ways can be undone | Eats planks at about one in ten seconds (N149) or biofuel; each is switched on by hand until the engine controls |
 | Steering wheel | Turns the engines, not the raft: without a running engine it does nothing | blueprint from Vasagatan (P225) |
-| Engine controls | One lever for all engines from afar (P816, P944) | late blueprint |
+| Engine controls | One lever for all engines from afar (P816, P944); it came with the Renovation update of June 2021 (P293, note of July 2021). Before, each engine was switched on by hand (P207 and P225, 2020) | blueprint behind a story place, after wheel and engine, before the advanced anchor (P944); no light on it tells whether the engines run (P428) |
 
 **Engine rule.** One engine carries 100 foundation tiles; at 1 to 99 it is fast, at 100 slow, at 101 it stands still. Nets and upper floors do not count, only foundations that touch the water (P225, 2020; N297). P207 counted 50 tiles for one engine in March 2020. Since 2019-12-06 the engine itself shows how many foundations it can carry. Two engines set against each other cancel out (N718). An engine is 2 × 3 fields with the wheel over the water.
 
@@ -166,8 +166,8 @@ What they drop and how much they can take stands in `02-content.md`.
 |---|---|
 | Grid | Square tiles; since 2018-07-26 triangles and all blocks at 45 degrees |
 | Tool | The hammer: hold the right button for the round menu of parts, R turns, middle mouse button takes over the part you look at (2021-06-21) |
-| First tile | 2 planks, 2 plastic (N79, N251, P225) |
-| Support | Upper floors need walls or pillars; when the support goes, everything above falls and what stood on it is lost (N16, N928). The axe marks the block it will hit (2021-06-21) |
+| A new tile | 2 planks, 2 plastic (N79 in 2018 and N251 in 2020 name the 2 plastic, N728 in 2024 the sum of 4 pieces); P225 in 2020 counts 4 planks and 2 plastic for a lost tile |
+| Support | Upper floors need walls, pillars or beams (beams by P672, 2024; P57 still missed them in 2018); when the support goes, everything above falls and what stood on it is lost (N16, N928). The axe marks the block it will hit (2021-06-21) |
 | Taking down | The axe gives back about half of the material (P604) |
 | Half steps | Half walls, half pillars and half floors; three half walls make a comfortable room height (P225) |
 | Changing material | Wood, solid wood and thatch can be swapped with the hammer without tearing down (2021-06-24) |
@@ -207,8 +207,8 @@ Only one code number stands in the reviews: 7470 (N774), without the name of the
 |---|---|
 | Planting | Seed in hand, plot, water. One, two or more places by plot size |
 | Growing | Potatoes are replanted about every six minutes (N110); big trees grow very slowly (N623) |
-| Water | Cup, rain under the open sky, or sprinkler. The sprinkler covers 3 × 3 tiles around it, at half height also the floor above (P225); it waters plots without plants too (N859) |
-| Seeds back | Potato and beet give themselves; melon, pineapple and flowers give seeds by chance (flowers 50 %, melon and pineapple 60 %, 2018-08-15), so rows run out in the end (N811, N565) |
+| Water | Cup, rain under the open sky, or sprinkler. The sprinkler is filled with sea water, makes it fresh by itself and runs on a battery (news, 2019-04-25), so watering can run almost alone before the electric purifier of chapter 2 is found (own conclusion); it covers 3 × 3 tiles around it, at half height also the floor above (P225); it waters plots without plants too (N859) |
+| Seeds back | Potato and beet give themselves; melon, pineapple and flowers give seeds by chance (flowers 50 %, melon and pineapple 60 %, 2018-08-15), so rows run out in the end (N811, N565); trees on the raft give back fewer seeds than they take (P152) |
 | Can't be planted | Red berries, mushrooms, chili, turmeric (N906, N623) |
 | Animals | Caught with the net launcher, carried by hand, set down on grass. They look for grass by themselves (2019-02-28), get hungry 6 minutes after eating (2019-02-13, before 3) |
 | Hungry animals | Give nothing, but do not die (since 2020-10-22; before they starved after 8, later 10 minutes) |
@@ -249,7 +249,7 @@ Furnaces take one item at a time (N169, N638), so players build four to seven (P
 
 ## 15. Treasure
 
-The metal detector (blueprint from a story place of chapter 2, Caravan Town or Tangaroa) leads to a hidden spot; dig there with the shovel. An island has one spot or two to three (P473). About half of the digs bring something useful (P473). Finds: titanium ore (at most four in one case, N433), paintings, tiki pieces, cassettes, toys, decoration parcels. There is no safety against bad luck: N601 dug 40 hours for the fourth tiki.
+The metal detector (blueprint from a story place of chapter 2, Caravan Town or Tangaroa) leads to a hidden spot; dig there with the shovel. An island has one spot or two to three (P473). About half of the digs bring something useful (P473). Finds: briefcases with titanium ore (N559; at most four in one chest, N433) or a painting (P792), safes with paintings, toys and tapes (P871), tiki pieces, cassettes, toys, decoration parcels. There is no safety against bad luck: N601 dug 40 hours for the fourth tiki, and N926 got seven titanium from all treasures of about ten islands.
 
 ## 16. Fighting
 
@@ -277,7 +277,7 @@ Left button hits, there is one move per weapon and no block. Reach is short, so 
 | Normal | wake up; about two thirds of all things gone (picked at random), tools damaged (N485, P520, N726) | a friend carries you to a bed: nothing is lost (N485) |
 | Hard | end, unless a friend joins (N321, N485) | carried to a bed; when all are down the world is over |
 
-You can't fetch lost things; they are deleted (N728). The game saves right after death, so an old state does not help unless you left without saving (N104, N329). Carrying takes both hands: no snowmobile, no fight (N945).
+You can't fetch lost things; they are deleted (N728). You wake with hunger, thirst and health about half full (P238, 2020; N1, 2018, says half or less). So some die on purpose: as a free meal (P238, N174, and N17, who first puts everything into chests) or as the quick way home (P35 on Easy, P152). The game saves right after death, so an old state does not help unless you left without saving (N104, N329). Carrying takes both hands: no snowmobile, no fight (N945).
 
 ## 18. Time and weather
 
@@ -291,8 +291,8 @@ A day has about 20 minutes (P653). Night is dark but debris stays visible. Weath
 |---|---|
 | World | Lives on the host's computer; others can enter only while the host plays (P196). The save file can be copied to a friend (P138) |
 | Joining | Friends list, password (since 2018-06-29), since version 1.1 a six-digit world code shown in the menu, also PC with console (P949, P954) |
-| Number | Up to 8 named; 2 to 4 is the sweet spot in the reviews (estimate) |
-| Shared | Research, notes, story items and collectibles. Achievement counts are shared too by P306, P577 and P602; N430 (June 2022) says only the one who acts gets them |
+| Number | Up to 8 by P491, P580, P610 and P924, 10 by P318, 4 by P142 (2019), no limit by P346; 2 to 4 is the sweet spot in the reviews (estimate) |
+| Shared | Research, notes, story items and collectibles. Achievement counts are shared too by P306, P577, P602 and P948; N430 (June 2022) says only the one who acts gets them, and P779 (January 2025) got hardly any beside two friends who did |
 | Own | Bag, bars, equipment; each player's bag is saved on both sides (2018-08-15) |
 | Chests | One person at a time (P623) |
 | Talking | Text chat (2018-10-11), voice chat (1.1; off by default for new users since 2026-03-12), pointing with the hand (picture 038) |

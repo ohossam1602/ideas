@@ -28,7 +28,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 | 2 | Vasagatan | stranded pleasure ship | 2019-12-03 | 40 min (N977) to 2 h (N250) | lurkers | chain of keys in the dark, bomb | steering wheel, engine parts; after it the recycler and trade (N623) |
 | 3 | Balboa Island | huge birch and pine island with abandoned huts | 2019-12-03 | hours, easy to get lost (N977, P338) | bears, Mama Bear, bees | search over the whole island; relay stations (guess, see below) | machete, beehive, honey |
 | 4 | Caravan Town | caravans piled on red rocks | 2020-10-08 | long climb | mudhogs, screecher | zipline parts, water pipes, well | battery charger, zipline and its tool |
-| 5 | Tangaroa | floating city under a glass dome | 2020-10-08 | the biggest search | lurkers in the sewer, butler bots | container puzzle, keycards, tape hunt | water tank, electric purifier, larger storage, metal detector (these came with chapter 2; which of the two places holds which is not proven) |
+| 5 | Tangaroa | floating city under a glass dome | 2020-10-08 | the biggest search | lurkers in the sewer, butler bots | container puzzle, keycards, tape hunt | water tank, electric purifier, larger storage, metal detector (these came with chapter 2; P355, June 2021: the machines for water and the large storage open only after the last mission, which then was Tangaroa. P355 counts the battery charger among them, but P152 found its jumper cables in Caravan Town. For the metal detector the place is not proven) |
 | 6 | Varuna Point | unfinished towers under water | 2022-06-20 | dive after dive | anglerfish, rhino shark | bosses and flooded floors | electric grill (N579) |
 | 7 | Temperance | snow land with a reactor | 2022-06-20 | long ways | polar bears, scuttlers | cables, laser lines, reactor of Selene | advanced anchor, wind turbine, electric smelter, titanium in the tunnels |
 | 8 | Utopia | huts on glass towers | 2022-06-20 | short, one way only | scuttlers, hyenas, alpha hyena | hoses, digging, gears, boxes, jump course | titanium tools, sword and arrows, larger backpack |
@@ -72,11 +72,11 @@ The game itself has no list that could be opened here, and no wiki could be read
 
 ### 2.5 Tangaroa
 
-- **Look:** a white city under a dome of six-sided panes, one broken (picture 033), with park, statue and flats (picture 013).
+- **Look:** a white city under a dome of six-sided panes, one broken, with big arrows painted round its foot (picture 033), with park, statue and flats (picture 013).
 - **Way:** in through the hull. A container puzzle like a sliding game in the hold (N945, N956), then the sewer with lurkers and a bigger rat (P356), then up into the streets.
 - **Task:** flats open with keycards; beaten butler bots drop some (P356). Rolls of electrician's tape lie at random places all over the city (N467, N945, P667), without a hint. French text calls the tape "cassettes", so players looked for the wrong thing (N240). A plantation is part of the way (N289). The goal is a control room above the city, called cockpit in the news of 2020-10-22; what is switched there was not found.
 - **Person:** a man with a red face is saved at the end; he had been blown off the roof into the sea (N945).
-- **Finds:** strawberry seeds (N811 and P903: strawberries come from one story place only; that it is this one is a guess), banana, plants, cassettes, titanium.
+- **Finds:** strawberry seeds (N811 and P903: strawberries come from one story place only; that it is this one is a guess), banana, plants, cassettes, titanium; at the end the machines for water and the large storage (P355).
 - **Achievement:** "Tangaroa Historian".
 
 ### 2.6 Varuna Point
@@ -224,7 +224,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Supports | pillar, half pillar (1 plank + 1 nail since 2018-08-15), beam (P672, 2024) |
 | Ways up | stairs, ladder (2018-05-25), half ladder |
 | Materials | wood, thatch, solid wood (2021-06-21, dearer) |
-| Painting | brush on every side of a wall, floor or ceiling apart; 8 patterns; two colours at once; swatches; colours made from flowers; light and dark grey since 2020-10-08 |
+| Painting | brush on every side of a wall, floor or ceiling apart; 8 patterns; two colours at once; swatches; five colours made from flowers, which can be mixed (P284, 2020); light and dark grey since 2020-10-08 |
 | Decorations | "over 65 new decorations" on 2021-06-21: sofas, bathtubs, beds, candelabras, paintings, cupboards, trash cans; seen in pictures: armchairs, clay fireplace, stone hearth, rugs, curtains, string lights, lanterns, glow jars, plants, bookshelves, piano, cassette radio, toy robots, rubber duck, waving cat, shelf, dining table, signs; name tag, 2019-02-07 (news; animals can be given names, P284, P831; the tag can hang under a ceiling, P225) |
 | Joke and pride pieces | trophy boards for heads, golden robot and sliding bridge for coins (P883), fireworks (P356, P631), 4 tiki poles of several pieces, 8 paintings of the makers (N926) |
 | How to get them | parcels from metal detector, barrels, crates; trader; vending machines; treasure |
@@ -374,6 +374,7 @@ A second purse are the **coins in story places** for vending machines: few per p
 | 2022-06-20 | 1.0 Final Chapter | Varuna Point, Temperance, Utopia, six playable people, voices, trade, recycler, juicer, fridge, canteen, wind turbine, electric machines | story rewritten; offline first blocked, allowed on 06-22; recipes rebalanced 06-29; boss shark moves on by itself 07-07 |
 | 2022-12-22 | 1.09 | - | network code made safe |
 | 2024-12-04 | 1.1 beta, consoles | cross-play, controller, voice chat | - |
+| 2024-12-06 | small patch for the beta | - | most faults in cross-play connections between PC and consoles mended |
 | 2025-02-25 | 1.1.02 beta | - | only faults mended |
 | 2026-02-10 | 1.1.08 beta | more voice chat options | faults mended; hunt for "error 63" |
 | 2026-03-10 | 1.1 for all | the same on the main branch | old version stays as branch "1.09_precrossplayupdate" |

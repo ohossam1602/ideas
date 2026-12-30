@@ -30,7 +30,7 @@ c029 | light | wind-turbine-by-moonlight | The wind turbine made from an outboar
 c030 | light | raft-silhouette-in-moonlight | A far raft as a black shape on a deep blue sea, the moon and its path of light. | A few lit windows far away are enough to say "home".
 c031 | effect | glowing-jellyfish-over-coral | Cyan and pink glowing jellyfish over orange and violet coral at night. | Rare night life rewards the player who does not sleep through the dark.
 c032 | light | sky-bands-with-two-gulls | A wide strip of sea and sky from turquoise to pink with two gulls. | Three soft colour bands and a flat line: calm made with almost nothing.
-c033 | place | tangaroa-dome-from-the-sea | The whole dome of Tangaroa on the horizon with white towers inside; one panel is broken. | A simple giant shape on the horizon is a goal nobody has to explain.
+c033 | place | tangaroa-dome-from-the-sea | The whole dome of Tangaroa on the horizon with white towers inside; one panel is broken; big arrows painted round its foot all point left. | A simple giant shape on the horizon is a goal nobody has to explain; the painted arrows lead on from there (to the way in, guess).
 c034 | light | island-in-pink-mist | A pink evening; a large island shows only as a shade in the mist, a crew mate with a shark head on the deck. | Mist that hides half of the goal makes players talk: "is that land?"
 c035 | character | crew-in-shark-heads | Four players with shark heads on and wooden spears stand under a wooden roof at night. | A silly trophy to wear turns the worst enemy into the best joke.
 c036 | late | warship-raft | A raft built like a huge grey warship, seen from the water. | The same square tiles can become something nobody planned.

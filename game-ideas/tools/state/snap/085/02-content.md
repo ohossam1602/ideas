@@ -12,13 +12,13 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Birch and pine island, autumn colours | since 2019-12-03 (style of Balboa) | bears, bees | honey, bee jars, seeds of birch and pine, flowers |
 | Desert island | since 2020-10-08 (style of Caravan Town) | mudhogs, screecher | goods of the large islands |
 | Story place | by its frequency | see section 2 | blueprints, notes, characters, next code |
-| Plane island ° | rare find at sea | - | crashed plane, pilot's cap, a hidden achievement (P122, P152) |
-| Boat island ° | rare find at sea (2019-04-25) | - | stranded boat, captain's hat, achievement "O Captain! My Captain!?" |
-| Secret rare island | "the secret rare island" of 2018-10-11 | - | may be the same as the plane island (guess) |
+| Plane island ° (players say plane island or crash island, P210, N928, translated) | rare find at sea, since January 2019 at the latest (P93) | - | crashed plane, pilot's cap, a hidden achievement (P122, P152) |
+| Boat island ° ("the new boat landmark", news 2019-05-22) | rare find at sea, new in April 2019 | - | stranded boat, captain's hat, achievement "O Captain! My Captain!?" |
+| Secret rare island | "the secret rare island" of 2018-10-11 | - | very likely the plane island: P93 saw a crashed plane in January 2019, when no other hidden island had been announced (guess) |
 | Trading post | on some large islands, open for use after the second story place (N623) | - | trader, see section 10 |
 | Sunken camps | on reefs (picture 023) | shark | boxes, mood |
 
-**How many patterns:** the news counts "10 New Small Islands" on 2019-12-03. Players count 5 to 10 patterns of small islands in all (N430, N504, N963), two per landscape after 1.0 (N435), and 3 to 4 kinds of large ones (N926). The full number was not found. Two hidden islands came on 2019-04-25 and one before; one player missed both after 35 islands (P862).
+**How many patterns:** the news counts "10 New Small Islands" on 2019-12-03. Players count 5 to 10 patterns of small islands in all (N430, N504, N963), two per landscape after 1.0 (N435), and 3 to 4 kinds of large ones (N926). The full number was not found. One hidden island, the boat, came on 2019-04-25 (the news speaks of two hidden new items, not islands); the plane is older, P93 tells of it in January 2019. Nothing leads to them: P862 missed both after 35 islands.
 
 ## 2. The eight story places in order
 
@@ -75,7 +75,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 - **Look:** a white city under a dome of six-sided panes, one broken (picture 033), with park, statue and flats (picture 013).
 - **Way:** in through the hull. A container puzzle like a sliding game in the hold (N945, N956), then the sewer with lurkers and a bigger rat (P356), then up into the streets.
 - **Task:** flats open with keycards; beaten butler bots drop some (P356). Rolls of electrician's tape lie at random places all over the city (N467, N945, P667), without a hint. French text calls the tape "cassettes", so players looked for the wrong thing (N240). A plantation is part of the way (N289). The goal is a control room above the city, called cockpit in the news of 2020-10-22; what is switched there was not found.
-- **Person:** a man with a red face is saved after he fell or jumped from the roof into the sea (N945).
+- **Person:** a man with a red face is saved at the end; he had been blown off the roof into the sea (N945).
 - **Finds:** strawberry seeds (N811 and P903: strawberries come from one story place only; that it is this one is a guess), banana, plants, cassettes, titanium.
 - **Achievement:** "Tangaroa Historian".
 
@@ -94,7 +94,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 - **Way:** on foot far too long, so find the snowmobile; it takes three people (picture 052).
 - **Task:** collect cables (N945), turn laser lines on discs so that they meet (P667, N442), start the reactor of the research station Selene (news, 2022-06-20), enter the weather station (news, 2022-06-22). Tunnels with scuttlers and titanium (news, 2022-06-29; P477).
 - **Trap:** a downed friend must be carried on foot; N945 walked 40 minutes around the ice.
-- **Finds:** advanced anchor, wind turbine, electric smelter; bunkers with loot, otherwise empty (N592).
+- **Finds:** advanced anchor (N579; N811 puts it on the last island, Utopia), wind turbine, electric smelter; bunkers with loot, otherwise empty (N592).
 
 ### 2.8 Utopia
 
@@ -133,7 +133,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Wool | llama | armour, backpack, bed; also good fodder for the recycler (N270, N628) |
 | Egg | clucker | healing salve, dishes |
 | Milk | goat | drink from the bucket, dishes |
-| Honeycomb → honey | beehive, bee places | biofuel, good healing salve, dishes |
+| Honeycomb → honey | beehive, bee places; honeycomb and glass make honey (P356), and the glass does not come back (N811) | biofuel, good healing salve, dishes |
 | Dirt | dirt spots in caves of large islands, with the shovel | grass plots |
 | Flowers in several colours | islands, own plots | paint, beehives |
 | Biofuel | refiner; finished cans in crates (P152) | engines, charger |
@@ -152,9 +152,9 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Spear | wood, metal | wood: 8 planks + 3 ropes, 15 stabs (N569, P225); metal: 6 planks, 2 ropes, 2 metal ingots, 1 bolt (picture 004), double damage |
 | Machete | one | about half more damage than the metal spear (N409 rates the three as 1, 2, 3); short reach (N837) |
 | Titanium sword | one | after the story (N579, N978) |
-| Bow | one | 2018-06-11, damage doubled 7.5 → 15 on 2018-06-29; about 30 shots (N127: ten shots cost a third) |
+| Bow | one | made of wood, bolts and a pair of old skis (news, 2018-06-11); damage doubled 7.5 → 15 on 2018-06-29; about 30 shots (N127: ten shots cost a third) |
 | Arrows | stone, metal, titanium | metal 150 % more damage than stone (2018-10-11); can be picked up again, also from dead animals (2020-10-22) |
-| Net launcher + net canister | one | for farm animals (2019-02-07) |
+| Net launcher + net canister | one | for farm animals (2019-02-07). Launcher: pipes, an old oil can, explosive powder (news); canister: explosive powder, stone, rope (P356) |
 | Fishing rod | wood, metal | wood: 6 planks + 8 ropes (N569), 8 to 10 fish; metal since 1.0 with better finds |
 | Paddle | one | - |
 | Shovel, shears, bucket | one each | 2019-02-07 |
@@ -165,12 +165,12 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Binoculars | one | do not show farther than the eye (N297, P225) |
 | Shark bait | one | from small fish |
 | Healing salve, good healing salve | two | egg (2019-02-07); honey (2020-02-14) |
-| Cup, bottle, canteen | plastic cup, plastic or glass bottle, canteen (1.0) | one full bottle = five cups (guess from N110 and N592) |
+| Cup, bottle, canteen | plastic cup, plastic or glass bottle, canteen (1.0) | one full bottle = five drinks (P210, 2020; N110 and N592 fit) |
 | Flippers | one | about 10 minutes (N875) |
 | Oxygen bottle | one | + 30 seconds of air, about 10 minutes of life (N875); a dive costs a tenth (N127) |
 | Headlight | normal, advanced (N559) | first from the Radio Tower; needs a battery, not to be charged at first (N323) |
-| Leather armour | head, body, legs (parts from general knowledge, guess) | about 30 % less damage (N409); useless to many (N980, P225) |
-| Backpack | leather, larger late one | + 5 slots (N169) |
+| Leather armour | shoes (P207); pads on shoulder, arm and knee and high boots are seen in pictures 002 and 012; the names of the parts were not found | leather and wool (news, 2019-02-07); about 30 % less damage (N409); useless to many (N980, P225) |
+| Backpack | leather, larger late one | leather and wool (news, 2019-02-07); + 5 slots (N169, P130); one lies free on a story island (N430), the large one is behind the last place (N579) |
 | Hats | shark head, warthog, bear, anglerfish and other heads, pilot's cap, captain's hat, others | only looks; some frame the view with teeth (picture 041, 048) |
 
 **Not found:** a full price list; exact life of the tools.
@@ -181,7 +181,7 @@ The game itself has no list that could be opened here, and no wiki could be read
 |---|---|---|---|
 | Research table | - | learn recipes | start |
 | Simple purifier | planks | one cup | start (73.5 % have the achievement) |
-| Better purifier | no fuel (N592; N858 calls it a solar still) | five cups = one bottle | glass, research |
+| Better purifier | no fuel (N592, P210; N858 calls it a solar still) | five cups = one bottle | glass, research |
 | Electric purifier | battery | sea water into the tank | chapter 2 |
 | Simple grill | planks | one thing | start (70.1 %) |
 | Better grill | planks | three places, big fish and meat | research |
@@ -189,17 +189,17 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Cooking pot | planks (P957 names an electric one too) | dishes from four things | 2018-10-11 |
 | Juicer | battery ("electric", P957) | smoothies | 1.0 |
 | Smelter | planks, one item | ore, glass, goo, powder | 5 dry bricks and more |
-| Electric smelter | battery | more at once (guess) | Temperance |
+| Electric smelter | battery | far better than the simple one (N907); that it melts more pieces at once is a guess | Temperance |
 | Receiver, antenna × 3 | battery | shows places | research |
 | Sail, streamer | - | wind | early |
 | Anchors | one-use, stationary, advanced | hold the raft | early, middle, Temperance |
-| Engine, engine controls, steering wheel | planks or biofuel | drive | Vasagatan and later |
+| Engine, engine controls, steering wheel | planks or biofuel | drive | wheel and engine: Vasagatan (P225); controls: a later story place, since June 2021 (P293, P944) |
 | Biofuel refiner, advanced refiner | honey and food | biofuel; the advanced one works by itself (N579) | 2019-12-03; 1.0 |
 | Fuel tank, fuel pipes | - | store and lead | 2019-12-03 |
 | Battery charger | biofuel | charge batteries | Caravan Town |
 | Wind turbine | wind | charges batteries | Temperance |
 | Water tank, water pipes | - | store and lead | 2020-10-08 |
-| Sprinkler | battery | waters 3 × 3 | 2019-04-25 |
+| Sprinkler | battery; sea water by hand, since 2020-10-08 also fresh water by pipe | makes the water fresh by itself (news, 2019-04-25), waters 3 × 3 | 2019-04-25 |
 | Recycler | battery (P957) | makes trash cubes, one item at a time | after place 2 |
 | Crop plots | small, medium, large | see farming | start and research |
 | Grass plot | dirt | food for animals | 2019-02-07 |
@@ -221,15 +221,15 @@ The game itself has no list that could be opened here, and no wiki could be read
 | Base | foundation (square, triangle), reinforced foundation, collection net |
 | Walls | wood wall, half wall, window, half window, door, gate (wood, thatch), fences of rope and wood |
 | Floors and roofs | floor, triangle floor, roof, inverted roof, corner pieces, slanted ceilings |
-| Supports | pillar, half pillar (1 plank + 1 nail since 2018-08-15) |
+| Supports | pillar, half pillar (1 plank + 1 nail since 2018-08-15), beam (P672, 2024) |
 | Ways up | stairs, ladder (2018-05-25), half ladder |
 | Materials | wood, thatch, solid wood (2021-06-21, dearer) |
 | Painting | brush on every side of a wall, floor or ceiling apart; 8 patterns; two colours at once; swatches; colours made from flowers; light and dark grey since 2020-10-08 |
-| Decorations | "over 65 new decorations" on 2021-06-21: sofas, bathtubs, beds, candelabras, paintings, cupboards, trash cans; seen in pictures: armchairs, clay fireplace, stone hearth, rugs, curtains, string lights, lanterns, glow jars, plants, bookshelves, piano, cassette radio, toy robots, rubber duck, waving cat, shelf, dining table, signs |
+| Decorations | "over 65 new decorations" on 2021-06-21: sofas, bathtubs, beds, candelabras, paintings, cupboards, trash cans; seen in pictures: armchairs, clay fireplace, stone hearth, rugs, curtains, string lights, lanterns, glow jars, plants, bookshelves, piano, cassette radio, toy robots, rubber duck, waving cat, shelf, dining table, signs; name tag, 2019-02-07 (news; animals can be given names, P284, P831; the tag can hang under a ceiling, P225) |
 | Joke and pride pieces | trophy boards for heads, golden robot and sliding bridge for coins (P883), fireworks (P356, P631), 4 tiki poles of several pieces, 8 paintings of the makers (N926) |
 | How to get them | parcels from metal detector, barrels, crates; trader; vending machines; treasure |
 
-The waving cat and the tiki poles are plain decoration without any effect. As luck charms and idols they are **"not for ours"**; a clean replacement is a wooden sea bird, a model boat or a painted buoy.
+The waving cat, the tiki poles and the dreamcatcher (picture 072) are plain decoration; no source names any effect. As luck charms and idols they are **"not for ours"**; a clean replacement is a wooden sea bird, a model boat or a painted buoy.
 
 ## 7. Food, drink, crops and fish
 
@@ -248,9 +248,9 @@ The waving cat and the tiki poles are plain decoration without any effect. As lu
 | Honey, milk, egg | farm | dishes |
 | Fish | rod | see below |
 
-**Fish named in the sources:** herring (P33), mackerel (P41), salmon (N551, P623), catfish (N207). In March 2020 there were six kinds, two of them big enough for three bites (P210). The rod also brings scrap things, boots, toys and trophies. Small fish go on the simple grill, big ones (catfish, salmon) need the better grill and give three bites (N127, P210). One more kind bites only on bait from the trader and is money (N623). Salmon in slices from the grill gives about twice as much as raw (N551). **Completeness:** four of at least six names; the full list was not found.
+**Fish named in the sources:** herring (P33), mackerel (P41), salmon (N256, N551, P623), catfish (N17, N207, N256); P254 speaks of tiny sardines, which may be the herring. In March 2020 there were six kinds, two of them big enough for three bites (P210). The rod also brings scrap things, boots, toys and trophies. Small fish go on the simple grill, big ones (catfish, salmon) need the better grill and give three bites (N127, P210). One more kind bites only on bait from the trader and is money (N623). Salmon in slices from the grill gives about twice as much as raw (N551). **Completeness:** four of at least six names; the full list was not found.
 
-**Dishes:** 11 recipes came on 2018-10-11, more later, most rebalanced on 2022-06-29. Named: fish stew (N100), coconut chicken (N859), candied fruit ° (P225 calls it the most useful), shark dish ° (P517 jokes of fin soup), a dish that removes the death loss (N901). Smoothies since 1.0. The full list was not found; a search shows that guides exist (*Raft: Cooking Pot Recipes List*, title only).
+**Dishes:** 11 recipes came on 2018-10-11, more later, most rebalanced on 2022-06-29. Named: fish stew (N100; fish soup in P87, P268), coconut chicken (N859), a smoothie from the puffer fish (P618, perhaps a joke), candied fruit ° (P225 calls it the most useful; P831 names it too), shark steak ° (P831; P517 jokes of fin soup), a dish that removes the death loss (N901). Smoothies since 1.0. The full list was not found; a search shows that guides exist (*Raft: Cooking Pot Recipes List*, title only).
 
 **Not for ours:** meat of warthog and mudhog (pigs) on the grill and pig leather and heads as reward. Clean replacement: deer, goat or antelope with the same behaviour. The smoothies and all other dishes named are without alcohol.
 
@@ -276,9 +276,9 @@ Health values are mostly not known; the table shows hits as counted by players, 
 | Polar bear | a bit more than bear | - | head |
 | Scuttler | few | bite | not found |
 | Hyena | many come | hold and drag | not found |
-| Alpha hyena | some dozen machete hits (N950) | poison pools | not found |
+| Alpha hyena | some dozen machete hits (N950); dies by a wooden spear too (N165) | poison pools | not found |
 
-**Farm animals:** llama, goat, clucker, each in three coat colours, one or two of them rare (six rare skins in all, news 2019-02-07; P225). Collecting all is a goal of its own (P377).
+**Farm animals:** llama, goat, clucker, each in three coat colours, one or two of them rare (six rare skins in all, news 2019-02-07; P225). Collecting all is a goal of its own (P377). Since 2019-12-03 animals and beasts come in different sizes (news); N957 met a bear about 10 % bigger that was also faster and could not be shaken off.
 
 **Only scenery:** dolphins, whale, sea turtle, rays, fish schools, glowing jellyfish.
 
@@ -310,7 +310,7 @@ A second purse are the **coins in story places** for vending machines: few per p
 
 ## 11. Achievements
 
-104 in all; the saved page shows 26 with names, 16 are hidden (P871). Share = part of all owners on 2026-12-25.
+104 in all; the saved page shows 26 with names. 16 are hidden by P871; the page heads its open list with 85, which would leave 19. Share = part of all owners on 2026-12-25.
 
 | Achievement | Task | Share |
 |---|---|---|
@@ -345,11 +345,11 @@ A second purse are the **coins in story places** for vending machines: few per p
 
 **Known only by their task (reviews):** survive 365 days (P653, P871); hook 5,000 items (N488, P625); kill 50 of nearly each enemy: warthogs (N270), screechers (N897), anglerfish (N878); build 1,000 foundations (N897); destroy 100 foundations and paint 1,000 times (N488); all four tikis (N270, N601); all paintings (N270, P653); find the plane (hidden, P122); be hit by the bomb on the ship (N250); kill Mama Bear (P222); kill the rhino shark (news, 2022-06-22); finish the story: about 14 % have it (N956, 2026; N937 says under 15 %).
 
-**What the shares say:** 72.6 % reach a large island, 42 % kill a first lurker on the ship, about 14 % see the end. More than half of all owners never set foot on the second story place, as far as the lurker number shows it.
+**What the shares say:** 72.6 % reach a large island, 42 % kill a first lurker on the ship, about 14 % see the end. So at least 42 % have come as far as the second story place; how many went there without killing a rat is not known, because on Peaceful they do not attack (news, 2018-11-08; P653).
 
-**Counting:** P306, P577 and P602 say the group shares achievement progress; N430 (June 2022) says only the one who acts gets it. A fix of 2022-06-22 ("Only host got achievement for killing Rhino Shark") shows that it was not always even. Creative does not count. Progress of some starts only after a certain craft (P653).
+**Counting:** P306, P577, P602 and P948 (August 2026: most of them) say the group shares achievement progress; N430 (June 2022) says only the one who acts gets it, and P779 (January 2025) got hardly any beside two friends who got theirs. A fix of 2022-06-22 ("Only host got achievement for killing Rhino Shark") shows that it was not always even. Creative does not count. Progress of some starts only after a certain craft (P653).
 
-**Missing:** 72 of 104 names; 16 are hidden.
+**Missing:** 72 of 104 names; 16 (P871) or 19 (saved page) are hidden.
 
 ## 12. What each update changed
 
@@ -363,17 +363,19 @@ A second purse are the **coins in story places** for vending machines: few per p
 | 2018-06-29 | 1.03 | stone axe, crouching, world password | shark back after 100 s (was 60); bow damage 15; less loss in sleep |
 | 2018-07-26 | 5 | triangle and diagonal parts, quick building, leave without saving | shark back after 180 s |
 | 2018-08-15 | 6 | autosave every 10 min | nets hold 10; more seeds |
-| 2018-10-11 | Large Islands | large islands, screecher, puffer, cooking pot, 11 recipes, chat, metal arrow, stones, mode against seasickness | rain waters plots |
+| 2018-10-11 | Large Islands | large islands, "the secret rare island" (very likely the plane, guess), screecher, puffer, cooking pot, 11 recipes, chat, metal arrow, stones, mode against seasickness | rain waters plots |
 | 2018-11-08 | Game Modes | Peaceful, new Hard, third person, noclip | reinforced tiles safe for good; fall damage |
 | 2019-02-07 | Domesticated (9) | llama, goat, clucker, warthog, net launcher, armour, backpack, salve | gulls drop no eggs |
-| 2019-04-25 | 9.04 | sprinkler, radio, captain's hat, two hidden finds, five weathers | faster big rafts |
+| 2019-04-25 | 9.04 | sprinkler, radio, captain's hat, the boat island, two hidden items, five weathers | faster big rafts |
 | 2019-12-03 | First Chapter (10) | Vasagatan, Balboa, new Radio Tower, receiver with frequencies, wheel, engines, biofuel, machete, headlight, notebook, 10 small islands | blueprints learn by themselves; fog gone; new save system |
 | 2020-02-14 | Beehive (11) | bees, honey, good salve | honey made from combs |
 | 2020-10-08 | Second Chapter (12) | Caravan Town, Tangaroa, charger, zipline, water system, metal detector, titanium, large storage, cassettes, piano, banana, strawberry | animals no longer starve (10-22); chests moved under ground, less debris (N149) |
-| 2021-06-21 | Renovation (13) | solid wood, 65 decorations, patterns, two-colour paint | sides painted apart; change material with the hammer (06-24) |
+| 2021-06-21 | Renovation (13) | solid wood, 65 decorations, patterns, two-colour paint, one lever for all engines (P293), more sea animals (title only: *Raft's Renovation Update Adds More Building Blocks, Decorations, And Ocean Wildlife*; the saved post is cut before that point) | sides painted apart; change material with the hammer (06-24) |
 | 2022-06-20 | 1.0 Final Chapter | Varuna Point, Temperance, Utopia, six playable people, voices, trade, recycler, juicer, fridge, canteen, wind turbine, electric machines | story rewritten; offline first blocked, allowed on 06-22; recipes rebalanced 06-29; boss shark moves on by itself 07-07 |
 | 2022-12-22 | 1.09 | - | network code made safe |
 | 2024-12-04 | 1.1 beta, consoles | cross-play, controller, voice chat | - |
+| 2025-02-25 | 1.1.02 beta | - | only faults mended |
+| 2026-02-10 | 1.1.08 beta | more voice chat options | faults mended; hunt for "error 63" |
 | 2026-03-10 | 1.1 for all | the same on the main branch | old version stays as branch "1.09_precrossplayupdate" |
 | 2026-03-12 | 1.1.01 | - | voice chat off by default for new users |
 | early 2027 | The Deep | "Let the diving bell submerse you"; sunken ruins, puzzles, tales | only announced |

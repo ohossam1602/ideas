@@ -44,7 +44,7 @@
 **How often:** about 77 of 999.
 **Why:** the values are made for four people who share the work; a single player has no hand free (N110, N483, N728).
 **Quotes:** "Honestly, why do they make games where you're hungry/thirsty so fast?" (N510). Counted figures stand in `01-gameplay.md`, section 2.
-**A hole in the balance:** death fills the bars to about half, so being eaten is quicker than cooking. P238 (2020) recommends it, N17 played its start that way with everything stored in chests, and N174, P35 and P152 die on purpose too. In a crew, N551 tells of letting one starve, carrying them to the bed and starting again. When dying is the cheapest meal, the need is no game any more.
+**A hole in the balance:** death fills the bars to about half, so being eaten is quicker than cooking. P238 (2020) recommends it, N17 played its start that way with everything stored in chests, and N174, P35, P152 and P226 die on purpose too; P226 (2020) calls it a part of the game. In a crew, N551 tells of letting one starve, carrying them to the bed and starting again. When dying is the cheapest meal, the need is no game any more.
 **Newest state:** a little gentler since 2018-11-08; many advise Easy (P512, P827, P847).
 **For a new game:** need should set the rhythm of a day, not of a minute, and scale with the number of players.
 
@@ -52,7 +52,7 @@
 
 **What exactly:** the raft disappears, people fall through islands, items for the story are not given, saves are lost.
 **How often:** about 70 of 999.
-**Why:** the world is made and removed around a moving base; if one step fails, home is gone (N150, N234, N444, N497).
+**Why:** the world is made and removed around a moving base; if one step fails, home is gone (N150, N234, N444, N497). P577, P507 and N767 also call a raft that drifted away the end, but who dies wakes on it again (P67, P152, P226, N615; `01-gameplay.md`, section 1).
 **Quotes:** "I've started 4 different worlds and in every single one either my raft just magically disappears or the island I am on does." (N234).
 **For a new game:** the home must be the one thing that can never be lost by a fault: keep three old states and a button that brings the raft back.
 

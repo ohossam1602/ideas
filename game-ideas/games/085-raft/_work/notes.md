@@ -1,6 +1,6 @@
 # Notes, 085 Raft
 
-State 2026-12-29: ALL DONE, first repair done too (10 gaps of checks/085-1.md, 40 rows, small things). News, all 1,992 reviews, 72 pictures and the 13 files are finished; gm check shows no gap, gm quotes all found.
+State 2026-12-29: ALL DONE, second repair done as well (4 gaps of checks/085-2.md, see its section Repaired); first repair done too (10 gaps of checks/085-1.md, 40 rows, small things). News, all 1,992 reviews, 72 pictures and the 13 files are finished; gm check shows no gap, gm quotes all found.
 
 ## Problems and blockers
 - Websites can't be opened from this computer (network refusal). Only Steam facts, news, reviews and candidate pictures that were saved. No wiki, no press, no PCGamingWiki.
@@ -19,6 +19,10 @@ State 2026-12-29: ALL DONE, first repair done too (10 gaps of checks/085-1.md, 4
 - Searched the reviews again for the places with "not found", "guess" and °, in several languages. Settled: bottle = five drinks (P210), shoes and pads of the armour (P207, pictures 002, 012), more fish and dishes named. Still open: radio's battery, sound under water, key for crouching, pointing and chat, hinge, loot of scuttler and hyena, names of the later people, relay stations, price of the hammer.
 - The search tool shows titles only; two more searches in the repair (13 in all).
 - In a first draft of 08 one sentence stood in quotation marks that nobody had said; the quote test found it and it was replaced by a real one.
+- Second repair (2026-12-29): `gm reviews` prints only the first 2,500 signs of a review; the passages of long ones (P152, N903, P284, N17) stand further back. `_work/tmp/ctx.py NUMBER "words"` shows them from raw.jsonl.
+- Raft drifted away: players disagree. End of the world: P577, P507, N151, N390, N767, P992. Won back by dying: P67, P152, P226, P262, N615. Both sides are given. Nobody tells whether "Unstuck" reaches a raft that is far away.
+- P355 names the battery charger among the machines after the last mission of chapter 2, P152 found its jumper cables in Caravan Town: both told, not settled. Place of the metal detector still open.
+- News post of 2020-11-27 is saved cut in the middle of the answer about new music, so the music producer's name is missing.
 
 ## Store and Steam facts (store.md, read 2026-12-25)
 Raft; dev Redbeet Interactive; publisher Axolot Games; store date Jun 20 2022 (= 1.0); early access 2018-05-23/24; $19.99, then 13.39 on sale; Windows only on Steam; Adventure/Indie/Simulation; single, multi, co-op, online co-op, cloud, family sharing; 327,106 recommendations; 104 achievements; languages 12: English (full audio), French, Italian, German, Spanish, Japanese, Korean, Polish, Port-BR, Russian, Simpl. Chinese, Swedish. 6,851 players in game 2026-12-25 00:29. Reviews all 355,674 pos / 27,011 neg = 93%. Min: i5 2.6GHz, 6GB, GTX 700, DX11, 10GB, internet; rec i5-6600 3.3GHz, 8GB, GTX 1050.

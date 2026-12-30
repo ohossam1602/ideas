@@ -80,7 +80,7 @@
 
 **What exactly:** few, soft pieces that come out of silence; wood, wind and waves.
 **How often:** about 70 of 993.
-**Why:** they fit the slow work and never push (P507, P577, P635).
+**Why:** they fit the slow work and never push (P507, P577, P635), and the sounds tell at once what happens around the raft (P748; others miss the bite, see 09-21).
 **Quotes:** "The music just relaxes you even though a shark is eating your sail!" (P635). "But the biggest standout has to be the music." (P507).
 **For a new game:** see `06-sound-and-music.md`.
 

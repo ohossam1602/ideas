@@ -35,7 +35,7 @@ The rows are pieced together from the news, few sentences of players and the loo
 - His reason, as players understood it: he is angry that luxury flats are used as homes and farms (P473). N559 could not say what he wanted beyond ruling over the poor.
 - You go through his traps: hoses, holes with beetles, gears, the jump course, stacked boxes under attack. He throws firebombs and talks all the time.
 - He sends his strongest hyena, shining with poison. You beat it.
-- He runs up the highest tower, trips over a wire with small flags or lamps and falls (N598). He lives (N956). You take the prison key.
+- He runs up the highest tower, trips and gets caught in a wire or a string of lamps or flags (N598). N956 has him jump down and live. You take the prison key.
 - You open the prison. A drawn film follows: Utopia is free, the people thank you, there is hope for the rest of the world (N598, N636).
 - Then you stand in the town with them. You can talk to each one, they give or leave food, and they tell what happened (N598, N950). Olof sits in a cage in the street (P467, N944, N956).
 - The sea is open again; the game goes on without an aim.

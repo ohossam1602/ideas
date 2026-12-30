@@ -10,7 +10,8 @@ Rules are told in their newest known form. Where an update changed one, the olde
 | Goal of the story | Follow radio frequencies from place to place, find out what happened, reach and free Utopia |
 | Winning | The story ends with a drawn film scene in Utopia; after it the same world goes on without limit (N598, N968). No new game plus (P827) |
 | Losing a life | Health at zero: you lie on the ground. What it costs depends on the mode (section 3) |
-| Losing a world | The last foundation tile is eaten, or the raft drifts away while you are on land. A second raft can't be built (P577, P98, N151, P507). On Hard also when everyone is down (N294, P957) |
+| Losing a world | The last foundation tile is eaten: a second raft can't be built (P577, P98, N151, P507), and nothing says that the game is over (P98, N390); you only wake and die again and again (P98, 2019). On Hard also when everyone is down (N294, P957) |
+| A raft that has drifted away | While you are on land without an anchor, or after the shark has eaten the anchor. P577, P507, N151, N390, N767 and P992 call it the end of the world. But it can be won back: who dies wakes on the raft, at the price of the mode (P67, P152, P226, P262, N615, from 2018 to 2023); only alone on Hard death is itself the end (section 17). "Unstuck" also puts people back on the raft (N495, N172), but nobody tells it of a raft that is far away |
 | Score, ranks, time limits | none found (news and reviews searched) |
 
 ## 2. The needs of the body
@@ -26,7 +27,7 @@ Three bars stand at the lower left: thirst, hunger, health. A dial for air appea
 | Air | Under water only; short, one ore dive takes most of it (N485) | Come up. The oxygen bottle gives about 30 seconds more (N875) and wears out | Health falls |
 | Sleep | No bar. Nobody must sleep (P499) | Bed or hammock skips the night, heals faster (N918) and sets the place where you wake after death | Sleeping costs food and water (N809); the loss was cut on 2018-06-29 |
 
-Sea water can be drunk but does harm (P968 died of it; the exact loss was not found); it is fresh only after a purifier. Food never rots (N137). There is no illness and no cold, not even on the snow island (P207; notes searched).
+Sea water can be drunk but does harm (P968 died of it; the exact loss was not found); it is fresh only after a purifier. Food never rots (N137). There is no illness (N137, 2019), not even from getting wet (P207, 2020), and the body feels neither cold nor heat nor sun (P127, 2019). These three are older than the snow island of 2022; no review and no post names cold as a danger there (searched, not proven).
 
 **How far the modes differ:** the makers balance hunger and thirst by mode. One player measured 26 minutes between Easy and Hard for the time you live without food and water (N251). N886 (January 2026) had to eat or drink about every one and a half minutes on the high modes. On 2018-11-08 the fall was made a little gentler for all.
 
@@ -102,7 +103,7 @@ The makers call it Bruce (news, 2018-07-26 and later). It is there from the firs
 | Driving it off | Three to four stabs with the spear; the tile is damaged and can be repaired with the hammer for one or two planks (P356, N728) |
 | Bites you | As soon as you are in the water near the raft. Three bites on Normal |
 | Parry | Wait until it opens its mouth right in front of you, stab: it takes damage, turns away and you take none (P132, P189, P356). With practice three to five stabs in a row |
-| Killing it | Wooden spear about 30 stabs (two spears), metal spear 15, machete 8 (P225, 2020). A bow from above works, but the shark dives deeper when hit (2018-06-11); arrows into the open mouth are stronger (N518) |
+| Killing it | Wooden spear about 30 stabs (two spears), metal spear 15, machete 8 (P225, 2020). A bow from above works, but the shark dives deeper when hit (2018-06-11); by N518 (2022) arrows hurt it only in the open mouth, not from the side, and it takes about ten metal ones; N85 (2019) needed 15 to 17 stone ones, shot as the mouth opened. An arrow in the face normally stuns it (N940) |
 | Loot | 1 head (hat, trophy, or fuel) and about 4 steaks |
 | Coming back | 180 seconds after its death (since 2018-07-26; before 100, at first 60 seconds). Players still measure one to four minutes (N274, P225). N804: leaving part of the body uncollected makes it wait longer |
 | Shark bait | Made with small fish; thrown into the water it keeps the shark busy for about a minute (N104, N728). N728 saw it mostly ignored. Laid beside a raft that lies still it is never used up, so the shark can be stabbed there again and again (P606, 2023; P207 did the same on Hard in 2020) |
@@ -152,13 +153,13 @@ What they drop and how much they can take stands in `02-content.md`.
 | Advanced anchor | Made with titanium; can be dropped from the engine controls | blueprint from Temperance, the second-to-last place (N579; N811 puts it on the last island); taller than one floor (N987) |
 | Engine | Pushes the raft where it points; forward and back, so wrong ways can be undone | Eats planks at about one in ten seconds (N149) or biofuel; each is switched on by hand until the engine controls |
 | Steering wheel | Turns the engines, not the raft: without a running engine it does nothing | blueprint from Vasagatan (P225) |
-| Engine controls | One lever for all engines from afar (P816, P944); it came with the Renovation update of June 2021 (P293, note of July 2021). Before, each engine was switched on by hand (P207 and P225, 2020) | blueprint behind a story place, after wheel and engine, before the advanced anchor (P944); no light on it tells whether the engines run (P428) |
+| Engine controls | One lever for all engines from afar (P816, P944); it came with the Renovation update of June 2021 (P293, note of July 2021). Before, each engine was switched on by hand (P207 and P225, 2020; asked about it, the makers wrote on 2020-11-27 that they would probably add a switch if they found a good-looking way) | blueprint behind a story place, after wheel and engine, before the advanced anchor (P944); no light on it tells whether the engines run (P428) |
 
 **Engine rule.** One engine carries 100 foundation tiles; at 1 to 99 it is fast, at 100 slow, at 101 it stands still. Nets and upper floors do not count, only foundations that touch the water (P225, 2020; N297). P207 counted 50 tiles for one engine in March 2020. Since 2019-12-06 the engine itself shows how many foundations it can carry. Two engines set against each other cancel out (N718). An engine is 2 × 3 fields with the wheel over the water.
 
-**Anchoring.** Without an anchor the raft drifts on while you are on the island. Far enough away, the island vanishes, or the raft is lost. The distance is measured from the first four tiles of the raft (P370). If the shark eats the tile with the anchor, the raft goes (N151). Around 2019 most small islands got a bay in which the raft stays by itself (N127).
+**Anchoring.** Without an anchor the raft drifts on while you are on the island. Far enough away, the island vanishes, or the raft is out of reach. The game does not bring it back by itself (P356); dying does take you back to it (section 1). The distance is measured from the first four tiles of the raft (P370). If the shark eats the tile with the anchor, the raft goes (N151). Around 2019 most small islands got a bay in which the raft stays by itself (N127).
 
-**Getting stuck.** Rafts can be wedged under a cliff or on a stone (N342, N664, N881, N926). Paddle, reverse engine, or load again. The "Unstuck" button in the pause menu moves only the person, not the raft (N921).
+**Getting stuck.** Rafts can be wedged under a cliff or on a stone (N342, N664, N881, N926). Paddle, reverse engine, or load again. The "Unstuck" button in the pause menu moves only the person, not the raft (N921); P799 even found the raft under the island after using it and had to give the world up.
 
 ## 9. Building
 
@@ -196,7 +197,7 @@ Only one code number stands in the reviews: 7470 (N774), without the name of the
 |---|---|
 | Making | About a dozen hand-made patterns (P507), placed around the raft as it moves; players count 5 to 10 (N430, N504, N963) |
 | Leaving | When you are far away an island is taken out; it may come back filled later (N489). P356: after about one hour |
-| Enemies | Killed ones stay dead until you sail away, but bears and sharks return (P737) |
+| Enemies | On large islands killed ones stay dead until you sail away; bears and sharks return (P737). In story places some come back fast: the lurkers of the ship at every stair (N977, N467), certain others before you are up the hill (N903, 2026). N497 and N885 tell of enemies back at once or soon and name no place. Anglerfish do not come back until you load again (N903, P653) |
 | Coins in story places | Come back when you go 1,000 metres or more away (P653, N990) |
 | Trees | Only palms and mango trees can be cut, on large islands only the bent ones (N491); not the birch and pine forest of Balboa, but the decorative trees of one later story place (N559) |
 | Sand and clay | Only under water, never from the beach (N491, N878) |
@@ -243,7 +244,7 @@ Only one code number stands in the reviews: 7470 (N774), without the name of the
 
 ## 14. Machines and power
 
-Fuel is planks at first. Then come **batteries** (in receiver, sprinkler, electric machines); they run flat. The **battery charger** (from Caravan Town) burns biofuel. The **biofuel refiner** makes biofuel from honey and raw food (also heads, potatoes, coconuts, mushrooms), stored in the **fuel tank** and led by pipes to engines and charger. The **wind turbine** (from Temperance, N811) fills batteries without fuel. There are no wires (N811). Water works the same way: **electric purifier → water tank → pipes → sprinklers**. When all of this stands, only new batteries and the harvest are left (N579).
+Fuel is planks at first. Then come **batteries** (in receiver, sprinkler, electric machines); they run flat, and how full one is shows only when you take it out into the bag (N230, 2020; N979, 2026). The **battery charger** (from Caravan Town) burns biofuel. The **biofuel refiner** makes biofuel from honey and raw food (also heads, potatoes, coconuts, mushrooms), stored in the **fuel tank** and led by pipes to engines and charger. The **wind turbine** (from Temperance, N811) fills batteries without fuel. There are no wires (N811). Water works the same way: **electric purifier → water tank → pipes → sprinklers**. When all of this stands, only new batteries and the harvest are left (N579).
 
 Furnaces take one item at a time (N169, N638), so players build four to seven (P356). The electric smelter came with the last chapter and stands behind Temperance (N907).
 
@@ -267,7 +268,7 @@ Left button hits, there is one move per weapon and no block. Reach is short, so 
 | Zipline | with the tool; Space jumps off |
 | Snowmobile | Temperance only, up to three people (picture 052) |
 | Lifts | in story places; doors and lifts can differ between host and guest (N495) |
-| Down | Without friends a button frees you; with friends you wait to be carried. "Unstuck" in the menu asks first and also works while you lie on the ground (2020-10-22) |
+| Down | Without friends a button frees you; with friends you wait to be carried. "Unstuck" in the menu asks first and also works while you lie on the ground (2020-10-22). It puts you back on the raft (N495), on Balboa on one fixed beach (N977, P356). Who was down stays down there and still has to be carried (N172 on Hard, 2019; P356) |
 
 ## 17. Death
 
@@ -275,9 +276,9 @@ Left button hits, there is one move per weapon and no block. Reach is short, so 
 |---|---|---|
 | Peaceful, Easy | wake in bed or on the raft, things stay | the same, or be carried |
 | Normal | wake up; about two thirds of all things gone (picked at random), tools damaged (N485, P520, N726) | a friend carries you to a bed: nothing is lost (N485) |
-| Hard | end, unless a friend joins (N321, N485) | carried to a bed; when all are down the world is over |
+| Hard | end, unless a friend joins (N321, N485). N250 (2020) lost the whole save by dying alone and does not name the mode | carried to a bed; when all are down the world is over |
 
-You can't fetch lost things; they are deleted (N728). You wake with hunger, thirst and health about half full (P238, 2020; N1, 2018, says half or less). So some die on purpose: as a free meal (P238, N174, and N17, who first puts everything into chests) or as the quick way home (P35 on Easy, P152). The game saves right after death, so an old state does not help unless you left without saving (N104, N329). Carrying takes both hands: no snowmobile, no fight (N945).
+You can't fetch lost things; they are deleted (N728). You wake with hunger, thirst and health about half full (P238, 2020; N1, 2018, says half or less). So some die on purpose: as a free meal (P238, N174, and N17, who first puts everything into chests) or as the quick way home (P35 on Easy; P67, P152, P226 and N615 when the raft is gone from sight). The game saves right after death, so an old state does not help unless you left without saving (N104, N329). Carrying takes both hands: no snowmobile, no fight (N945).
 
 ## 18. Time and weather
 
@@ -308,7 +309,7 @@ Put together from P225, P356, P377, P57 and N903; times are rough.
 3. **2:00.** Leaves become rope, with them comes the building hammer (its exact parts were not found): the first new tile. The deck gets one row wider.
 4. **3:00.** The shark bites. Without a spear you can only watch a tile go. Wooden spear: 8 planks and 3 ropes (N569).
 5. **4:00.** The thirst bar is the first worry: simple purifier, cup, sea water, planks. Then the simple grill and a fishing rod.
-6. **5:00.** The first small island comes in sight (P225: after three to five minutes). Whoever jumps off without an anchor can lose raft and world (P507).
+6. **5:00.** The first small island comes in sight (P225: after three to five minutes). Whoever jumps off without an anchor can lose the raft. P507 lost the world that way; others got back to theirs by dying (P152, P226, N615).
 7. **6:00.** Paddle the raft against the shore or throw the one-use anchor. Stone axe: a palm gives planks, leaves and coconuts. Flowers, watermelon and pineapple stand around.
 8. **8:00.** Below the shore lie sand, clay, scrap, stone and ore; the shark waits there. Bait or a quick dive.
 9. **11:00.** Back on deck: small plot with potatoes, a gull lands on it at once.

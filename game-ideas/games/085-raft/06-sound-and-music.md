@@ -4,7 +4,7 @@ No sound could be played for this manual. Everything here comes from reviews, ne
 
 ## 1. In short
 
-Long quiet with waves, wind and wood; now and then a soft piece of music; sharp sounds for danger. Around 70 of 993 good reviews praise music or sound, and very few bad ones attack it (N329, N694 are two).
+Long quiet with waves, wind and wood; now and then a soft piece of music; sharp sounds for danger. Around 70 of 993 good reviews praise music or sound, and very few bad ones attack it (N329, N694 and, in 2018, N17 are three).
 
 ## 2. Music
 
@@ -61,4 +61,4 @@ In-game voice chat came with 1.1 (beta 2024-12-04, all 2026-03-10). It started b
 5. Cassettes as finds are a cheap, loved reward.
 6. Voice every note only if there is money for even quality; else let the text speak.
 
-**Not found:** composer's name, number and titles of all tracks, list of all cassettes, sound options in detail (news, store and reviews searched).
+**Not found:** composer's name (a post of 2020-11-27 says yes to new music and speaks of a music producer, but the saved text is cut there), number and titles of all tracks, list of all cassettes, sound options in detail (news, store and reviews searched).

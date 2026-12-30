@@ -44,6 +44,7 @@
 **How often:** about 77 of 999.
 **Why:** the values are made for four people who share the work; a single player has no hand free (N110, N483, N728).
 **Quotes:** "Honestly, why do they make games where you're hungry/thirsty so fast?" (N510). Counted figures stand in `01-gameplay.md`, section 2.
+**A hole in the balance:** death fills the bars to about half, so being eaten is quicker than cooking. P238 (2020) recommends it, N17 played its start that way with everything stored in chests, and N174, P35 and P152 die on purpose too. In a crew, N551 tells of letting one starve, carrying them to the bed and starting again. When dying is the cheapest meal, the need is no game any more.
 **Newest state:** a little gentler since 2018-11-08; many advise Easy (P512, P827, P847).
 **For a new game:** need should set the rhythm of a day, not of a minute, and scale with the number of players.
 
@@ -67,7 +68,7 @@
 
 **What exactly:** on Normal most of the bag is deleted and tools are damaged; nothing lies where you fell; the game saves at once.
 **How often:** about 53 of 999, nearly all from players who are alone.
-**Why:** friends can carry you to bed and nobody loses anything, a single player pays the full price (N229, N485, N726).
+**Why:** friends can carry you to bed and nobody loses anything, a single player pays the full price (N229, N485, N726). Whoever stores the bag in a chest first pays almost nothing and even gains food and water (see point 5).
 **Quotes:** "death penalty is a scam on normal difficulty, while claiming it will take 2/3 of your inventory in reality it takes 80-90% and degrades all your tools to red." (N518).
 **For a new game:** leave a bag at the place, or bring the hero home with everything but the time.
 
@@ -171,11 +172,21 @@
 | Wrong or tiny translations | 4 | N240, N295, N623 |
 | Seasick | 8 | N115, N707, N761, N829 |
 | Slow, hot, crashes | 30 | N11, N185, N292, N509, N874 |
-| No controller before 2026 | 4 | N218, N514, N868 |
+| No controller before 2026 | 3, and P232, P346, P576 among the good ones | N218, N514, N868 |
 | Safety hole in the network code (mended 2022-12-22) | 3 | N531, N534, N539 |
 | Offline play blocked at 1.0 (mended two days later) | 3 | N428, N438, N507 |
 | Settings forgotten at each start | 3 | N798, N868, N901 |
 | Voice chat on by default, bad sound in Bluetooth headsets (changed 2026-03-12 for new users) | 2 | N921, N956 |
+
+### 21. The bite that nobody hears
+
+**What exactly:** the shark's attack on the raft is told by a sound alone; nothing on the screen shows it. Whoever turns the back, lives on a long raft, runs the engine or plays without sound finds tiles and machines gone.
+**How often:** 8 of 999 (N17, N51, N313, N387, N458, N718, N728, N809), from 2018 to 2025, and P35 among the good reviews.
+**Why:** the sound is too soft (P35), is easily taken for full nets (N458), is nearly silent behind you (N809), does not reach over a raft more than about 15 tiles long (N728) and is sometimes missing (N718); N17 lost a whole engine to it in the noise. It shuts out people who hear badly (N387), and those who, like N51 with a disability, can't play with the sound on or must choose between the game and the voices of their friends.
+**Quotes:** "you have strictly no other way to know that the shark is attacking" (N51). "No visual alerts at all." (N387).
+**Not everybody:** P748 praises that the sounds tell quickly what happens around the raft.
+**Newest state:** told last in June 2025 (N809); no sign on the screen is named in the 81 saved posts (the long ones are cut).
+**For a new game:** no danger may speak to one sense only; see 11, improvement 22.
 
 ## Updates that made it worse for some
 

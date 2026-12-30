@@ -14,7 +14,7 @@ Stylised, clean, a little chunky. Surfaces are painted with few details, the big
 | One silhouette, one colour per machine | `009-workshop-raft-from-the-side.jpg`: red grill, fuel tank with pipes, water tank, engine wheel | A crowded deck stays readable |
 | Warm wood against cold water | `001-looking-out-from-the-deck.jpg`, `022-evening-chores-on-deck.jpg` | Home is warm, danger is blue |
 | Colour marks value | reef in `020-small-island-and-coral-reef.jpg`, glowing shell in `023-sunken-camp-tent.jpg` | The eye finds resources without markers |
-| Big shapes at the horizon | dome `033-tangaroa-dome-from-the-sea.jpg`, tower `071-radio-tower-at-pink-sunrise.jpg` | Goals need no arrow |
+| Big shapes at the horizon | dome `033-tangaroa-dome-from-the-sea.jpg`, tower `071-radio-tower-at-pink-sunrise.jpg` | Goals need no marker on the screen; where a hint is needed it is painted on the thing itself, like the big arrows round the foot of the dome, which all point left (to the way in, guess) |
 | A holiday gone wrong | sunbeds and a rat `021-lurker-jumps-on-the-yacht-deck.jpg` | Horror without blood |
 | The place writes its own name | cloth in `003-caravan-town-banner.jpg` | World instead of menu |
 
