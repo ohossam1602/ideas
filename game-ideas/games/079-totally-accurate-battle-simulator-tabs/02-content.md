@@ -1,8 +1,8 @@
 # Totally Accurate Battle Simulator (TABS): content
 
-What stands here is proven by the saved patch notes, reviews, achievements and pictures. No full list of units with prices and values could be opened (the wiki refused by the network here), so this list has holes. Players count 139 units in 14 groups and 22 maps (P756, March 2025); the store says "100+". About 110 units are named below, so at least 30 are missing by name.
+What stands here is proven by the saved patch notes, reviews, achievements and pictures. No full list of units with prices and values could be opened (the wiki refused by the network here), so this list has holes. Players count 139 units in 14 groups and 22 maps (P756, March 2025); the store says "100+". 110 units are named or described below, so 29 are missing.
 
-A star (*) means: the unit is proven, but its group is our guess from the picture, the period or the patch in which it came.
+A star (*) means: the unit is proven, but its group is our guess from the picture, the period or the patch in which it came. This holds for the tables "Secret" and "Good and Evil" too.
 
 ## Modes and menus
 
@@ -17,6 +17,7 @@ A star (*) means: the unit is proven, but its group is our guess from the pictur
 | Faction Creator | put units into an own group | news 2020-12-07 |
 | Battle and Campaign Creator | save a sandbox battle with a budget, put battles in a row | news 2019-07-18 |
 | Map Creator | make an own map | news 2022-11-03 |
+| Twitch integration | came with 1.0, PC only; what it does: not found | news 2020-07-08, 2021-04-01 |
 
 ## Groups (factions) and their units
 
@@ -85,7 +86,7 @@ Seven units (news 2019-04-24).
 
 | Unit | What it does | Source |
 |---|---|---|
-| Samurai | sword, can turn arrows away; 100 gold by P393 | news 2020-08-28; P393 |
+| Samurai | sword, small step in and back; 100 gold by P393 | news 2020-08-24, 2020-08-28; P393 |
 | Firework Archer * | arrows that burst; enemies fly | P275, P510 |
 | Monk * | fast hand fighting | news 2019-07-18 |
 | Ninja * | throwing stars; 500 gold by P393 | news 2019-10-14; P393 |
@@ -157,41 +158,41 @@ Each with one secret unit (news 2021-04-01).
 
 | Group | Proven units | Source |
 |---|---|---|
-| Good | Divine Arbiter (shoots beams; could not be hurt while shooting until a patch), Chronomancer (time), Sacred Elephant, a fighter with a shining broad glaive (translated from Chinese) | news 2021-05-17; N250; N497; N629 |
-| Evil | Tempest Lich (makes a storm), Void Monarch (3,000 gold, grows into a new form after eight attacks), Shadow or Void Walker (jumps through space), a fighter with the infernal whip | news 2021-04-20, 2024-07-18; N252, P707; N250; news 2021-04-20 |
+| Good | Divine Arbiter * (shoots beams; could not be hurt while shooting until a patch), Chronomancer * (time), a fighter with a shining broad glaive * (translated from Chinese) | news 2021-05-17; N250; N629 |
+| Evil | Void Monarch ("evil faction", N252; 3,000 gold, grows into a new form after eight attacks), Tempest Lich * (makes a storm), Shadow or Void Walker * (jumps through space), a fighter with the infernal whip * | news 2021-04-20, 2024-07-18; N252, P707; N250; news 2021-04-20 |
 
 Most of these are spell casters and heaven-and-hell figures: **not for ours**. Replacement: a "clean air" group and a "smoke" group, two factories with machines, one bright and one sooty.
 
 ### Secret (54 or 55 units)
 
-P389 counts 54, P817 counts 55. A search title of a guide says 27 (older, search 2026-12-30). Proven names:
+P389 counts 54, P817 counts 55. A search title of a guide says 27 (older, search 2026-12-30). They stand together under one tab, but each follows one of the groups: the Cheerleader is a tribal unit, the Shouter a viking (P144). In the table a star marks units that no source calls secret in so many words:
 
 | Unit | What it does | Source |
 |---|---|---|
 | Cheerleader | the friends nearby attack faster; strong with ballista or six-shooter | P144, P891, N209 |
 | Shouter | a shout that knocks and stuns many | P144; news 2019-10-18 |
-| Ballooner | lifts people with balloons | news 2019-11-20 |
-| Artemis | many arrows at once, 5,500 gold | news 2019-04-24 |
-| Ullr | bow or axe figure of the north (what exactly: not found) | news 2019-08-07 |
-| Chu Ko Nu | quick crossbow, walks backwards | news 2019-08-07 |
-| Shogun | turns arrows away with the sword | news 2019-05-20; P76 |
-| Sensei | a tornado of throwing stars, dodges | news 2019-05-20, 2020-12-18 |
-| Taekwondo | kicks | news 2019-07-20 |
-| Teacher | hits (with what: not found) | news 2020-02-21 |
-| Fan Bearer | wind from a fan pushes back | news 2019-10-14 |
-| Jester | knives | news 2020-12-18 |
-| Red Jade | spinning swing with a sabre | news 2020-02-21 |
-| Cavalry | rider with area damage | news 2019-10-14 |
-| Raptor, Raptor Rider | dinosaur, alone and with a rider who fights on when it dies | news 2019-10-14, 2019-10-18 |
-| Blackbeard | pirate with special eyes | news 2019-10-25, 2019-11-22 |
-| Clams | clams that bite (guess from the name); N679 finds them unfair | news 2019-10-25; N679 |
-| Mace Spinner | spins with a mace; loved together with cheerleaders | P32 |
+| Ballooner * | lifts people with balloons | news 2019-11-20 |
+| Artemis * | many arrows at once, 5,500 gold. The name of a goddess: **not for ours**, instead a huntress with a bundle of arrows | news 2019-04-24 |
+| Ullr | bow or axe figure of the north (what exactly: not found). The name of a god: **not for ours**, instead a ski hunter | news 2019-08-07, 2019-11-22 |
+| Chu Ko Nu | quick crossbow, walks backwards | news 2019-08-07, 2019-11-22 |
+| Shogun * | turns arrows away with the sword | news 2019-05-20; P76 |
+| Sensei * | a tornado of throwing stars, dodges | news 2019-05-20, 2020-12-18 |
+| Taekwondo * | kicks | news 2019-07-20 |
+| Teacher * | hits (with what: not found) | news 2020-02-21 |
+| Fan Bearer * | wind from a fan pushes back | news 2019-10-14 |
+| Jester * | knives | news 2020-12-18 |
+| Red Jade * | spinning swing with a sabre | news 2020-02-21 |
+| Cavalry * | rider with area damage | news 2019-10-14 |
+| Raptor *, Raptor Rider * | dinosaur, alone and with a rider who fights on when it dies | news 2019-10-14, 2019-10-18 |
+| Blackbeard * | pirate with special eyes | news 2019-10-25, 2019-11-22 |
+| Clams * | clams that bite (guess from the name); N679 finds them unfair | news 2019-10-25; N679 |
+| Mace Spinner * | spins with a mace; loved together with cheerleaders | P32 |
 | Double bow unit | two bows at once, hidden as a golden bow on a tower of Medieval 1 | P72 (translated) |
-| Six-shooter unit | revolver; too strong once | N209 |
-| Ice Giant | freezes with its breath | news 2019-12-09, 2021-02-12 |
-| Tree Giant | hits with a tree, 2,000 gold cheaper than the Ice Giant | N209; achievement Timbeeeeeer!!!; picture `002-tree-giant-on-the-hill.jpg` |
-| Present Elf | throws a present from which any unit may come. **Not for ours** as a box of chance, instead the player packs the box | news 2020-12-11, 2021-04-20; N621 |
-| Banshee | what it does: not found | news 2024-12-17 |
+| Six-shooter unit * | revolver; too strong once | N209 |
+| Ice Giant * | freezes with its breath | news 2019-12-09, 2021-02-12 |
+| Tree Giant * | hits with a tree, 2,000 gold cheaper than the Ice Giant | N209; achievement Timbeeeeeer!!!; picture `002-tree-giant-on-the-hill.jpg` |
+| Present Elf * | throws a present from which any unit may come. **Not for ours** as a box of chance, instead the player packs the box | news 2020-12-11, 2021-04-20; N621 |
+| Banshee * | what it does: not found; known only by arm bands that can be coloured in the Unit Creator, its group is a guess | news 2024-12-17 |
 | A unit with a heart, "<3" | added in February 2020; name not given | news 2020-02-21 |
 
 The achievement "Twisted twister" asks for a tornado made with a mixture of Secret units.
@@ -202,7 +203,7 @@ Twelve (P450, P756). The share shows how many players have the achievement (2026
 
 | Campaign | What is known | Finished by |
 |---|---|---|
-| The Introduction | very simple levels that teach the game (P466), units limited; after it all are open (N611); includes the 1 against 1 clubber fight on a bridge (N386) and a hard level with berserkers, "medium army" (N373, translated) | 45.0% |
+| The Introduction | very simple levels that teach the game (P466), units limited; after it all are open (N611); includes a hard level with berserkers, "medium army" (N373, translated) | 45.0% |
 | The Adventure | funny levels without hard strategy (P466); includes "Odds against you", moved near the end by a patch (news 2019-04-04); "Defend the temple" was taken out (news 2019-04-18) | 29.1% |
 | The Challenge | much more thinking needed (P466); all groups allowed, for N558 too easy | 20.8% |
 | Dynasty | came April 2019; only few groups allowed in some levels (N106); N927 finds it unfair | 17.5% |
@@ -265,7 +266,19 @@ P152 counts one to three maps for each group (May 2020) and more than 20 simulat
 
 The western town shows the signs SALOON and GUNS TOBACCO (picture `005-wild-west-duel.jpg`). **Not for ours**: replace with TEA HOUSE and HATS.
 
-Hidden parts: P817 found three hidden maps, each with its campaign; P322 found three maps and two campaigns. Which ones they mean is not said; Legacy, Good and Evil fit (guess), because P450 lists these as "unlockable".
+**Hidden parts.** What the reviews say, put side by side:
+
+| Review | What it says |
+|---|---|
+| P322 (2021) | three hidden maps, "with them two new campaigns" (translated); later, when all hidden units on the Legacy page were found, one more campaign |
+| P817 (2025) | three hidden maps, which brought three new campaigns with them |
+| P148 (May 2020, added to later) | "2-3 hidden maps" and two new groups with a big update; that it is the one of April 2021 is a guess |
+| P799 (2025) | a hidden map that one opens; how, the player had forgotten |
+| N231 (2021) | a snow globe that opens an extra map |
+| P578 (2023) | 11 campaigns, two of them secret |
+| P450 (2022) | Legacy, Good, Evil and Secret are "unlockable" |
+
+It fits together like this (guess): the three hidden maps are the winter farm, Good and Evil; the two campaigns that come with them are Good and Evil; Legacy opens through its 16 units. Which object opens Good and which Evil: not found.
 
 ## Creators
 
@@ -273,7 +286,7 @@ Hidden parts: P817 found three hidden maps, each with its campaign; P322 found t
 
 | Page | What you choose | Source |
 |---|---|---|
-| Base | body (wobbler, halfling size, skeleton and others), voice and its pitch, way of moving, whom it aims at, a rider on its back | picture `015-unit-creator-base.jpg`; P384, P926 |
+| Base | body (wobbler, halfling size, skeleton, one called Stiffy and others), voice and its pitch, way of moving, whom it aims at, a rider on its back | picture `015-unit-creator-base.jpg`; news 2021-02-12; P384, P926 |
 | Weapons | one for each hand, from all units, and fighting moves; colours; left and right hand version | news 2020-12-18; P223 |
 | Clothes | more than 1,000 clothes and weapons, each in own colours | news 2020-11-27 |
 | Stats | hitpoints, size, unit weight, movement speed, attack speed, damage | picture `004-unit-creator-stats.jpg` |
@@ -291,9 +304,21 @@ Shape and paint the land, place objects, dangers, a trigger system with effects 
 
 Runs over the service mod.io inside the game, not over Steam. Filters: popularity, newest, rating, subscribers; time; tags Challenging, Historical, Humor, Pop culture, Powerful and Other (P389).
 
+### Mods from outside the game
+
+Besides the workshop there are mods that change the game itself. They don't come from the makers.
+
+| Point | What players say |
+|---|---|
+| Way in | extra programs must be installed first; P817 (2025) names BepInExPack, SLMACore and TGCore. N441 calls this very inconvenient, N819 too hard, N698 found it a headache (all translated) |
+| What they add | new weapons and mechanics (N441); P817 recommends AnimalKingdom, HiddenUnits (with an Egyptian map) and Holiday |
+| The makers' view | not punished; P223 says that they support it (2020, translated) |
+| Danger | own units built with parts of a mod break or vanish when the mod is gone (N796, P661); many faults come with them (P661) |
+| How alive | very active at the end of 2025 (P859); for N765 the game lives only on mods now, P875 played 200 more hours with them (both translated) |
+
 ## BUG DLC
 
-Eleven "bugs" to switch on, a joke of 1 April 2020 (news 2020-04-01).
+Eleven "bugs" to switch on, a joke of 1 April 2020 (news 2020-04-01). How: load the add-on, start a battle, press Esc and open the fifth page of the settings (P128, translated). Achievements still count while the developer tools are on (P662), and N698 used "cheats" of the game itself (translated), probably these tools (guess), to get past a level.
 
 | Bug | Effect |
 |---|---|
@@ -345,6 +370,23 @@ It can be free or paid; the makers gave at least 2.50 USD of each paid copy to D
 
 Named elsewhere, without share: You Are Billy the Kid, Arrows From the Cart, Castlevanic (news 2022-11-03); a campaign without a defeat (N671); all campaigns without a defeat (P906); 20 levels with only one reaper; 100 vampires killed as a knight (N252); win with all Legacy and with all Secret units (P370). 38 are missing from the saved page, of which about eight are named here.
 
-## Old things that are gone
+## The Hero Unit, planned and never built
 
-The closed alpha of 2016 went to people who had ordered the makers' game Clustertruck before its release; the open one came in November 2016, and P799 sees the Legacy group as a memory of it. That alpha had units that did not come back or came back late: Chicken Man Man who lays chickens (N14, N108), a whole neon group (N10; its weapons returned in 2024), and politicians as units (P60, P728). Players still ask for them in 2025 (N814, P910).
+One special unit for each battle that you steer for as long as it lives. You would dress it with all parts of the Unit Creator, choose among a few hero weapons, and strike from the left, right, above or below, with more freedom of movement than in the usual taking over (news 2020-02-27). In June 2020 the makers put it off until after the release, because they wanted to do more with it (news 2020-06-10); in March 2022 they gave it up, since new features were no longer possible in the tangled project (news 2022-03-14). N8, N110 and N800 miss it. The idea is free for a studio that builds steering first and the battle around it.
+
+## Old things that are gone, and what can still be had
+
+The makers gave out the closed alpha (with the neon group) and the pre-alpha of 2016 again in March 2018 (news 2018-03-13). In July 2026 they say that the pre-alpha and the open alpha can still be loaded from their own site (news 2026-07-10). A build of 2017 with the older body system 2.0 lies in their free collection Landfall Archives (news 2023-03-31; P799). N14, N42 and N143 advise to take the free alpha instead of the game.
+
+The closed alpha of 2016 went to people who had ordered the makers' game Clustertruck before its release; the open one came in November 2016, and P799 sees the Legacy group as a memory of it. That alpha had units that did not come back or came back late: Chicken Man Man who lays chickens (N14, N108), a whole neon group (N10; its weapons returned in 2024), and politicians as units (P60, P728). Also gone:
+
+| Thing | Source |
+|---|---|
+| the peasant, almost free, who only rubs against people until they die; crowds of him won many maps | N42, P60 |
+| swordsmen and musketeers with lasers (closed alpha) | P110 (translated) |
+| a finished science fiction group | N28 |
+| a future cannon | N440 (translated) |
+| a mirror shield, and hands that carry off a mammoth with balloons (shown in films) | N8 |
+| a map with a pyramid and a hole into which even the Dark Peasant fell | P728 (translated) |
+
+Players still ask for the old units in 2025 (N814, P910).

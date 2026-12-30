@@ -8,8 +8,8 @@ How to read the sources: N1 to N1000 are saved negative Steam reviews, P1 to P99
 |---|---|---|
 | Title | Totally Accurate Battle Simulator, short TABS | Steam store, 2026-12-25 |
 | Year | first made at a game jam in 2016; free pre-alpha and open alpha the same year; Steam early access from the start of April 2019; version 1.0 on 1 April 2021 | news 2026-07-10, news 2021-04-01; first saved reviews of April 2019 |
-| Developer and publisher | Landfall (landfall.se) | Steam store, 2026-12-25 |
-| Team size | not found (looked in the store text, 110 news posts and all saved reviews) | |
+| Developer and publisher | Landfall (landfall.se); the phone version was ported and published by XD (news 2022-07-23) | Steam store, 2026-12-25 |
+| Team size | not proven; one player believes "only around 13" people (N404, May 2022). The makers name no number in the saved posts | |
 | Engine | Unity, named by players only | P817, N948 |
 | Platforms | Windows, Mac; Xbox (preview at Christmas 2019, full version autumn 2021), Epic, Nintendo Switch (3 November 2022), PlayStation (5 September 2023), phones as "TABS Pocket Edition" (7 August 2025) | Steam store; news 2020-01-09, 2020-11-11, 2021-10-05, 2022-11-03, 2023-08-22, 2025-08-07 |
 | Price on PC | 19.99 USD, on 25 December 2026 lowered to 6.79 USD | Steam store, 2026-12-25 |
@@ -56,7 +56,7 @@ You get a map cut in two, a red side and a blue side, and a sum of money. You bu
 |---|---|
 | One minute | choose units, set them down, press start, watch, laugh, restart with one change |
 | Ten minutes | two to five campaign levels, or one crazy experiment in the sandbox ("10 Zeuses vs 100 halflings", P144); slow the time, fly close, take over one fighter |
-| The whole game | finish the twelve campaigns, search the maps for the secret units, open the hidden Legacy, Good and Evil parts, then live from own units and from what others share |
+| The whole game | finish the twelve campaigns, search the maps for the secret units, open the hidden Legacy, Good and Evil parts, then live from own units, from what others share and from mods |
 
 ## In short for our studio
 

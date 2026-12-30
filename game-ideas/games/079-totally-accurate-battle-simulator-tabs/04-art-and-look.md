@@ -62,7 +62,7 @@ Surfaces are single colours without drawn texture. Difference comes from light: 
 
 ## Places
 
-A map is small and has three parts: an open middle for the fight, a few things in the way (bridge, pit, streets, columns), and a ring of scenery that nobody can reach. Each has one quiet corner made for looking: a shrine (`023-dynasty-shrine.jpg`), an altar with masks and spears (`055-tribal-altar.jpg`), a hall of statues (`032-cave-hall-of-statues.jpg`), stars in a spiral (`056-spiral-of-stars.jpg`). These corners carry the hunt for secrets.
+A map is small and has three parts: an open middle for the fight, a few things in the way (bridge, pit, streets, columns), and a ring of scenery that nobody can reach. Several have a quiet corner made for looking: a shrine (`023-dynasty-shrine.jpg`), an altar with masks and spears (`055-tribal-altar.jpg`), a hall of statues (`032-cave-hall-of-statues.jpg`), stars in a spiral (`056-spiral-of-stars.jpg`). These corners carry the hunt for secrets.
 
 **Clever reuse:** the Spooky map shows the Dynasty shrine again, with a pumpkin instead of the head and candles (`038-spooky-shrine.jpg`), and the farm returns in winter (`037-winter-farm-at-night.jpg`).
 

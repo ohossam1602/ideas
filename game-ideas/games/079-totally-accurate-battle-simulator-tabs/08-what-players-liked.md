@@ -2,7 +2,7 @@
 
 ## How this was made
 
-All 998 saved good reviews were read whole (written April 2019 to December 2026, half by people with less than about 18 hours). "How often" gives the number of good reviews that contain words for the matter, in several languages; the word lists stand in 12. Fourteen hits of each larger group were then read by chance to see how many really praise it; that number is given too. One review can stand in several points.
+All 998 saved good reviews were read whole (written April 2019 to December 2026, half by people who had less than about 18 hours when they wrote). "How often" gives the number of good reviews that contain words for the matter, in several languages; the word lists stand in 12. Fourteen hits of each larger group were then read by chance to see how many really praise it; that number is given too. One review can stand in several points. Points 14 and 17 were counted by reading every hit.
 
 Press: no article could be opened here (see 12). Three good reviews are from people who write reviews for others (P38, P43, P51); they are quoted as such.
 
@@ -22,7 +22,8 @@ Overall: 98% of 156,563 Steam reviews are good (Steam, 2026-12-25).
 - **How often:** 231 of 998 (10 of 14 right, the others only name own battles or wish for more).
 - **Quotes:** "when it first came out, it was impossible to stop making unit after unit" (P339). "When they added Unit Creator, he lost his mind. He's probably created like 200 units of his own." (P398, about a seven-year-old)
 - **Why:** all clothes and weapons fit all bodies, and one press on Test Unit shows the result.
-- **For a new game:** a creator with ready parts and few numbers keeps people for hundreds of hours. Save their work safely (09-6).
+- **The other side:** own units can be given any strength and price. Players take a godlike one for 30 points through the campaigns and through the achievements for no defeat (P873, N888, P906; P366 calls the achievements easy with the workshop). For others they don't work in most levels (P402 in 2022, P595 in 2023); see 01.
+- **For a new game:** a creator with ready parts and few numbers keeps people for hundreds of hours. Set the price of an own figure by its strength, or keep it out of the riddles. Save their work safely (09-6).
 
 ### 3. Good makers, free updates
 
@@ -115,10 +116,10 @@ Overall: 98% of 156,563 Steam reviews are good (Steam, 2026-12-25).
 ### 14. Good for children and for playing with the family
 
 - **What:** no blood, crosses for eyes, no reading needed.
-- **How often:** not counted by words; seen while reading in P155, P333, P398, P448, P456, P665, P705, P932.
+- **How often:** 12 of 998 (every hit read): own children, brothers or fathers in P155, P398, P448, P456, P649, P665, P932; no blood or fit for all ages in P333, P466, P600, P705, P968. About 25 more only tick "Kids" in a ready-made list and are not counted.
 - **Quotes:** "My 5 year old son's favourite game." (P932) "Amazing game with smooth combat and no blood involved." (P333)
 - **Why:** the fight stays play.
-- **For a new game:** the parent buys, the child plays; a mode for two on one sofa brings both. One parent was shocked by the child-sized halflings (N134): no figures that look like children in a fight.
+- **For a new game:** the parent buys, the child plays; a mode for two on one sofa brings both. One parent was shocked by an "army of kids to kill" (N134; probably the halflings, guess): no figures that look like children in a fight.
 
 ### 15. Honest price, no shop
 
@@ -139,7 +140,7 @@ Overall: 98% of 156,563 Steam reviews are good (Steam, 2026-12-25).
 ### 17. Slow motion
 
 - **What:** two strengths of slow time, with its own sound.
-- **How often:** 12 of 998.
+- **How often:** 6 of 998 praise it (P41, P44, P51, P57, P82, P611). The word is in 12; the others name the key (P15, P20), the menu (P223), a fault (P829) or need it because the game is slow (P285, P410).
 - **Quotes:** "the slow motion really makes it eye-gasmic and thoroughly enjoyable to watch" (P57).
 - **Why:** the joke lasts one second; slow time lets you find it.
 - **For a new game:** put it on one large key and let it swing in and out softly.

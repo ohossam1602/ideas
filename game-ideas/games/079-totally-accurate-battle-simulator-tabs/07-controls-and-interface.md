@@ -20,6 +20,7 @@
 | Tab | battle | start and end the battle, go on after the win screen | pictures `009-red-victory-selfie.jpg`; news 2019-11-20; N5 |
 | Esc | always | settings | P128 |
 | Tab, then 1 to 5 | with BUG DLC | developer tools | P128 |
+| Ctrl with left click | Unit Creator (guess) | a fault: the screen turns green and stays so | N965 (translated) |
 | Q | Map Creator | changes the chosen object; cannot be set to another key (N857) | N857 |
 | Shift | Map Creator | used, for what is not found | news 2023-03-15 |
 
@@ -39,7 +40,7 @@ A controller, wheel or joystick that is plugged in can block the start screen wi
 |---|---|---|
 | PlayStation 4 | only 30 units on the field, no choice to change it | N795 |
 | Switch | no such limit, but gaps in the clothes | N795 |
-| Phone | based on the full game, one price, online play, own content promised | P705; news 2025-06-24, 2025-08-07 |
+| Phone ("TABS Pocket Edition") | ported and published by XD, planned as a pay-once edition with as much of the Steam version as possible (news 2022-07-23); online play; own content was promised for the start (news 2025-06-24). In China 18 yuan, far fewer functions than on PC, effects "two different worlds"; the player-against-player circle of the phone game is named as the one unfriendly part of the community (P968, August 2026, translated). N781 on the other hand finds that it beats the PC version throughout (March 2025, translated) | news 2022-07-23, 2025-06-24, 2025-08-07; P705, P968, N781 |
 | Mac | fewer settings and strong blur | N803 |
 
 ## The screen while placing
@@ -71,7 +72,7 @@ At the end: VICTORY! or RED VICTORY! in white capitals on a dark bar, a live pic
 | Main menu | Campaign, Sandbox, Multiplayer, Unit Creator or Custom Content, Workshop, settings, exit; a small battle in slow motion behind | P223, news 2019-07-01, 2020-12-07 |
 | Campaign | list of campaigns, then levels; own and downloaded ones on extra pages; search field since July 2024 | news 2019-07-02, 2024-07-18 |
 | Map choice | maps in kinds, such as Simulation | news 2020-02-21 |
-| Workshop | filters and tags | P389 |
+| Workshop | filters and tags; mods from outside need extra programs (see 02) | P389, P817 |
 | Unit Creator | five steps: base, weapons, clothes, stats, save; a turntable; TEST UNIT; EXIT | pictures `004-unit-creator-stats.jpg`, `015-unit-creator-base.jpg` |
 
 ## Settings that sources name
@@ -118,9 +119,12 @@ A fault that deleted saves was said to be mended on 30 April 2021 (news 2021-04-
 1. While placing, the view cannot be turned; behind houses it is hard to set a unit (N114, N132, P829).
 2. A set unit cannot be shifted (N963).
 3. The camera is "either moving way too slow or way too fast" (N556).
-4. No fast forward for the slow end of a battle (N18, N854).
+4. No fast forward for the slow end of a battle (N18, N854; only P157 says otherwise, see 01).
 5. Leaving the unit test needed Alt and F4 for some (N253) until an exit button came in July 2024 (news 2024-07-18).
 6. The workshop asks for a login with a code sent by mail, which often does not come (N290, N443, N543).
+
+7. Who wants to leave a steered unit lands in another one (N713, translated).
+8. Leaving the settings can freeze the game (N692, N868, N905; 2024 to 2026).
 
 ## What to take over
 

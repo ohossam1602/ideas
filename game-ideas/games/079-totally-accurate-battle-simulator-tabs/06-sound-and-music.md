@@ -44,7 +44,7 @@ Opinions differ. For: P73, P210, P260, P317 ("good, varied", translated), P617 (
 
 ## How sound helps the play
 
-- **Laughter:** the cry comes a moment before or after the fall. Players cannot name why it is funny, but speak of the noises in one breath with the eyes (P176).
+- **Laughter:** players speak of the goofiness, the noises and the googly eyes in one breath (P176); why the cry is funny nobody explains.
 - **Recognition:** in a crowd of 60 the ear hears the healers and the vampire before the eye finds them (guess from P705 and P925, who says the "unique noises" make units feel distinct).
 - **Weight:** the sound of a hit is tied to real harm, so one hears if a blow counted.
 

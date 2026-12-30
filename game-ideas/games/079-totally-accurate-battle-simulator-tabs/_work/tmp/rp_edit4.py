@@ -1,0 +1,8 @@
+exec(open('_work/tmp/rp_edit1.py',encoding='utf-8').read().split('# ---- 00')[0])
+rep('01-gameplay.md',"changes of the battle settings must be accepted by the other (news 2021-10-22)","in a quick match the other player is asked to accept changes of the battle settings (news 2021-10-22)")
+rep('02-content.md',"N441 calls this very inconvenient, N819 too hard, N698 gave up |","N441 calls this very inconvenient, N819 too hard, N698 found it a headache (all translated) |")
+rep('09-what-players-disliked.md',"are hard to install (N441, N698, N819)","are hard to install for N441, N698 and N819")
+rep('images/index.md',"Player-made units with green army helmets and a bullet belt on the snow map | What players build with the given clothes: a modern army that the game itself does not have |","Player-made units with green army helmets and a bullet belt on the snow map; two helmets carry a playing card, the ace of spades | What players build with the given clothes: a modern army that the game itself does not have. The card is not for ours: a clover leaf or a paper boat instead |")
+s=rd('_work/keep.txt')
+print(s.count("player-made-soldiers-in-snow"))
+for k,v in F.items(): open(k,'w',encoding='utf-8').write(v)
