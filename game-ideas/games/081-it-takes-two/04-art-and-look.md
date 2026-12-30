@@ -22,7 +22,7 @@ A film-like, warmly lit world of real household things seen from mouse height, i
 **Rules to learn from this**
 1. **Two shapes, two colours.** Tall-blue-yellow against broad-red-green: one never confuses them, even as small as a thumbnail (059, 048). The interface uses the same: May's bar and ring are blue, Cody's green (030, 048).
 2. **Made by a child.** Rough stitches, unequal buttons and rope show that Rose made them. P41 notes that they look like something a child would put together from spare parts.
-3. **Tools are worn on the body.** Nails in tubes on the back (033), sap tank and match box (003), magnet (017), clock (050), water tank and sickle (045), cymbal (024). One sees at once whose gift is which.
+3. **Tools are worn on the body.** Nails in tubes on the back (033), sap tank and match box (003), magnet (017), clock and her case with lit blue figures (050), water tank and sickle (045), cymbal (024). One sees at once whose gift is which.
 4. **Clothes follow the place.** Winter coat, scarf and ear muffs in the snow (017, 025).
 5. **The enemy's eyes decide the feeling.** Big wet eyes make one spare the bee (058), and also make the elephant scene unbearable (035).
 
@@ -30,7 +30,7 @@ A film-like, warmly lit world of real household things seen from mouse height, i
 
 | Place | Leading colours | Light | Landmark | Picture |
 |---|---|---|---|---|
-| Shed | brown, rust red, daylight blue through gaps | single warm lamps, dusty rays | red metal box | 033, 030 |
+| Shed | brown, rust red, daylight blue through gaps | single warm lamps, dusty rays | red metal box | 033; 030 probably (guess) |
 | Tree | amber against blue haze | strings of bulbs, candles in root holders, the glowing nest | hanging wasp nest | 007, 012, 008 |
 | River under the tree | black and turquoise | the jellyfish themselves | glowing trunk | 034 |
 | Pillow fort (guess, because of the ceiling of cushions; no source settles the place) | dark blue, signal red | screen and warning lamps | old television | 001 |
@@ -58,7 +58,7 @@ A film-like, warmly lit world of real household things seen from mouse height, i
 ## 5. Camera and screen
 | Form | When | Picture |
 |---|---|---|
-| Two upright halves, May always left, Cody always right | nearly always (all split pictures we kept show this order; P502: can't be changed) | 003, 028, 034, 047 |
+| Two upright halves, May always left, Cody always right | nearly always (all split pictures we kept show this order; P502: can't be changed; only N584 says that the sides change all the time) | 003, 028, 034, 047 |
 | One picture for both | film scenes, minigames, some chases, near the end of the snow globe | 030, 054, 038 |
 | From the side | duel on the plane, some chases | 046 |
 | From above | dungeon, bullet game | P131, P990 |
@@ -97,7 +97,7 @@ P779 finds the early levels too dark; P989 and P755 love the width of clock and 
 ## 9. What looks dated or weak today
 - **Real people:** Rose and the human parents look stiff and creepy to many (N688, N811, P68, P94), in contrast to the dolls.
 - **Squirrel fur** (N698), muddy ground in the forest (P411).
-- **Flashing:** kaleidoscope and night club without warning or switch (N22, N77, N617, N985, P975).
+- **Flashing:** kaleidoscope and night club without warning or switch (N44, N77, N617, N985, P833, P975).
 - **Depth:** jumps are sometimes hard to judge (P522, N632); figures get lost in busy pictures of clock and garden (N675).
 
 ## 10. For an artist who wants to learn, not copy

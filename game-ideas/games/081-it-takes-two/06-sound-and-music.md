@@ -1,6 +1,6 @@
 # It Takes Two: sound and music
 
-Signs as in `00-overview.md`. Basis: 94 of 994 positive and 16 of 1,000 negative reviews contain a word for music or sound (keyword hits; about 90 of the 110 places were read). We could not listen to the game ourselves.
+Signs as in `00-overview.md`. Basis: 94 of 994 positive and 16 of 1,000 negative reviews contain a common word for music ("music", "soundtrack" and their forms in other languages; keyword hits; about 90 of the 110 places were read; with BGM, OST and "trilha sonora" it would be 107 and 17). We could not listen to the game ourselves.
 
 ## 1. Music, chapter by chapter
 
@@ -16,7 +16,7 @@ Signs as in `00-overview.md`. Basis: 94 of 994 positive and 16 of 1,000 negative
 
 - Style in general: orchestra for adventure, light and playful, with guest styles (P831: from big orchestra to soft tunes).
 - The soundtrack was sold only from 18 November 2025 on, more than four years after the game; the makers themselves called it "long-overdue" and speak of award-winning tunes (Steam news). P4 had asked for it on the first day.
-- Composers: not found in the saved sources.
+- Composers: not found in the saved sources. One search result names Kristofer Eng and Gustaf Grefberg with the title "Unfreezing a Town with Story and Transitions" (blog.audiokinetic.com, title only). That it is about the snow town of this game and that the two wrote its music is a guess.
 
 ## 2. Voices
 
@@ -54,7 +54,7 @@ Dialogue can be turned off, according to two players (N812, N979).
 ## 5. Faults
 - Sound drops out or runs out of step with the text in scenes (P247, N218).
 - Two players heard no voices at all, only music, until the sound driver was renewed (N271, N614).
-- The language follows the EA app or the Steam setting and not always a switch in the game (N262, N266, P281, P290; before 2024).
+- The language follows the EA app or the Steam setting and not always a switch in the game (N262, N266, P281; all November 2022).
 - The voice packs of November and December 2022 made the game larger by more than half and were loaded by everybody, wanted or not (N289, N291).
 
 ## 6. Lessons for ours

@@ -10,7 +10,7 @@ Nothing here copies names, figures, pictures, texts, level plans or code. Points
 - Small duels beside the way, startable later from a menu (08-5).
 - Toys without use in every room (08-8).
 - One copy for two (08-9).
-- May left in blue, Cody right in green: one colour and one side per player, from the doll to the bar.
+- One colour and one side per player: May left and blue (hair, ring, bar), Cody right and green (hair, ring, bar). The original breaks its own rule: Cody's jumper is red, and in picture 001 May stands on the green stick. Ours should be strict: one colour from the clothes to the last button.
 
 ## Drop
 - Foreign accounts, second programs, bans (09-1, 09-6).
@@ -48,7 +48,7 @@ A rule for the designers: a gift counts only if it can be used in at least four 
 In tests a clock runs for each player; more than eight seconds without an own action must be filled or cut. Answers 09-15.
 
 ### 9. Something breaks, and we mend it
-The strongest scene of ours: through haste, without wanting it, both damage the thing somebody loves most. Nobody begs. Then a whole quiet chapter in which both find the parts and sew, glue and paint; it never becomes quite as before, and that may be seen. Answers 09-2, 09-3, keeps the weight that 08-4 praises.
+The strongest scene of ours: through haste, without wanting it, both damage the thing somebody loves most. Nobody begs. They say sorry, but the game shows that words are not enough (May and Cody also said sorry, and players did not forgive them: `05`, section 4). Then a whole quiet chapter in which both find the parts and sew, glue and paint; it never becomes quite as before, and that may be seen. Answers 09-2, 09-3, keeps the weight that 08-4 praises.
 
 ### 10. Heroes one likes in ten minutes
 Two siblings who have to clear out the grandparents' workshop. They tease each other, but in the first scene each secretly does the other a favour that only the player sees. Answers 09-3.

@@ -11,7 +11,7 @@ Signs as in `00-overview.md`. The option menus themselves are in none of the sav
 | Jump, second jump | Space, Space | A, A | P587, P340 |
 | Dash | Shift | X | P587, P340 |
 | Swing hook | F | not found | N344 |
-| Use, revive, tear | E (press or mash) | Y at the rocket on the tower (047) | N43, N88, P8 |
+| Use, revive, tear | E (press or mash) | Y at the rocket on the tower (047) and in the elephant scene (N950) | N43, N88, P8, N950 |
 | Leave, cancel | Q | B | picture 043 |
 | Shoot, throw | mouse buttons (N666: reacted only at the fifth press in one case) | shoulder buttons (guess) | N666 |
 | Ground slam, crouch | exist, keys not found | not found | P939, P197 |
@@ -27,7 +27,7 @@ Signs as in `00-overview.md`. The option menus themselves are in none of the sav
 |---|---|---|
 | PC | keyboard with mouse, Xbox and PlayStation pads (Steam lists DualShock and DualSense) | Steam, 2026-12-25 |
 | PC, both at one screen | one keyboard with mouse plus one pad, or two pads; never two keyboards | P2, P85, N203; picture 043 shows a keyboard sign left and a pad sign right in the same game |
-| Steam Deck | verified; needs two pads for two at one Deck | Steam news 2024-05-29; P655, N454 |
+| Steam Deck | verified since 29 May 2024; plays well with pad controls (P655); two at one Deck probably need two pads (guess). In December 2023, before that, two Decks got no common game running (N454) | Steam news 2024-05-29; P655, N454 |
 | ROG Ally | fully playable at 720p, medium to low pictures, 40 to 60 pictures a second at 15 watts | P607 |
 | Linux by Proton | bad before 2024 because of the EA app (N403), very good since (P571, P692) | players |
 | Consoles, Switch, Switch 2 | exist; details of their controls not found | Steam news 2026-10-15; P650, P968 |
@@ -54,7 +54,7 @@ There is no map, no list of tasks, hardly any text (P434). Praised as calm; but 
 
 ## 4. Menus
 - **Main menu:** play local, play online, chapters, minigames, options (P15, P8, Steam news 2024-05-29: "Play Online" asks for the EA account).
-- **Start of a session:** both choose May or Cody (P545; possible each time one enters: N738). The side of the screen can't be chosen: May left, Cody right (P502, N489).
+- **Start of a session:** both choose May or Cody (P545; possible each time one enters: N738). The side of the screen can't be chosen: May left, Cody right (P502, N489; only N584 says that the sides change all the time).
 - **Chapter choice:** each chapter with its parts; shows how many minigames are still hidden there (P8, P15, P60).
 - **Minigames:** found ones start directly (P15).
 
@@ -73,9 +73,9 @@ See `01-gameplay.md`, section 8. In short: marks in the world, a safe trying-out
 | Missing | Who suffers | Source |
 |---|---|---|
 | Difficulty, slower enemies, longer reaction time | beginners, small children, older parents | N573, N851, N932, P19, P334 |
-| Warning and switch for flashing | epilepsy, migraine | N22, N77, N985, P833, P975 |
+| Warning and switch for flashing | epilepsy, migraine | N44, N77, N617, N985, P833, P975 |
 | Full screen or steady camera | motion sickness | N574, N801, N925, P30 |
-| Safe mode for spiders and insects | phobia | N150, N607, N956, N957, P391 |
+| Safe mode for spiders and insects, for clusters of holes and deep water | phobia | N22 (holes, the deep), N607 (worms, holes, the deep), N150, N956, N957, P391 |
 | Skipping the elephant scene | sensitive people, children | N712, N255 |
 | A way round fast hand movements: rubbing the mouse wildly before the audience in the attic; "Simplified Button Mash" speaks only of pressing | painful or weak hands | N986; Steam news |
 | Hints | people who get stuck | N788 |

@@ -14,7 +14,7 @@ How to read the sources in all files: **N12** = number 12 of the 1,000 negative 
 | Team size | not found (looked in store text, 30 news posts, reviews, notes) | – |
 | Engine | Unreal Engine 4 | players P4, P8, P753 |
 | Genre | co-op platform adventure for exactly two; every chapter borrows other genres (shooter, racing, fighting, top-down action, puzzle) | store text; P61, P131, P434 |
-| Players | 2, never 1, never 3; on one screen or online | store text; P4 |
+| Players | 2, never 1, never 3 by the rules; on one screen or online. A few played both dolls alone with two devices (see `01`, section 10) | store text; P4 |
 | Camera | mostly third person behind each doll in a left/right split screen; also side view, top-down view and one shared picture | P61, P434, pictures 003 (split), 046 (side), 030 (one shared picture) |
 | Platforms today | PC (Steam, EA app, Epic store "title only"), Xbox Series X/S, Xbox One, PlayStation 5, PlayStation 4, Nintendo Switch 2 are named for cross-play; players also name the first Switch | Steam news 2026-10-15; P650, P968; search titles |
 | Price | 39.99 USD, on sale for 7.99 USD on 2026-12-25; only one of the two has to buy | Steam, 2026-12-25 |

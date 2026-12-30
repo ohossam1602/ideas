@@ -39,7 +39,7 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 | Swing on hooks | a key (F on the keyboard) | N344 |
 | Slide on rails and ropes, run through collapsing places | both, often as a chase | P231, P434 |
 | Crouch | repeated crouching is used as a greeting between players | P197 |
-| Interact | E on the keyboard, Y on the pad (picture 047) | N88, P8 |
+| Interact | E on the keyboard, Y on the pad (picture 047) | N88, P8; N950 (Y) |
 | Swim and dive | in the lake of the snow globe; own rules | P755, P786 |
 | Revive | mash E while the partner stays alive; a heart fills in the middle of the screen | P8, P76 |
 
@@ -57,7 +57,7 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 | Rose's Room, space station | **gravity boots**: walks on marked walls and ceilings | **size belt**: becomes small or big | small he fits through a hole in the wall (N866); she walks where the pull of the earth is switched off and gets to the other side | P362, P42, P434; her glowing soles in 056 |
 | Rose's Room, dungeon | **knight**: sword, long charge | **wizard**: ice and strong magic, jumps through space to another spot | he freezes lava so that she can cross; she charges over a gap and opens the gate from the other side. Seen slanting from above; N344 finds the angles of the charge odd (the review names no place; the dungeon is the most likely one) | P434, P963, P131, N344 |
 | Rose's Room, other parts | – | – | same tools for both (fidget spinners, trains, sums), often turned against each other | P482, P293; 054 |
-| Cuckoo Clock | **double**: a copy of herself (P831: it travels in time; that she can change places with it is our guess) | **time**: winds things back and forth | he raises a fallen bridge by winding time back (N560); she can be in two places, for example on a plate and on the way (guess) | P434, P972, P993, N911, N560; clock on Cody's back in 023, 050 |
+| Cuckoo Clock | **double**: a copy of herself (P831: it travels in time; that she can change places with it is our guess) | **time**: winds things back and forth | he raises a fallen bridge by winding time back (N560); she can be in two places, for example on a plate and on the way (guess) | P434, P972, P993, N911, N560; clock on Cody's back in 023, 050. P280 calls the two tools a clock and a wrist watch; in 050 May wears a dark case with lit blue figures on her back, so the watch is most likely hers (guess) |
 | Snow Globe | **magnet**, one pole | **magnet**, other pole | red pulls blue, same colours push: one lifts the bridge, the other crosses and pushes it back; both can also pull each other | P702, P445, P972; 017 |
 | Garden | **water hose and sickle** | **becomes plants**, among them a cactus that shoots | he is the plant that helps, she the gardener who waters and cuts: "Cody was support for May's offensive" (P677); that her water starts his shapes is a guess | P60, P132, P677, P869; 040, 045 |
 | Attic | **voice**: sings into coloured microphones, breaks and moves things with sound | **cymbal**: thrown and returns, also a shield | he blocks sound waves or hits switches and wires, she moves the platform he stands on. At the DJ both make a beat at the mixing desk (P732) | N251, N509, P732; 024, 010 |
@@ -71,7 +71,7 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 ## 5. Fights
 - About a third of the play (P4 puts it at 7 to 3).
 - Almost every chapter ends with a boss of three phases (P8); a bar with its health stands in the middle of the screen (P306).
-- The pattern: watch the attack, then jump to another platform or run to a safe spot; the time for it is short (P939). Then both use their gifts together. The camera can change, as in the last phase on the rope slide (P185).
+- The pattern: watch the attack, then jump to another platform or run to a safe spot; the time for it is short (P939). Then both use their gifts together. The camera can change, as in the last phase on the rope slide (P185). Even bosses on flat ground ask for much jumping (P786).
 - Small enemies: wasps in the tree (P42), toy guards in the castle (N126), pests and sick plants in the garden (P60, P939). A full list with bosses stands in `02-content.md`.
 - When both stand close to two enemies the automatic aim may pick the wrong one (P322).
 
@@ -116,7 +116,7 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 | Remote Play Together (Steam) | only the host needs the game; the guest gets a picture stream | no EA account needed (Steam news 2024-05-29); lag and a softer picture (N159); the save stays with the host (P15) |
 | Across platforms | since 15 October 2026 between PC, Xbox Series X/S, Xbox One, PS5, PS4 and Switch 2 | Steam news 2026-10-15. Before: Steam and Origin/EA app could play together, consoles and Game Pass not (P306) |
 | Steam Deck | "Verified" since 29 May 2024 | Steam news; P240, P655 play well; in August 2026 one could not load the pass on the Deck (N937) |
-| Alone with two devices | not meant; some did it: P164, P295, P402, P656, P680 to the end with two pads; P17, P46, P786, P874 gave up or call it very hard | players |
+| Alone with two devices | not meant; some did it: P164, P295 (keyboard with mouse plus a pad) and P402 to the end, P680 (two pads) for the last achievements. P46 and P786 gave up, P874 calls it a bit hard, P17 only lonely; P4 says that it can be started with two pads, but hardly be got through. P656 did not play alone, but needed four friends one after the other | players |
 
 - The screen stays divided even when each sits at an own PC (N131, N801, N992).
 - No voice chat, no matchmaking, no rejoining after a break in the line: the session ends and starts again at the last checkpoint (N204, P4).

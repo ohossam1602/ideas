@@ -71,7 +71,7 @@ P347 notes that the first 8 to 10 hours don't seem to lead towards the end of th
 | Collection | with A Way Out and Split Fiction, since 15 October 2026 | Steam news |
 | Soundtrack | since 18 November 2025 | Steam news |
 | Things to buy in the real world | plush Queen Cutie with a leg and an ear that can be taken off (N679, N685), shirts for two | Steam news 2022-12-09 |
-| Not there | no paid extras in the game, no ads inside the game, no season pass, no boxes | store page, news; some players dislike advertisements of the EA launcher (before 2024) |
+| Not there | no paid extras in the game, no season pass, no boxes, no ads for other goods (but one player saw advertisements for another game inside the game in January 2025, N653) | store page, news; N653. Before 2024 one player was annoyed by advertisements of EA's own program on the desktop (N449) |
 
 20 million copies in three and a half years, although every buyer may bring a guest free of charge.
 

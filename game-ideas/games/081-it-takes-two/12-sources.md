@@ -7,7 +7,7 @@
 - **The sample** holds as many negative as positive ones, from ten equal periods, the most helpful first. On Steam only 5 of 100 are negative. So the counts show weight inside each group, not a share of all buyers.
 - **Counts:** "own count" = tally made while reading, portion by portion (in `_work/notes.md`), rounded; "keyword hits" = a word was only counted. The number for the elephant in positive reviews (99 of 994) was counted again one by one, because the single Chinese sign for elephant also stands in the words for partner, impression, imagination and chess.
 - **Pictures:** 59 kept of 66 candidates: 8 from the store page, 51 from players' public screenshots; left out were 7 doubles. All were looked at on contact sheets, 24 also singly, larger.
-- **Web pages:** none could be opened; the network of this computer refuses them. Eighteen web searches were made (twelve while writing, three in the check, three in the first repair); they show only titles and addresses.
+- **Web pages:** none could be opened; the network of this computer refuses them. Twenty-one web searches were made (twelve while writing, six in the two checks, three in the first repair); they show only titles and addresses.
 
 ## 2. Pages used, with address
 
@@ -28,6 +28,8 @@
 | https://walkthroughs.games/lorebase/it-takes-two/characters | Moon Baboon, Joy, Moles, Rose, Dr. Hakim, Cutie the Elephant |
 | https://twinfinite.net/2021/03/it-takes-two-burrower/ | a boss called Burrower |
 | https://www.ppe.pl/poradniki/210479/it-takes-two--boss-kwiat-joy.html | Joy is a flower boss |
+| https://twinfinite.net/guides/it-takes-two-chess-king-queen-boss-beat/ (seen in check 2) | king and queen are a chess boss |
+| blog.audiokinetic.com (address not kept; seen in check 2) | "Unfreezing a Town with Story and Transitions", Kristofer Eng and Gustaf Grefberg: probably about the sound of the snow town (guess) |
 | more guides on twinfinite.net (addresses not kept) | a "giant octopus" boss, the "Moon Baboon" boss, the wasp queen |
 | gamepur.com and segmentnext.com (addresses not kept) | guides on how to beat the Bull boss; a way through The Attic |
 | gamertweak.com (address not kept) | a guide on how to beat the Tool Box boss |
@@ -59,7 +61,7 @@ All outside pages are closed to this computer (no request was sent round this). 
 | Exact way to ten of the achievements; the two hidden ones | the same; Steam guide pages |
 | Full key list, option menus, list of the accessibility settings of 2021 | PCGamingWiki, EA help pages |
 | Which two BAFTA prizes; result of the Steam Awards 2021 | bafta.org, Steam |
-| Team size, composers, voice actors | credits, press kit, Wikipedia |
+| Team size, composers (two names as a guess in `06`), voice actors | credits, press kit, Wikipedia |
 | Words of Josef Fares about the elephant scene | pushsquare |
 | Press reviews | Metacritic list |
 
@@ -82,4 +84,7 @@ All outside pages are closed to this computer (no request was sent round this). 
 | Where Rose makes the wish | tool shed (P33), attic of the shed (P169), tree house (P451) | shed; the others told, `05` section 2 |
 | Key at the final embrace | P364 says both hold one; P843 and P951 pressed nothing | both told, `05` section 2 |
 | Who is the hardest boss | toolbox (P517, P705, N631) or an easy one (P280, P146, P340) | both told, `02` section 2 |
+| When the prison comes | N126 before Cutie, P280 after her | both told, `02` chapter 3 |
+| Sides of the screen | N584: they change all the time | May left, Cody right (all split pictures, P502) |
+| Ads inside the game | N653 saw some for another game in January 2025; nobody else says so | told as one voice, `03` section 5 |
 | P831 as a source | hammer and nails the wrong way round, chess against a giant squirrel | used only where another source agrees, or marked |

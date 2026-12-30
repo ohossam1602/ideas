@@ -213,7 +213,7 @@ Interviews: pushsquare 2025/03 "It Takes Two's infamous elephant scene explained
 731 long reviews were cut in the portions (N38 to P993, about 552,000 signs behind the 300 or 1,300 shown). All ends dumped to `_work/tmp/rep/` (end-01..23, b-01..26) and read whole, in all languages. New facts, or facts that correct the manual:
 
 **Bosses**
-- Vacuum: throws the pair into the air at the start (P42); lost its mind over promises that were broken again and again (P76); its eyes are sucked out by its own hoses, N721 "kill itself"; "vacuum box", "mr.sucker" (P732, P79).
+- Vacuum: throws the pair into the air at the start (P42) [second repair: P42 means the start of the game and names no attack]; lost its mind over promises that were broken again and again (P76); its eyes are sucked out by its own hoses, N721 "kill itself"; "vacuum box", "mr.sucker" (P732, P79).
 - Toolbox: swats at them like at flies, nails pin it (P185, very short note); hardest boss, no rest (P517, uk: "second boss, uncle suitcase"); stuck there because one must jump while holding a direction (P705, in the end one person played both dolls); easy: P280, P146 (<10 min), P340 (first-grader on a pad beat toolbox AND wasp queen -> N631 "not with a pad" is not general).
 - Wasp queen: guards the nectar (N972); bomber made of bees (P758); homage to the spinner boss in Zelda: Twilight Princess (P42); one rope slide at the end (P185); "Flight of the Bumblebee" plays while fighting (P68, P358).
 - Squirrel chief: British (P87), hand to hand (P755), thrown off (P674), gets a milder end than the good ones (N613).
@@ -225,7 +225,7 @@ Interviews: pushsquare 2025/03 "It Takes Two's infamous elephant scene explained
 
 **Places**
 - Kaleidoscope comes right after the fidget-spinner part (P975). Fidget spinners in the child's bedroom (P748).
-- Castle: Cody built the door himself and remembers how it opens only after both died once and lost their gear (N860); toy castle for Rose bought (N338) / built by the father (P280). Prison follows (N47, P280 point 10).
+- Castle: Cody built the door himself and remembers how it opens only after both died once and lost their gear (N860); toy castle for Rose bought (N338) / built by the father (P280). Prison follows (N47, P280 point 10) [second repair: N47 names no prison, N126 does].
 - Dungeon: isometric; dash and "teleporting mechanic" with odd angles, W held + D tapped to walk straight on bridges (N344); Cody's ice reminds of Elsa (P963); Diablo (P131, P16), Torchlight (P33), Original Sin 2 (P148).
 - Grub: N228 stopped at the elephant -> ch. 1 to 3. N697: "worms/insects of the garden" (after or before unknown).
 - Rolling balls one must jump over (P197), "damned ball at the end" (N891): place unknown.
@@ -259,3 +259,12 @@ Interviews: pushsquare 2025/03 "It Takes Two's infamous elephant scene explained
 - Checked while writing and corrected against my own first notes: P738 says nothing about chess (N738 does); P404 names the jukebox as a place, not as a toy; N986 does not say that the mouse rubbing itself comes three times, only that some places must be done three times; N749 does not say that jumps fail; P434 names the cockroach as a sign of neglect, not as an enemy; achievement Fried Friendship comes when the jar is passed (N918).
 - The file name 050-broken-brass-bull.jpg is wrong in its word "stone"; left as it is, said in the caption.
 - Not solved: how king and queen, clockwork bull, burrower and Joy fight; places of the minigames; key names for crouch, slam and menu. Nothing in 1,994 reviews; the guides are closed to this computer.
+
+## SECOND REPAIR (2026-12-30): the 8 gaps and 37 rows of check 2
+- Every row was looked up in the full text of its review before it went in. All numbers beside the changed ones were tested too. Copies of the files before this repair: `_work/tmp/bak2/`; script: `_work/tmp/fix2nd.py`.
+- Found while testing, beyond the report: N43 and N82 name no torn ear (N71, N126, N170 do, N293 saw it pinned); N449 is the only voice on advertisements of the EA program; P17 only feels lonely, does not give up; in picture 050 May wears a dark case with lit blue figures (most likely the wrist watch of P280), 023 shows the same case; the figure 94 / 16 counts "music", "soundtrack" and their forms, with BGM, OST and "trilha sonora" it is 107 / 17; P584 names Portal 2 beside two others, not as the only equal; the list in P968 comes from ChatGPT.
+- Left out on purpose: the name "Pirates Ahoy" (no saved text has it) and the guess that the prison is where the pair wakes after dying (N126 tells it otherwise).
+
+### Problems and blockers (second repair)
+- The two addresses from check 2 (chess king and queen on twinfinite, the talk on blog.audiokinetic.com) could not be looked up again: no web search is allowed in a second repair and no page opens. They stand as "title only".
+- Still not found: how king and queen, clockwork bull, burrower and Joy fight; places of most minigames; keys for crouch, slam and menu.

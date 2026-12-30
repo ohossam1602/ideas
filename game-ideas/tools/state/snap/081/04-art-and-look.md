@@ -33,7 +33,7 @@ A film-like, warmly lit world of real household things seen from mouse height, i
 | Shed | brown, rust red, daylight blue through gaps | single warm lamps, dusty rays | red metal box | 033, 030 |
 | Tree | amber against blue haze | strings of bulbs, candles in root holders, the glowing nest | hanging wasp nest | 007, 012, 008 |
 | River under the tree | black and turquoise | the jellyfish themselves | glowing trunk | 034 |
-| Space station | dark blue, signal red | screen and warning lamps | old television | 001 |
+| Pillow fort (guess, because of the ceiling of cushions; no source settles the place) | dark blue, signal red | screen and warning lamps | old television | 001 |
 | Fall from space | violet, white-blue | the planet from below | planet curve | 056 |
 | School desk | wood yellow, cold fog | one lamp on the desk | blackboard | 054 |
 | Bath castle | pink, sky blue | open daylight | octopus | 041 |

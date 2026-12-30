@@ -12,7 +12,7 @@ Signs: N12 / P34 = review numbers, "title only" and ° as explained in `00-overv
 | Progress | one line through seven chapters; some big places (space station, clock town, snow town) can be walked freely and in a free order | P131, P82, P765, P939 |
 | Winning | no points, no stars, no time limit in the story | P596 (one solution per task), P8 |
 | Failing | one falls: back in one to two seconds at the nearest safe spot, sometimes even at the goal. In fights: mash a button to come back while the partner lives; both down = the fight (or its last phase) starts again | P8, P76, P453, P939, N315 |
-| Difficulty | no levels to choose; low on purpose | P4, N573, P217 |
+| Difficulty | no levels to choose; low on purpose. One player believes that the game secretly gets easier for a while after many failures (P492); nobody else says so | P4, N573, P217 |
 | Aiming | the game always aims for you; can't be switched off | P4, P217, P322 |
 | Gifts | each chapter (and many parts) gives a new pair; the old pair is gone | P8, P59, P197, P702 |
 | Money, points, upgrades | none | P4, P15, P306 |
@@ -55,18 +55,18 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 | Tree, river | shoots mines from the raft | is motor and rudder | one drives, one protects | P231 |
 | Tree, plane | stands in the turret, later fights the squirrel chief by hand | flies the plane | he must hold the plane steady while she duels | P231, P674; 046, 057 |
 | Rose's Room, space station | **gravity boots**: walks on marked walls and ceilings | **size belt**: becomes small or big | small he fits through a hole in the wall (N866); she walks where the pull of the earth is switched off and gets to the other side | P362, P42, P434; her glowing soles in 056 |
-| Rose's Room, dungeon | **knight**: sword, long charge | **wizard**: ice and strong magic | he freezes lava so that she can cross; she charges over a gap and opens the gate from the other side | P434, P963, P131 |
+| Rose's Room, dungeon | **knight**: sword, long charge | **wizard**: ice and strong magic, jumps through space to another spot | he freezes lava so that she can cross; she charges over a gap and opens the gate from the other side. Seen slanting from above; N344 finds the angles of the charge odd (the review names no place; the dungeon is the most likely one) | P434, P963, P131, N344 |
 | Rose's Room, other parts | – | – | same tools for both (fidget spinners, trains, sums), often turned against each other | P482, P293; 054 |
 | Cuckoo Clock | **double**: a copy of herself (P831: it travels in time; that she can change places with it is our guess) | **time**: winds things back and forth | he raises a fallen bridge by winding time back (N560); she can be in two places, for example on a plate and on the way (guess) | P434, P972, P993, N911, N560; clock on Cody's back in 023, 050 |
 | Snow Globe | **magnet**, one pole | **magnet**, other pole | red pulls blue, same colours push: one lifts the bridge, the other crosses and pushes it back; both can also pull each other | P702, P445, P972; 017 |
 | Garden | **water hose and sickle** | **becomes plants**, among them a cactus that shoots | he is the plant that helps, she the gardener who waters and cuts: "Cody was support for May's offensive" (P677); that her water starts his shapes is a guess | P60, P132, P677, P869; 040, 045 |
-| Attic | **voice**: sings into coloured microphones, breaks and moves things with sound | **cymbal**: thrown and returns, also a shield | he blocks sound waves or hits switches and wires, she moves the platform he stands on | N251, N509; 024, 010 |
+| Attic | **voice**: sings into coloured microphones, breaks and moves things with sound | **cymbal**: thrown and returns, also a shield | he blocks sound waves or hits switches and wires, she moves the platform he stands on. At the DJ both make a beat at the mixing desk (P732) | N251, N509, P732; 024, 010 |
 
 **One contradiction:** P831 gives the hammer to Cody and the nails to May, and puts sap and match into the garden; P510 gives the time gift to May. All others and the pictures say what stands above, so we take these as slips.
 
 **The other view:** some players say that the gifts are "nothing more than red or blue keys" (N866): a button that only one can reach, a wire that only Cody can touch, a microphone that only May can use (N251). In their eyes the shed, the tree and the magnets use the gifts, the attic only names them.
 
-**Not equal:** P434 advises the weaker player to take Cody because May is harder; P677 also sees the harder tasks with May; P869 finds Cody's plants richer than May's tools in the garden; N241 says that in each part one of the two is more fun.
+**Not equal:** P434 advises the weaker player to take Cody because May is harder; P677 also sees the harder tasks with May; P869 finds Cody's plants richer than May's tools in the garden; N241 says that in each part one of the two is more fun. On the other hand a girl of nine played May through the whole game (P312).
 
 ## 5. Fights
 - About a third of the play (P4 puts it at 7 to 3).
@@ -78,7 +78,8 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 ## 6. How the partner behaves as a rule of play
 - Both can harm each other for fun: hammer him into the floor, pin her with a nail, throw snowballs, push the partner off, stick to the other's back with the magnets (P297, P324, P445, P176). It costs nothing: the other is back at once.
 - Minigames are the official valve for this: they have a winner, but nobody loses anything for the story.
-- One waits for the other: in some parts one player has nothing to do and only watches (P434, N675).
+- One waits for the other: in some parts one player has nothing to do and only watches (P434, N675). "Cody is waiting" (translated) even became a common joke among Chinese players (P340).
+- In some places the two part for a while, do different jobs out of each other's sight and meet again (P59).
 
 ## 7. The first 15 minutes, step by step
 1. Film scene: May comes home from work and asks about a dentist's appointment; the parents quarrel, Rose sees it (P322, P677).

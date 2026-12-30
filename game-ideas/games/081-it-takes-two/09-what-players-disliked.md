@@ -16,7 +16,7 @@ Many of these 1,000 say in the same breath that the game is excellent: they puni
 - **What:** see `05`, section 4.
 - **How often:** about 259 of 1,000, growing: about 50 of 150 in the part from late 2024 on; 99 of 994 positive ones name the elephant too (counted one by one).
 - **Quotes:** "You are the one pressing the buttons, and it makes you feel complicit." (N712). "You can't even skip the cutscenes" (N544).
-- **Why:** she is kind and begs; one is forced to press; there is no other way; the parents say sorry and feel bad while they do it (N344, N836, N860), but then dance in the tears and never speak of it again (N103, N677); it comes in a game that looks like a family film.
+- **Why:** she is kind and begs; one is forced to press; there is no other way; the parents say sorry and feel bad while they do it (N344, N836, N860), but then dance in the tears and never speak of it again (N103, P677); it comes in a game that looks like a family film.
 - **For a new game:** never force cruelty to the friendly; if something breaks, let it hurt the heroes and let the players mend it at once. Words of regret alone did not help here.
 
 ### 3. The parents and the story
@@ -76,7 +76,7 @@ Many of these 1,000 say in the same breath that the game is excellent: they puni
 - **For a new game:** languages as packs of their own.
 
 ### 11. Flashing, sickness, spiders
-- **What:** the kaleidoscope, the night club, the divided and swaying picture; realistic insects.
+- **What:** the kaleidoscope, the night club, the divided and swaying picture; realistic insects; for a few also clusters of holes and deep water (N22, N607).
 - **How often:** about 13 of 1,000 and 15 of 994 (keyword hits), but for these the game ends there.
 - **Quote:** "There's no way to skip it, as far as I know, and not enough of a disclaimer or warning beforehand either" (P975).
 - **Why:** no switches, no warning, no way round.
@@ -119,14 +119,15 @@ Many of these 1,000 say in the same breath that the game is excellent: they puni
 | Place | Fault | Source |
 |---|---|---|
 | Slide after the drill, first ten minutes | stuck | N693, N566 |
-| Prologue, after the toolbox | crash | N116, N5 |
+| Boss fight of the prologue (N116); after the toolbox (N5, N689) | crash again and again | N116, N5, N689 |
 | Basketball | goes on only after a change of the settings (N489 doesn't say which one) | N489 |
 | Ball tube | can't be lifted at 120 pictures a second, only at 30 | N539 |
 | The Greatest Show | the ball doesn't come out, still in 2025–26 | N775, N779, N825 |
 | Feed the Reptile | doesn't start | P753 |
-| Clock, left tower | bridge shakes and doesn't rise; tower enemy dies together with the players | N560, P244 |
+| Clock, left tower | bridge shakes and doesn't rise (N560) | N560 |
+| Clock tower | the small boss of the tower dies in the same second as the players, who are then stuck | P244 |
 | Clock, online | the pictures of the two players run out of step; the timer of a minigame is wrong | N749 |
-| King and queen | a player who died while hitting them came back in an empty space | P67 |
+| King and queen (chess figures, title only) | a player who died while hitting them came back in an empty space | P67 |
 | Snow tower | partner's actions don't arrive in the common picture | N668 |
 | Garden | crash | N986 |
 | Attic | red microphone hangs; end of the DJ throws out | N748, N215, N142 |

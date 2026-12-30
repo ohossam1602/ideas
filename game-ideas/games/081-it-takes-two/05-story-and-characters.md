@@ -19,7 +19,7 @@ A house in the country with a yard, shed, old tree and garden, somewhere near a 
 | 8. Rose's room | A toy astronaut monkey guards Rose, because he has seen how the quarrels hurt her. May promises him not to make her cry. He is defeated and blown up. He was once a present of May herself, from one of the few moments in which she had time for Rose (N836). | P280, N272, N126, N613, N836 |
 | 9. Queen Cutie | They break Rose's dearest toy, see section 4. Rose cries, the parents dance in the tears. Nothing changes back. | N47, N103, N126 |
 | 10. The letter | They find a letter by Rose and hope that it helps. Hakim says that they are not ready and tears it into four pieces: **time, attraction, passion, music**. He locks them into his therapy. | P33, N251 |
-| 11. Time | The cuckoo clock: they had no hours left for each other. "We lose us", Cody says (P67 does not say where; that it belongs here is a guess). | P67, P280 |
+| 11. Time | The cuckoo clock: they had no hours left for each other. "We lose us", Cody says (P67 names no place and prints it directly before the talk at the stage, step 14; that it belongs here is a guess from the theme). | P67, P280 |
 | 12. Attraction | The snow globe, bought at a ski resort they once visited (P248), on the trip where Cody proposed to May on the snowy mountain and forgot his words. For the first time they praise each other. In the lift after the storm it is quiet. Here or just after it lies a power station, where they learn to thank each other (P280 only, place not sure). | P59, P280, P68, P248 |
 | 13. Passion | Cody's garden, once his joy, is sick. May helps him to heal it. | P280, P677, N251 |
 | 14. Music | May once sang, even with a band; she stopped when work and child came. In the attic, before the stage, she is afraid. Hakim tells her: "You weren't born to be perfect. You were born to be you." She sings. | P67, P755, P280 |
@@ -74,10 +74,10 @@ N236 confirms that she speaks to them, gets no reaction and is sad; in P451 she 
 ## 4. The elephant scene
 
 **What happens, step by step**
-1. After the prison of the castle and a fight with the guards the parents reach the top (N47, N126). To the guard at the gate May says that they are messengers (N272).
+1. After the prison of the castle (N126; P280 names it only after Cutie) and a fight with the guards the parents reach the top (N47, N126). To the guard at the gate May says that they are messengers (N272).
 2. Cutie greets them warmly, wants to give cookies and a hug and to skip rope with them (N16, N60, P838).
 3. They tell her what they want. She runs. A chase on slides and toys, she is caught in a claw machine; her leg is stuck and is torn off (N712; "claw machine": title only).
-4. She crawls on, begs, says that friends help each other (N170). The players must press a key again and again to drag her to the edge; an ear is torn off (N43, N71, N82, N126). Meanwhile they say sorry (N860, N698), and May says that she feels like a terrible person (N836, N344; N71 quotes "i am feeling quite evil doing this...").
+4. She crawls on, begs, says that friends help each other (N170). The players must press a key again and again to drag her to the edge (N82, N88, N944). One ear gets pinned to the ground by a needle and is torn off as they pull on (N71; N293 saw it pinned, N126 and N170 torn off). Meanwhile they say sorry (N860, N698), and May says that she feels like a terrible person (N836, N344; N71 quotes "i am feeling quite evil doing this...").
 5. She holds on to the edge of the shelf and is pushed down (N47, N894). A joke falls in between that they perhaps need therapy (N219).
 6. Below, Rose finds the broken toy and cries. The parents cheer and dance in the tears. Nothing happens (N29, N85, N103).
 7. The game goes on to the letter; nobody speaks of it again (N251, P677). Cutie returns, sewn up, only in the credits (P923).
@@ -88,7 +88,7 @@ Length: from more than two minutes (N344) to nearly five (N832). It can't be ski
 
 | Side | Voices | Count |
 |---|---|---|
-| Against, main or second reason not to recommend | cruelty to a friendly being who does not fight back; forced key presses make one guilty; words of regret during the deed, but none afterwards (N103, N677, N774); breaks the tone of a family game; hurts those who had such parents | about 259 of 1,000 negative reviews (own count while reading) |
+| Against, main or second reason not to recommend | cruelty to a friendly being who does not fight back; forced key presses make one guilty; words of regret during the deed, but none afterwards (N103, P677, N774); breaks the tone of a family game; hurts those who had such parents | about 259 of 1,000 negative reviews (own count while reading) |
 | Shocked, but recommend all the same | jokes ("war crimes", P900, P865), therapy bills (P869, P896), closing one's eyes (P933) | 99 of 994 positive reviews name the elephant (counted one by one; not all are complaints) |
 | For it | it shows how selfish parents hurt a child (P280, P434, P695, P853); without it the parents would have nothing to learn; P963 likes the level, not the story | a small minority |
 

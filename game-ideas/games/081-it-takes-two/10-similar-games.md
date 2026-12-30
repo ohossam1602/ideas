@@ -21,7 +21,7 @@ What is said about each game comes from the players' reviews and Steam news of I
 - **Learn:** a feeling can lie in the hand itself.
 
 ### 4. Portal 2 (co-op part)
-- **Relation:** named most often as the only equal (P94, P187, P237, P542, P584) and as the better one (N58, N811, N953, N973).
+- **Relation:** named as its equal (P94, P187, P237, P542; P584 beside A Way Out and We Were Here) and as the better one (N58, N811, N973).
 - **Better:** real thinking; one may look into the partner's view with a key instead of a fixed half (N992); one wants to finish it in one go (N58).
 - **Worse:** hard for people who never play, no warm story of two people (general knowledge, not proven here).
 - **Learn:** one gift with depth can carry more than twenty without.
@@ -33,7 +33,7 @@ What is said about each game comes from the players' reviews and Steam news of I
 - **Learn:** without clock and score even a weak partner stays calm.
 
 ### 6. Unravel Two
-- **Relation:** also EA, two small figures of yarn in a big real world; one can also play alone by changing the figure (P125, P416, P968).
+- **Relation:** also EA, two small figures of yarn in a big real world; one can also play alone (P125), by changing the figure (P968, from a list in that review made with ChatGPT). P416 names it as alike.
 - **Better:** playable alone, quiet, short.
 - **Worse:** both can do the same; less variety (general knowledge, not proven here). Its players met the same EA program (N378).
 - **Learn:** a thread between two figures shows closeness without a word.
@@ -45,13 +45,13 @@ What is said about each game comes from the players' reviews and Steam news of I
 - **Learn:** hide from one what the other needs, at least in one part.
 
 ### 8. Trine (series)
-- **Relation:** fairy-tale platform riddles with different gifts for each figure (N643, N760, P968).
+- **Relation:** fairy-tale platform riddles with different gifts for each figure (general knowledge, not proven here); N643 and N760 name it for people who want more challenge or freedom, P968 only in its ChatGPT list.
 - **Better:** more than one way to solve a task, playable alone or with others (N760 would rather play it again).
 - **Worse:** always seen from the side, the same three gifts to the end (general knowledge, not proven here).
 - **Learn:** gifts that combine freely give the clever players something to do.
 
 ### 9. Human Fall Flat
-- **Relation:** clumsy figures, friends, laughter (P70, P968).
+- **Relation:** clumsy figures, friends, laughter (P70; also in the ChatGPT list in P968).
 - **Better:** free nonsense, own ways through, more than two players (general knowledge, not proven here).
 - **Worse:** no story, goals bring impatience (P70).
 - **Learn:** wobbling bodies make jokes without writers.
@@ -76,7 +76,7 @@ Cells without a review number are general knowledge, not proven here.
 
 | | It Takes Two | A Way Out | Split Fiction | Portal 2 co-op | Overcooked | Unravel Two |
 |---|---|---|---|---|---|---|
-| Alone possible | no | no | no | not in the co-op part | yes (general knowledge) | yes (P968) |
+| Alone possible | no | no | no | not in the co-op part | yes (general knowledge) | yes (P125) |
 | Different gifts | yes, new each chapter | hardly (P59) | yes | no (general knowledge) | no | no (general knowledge) |
 | Clock or score | no | no | no | no (general knowledge) | yes (P70) | no (general knowledge) |
 | Riddle depth | low (N596) | low | low to middle | high (N58) | – | low |
