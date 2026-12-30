@@ -1,0 +1,3 @@
+A1 achievements|N|achiev|достижен|ачив|成就|conquista|logro|succ[eè]s|başarım|trophies|업적|実績|osiągni
+S1 secret|N|secret|hidden|unlock|секрет|скрыт|спрятан|隐藏|解锁|ocult|escondid|cach[ée]s?\b|gizli|히든|隠し
+V1 progression|N|progress(ion|es)|unlock|level up|upgrade|earn|разблок|прокач|解锁|открыва

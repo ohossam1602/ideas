@@ -1,0 +1,99 @@
+
+## \bmaps?\b.{0,40}(tribal|farmer|medieval|ancient|viking|dynasty|pirate|spooky|western|simulation|neon|hidden|secret)|(tribal|medieval|ancient|viking|pirate|spooky|simulation) map : 7 (0N/7P)
+ P15: campaign has exceeded expectations. Well done LandFall! MAPS: Lots of new maps to play, and not just the same map reskinned! (For example the Ancient2 map which includes buildings) This allows for new variations and strategies to be developed, as well as exci
+ P44: campaign has exceeded expectations. Well done LandFall! MAPS: Lots of new maps to play, and not just the same map reskinned! (For example the Ancient2 map which includes buildings) This allows for new variations and strategies to be developed, as well as exci
+ P144: ry blossoms and statues, focusing on multiple paths and a large pit in the centre, The polar opposite to this map is Medieval 2, which has a large open field in front of a large castle, which makes for good army composition strategies.
+ P308: Very good game to play when bored. it has many different maps with secret troops on each map. Overall good game.
+ P402:  figure out what composition of units is best to defeat the level. Kind of like a puzzle game. + Within these maps there are plenty of secrets to be found to unlock other units. The way they've done this feels very fitting and is one of my favourite d
+ P725:  fun game and its really good for letting your creativity loose because you can make cool characters and cool maps and the neon update pretty cool even tho i dont understand the map creator its a awesome game
+ P925: t of content here for the price point of the game, I am mostly satisfied with my experience here. I think the maps also have some secrets, but I did not explore this too much and only found one with my playtime, but I am sure there a guide to fin
+
+## win condition|kill (the )?(vip|leader)|survive|获胜条件|胜利条件 : 2 (2N/0P)
+ N219: , but that is to expected with these games. Hurray for modders. This is just one of those games that can only survive while being in early access, so until I'm proven wrong in the near future (not gonna happen as it will contin
+ N953: ts dozens of units. By the Simulation campaign, though, I felt this balance slip off a cliff. So many of your win conditions from here on out are predicated on whether a few or one of your units (yours or the enemy's) hits a ranged a
+
+## blind|迷雾|fog : 6 (4N/2P)
+ N3: There are too many people who are blinded by the hype who left positive reviews after playing it for 10 minutes. The game isn't very good and is defi
+ N356: i think it SUCKS LIKE TRASH I BECAME BLIND FROM THE GRAPHICS I SWEAR DO NOT EVER PLAY THIS GAME IT SUCKSSS
+ N755: e levels are either way too easy or too hard. There is no explanation to what unit counters what, so you just blind guess until you get it right or you give up. Some times you still lose even with a perfect counter. Ranged un
+ N762: see what the other player is building for army.... and just wait until he places his units then counter play. fog of war for the love of god...
+ P76: , looses an arrow that, predictably, does nothing. A flash of steel leaves him sprawling. The shogun's breath fogs in the air. He turns limply toward the nearby forest and trudges forward, the arrow in his shoulder a painfu
+ P106: ers or anyone with minor tactical sense. It is a game for those who enjoy watching human-like soldiers wander blindly onto a battlefield, wielding all manner of strange and magical weapons or abilities. It is a game about cha
+
+## twitch|直播 : 4 (2N/2P)
+ N23: .4.6 我觉得这款游戏被吹爆了，除了我下载后立刻玩的2个小时，现在已经不太想玩了。 游戏几乎不需要怎么动脑子，游戏性体现在傻吊的人物造型，人物的鬼畜动作和各种迷之BUG。 但是这些都对不上我的笑点，也许适合一些找乐子做直播的人吧，不太适合我。
+ N687: 非常適合直播做笑果、對打同樂 但單人遊玩顯得重複過多、容易油膩
+ P751: 从小就渴望玩这个游戏 因为家里没有电脑 只能天天看直播看别人玩 每天都在盼望着自己也能玩到 现如今7年过去了 自己也买了台电脑第一时间就买了下来 ，满欢新喜的打开了游戏才发现这也没有那么好玩了 再也没有儿时那种梦寐以求了 或许是我长大了吧 终不似，少年游！
+ P820: ムページへ行くと、チームの中にニワトリがいたり、ワイン一気飲みおばさんがいたりして頭がハッピー。 最近はパブリッシャー業が忙しく、マルチプレイホラーの「Content Warning」、マルチプレイ登山の「PEAK」等、Twitch界隈で盛り上がっているタイトルをパブリッシング。調子良いですね。おめでとう。 既存のジャンルを捻って曲げて丸めて広げて叩いて伸ばしてぶっ壊すのが彼らのやり方。 本作TABSも既存のUEBSのアイデアを丸パクリして良い方向
+
+## health bar|血条|полоск : 4 (1N/3P)
+ N164: amage types, only units dps, the only possible strategy is to distribute the units, the game is too basic. No health bars to see units life. I regret to have purchased this game.
+ P20: 过的了有时候过不了 -平衡问题还需改进，有足够的钱可以蛇弓气球弓加个冲锋无脑碾压关卡 *建议增加随时随地暂停截图功能 - 制作组已改动，按T暂停（按G是慢动作） *建议增加加速功能【特别是在自定义里】 *建议增加可开启的血条UI *建议增加联机对战功能【这个不强求了……还要做服务器】 *建议增加创意工坊关卡功能 - 已有 *平衡问题还需进一步测试，特别是蛇弓气球弓之类的imba兵种 *建议优化角色行进路线/逻辑，至少不要卡墙 *期待更多兵种
+ P349: 争开始的时候，可容不得你现在这样。后面那位独眼射手，我不清楚你这样的拿弓姿势是哪位大师教给你的，但是希望你能活在当下，而不是活在裆下。右边那位三米多高的兄弟，请不要这样摇来摇去。虽然你看起来比我们高很多，但是实际上我们的血条是一样长的。好了，小子们，开战吧！ 史上最搞笑与无厘头的战争模拟器 选好场地，创造军队，来进行一场搞怪的战斗——以一个极其夸张的姿势冲锋并和一大群人一起摔倒在地；正常地走路然后突然将全身关节扭曲成一个诡异的姿势但是并不影
+ P705: 家就可以亲自操控士兵在战场上行动了。 有了这个功能，玩家可以化身人海中的一员，与友军一起一拥而上围剿敌人，也可以在后排放置许多治疗师，自己则扮演在前方以一当十的君主，在接受友军治疗的同时以一己之力将千军万马拦在身前，看着血条蹦极也是非常刺激。 如果不想对战固定的兵种，沙盒模式也是消磨时间的好方式。在沙盒模式中，玩家可以使用无限资金、在任意地图上随意摆放兵种，并且就连对方的兵种也可以自己设置，实现真正意义上的自由。在这个模式中，玩家就是上帝，
+
+## split.?screen|分屏|same (pc|computer|screen)|couch|local (co|mult)|один(ом)? (комп|экран)|локальн : 1 (1N/0P)
+ N96:  is added, but even then it seems like new factions become pretty old fast. What the game needs at least is a local multiplayer where player 1 makes an army with given budget, and player 2 then makes an army with given budget, and
+
+## controller|gamepad|手柄|геймпад|steam deck : 8 (6N/2P)
+ N156: I cant get past the first screen now, it says press "A" and looks like an xbox A, even with a controller thinking that may work, uninstall and reinstall and still nothing
+ N160: 's "early access", etc, and to hit "OK" to continue. The OK has an A in a circle next to it, like I'm using a controller. I don't have a controller. Reload, restart, both a couple times, verify games files, all that....then I read
+ N556: t for me, with the combat being super slow, but I do also have to say the controls on both keyboard/mouse and controller sucked HARD. Keyboard/mouse feels more like you're using Blender than playing a simulation game, with the cam
+ N773: Один раз поиграл, после этого на следующий запуск просто пропала мышка, с клавой, в меню ничего не выбрать, геймпад не работает как ни крути. Удалял все файлы что нашёл по игре и переустанавливал - не помогло, деньги не верну
+ N804: The campaign runs fine on STEAM DECK OLED, but in sandbox mode framerate drops to like 2 fps, even with just a handfull of characters on screen. I
+ N859: Immediately broken, Unable to do anything without turning my controller on and I'm not dealing with that
+ P389: you can do in the mode. there's 3 sections LOCAL, FRIENDS AND QUICK MATCH. Local is there you plug in a other controller i think and your friend and you get to pick a team and both of you duel it out to see who has the better team
+ P653: Пройдено на Steam Deck Описание: Аркадный симулятор боев. Есть две команды синие и красные и наша команда должна одержать победу над
+
+## hot ?key|press (the )?[a-z]\b|按.{0,2}[A-Z]|нажми|клавиш|keybind|rebind : 7 (2N/5P)
+ N5: 通关后按TAB就黑屏闪退，打到第三大战役大概有六次了，然后游戏内容好少，兵种也很少，虽然早早的加到愿望单了，但是50块钱还是不值得购买的，等打折或后期更新吧。
+ N965: 去你的STEAM，去你的TABS，我他妈辛辛苦苦捏了几个月的人物，居然全都没有了。 事情是这样的，我遇到一个同时按ctrl和鼠标左键就会绿色界面的BUG，我大退游戏以及大退STEAM都没有用，我删了游戏之后发现本地的几十个人物全他妈没了，我当时还觉得还不错，都可以重新搞数值重新建模了。但我他妈今晚饭都没吃，勉强恢复了一点进度之后，我朋友拉
+ P20: 卡 -有障碍物的时候角色容易卡住 -玩久了感到无聊 -有些1v1的关卡很看脸，有时候过的了有时候过不了 -平衡问题还需改进，有足够的钱可以蛇弓气球弓加个冲锋无脑碾压关卡 *建议增加随时随地暂停截图功能 - 制作组已改动，按T暂停（按G是慢动作） *建议增加加速功能【特别是在自定义里】 *建议增加可开启的血条UI *建议增加联机对战功能【这个不强求了……还要做服务器】 *建议增加创意工坊关卡功能 - 已有 *平衡问题还需进一步测试，特别是蛇弓
+ P108: 、有胖有瘦，有手非常长的，也有腿相当短的。 这让哪个游戏的NPC机制能与之匹敌？虽然咱这游戏是叫 《全面战争模拟器》 ，不能说算是那种——“游戏”？但确实也是游戏！ 4.如果觉得打斗不够激烈，没有那种身临其境的感觉？ “按F进入坦克” 这句话在本作得以实现！按“F”键在打斗时进入想要操控的小兵身体，由自己来操控小兵参与战斗！ 5.隐藏兵种！几乎是每一张地图，都会在一些地方放置特殊的物品，你只需要将摄像机靠近点，然后对着它看......它发金
+ P128: 跟大家说一下2020.4.1更新：1.去到steam商店的tabs页面，往下翻，看到DLC有个bugDLC，下载它（有两种，付费和免费都一样，付费是为疫情捐款） 2.启动游戏，进入一把游戏，按ESC键打开setting，选择上面第五个设置（带bug字样的），就可以使用DLC功能了 3.功能翻译：从上往下 1.烟花变大变强 2.单位不会死亡 3.攻速变快 4.气球兵的气球会很大？好像是这样 5.单位会变巨大 6.单位
+ P223: я за член рыцаря и скринул его в пропасть, сопроваждая при этом странными и в то же время угарными выкриками (Press F to Respect за рыцаря). Это конечно же не все "+" визуала и всё остальное вы должны найти сами :) А теперь пер
+ P705: 和敌人相同兵种，进行一场单挑较量。在一些情况下游戏的ai比较“弱智“，经常出现跳墙摔死的结果，这就不得不提到《全面战争模拟器》另一个广受好评的功能了。在战斗中玩家可以通过”G“减缓时间，在慢镜头中将视角拉近一个单位，然后按”F“附身士兵，玩家就可以亲自操控士兵在战场上行动了。 有了这个功能，玩家可以化身人海中的一员，与友军一起一拥而上围剿敌人，也可以在后排放置许多治疗师，自己则扮演在前方以一当十的君主，在接受友军治疗的同时以一己之力将千军万马
+
+## tutorial|教程|обучени|explain : 27 (17N/10P)
+ N78: y Positive". I didn't find more than an hour of gameplay here. I finished the first campaign, which is just a tutorial. The majority of that time was spent zoomed out waiting to see if my side would win or if I would have to rep
+ N116: even for early access, no tutorial and a frustrating first 3 levels make this a real slog. Rather than waste time on lengthy trial and error, I 
+ N130: A working tutorial would make this game much more fun. If you like just launching into a sandbox game with no instructions, then
+ N261: ng it a chore just to set up a battle. Adding insult to injury is the game’s lack of coherent instructions or tutorials. You’re left to flounder about, trying to figure out how to make sense of the chaotic mess on your screen. T
+ N354: Crude UI with a crap introduction that doesnt explain anything about the game.
+ N373: 我现在心态非常爆炸，战役介绍，理论上应该是新手教程没错吧，为什么那个中等军队那么屌难，不是难不难的问题，是不是有bug啊，草，那个宙斯是我能有的最强远程了，打那个熊斧头人一只都打不死，而且那屌东西能aoe一下秒完我所有近战角色，这打nmd，傻逼吧，怎么过啊，草，怎么集火
+ N394: Было интересно проходить обучение, ожидал разные кампании с разными юнитами и тактикой за них, а получил миссии, где все доступно, 80% которых
+ N537: Tried the first mission (tutorial) 10 times and failed 10 times
+ N621: so if its 'accurate' then explain how a unit thats an elf drops a present that spawns a random units now thats not accurate
+
+## possess|附身|вселит|control (a|one|your) (unit|troop) : 18 (3N/15P)
+ N252: e popped after 1 shot from a balloon archer), Kill 100 Vampires while possesing a knight unit, I did not even possess a knight unit. One of my biggest complaints though, if you play a big battle for example workshop athens and 
+ N558: uite boring. -No tactical or strategic depth. You have no control over your units (other than by individually possessing them) and the AI for every single unit really is basically just 'march towards the nearest enemy until in 
+ N953: r units (yours or the enemy's) hits a ranged attack or swings their weapon properly. Yes, you can technically control your units but (1) you can only control one at a time and (2) you still have to deal with the game's janky physics. You
+ P144: ontrol This mode is entirely optional but I think adds a new element of strategy to the game, allowing you to control a units movements and attacks, allowing you to prioritise all of your archers to defeat the ballista before the shei
+ P152:  l'écoute des joueurs + beaucoup de fonctionnalités utiles/marrantes, telles les conditions de victoire et la possession d'unité + mises à jour fréquentes, pour corriger les bugs et faire des changements d'équilibrages +durée d
+ P207:  une armée ennemis vous avez de l'argent vous créer votre armé et vous regardez le combat vous pouvez prendre possession d'une de vos unités pour aller au front, mais vous ne pouvez pas donner d'ordre ce qui rend TABS intéressa
+ P281:  after some time. Really the fun came from the sandbox, but even after a while that got boring. The character possession gave some more good times. Then, finally, they added multiplayer. This brought a whole new level to the ga
+ P366:  levels + Workshop + Funny characters/sounds + Customization + Multiplayer + Remote play together + Physics + Possession of units + Optimized (Unless you spawn 100+ units…) + Beautiful + It just works + Yes + Why are you still 
+ P409: но на весь день зятянутся своих персов делать очень интересно и потом сопостовлять их или взять два мечника и вселиться в одного и будет драка не на жизнь а на смерть игра крутая советую всем
+
+## slow.?mo|慢动作|замедл|bullet time : 16 (5N/11P)
+ N72: eally spend money on their equipment can't really enjoy the game as well as me. They always have to put it in slow motion and keep the graphics REALLY bad just to make it run smoothly. I know this is because of the detail to ev
+ N153: hinks I am on xbox. Not worth the money I cannot even use the bug dlc because everytime I click it buts it in slow motion. Once again, not worth the money.
+ N661: Okay for what it advertises to be but not worth $20. Would be nice if you could adjust slow-mo and disable friendly fire / edit pathfinding.
+ N914: Dear devs, the game is well made and I like a lot about this game. (humor, camera options, 2 kinds of slow motion) But the gimmick is played out after 20 minutes. Even for €1,89 I was tempting to refund... It needs a fu
+ N975: ставить кнопку замедления времени, которая просто необходима во время больших сражений вместе с кнопкой чтобы вселяться в существ и
+ P15: r easy to get a hang of, more 'advanced' controls such as 'f' for fly-around camera (before match starts) and slow-mo controls (left-click and g) are not pointed out to you. Maybe a basic tutorial might help here? SUPERLAG: Sup
+ P20: 时候角色容易卡住 -玩久了感到无聊 -有些1v1的关卡很看脸，有时候过的了有时候过不了 -平衡问题还需改进，有足够的钱可以蛇弓气球弓加个冲锋无脑碾压关卡 *建议增加随时随地暂停截图功能 - 制作组已改动，按T暂停（按G是慢动作） *建议增加加速功能【特别是在自定义里】 *建议增加可开启的血条UI *建议增加联机对战功能【这个不强求了……还要做服务器】 *建议增加创意工坊关卡功能 - 已有 *平衡问题还需进一步测试，特别是蛇弓气球弓之类的imb
+ P41: vertimento assicurato. 2- Ottime possibilità di crescita. 3- Modalità sandbox soddisfacente. 4- Divertente lo slowmotion. 5- Bell'utilizzo della fisica ( anche se basilare). 6(?)- possibile futura modalità per customizzare le 
+ P44:  record, I'm a little disappointed, however I'll get to that later. Let's start with the good parts. Improved Slow Motion: On the alpha version, There are none of the slow motion sounds at all, But this release on steam does ha
+
+## dlc : 28 (6N/22P)
+ N153: ing screen xbox bug but inside the game it thinks I am on xbox. Not worth the money I cannot even use the bug dlc because everytime I click it buts it in slow motion. Once again, not worth the money.
+ N155: I think the game is boring, and i didnt get my DLC bug menu. I tried to re-install it but it didnt work
+ N227: Depois que eu baixei a DLC, o jogo não fica mais em tela cheia, sem contar que eu só consigo acessar o jogo por alguns segundos antes de
+ N247:  steam workshop or B: They want to be the ones to make more models and abilities and sell them as purchasable DLC. Not to mention you can't increase or decrease weapon size. How am I supposed to create a working army of Dwa
+ N539: why is there DLC when their game isnt even made? They will say it isnt finished yet when you open it. But they released DLC?
+ N999: s there are. This game has been out for 5 years now??? Could of added so much more content by now, even if by DLC.
+ P53: etri, la cosa si fa sempre più intrigante! AGGIORNAMENTO #3: Con l'aggiunta anche della fazione western e del dlc che aggiunge i bug vi divertirete ancora di più! AGGIORNAMENTO #4: Con la possibilità di creare le proprie un
+ P60: ia dá o charme do jogo. Compra logo essa bagaça. Landfall, 3 anos valeu a pena. Certeza. E eu pagaria por uma DLC com o Trump (que estava na Alpha) ou os Neons (também na Alpha) e sua deliciosa loucura. Só senti falta dos P
+ P95: ...删不掉的一款游戏，称其为沙雕界的王者也不为过，同时兼顾了沙雕，即时战略，动作射击等要素，可玩性强,价格也不高，非常推荐买一个玩玩，体验在欢声笑语中打出GG的感觉。周年更新的DLC把沙雕气息又推上了一个新高度，非常期待未来的单位编辑器...

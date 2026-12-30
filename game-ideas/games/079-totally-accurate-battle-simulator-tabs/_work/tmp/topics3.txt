@@ -1,0 +1,9 @@
+L09 childhood, toy soldiers|P|childhood|as a (kid|child)|toy soldier|little (kid|boy)|when i was (a |like )?(\d|kid|child|young|little)|nostalg|детств|солдатик|ностальг|小时候|童年|兵人|从小|inf[âa]nci|enfance|çocukluk|어릴|子供の頃|soldaditos|soldadinhos
+L09b saw it in videos first|P|youtub|ютуб|B站|b站|视频|v[íi]deo|유튜브|動画|izle|streamer|主播
+L12 sound and music|P|sound|music|soundtrack|voice|\bost\b|звук|музык|озвуч|配音|音效|音乐|bgm|声音|叫声|m[úu]sica|sonido|musique|bruitage|voix|müzik|음악|소리|효과음
+L11 look|P|graphic|art ?style|visual|beautiful|pretty graph|график|красив|визуал|画风|画面|美术|gr[áa]fic|graphism|grafik|그래픽|グラフィ
+L11b maps|P|\bmaps?\b|\bкарт(ы|а|ам|ах|у)?\b|地图|mapas?\b|harita|맵|マップ
+L14b buy on sale|P|\bsale\b|discount|скидк|打折|折扣|史低|promo[cç]|descuento|solde|indirim|할인|セール|angebot|promoc
+L17 no blood, for children|P|no blood|bloodless|family|\bson\b|my kid|children|血腥|老少|дет(ям|и|ей)\b|сын|ребен|crian[çc]a|ni[ñn]os
+L18 relaxing time killer|P|relax|stress|time.?killer|kill(ing)? time|pass(ing)? time|解压|减压|放松|打发时间|消磨时间|расслаб|убить время|скоротать|pasar el rato|passar o tempo|passer le temps|desestress|relaj|relax
+L19 every battle different, luck is fun|P|unpredictab|every (battle|fight|time).{0,25}(different|new|unique)|never (know|the same)|непредсказ|кажд(ый|ая) (бой|битва|сражен)|不确定|随机|永远(想|猜|不知)|chaos|chaot|хаос|混乱|impr[ée]v

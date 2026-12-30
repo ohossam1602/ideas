@@ -1,0 +1,88 @@
+
+## the introduction|introduct|введени|вступит|介绍关|战役介绍|入门|イントロ|introduç|introducc : 13 (6N/7P)
+ N354: Crude UI with a crap introduction that doesnt explain anything about the game.
+ N373: 我现在心态非常爆炸，战役介绍，理论上应该是新手教程没错吧，为什么那个中等军队那么屌难，不是难不难的问题，是不是有bug啊，草，那个宙斯是我能有的最强远程了，打那个熊斧头人一只都打不死，而且那屌东西能ao
+ N460: я готов убить того, кто создал вступительный 17 уровень, потому что его никак нельзя пройти. Какую армию не сделаешь, её постоянно контрят
+ N477: 傻逼游戏。 没错，我是玩了内置战役之后专门来骂人的。 您更新版本之后，部分怪数值变高，我方一点都没进步。谁家的介绍关是这样的？对面一个熊，我方两个宙斯射了他5分钟他都没死，转手把两个宙斯都反杀了。那�
+ N611: apenas termino la introduccion y me permitieron todos los personajes del juego que estaban super rotos aciendo el juego super f
+ N953: te dissonance between the game's design and its achievement design. The game starts off fun enough. The Introductions campaign is a perfect balance between providing the player a fair unit economy and strategic chall
+ P17: get to spend for every battle in the campaign with every unit at your disposal (except for the unit introduction levels). They stuck with a sandbox style in the campaigns. I really feel that some sort of progr
+ P154: , что очень жаль, т.к. мне не хотелось бы после кампании заходить в игру намного реже. Неплохим нововведением были бы баталии 1 на 1 между игроками по сети с ограни�
+ P450: rectly. Campaign The campaign is good, with many different campaigns to enjoy. Campaign Included. - The Introduction - The Adventure - The Challenge - Dynasty - Renaissance - Pirate - Spooky - Simulation - Wild West 
+ P466: ечных юнитов. Простая, но приятная картинка. в Totally Accurate Battle Simulator несколько режимов,"Введение", «Приключение», «Испытание» и "Компания". Введение представляет со�
+ P500: Introduction : Totally Accurate Battle Simulator (TABS) est un jeu de simulation de batailles qui utilise une
+ P553: e multiplayer versions of battles. This is your game. This truly is a great time. If I can beat the introductory level, then ANYONE can do it. That said, this is FUN. Once I got to the campaign level, I realiz
+ P705: 喜欢看旗鼓相当的两个势力互相缠斗，或是看一群杂鱼围攻一个强大的个体，猜测哪一方会取得胜利。在《全面战争模拟器中》，玩家可以尽情观看各种兵种在许多地图上的激烈厮杀，充分体验赛博斗蛐蛐的乐趣。 作为游�
+
+## the challenge|challenge campaign|挑战战役|челлендж|вызов\b|冒险|the adventure|приключен : 11 (3N/8P)
+ N698: ов. А потом стравите их, будет весело! Ну а ты если продвинутый интелект в этой игре, может бросить вызов и создать свою карту! Ну, подытожим-ждите скидку, 800 уж оче
+ N797: TMD你们是那XX做的关卡平衡吗，除了介绍，冒险和挑战剩下的做的跟TM屎一样，反正对面总是比你强，还有放你妈的骑兵啊CNMBD一关给你坐牢半个多小时，整个战役又臭又长，除了上面提到的那三剩下的都跟屎一样，就你们�
+ N927:  игры так еще к этому начиная с главы династия начинается полная душная залупа в которой начинаются челленджи потипу вот тебе несколько бомжей против армии бот
+ P35: о юнитов,да еще и больше будут добавлять со временем. 5. Хорошая компания. Есть 3 компании. Вводная,Приключение и Челлендж. Очень советую пройти. 6. Всякие дрючки с �
+ P176: t put into making female characters. Even having them as basic pawn-y characters is a nice variety. The challenges and in-game campaigns are great and are actually challenging, and I can't wait to download maps th
+ P223: дают возможность протестировать новые фракции в разных направлениях и возможностях, а также бросить вызов себе. Сам экран создания стратегии населяют инормат�
+ P380: you can do a lot with this game with the challenge of the missions and just messing around in the sand box this game is ultimately just really really 
+ P432:  can be very addicted trying to beat all the levels and getting all the achivements. If your up for the challenge be prepare to take many many hours im a more than halfway there after 40 hours.
+ P450: e campaign is good, with many different campaigns to enjoy. Campaign Included. - The Introduction - The Adventure - The Challenge - Dynasty - Renaissance - Pirate - Spooky - Simulation - Wild West - Legacy - Fanta
+ P466: . Простая, но приятная картинка. в Totally Accurate Battle Simulator несколько режимов,"Введение", «Приключение», «Испытание» и "Компания". Введение представляет собой очень про
+ P624: 全面战争模拟器---滑稽战斗的疯狂冒险 1.这款游戏是一场荒谬的、滑稽的战斗冒险，各种搞怪的兵种在游戏物理引擎里不受控制地摇摆、飞舞； 2.创意也是这款游戏的一大亮点。你可以自由组建各种各样的部队，从史诗级�
+
+## dynasty|династ|王朝|renaissance|ренессанс|возрожден|文艺复兴|르네상스 : 12 (2N/10P)
+ N213: love it so much! It was everything I ever hoped for, especially with the release of the new faction Dynasty and the secret faction (Pieces out of place hidden around various maps)! But why am I saying this w
+ N927: охуя багов а разработчики решили выдать их за смешные механики игры так еще к этому начиная с главы династия начинается полная душная залупа в которой начинают
+ P61: 以后如果开创意工坊更是潜力无限。工作室做游戏肯定是要考虑出名的文化而不是最强大的。突出古代亚洲文化的兵种居然日本元素最多，证明了我们对世界的文化输出不如日本，仍需要加倍努力。说日本怎么有猴王的，不
+ P62:  these people are just haters because its a totally accurate battle simulator. The new updates like dynasty and the unit creation will totally create a better game, so I have high hopes.
+ P81: till doing their part, by updating and polishing the game as much to their ability. I mean hey, the Renaissance update came out so thats a plus in my book. TABS is a fun wacky sandbox game. Right now, we just ki
+ P144: ifferent units are separated into 9 different factions, (Tribal, Farmer, Medieval, Viking, Ancient, Renaissance, Dynasty, Pirate and Spooky), which all feel very different. For example: The Medieval faction focu
+ P197: 그냥 존나 재밌음. 근데 히든 유닛 찾는게 좀 오래걸리고 그거 찾는다고 몇시간 헤메서 구역질 한 적도 있음. 히든 유닛만 다 찾으면 샌드박스를 하든 캠페인을 하든 꿀잼 르네상스 맵 진짜 꿀팁이 있는데 몇번 해보고 깨기
+ P267: ok any further this is your game. You have a lot of different classes like ninja, vikings, pirates, renaissance, etc. all have different characters with their own strengths/weaknesses. I am only a few hours in a
+ P450: fferent campaigns to enjoy. Campaign Included. - The Introduction - The Adventure - The Challenge - Dynasty - Renaissance - Pirate - Spooky - Simulation - Wild West - Legacy - Fantasy Good - Fantasy Evil it 
+ P486: 最后一款游戏了吧，刚玩了一个小时左右，挺好玩的一款游戏，很魔性，建议是在打折的时候买，用来休闲时候娱乐一下（小声bb：个人认为不值七十块），哈哈哈，玩起来不能太较真（比如我游戏里模拟大航海时代，三十
+ P661: 善地图的神圣；是当几百人大战场的震撼；又或者...是模组带来的无限创造力。 放学的时候，我便会思考这些派系的由来，跌宕起伏的传奇历史，会想出一个个中二的小说，每一个游戏中的兵种，在我的脑海中都将是一个�
+ P960: о, самая лучшая игра от landfall. кампании можно перепройти до дыр. современные истребители в эпохе возрождения? да конечно. в общем, пик.
+
+## simulation (campaign|map|mode)|симуляц|模拟关|模拟战役 : 6 (1N/5P)
+ N953: my and strategic challenge. The game looks great and its fun trying out its dozens of units. By the Simulation campaign, though, I felt this balance slip off a cliff. So many of your win conditions from here on out are 
+ P78: ы, рэгдолл, тупящих ботов и эпические сражения. Что понравилось? - Огромное количество всевозможных симуляций. - Присутсвует рандом. Зевс размером с блоху, полуро
+ P144:  large open field in front of a large castle, which makes for good army composition strategies. The simulation mode This mode is about creating the most havoc or trying out a new combo of troops. You select from a r
+ P391: ь войско красных и синих болванчиков из древних времен, жутких миров и сказочных земель. Создавайте симуляции битв с самой неустойчивой физикой в мире. Графика 
+ P421: ені радості та відчуття того що ти гарний стратег. Завдяки пісочниці яка е у грі можна зробити свою симуляцію вибравши карту та юнітів(я полюбляю ставити неанде
+ P427: їх воїнів та дивитися, як вони взаємодіють. Гра вражає своєю унікальністю та прикольним підходом до симуляції боїв. Можливість керувати окремим воїном дозволя�
+
+## wild ?west|western|вестерн|дик(ий|ого) запад|西部|velho oeste|faroeste|oeste : 8 (3N/5P)
+ N111: ） ———分割线 和隔壁战地模拟器估计是一起摸的 一年到头见不到几次更新 游戏寿命撑死了200小时 预告里的东西在游戏基本全部消失 landfall和威廉以为兵编非常好玩所以大家没人催他更新 实则是从西部更新的时候大家�
+ N254: Jogo esse jogo, há muito tempo, mas depois da atualização do Velho Oeste, na minha opinião o jogo perdeu sua essência, fases muito difíceis, tropas novas muito overpower, t
+ N311: the second half of the wild west campaign has a problem with the difficulty scaling one level is simple the next is ridiculous eithe
+ P53: cheletri, la cosa si fa sempre più intrigante! AGGIORNAMENTO #3: Con l'aggiunta anche della fazione western e del dlc che aggiunge i bug vi divertirete ancora di più! AGGIORNAMENTO #4: Con la possibilità di 
+ P140: / / =+{Bugs}+= / ☑ Isn't functional (This is a joke, it's supposed to reference the bug dlc and the western faction update being delayed due to bugs.) / ☑ Very little / / =+{Mechanics}+= / ☑ Each level intro
+ P283: треть драку дикарей в лесу? Вот держи! Битву крестоносцев с Нежитью? Конечно! Вторжение викингов на Дикий Запад с ковбоями? Всегда пожалуйста! Я лично в данной иг
+ P339: re many great things going for this game: -Good unit designs with a lot of factions, prehistoric to wild west -Hilarious vocal acting -Very funny physics -Friggin Slo-Mo However, the absolute greatest thing in
+ P450: troduction - The Adventure - The Challenge - Dynasty - Renaissance - Pirate - Spooky - Simulation - Wild West - Legacy - Fantasy Good - Fantasy Evil it takes 8-12 hours. Factions In this game, there are many d
+
+## spooky|亡灵|хелло|halloween|жутк|assombra : 10 (1N/9P)
+ N404: marily units and campaigns.but other than that,i dont really play tabs for much else.ever since the spooky faction or so it's been on a decline.if you don't get what i'm saying,it's pretty much a ball start
+ P109: 沙雕战争模拟器！第一次看到这个游戏的视频就心动了，沙盒模式还可以自己脑补各种剧情~~罗马军团步兵大战维京勇士，中世纪骑士团向亡灵的尸山血海发起冲锋（为了国王！为了荣耀！）17世纪线列火枪兵和海盗排队枪�
+ P121: 个人希望开发组能增加的东西 1流血地上一片蓝红会非常有艺术 2地图与建筑破坏（并可以在下场战争中选择保持上场的破坏与修复） 3设置工兵与攻城地图并设计更多攻城单位如云梯 4亡灵复活某些地图或人物死亡的活物会
+ P144:  9 different factions, (Tribal, Farmer, Medieval, Viking, Ancient, Renaissance, Dynasty, Pirate and Spooky), which all feel very different. For example: The Medieval faction focuses on very good all round u
+ P178: 这游戏贼好玩，而且里面的基本没bug（因为本人没发现bug），这个兵种很多。对了，各位，我给大家给个亡灵关卡的一关，对面是把你包围住的，四个剑圣，八个蜡烛人，还有几个骷髅火箭兵外加几个骷髅兵，这关你只需�
+ P190: eme maps, and ragdoll physics in one awesome game! Keep up the great work, Landfall! Also, why does spooky faction not have any secret units? are they coming on Halloween?
+ P293: Эту игру нужно смотреть у Куплинова, а потом играть самому и чувствовать себя жутко умным.
+ P391: имулятор-стратегия, в которой ты возглавляешь войско красных и синих болванчиков из древних времен, жутких миров и сказочных земель. Создавайте симуляции битв 
+ P450: ign Included. - The Introduction - The Adventure - The Challenge - Dynasty - Renaissance - Pirate - Spooky - Simulation - Wild West - Legacy - Fantasy Good - Fantasy Evil it takes 8-12 hours. Factions In th
+ P799: mam keşif böyleydi hadi devam edelim viking desen var, modern çağ desen var, gelecek çağ desen var, halloween desen var, angel zımbırtıları desen var VE VE VE VEEEEEE SAVAŞMA DESEN VAR eee dedin zaten bunu diy
+
+## legacy|наслед|传奇|legado|héritage : 15 (2N/13P)
+ N199: TABS????? WHY DID MY SAVE DATA GET REMOVED ALL BUT CHARACTER CREATION??? MY SECRET AND LEGACY UNITS ARE GONE!!! IM KEEPING AS NO TILL YOU FIX THIS!!!
+ N901: So, apparently the legacy and secret units are unavailable for me. I can't click to choose. I have tried to reinstall and it'
+ P263: 0 liraya almıştım şimdi 32 lira olmuş. Almanızı öneririm fakat bi sorum olucak, secret unitlerin ve legacy'de bulunan tüm unitleri toplamıştım ama şuan yok, hiçbiri yok. Yardım edebilir misiniz? DÜZELDİ :D
+ P285: 游戏是个牛游戏，但明显是吃配置。 游戏优化其实并不是太好，当想在Legacy上来场几百人大战，或是大量特效云集（比如GOOD和EVIL俩派系混战）的时候常速运行画质糊成一团很难受，大大降低游戏体验，基本都得靠慢放或�
+ P370: inus to taki, że aby zdobyć tam z 2 osiągnięcia dotyczące wygrania bitwy z wszystkimi jednostkami z Legacy i Secret to trzeba stworzyć w workshop'ie własny poziom z nieskończoną ilością pieniędzy do postawi
+ P450:  The Adventure - The Challenge - Dynasty - Renaissance - Pirate - Spooky - Simulation - Wild West - Legacy - Fantasy Good - Fantasy Evil it takes 8-12 hours. Factions In this game, there are many different 
+ P499: seemingly endless amount of content to get stuck into (especially once you have all the secrets and legacy stuff unlocked, as well as the massive amount of community created content available to try out). O
+ P579: e best part is making the units. There are also campaigns to battle. You can also unlock secret and legacy units. Edit: 200 more hours later and this game is still fun. This game in my opinion is fun when y
+ P661: 这游戏你要是坚持玩下来了，你便能发现它的魅力所在 人物建模并不算精致，动作也称不上流畅，外人看来就是一堆弱智在打架，可只有真正热爱这游戏的人，才能知道这些人物有多帅。是隐藏兵种的神秘；是超级农民的�
+ P671: good game heres how to get a tank for good army fights 1 goto legacy map 2 go behind church 3 collected pike unit 4 turn to trees look under them 5 go in any hole ya fi
+ P799:  sipariş edenlere dağıttı(kapalı alpha) kasım 2016 açık alpha adamlar o günlerin anısına oyun içine legacy diye yeni bir "dönem" ekledi ya (her dönem kendi birlikelrini içeren bi klasör gibi bişey) alpha he
+ P825: 很好玩，是看了有捏人才来买的，传奇这个战役有几关真的有点难，小时候看别人玩真的很有意思，类似的大擂台总会让我开怀大笑，现在自己上手却没有当初的体验，以前真的有很多想法，而现在大脑一片空白，找不到�
+ P840: ting all achievements, and screwing around in sandbox, i'd say this game will truly leave a lasting legacy that no one will forget. it's been a long journey, for both us as players and this game. but i am h
+ P923: e unit creator. I created an elder god. Its feet span so far across that it can straddle the entire legacy map. My troops kill themselves in its presence. It cannot die. Help me. Help me. Help me.

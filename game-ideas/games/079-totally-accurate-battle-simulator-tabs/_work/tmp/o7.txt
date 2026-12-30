@@ -1,0 +1,114 @@
+
+## pause|пауз|暂停|pausa : 3 (0N/3P)
+ P20: 流畅了，虽然超过15个单位还是会卡 -有障碍物的时候角色容易卡住 -玩久了感到无聊 -有些1v1的关卡很看脸，有时候过的了有时候过不了 -平衡问题还需改进，有足够的钱可以蛇弓气球弓加个冲锋无脑碾压关卡 *建议增加随时随地暂停截图功能 - 制作组已改动，按T暂停（按G是慢动作） *建议增加加速功能【特别是在自定义里】 *建议增加可开启的血条UI *建议增加联机对战功能【这个不强求了……还要做服务器】 *建议增加创意工坊关卡功能 - 已有 *平
+ P486: 哈，玩起来不能太较真（比如我游戏里模拟大航海时代，三十个文艺复兴时期航海探险的火枪兵甚至打不过一百个拿着大木棒的土著原始人）！我目前也只玩了沙盒模式，建议是，如果在布置完兵种战斗的时候能显示双方剩余人数并且能在战斗过程中暂停就更好了，【狗头】十分推荐（打折的情况下哦，要是用原价买的话我就不推荐了），嘿嘿，祝大家2023年能健康开心！！！！
+ P702: .В игре можно создать свою фракцию своих персонажей и свои карты. Но кое что остается неизменным (драматичная пауза)...... упоротость юнитов и мутанты
+
+## cheat|чит(ы|ами)|作弊|debug|dev tools|отлад : 8 (2N/6P)
+ N698: что юнит просто провалится сквозь карту и придётся перепроходить уровень. Тут я без зазрений совести подрубал читы (если местных так можно называть) и проходил уровень имбой. Но большинство багов очень весёлые, будто разрабо
+ N993: allocation and it chugs even though nothing is sweating, and i couldnt tell you where the hell the log is for debugging itll run pinned as it should for a while then maybe a minute in it slams down to less than 1 fps even in 
+ P78: - Баги мешающие играть иногда фиксят долго. Хотя и реагируют на их появление оперативно. - Нет ачивок. Итог: Учитывая что игра всё ещё в раннем доступе - 9/10.
+ P83:  «токсичных» людях, что поиграв в какую-нибудь мультиплеерную забаву, и не получив той отдачи, на которую рассчитывали, делятся своими негативными чувствами с окружающими. Подобное не является прерогативой учащейся братии и 
+ P136: kind as to release betas so we can have fun with features early while at the same helping the developers with debug. 9/10 game, gets a little stale after a while, otherwise quality product. Recommend this game and the Bug DLC
+ P449: 0 миллионов бактериальных клеток, а в миллилитре свежей воды можно найти миллион клеток бактерий. На Земле насчитывается около 5⋅1030 бактерий, и их биомасса превышает суммарную биомассу животных и растений. Они играют важну
+ P662: l characters. They should fix the DLC though because you can beat the story AND get achievements with the DLC debug tools on.
+ P952: Уникальная и неповторимая в своём роде, шедевр. Рекомендую каждому попробовать. Учитывая пиратки и альфа версию, провёл 4000+ часов в ней, ни о чём не жалею.
+
+## \btest(ing)? (unit|mode|map)|test unit|тестов : 2 (2N/0P)
+ N196: es that can't be tested with set conditions, unit testing with random collections on units that don't help in testing unit balance, basic custom battle options being held behind multiple menus, confusing interfaces, still cant recom
+ N253: fun game. but since i am not able to save my own units/ having to alt+f4 everytime i want to exit testing mode..it's a no from me. maybe later.
+
+## mod (loader|manager)|bepinex|mod manager|модлоадер : 3 (1N/2P)
+ N226: i try install the mods on mod manager i install i got a bug them i uninstall the mods the bug stays them i installl the mods again... i-i lose all 
+ P219: 虽然没有汉化，但是能使用Bepinex框架结合百度翻译api实现自动实时翻译，具体操作可以百度ai少女Bepinex自动翻译。 非常相似的操作，触类旁通
+ P817: 伟大无需多言，UNITY引擎的经典沙雕游戏。战役模式打完意犹未尽，又去查攻略解锁了55个隐藏兵种和3个隐藏地图（连带着解锁了三个新战役），这是游戏本体的内容。想继续玩的话，装上BepInExPack、SLMACore、TGCore三个MOD主程式，然后去找自己喜欢的MOD装上玩。据说官方已经摆烂了？推荐玩家制作的AnimalKingdom、HiddenUnits（这个包含了埃及新地图）、Holiday这3个
+
+## invite|приглас|邀请|lobby|лобби|host|хост|房间 : 8 (5N/3P)
+ N250: till good. But Landfall your multiplayer is fucked. You shouldn't put hard limits on your multiplayer. If the host wants to crash their game with 50,000 troops let them! And some troops in multiplayer are jokes. Vampires, fo
+ N414: f random enemies on each side, hit a button, and they duel to the death. It's been all over YouTube, with the host taking suggestions for which characters they should place on each side before essentially pressing "Go." Now 
+ N458: ork it's really boring and in the multiplayer it didn't have an "add friend button" so i couldn't even try to invite them.
+ N879: online multiplayer needs a server browser, its very frustrating sitting in a map/lobby waiting for someone to join. it would be much easier to make a server search bar where people can see open lo
+ N893: 垃圾玩意儿开加速器邀请好友都进不来房间，不是断开连接就是创建失败，什么鬼玩意儿？
+ P207: rces bleues et la progression graphique entre les premières versions et aujourd'hui et impressionnant je vous invite à voir par vous même sur youtube, les premières versions de TABS. Aujourd'hui TABS arrive à son terme et il s
+ P344:  is fun to use and create units - Interesting Combat Cons: - Multiplayer Multiplayer is very buggy, the sever host (Red) always has the advantage over Blue. More health, damage, and projectile difference is given to Red. So 
+ P869: 悉的魔性物理效果没变，粘土人们的笨拙动作依旧让人忍俊不禁，而当年只能在盗版里摸索的自定义功能，在正版中变得更加完善——更多派系、更丰富的兵种部件，让童年的创意有了更广阔的施展空间。战役模式的关卡设计更精致了，联机功能还能邀请朋友一起“斗蛐蛐”，但最打动我的，仍是沙盒模式里那份不受束缚的自由，就像回到了小时候那个闷热的午后，趴在电脑前为自己创造的战场热血沸腾。 有人说TABS是“没营养的搞笑游戏”，但对我而言，它更像是一本时光相册。从当年无意
+
+## russian|русск|chinese|中文|translation|localiz|language|перевод|汉化|türkçe|ukrain : 34 (11N/23P)
+ N34: 配置应该够，但是就是打不开，一直在后台运行，玩不了，本着十分想玩的心情没有再次申请退款（之前发现玩不了一气之下退了一次）还有就是汉化
+ N41: 的确确是在运行 但就是就是打不开 好气啊 （妙语连珠） 配置方面我是完全足够推荐配置的，也是64位的系统 也检查过游戏完整性了 但是就是玩不了 我要气死了啊啊啊 （出口成章） 求一位高人指点一下 或者是开发人员能够看得懂中文的话 可以帮忙看一下究竟是什么缘故吗 （字字珠玑）
+ N131: 虽然游戏很沙雕，本人也很喜欢这款游戏，但是问题还是很多 1作为一个小游戏，卖五十，个人来讲觉得有点贵 2人物放的多，无论电脑多高配都会卡死(本人用9400F试了） 3不能联机，没有中文 4没成就系统 希望开发商可以优化这些问题，很期待出现联机系统！
+ N135: 都0202年了！不给差评看来是换不来中文了，兄弟们刷起来!!! 教教制作团队
+ N137: We need Chinese Wir brauchen Chinesisch 我们需要中文
+ N167: 爷打个汉化包就进不去了 汉化也没个爷玩个de啊，开发商傻逼吗
+ N184: 首先没有中文，其次游戏关卡缺乏些趣味性，相对来说性价比不高。仅本人角度。
+ N185: 看什么差评，我500小时玩不腻你还不买？赶紧买去现在有中文游戏也贼棒，别来看差评了捏
+ N346: Bu oyunu önermememin sebebi bu firmaların Türkçe diline yaptığı görgüsüzlüklerin yanında ekstra olarak TÜRKİYE'ye yaptıkları görgüsüzlüğünden dolayıdır. Eğer 
+ N701: Puan/Score; ✭7/10 TR; Türkçe dil desteği yok EN; No Turkish language support
+ N948: Игры на движке юнити по кд вылетают пытаюсь запустить настройки пока ставил русский 2 раза вылетела и во время боёв вылетало альт табнулся произошёл вылет симулятор вылетов
+ P7: 游戏里的人物打架的话观赏性不是很高。如果和我一样有这样癖好的玩家，我强烈推荐你购入这款游戏，里面种族 兵种丰富，看起来很酷炫的画风和物理效果带来了良好的游戏体验。玩够了硬核游戏，拿这款游戏来宣泄一下也是相当不错的。 没有中文不要紧，不影响任何体验，操作简单明了，毕竟我们就是来看打架的。
+
+## hero unit|英雄单位|герой юнит|hero : 8 (5N/3P)
+ N8: rly access if you're clearly showing you just want the game out, you don't care to improve it, you didn't add Hero units in time, you added secret units but unit creator isn't even all that great (as it could be which is just, wo
+ N110: pers ruined it by adding Unit Creator but made it completely useless and unfinished. They forgot about adding Hero Unit which will probably never be added at all, they barely even do any updates on the game anymore, made it full 
+ N111: s 而不是为你landfall 原先的好评是给tabs的 今日的差评是给landfall的 ---二号分割线 一年了整出个modder早就弄出来的霓虹 而且全是照搬都能做这么久 我很好奇威廉是怎么好意思把这东西发出来的 英雄单位没了 地图编辑器没影了 光暗去年就在做最后bug一堆 ucm都能做到的改模型威廉不改 mod人做的兵编爆杀威廉的蹩脚玩意 20块钱涨的无厘头 这20块钱是不是牛头人涨的价啊 威廉是不是在排卵啊 ···分割线 史
+ N800: Жаль больше не поддерживается разрабы хотели выпустить hero-mode вроде но запутались в своём же коде и не смогли. А так игра хорошая реально хорошая приятный дизайн прос
+ N998: "Totally accurate," with no Welsh longbow unit. Accuracy is a strong word for a game missing Agincourt's real heroes.
+ P151: Now that the game has all of its factions and has unit creator, map creator, and the Hero Units coming, It's just a great game aside from a few bugs and glitches. I already know this game on fully release
+ P255: , it's a solid game. Not only this, but the game is still going to get some content post-release, such as the hero unit, as well as possibly some more units. I believe this is a good game that you might want to check out.
+ P267: tactics and a set amount of money you can go all in on a lot of halflings or maybe only use a couple powerful heroes. Anyway, I like that I can try a setup I think is good and see who does well and who doesn't and then go ba
+
+## upload|上传|выложи|publish : 14 (7N/7P)
+ N9: ard on to make and learned to give horses and elephants and more, It also deleted all of my in-game workshops uploads. I suggest you NEVER play this game. Bio Before Current One: IDK
+ N134:  a game where players have to kill kids? This is NOT normal and sucj kind of ultraviolent games should NOT be published. I'm truly sad that I paid money to this developer and supported this bullshit.
+ N159: WARNING FOR PARENTS - This game and its developer/publisher are openly using child pedo symbolism in this game. If you are unaware of which I speak, please look up the
+ N513: 傻逼游戏你妈了个逼的老子自己做的兵种全没了玩你妈这么久全没了，真你妈烦，居然不自动保存，妈了个逼的这下吃到当了，还要自己上传
+ N723: oud so if you uninstall or transfer the game from one drive to another you WILL lose ALL content you have not uploaded to the workshop or have not backed up. so, in my case I probably lost around 100 custom units, about 20ish 
+ N796: g balanced and cool as fuck when fighting. Or elso I wouldnt even give a fuck. Also, I know people said that "uploading in the workshop to save your custom unit online". Bro whos gonna know that before creating their units?? I
+ N817: 时候圆梦了 其实游戏整体问题还是挺多的，开始对局的时候，所有兵种只会往一个方向冲，战斗的时候一群人凑到一块，还有可能会误伤（为什么不能在游戏设定里关闭友伤?!） 还有一点就是自己在定制里做出的东西没法保存在云端，只能说是上传到创意工坊,上传需要加速器,本地上传也一样 抛开问题来说，其实打5折左右的时候或者更低看起来挺划算的,打差评只是让更多的人看见,游戏本身没有这么差,流畅度啥的体验没得说
+ P4: deos by LandFall. Im sure they will add it in future updates but for now you should still buy the game as the publishers seem promising?. Also game is pretty buggy now.
+ P220: . You won't regret it. P.S. People seem to like him a lot and one guy requested I do it so here it is; I have uploaded my aformentioned Santa Claus to the Workshop! Search for Santa Claus (Steam Review) and you should get it! 
+ P223: сам движ. Ограничений нет и ты можешь буквально сделать свою битву или компанию, позже появляется возможность выложить своё творение в Workshop, там где тебя оценят и поиграют в твою карту. В общем то и всё. (Кстати, по секрет
+ P349: 等非人型单位需要修改游戏文件才能编辑。这点B站某些UP主或者一些其他相关的地方可能会有教程，有兴趣的人可以去网上查找 ，而你只要愿意展示你的思想，动动你的手，他们也可以会是你的作品。而在完成了一切后，你还可以前往创意工坊上传你的得意之作或者下载他人的优秀作品。这些作品可能是某些人自创的作品，也可以是依照自己内心的印象复刻于其他作品的经典角色或者战士 我自己就做了一个杀手47（笑） 。你如果想的话，你可以让帝皇忠诚的星际战士与达拉姆荣耀的圣堂
+ P357: rectitude of our intentions, do, in the Name, and by Authority of the good People of these Colonies, solemnly publish and declare, That these United Colonies are, and of Right ought to be Free and Independent States; that they 
+
+## raider|rider|mount|наездник|坐骑|всадник : 47 (16N/31P)
+ N6: It crashed around 6 times during my brief 40 minutes of game play. In that same amount of time I completed one of the three campaigns where missions were brief and not very challenging. This is ve
+ N27: o many things you can do with the units. So after a few hours, you get bored. The game also chugs with large amounts of units. Personally, I'm running the game with a dual core 3.2 Ghz CPU and a GTX 750ti so of course I canno
+ N32: ots instead of dumb ragdolls with funny limb movement. Their bodies are covered with way to much clothes, the mountains of blue and red corpses are now weird realistic wannabe texture mess. Maybe the game became more accurate
+ N78:  intuitive how to get the campaigns I downloaded to actually work. 3. Slideshow of 5 FPS or less with larger amount of units. I am using an I5 7600K, 2080GTX, and 16GB of RAM for comparison. 4. I was bored after about 30 minu
+ N93:  in 3rd/1st person was far too clunky and needs some tuning. I made a 75 unit army face off against the same amount. Units meet and just fall over on each other in the middle. More tripping then fighting is especially tedious
+ N196: u finally get lucky enough to win. Theres no real strategy involved, the PC spends at least 3 or 4 times the amount of money you often receive and youre expected to take control over a unit an try to win the battle singlehand
+ N197: bout two hours and I now have absolutely no desire to ever touch it again. This game is fun for a VERY short amount of time (There is a reason why even about 70% of the positive reviewers have under 20 hours) compared to the 
+ N205: It's hard to stay engaged when you can't fight alongside in first person like in Mount & Blade, or control your forces like in Total War.
+ N386:  At worst, like a high school student's abandoned weekend project. Theres fun to be had here, like the sheer amount of units and variety of builds, but its unfortunately stuck underneath a woefully underdeveloped layer of awf
+ N404: t and mods(also the price for this game is not really worth it tbh).tabs used to be a game with a gargantuan amount of potential but now it's a pretty much abandoned game that is also starting to slowly and steadily get aband
+ N624: at came out off a bull with aids and autism the neon update brings so many memories no contents and huuuuuge amounts of bugs and you are telling me the game is dead thats why landfall is such a shitty company they have a game
+ N638: h the editor, but there's more to it than that, because the game showed several original units, like the same rider or catapult, but can you put them in the editor? NO! In order to make the same horse, you have to do it by di
+
+## steam deck|linux|proton|mac\b|macbook|ноут|laptop|笔记本 : 25 (14N/11P)
+ N160: h. The only dev comment about it is "we're working on it..", from a month ago. The good news - it works on my laptop. Bad news - it's really irritating to play a game on a laptop when there's a great gaming PC sitting right ne
+ N224:  that useful, and a good portion lie somewhere inbetween. Edit (26/07/2021): although I don't have an amazing laptop it's not terrible but booting it up after a couple months it used about 97% of my GPU and proceeded to crash 
+ N233: This game if you have a mac than 1000% dont buy it its super laggy but the content is okay.
+ N275: its fun but i have a bad laptop and its laggy even with the worst settings so if you have a decent pc or something i recomend but if you have
+ N435: I had quite some fun with it but it keeps hard crashing my system now after every level or two on Proton which is super annoying for the price.
+ N542: n, it started lagging really bad. I tried EVERYTHING I knew to fix it, but it's still laggy. For potato PC or macbook users, this game might be too harsh for your computer.
+ N550: ed on for almost a decade. Units keep falling through the ground and it has giant lag spikes. It might be the mac version only, though. I'm pretty disappointed to see as of 2023 there is no stable version with a real advent
+ N644: not good with macbook i cant move to look around and i have to double click on everything
+ N776:  как и деньги потраченые на табс, мало модов, в создании персонажа в игре норм не чего не сделаеш по типу дредноута или шагахода, крч калл отброный разрабы вспомните про игру пж, как я понял они забросили все игры и они рекл
+ N803: do not get this game if you're using MAC because you can't customize nearly as much, and when you turn your camera anywhere it blurs insanely. when yo
+ N804: The campaign runs fine on STEAM DECK OLED, but in sandbox mode framerate drops to like 2 fps, even with just a handfull of characters on screen. I
+ N835: it took up to much space on my laptop, 10/10 would not play again
+
+## sit(ting)? bull|wall|стен(а|е|у)\b|墙|bridge|мост|桥 : 24 (10N/14P)
+ N13:  annoying, and I got stuck in campaign mode because the army cannot find their enemy and keeping bumping into walls and stuck there. Hope the team can fix it soon.
+ N18: 一关加载卡死了 ③关卡 地图卡位，小兵不动了 人物碰撞，小兵飞天了 摆阵型时人物鬼畜，小兵变面条人了 没有战斗加速，就慢慢看他们打完吧，刷手机吧 关卡过于重叠和换皮，可能地图太大就不能做好优化了吧 ④电脑走位 卡树上、卡墙下、卡水中、卡路里，你能想到的我都有碰到过 没有指挥系统，上去送吧，还能摔死了，太囧了
+ N21: AI设定十分拐杖，敢死队往墙上怼，投石车往墙上扔石头自杀，功能有待完善，让人恼火的是策略和拐杖挂钩
+ N371: 开发商恶意墙了内置的创意工坊，建议不要买，体验差太多只有自带战役
+ N386:  so they just included it as a comedic "feature" Countless times one or more of my units would get stuck on a wall, inside a tree, or in some cases just fall over and not get back up again. This also is apparent in combat, w
+ N646: Игра для дегенератов. Бери 10 тысяч, победи 6 танков стоимостью в 36 тысяч. Смог победить? Держи еще десять тысяч и войско стоимостью 50, которое тебе надо победить.
+ N831:  проходятся либо имбовыми юнитами (доступными с нуля), либо взятием под контроль кого-то из юнитов (которые самостоятельно не могут атаковать нужную цель). Уберунылый кал. Что мешало сделать юнитов хотя бы неподвижными? Мог 
+ N953:  up just can't recommend this for any achievement hunters unless you're okay with bashing your head against a wall repeatedly.
+ N959: Look, I get that its called Totally Accurate Battle Simulator, but when my characters walk towards the wall instead of the opponent, while they walk straight to me and kill me, it becomes less cute and more of a waste
+ N980:  разведал обстановку». поход на викингов. тут григорий решил взять хитростью. он выстроил рыцарей в идеальную стену щитов. викинги разбежались и.. просто врезались. стена щитов сложилась, как домино. григорий оказался в самом
+ P4: ame definitely is still in early access with it constantly crashing every 30 mins or so. *What was the level "sitting bull" about?The berserkers were stuck in the floor lying on their backs and i used only archers, it seemed like i 
+ P20: 议增加可开启的血条UI *建议增加联机对战功能【这个不强求了……还要做服务器】 *建议增加创意工坊关卡功能 - 已有 *平衡问题还需进一步测试，特别是蛇弓气球弓之类的imba兵种 *建议优化角色行进路线/逻辑，至少不要卡墙 *期待更多兵种！
