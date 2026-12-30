@@ -128,6 +128,7 @@ Many of these 1,000 say in the same breath that the game is excellent: they puni
 | Clock, online | the pictures of the two players run out of step; the timer of a minigame is wrong | N749 |
 | King and queen | a player who died while hitting them came back in an empty space | P67 |
 | Snow tower | partner's actions don't arrive in the common picture | N668 |
+| Garden | crash | N986 |
 | Attic | red microphone hangs; end of the DJ throws out | N748, N215, N142 |
 - **Why:** many single-use machines are hard to test (guess).
 - **For a new game:** a button that puts a stuck machine back to its start.

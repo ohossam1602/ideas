@@ -1,0 +1,44 @@
+@@ 02-content.md
+(P197; N891 curses "the ball at the end")
+-->
+(P197; N891 curses a ball near the end, place not named)
+
+@@ 02-content.md
+"Flight of the Bumblebee" is heard in the wasp part (P68, P358) |
+-->
+"Flight of the Bumblebee" is heard in the wasp part (P358; P68 names it too) |
+
+@@ 02-content.md
+- Kart race "in the style of Mario Kart" (P831, N796):
+-->
+- Kart race: P831 and N796 compare a part of the game with Mario Kart:
+
+@@ 05-story-and-characters.md
+Why she comes to think so: see "Rose's own road" below. |
+-->
+Why she comes to think so: see the part on Rose's own road below. |
+
+@@ 05-story-and-characters.md
+gets no answer (N344, see "Rose's own road"); "Rose is cool
+-->
+gets no answer (N344, see section 2, Rose's own road); "Rose is cool
+
+@@ 12-sources.md
+| "How to beat the Bull boss"; a way through The Attic |
+-->
+| guides on how to beat the Bull boss; a way through The Attic |
+
+@@ 12-sources.md
+| "how to beat Tool Box boss" |
+-->
+| a guide on how to beat the Tool Box boss |
+
+@@ 12-sources.md
+| "best minigames ranked"; a video of all 25 minigames |
+-->
+| a ranking of the minigames; a video of all 25 |
+
+@@ 12-sources.md
+chess "against a giant squirrel" |
+-->
+chess against a giant squirrel |

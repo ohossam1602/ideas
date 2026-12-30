@@ -28,12 +28,13 @@ Signs as in `00-overview.md`. The option menus themselves are in none of the sav
 | PC | keyboard with mouse, Xbox and PlayStation pads (Steam lists DualShock and DualSense) | Steam, 2026-12-25 |
 | PC, both at one screen | one keyboard with mouse plus one pad, or two pads; never two keyboards | P2, P85, N203; picture 043 shows a keyboard sign left and a pad sign right in the same game |
 | Steam Deck | verified; needs two pads for two at one Deck | Steam news 2024-05-29; P655, N454 |
+| ROG Ally | fully playable at 720p, medium to low pictures, 40 to 60 pictures a second at 15 watts | P607 |
 | Linux by Proton | bad before 2024 because of the EA app (N403), very good since (P571, P692) | players |
 | Consoles, Switch, Switch 2 | exist; details of their controls not found | Steam news 2026-10-15; P650, P968 |
 | Phone, tablet | no version known | store page |
 | Cloud | one player was stopped by a limit of devices for the account | N225 |
 
-**Which is better?** P4: the pad, because in some events one can't face the right way with keys, and the aim helps anyway. N122: parts are "virtually unplayable" with keyboard and mouse. N631 the other way round: the toolbox is only possible with the mouse. For beginners the keyboard is hard (P291, P334).
+**Which is better?** P4: the pad, because in some events one can't face the right way with keys, and the aim helps anyway. N122: parts are "virtually unplayable" with keyboard and mouse. N631 the other way round: the toolbox is only possible with the mouse; but a first-grader beat it on a pad (P340). N344 splits it by part: keyboard and mouse serve well for shooting, but not where one looks slanting or straight from above (probably the dungeon, guess): there one has to hold W and tap D to walk the right way and not fall off bridges, the dash goes off at odd angles, and the partner had the same trouble with the jump through space. P312 played much more smoothly after buying a second pad. For beginners the keyboard is hard (P291, P334), for one the pad was (P768, on PS4).
 
 ## 3. On the screen while one plays
 
@@ -76,6 +77,7 @@ See `01-gameplay.md`, section 8. In short: marks in the world, a safe trying-out
 | Full screen or steady camera | motion sickness | N574, N801, N925, P30 |
 | Safe mode for spiders and insects | phobia | N150, N607, N956, N957, P391 |
 | Skipping the elephant scene | sensitive people, children | N712, N255 |
+| A way round fast hand movements: rubbing the mouse wildly before the audience in the attic; "Simplified Button Mash" speaks only of pressing | painful or weak hands | N986; Steam news |
 | Hints | people who get stuck | N788 |
 | Warning on the store page | all | N985, N956 |
 

@@ -3,11 +3,11 @@
 ## 1. How this was read
 
 - **Steam's own data** (store page, 30 posts of the makers, achievements, history of reviews, number of players, reviews, store pictures, public screenshots) were collected on 25 December 2026 and lie in `_work/steam/`, `_work/reviews/` and `images/`. All were read on 30 December 2026.
-- **Players:** 1,994 Steam reviews with text, 1,000 negative (N1 to N1000) and 994 positive (P1 to P994), written from 26 March 2021 to 23 December 2026; all portions read whole. Long reviews are cut in the portions; of these the whole text was looked up where a fact, a quote or a point hung on it, not in every single case. Languages by the reviewer's setting: Simplified Chinese 779, English 591, Russian 168, Brazilian Portuguese 86, Spanish 74 (+13 Latin America), Traditional Chinese 49, Korean 46, Turkish 44, Japanese 35, German 34, French 28, Ukrainian 28, Polish 12, others 7. Translations are ours. Names of reviewers were never kept.
+- **Players:** 1,994 Steam reviews with text, 1,000 negative (N1 to N1000) and 994 positive (P1 to P994), written from 26 March 2021 to 23 December 2026; all portions read whole. Long reviews are cut in the portions; in the first repair (30 December 2026) the cut-off ends of all 731 long reviews, about 552,000 signs, were read whole too, in all languages. Languages by the reviewer's setting: Simplified Chinese 779, English 591, Russian 168, Brazilian Portuguese 86, Spanish 74 (+13 Latin America), Traditional Chinese 49, Korean 46, Turkish 44, Japanese 35, German 34, French 28, Ukrainian 28, Polish 12, others 7. Translations are ours. Names of reviewers were never kept.
 - **The sample** holds as many negative as positive ones, from ten equal periods, the most helpful first. On Steam only 5 of 100 are negative. So the counts show weight inside each group, not a share of all buyers.
-- **Counts:** "own count" = tally made while reading, portion by portion (in `_work/notes.md`), rounded; "keyword hits" = a word was only counted.
+- **Counts:** "own count" = tally made while reading, portion by portion (in `_work/notes.md`), rounded; "keyword hits" = a word was only counted. The number for the elephant in positive reviews (99 of 994) was counted again one by one, because the single Chinese sign for elephant also stands in the words for partner, impression, imagination and chess.
 - **Pictures:** 59 kept of 66 candidates: 8 from the store page, 51 from players' public screenshots; left out were 7 doubles. All were looked at on contact sheets, 24 also singly, larger.
-- **Web pages:** none could be opened; the network of this computer refuses them. Twelve web searches were made; they show only titles and addresses.
+- **Web pages:** none could be opened; the network of this computer refuses them. Eighteen web searches were made (twelve while writing, three in the check, three in the first repair); they show only titles and addresses.
 
 ## 2. Pages used, with address
 
@@ -28,6 +28,11 @@
 | https://walkthroughs.games/lorebase/it-takes-two/characters | Moon Baboon, Joy, Moles, Rose, Dr. Hakim, Cutie the Elephant |
 | https://twinfinite.net/2021/03/it-takes-two-burrower/ | a boss called Burrower |
 | https://www.ppe.pl/poradniki/210479/it-takes-two--boss-kwiat-joy.html | Joy is a flower boss |
+| more guides on twinfinite.net (addresses not kept) | a "giant octopus" boss, the "Moon Baboon" boss, the wasp queen |
+| gamepur.com and segmentnext.com (addresses not kept) | guides on how to beat the Bull boss; a way through The Attic |
+| gamertweak.com (address not kept) | a guide on how to beat the Tool Box boss |
+| screenrant.com, giga.de (addresses not kept) | a ranking of the minigames; a video of all 25 |
+| sportskeeda.com, dbltap.com, powerpyx.com, trueachievements.com (addresses not kept) | guides to the achievements, one of them to Snackosaurus |
 | https://nerdburglars.net/gameguides/it-takes-two-all-25-minigame-locations/ | 25 minigames |
 | https://www.powerpyx.com/it-takes-two-all-minigame-locations/ , https://gamerant.com/it-takes-two-all-minigames-where-to-find-them/ , https://www.gameskinny.com/tips/it-takes-two-guide-all-minigames-locations/ , https://segmentnext.com/it-takes-two-minigames-locations/ | guides with places of the minigames |
 | https://www.gamepur.com/guides/it-takes-two-minigame-locations-guide-the-shed-chapter (and the same for The Tree, Rose's Room, Garden, The Attic) | chapter names; minigames in these chapters |
@@ -49,7 +54,8 @@ All outside pages are closed to this computer (no request was sent round this). 
 | Missing | Where it could stand |
 |---|---|
 | Official names and order of every part; places and names of all 25 minigames | the guides above |
-| Exact steps of the toolbox, space monkey, octopus, king and queen, clockwork bull, burrower, Joy and DJ fights | the same |
+| How the king and queen, clockwork bull, burrower and Joy fight: no review in any language describes it | the same |
+| Exact steps of the vacuum, toolbox, space monkey, octopus and DJ fights: only single moments are known from reviews | the same |
 | Exact way to ten of the achievements; the two hidden ones | the same; Steam guide pages |
 | Full key list, option menus, list of the accessibility settings of 2021 | PCGamingWiki, EA help pages |
 | Which two BAFTA prizes; result of the Steam Awards 2021 | bafta.org, Steam |
@@ -70,3 +76,10 @@ All outside pages are closed to this computer (no request was sent round this). 
 | Where the book was found | rubbish, school bin, school library, bought | all told |
 | Metacritic | 89 (Steam field), 88 (P993) | 89 |
 | Accessibility settings | N573 finds none, patch notes name some | both told |
+| Riding animals | P19 names an eagle beside frog and spider, nobody else does | left out |
+| Hidden help | P492: the game secretly gets easier after failures; nobody else says so | told as one voice, `01` section 1 |
+| Search for a partner | P315 names matchmaking | none (P4, N524) |
+| Where Rose makes the wish | tool shed (P33), attic of the shed (P169), tree house (P451) | shed; the others told, `05` section 2 |
+| Key at the final embrace | P364 says both hold one; P843 and P951 pressed nothing | both told, `05` section 2 |
+| Who is the hardest boss | toolbox (P517, P705, N631) or an easy one (P280, P146, P340) | both told, `02` section 2 |
+| P831 as a source | hammer and nails the wrong way round, chess against a giant squirrel | used only where another source agrees, or marked |

@@ -24,7 +24,7 @@ A house in the country with a yard, shed, old tree and garden, somewhere near a 
 | 13. Passion | Cody's garden, once his joy, is sick. May helps him to heal it. | P280, P677, N251 |
 | 14. Music | May once sang, even with a band; she stopped when work and child came. In the attic, before the stage, she is afraid. Hakim tells her: "You weren't born to be perfect. You were born to be you." She sings. | P67, P755, P280 |
 | 15. The embrace | On the stage both float into the air (N509); the two hug and kiss. P364 says that both players hold a key for it at the same time; P843 waited for a key sign and got none, P951 did not touch the pads. The spell breaks; they wake up as humans. | P364, P451, N609, N509, P843, P951; 009, 019, 021 |
-| 16. The empty house | Rose is gone. Her letter says that she leaves because they always fight and that it is her fault. Why she comes to think so: see "Rose's own road" below. | N649, P451, N344 |
+| 16. The empty house | Rose is gone. Her letter says that she leaves because they always fight and that it is her fault. Why she comes to think so: see the part on Rose's own road below. | N649, P451, N344 |
 | 17. The bus stop | They run out and find her at the stop near the house, with the damaged Cutie. They tell her that nothing was her fault, and walk home hand in hand. | P364, P451, N843, P262 |
 | 18. Credits | A small animation shows how Cutie is sewn up again. | P923, N88, P135 |
 
@@ -34,16 +34,16 @@ The whole journey takes one day (P8).
 While the dolls fight their way through the house, short film scenes show Rose. She knows nothing of the spell; the bodies of her parents only seem to sleep (N344).
 1. **The father:** he sits upright at his desk with closed eyes. She stays in the doorway and tells him about the book that could help the marriage. No answer. She goes, without having come near him (N344).
 2. **The mother:** she lies asleep on the couch. Rose leaves her alone, because she must "have that headache again" (N344).
-3. **The song:** in the attic Rose finds the record player and plays her mother's favourite song for her. Again no answer (N344).
+3. **The song:** in the attic Rose finds the record player and goes to her mother and plays her favourite song for her (N344, who names no answer this time either).
 4. **The conclusion:** she takes the silence for the truth, decides that she is the cause, packs a few things (P451) and runs away (N344).
 
-N236 confirms that she speaks to them, gets no reaction and is sad; in P451 she asks them not to divorce. So step 16 does not come from nowhere: the players see a child who is left alone three times, while her parents are busy with getting back to her. N344 finds it hard to believe that a child draws this conclusion.
+N236 confirms that she speaks to them, gets no reaction and is sad; in P451 she asks them not to divorce. So step 16 does not come from nowhere: the players see a child who is left alone again and again, while her parents are busy with getting back to her. N344 finds it hard to believe that a child draws this conclusion.
 
 ### The family before the game
 - **May** sang, once with a band (P280). She also loved working with wood, but after the birth she gave it up for an office job in town (P262); N675 names that she has no time to work with her hands. P68 speaks of several jobs, P280 of an engineer's post with long hours.
 - **Cody** stayed at home for Rose and let his garden run wild (P262).
 - **The two:** he asked for her hand on a snowy mountain (P280). Each year they made a honeymoon trip; since the child came it lies packed away in the album (P262). A whole pile of old love letters by Cody can be found late in the game (P68); one says "Love u forever" (P338, found while strolling).
-- **With Rose:** they once built the castle with her (N338); P280 says that the father built the whole place for her and the elephant. May took her to the planetarium and bought the space monkey there (P280, in the player's own retelling; N836 also calls it a present of the mother). So the two dearest toys that the parents fight in chapter 3 are their own signs of love from better days (our reading).
+- **With Rose:** they once built the castle with her (N338); P280 says that the father built the whole place for her and the elephant. May took her to the planetarium and bought the space monkey there (P280, in the player's own retelling; N836 also calls it a present of the mother). So the two dearest toys that the parents destroy in chapter 3 are their own signs of love from better days (our reading).
 
 **What stays open:** whether they really stay married. N609 and N649 note that nobody says it; P451 says that they decide to look at their marriage anew.
 
@@ -55,7 +55,7 @@ N236 confirms that she speaks to them, gets no reaction and is sad; in P451 she 
 |---|---|---|---|---|
 | **May** | human: works outside. Doll: carved wood with joints, hair of thick blue wool in a bun, wire glasses, yellow jumper with a big blue button, jeans with cross stitches (010, 045) | engineer (P280, N807), gave up singing and woodwork for the job (P262), always busy, wants everything perfect, sharp tongue, gives orders ("tells you exactly what to do", N38), lies easily to beetle, monkey and guard (N272); under it fear: "If I lost my job, we'd lose everything." (P67) | played by one; the attacking, precise part | stage fright and the song |
 | **Cody** | Doll: clay face, hair of leaves with one curl on top, round body, red knitted jumper, safety hook on his back (003, 021, 040) | stays at home with Rose, warm, lazy with repairs, jokes, clumsy, sulks; loved his garden; built the door of Rose's castle and forgot how it opens (N860); wrote love letters once (P68) | played by the other; carries, throws, changes shape | is teased for his weight by frogs and others (P87, P795); being plant and tiny giant |
-| **Rose** | about primary-school age, dark hair tied back, striped shirt and dungarees (020, 029) | well-behaved, watches faces, hides her fear | cause and goal; seen in short film scenes between chapters | speaks to her sleeping parents, plays her mother the favourite song and gets no answer (N344, see "Rose's own road"); "Rose is cool as hell as a kid" (N675); for others an unnatural child (N688, P753) |
+| **Rose** | about primary-school age, dark hair tied back, striped shirt and dungarees (020, 029) | well-behaved, watches faces, hides her fear | cause and goal; seen in short film scenes between chapters | speaks to her sleeping parents and gets no answer, plays her mother the favourite song (N344, see section 2, Rose's own road); "Rose is cool as hell as a kid" (N675); for others an unnatural child (N688, P753) |
 | **Dr. Hakim** | red book with a face, moustache of ribbon, paper arms, gloves (002, 037) | loud, with an accent that players hear as Mexican (P16, P87; N675 calls him a stereotype), hip swings, slides into every scene, never listens to a no | narrator, tester, matchmaker; in the end he has mended half the house (P8) | the most disputed figure: hated at first, for some loved at the end (P137, P244) |
 | **Vacuum** | broken cleaner with eyes | bitter, betrayed; lost its mind over promises that were broken again and again (P76) | first boss | loses its eyes |
 | **Toolbox** | red metal box; one player calls it the "suitcase" (P517, translated) | accuses the couple of neglect, like the vacuum (P451) | second boss | gives no moment of rest; for P517 the hardest boss of all, for P280 an easy one |

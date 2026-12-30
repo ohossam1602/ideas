@@ -40,6 +40,7 @@ P347 notes that the first 8 to 10 hours don't seem to lead towards the end of th
 | One run | 10 to 17, most often 12 to 15 | list in `00-overview.md` |
 | All 20 achievements | 11.7 to 26 | P748, P882, P322, P315, P662 |
 | Second run with swapped roles | a common wish; done by P231, P293, P939, P976, P990 | players |
+| Father with a girl of nine, slowly | 68 | P312 |
 | Children who go on for months | over 300 hours (two girls of 8 and 5) | P746 |
 | Clock when the review was written | middle value 15.4 h (recommend), 8.2 h (don't) | review sample |
 

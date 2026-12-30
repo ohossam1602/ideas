@@ -1,0 +1,113 @@
+@@ 02-content.md
+at the audience one has to rub the mouse wildly to and fro, and such steps come three times (N986) |
+-->
+at the audience one has to rub the mouse wildly to and fro (N986, who also complains that some steps must be done three times) |
+
+@@ 02-content.md
+"Flight of the Bumblebee" plays with it (P68, P358) |
+-->
+"Flight of the Bumblebee" is heard in the wasp part (P68, P358) |
+
+@@ 02-content.md
+P989 not very hard in spite of many deaths.
+-->
+P989 not very hard in spite of many deaths, and a nine-year-old got through all of them as May (P312).
+
+@@ 02-content.md
+| 7 | The Attic | May's records, instruments and stage clothes |
+-->
+| 7 | The Attic | May's records, instruments, stage clothes and a jukebox (P404) |
+
+@@ 01-gameplay.md
+| Difficulty | no levels to choose; low on purpose | P4, N573, P217 |
+-->
+| Difficulty | no levels to choose; low on purpose. One player believes that the game secretly gets easier for a while after many failures (P492); nobody else says so | P4, N573, P217 |
+
+@@ 01-gameplay.md
+| Rose's Room, dungeon | **knight**: sword, long charge | **wizard**: ice and strong magic | he freezes lava so that she can cross; she charges over a gap and opens the gate from the other side | P434, P963, P131 |
+-->
+| Rose's Room, dungeon | **knight**: sword, long charge | **wizard**: ice and strong magic, jumps through space to another spot | he freezes lava so that she can cross; she charges over a gap and opens the gate from the other side. Seen slanting from above; N344 finds the angles of the charge odd (the review names no place; the dungeon is the most likely one) | P434, P963, P131, N344 |
+
+@@ 01-gameplay.md
+"Cody was support for May's offensive" (P677); that her water starts his shapes is a guess | P60, P132, P677, P869; 040, 045 |
+| Attic | **voice**: sings into coloured microphones, breaks and moves things with sound | **cymbal**: thrown and returns, also a shield | he blocks sound waves or hits switches and wires, she moves the platform he stands on | N251, N509; 024, 010 |
+-->
+"Cody was support for May's offensive" (P677); that her water starts his shapes is a guess | P60, P132, P677, P869; 040, 045 |
+| Attic | **voice**: sings into coloured microphones, breaks and moves things with sound | **cymbal**: thrown and returns, also a shield | he blocks sound waves or hits switches and wires, she moves the platform he stands on. At the DJ both make a beat at the mixing desk (P732) | N251, N509, P732; 024, 010 |
+
+@@ 01-gameplay.md
+N241 says that in each part one of the two is more fun.
+-->
+N241 says that in each part one of the two is more fun. On the other hand a girl of nine played May through the whole game (P312).
+
+@@ 01-gameplay.md
+- One waits for the other: in some parts one player has nothing to do and only watches (P434, N675).
+-->
+- One waits for the other: in some parts one player has nothing to do and only watches (P434, N675). "Cody is waiting" (translated) even became a common joke among Chinese players (P340).
+- In some places the two part for a while, do different jobs out of each other's sight and meet again (P59).
+
+@@ 07-controls-and-interface.md
+N631 the other way round: the toolbox is only possible with the mouse. For beginners the keyboard is hard (P291, P334).
+-->
+N631 the other way round: the toolbox is only possible with the mouse; but a first-grader beat it on a pad (P340). N344 splits it by part: keyboard and mouse serve well for shooting, but not where one looks slanting or straight from above (probably the dungeon, guess): there one has to hold W and tap D to walk the right way and not fall off bridges, the dash goes off at odd angles, and the partner had the same trouble with the jump through space. P312 played much more smoothly after buying a second pad. For beginners the keyboard is hard (P291, P334), for one the pad was (P768, on PS4).
+
+@@ 07-controls-and-interface.md
+| Steam Deck | verified; needs two pads for two at one Deck | Steam news 2024-05-29; P655, N454 |
+-->
+| Steam Deck | verified; needs two pads for two at one Deck | Steam news 2024-05-29; P655, N454 |
+| ROG Ally | fully playable at 720p, medium to low pictures, 40 to 60 pictures a second at 15 watts | P607 |
+
+@@ 07-controls-and-interface.md
+| Hints | people who get stuck | N788 |
+-->
+| A way round fast hand movements: rubbing the mouse wildly before the audience in the attic; "Simplified Button Mash" speaks only of pressing | painful or weak hands | N986; Steam news |
+| Hints | people who get stuck | N788 |
+
+@@ 06-sound-and-music.md
+| Tree, wasps | "Flight of the Bumblebee" by Rimsky-Korsakov is played upon as a musical joke | P358 |
+-->
+| Tree, wasps | "Flight of the Bumblebee" by Rimsky-Korsakov is played upon as a musical joke | P358, P68 |
+
+@@ 06-sound-and-music.md
+| Night club | dance music, coloured lights, falling-note game | P404, P786, N617 |
+| End | May's own song on the stage; "May had an amazing voice in the last chapter" (P174) | P174, P264, P755 |
+-->
+| Night club | dance music, coloured lights, falling-note game; the pair makes a beat at the DJ's mixer board; a battle on musical instruments | P404, P786, N617, P732, P753 |
+| End | May's own song on the stage; "May had an amazing voice in the last chapter" (P174). It has no words, only a long "aaa": after a whole chapter of getting ready for it P728 had hoped for a full song | P174, P264, P755, P728 |
+
+@@ 06-sound-and-music.md
+- A music desk lets both build an own tune (P306), a jukebox plays (P404).
+-->
+- A music desk lets both build an own tune (P306).
+
+@@ 06-sound-and-music.md
+5. A song without romance can carry the end: a lullaby for the child, a working song for the workshop.
+-->
+5. A song without romance can carry the end: a lullaby for the child, a working song for the workshop. It needs real words, best about things that the pair has done on the way (P728 missed them).
+
+@@ 04-art-and-look.md
+| Space station | dark blue, signal red | screen and warning lamps | old television | 001 |
+-->
+| Pillow fort (guess, because of the ceiling of cushions; no source settles the place) | dark blue, signal red | screen and warning lamps | old television | 001 |
+
+@@ 03-progression-and-economy.md
+| Children who go on for months | over 300 hours (two girls of 8 and 5) | P746 |
+-->
+| Father with a girl of nine, slowly | 68 | P312 |
+| Children who go on for months | over 300 hours (two girls of 8 and 5) | P746 |
+
+@@ 09-what-players-disliked.md
+| Attic | red microphone hangs; end of the DJ throws out | N748, N215, N142 |
+-->
+| Garden | crash | N986 |
+| Attic | red microphone hangs; end of the DJ throws out | N748, N215, N142 |
+
+@@ 11-how-ours-could-be-better.md
+- May left in blue, Cody right in green: one colour and one side per player, from the doll to the bar.
+-->
+- One colour and one side per player: May left and blue (hair, ring, bar), Cody right and green (hair, ring, bar). The original breaks its own rule: Cody's jumper is red, and in picture 001 May stands on the green stick. Ours should be strict: one colour from the clothes to the last button.
+
+@@ 11-how-ours-could-be-better.md
+Nobody begs. Then a whole quiet chapter in which both find the parts and sew, glue and paint; it never becomes quite as before, and that may be seen.
+-->
+Nobody begs. They say sorry, but the game shows that words are not enough (May and Cody also said sorry, and players did not forgive them: `05`, section 4). Then a whole quiet chapter in which both find the parts and sew, glue and paint; it never becomes quite as before, and that may be seen.

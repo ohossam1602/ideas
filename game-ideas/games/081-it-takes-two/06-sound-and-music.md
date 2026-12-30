@@ -7,12 +7,12 @@ Signs as in `00-overview.md`. Basis: 94 of 994 positive and 16 of 1,000 negative
 | Place | What is known | Source |
 |---|---|---|
 | Whole game | each area has its own theme; quiet pieces while one looks around, driving ones in chases and boss fights; changes with what happens | P655, P41, P378 |
-| Tree, wasps | "Flight of the Bumblebee" by Rimsky-Korsakov is played upon as a musical joke | P358 |
+| Tree, wasps | "Flight of the Bumblebee" by Rimsky-Korsakov is played upon as a musical joke | P358, P68 |
 | Snow globe | the one part whose tune P362 still remembered afterwards | P362 |
 | Cutie | the usual tune is lowered and bent; crying and dark notes | N47, N723 |
 | Attic | three styles in three sections: rock, classical, electronic | P4 |
-| Night club | dance music, coloured lights, falling-note game | P404, P786, N617 |
-| End | May's own song on the stage; "May had an amazing voice in the last chapter" (P174) | P174, P264, P755 |
+| Night club | dance music, coloured lights, falling-note game; the pair makes a beat at the DJ's mixer board; a battle on musical instruments | P404, P786, N617, P732, P753 |
+| End | May's own song on the stage; "May had an amazing voice in the last chapter" (P174). It has no words, only a long "aaa": after a whole chapter of getting ready for it P728 had hoped for a full song | P174, P264, P755, P728 |
 
 - Style in general: orchestra for adventure, light and playful, with guest styles (P831: from big orchestra to soft tunes).
 - The soundtrack was sold only from 18 November 2025 on, more than four years after the game; the makers themselves called it "long-overdue" and speak of award-winning tunes (Steam news). P4 had asked for it on the first day.
@@ -37,7 +37,7 @@ Dialogue can be turned off, according to two players (N812, N979).
 
 ## 3. Sounds that help the play
 - Each piano key one walks on has its own tone (P61).
-- A music desk lets both build an own tune (P306), a jukebox plays (P404).
+- A music desk lets both build an own tune (P306).
 - In the attic sound is the tool itself: May's voice into the microphone moves a platform, sound waves must be blocked with the cymbal (N251, N509).
 - In musical chairs the end of the music is the signal (P322).
 - Hits, explosions and steps are called fuller than in the studio's game before (P8); P359 says that the noises alone made him smile.
@@ -62,4 +62,4 @@ Dialogue can be turned off, according to two players (N812, N979).
 2. Give the two heroes small instruments of their own; when both act in time, the melodies fit together.
 3. Voices as separate downloads from the start.
 4. A slider for the talk of the heroes: much, little, only hints.
-5. A song without romance can carry the end: a lullaby for the child, a working song for the workshop.
+5. A song without romance can carry the end: a lullaby for the child, a working song for the workshop. It needs real words, best about things that the pair has done on the way (P728 missed them).

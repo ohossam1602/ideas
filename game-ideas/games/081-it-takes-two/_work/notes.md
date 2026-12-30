@@ -253,3 +253,9 @@ Interviews: pushsquare 2025/03 "It Takes Two's infamous elephant scene explained
 ## Problems and blockers (repair)
 - Older notes said "N836 Cutie was gift from mother": misread, it is the monkey.
 - `_work/tmp/cnt.py` counted the single sign for elephant, which also stands in the Chinese words for partner, impression, chess.
+
+### What was changed in the first repair (2026-12-30)
+- 02: chapter tables (telescope to the garden as guess, grub to chapter 2 as guess, castle door, prison, dungeon, spinners, power station, night club), boss table and line on the hardest boss, minigame table now 19 kinds plus a separate list "not proved", enemies, toys, cut level. 05: Rose's own road, family before the game, toolbox/DJ/monkey rows, remorse, 99 of 994. 09: 09-2, 09-17. 01, 03, 04, 06, 07, 11, 12, images/index.md, keep.txt (001, 028, 032, 044, 050).
+- Checked while writing and corrected against my own first notes: P738 says nothing about chess (N738 does); P404 names the jukebox as a place, not as a toy; N986 does not say that the mouse rubbing itself comes three times, only that some places must be done three times; N749 does not say that jumps fail; P434 names the cockroach as a sign of neglect, not as an enemy; achievement Fried Friendship comes when the jar is passed (N918).
+- The file name 050-broken-brass-bull.jpg is wrong in its word "stone"; left as it is, said in the caption.
+- Not solved: how king and queen, clockwork bull, burrower and Joy fight; places of the minigames; key names for crouch, slam and menu. Nothing in 1,994 reviews; the guides are closed to this computer.

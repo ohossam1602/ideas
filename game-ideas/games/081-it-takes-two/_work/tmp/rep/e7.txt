@@ -1,0 +1,33 @@
+@@ 02-content.md
+guards, bridges without rails, lava,
+-->
+guards, bridges, lava,
+
+@@ 02-content.md
+Horse derby, bull riding (P132, P231), ferris wheel, swing (P15, P434).
+-->
+Horse derby and bull riding (P132, P231; the place is a guess), ferris wheel, swing (P15, P434).
+
+@@ 02-content.md
+and a jukebox (P404); hearts
+-->
+; hearts
+
+@@ 02-content.md
+| 12 | Sledge or ski race | snow globe | – | P15 |
+| 13 | Ice skating race | snow globe | – | P8, P59, P131, P132, P702 |
+| 14 | Snowball fight ("Snow Warfare") | snow globe | P15 lists it as free play | P131, P132, P765 |
+-->
+| 12 | Sledge or ski race | snow globe (guess, because of the snow) | – | P15 |
+| 13 | Ice skating race | snow globe (P748) | – | P8, P59, P131, P132, P702 |
+| 14 | Snowball fight ("Snow Warfare") | snow globe (guess, because of the snow) | P15 lists it as free play | P131, P132, P765 |
+
+@@ 02-content.md
+P831 and N796 compare a part of the game with Mario Kart: could be the rainbow road of the night club (053, whose player wrote "Rainbow Road!") or the snow slide.
+-->
+P831 and N796 compare a part of the game with Mario Kart. It could be the rainbow road of the night club (053, whose player wrote "Rainbow Road!") or the snow slide (guess).
+
+@@ 02-content.md
+with music instruments as weapons (P753) and wild rubbing
+-->
+with a battle on musical instruments (P753) and wild rubbing

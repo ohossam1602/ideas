@@ -2,7 +2,7 @@
 
 Signs as in `00-overview.md`: N12 / P34 = review numbers; "(title only)" = the name stands in the title or address of a web search result, the page could not be opened; ° = our own name for a thing the sources describe but don't name in English. Pictures are named by their number in `images/`.
 
-**How complete is this?** Chapter order, gifts, bosses, places and most parts are proved. Not proved, because every guide page is closed to this computer: the official name of each single part, the names and places of all 25 minigames (we can name 19 kinds of duel, see section 4), how five of the twelve bosses fight, and the exact solution of most achievements. Gaps are marked where they lie.
+**How complete is this?** Chapter order, gifts, bosses, places and most parts are proved. Not proved, because every guide page is closed to this computer: the official name of each single part, the names and places of all 25 minigames (we can name 19 kinds of duel, see section 4), how four of the twelve bosses fight (king and queen, clockwork bull, burrower, Joy; of toolbox, space monkey and DJ only single moments are known), and the exact solution of most achievements. Gaps are marked where they lie.
 
 ## 1. The seven chapters in order
 
@@ -14,7 +14,7 @@ Signs as in `00-overview.md`: N12 / P34 = review numbers; "(title only)" = the n
 | 4 | Cuckoo Clock | wall clock | "time" (first piece of the torn letter) | double / time control | clockwork bull (title only; picture 050) |
 | 5 | Snow Globe | souvenir of the marriage proposal | "attraction" | two poles of a magnet | the climb of the great tower°, no proved boss |
 | 6 | Garden | Cody's neglected garden and greenhouse | "passion": his garden | water and sickle / turning into plants | the flower Joy (title only; picture 015); a burrowing boss on the way (title only) |
-| 7 | The Attic | May's records, instruments and stage clothes | "music": her singing | singing voice / cymbal | the DJ of the night club, then May's concert |
+| 7 | The Attic | May's records, instruments, stage clothes and a jukebox (P404) | "music": her singing | singing voice / cymbal | the DJ of the night club, then May's concert |
 
 Order: P154, P176 (shed, tree, Rose's room, cuckoo clock, snow, garden, attic). Four themes: P33, N251. Number of chapters: P4, P8, P322, N354 (seven); P19 counts five and P292 "nine", because they count parts.
 
@@ -62,7 +62,7 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 | **Boss: space monkey** ("Moon Baboon", title only) | space station | – | – | see bosses |
 | Fall to earth | star streaks, blue planet | – | wonder scene | 056 |
 | Hopscotch | school things, giant desk, chalk; dark and cloudy side rooms | do sums by standing on numbered sheets while a kitchen timer stands beside | two bodies solve a sum (8+5=13, 7+8) | 054; P82; Classroom Trials, Cloud Room and Demon Room (title only); clouds are beaten until they cry (P137) |
-| Fidget spinners° | the child's bedroom | fly on spinning tops held in the hands | gliding for both | P748, P293, P482, P87 |
+| Fidget spinners° | the child's bedroom | fly through the air on fidget spinners | flying for both | P748, P293, P482, P87 |
 | Kaleidoscope, right after the spinners (P975) | all surfaces break into coloured mirrors | get through | nothing new to do, but everything flashes and shifts; can't be skipped, harms sensitive players | N47, N77, N985, P293, P975 |
 | Trains and dinosaur | toy railway, toy dinosaur | not found | – | achievements On Rails Experience and Snackosaurus; P15 (toy train); what must be done there: not found |
 | Bowling and building site° | building blocks, crane | the crane has to smash the houses to go on | – | N723 |
@@ -71,14 +71,14 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 | The Greatest Show | circus grown out of a clown toy, with ball machines | get the ball through | – | P59, N775, N779, N825 (the ball does not come out: bug up to 2026) |
 | Once Upon a Time | cardboard and wood castle that the parents once built with Rose (N338; P280: the father built the whole place for her and the elephant), birthday cake on the floor that one can step on | enter the castle: Cody made its door himself, but remembers how it opens only after both have died there once and lost their gear (N860) | – | N723, N860 |
 | Prison of the castle | not described; probably where they wake after that death (guess) | break out | – | N47, P280 |
-| Dungeon | seen slanting from above; guards, bridges without rails, lava, spiked rollers, a big toy doll with plaits in a forge fire | fight through | knight (sword, long dash) and wizard (ice, strong magic, a jump through space to another spot). N344 finds the angles of the dash odd and falls off bridges with the keyboard; the review names no place, the dungeon is the most likely one | P131, P434, P963, N344; 044 |
+| Dungeon | seen slanting from above; guards, bridges, lava, spiked rollers, a big toy doll with plaits in a forge fire | fight through | knight (sword, long dash) and wizard (ice, strong magic, a jump through space to another spot). N344 finds the angles of the dash odd and falls off bridges with the keyboard; the review names no place, the dungeon is the most likely one | P131, P434, P963, N344; 044 |
 | **Boss: king and queen** | in the dungeon part (place from the guide's title list, not sure) | – | – | P67; title only |
 | **The Queen: Cutie** | top of the castle, cake table, claw machine (title only) | catch her, bring her to the edge | – | see `05-story-and-characters.md` |
 
 - P963 gives the order: first the bath with the boat, later the castle with sword and magic.
 - Toys that can be used: magnetic drawing board with one black spot that can't be wiped off (P15, P402), printer and easel with paints (P724, P41, P15), sewn rabbit (036), figures of the two heroes of A Way Out in a crate (049; P522, P306).
 - Named by players without a place, perhaps here: ball pit (P87), pink flying cats with wings that offer their bellies to be stroked (P137), the little angel's tent with a fluffy being to pet (P662; perhaps the same as the cats).
-- Named without any chapter: rolling balls that have to be jumped over (P197; N891 curses "the ball at the end"), a ride in a mine cart (P42), jelly to bounce on (P704), a wind-up merry-go-round (P169).
+- Named without any chapter: rolling balls that have to be jumped over (P197; N891 curses a ball near the end, place not named), a ride in a mine cart (P42), jelly to bounce on (P704), a wind-up merry-go-round (P169).
 
 ### Chapter 4: Cuckoo Clock
 
@@ -87,10 +87,10 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 | Gates of Time (title only) | clock town by night, wooden houses, canals, lamps; a free hub; a cuckoo bird rules it (P154); the clock shows the real time of the computer | open the gate: left and right tower | time control and double; many toys | P306, P765, N560; 047 |
 | Towers | jumping on blocks in the colours of a dial; bridge to be raised by winding time back | set both dials | – | N560 |
 | Clockworks | gears, chains | break a dome (title only) | – | 004, 023 |
-| **Boss: clockwork bull** | wooden round hall with big stone figures and gold frames | – | – | 050; name: title only |
+| **Boss: clockwork bull** | wooden round hall with a big stone figure and a gold-framed opening | – | – | 050; name: title only |
 | Last stairs° | golden cog stairs to the clock face | reach the top | talk before the lit face | 011, 039 |
 
-- By the way: **Helltower**, a high jumping tower with turning planks; who falls starts at the bottom; on top fireworks can be lit (047; P197, P338, P438, P511). Horse derby, bull riding (P132, P231), ferris wheel, swing (P15, P434).
+- By the way: **Helltower**, a high jumping tower with turning planks; who falls starts at the bottom; on top fireworks can be lit (047; P197, P338, P438, P511). Horse derby and bull riding (P132, P231; the place is a guess), ferris wheel, swing (P15, P434).
 - A small enemy of the tower can die in the same second as the players: then the game hangs (P244). In the clock parts the pictures of two players online can run out of step (N749).
 - Here most online breaks are reported (N747, N854, N911).
 
@@ -131,7 +131,7 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 | Setting the stage° | red carpet between giant record sleeves | reach the stage | voice and cymbal | 051; P4 |
 | Rehearsal (title only) | instruments, cassette tapes, microphones | open the ways with sound | coloured microphones, wires for Cody | P162, N251, N748 |
 | The Symphony (title only) | classical music, headless musicians | – | Cody covers the running May with the cymbal (N509, last music part) | N609, P82, P4 |
-| Night club | in an air-conditioning pipe; dance floor with small glowing figures, a mixing desk, an audience | "DJ a buzzing night club" (store text): the pair makes a beat on the DJ's mixer board (P732), then beats the DJ | rhythm play, falling-note game, a battle on musical instruments (P753), slides on disco balls, rainbow road; at the audience one has to rub the mouse wildly to and fro, and such steps come three times (N986) | N617, P646, P786, P434, P732, P753, N986; 024, 053 |
+| Night club | in an air-conditioning pipe; dance floor with small glowing figures, a mixing desk, an audience | "DJ a buzzing night club" (store text): the pair makes a beat on the DJ's mixer board (P732), then beats the DJ | rhythm play, falling-note game, a battle on musical instruments (P753), slides on disco balls, rainbow road; at the audience one has to rub the mouse wildly to and fro (N986, who also complains that some steps must be done three times) | N617, P646, P786, P434, P732, P753, N986; 024, 053 |
 | **Boss: DJ** | dance floor | – | – | N215; see bosses |
 | Grand finale° | stage with golden gate | May sings; near the end both float in the air (N509) | almost only story | P755, N509; 010, 019, 021 |
 
@@ -141,7 +141,7 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 |---|---|---|---|---|---|
 | Vacuum tower | 1 | throws the pair into the air at the start (P42); beats with its hoses and spits out grenades; "hundreds of explosives" inside (P87) | its own grenades are the weapon: in one player's bug they "just explode" and he can't go on (N566); exact steps not found | the couple uses its own hose to suck out its eyes. **Not for ours**: a dust bag that bursts would do | N566, P42, P87, N112, N170, P16, P76 |
 | Toolbox | 1 | strikes at the two like someone swatting flies (P185, a very short note, our reading); leaves no moment of rest (P517); one must jump and push the stick in a direction at the same time (P705) | the nails pin it down (P185, our reading), nails and hammer work together, "one can't do without the other" (P280, translated); the order of the steps: not found | – | P185, P280, P517, P705. How hard it is: see under the table |
-| Wasp queen | 2 | attacks with explosions, among other things with a bomber plane made of bees (P758); the end is fought in motion on a rope slide (P185). P42 takes the fight for a bow to a boss in Zelda: Twilight Princess that is fought while riding along a track. "Flight of the Bumblebee" plays with it (P68, P358) | Cody throws sap on her, May lights it | behind her stands a bumblebee; the nectar she guards is what the beetle wanted (N972) | P42, P185, P758, P518, N438, N972 |
+| Wasp queen | 2 | attacks with explosions, among other things with a bomber plane made of bees (P758); the end is fought in motion on a rope slide (P185). P42 takes the fight for a bow to a boss in Zelda: Twilight Princess that is fought while riding along a track. "Flight of the Bumblebee" is heard in the wasp part (P358; P68 names it too) | Cody throws sap on her, May lights it | behind her stands a bumblebee; the nectar she guards is what the beetle wanted (N972) | P42, P185, P758, P518, N438, N972 |
 | Squirrel chief | 2 | boxing seen from the side, on the wing of the plane | May fights by hand, Cody flies | she throws him off the plane | P231, P674; 046 |
 | Space monkey | 3 | in one phase the ground outside turns into "a Neapolitan pizza" (P343, translated; glowing hot is our reading): one player calls for help and the other must act. P240 names "a boss in a retro arcade style" without saying which; it may be this one (guess) | "with a gun" (P16); in the end he is blown up (N126); exact steps not found. It took one pair a whole session (P146) | he had only wanted to protect Rose; he was a present of her mother (N836) | N126, N613, P16, P280, P343, P146, N836 |
 | Octopus | 3 | huge arms around the little boat | steer the boat and shoot | – | 041; P97, N662, P759 |
@@ -150,11 +150,11 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 | Clockwork bull | 4 | charges (guess from the picture); no review in any language describes the fight | it lies wrecked before a big cracked stone statue, so it probably ran into it (guess from the picture); exact steps not found | a smoking brass wreck: bull's head with nose ring, long thin horns, loose cogs | 050; name: title only |
 | Burrower | 6 | not found: no review in any language describes it | not found | – | title only |
 | Joy | 6 | she is sick: the guide titles speak of "infection" and "affliction"; no review in any language describes the fight | not found; the garden gifts (plants, water, sickle) are the tools (guess) | a calm, beautiful flower being (guess from 015) | 015; title only |
-| DJ | 7 | above a crowd of glowing figures (N215); very probably at the mixing desk, where the pair has to make the beat (P732), with music instruments as weapons (P753) and wild rubbing at the audience (N986): that these belong to the fight itself is a guess, no review says it in one sentence | not found in detail | right after it both are sucked away, then a film scene | N215, N142, P732, P753, N986 |
+| DJ | 7 | above a crowd of glowing figures (N215); very probably at the mixing desk, where the pair has to make the beat (P732), with a battle on musical instruments (P753) and wild rubbing at the audience (N986): that these belong to the fight itself is a guess, no review says it in one sentence | not found in detail | right after it both are sucked away, then a film scene | N215, N142, P732, P753, N986 |
 
 Bosses have three phases as a rule (P8) and saving points in between (P66).
 
-**Who is the hardest?** Players disagree. The toolbox: hardest of all for P517; P705 was stuck there until one person played both dolls; N631 finds it hard with a pad. Against that P280 calls it easy, P146 needed less than ten minutes (with one player who knew the game already), and a first-grader beat it and the wasp queen on a pad (P340). The wasp queen took a beginner three hours (P518). For newcomers the bosses of the first three chapters are the hardest (P518; P19: the partner gave up after the first one), because the time to dodge is short (P939). P779 finds the bosses "not special", P989 not very hard in spite of many deaths.
+**Who is the hardest?** Players disagree. The toolbox: hardest of all for P517; P705 was stuck there until one person played both dolls; N631 finds it hard with a pad. Against that P280 calls it easy, P146 needed less than ten minutes (with one player who knew the game already), and a first-grader beat it and the wasp queen on a pad (P340). The wasp queen took a beginner three hours (P518). For newcomers the bosses of the first three chapters are the hardest (P518; P19: the partner gave up after the first one), because the time to dodge is short (P939). P779 finds the bosses "not special", P989 not very hard in spite of many deaths, and a nine-year-old got through all of them as May (P312).
 
 ## 3. Enemies and other beings
 
@@ -194,9 +194,9 @@ Bosses have three phases as a rule (P8) and saving points in between (P66).
 | 9 | Horse derby | clock town (guess) | – | P132 |
 | 10 | Bull riding | clock town (guess) | who stays on longest | P231 |
 | 11 | Chess | clock town (guess) | full rules, three modes; once ended by itself after minutes, later repaired | P8, P15, P59, P70, P82, P176, P768, N738 |
-| 12 | Sledge or ski race | snow globe | – | P15 |
-| 13 | Ice skating race | snow globe | – | P8, P59, P131, P132, P702 |
-| 14 | Snowball fight ("Snow Warfare") | snow globe | P15 lists it as free play | P131, P132, P765 |
+| 12 | Sledge or ski race | snow globe (guess, because of the snow) | – | P15 |
+| 13 | Ice skating race | snow globe (P748) | – | P8, P59, P131, P132, P702 |
+| 14 | Snowball fight ("Snow Warfare") | snow globe (guess, because of the snow) | P15 lists it as free play | P131, P132, P765 |
 | 15 | Throwing at a goal (into a pot) | – | – | P59 |
 | 16 | Snail race | garden (guess) | – | P15, P82, P132, P231 |
 | 17 | Rhythm game, falling notes | attic (guess) | – | P59, P322 |
@@ -206,14 +206,14 @@ Bosses have three phases as a rule (P8) and saving points in between (P66).
 **Minigame or part of the story road? Not proved, so not counted:**
 - Basketball: N489 "could not proceed" before a game setting was changed, so it stands on the story road.
 - The television with two joysticks (001): one common bar, a task for both, no duel. The bullets from above (P990) also belong to the normal road.
-- Kart race "in the style of Mario Kart" (P831, N796): could be the rainbow road of the night club (053, whose player wrote "Rainbow Road!") or the snow slide.
+- Kart race: P831 and N796 compare a part of the game with Mario Kart. It could be the rainbow road of the night club (053, whose player wrote "Rainbow Road!") or the snow slide (guess).
 - Captain of a spaceship in an arcade fight (P831, a review with several slips); minigames with pixel graphics (P833).
 - "Minigames where you can electrocute the other person alive" (P368): perhaps the test jar (028), which has a button with a flash (guess).
 
 Not found: the official names and places of all 25 (guides on gamerant, powerpyx, gamepur, nerdburglars, segmentnext exist, but are closed to this computer).
 
 ## 5. Things without use
-P422: almost everything in the scenes can be touched and has its own lines. P15 lists the most: shoot oneself out of a cannon, catch fish and feed sea lions with them, take instant-camera pictures of both, sit down and meditate, ride the toy train, toy cars, a turntable, swings, a ferris wheel, throw snow. Others add: paint with real mixing of colours; the brush runs dry; the picture hangs on the easel (P15); paint that splashes about, a xylophone, skates (P676); a wind-up merry-go-round (P169); bouncing on sea lions and mushrooms (P434); rowing (P434, P82); old letters by Cody that one finds while strolling (P338, P68); piano keys that each sound (P61); a music desk on which an own tune can be built (P306) and a jukebox (P404); hearts drawn or sent up together (P714, P197); showering with soap (P662); pots with green gems (055); vases to smash; posing with hats (042).
+P422: almost everything in the scenes can be touched and has its own lines. P15 lists the most: shoot oneself out of a cannon, catch fish and feed sea lions with them, take instant-camera pictures of both, sit down and meditate, ride the toy train, toy cars, a turntable, swings, a ferris wheel, throw snow. Others add: paint with real mixing of colours; the brush runs dry; the picture hangs on the easel (P15); paint that splashes about, a xylophone, skates (P676); a wind-up merry-go-round (P169); bouncing on sea lions and mushrooms (P434); rowing (P434, P82); old letters by Cody that one finds while strolling (P338, P68); piano keys that each sound (P61); a music desk on which an own tune can be built (P306); hearts drawn or sent up together (P714, P197); showering with soap (P662); pots with green gems (055); vases to smash; posing with hats (042).
 
 ## 6. Achievements (20)
 Shares of all players on Steam, 2026-12-25. "How" = from the achievement's own text and the named reviews; "guess" where only the text speaks.

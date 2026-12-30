@@ -1,0 +1,47 @@
+@@ 02-content.md
+| **Boss: clockwork bull** | wooden round hall with big stone figures and gold frames |
+-->
+| **Boss: clockwork bull** | wooden round hall with a big stone figure and a gold-framed opening |
+
+@@ 12-sources.md
+Long reviews are cut in the portions; of these the whole text was looked up where a fact, a quote or a point hung on it, not in every single case. Languages
+-->
+Long reviews are cut in the portions; in the first repair (30 December 2026) the cut-off ends of all 731 long reviews, about 552,000 signs, were read whole too, in all languages. Languages
+
+@@ 12-sources.md
+"keyword hits" = a word was only counted.
+-->
+"keyword hits" = a word was only counted. The number for the elephant in positive reviews (99 of 994) was counted again one by one, because the single Chinese sign for elephant also stands in the words for partner, impression, imagination and chess.
+
+@@ 12-sources.md
+Twelve web searches were made; they show only titles and addresses.
+-->
+Eighteen web searches were made (twelve while writing, three in the check, three in the first repair); they show only titles and addresses.
+
+@@ 12-sources.md
+| https://www.ppe.pl/poradniki/210479/it-takes-two--boss-kwiat-joy.html | Joy is a flower boss |
+-->
+| https://www.ppe.pl/poradniki/210479/it-takes-two--boss-kwiat-joy.html | Joy is a flower boss |
+| more guides on twinfinite.net (addresses not kept) | a "giant octopus" boss, the "Moon Baboon" boss, the wasp queen |
+| gamepur.com and segmentnext.com (addresses not kept) | "How to beat the Bull boss"; a way through The Attic |
+| gamertweak.com (address not kept) | "how to beat Tool Box boss" |
+| screenrant.com, giga.de (addresses not kept) | "best minigames ranked"; a video of all 25 minigames |
+| sportskeeda.com, dbltap.com, powerpyx.com, trueachievements.com (addresses not kept) | guides to the achievements, one of them to Snackosaurus |
+
+@@ 12-sources.md
+| Exact steps of the toolbox, space monkey, octopus, king and queen, clockwork bull, burrower, Joy and DJ fights | the same |
+-->
+| How the king and queen, clockwork bull, burrower and Joy fight: no review in any language describes it | the same |
+| Exact steps of the vacuum, toolbox, space monkey, octopus and DJ fights: only single moments are known from reviews | the same |
+
+@@ 12-sources.md
+| Accessibility settings | N573 finds none, patch notes name some | both told |
+-->
+| Accessibility settings | N573 finds none, patch notes name some | both told |
+| Riding animals | P19 names an eagle beside frog and spider, nobody else does | left out |
+| Hidden help | P492: the game secretly gets easier after failures; nobody else says so | told as one voice, `01` section 1 |
+| Search for a partner | P315 names matchmaking | none (P4, N524) |
+| Where Rose makes the wish | tool shed (P33), attic of the shed (P169), tree house (P451) | shed; the others told, `05` section 2 |
+| Key at the final embrace | P364 says both hold one; P843 and P951 pressed nothing | both told, `05` section 2 |
+| Who is the hardest boss | toolbox (P517, P705, N631) or an easy one (P280, P146, P340) | both told, `02` section 2 |
+| P831 as a source | hammer and nails the wrong way round, chess "against a giant squirrel" | used only where another source agrees, or marked |
