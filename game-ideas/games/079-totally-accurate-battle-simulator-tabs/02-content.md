@@ -278,7 +278,7 @@ The western town shows the signs SALOON and GUNS TOBACCO (picture `005-wild-west
 | P578 (2023) | 11 campaigns, two of them secret |
 | P450 (2022) | Legacy, Good, Evil and Secret are "unlockable" |
 
-It fits together like this (guess): the three hidden maps are the winter farm, Good and Evil; the two campaigns that come with them are Good and Evil; Legacy opens through its 16 units. Which object opens Good and which Evil: not found. The one hint at a place that was found comes from P223: "check the doors under the bridges, they are already open" (translated). Whether it means a hidden map is a guess; the review is of December 2020, before Good and Evil came (April 2021), unless its text was changed later.
+It fits together like this (guess): the three hidden maps are the winter farm, Good and Evil; the two campaigns that come with them are Good and Evil; Legacy opens through its 16 units. Which object opens Good and which Evil: not found. The one hint at a place that was found comes from P223: "check the doors under the bridges, they are already open" (translated). Whether it means a hidden map is a guess; the review is dated December 2020, but its text was changed later: it speaks of battles against strangers online (added in April 2021) and of the best company of 2022, so it can well mean Good and Evil.
 
 ## Creators
 
@@ -312,7 +312,7 @@ Besides the workshop there are mods that change the game itself. They don't come
 |---|---|
 | Way in | extra programs must be installed first; P817 (2025) names BepInExPack, SLMACore and TGCore. N441 calls this very inconvenient, N819 too hard, N698 found it a headache (all translated) |
 | What they add | new weapons and mechanics (N441); P817 recommends AnimalKingdom, HiddenUnits (with an Egyptian map) and Holiday |
-| The makers' view | not punished; P223 says that they support it (2020, translated), and the makers themselves name "external mods that will keep the game fresh forever" (news 2024-01-17) |
+| The makers' view | not punished; P223 says that they support it (text of 2022 or later, translated), and the makers themselves name "external mods that will keep the game fresh forever" (news 2024-01-17) |
 | Danger | own units built with parts of a mod break or vanish when the mod is gone (N796, P661); many faults come with them (P661) |
 | How alive | very active at the end of 2025 (P859); for N765 the game lives only on mods now, P875 played 200 more hours with them (both translated) |
 

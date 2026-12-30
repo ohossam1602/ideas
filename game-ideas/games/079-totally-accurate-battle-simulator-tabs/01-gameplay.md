@@ -108,7 +108,7 @@ The two sides can have different goals. The Wild West campaign has "a few Win Co
 
 - **Lost level:** nothing is taken from you. You restart at once; "instant restarts" are praised (N843).
 - **Lost ten times in a row:** the game gives a mocking achievement, HAHAHAHA!!! (achievement list, 27.2% of players have it). N997 gave a bad review for that alone, and N480 answered it with one too.
-- **Won without a loss:** the level gets a check mark, and hunting these marks is much harder than winning (P328).
+- **Won without a single dead soldier:** the level gets a check mark, and hunting these marks is much harder than winning (P328).
 - **Won with half the gold or less, with one unit, or with the same army as the enemy:** achievements (Accountant, Lone Ranger, Mirror match).
 - **A whole campaign without one defeat:** an achievement too, and the most hated one (N671, N888, N953).
 - There is no end of the game. After the last campaign you go on in the sandbox and the workshop.

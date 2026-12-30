@@ -74,7 +74,7 @@ These comparisons come from players of TABS who name the other game in a review.
 
 ### 10. Mount & Blade
 
-- **Does better:** you ride and fight inside your own army (N205). N205 played before he found taking over units, or did not know it, though it existed since 2019.
+- **Does better:** you fight inside your own army in first person (N205). N205 played before he found taking over units, or did not know it, though it existed since 2019.
 - **Does worse:** not said.
 - **What to learn:** show the key for "go in" in the first battle.
 

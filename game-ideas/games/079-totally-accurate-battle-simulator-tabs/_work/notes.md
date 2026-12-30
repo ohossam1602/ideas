@@ -114,3 +114,5 @@
 - Keys for up/down and the second slow motion, and controller buttons, not found.
 - Long news posts were shortened by the collector (some balance lists cut).
 - Counts: one reader; words-only counts are marked as such.
+
+Final state 2026-12-30: third check (checks/079-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.

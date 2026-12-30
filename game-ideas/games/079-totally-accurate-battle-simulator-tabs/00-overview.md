@@ -1,6 +1,6 @@
 # Totally Accurate Battle Simulator (TABS): overview
 
-How to read the sources: N1 to N1000 are saved negative Steam reviews, P1 to P998 saved positive ones (numbers as in `_work/reviews/raw.jsonl`). "News" with a date means a post or patch note of the makers on Steam. All pages with addresses stand in `12-sources.md`.
+How to read the sources: N1 to N999 are saved negative Steam reviews (the thousandth, "not chess", has no number), P1 to P998 saved positive ones (numbers as in `_work/reviews/raw.jsonl`). "News" with a date means a post or patch note of the makers on Steam. All pages with addresses stand in `12-sources.md`.
 
 ## Facts
 
