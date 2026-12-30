@@ -1,6 +1,6 @@
 # Split Fiction: Story and characters
 
-This file tells the whole story with its end. N and P numbers are players' reviews on Steam (N = does not recommend, P = recommends); ° = translated by us. No written walkthrough could be opened; the story is put together from about forty reviews, the maker's texts and the pictures.
+This file tells the whole story with its end. N and P numbers are players' reviews on Steam (N = does not recommend, P = recommends); ° = translated by us. No written walkthrough could be opened; the story is put together from a few dozen reviews, the maker's texts and the pictures.
 
 ## 1. The story in six sentences
 
@@ -55,7 +55,7 @@ Sources: Steam news 2025-02-13 and 2025-03-20; P932°, N748°, P983° (twin), P2
 ## 5. The end
 
 1. The machine is failing; Rader comes in and is beaten in a fight where the dividing line itself is the weapon.
-2. **Rader is arrested** (N40°, N266°). What becomes of the firm, the staff and the other authors is not told, and many ask (P983°, who even missed the arrest).
+2. **Rader is arrested** (N40°, N266°); N28° recalls that by then his own board was about to send guards for him. What becomes of the firm, the staff and the other authors is not told, and many ask (P983°, who even missed the arrest).
 3. The two walk out through a park in autumn light (042).
 4. **Later:** Mio stands at the grave of her father and weeps (024). The stone reads "Loving Father", with the first name Blake as far as readable, April 1969 to December 2025 (019). Zoe hands her the first printed copy of the book "Split Fiction" by Mio Hudson and Zoe Foster. P496° cried together with a friend at this moment.
 5. **Last sentence** as players repeat it: "Only by being a friend can you have a friend" (P891°, P315°, P605°, translated in our words from Chinese).

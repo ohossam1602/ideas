@@ -192,6 +192,8 @@ So a farm joke of a quarter of an hour is remembered more than any of the big wo
 
 **How often:** 46 of 999.
 
+**Why:** each half of the picture is small, so the ear tells what the eye misses; and the tempo of the music carries the chases (P1, P61, P112).
+
 - "Distinct audio cues let you sense your partner's actions without even looking at their side of the screen" (P61)
 
 **For a new game:** 06, section 7.

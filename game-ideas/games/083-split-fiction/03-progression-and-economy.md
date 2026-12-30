@@ -6,11 +6,11 @@ N and P numbers are players' reviews on Steam (N = does not recommend, P = recom
 
 | Usual in other games | In Split Fiction |
 |---|---|
-| Experience, levels of the figure | none (P304°: "values and equipment" are left out completely) |
+| Experience, levels of the figure | none (P304°: numbers and equipment are left out completely) |
 | Money, shop, collecting | none. Nothing in the game costs or gives coins |
 | Better weapons | each chapter gives new ones and takes the old ones away |
 | Skill tree | none |
-| Choices, other endings | none; the story is a straight line (P344°, N584) |
+| Choices, other endings | none; the story is a straight line (P344°, N151, N286) |
 | Collection | twelve side stories, six benches, twenty achievements |
 | Growing help from outside | none |
 
@@ -110,7 +110,7 @@ In other countries players name 198 yuan (P212°), 56,000 won (P235°) and 6,900
 | 2026-09 | 714 | 93 % |
 | 2026-12 (to 24th) | 791 | 95 % |
 
-What one sees: about half of all reviews of these 22 months came in the first four weeks; a sale in November 2025 brought a second top; the share falls slowly from 98 to about 94 %, since later buyers come from It Takes Two and compare.
+What one sees: the history holds 82,482 reviews (fewer than the total above, since it seems to count only copies bought on Steam: guess), and almost half of them came in the first four weeks; a sale in November 2025 brought a second top; the share falls slowly from 98 to about 94 %, since later buyers come from It Takes Two and compare.
 
 **Prizes.** Nominated for "Better with Friends" at the Steam Awards 2025 (Steam news 2025-12-18). Players complain that it was not nominated as game of the year at The Game Awards (P430, P439°, P646, P796) and praise of a sound prize comes from one player only (P796). Press scores: only headlines are known: a GamesRadar title calls it the highest rated game of 2025 on Metacritic at its launch; a number was not read: not found (web pages not reachable, 30 December 2026).
 

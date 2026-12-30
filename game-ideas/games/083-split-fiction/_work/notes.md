@@ -4,12 +4,19 @@
 - 2026-12-30: started. Read brief, this-machine, store.md, achievements.md, news.md (21 posts), README. 
 - ALL 17 review portions and 16 rest files read; tallies in tally-neg.md, tally-pos.md.
 - Pictures DONE: 53 kept (gm keep), images/index.md written.
-- Next: WebSearch for names (max 12), settle level table, write 00-12.
+- Web searches: all 12 used (titles only).
+- ALL 13 FILES WRITTEN (2026-12-30), ° markers set by _work/tmp/mark.py (37 reviews with a foreign language setting but English text carry no °). `gm check 083`: form complete. `gm quotes 083` looked at for every file; the three left are true: 02 'Otter and Fairy dream team' (Steam news), 02 'spent 3 hours rolling as a dragon' (N442, stands beside P704), 05 'I am your light' (translated from P608°).
+- Order in 08/09: the last chapter is 08-2, homages 08-7, repeats itself 09-3, weak start 09-8, theft 09-10.
+- Next: only a fresh checker (section 6).
 
 ## Problems and blockers
+- No question for the owner. No blocker left.
+- No picture of chapter 8, the notebook, the club, the motorbike or any menu among the candidates: described in words only.
+- Wrongly possible: order inside chapters 5 and 6; which boss picture 025 shows; whether guests with the pass get achievements.
 - Web pages not reachable (known). Texts in news.md cut (composer Q&A, accessibility list cut after "Skippable ch").
 
 ## Pages needed
+- gamertweak.com/split-fiction-chapters-and-levels-list; powerpyx.com (side stories, trophies); sportskeeda.com walkthroughs of chapters 5, 6, 8; pcgamingwiki.com (buttons, option menu); opencritic.com/game/18192 and metacritic.com; three press reviews; pegi.info and esrb.org; the maker's accessibility page; Nintendo page of the Switch 2 version; howlongtobeat.com; Wikipedia. Full list with reasons: 12-sources.md, sections 5 to 7.
 
 ## Facts from Steam (store.md / news.md)
 - App 2001120, Hazelight Studios / Electronic Arts, 6 March 2025 (17:00 CET same moment worldwide). Windows; also PS5, Xbox Series X|S (news 2025-03-06). 49.99 USD, on sale 29.99 (2026-12-25). 85 GB. 1 DLC listed (4110950 = soundtrack? check). 20 achievements (3 hidden).

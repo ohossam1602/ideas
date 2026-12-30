@@ -216,7 +216,7 @@
 
 - "have a cliche set/horizon of grey-ish skyscrapers and flying vehicles" (N263)
 
-**For a new game:** 04, section 10, point 4: another hand for every world.
+**For a new game:** 04, section 11, point 4: another hand for every world.
 
 ### 15. Price too high for the length
 
@@ -249,6 +249,8 @@
 
 **How often:** 14 of 998.
 
+**Why:** they are born as separate small ideas from the studio's own idea days (Steam news 2025-01-27) and hang on the story only by a talk afterwards; N892 finds even this talk empty.
+
 - "Funny thing is the side stories are the best part." (N968, as a reproach to the rest)
 - N28° wished that the land of teeth had been a whole main world
 
@@ -266,11 +268,15 @@
 
 ### 19. Who can't play at all
 
+**Why:** the maker builds only for exactly two people and says so openly; everything around it (search for partners, more languages, own full picture) was left out (guess: to save work and to protect the finale).
+
 - **Alone:** no partner by computer, no search for strangers: 6 negative reviews, and 78 positive ones joke or sigh about it.
-- **Other language:** 7 negative reviews only for missing Russian, Ukrainian, Arabic and others, though It Takes Two had some of them (N3°).
+- **Other language:** 7 negative reviews complain of missing Russian, Arabic and others, though It Takes Two had some of them (N3°).
 - **The line can't be removed online:** 5 negative reviews (N175, N182°, N230, N234): each has an own big screen and still gets half of it. The finale needs it, the rest does not.
 
 ### 20. Small stones in the shoe
+
+**Why:** each is small, but each hits one person of the pair fully, and then the evening is over for both.
 
 - Credits of 13 to 15 minutes that can't be skipped (4: N177, N275°, N462, N804°).
 - Insects: the centipede is unbearable for some (5; N593°, N825°).
@@ -278,6 +284,19 @@
 - No prizes for the guest with the pass (5; N144, N419).
 - The dark-skinned heroine as an ape (3; 05, section 8).
 - Hidden helps: people suffer although the switch exists (07, section 4).
+
+## When and why they stopped
+
+| Hours on the clock when the bad review was written | Reviews |
+|---|---|
+| under 3 | 120 |
+| 3 to 10 | 272 |
+| 10 to 20 | 512 |
+| 20 and more | 94 |
+
+Six in ten had played ten hours or more, so most of them saw nearly everything and still say no. Reasons named for stopping early: the start is dull (point 8), it crashes (point 12), sickness (16), a missing language (19), a partner who can't keep up (6), insects (N825°). Reasons for stopping late: tired of jumping (3), the dragon chapter and the two inner worlds (7). Only 27.9 % of the owners have the achievement for the end of the story (Steam, 2026-12-25).
+
+**Did updates make it worse?** No review says so. The one update with a list (2025-03-17) only repairs. What did change is the comparison: the later a review was written, the more often the writer had bought It Takes Two first (our impression, not counted), and the share of good reviews sinks from 98 to about 94 % (03, section 7).
 
 ## What the refusals have in common
 

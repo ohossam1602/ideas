@@ -64,7 +64,7 @@ What disturbs: heavy breathing of the two while running, all the time (N214); tw
 | English | yes | Mio British, Zoe American (P56°); the same actresses moved the bodies (Steam news 2025-03-20) |
 | French, Italian, German, Spanish of Spain, Japanese, Simplified Chinese | yes | in Chinese the two voices are hard to tell apart (P56°, P473°, P73°); help: subtitles that name the speaker |
 | Korean, Polish, Portuguese of Brazil, Traditional Chinese | text only | |
-| Russian, Ukrainian, Arabic, Turkish and others | none | Russian players used a voice pack made by fans; 7 negative reviews only about missing languages (N1°, N3°, N15°, N221°) |
+| Russian, Ukrainian, Arabic, Turkish and others | none | Russian players used a voice pack made by fans; 7 negative reviews complain about missing languages (among them N1°, N3°, N15°, N221°) |
 
 Source of the table: store page, 2026-12-25.
 

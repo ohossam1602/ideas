@@ -69,6 +69,7 @@ P107° praises them "for parents, teachers or players with special needs" (trans
 - N965° found no aim help on the pad in chapter 4, others did (N214, P647°): so it is a switch one must know.
 - White flashes and turning cameras can't be removed as far as players know; 11 negative reviews tell of sickness (N840, N141), and P754.
 - Settings on the pad need a long press on Start; one buyer gave up over that (N501).
+- On the handheld Steam Deck the loading takes too long for N963, who also misses more helps.
 - Privacy: the switch for sending data to the publisher should be looked at after the start (P60).
 - On the PC the first start sets the picture to the highest level, which looks like a broken game on a weak machine (N722°).
 
