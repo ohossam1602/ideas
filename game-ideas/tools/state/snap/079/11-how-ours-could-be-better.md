@@ -21,9 +21,9 @@ These are ideas of ours, drawn from 08, 09 and 10. Nothing here copies names, fi
 
 | What | Why |
 |---|---|
-| Spells, liches, wizards, healing chants, gods as fighters, potions | **not for ours**; machines, tools, trades and animals fill the same places |
+| Spells, liches, wizards, healing chants, gods as fighters, potions (N407 lost interest because the game became "too fantasy with too much magic") | **not for ours**; machines, tools, trades and animals fill the same places |
 | The box that gives any unit by chance | **not for ours**; the player packs the box himself |
-| Tobacco, saloon and playing-card signs, and bets on the winner (P801 likes to bet with a friend) | **not for ours**; a tea house, a hat shop, and "guess who wins" for points of honour |
+| Tobacco and saloon signs (picture `005-wild-west-duel.jpg`), the ace of spades on helmets (picture `012-player-made-soldiers-in-snow.jpg`), and bets on the winner (P801 likes to bet with a friend) | **not for ours**; a tea house, a hat shop, a clover leaf on the helmet, and "guess who wins" for points of honour |
 | Achievements that ask for no defeat | luck decides (09-18) |
 | Child-sized fighters that look like children | shocks parents (N134); use beetles or garden figures |
 | One-against-one levels of pure chance | 09-7 |
@@ -45,7 +45,7 @@ Answers 09-11. Each group gets one of three signs: "wait", "forward", "round the
 
 ### 4. Riddle levels with fair luck
 
-Answers 09-7. In riddle levels hits spread less than in free play. After three defeats the game offers a little more money or a hint, without shame. Levels are played by a program a hundred times before release; those won by luck alone are thrown out. After each change of a figure all levels are tested anew.
+Answers 09-7. In riddle levels hits spread less than in free play. After three defeats the game offers a little more money or a hint, without shame. Levels are played by a program a hundred times before release; those won by luck alone are thrown out. After each change of a figure all levels are tested anew. Own figures may join, but such a win gets its own sign, because free prices break every riddle (P873).
 
 ### 5. The player's work is safe
 
@@ -106,6 +106,14 @@ Answers 09-18. Badges for ideas: won with the oddest army, longest flight, a vic
 ### 19. Gentle for eyes and stomach
 
 Answers 09-20. Blur and shake off at the start, no flashing, still point in the middle of the picture, pairs of team colours that colour-blind people can tell apart.
+
+### 20. Steering that is worth it
+
+Answers 09-13 and 09-12. One hero for each battle who stays in the player's hand as long as he stands, made for steering: strikes from four sides, sure feet, hits that count. The makers of TABS planned such a Hero Unit and gave it up (see 02). Figures that can't be steered show it before you choose them.
+
+### 21. No wall of legal text
+
+Answers 09-21. Three plain sentences at the start, no consent for data that the game doesn't need, and a promise that what was bought stays playable without a net.
 
 ## On phones
 

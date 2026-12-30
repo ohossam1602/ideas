@@ -16,6 +16,7 @@ These comparisons come from players of TABS who name the other game in a review.
 | Mount & Blade | fighting inside the army | N205, P393 |
 | Ravenfield | red and blue shooter | P926 |
 | Age of War | small browser game | N807 |
+| Epic Fantasy Battle Simulator (P581 writes only EFBS; the full name is a guess) | giant armies, realistic | P581 |
 
 ### 1. Ultimate Epic Battle Simulator (UEBS)
 

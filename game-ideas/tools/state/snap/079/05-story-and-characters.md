@@ -31,8 +31,8 @@ The people of the game are called wobblers (store text). There are no named hero
 | Character | Looks | Manner | Role |
 |---|---|---|---|
 | Wobbler (everybody) | red or blue skin, long soft arms, egg-shaped head, two white eyes that can blink (P176), no mouth in the plain form | tries hard, understands little | the player's soldiers |
-| Halfling | child-sized | runs under big legs and hangs on | cheap crowd. A reviewer took halflings for children and was upset (N134) |
-| Clubber | loincloth, club | simple and brave | the first fighter of the campaign (N386) |
+| Halfling | child-sized | runs under big legs and hangs on | cheap crowd. A parent was upset by an "army of kids to kill" (N134); that he means halflings is our guess |
+| Clubber | loincloth, club | simple and brave | plain fighter of the Tribal group; one level sets him against his like on a bridge (N386) |
 | King | crown, moustache, huge sword (picture `010-king-in-the-crowd.jpg`) | dignified until he trips | strong single fighter |
 | Healer | robe and staff | mutters a chant, funnier the more there are (P705) | back row |
 | Mammoth | brown, tusks, googly eyes | runs through everything | first big shock |
@@ -45,7 +45,7 @@ The people of the game are called wobblers (store text). There are no named hero
 
 P176 likes "the thought put into making female characters" among the plain units.
 
-**Not for ours:** Zeus and Thor (gods), wizards, liches and healers with spells. The same roles work with an inventor, a blacksmith, a storm machine and a medic.
+**Not for ours:** Zeus, Thor, Artemis and Ullr (gods), wizards, liches and healers with spells. The same roles work with an inventor, a blacksmith, a storm machine and a medic.
 
 ## Humour
 
