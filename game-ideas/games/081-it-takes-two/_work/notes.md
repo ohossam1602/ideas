@@ -208,3 +208,48 @@ Interviews: pushsquare 2025/03 "It Takes Two's infamous elephant scene explained
 ## State 2026-12-30, end
 - All 13 files written, 59 pictures kept, index made, 12 of 12 searches used. gm check: form complete. gm quotes: only title-only quotes and one order remark left.
 - Open (needs pages this computer can't open): see 12-sources.md section 4.
+
+## FIRST REPAIR (2026-12-30): the cut-off ends of all long reviews read
+731 long reviews were cut in the portions (N38 to P993, about 552,000 signs behind the 300 or 1,300 shown). All ends dumped to `_work/tmp/rep/` (end-01..23, b-01..26) and read whole, in all languages. New facts, or facts that correct the manual:
+
+**Bosses**
+- Vacuum: throws the pair into the air at the start (P42); lost its mind over promises that were broken again and again (P76); its eyes are sucked out by its own hoses, N721 "kill itself"; "vacuum box", "mr.sucker" (P732, P79).
+- Toolbox: swats at them like at flies, nails pin it (P185, very short note); hardest boss, no rest (P517, uk: "second boss, uncle suitcase"); stuck there because one must jump while holding a direction (P705, in the end one person played both dolls); easy: P280, P146 (<10 min), P340 (first-grader on a pad beat toolbox AND wasp queen -> N631 "not with a pad" is not general).
+- Wasp queen: guards the nectar (N972); bomber made of bees (P758); homage to the spinner boss in Zelda: Twilight Princess (P42); one rope slide at the end (P185); "Flight of the Bumblebee" plays while fighting (P68, P358).
+- Squirrel chief: British (P87), hand to hand (P755), thrown off (P674), gets a milder end than the good ones (N613).
+- Space monkey: ground outside becomes a "Neapolitan pizza", one shouts for help, the other must act (P343); "with a gun" (P16); stuffed baboon that wants to keep the child from harm (N613); took one pair a session (P146 "Day 4"). Before it three 3-D puzzles in space (N795).
+- "boss in a retro arcade style" (P240, not said which); minigames with pixel graphics (P833); "captain of a spaceship in an arcade battle", tank commander, Mario Kart race (P831, a review with several slips).
+- King and queen: P67 one died while hitting them, came back in an empty space (bug). Nothing else.
+- DJ: beat on a DJ mixer board (P732); rubbing the mouse at the audience, three times (N986); battle on musical instruments (P753); then sucked away (N215), film scene follows (N142).
+- Burrower, Joy, clockwork bull: no review describes them (searched zh, ru, uk, de, fr, es, pt, tr, ja, ko, pl).
+
+**Places**
+- Kaleidoscope comes right after the fidget-spinner part (P975). Fidget spinners in the child's bedroom (P748).
+- Castle: Cody built the door himself and remembers how it opens only after both died once and lost their gear (N860); toy castle for Rose bought (N338) / built by the father (P280). Prison follows (N47, P280 point 10).
+- Dungeon: isometric; dash and "teleporting mechanic" with odd angles, W held + D tapped to walk straight on bridges (N344); Cody's ice reminds of Elsa (P963); Diablo (P131, P16), Torchlight (P33), Original Sin 2 (P148).
+- Grub: N228 stopped at the elephant -> ch. 1 to 3. N697: "worms/insects of the garden" (after or before unknown).
+- Rolling balls one must jump over (P197), "damned ball at the end" (N891): place unknown.
+- Mine cart ride (P42), jelly to bounce on (P704), wind-up merry-go-round (P169), xylophone, paint splashing, skates (P676): place unknown.
+- Snow globe bought at a ski resort they once visited (P248). Lamp/bell parts as known.
+
+**Minigames**: tug of war and whack-a-mole met by a pair that had only got to the squirrel tree (P458, "barely 10%"; P146 names tug of war on day 1 = shed) -> tug of war is in chapter 1 or 2. Electrocute the partner (P368). Tennis (P765). "press E" (P755).
+
+**Story, family**
+- Rose thread: N344 (father at desk with closed eyes, she talks from the doorway about the book; mother on couch, "that headache again"; record player in the attic, mother's favourite song; thinks she is the cause, runs away), N236 (no reaction, sad), P451 (tells them not to divorce, they are as in a trance, packs a few things). P451 says tree house instead of shed; P33 tool shed; P169 attic of the shed.
+- One day (P8). Family before: P280 (own retelling in the first person), P262 (May gave up woodwork for an office job in town; Cody let his back garden go and became house husband; yearly honeymoon trip, packed away in the album since the child). May works several jobs (P68).
+- Love letters by Cody found late (P68 pile; P338 "Love u forever", found while strolling).
+- Space monkey: present of the mother (N836: one of the few moments with her; P280 bought at the planetarium). CORRECTION to the older note: N836 means the monkey, not Cutie.
+- Remorse during the deed: N860 ("sorry" shouted), N836 (May: feels like a terrible person), N344 ("felt like horrible people"), N71 (line "i am feeling quite evil doing this...", spoken by "Amy", surely May), N698 (light "sorry, please die"). Afterwards none: N103, N677, N774.
+- Before the end both float in the air (N509). The song at the end has no words, only "aaa" (P728). Final embrace: hold E (P364); P843 and P951 pressed nothing.
+- May's line at the start "we've decided to go our separate ways" (P68).
+
+**Play and comfort**
+- Sentence "Cody is waiting" became a joke among Chinese players (P340).
+- P492: says the game secretly gets easier when one fails (one voice, no proof). P315 names matchmaking (wrong, P4, N524).
+- In some maps the two are apart for a while (P59). P338: 20 min jellyfish, 1 h plane; P498: plane very hard for an 11-year-old.
+- ROG Ally 720p 40-60 pictures/s at 15 W (P607).
+- China: the game kept small console cafes alive, couples rent it there (P638, P794).
+
+## Problems and blockers (repair)
+- Older notes said "N836 Cutie was gift from mother": misread, it is the monkey.
+- `_work/tmp/cnt.py` counted the single sign for elephant, which also stands in the Chinese words for partner, impression, chess.
