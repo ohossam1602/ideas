@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 6 waiting, 2 researching, 8 checking, 15 repairing, 37 done, 0 stuck (2026-12-30 22:33)
+**Now:** 6 waiting, 2 researching, 7 checking, 16 repairing, 37 done, 0 stuck (2026-12-30 22:41)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -90,7 +90,7 @@
 | 078 | Wobbly Life | games/078-wobbly-life | waiting |  | 2026-12-25 | Steam 1211020 |
 | 079 | Totally Accurate Battle Simulator (TABS) | games/079-totally-accurate-battle-simulator-tabs | researching | duet-079 | 2026-12-30 | Steam 508440; began: writing |
 | 080 | Pummel Party | games/080-pummel-party | done | duet-080 | 2026-12-30 | Steam 880940; began: writing; written 30.12.: 1,996 reviews and 45 Steam posts read whole, 38 pictures (web pages not reachable); next: check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended, all 421 cited reviews tested; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 38 pictures, web pages not reachable; open points in _work/notes.md; done |
-| 081 | It Takes Two | games/081-it-takes-two | checking | duet-081-r1 | 2026-12-30 | Steam 1426210; began: writing; written 30.12.: 1,994 reviews read, 59 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2 |
+| 081 | It Takes Two | games/081-it-takes-two | repairing | duet-081-c2 | 2026-12-30 | Steam 1426210; began: writing; written 30.12.: 1,994 reviews read, 59 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2; check 2: 8 gaps (second repair) |
 | 082 | Unravel Two | games/082-unravel-two | removed |  | 2026-12-25 | Steam 1225570; taken off the list by the owner 2026-12-26 |
 | 083 | Split Fiction | games/083-split-fiction | repairing | checklist-083 | 2026-12-30 | Steam 2001120; claimed 30.12., began: writing; written 30.12.: 1,997 reviews read whole, 53 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps |
 | 084 | Subnautica | games/084-subnautica | done | checklist-084 | 2026-12-30 | Steam 264710; claimed 30.12., began: writing; written 30.12.: 2,036 reviews read whole, 51 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2; check 2: 9 gaps (second repair); check 2: 9 gaps, all mended; next: check round 3; check 3: PASS, 6 small corrections put in; 51 pictures, web pages not reachable; open points in _work/notes.md; done |
