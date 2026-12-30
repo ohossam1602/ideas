@@ -4,7 +4,7 @@
 
 - **Steam's own data** (shop page, 91 posts of the makers, achievements, history of reviews, reviews) were collected on 25 December 2026 and lie in `_work/steam/` and `_work/reviews/`. All 91 posts were read on 29 and 30 December 2026. The copy cuts long posts, so some lists of changes end in the middle (loot system of 2015-02-24, version 2.0 of 2022-12-13).
 - **Players:** 2,036 Steam reviews with text, 1,086 bad (N1 to N1086) and 950 good (P1 to P950), from 16 December 2014 to 22 December 2026, **all read whole**, long ones with their second halves. Languages: 1,082 in English, 343 in simplified Chinese, 215 in Russian, the rest in some twenty others. Translations are ours and marked °. Names of reviewers were not kept. A date beside a review is the day it was first written; some were changed years later (N102, N386).
-- **Counts** ("counted") are our own tallies made while reading. Word searches are named as such.
+- **Counts** ("counted") are our own tallies made while reading. On 30 December 2026 the smaller ones were completed by word searches in many languages, the passage round each hit read (lists with every review number: `_work/tmp/themes.txt` and `themes-pos.txt`); the large ones are lower limits. Bare word searches are named as such.
 - **Web pages:** none could be opened; the network of this computer refuses all of them. Twelve web searches were made. They show only titles and addresses; what comes from there is marked "title only" in the text and listed below. Nothing beyond the title was used.
 - **Pictures:** 51 kept: 10 shop pictures and 41 public screenshots of players. The address of each stands in `images/index.md`. All were seen on overview sheets, unclear ones singly.
 - **Memory:** what we only know in general was left out or marked "guess".
@@ -90,7 +90,7 @@
 
 | Page | What is missing | Where we say so |
 |---|---|---|
-| subnautica.fandom.com, wikily.gg | exact recipes, full lists of small fish and seeds, steps of the depth modules, size of the bag, length of a day, whether air counts in Freedom, whether time capsules still arrive | 01, 02 |
+| subnautica.fandom.com, wikily.gg | exact recipes, full lists of small fish and seeds, steps of the depth modules, size of the bag, length of a day, whether time capsules still arrive | 01, 02 |
 | trueachievements.com, Steam's page of shares | names and shares of the 17 achievements | 02 |
 | esrb.org, pegi.info | age ratings | 00 |
 | opencritic.com, metacritic.com, PC Gamer, IGN, Game Informer, GamesRadar | arguments and marks of the press | 08, 09 |

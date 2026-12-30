@@ -6,7 +6,7 @@ There is no money, no shop, no level, no points of experience, no daily task. Ev
 
 | Currency | How you get it | What it buys |
 |---|---|---|
-| **Recipes** (blueprints) | scanning pieces, opening data boxes, picking up notes, radio | the right to build |
+| **Recipes** (blueprints) | scanning pieces, opening data boxes, picking up or cutting a new material for the first time (N796, N550), picking up notes, radio | the right to build |
 | **Materials** | picking up, breaking, cutting, drilling, farming | the thing itself |
 | **Depth allowed** | modules, suits | new zones with new materials |
 | **Seconds of air** | tanks, fins, vehicles, bases | longer trips |
@@ -31,7 +31,7 @@ The game never forces this order, but the needs of the recipes, the depths and t
 | 8 Middle depth | 15–30 | depth modules, stasis rifle, bigger tanks, Cyclops or PRAWN | magnetite, diamonds, blood oil | Degasi bases 2 and 3 |
 | 9 Lost River | 20–40 | nickel things, last depth modules | 800 to 900 m | laboratory, illness breaks out |
 | 10 Lava | 25–50 | ion power, heat charger | heat, 1,200 m | thermal plant, blue tablets |
-| 11 Prison | 30–55 | enzyme | five plants | the Emperor, cure |
+| 11 Prison | 30–55 | enzyme | two blue tablets, two ion cubes (P295°), five plants | the Emperor, cure |
 | 12 Rocket | +1 to 5 | Neptune | kyanite, much of all | farewell |
 
 A player who knows the way needs about 20 hours for all of it (P547).

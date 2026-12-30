@@ -7,7 +7,8 @@
 - [x] pictures: 51 kept (30 Dec 2026), all 12 sheets + single views looked at; left out: jokes with faces, creatures and tools of mods (dark blue giant with "heart hands"), fan art, one black-white edit
 - [x] 12 WebSearches used (30 Dec 2026), titles only: soundtrack, achievements, sales, age rating, mobile (8 July 2025 iOS/Android), Switch/PS5, press scores, no guns (Kotaku, MCV), similar games, zones
 - [x] ALL 13 files written, quotes looked at, contradictions settled (soundtrack date, count of Below Zero posts, slump count 57 of 58); `gm check 084`: form complete (30 Dec 2026)
-- [ ] check by a fresh teammate (section 6 of instructions.md)
+- [x] checks 1 and 2 by fresh teammates, both repaired (30 Dec 2026; sections "First repair" and "Second repair" at the end)
+- [ ] check 3
 
 ## Problems and blockers
 - Web pages can't be opened here (30 Dec 2026; one address tried, refused). Only saved _work + WebSearch titles.
@@ -23,7 +24,7 @@
 - key list and option menus: pcgamingwiki.com/wiki/Subnautica
 - sales with date: dualshockers.com, twinfinite.net (5 million copies, near 10 million players)
 - composer credits: subnautica.fandom.com/wiki/Subnautica_OST
-- Time capsules: do new ones still arrive today; saving: one slot for each game or for each mode (N1031 against N903); when exactly the illness begins: wiki, forum of the makers. (Air in Freedom is settled: needed, P346, P343, N289.)
+- Time capsules: do new ones still arrive today; saving: do several games of one mode stand side by side (very likely yes: numbered folders slot0000, P144, P203, N903; N1031, N846 speak of one slot for each mode); when exactly the illness begins: wiki, forum of the makers. (Air in Freedom is settled: needed, P346, P343, N289.)
 
 ## Facts from store.md (2026-12-25)
 Released 23 Jan 2018; dev+pub Unknown Worlds; 29.99 USD, now 7.49 (75 % off); Win+Mac; single-player, full controller, VR supported, cloud, 17 achievements, 1 DLC (1619300 = soundtrack, guess: news 2021-04-30); Metacritic 87; 346,142 recommendations; 3,123 in game; 374,395 pos / 11,197 neg = 97 %; 27 languages (counted again), voices English only. Min: Haswell 2 cores 2.5 GHz, 4 GB, HD 4600, 20 GB. Rec: 4 cores 3.2, 8 GB, GTX 550 Ti 2 GB. Flashing-light warning. VR: SteamVR, keyboard or gamepad required.
@@ -418,7 +419,7 @@ fear/horror as a strong point 243; beauty 229; exploring/curiosity 189; atmosphe
 - 00 "news 2015-09-10" is the explanation of a mark; 00, 08, 12: titles of web pages seen in the search list (title only); 01 "over O2, food or water" stands in P164, named in the same sentence; 06 "bored of watching you die" stands in P883, named in the same cell.
 
 ## For the checker
-- Not proven and marked so: bag size, day length, exact recipes, achievement names, age rating, key list, composer, press arguments, whether time capsules still arrive.
+- Not proven and marked so: bag size, day length, exact recipes, achievement names, age rating, key list, full music credits (that Simon Chylinski wrote the music: P433, N442), press arguments, whether time capsules still arrive.
 - Own tallies: _work/tmp/themes.txt and themes-pos.txt, counted by _work/tmp/count.py.
 
 ## First repair (30 Dec 2026)
@@ -427,3 +428,16 @@ fear/horror as a strong point 243; beauty 229; exploring/curiosity 189; atmosphe
 - Counts: small tallies were too low in general, because side remarks had not been noted. Completed by word search in many languages, the passage round every hit read, lists in _work/tmp/themes.txt and themes-pos.txt (block "added in the first repair"), state before in *-before-repair1.txt, counted by count.py. New: positive: capsules 27, fear overcome 43, dislikes the genre 25, likes being alone 39, calm or no guns 24, wish for a partner 112, translator 88. Negative: saving 126, bag 33, weapons 47, needs 32, story 42, base 30, Cyclops 17, price 29, fear 16, languages 12, keys 9, mods 23.
 - Not completed, so lower limits: fear, beauty, curiosity, atmosphere, story, sound (74 make a point of it, about 100 more in passing), base, growth, making; bugs, crashes, hidden recipes (a test since 2018 found about 7 more than 109), grind, slump, map, VR, stutter.
 - The split "before/after" in both tables is 1 January 2018, not the release day (386 bad and 286 good before the release).
+
+## Second repair (30 Dec 2026)
+- All 9 gaps of checks/084-2.md mended, every row looked up in the whole review texts and the news first; all 23 ready rows put in, then these bettered by hand:
+  - The edge: "and more if you stay" is in no source (P296 tells of three from start to end), so cut. N1057: whoever kills three gets three new ones.
+  - Moonpool, heavy and without foundation (P634): moved from section 11 to section 10 of file 01.
+  - N571 doesn't name the water that traps; that it is the Emperor's tank is our reading. N895 could still leave the tank by the way in.
+  - First finds as a source of recipes: a third witness, P196 (2016).
+  - Reactors only in a multipurpose room: from 2016 (news); N796 (2023) fits. Whether the Large Room of 2.0 takes them: not found.
+  - Loading deals anew: one player (N1058); P450 lost a capsule by loading.
+- Motion sickness without glasses: word search in about 14 languages, 56 reviews with a hit, passages read: 8 mean it (bad N288, N587, N710, N858; good P413, P456, P546, P935). Not counted: VR (N217, N323, N324, N332, N458, N603, N766, N798), N117 (blames the stutter), P213 (a joke warning). New point 20 in file 09.
+- Weather: 13 reviews with a hit, 4 mean the weather of a game (N203, N299, P155, P595); P347 names a bad climate only in the story. None of the news posts on game one names weather, storm or rain.
+- Save slots: 17 reviews found that speak of one saved state (word search); nobody writes that two Survival games did or didn't fit side by side, N903 and N473 began a second game after the first.
+- Pages needed, new: does the Large Room take the reactors; food values of today; do pieces move after loading: Subnautica Wiki.

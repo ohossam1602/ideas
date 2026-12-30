@@ -139,7 +139,7 @@ Our proposal: one player, told openly. But a second person on the same sofa or p
 | Start of sale | 6 to 12 months of early access only for steps 1 to 3; the end is not shown. In Subnautica story was named 6 times before the end was in and 121 times after it: so don't sell a story game too long without its end |
 | Test | feedback key with picture from the first day (keeps 08-13); reports answered in a public list |
 | Input | mouse, pad, handheld PC; each played through once |
-| Picture | film look can be switched off; field of view 70 to 110; no flashes |
+| Picture | film look can be switched off; field of view 70 to 110, motion blur off at the start (answers 09-20); no flashes |
 | Additions by fans | open data for new hearths, songs, animals' colours; old versions stay |
 | Virtual reality | only if it gets its own hands and its own half year. Otherwise not a word about it (answers 09-6) |
 | Second run | "Other winter": the same valley from the other side, bells in another order, other animals awake; about 5 hours (answers 09-9) |

@@ -42,7 +42,7 @@ One ocean on top of an old volcano crater, made by hand, the same for everybody 
 | **Mountains** and gun island below water | mountain ranges, caves (news 2015-09-10) | lithium, diamonds, moonpool and Seamoth pieces | Reaper, Warper, Bone Sharks | P190, P295 |
 | **Mesas** | table rocks | – | – | news 2017-08-21 |
 
-One reviewer blames that only four or five zones hold something of their own and the others only a wreck (P595); N1031 needed no more than two thirds of them.
+P595° blames that beside four zones (shallows, kelp, red grass, Blood Kelp) the others hold nothing of their own but a wreck; N1031° needed no more than two thirds of all zones.
 
 ### The two islands
 
@@ -57,7 +57,7 @@ Don't drive the Seamoth onto the shore: it gets stuck (P634, N551; picture 045).
 
 | Zone | What it looks like | What one finds | Dangers | Source; seen on |
 |---|---|---|---|---|
-| **Lost River**: Junction, Bone Fields, Ghost Forest, Tree Cove, passage to the lava | green glowing salt river on the cave floor, skeletons of giants, black trees with lit tips | nickel, crystalline sulphur, uranium ore, all that was rare before; laboratory at about 800 m; skull with a "lab cache" | the brine burns; Ghost Leviathans, River Prowlers, Warpers | news 2015-09-28, 2016-10-27, 2017-03-02; P295, P301, P516; 036, 041 |
+| **Lost River**: Junction, Bone Fields, Ghost Forest, Tree Cove, passage to the lava | green glowing salt river on the cave floor, skeletons of giants, black trees with lit tips | nickel, crystalline sulphur, uranium ore, all that was rare before; laboratory at about 800 m; skull with a "lab cache" | the brine burns, even inside the PRAWN (P516); Ghost Leviathans, River Prowlers, Warpers | news 2015-09-28, 2016-10-27, 2017-03-02; P295, P301, P516; 036, 041 |
 | **Tree Cove** | a giant blue glowing tree, still water, Ghost Rays | – (place of peace) | none | news 2016-09-22; 024 |
 | **Inactive Lava Zone** | black rock, red cracks, the "Lava Castle" | kyanite, drill ores; alien Thermal Plant at 1,200 m | heat, Lava Lizards, Lava Larvae, Sea Dragon, Warpers | news 2017-01-26; P295; 039, 043 |
 | **Lava Lakes** | glowing lake | kyanite; the Prison at about 1,400 m | Sea Dragon | N435; P295; 026 (a base over lava) |
@@ -85,7 +85,7 @@ No dead bodies anywhere, not even bones of people; P522 misses them.
 | Caves behind it | 0 to 100 m | gate to the Floating Island, starts with an ion cube | ion cube |
 | **Disease Research Facility** | about 800 m | in ruins; notes on the germ Kharaa, on the Warpers and on the captive Emperor; your illness breaks out here | purple tablets, two or more (P295) |
 | **Alien Thermal Plant** | about 1,200 m | power for all the others; blue tablet to scan; recipe for ion power (P301) | purple tablet |
-| **Primary Containment Facility**, the prison | about 1,400 m | spring of ion cubes without end; aquarium with the Sea Emperor and five eggs; hatching machine; gates back to the upper world | blue tablets |
+| **Primary Containment Facility**, the prison | about 1,400 m | spring of ion cubes without end; aquarium with the Sea Emperor and five eggs; hatching machine; gates back to the upper world. The last gate, in the tank, must be taken: one can't jump out of the water any more (N1031°). It comes out in the sea below the gun (P295°); the vehicle stays behind | blue tablets |
 | Lab cache at the giant skull | Lost River | ion cubes and small finds | – |
 | Small caches, pipes | everywhere | pipes that suck in water and spit out Peepers (news 2017-06-21) | – |
 | Alien gates (arches) | Bulb Zone, Ghost Forest, islands, prison, lava | jump between far places; need one or two ion cubes to wake up | ion cubes |
@@ -117,12 +117,12 @@ No dead bodies anywhere, not even bones of people; P522 misses them.
 | **Stalker** | hunter | kelp | long snout; loves scrap; teeth for enamelled glass | P190, P426; 002 |
 | **Gasopod** | defends itself | shallows | throws gas pods, material for gas torpedoes | news 2014-09-26, 2016-06-01; 003, 021 |
 | **Sand Shark** | hunter | sandy ground | digs itself in | P295, P101; perhaps 008 (guess) |
-| **Bone Shark** | hunter | islands, red grass, crag field | armour plates | news 2015-01-16; 010, 011 |
+| **Bone Shark** | hunter | islands, red grass, crag field | armour plates; can't harm the Cyclops since August 2017 (news 2017-08-21) | news 2015-01-16; 010, 011 |
 | **Ampeel** ("Shocker") | hunter | Bulb Zone, Blood Kelp | electric snake; "electrocuted. By a giant sea snake" | news 2015-11-05; 040 (guess) |
 | **Crabsnake**° | hunter | Jellyshroom Caves | lives inside the mushrooms | P293, P426 |
 | **Crabsquid** | hunter | Blood Kelp, Grand Reef | shock wave kills all electric power | news 2016-05-06, 2016-09-22; 035 |
 | **River Prowler** | hunter | Bone Fields | – | news 2016-10-27; 036 |
-| **Lava Lizard** | hunter | lava | – | news 2017-08-21; 039 |
+| **Lava Lizard** | hunter | lava | can't harm the Cyclops since August 2017 | news 2017-08-21; 039 |
 | **Warper** | hunter of the ill | from 200 m down (P295) | half living, half machine; made from parts of over 40 species (P347); pulls you out of vehicles | news 2014-08-01, 2016-09-22; 037 |
 | **Crab** on land | hunter | islands, Aurora | small jumper | P295, P634 |
 | **Cuddlefish** | friend | from eggs | pet | news 2017-09-14; 030, 032, 033 |
@@ -168,9 +168,9 @@ More than 25 kinds can be grown (news 2016-02-25).
 | Group | Material | Where |
 |---|---|---|
 | Lumps to break | limestone → titanium or copper; sandstone → silver, gold or lead; shale → gold or diamond (P295, P606; the full list per lump: not found) | shallow; kelp and red grass; deep |
-| Loose | quartz, salt, scrap metal (one piece = 4 titanium, N702, N1055) | shallow zones, caves |
+| Loose | quartz, salt, scrap metal (one piece = 4 titanium, N702, N1055); wreck pieces of devices you already know give titanium, too (N809) | shallow zones, caves |
 | Deeper | magnetite, lithium, diamond, ruby (aluminium ore), uranium ore | caves, 150 m and more |
-| Deepest | nickel, crystalline sulphur, kyanite | Lost River, lava |
+| Deepest | nickel, crystalline sulphur, kyanite | Lost River, lava. Kyanite was "only drillable" in January 2017 (news 2017-01-26); N1031° (2026) got it without the PRAWN |
 | Large lodes | all ores | only with the PRAWN's drill |
 | Made things | glass, enamelled glass (needs a Stalker tooth, P33), plates, cable, chips, batteries, energy cells, bleach, benzene, hydrochloric acid, polyaniline (P354), aerogel (N385) | printers |
 | Alien | ion cube | gun, caches, endless in the prison; for tablets, gates and ion power |
@@ -218,7 +218,7 @@ Rules in 01, section 11.
 |---|---|
 | **Seamoth** | depth (several steps), storage, sonar, perimeter defence, torpedo tubes, solar charger, hull and armour; colours and name (news 2015-09-10). Displays: depth and crush depth, strength, energy, heat (pictures 013, 014) |
 | **PRAWN** | depth, storage, jump jets, heat charger (P295°); arms: claw, drill, grapple, propulsion, torpedo (news 2016-08-23) |
-| **Cyclops** | depth, engine efficiency, shield, sonar, danger sonar, fire suppression, decoy tube, dock repair (guess), heat charger (guess); 6 places (news 2017-04-28, 2017-08-21). Inside free room for lockers, beds, plants, printers (picture 031) |
+| **Cyclops** | depth, engine efficiency, shield, sonar, danger sonar, fire suppression, decoy tube, dock repair (guess), heat charger (guess); 6 places (4 until August 2017) (news 2017-04-28, 2017-08-21). Six energy cells (P634°). Inside free room for lockers, beds, plants, printers (picture 031) |
 | **Neptune rocket** | platform and three stages; only the platform's recipe is needed, the later stages appear by themselves (N234°); the third stage asks for kyanite (news 2017-01-26). Inside: ladder, switches, seat, capsule |
 
 ## 8. Base parts
@@ -267,7 +267,7 @@ No alcohol, tobacco or pork seen in our sources.
 | leave a time capsule; one player got it with an empty one | – | P506 |
 | hatch the pet (guess) | – | – |
 
-All but one belong to the story (N552). Console commands switch them off. Trading cards exist (P581).
+N552 says that only one of the 17 has nothing to do with the story; by the table above it is more (habitat, capsule, pet). Console commands switch them off. Trading cards exist (P581).
 
 ## 11. How the game grew: all updates of game one
 
@@ -288,14 +288,14 @@ All but one belong to the story (N552). Console commands switch them off. Tradin
 | 2015-12-15 | Get Wrecked | wrecks, laser cutter, water filter |
 | 2016-01-14 | H2.O | new water, black nights, scanner, data bank |
 | 2016-01-28, 02-25 | bug fixes; Farming | lights, plants, tank, Degasi bases |
-| 2016-03-16, 04-05 | Crash Sequence; Oculus | opening scene; VR; power needed for air |
+| 2016-03-16, 04-05 | Crash Sequence; Oculus | opening scene; VR; power needed for air; pieces of devices from now on "mostly within wrecks" |
 | 2016-05-06, 06-01 | Machinery; Power Nap | Scanner Room, reactors, chargers, beds, Sea Treaders |
-| 2016-08-23 | PRAWN | walking suit, more of the Aurora |
+| 2016-08-23 | PRAWN | walking suit, more of the Aurora; the multipurpose room must now be found in pieces (N270) |
 | 2016-09-22 | Dangerous Creatures | Sea Dragon, Warper, third Degasi base |
 | 2016-10-27, 12-15 | Bones; Precursor | Lost River; gun, alien story |
 | 2017-01-26, 03-02 | Castles & Coffee; Infected | lava base, ion power; illness, laboratory |
 | 2017-04-28, 06-21 | Silent Running; Voice of the Deep | Cyclops can be hurt; prison, Emperor |
-| 2017-08-21 | Ghost | cure, gun off, Ghost Leviathans |
+| 2017-08-21 | Ghost | cure, gun off, Ghost Leviathans; Cyclops immune to middle-sized animals, 6 places for modules instead of 4, no waiting time for silent running and shield |
 | 2017-09-14, 12-07 | Cuddlefish; Eye Candy | pet; new light, over 250 repairs |
 | 2018-01-23 | **1.0** | ending, rocket, capsules |
 | 2018-03-08, 2019-11-05, 2020-08-06, 2021-12-07 | Update 84, B86, B87, B89 | repairs; Hardcore without air warnings |

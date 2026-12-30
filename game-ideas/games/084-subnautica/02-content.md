@@ -85,7 +85,7 @@ No dead bodies anywhere, not even bones of people; P522 misses them.
 | Caves behind it | 0 to 100 m | gate to the Floating Island, starts with an ion cube | ion cube |
 | **Disease Research Facility** | about 800 m | in ruins; notes on the germ Kharaa, on the Warpers and on the captive Emperor; your illness breaks out here | purple tablets, two or more (P295) |
 | **Alien Thermal Plant** | about 1,200 m | power for all the others; blue tablet to scan; recipe for ion power (P301) | purple tablet |
-| **Primary Containment Facility**, the prison | about 1,400 m | spring of ion cubes without end; aquarium with the Sea Emperor and five eggs; hatching machine; gates back to the upper world. The last gate, in the tank, must be taken: one can't jump out of the water any more (N1031°). It comes out in the sea below the gun (P295°); the vehicle stays behind | blue tablets |
+| **Primary Containment Facility**, the prison | about 1,400 m | spring of ion cubes without end; aquarium with the Sea Emperor and five eggs; hatching machine; gates back to the upper world. The last gate, in the tank, must be taken: one can't jump out of the water any more (N1031°). It stands behind the eggs under sand, the Emperor blows it free, and it opens with an ion cube (N895); hatching machine and gate together need two (P295°). It comes out in the sea below the gun (P295°); the vehicle stays behind | two blue tablets, the second for another door inside (P295°, N659); two ion cubes for machine and gate |
 | Lab cache at the giant skull | Lost River | ion cubes and small finds | – |
 | Small caches, pipes | everywhere | pipes that suck in water and spit out Peepers (news 2017-06-21) | – |
 | Alien gates (arches) | Bulb Zone, Ghost Forest, islands, prison, lava | jump between far places; need one or two ion cubes to wake up | ion cubes |
@@ -125,7 +125,7 @@ No dead bodies anywhere, not even bones of people; P522 misses them.
 | **Lava Lizard** | hunter | lava | can't harm the Cyclops since August 2017 | news 2017-08-21; 039 |
 | **Warper** | hunter of the ill | from 200 m down (P295) | half living, half machine; made from parts of over 40 species (P347); pulls you out of vehicles | news 2014-08-01, 2016-09-22; 037 |
 | **Crab** on land | hunter | islands, Aurora | small jumper | P295, P634 |
-| **Cuddlefish** | friend | from eggs | pet | news 2017-09-14; 030, 032, 033 |
+| **Cuddlefish** | friend | from eggs; only a few on the whole map (P333°) | pet; can't breed (P333°) | news 2017-09-14; 030, 032, 033 |
 
 ### Giants ("leviathan class")
 
@@ -142,7 +142,7 @@ Only a limited number of hunters among the giants exist, each in its own place (
 
 **What comes from animals:** food, water, teeth, gas pods, eggs, dung. No skins, no meat of large ones, no trophies: "animals give nothing"° (N464).
 
-**Eggs** lie in many zones; in the big tank they hatch into small forms. The pet's eggs are few and hidden.
+**Eggs** lie in many zones; in the big tank they hatch into small forms. The pet's eggs are few and hidden. A hunter raised in the tank attacks once it is let out (P402°; rules of the tank: 01, section 15).
 
 **Left out on purpose, but shown early:** see section 10.
 
@@ -157,7 +157,7 @@ Only a limited number of hunters among the giants exist, each in its own place (
 | Gel sack | gun island (P295) | material; N491 could not find it for hours |
 | Deep mushroom ("white mushroom"°) | Blood Kelp | acid for late recipes |
 | Blood vine | Blood Kelp | blood oil |
-| Marblemelon, lantern tree, "bread tree"°, "purple potato"° | Floating Island | food and water; grow in bases |
+| Marblemelon, lantern tree, "bread tree"°, "purple potato"° | Floating Island | food and water; grow in bases. The lantern fruit was cut to 6 food and 3 water on 31 July 2016 (P183°); today's numbers: not found |
 | Tiger plant | on Reefbacks and elsewhere | shoots thorns (P295, P675) |
 | **Five plants for the cure**: eye stalk°, sea crown°, ghost weed°, a piece of tree mushroom, a sample of the Bulb Zone bush | five zones | hatching enzyme (P295, P634). The sea crown is the rare one; one stands in the prison |
 
@@ -230,7 +230,7 @@ Rules in 01, section 11.
 | Roof, glass | windows, **Glass Dome** (2.0) | news 2022-12-13 |
 | Strength | foundation, reinforcement, bulkhead door | news 2015-03-13, 2015-08-06 |
 | Doors | hatch, **land hatch** (2.0), ladder | news 2022-12-13 |
-| Power | solar panel, bioreactor, thermal plant, nuclear reactor, power transmitter | news 2016-05-06 |
+| Power | solar panel, thermal plant, power transmitter; bioreactor and nuclear reactor, both only inside a multipurpose room | news 2016-05-06 |
 | Machines | Fabricator, Modification Station, vehicle console, battery and energy-cell charger, water filtration, first-aid machine, radio | news 2015-12-15, 2016-06-01; P426 |
 | Living things | grow beds inside and outside, pots, wall planters, "living wall", small aquarium, Alien Containment | news 2016-02-25 |
 | Storage | wall locker with label, large locker, trash bin | news 2015-08-06, 2017-01-26 |

@@ -100,11 +100,13 @@ Small orange counters show what is new. Missing: a page of tasks and aims (P776�
 
 **Accessibility** came late, with 2.0 (December 2022): scale of the interface, PDA pause, no flashes. Not found in posts or reviews: help for colour blindness, larger subtitles, picture signs for sounds, one-hand mode, a mode against fear of deep water. For fear, players help themselves with the developers' commands: P558° tells the fearful of one that lets animals ignore you, P826 got to the end of the story that way.
 
+**Motion sickness on a normal screen**, without VR glasses, is named in at least eight reviews (N288°, N587°, N710, N858°, P413°, P456°, P546° half in jest, P935°): N858° stopped after 25 minutes and had never felt it in Abzû, P413° never lasts more than half an hour, P935° gave the game back two or three times. In 2015 N80 called the fixed field of view "sickeningly low" and the game unplayable for it. What can be set today: a wider field of view (N882 plays at 90) and motion blur off (news 2017-12-07); that this helps is our guess (09, point 20).
+
 ## 6. Saving
 
 See 01, section 18. In the interface it goes wrong four times:
 
-1. **"Save" and "Quit" are two buttons**, one above the other (picture 019, N180); who only presses Quit loses all since the last save. In 2016 there was no question at all (N180). Later a line tells the age of the save, but N1050 clicked it away and lost 40 minutes.
+1. **"Save" and "Quit" are two buttons**, in 2016 one right above the other (N180), later with Options and Give Feedback between them (picture 019); who only presses Quit loses all since the last save. In 2016 there was no question at all (N180). Later a line tells the age of the save, but N1050 clicked it away and lost 40 minutes.
 2. **"Inventory saved"** on entering a base sounds like a saved game (N180).
 3. **One state per game**; if you load it and stick in a wall or fall for ever, the game is over (P410, N530). An "Unstuck" button came with 2.0.
 4. **Play goes on behind the loading picture** (N1031°, 2026): one can be hurt before one sees anything; N583 lost a Hardcore run that way (01, section 18).

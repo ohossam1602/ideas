@@ -58,6 +58,7 @@ Rules an artist can take from this:
 - Below, the world is black except for lamps. A headlight cuts a cone in which dust floats (011); in 042 only green screens and violet plants are left, and two pink growths look like eyes.
 - Night on the surface is really black: two moons and the red holes of the wreck (048), or one giant dark red moon (049).
 - Evening on the island is golden and calm (046); at the gun island the low sun turns water and base brown-gold (027).
+- **Weather: none.** Clouds, yes (018, 019), but no rain and no storm; what changes is day, night and eclipses. N203 (525 hours) calls the early game "lifeless without Weather" and wishes for the storm of which the story tells (perhaps that of the first Degasi base, file 05); N299° misses storms too. The second game brought weather (P595°, news 2019-06-05). It explains a part of the calm (own view) and leaves a free place for an idea of our own.
 
 ## 4. Shapes
 

@@ -58,7 +58,7 @@ What comes in the first hours by itself: the PDA warns that the ship's engine wi
 
 | Need | How it falls | When it runs out | How to fill it |
 |---|---|---|---|
-| **Air** | 45 seconds at first, 75 with the first tank, up to 225 with the best one (numbers on the displays in the pictures, for example 018 and 020; a tank gives +30 seconds, P155, 2016). | The picture goes dark (P402), then you die, at once by the word of N385 | surface; any vehicle or base with power; bubbles of the brain coral (P344); pipes laid down from the surface; the Air Bladder; violet balls with air deep in caves (P756) |
+| **Air** | 45 seconds at first, 75 with the first tank, up to 225 with the best one (numbers on the displays in the pictures, for example 45 in 018 and 225 in 031 and 050; a tank gives +30 seconds, P155, 2016). | The picture goes dark (P402), then you die, at once by the word of N385 | surface; any vehicle or base with power; bubbles of the brain coral (P344); pipes laid down from the surface; the Air Bladder; violet balls with air deep in caves (P756) |
 | **Health** | bites, blasts, heat, radiation, falls | death | comes back slowly by itself (P870; in January 2016 it did not, N128); first-aid kits |
 | **Food** | slowly; one meal every one or two game days is enough (P122) | health drops until death (N526) | fish, plants, biscuits and crisps from the wreck |
 | **Water** | clearly faster than food (P122, P269); in 2017 from 50 to 20 % in about 15 minutes (P214) | the same | Bladderfish, bleach and coral, melons, filter machine, stillsuit |
@@ -82,7 +82,7 @@ Advice that players repeat to new ones: only the tank you wear is refilled; a sp
 | Danger | Where | What helps |
 |---|---|---|
 | Heat | lava zones, hot vents | Reinforced Dive Suit (news 2016-09-22); the Seamoth and Cyclops can burn too |
-| Radiation | sea round the Aurora after the blast | Radiation Suit, or mend the leaks in the engine room: three game days later it is gone for good (P183, P295) |
+| Radiation | sea round the Aurora after the blast | Radiation Suit, or mend the leaks in the engine room: three game days later it is gone for good (P183, P295). In one game of P104 (July 2015) it lay round the pod before a suit could be made |
 | Illness (Kharaa) | you find out when you scan yourself at the gun island. P295° writes that whoever comes near this island is infected for sure, P287° that one catches it soon after landing; whether you had it before: not settled (steps 7 and 9 in section 3 of file 05) | nothing until the end. It costs no health; the hand gets green blisters (picture 050) and scanning yourself shows it |
 
 **Do the needs wear out as a game?** Yes, on purpose. After the first evenings a few melon plants feed you for good (P312: eight plants), a filter machine makes water. Praised as "a background concern" (P542) and blamed as a chore: 32 of 1,086 negative reviews complain about eating and drinking.
@@ -127,8 +127,8 @@ Going deeper than allowed: a deep groan, creaking, the hull cracks and loses str
 
 1. **Scan everything.** Hold the scanner on a plant, animal, wreck piece or yourself until a ring is full. Moving away starts it anew (P776). Living things add a page to the data bank, with hints that are truly useful: which animal likes metal, what a plant is good for (P634, P354).
 2. **Pieces ("fragments").** A big device needs several of its pieces, for example the Cyclops hull, bridge and engine, three of each (N485, P158). When you have them, the recipe is yours. Later pieces of a device you already know give titanium: the same five or six things lie about everywhere and become in time "a seemingly endless supply of titanium" (N809), so a double find is never worthless.
-3. **Data boxes.** Small sealed boxes in wrecks with a finished recipe.
-4. **Where.** Mostly in wrecks since April 2016 (news 2016-04-05). The place of a wreck is fixed, what lies inside is mixed up anew in part: "Some minor elements of the world are randomized (starting location, placement of resource nodes, and distribution of certain blueprints), but otherwise, the game's world is 100% hand-crafted" (P542). Same view in P181, P544, P547, N646, N1013, N1058; N346 and P142 say everything is always in the same place, which holds for the map, the wrecks and the story.
+3. **Data boxes.** Small sealed boxes in wrecks with a finished recipe. **First find:** picking up or cutting a material for the first time also gives recipes that use it (N796, N550, P196); in the first hours this and the radio bring most of them (N550). It is a trap as well: whoever never cuts a certain plant lacks a recipe and is told nothing. N796 took the missing one for a later recipe and searched elsewhere, and advises to cut everything once. Now and then it fails even so: N550 had cut the right plant long before and still lacked the recipe for the end, until its seed was planted and the new plant cut; N1013° (2026) cut tube coral, nothing dropped, and the recipe for disinfected water stayed away.
+4. **Where.** Mostly in wrecks since April 2016 (news 2016-04-05). The place of a wreck is fixed, what lies inside is mixed up anew in part: "Some minor elements of the world are randomized (starting location, placement of resource nodes, and distribution of certain blueprints), but otherwise, the game's world is 100% hand-crafted" (P542). Same view in P181, P544, P547, N646, N1013, N1058; N346 and P142 say everything is always in the same place, which holds for the map, the wrecks and the story. **Loading an older save deals anew** (one player's report): whoever finds a piece, doesn't save and has to load no longer finds it where it was (N1058, July 2026); P450° lost a time capsule in the same way. With saves by hand only, a death or a crash so takes the find and the knowledge of its place.
 5. **Consequence.** One can miss an important recipe for dozens of hours, and nothing says so. This is the biggest complaint on play (09-3).
 
 ## 8. Making things
@@ -166,7 +166,7 @@ Rules:
 
 **How.** Take the Habitat Builder, choose a part, turn it, hold the button: the part grows if the bag holds what it needs. Parts snap together. Plants and sand that are in the way vanish (P179).
 
-**Hull strength.** A number shown on screen. Every tube, room and window lowers it, more the deeper you are; reinforcements, bulkhead doors and foundations raise it (news 2015-03-13, P634). Below zero the walls crack with a bang, water comes in, power fails, lower rooms first (P107). The cure has a fixed order: first bring the number above zero, then weld every leak, then the base pumps itself dry (news 2015-03-13; P634). This is the game's best puzzle in emergencies.
+**Hull strength.** A number shown on screen. Every tube, room and window lowers it, more the deeper you are; reinforcements, bulkhead doors and foundations raise it (news 2015-03-13, P634). Below zero the walls crack with a bang, water comes in, power fails, lower rooms first (P107). The **Moonpool** is very heavy and takes no foundation, so joining it to a small base brings exactly this about; bulkhead doors make up for it (P634°). The repair has a fixed order: first bring the number above zero, then weld every leak, then the base pumps itself dry (news 2015-03-13; P634). This is the game's best puzzle in emergencies.
 
 P363 suspects that the number is shared by all bases of a game; nobody else says so, so treat it as an error of this player or a fault.
 
@@ -175,11 +175,13 @@ P363 suspects that the number is shared by all bases of a game; nobody else says
 | Source | Fuel | Good for | Weak side |
 |---|---|---|---|
 | Solar panel | sun | the shallows; two carry 2 to 4 rooms (P634) | nothing at night, weak in the deep |
-| Bioreactor | any plant or animal | everywhere; lasts very long on small fish, mushrooms, eggs (P634) | must be filled by hand |
+| Bioreactor | any plant or animal | everywhere; only inside the multipurpose room (news 2016-05-06); lasts very long on small fish, mushrooms, eggs (P634) | must be filled by hand |
 | Thermal plant | heat of vents | the deep; power for ever | only near heat; in the lava prison one is not enough (P634); N464° measured 50 °C on lava and at most 71 °C on the lava of the lava zone, so the machine never ran at full strength |
-| Nuclear reactor | uranium rods | big late base | needs rare ore; two rods last to the end (P634), another says a week (N696) |
+| Nuclear reactor | uranium rods | big late base | only inside the multipurpose room (news 2016-05-06); needs rare ore; two rods last to the end (P634), another says a week (N696) |
 
 Power Transmitters lead it over distance.
+
+**What must stand where.** Bioreactor and nuclear reactor need a multipurpose room round them (news 2016-05-06), so the recipe for this one room comes before both: N796 (2023) held the recipe for an energy source "that required a large room to fit in" and could build only small ones. Whether the Large Room of 2022 takes them too: not found.
 
 **What a base is for.** Air station, storage, charging, repair and paint of the vehicles, farm, map room, bed, beauty. **What it is not needed for:** the story can be finished with two or three rooms (N887, P611). No animal sets out to attack a base (P190°, N299°); but by a fault some swim through its walls, and an Ampeel can then hurt you inside (P776°), and whoever fights inside makes the base leak (P158°, 2016). Once the Cyclops floats it can do nearly everything a base does (N739, N743, P776). 30 negative reviews call base building pointless, limited or clumsy; 51 positive ones love it.
 
@@ -193,7 +195,7 @@ Power Transmitters lead it over distance.
 | Weak | battery, bag space | thin shell, 200 m at first | slow, sinks, gets stuck indoors | slow, wide, hungry for power, draws giants |
 | Can be given | – | 4 modules | 6 places in all (P221); two of them the arms (guess) | 6 modules (news 2017-08-21) |
 
-**Rules they share.** Energy cells run down and are swapped or charged in the Moonpool or on the Cyclops. Damage by bumps, bites and pressure; welded by hand from outside. Seamoth and PRAWN can **not** be repaired while they hang in the dock by some reports (N435, N1040), though the makers' post says that docking repairs, charges and modifies (news 2016-08-23): so expect charging for sure, repair not (N696, December 2021: the moonpool "won't even repair my ride"). A vehicle left alone is not safe: animals push it deeper until it bursts (N642), and they follow a driven one up to the surface (N1057°).
+**Rules they share.** Energy cells run down and are swapped or charged in the Moonpool or on the Cyclops; a Seamoth with the sun module also charges itself (news 2015-09-10), a Cyclops can't (N809). Ore drilled with the PRAWN goes into the bag by itself (news 2017-12-07). Damage by bumps, bites and pressure; welded by hand from outside. Seamoth and PRAWN can **not** be repaired while they hang in the dock by some reports (N435, N1040), though the makers' post says that docking repairs, charges and modifies (news 2016-08-23): so expect charging for sure, repair not (N696, December 2021: the moonpool "won't even repair my ride"). A vehicle left alone is not safe: animals push it deeper until it bursts (N642), and they follow a driven one up to the surface (N1057°).
 
 **In the dock.** In the Moonpool the storage of a docked vehicle can't be opened, nor the modules and energy cells of a docked PRAWN; in the dock of the Cyclops most of this works (N435, February 2018). The Moonpool can't be turned (N435), and one of its holding arms blocks the torpedo hatch of a docked Seamoth (N491, 2019).
 
@@ -281,9 +283,9 @@ Most animals ignore the player; **only few attack without a reason, and mostly o
 - **Grow beds** inside (land plants) and outside (sea plants), pots, plant shelves; more than 25 kinds of seed (news 2016-02-25).
 - **Cut or eat.** A melon that is eaten is gone; cut with the knife it gives four seeds. Eat three, cut one, and eight plants feed a diver for good (P312, P634).
 - The best food plants stand on the Floating Island: marblemelon, lantern tree, "bread tree"° and "purple potato"° (P295; in the English game probably Bulbo Tree and Chinese Potato: guess).
-- **Alien Containment**, a tank of room size: fish put in breed if there are two of a kind; eggs hatch into small forms of the big animals; a hatch lets you swim inside; stacked tanks hold more (news 2016-02-25, P159, P333).
+- **Alien Containment**, a tank of room size: fish put in breed if there are two of a kind; eggs hatch into small forms of the big animals; you get in only if you build a hatch (P333°); stacked tanks hold more, and the higher the stack, the more may breed (news 2016-02-25, P159, P333°). A hunter hatched here attacks you once you let it out (P402°); P929 takes frightening ones to their home zone. N1031° sees no practical use in hatching.
 - **Trap.** The Gravsphere, called grav trap by players, pulls fish, pods and scrap to itself; with metal in it, it becomes a machine for Stalker teeth (P543°).
-- **Pet.** The Cuddlefish hatches from one of a few hidden eggs. Leaving it behind at the end is one of the most told moments (P315°, P407, P932°).
+- **Pet.** The Cuddlefish hatches from one of a few hidden eggs; there are only a few on the whole map and they can't breed (P333°). N739 met one single hint, that a pet is good for the mind, and missed it in 84 hours. Leaving it behind at the end is one of the most told moments (P315°, P407, P932°).
 
 ## 16. Finding the way
 
@@ -292,26 +294,26 @@ There is **no map** in the game. Instead:
 | Help | How it works |
 |---|---|
 | Compass | a chip you must print |
-| Beacons | drop, name, colour, switch on and off in the PDA. Each needs copper and a little more |
+| Beacons | the recipe comes from scanned wreck pieces (N846); drop, name, colour, switch on and off in the PDA. Each needs copper and a little more |
 | Signals of the radio | a mark with distance on the screen; disappears when you have been there, but can be switched on again (P634) |
 | The Aurora | seen from far, its bow points to one island, its stern to the other (P158) |
 | Sun, moons, water colour, plants | natural signs (P542) |
 | Seaglide and Seamoth sonar | shape of the ground close by |
 | Pathfinder tool | leaves a trail of light in caves (news 2017-12-07) |
 | Light sticks | the same by hand (P312) |
-| Scanner Room | hologram of the ground (500 m at first by P190, more later), shows where a chosen material lies; with a chip on your own screen. Doesn't tell fragments apart (N1023) and calls eggs only "unknown" (N789) |
+| Scanner Room | hologram of the ground (500 m at first by P190, more later), shows where a chosen material lies; with a chip on your own screen. Doesn't tell fragments apart (N1023) and calls eggs only "unknown" (N789); after a break N659 (2021) found that it had forgotten minerals already discovered |
 
 Players draw their own maps: P269 set three beacons 1,000 m apart and measured each find from all three. 45 negative reviews ask for a map; many positive ones say its absence makes the game.
 
-**The edge.** Beyond the crater the ground drops away. The PDA warns that nothing lives there; after a short time Ghost Leviathans come, up to three, and more if you stay (P295, P296; N739 calls them border guards). Below about 8,000 m the game puts you back (P333, N526).
+**The edge.** Beyond the crater the ground drops away. The PDA warns that nothing lives there; after about a minute three Ghost Leviathans come, in Creative mode too (P295°; three also in P296°; N739 calls them border guards). A way out by P333°: leave the Cyclops in the PRAWN and let yourself sink, for below about 8,000 m the game puts you back (P333°, N526).
 
 ## 17. Day and night
 
-Sun, several moons, an eclipse by a huge moon now and then (news 2016-01-14, P360). At night the water is black, plants and animals glow, more hunters are about (store text). A bed skips the night (news 2017-01-26). P505 felt that night took three quarters of the time. Length of a day: not found (web pages not reachable, 30 December 2026). The danger is felt more than counted; P561 wishes night would change the play more.
+Sun, several moons, an eclipse by a huge moon now and then (news 2016-01-14, P360). At night the water is black, plants and animals glow, more hunters are about (store text). A bed skips the night (news 2017-01-26). P505 felt that night took three quarters of the time. Length of a day: not found (web pages not reachable, 30 December 2026). The danger is felt more than counted; P561 wishes night would change the play more. **There is no weather:** no rain, no storm (N203, N299°); only the second game has it (P595°, news 2019-06-05). P155's "complex weather system"° (March 2016), in a list of features, stands alone against this.
 
 ## 18. Saving
 
-- **By hand**, in the pause menu, one state per game (N530, N544, N1073°); a new game gets a state of its own (N903). N1031° (2026) writes that each **mode** has only one slot; nobody else says so, so it stays open whether two Survival games can stand side by side. No earlier states, no copy; careful players copy the save outside the game (N976, N634).
+- **By hand**, in the pause menu, one state per game (N530, N544, N1073°); a new game gets a state of its own (N903). N1031° (2026) writes of one slot for each **mode**, N846 (2023) of a single save file in Survival. But the saves lie in numbered folders ("slot0000", P144, 2016; "slotXXX", P203°, 2016), the mode is only a number inside the file (P144), and the main menu shows a picture for each slot (news 2019-11-05); so several games of one mode should fit side by side (our conclusion from the folders, not tried). What these players miss is probably an older state: one game has only one. No earlier states, no copy; careful players copy the save outside the game (N976, N634).
 - **The game already runs while the loading picture is still up.** N1031° (April 2026): play goes on when the loading is only half through, so a save made just before a death can't be mended any more. N583 (2020) lost a Hardcore run while loading, with full health and in a safe place: "Before the loading screen even ends I get a Game over screen". For ours: time stands still until the player presses a key.
 - **No autosave.** 126 negative reviews are about lost time; the latest cases date from 2026 (N1033, N1050, N1061, N1063, P884). N978° supposes there may be a setting for it; nobody found one.
 - Save and Quit are two buttons. Leaving asks first and shows how old the last save is: "last save 40 minutes ago" (N1050).
@@ -327,11 +329,11 @@ Sun, several moons, an eclipse by a huge moon now and then (news 2016-01-14, P36
 | Gun island | any boat; purple tablet lies there | no |
 | Laboratory in the Lost River | vehicle for 800 m; purple tablet | way in is hard to find (P359, P632) |
 | Lava thermal plant | vehicle for 1,200 m, heat suit; tablets | bring what is needed for tablets, or swim back 15 to 30 minutes (N632, N659, P357) |
-| Prison of the Emperor | blue tablets, about 1,400 m | if you have no printer with you, a long way back (N659). **The way out goes one way only:** in the Emperor's tank one can no longer jump out of the water and has to take the new gate (N1031°); it leads into the sea below the gun (P295°), and the vehicle stays behind in the deep (N1031°). A fault to avoid (one loses the boat without having been asked) and at the same time a short way to the gun |
+| Prison of the Emperor | two blue tablets, because a second door inside asks for the same key (N659; P295° makes two before the trip); about 1,400 m; inside, two ion cubes, for the hatching machine and the gate together (P295°) | if you have no printer with you, a long way back (N659). **The way out goes one way only:** in the Emperor's tank one can no longer jump out of the water and has to take the new gate (N1031°); it leads into the sea below the gun (P295°), and the vehicle stays behind in the deep (N1031°). **The gate needs a key:** it stands behind the eggs under sand, the Emperor blows it free, and you open it with an ion cube (N895). N571 (2020) names a water one can't jump out of without the PRAWN's grapple arm and which, without the key for the other way, "will trap you in water with no way out" (N571; that it is this tank is our reading). N895 (2024) could still leave by the way in, fetched the forgotten cubes, came back, and the Emperor stood frozen: 38 hours lost. A fault to avoid (one loses the boat without having been asked, and the door out needs a key one may not have with one) and at the same time a short way to the gun |
 | Enzyme | five plants from five zones | one can plant or carry them ahead; a teleporter helps |
 | Rocket | recipe from the captain's cabin; late ore (kyanite); one part whose recipe N469 got only by building the Cyclops | N469, who had left the Cyclops out, was stopped here after 70 hours and knew nobody else with that trouble; P706° finished with the Cyclops as the only vehicle, but had called it up by command at the start and kept a small base for charging, so this doesn't contradict N469 |
 
-**Truly locked out** one is only by faults: PRAWN stuck in the floor of an alien hall, a save made inside a wall (P410), zones that no longer load (N656), the Emperor frozen (N813, N827, N1020), a recipe needed for the end not given (N550; N1015: the enzyme, when one drives through the arch in a vehicle). Remedy by the players: the command line, Unstuck, pushing the suit with a cannon (P531, P634).
+**Truly locked out** one is only by faults: PRAWN stuck in the floor of an alien hall, a save made inside a wall (P410), zones that no longer load (N656), the PRAWN's pieces missing in a second game (N761), the Emperor frozen (N813, N827, N895, N1020), a recipe needed for the end not given (N550; N1015: the enzyme, when one drives through the arch in a vehicle). Remedy by the players: the command line, Unstuck, pushing the suit with a cannon (P531, P634).
 
 ## 20. How the game teaches itself
 
@@ -339,7 +341,7 @@ Sun, several moons, an eclipse by a huge moon now and then (news 2016-01-14, P36
 - **By the voice of the PDA:** "Oxygen", notes on a new zone, dry jokes. In a famous place it says: "Detecting multiple leviathan class lifeforms in the region. Are you certain whatever you're doing is worth it?" (P513).
 - **By the data bank:** scan and read.
 - **By calls:** each lifepod lies a bit deeper and has the thing you need next (P634, P561: magnetite and the Jellyshroom cave).
-- **Not at all:** how the builder works, where a recipe is, how hull strength is counted, that silver or lithium lies in a certain stone. 109 negative reviews are about this; "Subnautica has mastered the art of telling you nothing about what you should do in the longest way possible." (N485)
+- **Not at all:** how the builder works, where a recipe is, that an uncut plant holds one back (N796), how hull strength is counted, that silver or lithium lies in a certain stone. 109 negative reviews are about this; "Subnautica has mastered the art of telling you nothing about what you should do in the longest way possible." (N485)
 
 ## 21. What makes tension, joy and laughter
 

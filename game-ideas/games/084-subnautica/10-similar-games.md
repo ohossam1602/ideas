@@ -15,9 +15,9 @@ What stands here comes from three places: players who compare in our 2,036 revie
 | Metroid (Prime) | 5 | a new tool opens the old door | tighter, more action | free order |
 | Abzû, Endless Ocean, FarSky | 16 together | love of the sea | calm, no hunger | danger and home |
 | Raft, Valheim | 6 together | sea or wild, base, gear steps | friends, building, fights | story, the deep |
-| No Man's Sky | 10 | strange planets, gathering | size | handmade, dense |
+| No Man's Sky | 13 | strange planets, gathering | size | handmade, dense |
 | The Planet Crafter | 3 | one person changes a planet | no enemies, always visible growth | mystery, beauty |
-| The Long Dark | 4 | one lonely human against nature | hardness that lasts | has an end |
+| The Long Dark | 5 | one lonely human against nature | hardness that lasts | has an end |
 
 ## Games one by one
 

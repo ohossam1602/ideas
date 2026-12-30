@@ -1,6 +1,6 @@
 # Subnautica: what players disliked
 
-**Basis.** 1,086 bad reviews with text from Steam, 17 December 2014 to 22 December 2026, all read whole: 384 from before 2018, 386 from before the release (23 January 2018), 700 after it; in the table "before" and "after" part at 1 January 2018. "Counted" is our own tally while reading; one review can stand in several points. Saving (in point 2), points 8, 12, 13, 14, 16, 17 and 18 and the languages and keys in 19 were completed on 30 December 2026 by a word search in many languages, reading the passage round each hit; the other figures hold what was noted while reading, so read them as "at least". ° marks what we translated. On Steam bad reviews are 3 % of all (11,197 of 385,592, 25 December 2026), so these are the voices of few, but most of them had played long: half had at least 23 hours when they wrote, after the release at least 28. They are mostly people who liked the game and then met something that broke it.
+**Basis.** 1,086 bad reviews with text from Steam, 17 December 2014 to 22 December 2026, all read whole: 384 from before 2018, 386 from before the release (23 January 2018), 700 after it; in the table "before" and "after" part at 1 January 2018. "Counted" is our own tally while reading; one review can stand in several points. Saving (in point 2), points 8, 12, 13, 14, 16, 17, 18 and 20 and the languages and keys in 19 were completed on 30 December 2026 by a word search in many languages, reading the passage round each hit; the other figures hold what was noted while reading, so read them as "at least". ° marks what we translated. On Steam bad reviews are 3 % of all (11,197 of 385,592, 25 December 2026), so these are the voices of few, but most of them had played long: half had at least 23 hours when they wrote, after the release at least 28. They are mostly people who liked the game and then met something that broke it.
 
 **Press.** The pages could not be opened (web pages not reachable, 30 December 2026), so no fault named by the press is proven here. All points come from **players**.
 
@@ -27,6 +27,7 @@
 | 17 | Price | 29 | 7 | 22 | – |
 | 18 | Too frightening, too strict | 16 | 2 | 14 | – |
 | 19 | Gamepad, language, keys | 13 + 12 + 9 | 16 | 18 | new input in 2025 |
+| 20 | Motion sickness on a normal screen | 4 (and 4 good reviews) | 1 | 3 | field of view and motion blur can be set |
 
 (Counts with a plus can overlap, so they must not be added.)
 
@@ -61,7 +62,7 @@
 
 ### 3. Hidden recipes, no guidance
 
-**What exactly:** the pieces one must scan lie in wrecks, partly by chance. Who overlooks one searches for hours, and the game never says that something is missing. After the first third the radio falls silent (N499, N535). One story note lies in a closed locker (N676).
+**What exactly:** the pieces one must scan lie in wrecks, partly by chance. Who overlooks one searches for hours, and the game never says that something is missing. After the first third the radio falls silent (N499, N535). One story note lies in a closed locker (N676). Some recipes come only with the first cut of a plant or coral, and nothing says that one was left out (N796; 01, section 7). A piece found but not saved is no longer in its place after loading (N1058). N1047 (2026) took the PRAWN for a prize that needs the Cyclops first and learned too late that all vehicles are open at the same time.
 
 **How often:** 109 of 1,086, 95 after release. **The largest complaint about play itself.** Good reviews name it too (P115, P925).
 
@@ -104,7 +105,7 @@
 
 ### 6. Virtual reality that is none
 
-**What exactly:** no hands, menu too near, subtitles out of sight (07).
+**What exactly:** no hands, menu too near, subtitles out of sight (07); for some, nausea in the glasses (N217, N323, N332, N458, N603).
 
 **How often:** 81 of 1,086, 7 in 100; 49 of them after less than an hour of play.
 
@@ -284,11 +285,23 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **For a new game:** play the game through once with each input that the shop page names.
 
+### 20. Motion sickness on a normal screen
+
+**What exactly:** dizziness and nausea from swimming in first person, without VR glasses (sickness in the glasses belongs to point 6). N858° had to stop after 25 minutes and had never felt it in Abzû; P935° gave the game back two or three times, as no other game does this; P413° never lasts more than half an hour; P456° warns buyers.
+
+**How often:** 4 of 1,086 (N288°, N587°, N710, N858°) and 4 of the good reviews (P413°, P456°, P546° half in jest, P935°); word search in many languages, every hit read. Whoever gives a game back after half an hour seldom writes (guess).
+
+**Why:** a narrow picture at first (N80, 2015: "sickeningly low default FOV"), turning in every direction without a floor or horizon (guess), and fear on top: for N858° fear and sickness together made it unbearable.
+
+- "i kinda got motion sickness from this" (N710)
+
+**For a new game:** a wide field of view from the start and a slider for it, motion blur off, a fixed point in the picture, and a hint at this in the first minutes, because it costs refunds in the first two hours.
+
 ## Why people stopped
 
 | Moment | Reason | Voices |
 |---|---|---|
-| first 2 hours | crash, VR, no idea what to do, sickness | N479, N586, N653; P935 |
+| first 2 hours | crash, VR, no idea what to do, motion sickness without glasses (point 20) | N479, N586, N653; N858°, P935° |
 | 4 to 10 hours | no aim any more, dark, always out of air or thirst | N1027°, P829° |
 | after the first great loss | hours gone by crash or by death far away | N669, N1050, P933 |
 | 15 to 25 hours | one recipe not found; radio silent | N1058, N535°, N537 |

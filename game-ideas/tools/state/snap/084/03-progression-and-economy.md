@@ -70,7 +70,7 @@ On the other side stand voices that see no grind at all: "Crafting recipes are f
 | Small amounts per recipe (picture 020: 1 to 3 of each) | one good dive makes one thing |
 | Nothing stacks; large things take 4 to 6 squares | the bag, not the ore, is the limit |
 | Everything can be taken apart for all its parts | free try-outs, moving house costs only time |
-| Scrap gives 4 titanium, a copper lump 1 copper | titanium floods you, copper stays short; N1055 calculates two to three minutes per copper |
+| Scrap gives 4 titanium, wreck pieces of known devices give titanium as well (N809), a copper lump 1 copper | titanium floods you, copper stays short; N1055 calculates two to three minutes per copper |
 | Ore does not come back by most voices, but there is plenty | no farming of one spot; one must go further |
 | Food and fuel can be grown | the survival part fades out after about a third of the game |
 | No sink for surplus | "your grandest hoard is rendered instantly meaningless" at the end (P438) |
@@ -95,7 +95,7 @@ An upgrade is nearly always a change in **what you can do**, not a higher number
 
 ## 6. Is death a tax?
 
-Death in Survival costs the bag, and far down also the vehicle, which stays there. In the first hours it hardly matters, later it can cost hours: "There's a sudden wall to progression in this game" (P933). So the punishment grows with success. Many load a save instead, which makes the save button the true safety net, and there is no autosave.
+Death in Survival costs what you gathered since you last entered pod, base or Cyclops (01, section 12), and far down also the vehicle, which stays there. In the first hours it hardly matters, later it can cost hours: "There's a sudden wall to progression in this game" (P933). So the punishment grows with success. Many load a save instead, which makes the save button the true safety net, and there is no autosave.
 
 ## 7. What players find fair and unfair
 
@@ -130,7 +130,7 @@ Prices outside the US, as told by players:
 | China | 108 → 149 yuan, then "33 % off" (June 2025) | P820 |
 | Turkey | 20 on sale → 260 lira (February 2023) | N778 |
 
-18 negative reviews are about price. The anger is rarely about the height ("worth the money" stands in many good reviews), but about a **rise** for an old game, and about taking the music out: "They made a cake. You took it home. But the baker went to your house and took a piece out of it and tries to sell it to you." (N627)
+29 negative reviews are about price. 18 of them are about the **rise** for an old game or its height in their country, 11 say that it isn't worth what it costs (6 of these from before 2018). Many good reviews call it worth the money. What angers beside the rise is that the music was taken out: "They made a cake. You took it home. But the baker went to your house and took a piece out of it and tries to sell it to you." (N627)
 
 **No paid extras in play**, no advertisement, no random boxes. Twice the studio gave 15 % of its profit from a sale to sea protection (WDC in June 2018, The Ocean Cleanup in June 2019: news), which fits the theme.
 

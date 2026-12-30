@@ -98,7 +98,7 @@ You are the only survivor who can still act after the spaceship Aurora breaks up
 2. **Depth is everything at once.** One number, metres below the surface, is distance, difficulty, light, story and reward (P263, P538). There are no levels and no points of experience.
 3. **Upgrades are permits.** A new item doesn't make you hit harder, it lets you be somewhere new: "In other games an upgrade is a reward, in Subnautica it is a pass" (translated, in short, P866).
 4. **Everything has a place in the world.** The map is made by hand and is the same for everyone; only the lifepod's start point and part of the wreck finds change (P542).
-5. **You are truly alone.** No village, no trader, no living partner; other people exist only as voices. 18 positive reviews praise just this, 79 wish for a partner all the same.
+5. **You are truly alone.** No village, no trader, no living partner; other people exist only as voices. 39 positive reviews praise just this, 112 wish for a partner all the same.
 6. **It ends.** A survival game with a real story, a real ending and a farewell that makes people cry.
 
 ## The loops

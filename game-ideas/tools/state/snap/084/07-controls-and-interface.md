@@ -38,7 +38,7 @@ What irritates: ESC closes the printer but not the bag, TAB closes only the bag,
 
 Supported since the Oculus and Vive updates of 2016, but only as a **second view**, not as a game made for it: no hands, no VR controllers, a menu so near that one has to cross the eyes, subtitles outside of sight, choice by head movement (N395, N479, N495, N586, N593, N673°, N798). 81 negative reviews are about it. With a fans' mod that adds hands the same game becomes the best of VR for P722°, and P733° would buy the glasses for this game alone.
 
-**Lesson:** never write "VR supported" for a mode in which the hands are missing. It brought more bad reviews (81) than the missing map (45), the missing weapons (33) or the missing multiplayer (54).
+**Lesson:** never write "VR supported" for a mode in which the hands are missing. It brought more bad reviews (81) than the missing map (45), the missing weapons (47) or the missing multiplayer (54).
 
 ### Touch
 
@@ -65,7 +65,7 @@ No crosshair for hits, no damage numbers, no enemy bars.
 
 ## 3. The PDA
 
-All menus are in one flat computer that you hold up in the world. Since 2.0 one can choose that time stops while it is open; before that one could be "eaten by some denizen of the deep" while reading (P438 used a mod). One can also sit down on a chair in the base and read there in safety (news 2016-04-05).
+All menus are in one flat computer that you hold up in the world. Since 2.0 one can choose that time stops while it is open; before that one could be "eaten by some denizen of the deep" while reading (P438 used a mod). One can also sit down on a chair in the base and read there in safety: food and water don't fall while you sit and read (news 2016-04-05).
 
 Tabs (picture 022):
 
@@ -102,11 +102,12 @@ Small orange counters show what is new. Missing: a page of tasks and aims (P776�
 
 ## 6. Saving
 
-See 01, section 18. In the interface it goes wrong three times:
+See 01, section 18. In the interface it goes wrong four times:
 
 1. **"Save" and "Quit" are two buttons**, one above the other (picture 019, N180); who only presses Quit loses all since the last save. In 2016 there was no question at all (N180). Later a line tells the age of the save, but N1050 clicked it away and lost 40 minutes.
 2. **"Inventory saved"** on entering a base sounds like a saved game (N180).
 3. **One state per game**; if you load it and stick in a wall or fall for ever, the game is over (P410, N530). An "Unstuck" button came with 2.0.
+4. **Play goes on behind the loading picture** (N1031°, 2026): one can be hurt before one sees anything; N583 lost a Hardcore run that way (01, section 18).
 
 P749 tells newcomers to save every 10 to 15 minutes "just in case".
 
