@@ -59,18 +59,32 @@ Collected from the hits of several words and from the notes made while reading. 
 |---|---|---|
 | Settings praised (08-7) | P23, P57, P81, P102, P121, P147, P154, P204, P285, P320, P446, P457, P483, P499, P506, P547, P574, P608, P620, P623, P676, P678, P708, P840, P861, P863, P873, P902, P937 | **29** |
 | One room, family (08-6) | P11, P13, P14, P39, P41, P56, P58, P60, P72, P100, P102, P105, P127, P226, P248, P271, P329, P498, P533, P571, P574, P605, P677, P690, P692, P730, P734, P750, P798, P800, P820, P857, P946, P951, P963, P996 | **36** |
-| Bots with approval (08-13) | P14, P52, P61, P92, P99, P121, P153, P181, P212, P219, P308, P320, P336, P421, P483, P536, P547, P574, P638, P653, P667, P678, P680, P683, P700, P727, P730, P854, P914, P984, P986 | **31** |
+| Bots with approval (08-13) | P52, P60, P61, P92, P99, P121, P153, P181, P212, P219, P308, P320, P336, P391, P402, P410, P421, P483, P536, P547, P549, P561, P574, P638, P653, P667, P678, P680, P700, P727, P730, P854, P914, P984, P986 | **35** |
 | Price good (08-8) | P8, P26, P29, P48, P83, P86, P92, P168, P216, P219, P248, P271, P272, P275, P285, P290, P298, P320, P360, P370, P411, P474, P520, P600, P606, P650, P658, P671, P676, P730, P755, P766, P832, P837, P857, P875, P937 | **37** |
 | Wait for a sale (08-8) | P97, P135, P160, P161, P175, P181, P191, P193, P242, P243, P256, P345, P383, P475, P499, P506, P545, P571, P573, P641, P679, P698, P704, P709, P785, P789, P968 | **27** |
 | Thanks for updates (08-9) | P8, P13, P23, P25, P46, P54, P80, P109, P110, P112, P113, P120, P121, P161, P212, P216, P226, P285, P379, P493, P511, P512, P514, P551, P690, P692, P695, P702, P737, P739, P938 | **31** |
 | Not worth the money (09-13) | N4, N16, N46, N60, N64, N99, N100, N158, N191, N197, N201, N219, N252, N286, N320, N330, N335, N373, N404, N469, N475, N576, N632, N647, N651, N656, N662, N665, N682, N779, N877, N885, N902, N951, N987 | **35** |
 | Nothing explained, no practice (09-9) | N30, N76, N113, N115, N223, N226, N249, N262, N321, N392, N546, N564, N588, N675, N722, N764, N779, N808, N815, N870, N907, N984 | **22** |
 | Present box (09-15) | N70, N115, N227, N283, N302, N532, N538, N542, N752, N767, N769, N876, N959, N985 | **14** |
-| Awards (09-16) | N150, N196, N223, N296, N631, N656, N708, N754, N813, N828, N939, N978 | **12** |
+| Awards (09-16) | N150, N196, N296, N631, N656, N754, N813, N828, N939, N942, N984 | **11** |
 | Bots bad (09-17) | N10, N82, N158, N187, N239, N246, N247, N256, N635, N719, N784, N821, N822, N978 | **14** |
 | Translation bad or missing (09-9) | N43, N156, N162, N173, N190, N308, N321, N374, N472, N656, N675, N815 | **12** |
-| Look bad (04) | N76, N132, N341, N448, N576, N617, N629, N674, N681, N698, N732, N786, N839, N877, N882, N968, N984 | **17** |
+| Look bad (04) | N46, N76, N132, N341, N448, N514, N576, N617, N629, N668, N670, N674, N681, N711, N732, N779, N786, N839, N877, N882, N968, N984 | **22** |
+| Jerky frames, crashes from load, bad optimisation (09-21, 04) | N11, N28, N33, N114, N162, N190, N197, N221, N222, N310, N312, N500, N517, N555, N580, N599, N717, N725, N815, N881 | **20** |
+| Remote Play Together works badly or not (09-19) | N102, N140, N238, N295, N329, N678, N903 | **7** |
+| Remote Play Together recommended (01, 09-19) | P119, P205, P212, P239, P267, P331, P442 | **7** |
 | Minigames always the same course (09-10) | N51, N52, N60, N95, N105, N165, N167, N191, N196, N218, N229, N231, N249 | **13** |
+
+### Word lists behind four of these counts (added at the first repair, 2026-12-30)
+
+| Subject | Side | Words | Raw hits | False, taken out | Added by reading | Result |
+|---|---|---|---|---|---|---|
+| Bots with approval | P | bot(s) / AI / 机器人 / 人机 / 电脑 / ботами / ботов | 65 | P9, P14, P18, P27, P56, P62, P96, P106, P182, P229, P231, P315, P350, P371, P432, P472, P516, P518, P533, P543, P599, P646, P679, P683, P731, P769, P798, P863, P887, P889, P918, P935 | P336, P984 | **35** |
+| Awards at the end | N | 结算 / random trophies / pummel awards / end of game awards / al final de la partida / 结尾给奖励 / в конце / after the game | 14 | N133, N247, N821 | none | **11** |
+| Look bad | N | ugly / 丑 / feio / некрас / не приятная в графике / graphics / gráficos / grafiki / 画面 / 美术 / visual(s) / art direction / art assets / character design / low-poly / безлик | 34 | N49, N56, N103, N197, N239, N312, N323, N335, N408, N566, N750, N999 | none | **22** |
+| Jerky frames, load, optimisation | N | fps / frame rate / frame drop / 掉帧 / 优化 / optimis / optimiz / otimiz / stutter / freezer / pesado / 显卡 / 1080ti | 24 | N331, N554, N628, N850 (they mean the servers) | none | **20** |
+
+Remote play: remote play / remote / 远程 / remoto in both sides, every hit read; N186, N323 and P758 don't count, P641 only says that it can't be mixed with the online mode.
 
 Raw hits that were not checked one by one, and are called raw in the text: the model game's name N 135, P 183; bugs P 45; connection P 22; luck P 59; needing friends N 19, P 40; Monopoly and its Chinese name N 14, P 32.
 
@@ -112,6 +126,7 @@ The network of this computer refuses all outside pages. A web search still shows
 | Official workshop wiki, https://workshop.pummelparty.com/ | named in the news of 2022-12-08 | not opened |
 | Age rating, sales, length statistics | shop text, news, all reviews, searches 6 and 7 | not found |
 | Release dates and scores of the console versions | news, reviews, search 3 | not found, only shop titles |
+| Why the picture jerks on some computers; whether the bots' level can be changed during a match; health after a revival; sets of button settings | news, reviews, pictures | not found |
 | Official name of the desert board | news, reviews, pictures | not found |
 | Complete list of keys; damage of shotgun and wrecking ball; amount healed by the health pack; prices of hats and capes | news, reviews, pictures | not found |
 | What one does in Swift Shooters, Cannon Circle and Traffic Theft | news, reviews, pictures | not found |

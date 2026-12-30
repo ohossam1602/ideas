@@ -62,7 +62,7 @@
 - **How often:** 29 of 997 praise it.
 - **Why:** every group mends the game for itself. P547 and P676 advise to play first and then sort out.
 - **Quotes:** "Make your own rule set for your friend group" (P547). "There is no shortage of options to customize and tailor your experience while playing." (P446)
-- **For a new game:** good, but the standard rules must already be right, because most never open the list.
+- **For a new game:** good, but the standard rules must already be right, because many may never open the list (guess); P879 writes that the standard setting hides how good the game can be.
 
 ### 8. Fair price, no add-ons to pay for
 
@@ -92,7 +92,7 @@
 
 - **What exactly:** bright simple shapes, funny heads, strong light.
 - **How often:** 43 of 997, most of them in ticked lists.
-- **Why:** readable and light-hearted; runs on weak computers (P212, P483).
+- **Why:** readable and light-hearted. It also runs on weak computers for P212, P356 and P483, but not for everybody: 20 of 999 negative reviews complain of jerky pictures or bad optimisation (04).
 - **Quotes:** "The art style is simple yet effective, and it perfectly suits the kind of game it is." (P560)
 - **For a new game:** simple is enough, if light and figures have character (04).
 
@@ -107,7 +107,7 @@
 ### 13. Bots fill the gaps
 
 - **What exactly:** three levels, any number, alone or together.
-- **How often:** 31 of 997 mention them with approval, some half in fun as their only friends.
+- **How often:** 35 of 997 mention them with approval, some half in fun as their only friends.
 - **Why:** one can practise, fill up a small group or play without company.
 - **Quotes:** "The AI are great and they play to win. Keeps things interesting." (P730)
 - **For a new game:** needed from the first day; the names alone made them dear to people.
@@ -115,7 +115,7 @@
 ### 14. The minigame decides the order, awards decide the end
 
 - **What exactly:** turn order by rank, extra goblets at the close.
-- **How often:** few speak of it in so many words, about ten in our reading (P107, P108, P124, P159, P168, P260, P369, P574, P837, P2); not counted by words.
+- **How often:** few speak of it in so many words, about nine in our reading (P107, P124, P159, P168, P260, P369, P574, P837, P2); not counted by words. P159 likes the awards but wants more kinds to choose from.
 - **Why:** each half of the game gives meaning to the other, and the result stays open. P107 first missed such awards, then praised them.
 - **Quotes:** "Finally the turn order isn't decided right at the start, but after every minigame which makes the minigames even more important." (P574)
 - **For a new game:** the best rule of the whole game. Keep the idea, mend its side effect (09, point 4).
