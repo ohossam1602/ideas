@@ -1,0 +1,9 @@
+@@ 02-content.md
+the pictures of two players online can run out of step, so that jumps fail (N749).
+-->
+the pictures of two players online can run out of step (N749).
+
+@@ 09-what-players-disliked.md
+| Ball tube | works with 30 instead of 120 pictures a second | N539 |
+-->
+| Ball tube | can't be lifted at 120 pictures a second, only at 30 | N539 |

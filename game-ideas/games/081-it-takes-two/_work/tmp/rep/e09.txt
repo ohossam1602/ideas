@@ -1,0 +1,27 @@
+@@ 09-what-players-disliked.md
+131 of 994 positive ones have the word too.
+-->
+99 of 994 positive ones name the elephant too (counted one by one).
+
+@@ 09-what-players-disliked.md
+the parents laugh and never regret; it comes in a game
+-->
+the parents say sorry and feel bad while they do it (N344, N836, N860), but then dance in the tears and never speak of it again (N103, N677); it comes in a game
+
+@@ 09-what-players-disliked.md
+if something breaks, let it hurt the heroes and let the players mend it.
+-->
+if something breaks, let it hurt the heroes and let the players mend it at once. Words of regret alone did not help here.
+
+@@ 09-what-players-disliked.md
+| Basketball, ball tube | works only with fewer pictures a second | N489, N539 |
+-->
+| Basketball | goes on only after a change of the settings (N489 doesn't say which one) | N489 |
+| Ball tube | works with 30 instead of 120 pictures a second | N539 |
+
+@@ 09-what-players-disliked.md
+| Clock, left tower | bridge shakes and doesn't rise; tower enemy dies together with the players | N560, P244 |
+-->
+| Clock, left tower | bridge shakes and doesn't rise; tower enemy dies together with the players | N560, P244 |
+| Clock, online | the pictures of the two players run out of step; the timer of a minigame is wrong | N749 |
+| King and queen | a player who died while hitting them came back in an empty space | P67 |

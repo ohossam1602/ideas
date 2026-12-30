@@ -1,0 +1,96 @@
+@@ 02-content.md
+| Once Upon a Time | cardboard and wood castle that the parents gave to Rose (N338; P280: the father built it), birthday cake
+-->
+| Once Upon a Time | cardboard and wood castle that the parents once built with Rose (N338; P280: the father built the whole place for her and the elephant), birthday cake
+
+@@ 02-content.md
+| Cockroach | not named | named in a list only | P434 |
+-->
+| Cockroach | not said | a sign of neglect beside the rotten toolbox and the dust under the bed; not told as an enemy | P434 |
+
+@@ 02-content.md
+P280 calls it easy, P146 needed less than ten minutes, and a first-grader
+-->
+P280 calls it easy, P146 needed less than ten minutes (with one player who knew the game already), and a first-grader
+
+@@ 02-content.md
+others say 20 or "over 20" (N354, P655, P786). They stand by the wayside with a yellow sign (048), are all duels, and after finding one can start it from the main menu;
+-->
+others say 20 or "over 20" (N354, P655, P786). They stand by the wayside with a yellow sign (048), "always aim at a contest between the players" (P702, translated), and after finding one can start it from the main menu;
+
+@@ 02-content.md
+| Kind of duel | Where, as far as proved | Note | Source |
+|---|---|---|---|
+| Whack-a-Cody | shed | May hammers, Cody hides in four holes; each has a bar; the same roles always | 030; P15, P488 |
+| Tug of war | – | button mashing | P59, P146, P197, P755 |
+| Target shooting, darts | tree | with the chapter's guns | P15, P322, P131; 003 |
+| Television games, bullet dodging | Rose's Room | – | P322, P990; 001 |
+| Tank battle | – | – | P702, P831 |
+| Feed the Reptile | Rose's Room, Hopscotch | bug: does not start for some | P132, P753 |
+| "Loose Tooth Toady" | – | something with teeth to be brought down; one player never got below two | N767 |
+| Basketball throw | – | failed until a setting was changed | N489 |
+| Volley or tennis | – | – | P765 |
+| Kart race | – | "like Mario Kart" | P831, N796 |
+| Horse derby | clock town (guess) | – | P132 |
+| Bull riding | clock town (guess) | who stays on longest | P231 |
+| Chess | clock town (guess) | full rules, three modes; once ended by itself after minutes, later repaired | P15, P70, P176, P768, N738 |
+| Sledge or ski race | snow globe | – | P15 |
+| Ice skating race | snow globe | – | P59, P131, P702, P748 |
+| Snowball fight ("Snow Warfare") | snow globe | – | P15, P131, P132 |
+| Throwing at a goal (rings, pots) | – | – | P59 |
+| Snail race | garden | – | P15, P82, P132, P231 |
+| Rhythm game, falling notes | attic | – | P59, P322, P786 |
+| Musical chairs | attic (guess) | sit when the music stops | P322 |
+| "Press E" race | – | – | P755 |
+| Running race | – | – | P8, P765 |
+| Whacking moles | garden (guess) | may be the same as Whack-a-Cody | P351, P765 |
+
+Not found: the official names and places of all 25 (guides on gamerant, powerpyx, gamepur, nerdburglars, segmentnext exist, but are closed to this computer).
+-->
+**Named as minigames by players or shown in a picture: 19 kinds** (two of them could still be the same game under two names; a dash = no source names the place).
+
+| No. | Kind of duel | Where | Note | Source |
+|---|---|---|---|---|
+| 1 | Whack-a-Cody | shed (guess, because of the hammer); in chapter 1 or 2 (P458) | May hammers, Cody hides in four holes; each has a bar; the same roles always. "Whacking moles" (P59, P351, P458, P765) is most likely this one | 030; P15, P488 |
+| 2 | Tug of war | in chapter 1 or 2 (P458, P146) | button mashing; the "press E" minigame of P755 is probably this one (guess) | P59, P146, P197, P458, P476, P482 |
+| 3 | Target shooting, darts | tree (guess, because of the shooting range) | who hits better | P15, P131, P231, P322, P702 |
+| 4 | Bullet game | – | – | P322 |
+| 5 | Tank battle | – | driving tanks against each other | P702 |
+| 6 | Feed the Reptile | Rose's Room, Hopscotch (P753) | fault: does not start for some | P132, P753 |
+| 7 | "Loose Tooth Toady" | – | something with teeth to be brought down; one player never got below two | N767 |
+| 8 | Tennis | – | – | P765 |
+| 9 | Horse derby | clock town (guess) | – | P132 |
+| 10 | Bull riding | clock town (guess) | who stays on longest | P231 |
+| 11 | Chess | clock town (guess) | full rules, three modes; once ended by itself after minutes, later repaired | P15, P59, P70, P82, P176, P738, P768, N738 |
+| 12 | Sledge or ski race | snow globe | – | P15 |
+| 13 | Ice skating race | snow globe | – | P8, P59, P131, P132, P702 |
+| 14 | Snowball fight ("Snow Warfare") | snow globe | P15 lists it as free play | P131, P132, P765 |
+| 15 | Throwing at a goal (into a pot) | – | – | P59 |
+| 16 | Snail race | garden (guess) | – | P15, P82, P132, P231 |
+| 17 | Rhythm game, falling notes | attic (guess) | – | P59, P322 |
+| 18 | Musical chairs | attic (guess) | sit when the music stops | P322 |
+| 19 | Running race | – | – | P8, P765 |
+
+**Minigame or part of the story road? Not proved, so not counted:**
+- Basketball: N489 "could not proceed" before a game setting was changed, so it stands on the story road.
+- The television with two joysticks (001): one common bar, a task for both, no duel. The bullets from above (P990) also belong to the normal road.
+- Kart race "in the style of Mario Kart" (P831, N796): could be the rainbow road of the night club (053, whose player wrote "Rainbow Road!") or the snow slide.
+- Captain of a spaceship in an arcade fight (P831, a review with several slips); minigames with pixel graphics (P833).
+- "Minigames where you can electrocute the other person alive" (P368): perhaps the test jar (028), which has a button with a flash (guess).
+
+Not found: the official names and places of all 25 (guides on gamerant, powerpyx, gamepur, nerdburglars, segmentnext exist, but are closed to this computer).
+
+@@ 02-content.md
+paint with real mixing of colours; the brush runs dry; the picture hangs on the easel (P15);
+-->
+paint with real mixing of colours; the brush runs dry; the picture hangs on the easel (P15); paint that splashes about, a xylophone, skates (P676); a wind-up merry-go-round (P169); bouncing on sea lions and mushrooms (P434); rowing (P434, P82); old letters by Cody that one finds while strolling (P338, P68);
+
+@@ 02-content.md
+| Fried Friendship | It takes two to... torture. | 47.9% | test jar of the squirrels (028; N918) |
+-->
+| Fried Friendship | It takes two to... torture. | 47.9% | test jar of the squirrels: put the partner through the wrong buttons as well (guess) (028; N918; P368 "electrocute") |
+
+@@ 02-content.md
+Several players call it the darker and more honest ending and regret the cut (P262, P434, N207, N555, N809).
+-->
+P749 says that it showed the dark side of the child's mind. In it the parents were to understand that they had been selfish all along, and even the book nearly loses its confidence (N809). Several players call it the darker and more honest ending and regret the cut (P262, P434, N207, N555, N809).

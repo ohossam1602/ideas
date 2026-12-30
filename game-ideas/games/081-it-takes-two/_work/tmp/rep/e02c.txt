@@ -1,0 +1,14 @@
+@@ 02-content.md
+| test jar of the squirrels: put the partner through the wrong buttons as well (guess) (028; N918; P368 "electrocute") |
+-->
+| comes when the test jar of the squirrels is passed (N918; 028) |
+
+@@ 02-content.md
+"Whacking moles" (P59, P351, P458, P765) is most likely this one | 030; P15, P488 |
+-->
+"Whacking moles" (P59, P351, P458, P482, P765) is most likely this one, as P488 calls it so | 030; P15, P488 |
+
+@@ 02-content.md
+| P15, P59, P70, P82, P176, P768, N738 |
+-->
+| P8, P15, P59, P70, P82, P176, P768, N738 |
