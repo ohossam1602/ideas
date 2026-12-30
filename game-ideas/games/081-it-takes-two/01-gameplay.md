@@ -54,12 +54,12 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 | Tree | **match gun**: straight, far, lights and explodes | **sap gun**: thick yellow sap, heavy | sap alone only sticks and weighs down, a match alone only stings; together an explosion. Sap on a scale or a leaf changes heights for her jump | P19, P599, P985; 003, 008 |
 | Tree, river | shoots mines from the raft | is motor and rudder | one drives, one protects | P231 |
 | Tree, plane | stands in the turret, later fights the squirrel chief by hand | flies the plane | he must hold the plane steady while she duels | P231, P674; 046, 057 |
-| Rose's Room, space station | **gravity boots**: walks on marked walls and ceilings | **size belt**: tiny, normal, giant | small he slips through pipes, big he lifts and presses; she reaches the switches that nobody can stand on | P362, P42; 056 |
+| Rose's Room, space station | **gravity boots**: walks on marked walls and ceilings | **size belt**: becomes small or big | small he fits through a hole in the wall (N866); she walks where the pull of the earth is switched off and gets to the other side | P362, P42, P434; her glowing soles in 056 |
 | Rose's Room, dungeon | **knight**: sword, long charge | **wizard**: ice and strong magic | he freezes lava so that she can cross; she charges over a gap and opens the gate from the other side | P434, P963, P131 |
 | Rose's Room, other parts | – | – | same tools for both (fidget spinners, trains, sums), often turned against each other | P482, P293; 054 |
-| Cuckoo Clock | **double**: leaves a copy of herself and jumps back to it | **time**: winds things back and forth | he raises a fallen bridge, she stands on the plate with her double and is on the other side at once | P434, P972, P993, N911, N560; clock on Cody's back in 023, 050 |
-| Snow Globe | **magnet**, one pole | **magnet**, other pole | red pulls blue, same colours push: one lifts the bridge, the other crosses and pushes it back; they can also catch or throw each other | P702, P445, P972; 017 |
-| Garden | **water hose and sickle** | **becomes plants**, among them a cactus that shoots | she waters him and the beds, cuts what is sick; he holds, blocks, lifts and shoots as a plant | P60, P132, P677, P869; 040, 045 |
+| Cuckoo Clock | **double**: a copy of herself (P831: it travels in time; that she can change places with it is our guess) | **time**: winds things back and forth | he raises a fallen bridge by winding time back (N560); she can be in two places, for example on a plate and on the way (guess) | P434, P972, P993, N911, N560; clock on Cody's back in 023, 050 |
+| Snow Globe | **magnet**, one pole | **magnet**, other pole | red pulls blue, same colours push: one lifts the bridge, the other crosses and pushes it back; both can also pull each other | P702, P445, P972; 017 |
+| Garden | **water hose and sickle** | **becomes plants**, among them a cactus that shoots | he is the plant that helps, she the gardener who waters and cuts: "Cody was support for May's offensive" (P677); that her water starts his shapes is a guess | P60, P132, P677, P869; 040, 045 |
 | Attic | **voice**: sings into coloured microphones, breaks and moves things with sound | **cymbal**: thrown and returns, also a shield | he blocks sound waves or hits switches and wires, she moves the platform he stands on | N251, N509; 024, 010 |
 
 **One contradiction:** P831 gives the hammer to Cody and the nails to May, and puts sap and match into the garden; P510 gives the time gift to May. All others and the pictures say what stands above, so we take these as slips.
@@ -71,12 +71,12 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 ## 5. Fights
 - About a third of the play (P4 puts it at 7 to 3).
 - Almost every chapter ends with a boss of three phases (P8); a bar with its health stands in the middle of the screen (P306).
-- The pattern: watch the attack, jump or dash aside, the partner opens the weak spot, the other hits. In the next phase the floor gets smaller or the camera changes.
-- Small enemies: wasps in the tree, toy guards and figures in the dungeon, infected plants and pests in the garden (P60, P753). A full list with bosses stands in `02-content.md`.
+- The pattern: watch the attack, then jump to another platform or run to a safe spot; the time for it is short (P939). Then both use their gifts together. The camera can change, as in the last phase on the rope slide (P185).
+- Small enemies: wasps in the tree (P42), toy guards in the castle (N126), pests and sick plants in the garden (P60, P939). A full list with bosses stands in `02-content.md`.
 - When both stand close to two enemies the automatic aim may pick the wrong one (P322).
 
 ## 6. How the partner behaves as a rule of play
-- Both can harm each other for fun: hammer him into the floor, pin her with a nail, throw snowballs, push the partner off, sit on the other's shoulders with the magnets (P297, P324, P445, P176). It costs nothing: the other is back at once.
+- Both can harm each other for fun: hammer him into the floor, pin her with a nail, throw snowballs, push the partner off, stick to the other's back with the magnets (P297, P324, P445, P176). It costs nothing: the other is back at once.
 - Minigames are the official valve for this: they have a winner, but nobody loses anything for the story.
 - One waits for the other: in some parts one player has nothing to do and only watches (P434, N675).
 
