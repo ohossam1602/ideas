@@ -162,7 +162,7 @@ Facts: P705 EA launcher gone since May 2024. P755/P764 favourite scene Hakim to 
 From long texts P696-820: P753 (ru, 2025-07) lists: voice/text chat missing; bug at minigame "Feed the Reptile" in part "Hopscotch"; interaction icons vanish; bad collision in "escape from moles" part of Garden; weak shooting in the garden; Friend's Pass player no achievements; no launcher now; trading cards. P768 (ru) chess with 3 modes; P765 (zh) hub areas "clock town", "winter town"; 25 minigames (whack, snowball, tennis, race); last 2 chapters esp. garden repetitive/slow. P755 squirrel hand-to-hand fight, sneaking past sleeping moles, ski and dive in snow globe. P748 100% in 11.7 h; fidget spinners, ice skating; full price not justified. P724 drawing at the printer/easel. P786 underwater rules, side-view fight, falling rhythm game. P779 dark early levels tiring. P766 "grandfather clock".
 
 ### positive-08 (P821-P949) and positive-09 (P950-P994) - read whole
-Tally P821-994 (174 reviews): joy with partner/friend/child 74; variety of play 34; looks 22; minigames 15; story/emotion 24; elephant named 15 (P838 P853 P862 P865 P868 P869 P896 P897 P900 P901 P923 P924 P926 P933 P934 P950 P963 P967 P974 P984 P985); book annoying P834 P878 P894 P909 P963 P968 P993.
+Tally P821-994 (174 reviews): joy with partner/friend/child 74; variety of play 34; looks 22; minigames 15; story/emotion 24; elephant named 22 (P909 P838 P853 P862 P865 P868 P869 P896 P897 P900 P901 P923 P924 P926 P933 P934 P950 P963 P967 P974 P984 P985); book annoying P834 P878 P894 P909 P963 P968 P993.
 - P849 (zh): first co-op task of the game = fetching 4 fuses/bulbs ("4 bulbs"); save showed end of ch. 2 though they were in ch. 6 (save is per host/pair).
 - P835 snow globe fire/ice bumper cars?? (joking), "vacuum in space" (joking) - do not use.
 - P838 (zh) elephant: Cutie is friendly, offers cookies ("want a cookie?"), says friends help each other; begs; flees; parents cheer over the tears.
@@ -187,3 +187,14 @@ Tally P821-994 (174 reviews): joy with partner/friend/child 74; variety of play 
 - P991 (tr) "CO-LLA-BO-RATION!" = the book's catchword. P952 quotes "You weren't born to be perfect. You were born to be you."
 - P993 (zh, 294 h) DICE GOTY, media 88, 20M Oct 2024; main story ~13 h, with minigames and all 14-16.5 h; sequel news out.
 - P898, P906, P927, P849, P870, P875, P976: reviews as memory of lost partners/friends.
+
+### Pictures (59 kept) - facts seen in them
+- In every split picture May is LEFT, Cody RIGHT (c003 c033 c049 c053 c054 c059 c061 c062). Partner marker: green ring = Cody, blue ring = May; white diamond = way on; yellow ring with sign = minigame; prompts "Q Cancelar" (keyboard) and "B Cancelar" (pad) in one game (c049), "Y" at Helltower rocket (c053).
+- Helltower stands in the clock town at night (c053, cuckoo clock chapter); top = rocket box, achievement "Platforming Prodigy".
+- Snow globe: Cody red winter coat + bobble hat, May violet jacket + ear muffs; magnet blue/white on back (c021 c029). Hats at the shelter (c048). Horned blue villagers. Turtle family (c022). Lighthouse, ski lift.
+- Garden: May = orange water tank with hose + sickle (c031 c046 c051); Cody leaf scarf/badge, turns into plants (reviews). Flower woman in greenhouse (c018). Frog TAXI (c005). Bath house (c049). 
+- Clock: Cody round clock device on back (c027 c056); broken stone bull (c056).
+- Attic: record sleeves (c057), stage (c010), Cody gold cymbal on back (c028), rainbow road (c059).
+- Space: May glowing boot soles (c062). TV hacking game with joysticks (c001).
+- c060 sum on school desk 8+5=13 with timer - place not proven. c061 pots with green gems - place not proven. c055 A Way Out figures.
+- c058 opening: Rose holds dolls, parents outside with car + suitcase. c024 rose pot with 3 roses.
