@@ -33,7 +33,7 @@ Nothing here is to be copied: no names, no plane, no lost son, no cannibals on a
 ## Improvements
 
 ### 1. The base opens the deep
-Every cave needs something only a base gives: a rope wound in the workshop, lamps filled at the press, a lift whose frame you build over the shaft. The better the camp above, the deeper you get. Answers 09-3.
+Every cave needs something only a base gives: a rope wound in the workshop, lamps filled at the press, a lift whose frame you build over the shaft. The better the camp above, the deeper you get. A large chest takes every kind of thing, and the workshop reaches into it. Answers 09-3.
 
 ### 2. Danger by season, not by day count
 Pressure rises and falls in a wheel of about eight days: scouts, visits, one hard night, three quiet days. Signs announce each turn (smoke, drums, birds leaving). Answers 09-5.

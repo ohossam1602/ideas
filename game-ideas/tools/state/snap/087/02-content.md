@@ -26,7 +26,7 @@ One fixed map, a wooded peninsula closed by sea with an unseen wall (N303, N763)
 
 | Place | Where | What is there | What it is for |
 |---|---|---|---|
-| Plane, tail part | by chance at one of several spots (guess: guides give ways to find the yacht "if you see the snow mountain on the right", P326) | seats, meal trays, medicine, booze, dead flight attendant with the axe | start; things come back after each loading (P345); start point after death |
+| Plane, tail part | by chance at a different spot, and at a different hour, in each new game (P1, P95) | seats, meal trays, medicine, booze, dead flight attendant with the axe | start; things come back after each loading (P345); start point after death |
 | Plane, front part | moved to the snow mountain in 2017 (P254, P220) | flare gun, pilot's clothes (P282, P640) | landmark; flare gun |
 | Woods | most of the map | trees, bushes, rabbits, lizards, deer, suitcases, patrols | wood, food |
 | Meadows | centre and south (guess, from pictures 006 and 011) | flowers, deer, boar | hunting, herbs |
@@ -46,7 +46,7 @@ One fixed map, a wooded peninsula closed by sea with an unseen wall (N303, N763)
 
 ## Caves
 
-The caves carry numbers 1 to 10 in players' lists, plus one marked "HC" (P425) and three on the sea floor from version 1.10. P326 counts them as four linked systems with 15 or 16 mouths outside and three in the wall of the sinkhole, plus one that leads to its bottom. Which number belongs to which cave is not found.
+The caves carry numbers 1 to 10 in players' lists, plus one marked "HC" (P425) and three on the sea floor from version 1.10. P326 counts them as four linked systems with 15 or 16 mouths outside and three in the wall of the sinkhole, plus one that leads to its bottom. Which number belongs to which cave is not found; the makers only tell that the bodies of some lawyers lie in the depths of Cave 6 (news, 2016-04-28).
 
 | Cave | Mouth | What lies in it | Source |
 |---|---|---|---|
@@ -54,7 +54,7 @@ The caves carry numbers 1 to 10 in players' lists, plus one marked "HC" (P425) a
 | Katana cave | from the old place of the plane's front straight to a hill, rope | katana on a dead Japanese traveller with flags, to the left; flashlight behind boards; laptops, watches, money | P254, P321 |
 | Diving cave | west side of the western lake, at the bottom | rebreather | P326 |
 | Climbing cave | north or north-east of the southern lake | climbing axe, behind a rock to be blown up | P326 |
-| Keycard cave | near the containers in the west | keycard in the hand of one of many bodies, behind boards on the right; a photo nearby hints at it; bathrobe | P326, N608, P640 |
+| Keycard cave | near the containers in the west | keycard in the hand of one of many bodies, behind boards on the right; the clue told of, a photo of a dead body with the card in its hand, an arrow and the word "keycard", lies not here but far away, on the ground before the laboratory door (N608); by the card itself nothing points to it (N970); bathrobe | P326, N608, P640 |
 | Chainsaw cave | near the sinkhole, white tents | chainsaw; many bones outside | P254 |
 | Modern bow cave | "pretty deep in one of the cave systems" | modern bow; one player says it can be had without diving (P321) | news, 2017-10-20 |
 | Sinkhole cave | foot of the snow mountain, inside the northern village circle | blocked rock, boards, big gate, pool, laboratory door; tennis clothes in a cave of the hole | P326, P640 |
@@ -91,7 +91,7 @@ A dynamite thrower was added in version 0.28 and taken out days later, because t
 
 | Animal | Use | Source |
 |---|---|---|
-| Rabbit, also white snow rabbit | meat, fur; can be kept in cages | news, 2015-10-23; P253 |
+| Rabbit, also white snow rabbit | meat, fur; can be kept in cages and breed there (news, 2017-02-01), slowly: one in some hours (N773) | news, 2015-10-23; P253 |
 | Lizard | meat, skin for armour | P282 |
 | Deer | meat, skin for warmth | P282 |
 | Boar | meat, skin; attacks | news, 2015-03-17. Eating pork: **not for ours**; replacement: goat, sheep |
@@ -128,11 +128,11 @@ Mushroom jokes and pills as snacks: medicine is fine; a joke about getting high 
 | Modern axe | best for trees, strong, slow | first cave, deep |
 | Climbing axe | climbing on marked walls | climbing cave |
 | Katana | very fast, poor block | katana cave |
-| Machete | bushes, small trees | not found where |
+| Machete | bushes, also trees, though "not the best tool for that job" (news, 2017-07-20); one player calls it useless (P644) | not found where |
 | Tennis racket | joke weapon | cave (P282) |
-| Cannibals' clubs | can be picked up and used | from the dead (news, 2014-10-08) |
+| Cannibals' clubs | can be picked up and used; slow, block very well; for one player the strongest weapon of all (N367; N536 praises block and damage); cannot be upgraded (P254) | from the dead (news, 2014-10-08) |
 | Chainsaw | trees fast, needs fuel; loud | near sinkhole |
-| Modern bow, crossbow | long range | caves |
+| Modern bow, crossbow; modern arrows, stronger, lie in caves and yellow crates (news, 2017-12-15; P627, P640) | long range | caves |
 | Flintlock pistol | strongest shot (P627, P833); found in parts | hidden boxes, blown open; eight old photos show where (news, 2016-11-03); one photo could not be picked up and one not found by P371 |
 | Flare gun, flares | light, signal, fire | front of the plane, boxes |
 | Dynamite | trees, rock, enemies | village, caves |
@@ -142,14 +142,14 @@ Mushroom jokes and pills as snacks: medicine is fine; a joke about getting high 
 | Pot | boil water, stew | villages, yacht |
 | Cassette player, tapes | music, energy | yacht, caves |
 | Camcorder, 6 tapes | clues | world (news, 2017-07-20) |
-| Passenger list | a list of fellow travellers; each body found is ticked off; how many there are is not found | plane (P276; news, 2015-11-24) |
+| Passenger list | a list of fellow travellers; each body found is ticked off; at least 43 (news, 2017-10-06) | plane (P276; news, 2015-11-24) |
 | Pedometer | steps, temperature | on a dead body (P49) |
 | Timmy's drawings | clues, wall decoration | caves (news, 2016-04-06) |
 | Parts of Timmy's toy robot | arms, legs, body can be put together again (news); the same parts come back after being taken (P371, N458) | caves |
 | Red paint | see 01 | caves with red drawings |
 | Keycards | first: laboratory. Second, from Megan: door to the tunnel, and by P339 also the locked cabin of the yacht | see 01 |
 | Artifact | blue drives enemies off, red draws them (P627); must rest between uses, too weak for some (P472) | behind the yacht's door comes the key (P326: a cave in the snow mountain holds the item; P339: it lies on the yacht). One player found the cabin empty (N722) |
-| Clothes | five outfits can be carried besides the one worn: bathrobe, pilot, suit, tennis, old suit, warm suit, others by chance | P640 |
+| Clothes | five outfits can be carried besides the one worn: bathrobe (keycard cave), pilot (front of the plane), suit (beside the helicopter in the sinkhole), tennis (a cave of the sinkhole), old suit (sea cave, or by chance in clothes boxes); besides these the warm suit and others by chance | P640 |
 | Snacks, soda, booze, medicine, coins, cash, cloth, rope, watches, circuit boards, tape, tooth, feather | raw material | suitcases, camps |
 
 ## Recipes
@@ -161,6 +161,7 @@ Put the things on the mat in the bag; a gear shows what is missing.
 | Rope | 5 to 8 cloth, by version | P282, P253 |
 | Weak spear | 2 sticks | P282 |
 | Upgraded spear | weak spear, 2 cloth, 3 bones | P282, P253 |
+| Incendiary spear | parts not found | news, 2016-03-08 |
 | Stone axe | stick, stone, rope | news, 2014-10-08; P253 adds cloth |
 | Club | stick, skull | P282 |
 | Bow | stick, cloth, rope | news; P596 names tape for the rope |
@@ -204,9 +205,9 @@ Stews, two examples by the makers: lizard with mushroom gives energy and fills; 
 | Group | Buildings named in the sources |
 |---|---|
 | Sleep and save | leaf shelter (one day of life, P345), hunting shelter, small log cabin (about 84 logs), alpine cabin, tree house, chalet tree house, beds, houseboat (no saving on it by P253) |
-| Fire | small fire, standing fire, stone fire pit, bonfire, fireplace (decoration only, N605) |
+| Fire | small fire, standing fire, stone fire pit, bonfire, fireplace (decoration only, N605, N955). Small fire and bonfire burn out, the stone pit does not; only the bonfire can really be fed, to burn longer and brighter (P627) |
 | Water and food | rain collector (4 sticks, 1 shell), drying rack, garden, wall planter, custom garden, fish trap, rabbit trap, rabbit cage, bird house (1 log, 4 sticks, 10 feathers a time) |
-| Store | log, stick, stone, bone and arrow holders, movable log holder, weapon rack, skin rack, shelves for snacks, medicine, bombs; armour dummy; log sled (12) |
+| Store | log, stick, stone, bone and arrow holders, movable log holder, weapon rack, skin rack, shelves for snacks, medicine, bombs; armour dummy; log sled (12). There is no general chest, see "Storing" below |
 | Own design | foundation, wall, defensive wall with gate, floor, roof, stairs, stick, bone and rock fence, bridge, path, rock path, rope, dock, side platform on cliffs, tree platform (14 logs), hole cutter |
 | Defence | spike barrier, noose trap, trip wire bomb, a trap called "happy birthday" (perhaps the same, guess), spiked wall trap, leaf fire trap, burning bottle trap, rock fall from trees, catapult that throws almost anything |
 | Fear | arm, head and rain effigies, freely built effigy |
@@ -216,6 +217,42 @@ Stews, two examples by the makers: lizard with mushroom gives energy and fills; 
 | After the peaceful ending | some decorative buildings (news, 2018-12-10); one player speaks of a coffee machine (N817) |
 
 Sources: news 2014-06 to 2018-12, P282, P253, P627, P640. Sizes and amounts of most buildings are not found.
+
+### Storing
+
+**There is no chest that takes everything**, neither to build nor to find. Each store takes only its own kind. Twelve of the 1,000 negative reviews complain of this (list S01 in 12), and it is a main reason why a base seems useless (09-3).
+
+| Store | Takes | How much | Source |
+|---|---|---|---|
+| Log holder, stone holder | logs; stones | a second form of each, chosen with R, takes double; plain number not found | news, 2016-08-18 |
+| Log sled | logs, also up to three bodies | 12 logs | news, 2018-01-19; P596; P145 |
+| Stick holder | sticks | 20 | news, 2014-08-08 |
+| Bone basket, arrow basket | bones; arrows | not found | news, 2015-12-22, 2015-11-24 |
+| Snack or medicine cupboard | food, drink, booze, medicine; both kinds in either since November 2016 | 12 things | N837, N545, N752; news, 2016-11-03 |
+| Drying rack | meat, fish, arms and legs | not found | news, 2014-10-08, 2015-05-01 |
+| Skin rack | skins of lizard, deer and rabbit | not found | news, 2016-08-04 |
+| Armour dummy | armour of any kind | one suit (guess, from the word mannequin) | news, 2016-08-18 |
+| Weapon rack, weapon holder, bomb shelf | weapons; explosives | not found | news, 2015-02-11, 2017-09-22 |
+
+- **Nowhere to put:** circuit boards (N752), rope, small stones, plants (N545), clothes (P371). N560 (2021) says so of lizard skins too, but the skin rack above takes them.
+- **Nothing can be laid down.** A thing that is too much stays where it was found, and what is in the bag stays in the bag until it is used, eaten or stored (N463, N464, N560, N964).
+- **When a store is smashed** the goods of a cupboard are gone with it (N752); a weapon rack drops its weapons (news, 2017-06-08). One player says that cannibals go for the cupboards first (N752).
+- What the bag itself holds stands in 03, "Raw materials".
+
+### Gardens and cages
+
+| Step | Rule | Source |
+|---|---|---|
+| Seeds | come by chance when herbs and berries are picked. The chance is disputed: N682 cut well over 100 marigolds without one, and got one from four aloes | P254, P282, N682 |
+| Bed | wall planter, or a custom garden of any size: the bigger, the more places | news, 2017-07-06 |
+| Choosing | R changes the kind of seed | news, 2016-03-08, 2017-03-23 |
+| Growing | in small steps with time; "leaving plants for awhile before harvesting is a good idea". Hours or days: not found | news, 2015-10-23 |
+| What grows | N773 counts three kinds, the makers name herbs, berries and, only in beds built in caves, mushrooms; there is an award for all kinds | N773; news, 2017-09-08; achievement "Green Thumb" |
+| Danger | cannibals trample beds on the ground; players put them on a platform or a rock | P674, N306 |
+| Yield | disputed: P436 got seeds back and hardly needed other food; N682 got none back; N773 calls it nearly useless | as named |
+| Cage | a rabbit caught alive goes in; rabbits breed since February 2017, slowly, one in some hours | P253; news, 2017-02-01; N773 |
+
+Best advice of players: blueberries, because they feed and quench and do not spoil in the pouch (P596).
 
 ## Achievements
 
@@ -250,4 +287,4 @@ Sources: news 2014-06 to 2018-12, P282, P253, P627, P640. Sizes and amounts of m
 | Handyman | repair a shelter | 9.3 |
 | Longest Wall | a very long wall | 6.4 |
 
-Named only in reviews, without share: "worst father", 100 days without finishing (P746, N871, P782); 50,000 steps with the pedometer (N361); 1,000 trees (N715); "splitter", kill with a stone (N983). The other 15 are not found.
+Named only in reviews, without share: "worst father", 100 days without finishing (P746, N871, P782); 50,000 steps with the pedometer (N361); 1,000 trees (N715); "splitter", kill with a stone (N983). The makers name one more, for finding the missing passengers (news, 2017-10-06). The other 14 are not found.

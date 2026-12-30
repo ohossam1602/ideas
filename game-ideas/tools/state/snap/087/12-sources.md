@@ -27,7 +27,7 @@ The network here refuses all outside pages. Ten searches were made on 2026-12-29
 | 4 Saves | twinfinite.net/guides/forest-save-game-file-location/; steamdb.info/app/242760/ufs | not used |
 | 5 Age rating | esrb.org/ratings/10034942/the-forest/ | a rating page exists, the letter is not in the title |
 | 6 Review marks | legacy.prod.metacritic.com/game/pc/the-forest-2014/critic-reviews; legacy.prod.metacritic.com/game/playstation-4/the-forest/critic-reviews; opencritic.com/game/6029/the-forest | not used |
-| 7 Music | rawg.io/creators/gabe-castro; mobygames.com/company/22108/endnight-games-ltd/; tunefind.com/game/the-forest-2018; gabecastro.bandcamp.com/community; pcgamer.com/au/the-forest-early-look-scavenging-and-survival-in-a-land-of-clever-cannibals | the name searched for appears, but no title says that this person wrote the music; so "not found" in 06 |
+| 7 Music | rawg.io/creators/gabe-castro; mobygames.com/company/22108/endnight-games-ltd/; tunefind.com/game/the-forest-2018; gabecastro.bandcamp.com/community; pcgamer.com/au/the-forest-early-look-scavenging-and-survival-in-a-land-of-clever-cannibals | the name searched for appears, but no title says that this person wrote the music; so only a guess in 06 |
 | 8 Caves | exputer.com/guides/the-forest-cave-locations/; pindrop.gg/the-forest/caves; pindrop.gg/the-forest/key-items; pindrop.gg/the-forest/guides/weapons-and-gear-locations; zap-hosting.com/en/tools/the-forest/map?cat=item; gamevoyagers.com/the-forest-all-cave-locations-item-guide | maps exist; good places to check 02 from another computer |
 | 9 Third game | gematsu.com/2025/12/forest-3-announced; gamingbolt.com/forest-3-announced-by-endnight-games-apparently-set-on-an-alien-world; gamesradar.com/games/forest-3-guide; vgchartz.com/article/466556/endnight-games-announces-forest-3/ | "Forest 3 Announced by Endnight Games, Apparently Set on An Alien World"; used in 00 |
 | 10 Ending | escapistmagazine.com/what-happened-at-the-end-of-the-forest/; looper.com/354226/the-forest-ending-explained/; thecinemaholic.com/the-forest-ending | not used; the endings in 05 rest on players' accounts |
@@ -84,12 +84,16 @@ The full patterns with all languages follow below the table.
 | L12 | sound and music | positive | 146 of 987 | 19 of 20 speak of it | sound, audio, music |
 | L13 | dark humour: eating cannibals, forgetting the son | positive | 161 of 987 | 11 of 20 | eat cannibals, forgot son, Timmy |
 | L14 | memories, played over years | positive | 49 of 987 | 9 of 20 | memories, childhood, years later |
+| S01 | no store for everything | negative | 18 of 1000 | 12 of 18, all read | chest, storage, cabinet, cupboard |
 
 Shares by year (09-1, 09-2, 09-8, 09-17) use the same lists, split by the date of the review. Hours in 00 and 09 are the hours at the time of writing, as Steam gives them.
+
+List S01 (no chest that takes everything) was added in the first repair, 2026-12-29: 18 of 1,000 negative reviews hold one of its words, all 18 were read, 12 of them miss such a store (N45, N194, N540, N545, N560, N752, N758, N773, N778, N837, N941, N964). It was run with `gm reviews 087`, not with `count.py`.
 
 ### Full patterns
 
 ```
+S01  \bchests?\b|storage|cabinet|cupboard|\bbox(es)?\b[^.]{0,30}stor|stor\w+[^.]{0,30}box|储物|储存|шкаф|хранилищ|収納|창고|cofre|sandık
 D01  overwhelm(ed|ing (amount|number|horde))|relentless|(constant|endless|never.?ending|continu\w+|non-?stop)\w*( \w+){0,4} (attack|raid|enem|cannibal|mutant|wave|fight|harass)|(cannibal|mutant|enem|savage|native)\w*( \w+){0,6} (constantly|every (day|night|few|couple|time|\d+)|non-?stop|over and over|again and again|all the time|nonstop|keep (com|attack|spawn))|(野人|怪)\S{0,15}(骚扰|拆家|围|一波|一群|越来越多|刷新太)|(骚扰|一波)\S{0,8}(野人|怪)|(yamyam|yerli)\w*[^.]{0,30}(sürekli|durmadan|her (gün|gece)|bitm)|(caníbal|canibal)\S*[^.]{0,40}(toda|cada|sempre|siempre|a cada)|(Kannibal|Mutant)\w*[^.]{0,40}(ständig|dauernd|jede[nr]? (Tag|Nacht)|alle)|(식인종|원주민)[^.]{0,20}(계속|매일|끝없)|(каннибал|абориг|туземц|мутант|дикар)\w*[^.]{0,40}(кажд\w+ (день|ноч|\d)|бесконеч|постоянн|без конца)|swarm|constant(ly)? (attack|be(ing)? attacked|raid|harass)|(attack|raid|spawn)\w* (you )?(constantly|every (few|couple|\d+|day|night|single))|every (day|night) (you|they|the)|non-?stop (attack|enem)|too many (enem|cannibal|mutant)|endless(ly)? (spawn|wave|horde|enem)|infinite(ly)? spawn|spawn(s|ing)? (rate|too)|постоянн\w+ (напада|рейд|спавн|прихо|атак)|спавн\w* (бесконеч|постоян)|бесконечн\w+ (напад|туземц|абориг|каннибал|спавн|враг)|толп(ы|ами|а) (абориг|каннибал|туземц|мутант)|野人(太多|不停|一直|老|总是|无限|不断)|(不断|一直|无限|老是|总)\S{0,4}(刷|来|攻击)\S{0,4}野人|sürekli (saldır|gel|yamyam)|toda hora|o tempo todo|atacan? (constant|todo)|ständig (angegriff|Gegner|neue Gegner|spawn)
 D02  (no|little|isn.t (any|a|really)|zero|any real|not much) (real |actual )?(point|reason|need|purpose|incentive)( \w+){0,3} (build|base)|(build|base)\w*( \w+){0,5} (pointless|useless|worthless|unnecessary|waste of time|irrelevant|meaningless)|(pointless|useless|worthless)( \w+){0,5} (base|build)|(destroy|break|tear|wreck|smash|demolish)\w*( \w+){0,5} (base|house|wall|building|structure|cabin)|(строи|баз|постро|дом)\w*[^.]{0,40}(бессмысл|бесполез|не нужн|незачем|нет смысла|смысла нет)|(бессмысл|бесполез|нет смысла|смысл)[^.]{0,30}(строи|баз|постро)|(слома|снес|разруш|разнес)\w*[^.]{0,30}(баз|дом|постро)|(拆|毁)\S{0,4}(家|房|建筑|基地)|(建|造)\S{0,12}(没有?意义|没用|无用)|(base|ev|üs)\S*[^.]{0,30}(yıkı|gereksiz|yok edi|parçala)|(base|construir|construção)[^.]{0,40}(inútil|destru|não serve|no sirve)
 D03  \bcaves?\b[^.]{0,80}(dark|maze|confus|lost|boring|same|repetit|tedious|annoy|can.t see|too many|hate)|(dark|maze|confus|lost|boring|same|repetit|tedious|annoy|can.t see|too many|hate)[^.]{0,60}\bcaves?\b|the caves?\W{0,3}(simulator|instead)|called .{0,8}caves?|пещер\w*[^.]{0,60}(темн|скучн|однообраз|одинаков|лабиринт|душн|заблуд|ничего не вид)|(темн|скучн|однообраз|одинаков|лабиринт|душн|заблуд)[^.]{0,40}пещер|(洞|山洞|洞穴)\S{0,30}(黑|暗|迷路|一样|重复|无聊|恶心)|(黑|暗|迷路)\S{0,20}(洞)|mağara\w*[^.]{0,60}(karanlık|sıkıcı|kaybol|aynı)|cavern?as?[^.]{0,60}(escur|oscur|perd|igual|repetit|chat)|höhle\w*[^.]{0,60}(dunkel|langweil|gleich|verwinkel)|동굴[^.]{0,30}(어두|안보|똑같|길)
@@ -149,10 +153,17 @@ Raft  \braft\b
 
 | Matter | Accounts | What the manual does |
 |---|---|---|
-| Day of the worm | "past day 20" (P477), about 30 (P598), 40 (N291) | gives all three |
+| Day of the worm | about 30 (P598), 40 (N291), only after the ending (P627, P628); "past day 20" in P477 names no worm | gives all three |
 | Number of cannibals' attacks | constant for many (N138, N875); one saw none for over 20 days (N275) | explains by place, size of base and version (guess) |
 | Size of the team | 4 at the start (P773, P949, N276); 2, later 15 to 17 (P107) | gives both |
 | Whether effigies help | they frighten (news); they draw (N635, N786) | gives both |
+| Enemies in peaceful mode | in the caves (P456, P493); none but the boss (N965) | gives both |
+| Changing the difficulty | not possible after the start (P722, N686); by typed console yes (P493) | gives both |
+| Whether sleepers are attacked | no (N357, 2018; N965, 2026); in early versions yes (P37, 2014; P119, 2015) | takes the later ones as the rule |
+| What a garden yields | plenty, seeds come back (P436); nothing comes back (N682); nearly useless (N773) | gives all three |
+| Joining a running game | not possible (N736, N905); in 2016 strangers came "anytime" (P139) | takes the later ones as the rule |
+| Damage between friends | cannot be switched off (N837); can (P674) | gives both |
+| Lizard skins | can be stored nowhere (N560); the makers built a skin rack for them (news, 2016-08-04) | follows the makers |
 | Boss | under a minute (P975); 30 tries (P432) | gives both |
 | Last scene of the shooting ending | before 2018 the boy turned into a monster (P337, P207); altered in January 2018 (P276) | describes both versions |
 | How the sparing ending looks | the photo is burnt (P339, P362, P425) or torn (P335); P949 lets the mutants vanish | first version told, second named, third left out because it stands alone |
@@ -166,11 +177,11 @@ One long review, P949, reads as if written by a machine. Its figures on money an
 | Matter | Looked where |
 |---|---|
 | Age rating | store page, search 5 |
-| Length of a day in minutes | reviews and posts, "minutes" near "day" and "night" |
-| 19 of 45 achievements with shares; 15 of them without any name | achievements page (cut), reviews |
+| Length of a day in minutes; length of the waiting time between two sleeps; time a plant needs | reviews and posts, "minutes" near "day" and "night" |
+| 19 of 45 achievements with shares; 14 of them without any name | achievements page (cut), reviews |
 | Which number belongs to which cave | reviews, posts |
-| Costs of most buildings; amounts for the warm suit, bone arrows, spear bag | reviews, posts |
-| Full list of gamepad buttons; the crouch key | reviews, posts, store page |
+| Costs of most buildings; amounts for the warm suit, bone arrows, incendiary spear, spear bag; how much most stores hold | reviews, posts |
+| Full list of gamepad buttons | reviews, posts, store page |
 | Composer of the music | reviews, posts, search 7 |
 | Text of any press review | search 2 and 6 |
 | Official names of most caves, of the doctor's first name beyond players' accounts | reviews |

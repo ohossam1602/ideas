@@ -35,8 +35,8 @@ How to read the sources in this manual: "N12" and "P34" are numbers of saved Ste
 |---|---|---|
 | Steam reviews | 659,084 positive, 30,920 negative: 96 % positive | Steam, 2026-12-25 |
 | Worst months | 85 % in June 2015, 87 % in July 2015, 88 % in October 2014 and October 2015 | Steam review history |
-| After release | 90 to 91 % from June to October 2018, 95 to 97 % from late 2019 to 2023, 93 to 94 % in 2026 | Steam review history |
-| Busiest month | December 2024, 17,839 reviews | Steam review history |
+| After release | 90 to 91 % from June to October 2018, 94 to 97 % from October 2019 to the end of 2025, 93 to 95 % in 2026 | Steam review history |
+| Busiest month | December 2024: 17,839 positive and 872 negative reviews, 18,711 together | Steam review history |
 | Metacritic, PC | 83 | Steam store, 2026-12-25 |
 | Copies sold | "5.3 million" stands in titles of two articles found by search; pages not opened; P949 names the same figure for the time of the full release | see 12 |
 | Achievements | 45 | Steam store; news, 2017-07-20 |
@@ -56,7 +56,7 @@ A passenger plane breaks up over a wooded peninsula, and a man painted red carri
 2. **Everything is done with the hands.** A tree is cut chip by chip and falls where it falls; the bag is a cloth with the real things lying on it; the building plans are pages of a book (P773, P870). See 04 and 07.
 3. **Two games in one map.** Sunny woodland on top, black caves beneath. The makers named "Disney stuff" as the model for the day (quoted in P773).
 4. **Horror alone, comedy together.** The most repeated joke of all reviews: one is afraid of the cannibals, two fight them, three eat them, four are the cannibals (P544, P586, P773).
-5. **A story without a teller.** No quest log worth the name, no dialogue; drawings, tapes, photos and rooms tell it (P362, P763, P949).
+5. **A story without a teller.** No quest log worth the name, next to no spoken words; drawings, tapes, photos and rooms tell it (P362, P763, P949).
 
 ## The loops
 

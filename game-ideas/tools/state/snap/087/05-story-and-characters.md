@@ -1,6 +1,6 @@
 # The Forest: story and characters
 
-**Full spoilers.** The game has no dialogue and hardly any written story. What follows is put together from players' accounts, each cited. The facts seen by several players are given first; what is only one reader's reading is marked "reading".
+**Full spoilers.** The game has next to no spoken words (a line of the flight attendant: news, 2017-03-27; some dialogue in the end scene since November 2017: news, 2017-11-18) and hardly any written story. What follows is put together from players' accounts, each cited. The facts seen by several players are given first; what is only one reader's reading is marked "reading".
 
 ## World
 
@@ -38,13 +38,13 @@ Where the readings part: some let the mutants stem from the company's tests alon
 
 ### Ending one: shoot
 
-The machine fires, the plane falls. Black; "One year later". A television studio, seen without voices, only with music. Father and son are guests, he has written a book. The host challenges him to cut wood; he has the axe from the wood with him. Timmy falls and shakes. The father takes him in his arms; since January 2018 the boy grows calm and opens his eyes (P216, P276). In the version since then a last picture follows: Timmy years later, alone in a dark room with bottles and pills, hand trembling (P339). The names run, creative mode opens, back to the menu. Your save starts before the door again. It is a circle: you have done to another father what was done to you (P337, P718).
+The machine fires, the plane falls. Black; the words "One years later", spelt like this by P216. A television studio, in January 2017 seen without voices, only with music (P216); in November 2017 the makers added "some new dialogue for the end game cutscene" (news, 2017-11-18), what is said is not found. Father and son are guests, he has written a book. The host challenges him to cut wood; he has the axe from the wood with him. Timmy falls and shakes. The father takes him in his arms; since January 2018 the boy grows calm and opens his eyes (P216, P276). In the version since then a last picture follows: Timmy years later, alone in a dark room with bottles and pills, hand trembling (P339). The names run, creative mode opens, back to the menu. Your save starts before the door again. It is a circle: you have done to another father what was done to you (P337, P718).
 
 Before that, in 2016 and 2017, the boy simply turned into a creature like Megan, and the film ended (P337, P339, P207).
 
 ### Ending two: shut down
 
-A second panel, half hidden to the right (P326). You switch the machine off, walk out into the snow, look up at the plane flying on, take out Timmy's photograph and burn it with the lighter (P362, P425, P339; P335 remembers it as torn). No names, no award; the game goes on (N458, N643). By P328 there is a hidden scene if you then fire the flare gun at the plane that you spared.
+A second panel, half hidden to the right (P326). You switch the machine off, walk out into the snow, look up at the plane flying on, take out Timmy's photograph and burn it with the lighter (P362, P425, P339; P335 remembers it as torn). No names, no award; the game goes on (N458, N643). This ending came only with version 1.0 (news, 2018-04-30). By P328 there is a hidden scene if you then fire the flare gun at the plane that you spared.
 
 Which one counts: only one ending is taken up by the follow-up (P934), and players read it as the first (P674, P718, P763).
 
