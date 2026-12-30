@@ -22,7 +22,7 @@ The aim is not a copy. We take the proven feeling (an evening of friendly meanne
 | Rolling a die | dice game, and a zero is no fun (09-5) | the **spring**: every puppet has a clockwork in its back and chooses how far to wind it (improvement 1) |
 | The present with random contents, pure luck | works like a lottery box (09-15) | three open parcels, one may be taken; the rest stays for the next |
 | Shell game with three chests | the trick of street gamblers | the chest wanders in sight of all, and whoever pays attention knows where |
-| Mages, pentagram, brooms, summoning staff, trapped souls | magic and rites | machines, weather, animals, steam |
+| Mages, pentagram, brooms, summoning staff, trapped souls, the little reaper on the spaces | magic and rites | machines, weather, animals, steam |
 | Shaming the last one in a cage | bitter after two hours (09-18) | the last one works the confetti cannon |
 | Items that end two hours of work without an answer (swap) | 09-15 | see improvement 5 |
 | Vehicles with their own steering | 09-2 | see improvement 6 |
@@ -112,12 +112,13 @@ Every fifth round all must work together: carry the piano upstairs, hold the sto
 - **Best use: the phone as controller.** The board runs on television or computer; guests read a code and play with their phones, without buying (09-19). Secret choices (improvement 2) fit perfectly, since each has a private screen. This solves the trouble with controllers, too (09-2).
 - **As a game of its own:** upright, two to four players, twenty minutes. Because all choose at the same time, rounds can also be spread over a day.
 - **Group games:** only those with one thumb: tap, hold, drag, tilt. Shooting over the shoulder stays on the PC. Eight figures on a small screen are too many; split into two tables of four.
-- **Load:** simple shapes and one light per room run on weak devices; the original already gets by with very old hardware (00).
+- **Load:** simple shapes and one light per room can run on weak devices; the original asks for little on paper (00), but 20 of 999 complain of jerky pictures (09-21), so we test on a cheap phone from the first week.
 
 ## On PC
 
 - Television distance first: big text, everything with a controller, eight controllers recognised without a menu, a new one joins by pressing any button.
 - Mouse and keyboard equal in every group game, tested against controllers.
+- A steady picture on an office laptop before anything prettier is added (answers 09-21).
 - Split screen only where needed; the board always whole.
 - Guests over the net with one bought copy, with their phones or the keyboard.
 - Building tools and a list of house rules.

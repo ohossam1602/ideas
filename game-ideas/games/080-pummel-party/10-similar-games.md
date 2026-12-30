@@ -6,7 +6,7 @@ What stands here about other games comes from the reviewers of Pummel Party, who
 
 - **Named:** in 135 negative and 183 positive reviews (raw count), by far the measure of everything.
 - **Alike:** die, board, goal that moves, one minigame per round, last prizes at the end.
-- **Pummel Party does better:** weapons and health, direct revenge (P48, P755); order decided anew every round (P574); eight players; own boards and rules; online with friends; shooting and first-person games one can't find there (N244, P755); no artificial help for the last (P226, P776).
+- **Pummel Party does better:** weapons and health, direct revenge (P48, P755); order decided anew every round (P574); eight players; own boards and rules; online with friends; shooting and first-person games one can't find there (N244, P755); no artificial help for the last (P226), less luck (P776).
 - **Pummel Party does worse:** sound, voices, music, celebration (N7, N448, N521, N500); steering (P755); help for the weak (N196); themes that give a match a reason (N500); boss fights and a feeling of working towards something (N373); explanations when an event starts (N30).
 - **Learn:** P657 sees the core of the difference: there the plans aim at the prize, here at hurting. Polish makes the ordinary moments pleasant; without it only the attacks are left.
 
@@ -20,10 +20,10 @@ What stands here about other games comes from the reviewers of Pummel Party, who
 
 ### 3. Crash Bash
 
-- **Named:** 6 negative, 3 positive, as a childhood memory.
+- **Named:** 7 negative (N24, N26, N247, N274, N521, N894, N968), 3 positive (P56, P561 and P550, which reads machine-written), mostly as a childhood memory.
 - **Alike:** short fights of four in an arena.
 - **Better:** a board around it, many more players and online play (P56, P561 are reminded of it with pleasure).
-- **Worse:** its computer players were smarter twenty years earlier, says N247; the quality was better (N274).
+- **Worse:** its computer players were smarter twenty years earlier, says N247; the quality was better (N274); N26 wants its games as a model, because they rest more on skill.
 - **Learn:** few arenas, but each with exact control, stay in the mind for twenty years.
 
 ### 4. Fusion Frenzy
@@ -36,9 +36,9 @@ What stands here about other games comes from the reviewers of Pummel Party, who
 
 ### 5. 100% Orange Juice
 
-- **Named:** once each way.
+- **Named:** 1 negative, 2 positive (N76, P48, P181).
 - **Alike:** digital board game with dice and fighting.
-- **Better:** has minigames and blood, no pile of paid add-ons (P48).
+- **Better:** has minigames and blood, no pile of paid add-ons (P48); the minigames balance luck and skill, and one doesn't lose all stars at one blow as there (P181).
 - **Worse:** N76 praises the other because the moving on the board itself is interesting there and no minigame interrupts.
 - **Learn:** the board turn must be worth something on its own, with risks one can weigh.
 
@@ -72,7 +72,7 @@ What stands here about other games comes from the reviewers of Pummel Party, who
 - **Alike:** islands and boards with minigames.
 - **Better:** many choices for length, games and figures (P296).
 - **Worse:** N187, who usually likes such games, finds the steering bad here.
-- **Learn:** it entertained families without any violence. The kind doesn't need blood.
+- **Learn:** P296 names blood as the great difference between the two. So the kind can do without it.
 
 ### 10. Monopoly and the Asian board game family around "the rich man"
 
@@ -94,8 +94,8 @@ What stands here about other games comes from the reviewers of Pummel Party, who
 
 - **Named:** N24, N216, N358, N582, N984, P299, P606, P683.
 - **Alike:** stumbling figures, quarrels, laughter.
-- **Better:** much more variety and a goal for the evening (P683, P606).
-- **Worse:** N24 and N216 laugh more there; N984 finds the figures of the others more distinctive.
+- **Better:** P606 finds it many times stronger than Party Animals for its price and size; P683 counts it among the best of the kind because of the board and the dozens of minigames.
+- **Worse:** N216 laughs more there, N24 finds them much better; N984 finds the figures of the others more distinctive.
 - **Learn:** a figure that is funny merely by the way it walks makes every pause amusing.
 
 ### 13. Overcooked
@@ -103,7 +103,7 @@ What stands here about other games comes from the reviewers of Pummel Party, who
 - **Named:** N131, N984, P96.
 - **Alike:** parties at one screen.
 - **Better:** P96 got tired of it after a few rounds and stayed with Pummel Party.
-- **Worse:** steering and looks are praised there (N131, N984).
+- **Worse:** N984 finds its look much better. N131 uses the name only as a unit for how far Pummel Party lies behind the great model.
 - **Learn:** one team game among the minigames would do good after so much quarrel. See 11.
 
 ## What the comparison shows

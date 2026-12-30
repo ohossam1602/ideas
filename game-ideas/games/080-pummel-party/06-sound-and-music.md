@@ -42,7 +42,7 @@ The best list is by P488, who likes the game. It and others together:
 
 "There's a remarkable feeling of sounds missing, and the whole thing feels a little bit cheap as a result." (N521)
 
-A sound designer among the reviewers calls the mix bad and the music uninteresting (N330). N132 finds the sounds that are there repetitive and irritating after a few hours.
+A sound designer among the reviewers calls the mix bad and the music uninteresting (N330). N132 finds the sounds that are there repetitive and irritating after a few hours, N448 recognises a handful of much used stock sounds, N701 is bothered by gory noises at every turn, and N456 finds the weapons without force, like a game played on mute.
 
 ## What the makers changed
 
@@ -56,7 +56,7 @@ Not one patch note in our list speaks of new music or of a general work on sound
 
 ## Languages
 
-The shop page marks all eleven languages as fully spoken. As players hear no voices (N249, N942, P483), this must mean the texts. The translation is criticised: a Spanish condition says the contrary of what is meant (N374), Chinese reads like a machine (N156, N656), Animal Arithmetic stayed English for the Chinese (N472, P371), and the Fire Cape became one that shoots (N173).
+The shop page marks all eleven languages as fully spoken. As players hear no voices (N249, N500, N942), this must mean the texts. The translation is criticised: a Spanish condition says the contrary of what is meant (N374), Chinese reads like a machine (N156, N656), Animal Arithmetic stayed English for the Chinese (N472, P371), and the Fire Cape became one that shoots (N173).
 
 ## What to learn
 

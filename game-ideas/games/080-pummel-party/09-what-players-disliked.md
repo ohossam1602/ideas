@@ -26,8 +26,8 @@ So connection and repetition got better, controls and waiting never did.
 ### 1. Bugs
 
 - **What exactly:** turns skipped or never handed on, figures stuck, minigames where one player can't take part, freezing with certain items, crashes. Examples: the fifth player in Fractured Faces and the hidden list in Memory Menu, both open for a year and more (02).
-- **How often:** 130 of 999 in negative reviews, the most frequent complaint; the word also falls in 45 of 997 positive ones (raw).
-- **Why:** in a match of two hours one error ruins the evening of eight people. And known errors stayed: N184 came back twice in over a year and found the same two.
+- **How often:** 130 of 999 in negative reviews, the most frequent of our counted complaints; the word also falls in 45 of 997 positive ones (raw).
+- **Why:** in a match of two hours one error ruins the evening of eight people. And known errors stayed: N184 added to the review four times in more than a year, and the same two were still there.
 - **Quotes:** "There's been a game-breaking bug in their picnic minigame since it came out over a month ago." (N184)
 - **State:** much was mended in 2023 and 2024 (news); in 2026 only 2 % still name bugs.
 - **For a new game:** test each minigame with 2, 3, 5 and 8 players and with a guest instead of the host. Let the host skip a broken minigame.
@@ -44,7 +44,7 @@ So connection and repetition got better, controls and waiting never did.
 
 - **What exactly:** too easy (all tie for first), too confusing, mere clicking, copied, without an end, arbitrary points.
 - **How often:** 69 of 999 call them bad, dull or badly made in general. On the other side stand 80 of 997 who praise them (08, point 3).
-- **Why:** quantity went first. Many groups switch off the majority (N315, N220, P676).
+- **Why:** quantity went first (own judgement). N315's group switches off the majority, others the worst ones (N220, P676).
 - **Quotes:** "Few are great, like the tank one but eh..." (N220). "The minigames are a mixed bag." (N323)
 - **For a new game:** twenty good ones beat fifty-four. Ask after each one, thumbs up or down, and throw out the worst.
 
@@ -79,7 +79,7 @@ So connection and repetition got better, controls and waiting never did.
 
 - **What exactly:** long animations, long thinking of others, seven turns until one's own, matches of two to five hours.
 - **How often:** 44 of 999.
-- **Why:** for one player a round is half a minute of doing and up to ten minutes of looking (N294, N462). Nothing on the board concerns him meanwhile.
+- **Why:** with eight people a round takes at least ten minutes (N294), and one's own part is over in seconds: N462 counts ten minutes of waiting for five seconds of play. Nothing on the board concerns him meanwhile.
 - **Quotes:** "This game is a waiting game, u wait 10 minutes to play" (N462). "Matches are an absolute slog to get through, with lengthy and slow animations" (N212)
 - **Against it:** P108 loves the pause for talking. P349 and P879 speed up the board in the settings and advise everybody to do the same.
 - **For a new game:** all plan and roll at the same time; watchers get something to do.
@@ -143,8 +143,8 @@ So connection and repetition got better, controls and waiting never did.
 
 ### 15. The present box and the swap portal
 
-- **What exactly:** a present can take one to the goal, or lock one up for rounds. The portal takes away in one second what somebody walked for ten rounds.
-- **How often:** 14 of 999 on presents. Portal: at least seven in our reading (N2, N5, N38, N151, N675, N767, N978); P93 and P97 switch such things off, too.
+- **What exactly:** a present can take one to the goal, or lock one up for rounds. The portal takes away in one move what somebody has walked for several rounds.
+- **How often:** 14 of 999 on presents. Portal: at least six in our reading find it too strong (N2, N5, N151, N675, N767, N978), N38 only too slow to watch; P93 and P97 advise to switch it off, too.
 - **Why:** the victim could have done nothing against it; the winner did nothing for it.
 - **Quotes:** "The warps/present boxes completely break any balancing this game might've had." (N767)
 - **For a new game:** strong things need a warning and an answer: one turn of announcement, one way to defend.
@@ -152,7 +152,7 @@ So connection and repetition got better, controls and waiting never did.
 ### 16. The awards at the end
 
 - **What exactly:** the first loses at the last moment because of a prize for something he didn't watch.
-- **How often:** 12 of 999.
+- **How often:** 11 of 999.
 - **Why:** nobody sees during the match how the race for the prizes stands. Two of the three standard awards go to the strong anyway.
 - **Quotes:** "came 1st but lost after a 2 and a half hour game because after the game u get trophies for most damage dealt and most minigame wins im so mad" (N296)
 - **For a new game:** show the state of the race all the time, and let one award go to the unlucky.
@@ -174,8 +174,8 @@ So connection and repetition got better, controls and waiting never did.
 
 ### 19. Remote play and other machines
 
-- **What exactly:** the shop promises playing together over the net with one copy; many get it to run badly or not at all. No play between PC and consoles.
-- **How often:** 5 of 999 on remote play (N238, N295, N329, N678, N903), 2 on consoles (N693, N741), also P764.
+- **What exactly:** the shop promises playing together over the net with one copy; some get it to run badly or not at all, for others it works, with controllers (P119, P205, P212, P239, P267, P331, P442). No play between PC and consoles.
+- **How often:** 7 of 999 on remote play (N102, N140, N238, N295, N329, N678, N903), 2 on consoles (N693, N741), also P764.
 - **Quotes:** "Unfortunately, Pummel Party restricts multiplayer sessions to the same platform, making it difficult to enjoy with friends who have different consoles." (N693)
 - **Why:** one friend without the right machine keeps the whole group from buying.
 - **For a new game:** guests on their phones (11).
@@ -188,12 +188,22 @@ So connection and repetition got better, controls and waiting never did.
 - **Why:** the host's computer decides everything; first-person views come without warning.
 - **For a new game:** the server rolls the dice; calm cameras, no wide angle.
 
+### 21. Jerky pictures and heavy load
+
+- **What exactly:** low or jumping frames, hot graphics card, long loading, crashes under load, although the game looks simple and asks for little on paper.
+- **How often:** 20 of 999 (list in 12); the other side, good running on weak machines, stands in 08, point 11. By dates and machines: 04.
+- **Why:** nobody knows the cause; the players call it bad optimisation (N114, N222, N881). It hurts most in games of reaction, and one stuck machine holds up or throws out the whole group (N553, N834).
+- **Quotes:** "this game can be very laggy even on high end systems" (N222)
+- **For a new game:** a fixed picture rate on a cheap laptop is a condition for every minigame before it goes in; the first start picks the right settings by itself.
+
 ## Updates that made things worse
 
 - **December 2020 to early 2022:** after the winter update Fractured Faces, Memory Menu and Rockin Rhythm were broken for part of the players; N333 says the game was patched into being worse. The share of negative reviews that name bugs was highest in 2021.
-- **April 2021:** the Twitch board; characters flew about, in P334's words the new board was very buggy.
+- **April 2021:** the Twitch board; in June 2021 characters flew about there and things fell into nothing, writes P334, who calls the board very buggy; N356 finds in July that much is broken especially since that update.
 - **December 2022:** with the workshop came trouble with several controllers in the lobby (N509) and players waiting endlessly for downloads (news 2023-04-06).
 - **July 2024:** old saves no longer worked (news, P707).
+- **October 2020:** N231 regrets that the steering of some minigames was changed afterwards.
+- **November 2024:** N744 can't connect any more since an update.
 - **2025:** N840 says controllers used to work without setting up and no longer do.
 - **Spooky Spikes** was made easier, and N954 mourns the fear.
 

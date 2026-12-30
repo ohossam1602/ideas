@@ -23,7 +23,7 @@ Everything here was seen in our 38 pictures; the file names stand with each stat
 
 - One body for all: a sewn puppet with a big round belly, short legs, visible stitches around the hips and small rips like a rag doll (008, 026-results-four-players-tie.jpg).
 - The whole body is in the player's colour; the head is the hat. So one recognises a friend by head and colour, even far away (034, 032-awards-team-winners.jpg).
-- Faces hardly move. Feeling is shown by the pose: arms up for the first, hanging head for the last (026, 030-results-three-players-english.jpg).
+- No face shows a feeling in our still pictures; whether faces move in the game can't be seen there. Feeling is shown by the pose: arms up for the first, hanging head for the last (026, 030-results-three-players-english.jpg).
 - Blood is red, plentiful and cartoonish, puddles stay on the ground (012, 037-throne-room-brawl.jpg). It can be switched off (P221, P205, P574).
 
 ## Colours and what they mean
@@ -49,12 +49,41 @@ The rocket leaves a fireball, the giant laser a beam as wide as a street (004, 0
 ## What players say about the look
 
 - **Good:** in 43 of 997 positive reviews the look is praised or ticked as good in a list (word search for graphics, style and visuals in the main languages, hits checked by their surroundings). P226 likes the style, P560 calls it charming, P329 cute, P917 simple but bright and sweetly absurd.
-- **Bad:** in 17 of 999 negative reviews it is called ugly, cheap or without character: N76 finds no personality in it, N681 ugly angular surfaces, N732 so ugly that no friend wants to join, N576 sees bought parts. P679 likes the game and admits that the style isn't inviting.
-- **Hard to read:** 15 of 999 say they lose their own figure in the minigames (09, point 8). That is the one real art fault.
+- **Bad:** in 22 of 999 negative reviews it is called ugly, cheap or without character (list in 12): N76 finds no personality in it, N681 ugly angular surfaces, N732 so ugly that no friend wants to join, N576 sees bought parts. P679 likes the game and admits that the style isn't inviting.
+- **Hard to read:** 15 of 999 say they lose their own figure in the minigames (09, point 8). In our judgement that is the most harmful art fault.
+
+## Animation
+
+- **Seen in the pictures:** arms up or hanging head on the result screen (026, 030), a rider on the rocket (004), bodies lying about after the last brawl (037).
+- **Told by reviews and news:** figures jump against the die (P599), get stars over the head when stunned (N244), roll as limp dolls (P268), end as a stain of blood (P268). With the poison barrel head and hands swell up (news 2020-03-26). Since 25 September 2024 the rider tilts properly on the rocket (news).
+- **Praise:** P100 finds the animations really funny to watch, P209 good.
+- **Blame:** "Animations are slow and incredibly bare-bones" (N76); limp (N448); ugly and boxy (N132); the worst 3D animations and physics ever seen (N757); too few of their own (P139). Above all they take time: N38 waits for each swap, N148 reckons 10 to 20 minutes per match for the killer's walk, N212, N225 and N711 find moves and board events too slow, N580 sees even bots play their whole turn.
+- **For an artist:** a funny pose costs one second. Everything seen more than ten times a match has to be short or skippable.
+
+## Speed and technical quality
+
+| When | What was said | Source |
+|---|---|---|
+| Release | runs very smoothly (N1), very well on a strong computer (P10); but dropped frames (N11) and at least 15 crashes in two hours (N28, December 2018) | reviews |
+| 17 May 2019 | makers' own figures: 200 to 300 % more frames, loading 3 to 4 times faster, memory down from about 800 to 300 MB | news |
+| 2020 | under 10 frames with the processor at full load (N114); visible drops on a laptop (N197); "this game can be very laggy even on high end systems" (N222). On the other hand 30 to 50 frames on the winter board and mostly 60 in minigames at 720p on low settings, on a built-in Intel UHD 630 (P212) | reviews |
+| 2021 to 2022 | runs well on an old computer (P356), smoothly (P391), on nearly every one (P483); heavy in spite of its simple look (N312); a laptop for 500 dollars struggled (N500, who writes from memory of an earlier year) | reviews |
+| 2023 | stutters on an office laptop (N555), can't hold 60 frames (N517). A new loading screen ends the long freezing while a match loads (news 2023-09-13); a crash on the Steam Deck is mended (news 2023-08-30) | reviews; news |
+| 2024 to 2026 | less stutter with explosions and in the sand game (news 2024-08-01, 2024-08-14); crashes for N725 (August 2024); jerky walking and a very hot graphics card (N881, January 2026); no trouble for P973 (September 2026) | reviews; news |
+
+20 of 999 negative reviews complain of jerky frames, crashes from load or bad optimisation (list in 12). So "runs on everything" is true for many, not for all. The simple shapes don't explain the trouble; the reason isn't told anywhere.
+
+## What looks dated
+
+- No patch note in our list renews the look as a whole, only the interface (August 2023) and the lettering (August 2024).
+- N629 dates the graphics to the early 2000s, N219 the helicopter game to the 1990s, N786 compares the minigames with free browser games of twenty years ago.
+- N576 and N670 recognise bought parts, N786 calls the quality typical of games put together from such parts. Whether that is so isn't proven.
+- N984 (November 2026) finds the art far behind other small games with a similar style and less distinctive.
+- In the pictures it shows most in the grey shooting building (025, perhaps made by players) and in the bare walls and floors of some arenas; the boards with their coloured light (001, 003, 005) have aged well (own judgement).
 
 ## Not for ours
 
-The pentagram on the ground of Magma & Mages (013), wizards, witches' brooms and the dark summoning staff. Replacements in 11.
+The pentagram on the ground of Magma & Mages (013), wizards, witches' brooms, the dark summoning staff, trapped souls and the little reaper on the spaces. Replacements in 11.
 
 ## What an artist should take along
 
