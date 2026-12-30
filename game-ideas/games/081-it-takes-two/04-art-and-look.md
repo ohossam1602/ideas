@@ -71,7 +71,7 @@ P42 counts also a horizontal split at times. P434 looks at the other half less t
 - Speed: narrow light lines, sparks, slow motion in the mole chase (053, 056; P434).
 - Explosions of sap are round balls of fire with yellow drops (003).
 - Snow falls all the time in large flakes (025), dust floats in shed and stage light (021).
-- Story scenes have hand-animated faces; brows and lids carry the joke (002, 041).
+- In story scenes the faces do much: brows, lids and mouth carry the joke (002, 041); P68 praises the small movements of the doll faces.
 
 ## 7. How the look carries the mood
 | Chapter group | Look | Feeling |
@@ -95,7 +95,7 @@ P779 finds the early levels too dark; P989 and P755 love the width of clock and 
 | Faults | flicker and clipping (P655), missing tree and ground textures on one PC (N489), a ball tube that works only at 30 pictures a second (N539) | players |
 
 ## 9. What looks dated or weak today
-- **Real people:** Rose and the human parents look stiff and creepy to many (N688, N811, P68, P94), in contrast to the dolls. The film scenes in the house keep them short and mostly show Rose alone or from the side.
+- **Real people:** Rose and the human parents look stiff and creepy to many (N688, N811, P68, P94), in contrast to the dolls.
 - **Squirrel fur** (N698), muddy ground in the forest (P411).
 - **Flashing:** kaleidoscope and night club without warning or switch (N22, N77, N617, N985, P975).
 - **Depth:** jumps are sometimes hard to judge (P522, N632); figures get lost in busy pictures of clock and garden (N675).

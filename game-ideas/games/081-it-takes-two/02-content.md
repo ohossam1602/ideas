@@ -26,9 +26,9 @@ Level names seen in guides as search titles: Vacuum Tower, Underpass, Under Volt
 |---|---|---|---|---|
 | Waking up° | shelf and floor of the shed, light through the boards, pencils and jars as big as towers | bring four fuses or bulbs to the machine | running, jumping, levers for two, slides | P849, N693 (slide after the drill, first ten minutes) |
 | Way through the vacuum | hoses, dust, fans | reach the vacuum's room | flying through suction pipes: one aims the pipe, the other flies out; jumps over running fans | P499, P126, P419 |
-| **Boss: vacuum tower** | round arena | – | – | see bosses |
+| **Boss: vacuum tower** | not described | – | – | see bosses |
 | Under the shed | narrow places with sewage ditch, turning wheel, wires | restore the power | one doll is a living wire: touches both ends of the cable while the other runs to the next gap | P343, P499; "Under Voltage" (title only) |
-| Hammer and nails | workbench, planks with yellow paint, glass bottles | climb out | first pair of gifts | P322, P59, P297; 033 |
+| Hammer and nails | planks with yellow paint, glass bottles, wide gaps | climb out | first pair of gifts | P322, P59, P297; 033 |
 | **Boss: toolbox** | lid of the red metal box | – | – | see bosses |
 
 - Minigames here: Whack-a-Cody (030; P488), at least one more (a guide "The Shed chapter" exists, title only).
@@ -42,7 +42,7 @@ Level names seen in guides as search titles: Vacuum Tower, Underpass, Under Volt
 | Caught by squirrels | dark hollow with crates, bulbs, chalk board | get free | squirrels in human clothes lock them in a room with wasps, then use them against the nest | 022, 008; N238 |
 | Shooting range | painted wall with targets in a root cave | learn sap and match | first shooter part | 003 |
 | Test jar° | copper chamber with glass, four buttons | one is locked in, the other presses the buttons until the door opens | a riddle as black humour. **Not for ours** in this form | 028; N238, N918 |
-| Beetle ride | a big beetle promised nectar carries them to the nest | fly through the swarm | race on an animal; the beetle hits the nest and dies | N272, N601, N972; 038 |
+| Beetle ride | a big beetle promised nectar carries them to the nest | fly through the swarm | ride on an animal; the beetle hits the nest and dies | N272, N601, N972; 038 |
 | Wasp nest | halls of the nest, lit from inside | reach the queen | sticking and exploding whole crowds; one pair had to play this part three times because nothing was saved | P42, P599, N773; 007, 012 |
 | Glowing river | cave under the tree, black water, jellyfish as steps | cross | things that shine are safe steps; one player took 20 minutes | 034; P338 |
 | Raft | lid of a barrel | sail through mines | Cody motor and rudder, May shooter | P231 |
@@ -61,8 +61,8 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 | Space station | doors or portals that can be chosen in any order (P82), walls to walk on | open the way to the monkey | gravity boots and size belt | P82 (choosing doors), P42; Orange Portal Trial, second floor (title only) |
 | **Boss: space monkey** ("Moon Baboon", title only) | space station | – | – | see bosses |
 | Fall to earth | star streaks, blue planet | – | wonder scene | 056 |
-| Hopscotch | school things, giant desk, chalk; dark and cloudy side rooms | sums on numbered sheets, steps in the right order | two bodies solve a sum (8+5=13, 7+8) | 054; P82; Classroom Trials, Cloud Room and Demon Room (title only); clouds are beaten until they cry (P137) |
-| Kaleidoscope | all surfaces break into coloured mirrors | walk through | only a look; can't be skipped, harms sensitive players | N47, N77, N985, P293, P975 |
+| Hopscotch | school things, giant desk, chalk; dark and cloudy side rooms | do sums by standing on numbered sheets while a kitchen timer stands beside | two bodies solve a sum (8+5=13, 7+8) | 054; P82; Classroom Trials, Cloud Room and Demon Room (title only); clouds are beaten until they cry (P137) |
+| Kaleidoscope | all surfaces break into coloured mirrors | get through | nothing new to do, but everything flashes and shifts; can't be skipped, harms sensitive players | N47, N77, N985, P293, P975 |
 | Trains and dinosaur | toy railway, toy dinosaur | not found | – | achievements On Rails Experience and Snackosaurus; P15 (toy train); what must be done there: not found |
 | Bowling and building site° | building blocks, crane | the crane has to smash the houses to go on | – | N723 |
 | Pirates Ahoy | bath castle, barrel boat | get past toy ducks that must be shot, and the octopus | steering and shooting; pairs quarrel about left and right | N42, N181, N188, N420, P759 |
@@ -73,7 +73,8 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 | **Boss: king and queen** | in the dungeon part (place from the guide's title list, not sure) | – | – | P67; title only |
 | **The Queen: Cutie** | top of the castle, cake table, claw machine (title only) | catch her, bring her to the edge | – | see `05-story-and-characters.md` |
 
-- Toys that can be used: fidget spinners as flying wings (P293, P482, P87), magnetic drawing board with one black spot that can't be wiped off (P15, P402), printer and easel with paints (P724, P41, P15), ball pit (P87), plush pink cat with wings that shows its belly to be stroked (P137) and the little angel's tent (P662), sewn rabbit (036), figures of the two heroes of A Way Out in a crate (049; P522, P306).
+- Toys that can be used: fidget spinners as flying wings (P293, P482, P87), magnetic drawing board with one black spot that can't be wiped off (P15, P402), printer and easel with paints (P724, P41, P15), sewn rabbit (036), figures of the two heroes of A Way Out in a crate (049; P522, P306).
+- Named by players without a place, perhaps here: ball pit (P87), pink flying cats with wings that offer their bellies to be stroked (P137), the little angel's tent with a fluffy being to pet (P662).
 
 ### Chapter 4: Cuckoo Clock
 
@@ -81,7 +82,7 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 |---|---|---|---|---|
 | Gates of Time (title only) | clock town by night, wooden houses, canals, lamps; a free hub; the clock shows the real time of the computer | open the gate: left and right tower | time control and double; many toys | P306, P765, N560; 047 |
 | Towers | jumping on blocks in the colours of a dial; bridge to be raised by winding time back | set both dials | – | N560 |
-| Clockworks | gears, chains, falling floors | break a dome (title only) | exact timing of both | 004, 023 |
+| Clockworks | gears, chains | break a dome (title only) | – | 004, 023 |
 | **Boss: clockwork bull** | wooden round hall with stone figures | – | – | 050; title only |
 | Last stairs° | golden cog stairs to the clock face | reach the top | talk before the lit face | 011, 039 |
 
@@ -95,14 +96,14 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 |---|---|---|---|---|
 | Woods and lift | snow forest, old chair lift | reach the town | magnets; new winter clothes | 017, 025, 031; P702 |
 | Winter Village | red wooden town under ice, market hall, canal, tower with a light beam; horned blue villagers | ring the three bells ("3 Bell Towers", title only) so that the town thaws | second free hub | 042, 048, 059; P82, P280 |
-| Beneath the Ice | lake, ice caves, pipes | mend a pipe (title only) | swimming, diving, moving water | P755, P786, P581 |
+| Beneath the Ice | lake, ice caves, pipes | mend a pipe (title only) | swimming and diving with rules of their own | P755, P786, P581 |
 | Slippery Slopes | mountain with wind | slide and jump | ski and sledge; wind riddle (title only) | P989, P755, P714 |
 | Mouth and gullet of a giant animal | red, wet, dark | get out | shock change of mood; P432 calls it a whale | N800, P432 |
 | Great wall and tower | iron tower as in a real snow globe | climb | a turret shoots magnets into the wall as steps; near the end the two halves become one picture; one sticks to the other's back | P542, P94, N668, P445; 029 |
-| Lift | – | – | quiet talk after the storm; many call it the first tender moment | P68 |
+| Lift | – | – | quiet talk after the storm, in which the mood between the two changes | P68 |
 
 - By the way: snowball fights, snow angels, snowmen, sledges, ice skating, all stalls to be eaten empty, passers-by to be bumped (P82, P817, P748), hats to put on (042), a swing with a child that can be pushed far too fast (P674), small snow creatures that babble and serve as spring boards (P660), a **turtle mother whose four young can be brought home** (018; P82), sea lions to be fed with caught fish (P15; place in this chapter is our guess), a small bear to look at (P82, place not named), all clocks or bells of the town to be found (P82).
-- Players call this the prettiest chapter (P542, N675).
+- Favourite place of several players (P542, P755, N675).
 
 ### Chapter 6: Garden
 
@@ -110,9 +111,9 @@ P695 counts nearly twenty small toys and games in it; P822 took four hours for s
 |---|---|---|---|---|
 | Green Fingers, Weed Whacking (title only) | overgrown beds, violet sick roots, daisies as umbrellas | clean the beds | water, sickle, plant shapes | 006, 014, 040; P60 |
 | Mole tunnels | dark earth caves, sleeping moles, a fat grub | sneak through, then flee | stealth; chase with slow motion | P755, P434, N228; "On Foreign Territory", "stealth cave" (title only) |
-| Burrower (title only) | – | – | boss fight in the ground | not described by players |
+| Burrower (title only) | – | – | a boss | not described by players |
 | Frog Pond | pond; frogs as taxis | not found | riding frogs | 005; P231, P404 |
-| Greenhouse | glass house with infected plants | cure Joy | both ride spiders and climb walls | P434, P82, P61; 015, 027 |
+| Greenhouse | glass house with infected plants | free Joy from her sickness (guess from the guide titles) | both ride spiders and climb walls | P434, P82, P61; 015, 027 |
 | **Boss: Joy** (title only) | greenhouse | – | – | see bosses |
 
 - By the way: bath house for insects with pool, massage, sauna and a shower with a pump of soap (P231, P662; 043). P231 does not say in which chapter it lies; the plants, the giant animal on the roof and the achievement text "root level" speak for the garden (guess). Snail race (P15, P82, P132).

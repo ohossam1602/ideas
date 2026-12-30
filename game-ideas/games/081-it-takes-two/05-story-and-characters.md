@@ -22,7 +22,7 @@ A house in the country with a yard, shed, old tree and garden, somewhere near a 
 | 11. Time | The cuckoo clock: they had no hours left for each other. "We lose us", Cody says. | P67, P280 |
 | 12. Attraction | The snow globe, bought on the trip where Cody proposed to May on the snowy mountain and forgot his words. For the first time they praise each other. In the lift after the storm it is quiet. | P59, P280, P68 |
 | 13. Passion | Cody's garden, once his joy, is sick. May helps him to heal it. | P280, P677, N251 |
-| 14. Music | May once sang, even with a band; she stopped when work and child came. In the attic, before the stage, she is afraid. Hakim tells her: "You weren't born to be perfect. You were born to be you." She sings. | P280, P67, P755 |
+| 14. Music | May once sang, even with a band; she stopped when work and child came. In the attic, before the stage, she is afraid. Hakim tells her: "You weren't born to be perfect. You were born to be you." She sings. | P67, P755, P280 |
 | 15. The embrace | On the stage both players hold a key at the same time so that the two hug and kiss. The spell breaks; they wake up as humans. | P364, P451, N609; 009, 019, 021 |
 | 16. The empty house | Rose is gone. Her letter says that she leaves because they always fight and that it is her fault. | N649, P451 |
 | 17. The bus stop | They run out and find her at the stop near the house, with the damaged Cutie. They tell her that nothing was her fault, and walk home hand in hand. | P364, P451, N843, P262 |
@@ -82,7 +82,7 @@ Quotes: "You are the one pressing the buttons, and it makes you feel complicit."
 **For ours:** a guilty moment can be strong, but never with a begging, friendly figure, never with forced repeated pressing, never without a word of regret. A clean form: they break the toy by accident while quarrelling, both players must collect the parts and sew it up by hand.
 
 ## 5. Humour and tone
-- Sources of the fun: household things in serious roles (underpants plane, frog taxi, squirrel army), the couple's bickering, Hakim's entrances, slapstick deaths, parodies of films and games. P110 lists more than thirty: space films, fighting games, fantasy epics, Terminator; others see Zelda (055), Mario Kart, Diablo.
+- Sources of the fun: household things in serious roles (underpants plane, frog taxi, squirrel army), the couple's bickering, Hakim's entrances, slapstick deaths, parodies of films and games. P110 gives a long list: space films, fighting games, fantasy epics, Terminator; others see Zelda (055), Mario Kart, Diablo.
 - Two tones side by side: picture-book colours and cruelty (vacuum's eyes, exploding wasps, torture jar, whale's gullet, Cutie). About 230 of 1,000 negative reviews attack story or parents (own count); many like exactly this blackness (P16, P87).
 - Swear words (N103 finds the game not for children because of them and of its themes), sexual hints in the first 15 minutes (N613), Hakim's thrusting hips (N759, P386).
 

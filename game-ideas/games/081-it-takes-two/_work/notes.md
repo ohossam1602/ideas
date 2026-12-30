@@ -204,3 +204,7 @@ walkthroughs.games/lorebase/it-takes-two/: missions/ how-to-defeat-the-vacuum-to
 twinfinite.net "How to Beat Burrower"; ppe.pl "boss kwiat joy" (flower boss Joy); hone.gg "Chapters List - All Levels in Order"; nerdburglars "All 25 Minigame Locations"; gamepur minigame guides per chapter (Shed, Tree, Rose's Room, Garden, Attic); powerpyx; gamerant; strategywiki Table of Contents; epic games store achievements page (game is also in the Epic store).
 Awards: bafta.org winners 2022; svt.se "josef-fares-prisas-dubbelt-pa-bafta-gala-it-takes-two" (honoured twice at BAFTA); gamedeveloper "25th annual DICE awards"; wccftech "It Takes Two Gets GOTY at DICE Awards"; gamepressure same.
 Interviews: pushsquare 2025/03 "It Takes Two's infamous elephant scene explained by Josef Fares"; vidaextra "problem of that scene ... not its cruelty but that you do not want to accept it, thinks Fares" (translated address); nintendoworldreport "Interview with Hazelight and Turn Me Up" (Switch version); unrealengine "It Takes Two lovingly marries story and gameplay together"; godisageek 2021; avclub; inverse; videogameschronicle "Josef Fares revisits It Takes Two ... still think"; trillmag "Does It Takes Two's Cutie the Elephant scene deserve controversy?"
+
+## State 2026-12-30, end
+- All 13 files written, 59 pictures kept, index made, 12 of 12 searches used. gm check: form complete. gm quotes: only title-only quotes and one order remark left.
+- Open (needs pages this computer can't open): see 12-sources.md section 4.

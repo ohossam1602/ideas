@@ -33,7 +33,7 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 | Run, look round | – | – |
 | Jump and second jump in the air | Space twice / A twice | P587, P340 |
 | Dash (forward, on the ground and in the air) | Shift / X | P340, P587, P518 |
-| Jump, jump, dash | the basic combination for wide gaps; a first-grader learned it as "A-A-X" (P340), an unused adult needs about three hours (P755) | P340, P755 |
+| Jump, jump, dash | the basic combination for wide gaps; a first-grader learned it as "A-A-X" (P340), an inexperienced adult needed about three hours (P755) | P340, P755 |
 | Roll, triple jump | named by one Japanese player | P4 |
 | Wall jump, kick-off between two walls | both dolls | P499 |
 | Swing on hooks | a key (F on the keyboard) | N344 |
@@ -50,7 +50,7 @@ A test result of the makers is reported by a Japanese player: collecting was lef
 | Where | May | Cody | How the two fit together | Source |
 |---|---|---|---|---|
 | Before the first gift (shed, start) | nothing | nothing | one lifts, the other goes through; first task: fetch four fuses/bulbs | P849 |
-| Shed, second half | **hammer head**: smashes glass, hits buttons, swings on nails | **nails**: throws them into yellow-painted wood and calls them back | he makes the hook, she swings on it; he pins a board, she runs over it; she breaks what he can't | P4, P41, P322, P59; 033 |
+| Shed, second half | **hammer head**: smashes glass, swings on nails | **nails**: throws them into yellow-painted wood | he makes the hook, she swings on it; he pins a board, she runs over it; she breaks what he can't | P4, P41, P322, P59; 033 |
 | Tree | **match gun**: straight, far, lights and explodes | **sap gun**: thick yellow sap, heavy | sap alone only sticks and weighs down, a match alone only stings; together an explosion. Sap on a scale or a leaf changes heights for her jump | P19, P599, P985; 003, 008 |
 | Tree, river | shoots mines from the raft | is motor and rudder | one drives, one protects | P231 |
 | Tree, plane | stands in the turret, later fights the squirrel chief by hand | flies the plane | he must hold the plane steady while she duels | P231, P674; 046, 057 |

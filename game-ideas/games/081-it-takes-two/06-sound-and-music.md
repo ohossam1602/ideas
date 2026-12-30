@@ -49,7 +49,7 @@ Dialogue can be turned off, according to two players (N812, N979).
 |---|---|
 | Good | "The soundtrack is pretty great too, really captures the moment of each scene and level in the game." (P488). The music chapter is the high point for P19, P716, P950. |
 | Lukewarm | "The music was a little forgettable but not horrible." (P132). P362 and P325 agree; P94 even advises to turn it off and play one's own; N44 finds too little of it. |
-| Bad | N797. |
+| Bad | N797 dislikes it altogether. |
 
 ## 5. Faults
 - Sound drops out or runs out of step with the text in scenes (P247, N218).

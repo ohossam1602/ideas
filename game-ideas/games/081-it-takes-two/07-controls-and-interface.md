@@ -53,7 +53,7 @@ There is no map, no list of tasks, hardly any text (P434). Praised as calm; but 
 
 ## 4. Menus
 - **Main menu:** play local, play online, chapters, minigames, options (P15, P8, Steam news 2024-05-29: "Play Online" asks for the EA account).
-- **Start of a session:** both choose May or Cody (P545, P738-type remark in N738: possible each time). The side of the screen can't be chosen: May left, Cody right (P502, N489).
+- **Start of a session:** both choose May or Cody (P545; possible each time one enters: N738). The side of the screen can't be chosen: May left, Cody right (P502, N489).
 - **Chapter choice:** each chapter with its parts; shows how many minigames are still hidden there (P8, P15, P60).
 - **Minigames:** found ones start directly (P15).
 
@@ -82,7 +82,7 @@ See `01-gameplay.md`, section 8. In short: marks in the world, a safe trying-out
 Note: N573 wrote in May 2024 that he found no settings for accessibility at all, though the patch notes of 2021 name some. So they are few or hard to find.
 
 ## 7. Scenes: can they be skipped?
-Players disagree. **Yes:** N223, N649 ("every skip-able cut-scene"), N979, P963 (all scenes skipped, ten hours). **No:** N135, N544, N587, N627, N742, N787, N853, P522. The wording of N649 suggests that some can and some can't; N316 looked for the key during the first scene. Parts where one has to press along, such as the elephant, can't be skipped (N255, N712).
+Players disagree. **Yes:** N223, N979, N649 ("every skip-able cut-scene"), P963 (all scenes skipped, ten hours). **No:** N135, N544, N587, N627, N742, N787, N853, P522. The wording of N649 suggests that some can and some can't; N316 looked for the key during the first scene. Parts where one has to press along, such as the elephant, can't be skipped (N255, N712).
 
 ## 8. Saving and online comfort
 
