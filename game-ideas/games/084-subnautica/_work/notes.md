@@ -11,6 +11,7 @@
 - [ ] check 3
 
 ## Problems and blockers
+- **State at the end (30 December 2026): done.** Check 1: 12 gaps, check 2: 9 gaps, all mended; check 3: PASS, its six rows put in by the lead. Game sites, wikis and the press can't be opened from this computer, and searches give titles only. What an outside page could still settle stands under "Pages needed".
 - Web pages can't be opened here (30 Dec 2026; one address tried, refused). Only saved _work + WebSearch titles.
 - achievements.md: Steam shows "17 hidden achievements", no names, no shares.
 - news.md: the collector cut long posts (end missing on several, e.g. 2018-01 launch has only the trailer post; 2.0 notes end mid-sentence; loot system 2015-02-24 ends at "con").

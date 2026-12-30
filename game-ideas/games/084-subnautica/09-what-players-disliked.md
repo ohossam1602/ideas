@@ -316,7 +316,7 @@ What achievements say, as told by players: 53 % had built the Seamoth, 33 % the 
 | 2016 | digging tool for the ground taken out (N95, N226, N227) |
 | August 2016 (PRAWN update) | the multipurpose room put into pieces, needed pieces in far places: "Putting needed fragments in those odd places is a terrible design choice." (N270) |
 | April 2017 | the Cyclops can be damaged and burns (P217°); since August 2017 middle-sized animals no longer harm it (news 2017-08-21) |
-| December 2022, August 2025 | mods broken (point 15) |
+| December 2022, August 2025 | mods broken (point 15); after the first of the two N788° (March 2023) found Seamoth and PRAWN clumsy to steer, the picture stuttering when the PDA opens, and the Cyclops caught on something invisible |
 
 ## What we learn from the order
 
