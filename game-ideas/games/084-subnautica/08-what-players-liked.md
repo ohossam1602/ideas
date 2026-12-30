@@ -2,7 +2,7 @@
 
 **Basis.** 950 good reviews with text from Steam, December 2014 to December 2026, all read whole (273 of them from before the release in January 2018). "Counted" is our own tally while reading; one review can stand in several points, so the figures show weight, not exact shares. ° marks what we translated. On Steam the game stands at 374,395 good to 11,197 bad reviews (97 % good, 25 December 2026).
 
-**Press.** The pages could not be opened (web pages not reachable, 30 December 2026). Proven is only: 87 on Metacritic (shown on the Steam page) and that Game Informer, GamesRadar and Destructoid have tests online (titles, 12). Their arguments are therefore missing here, and everything below comes from **players**.
+**Press.** The pages could not be opened (web pages not reachable, 30 December 2026). Proven is only: 87 on Metacritic (shown on the Steam page), two headlines seen in the search list, and that PC Gamer, Game Informer and bit-tech have tests online (12). GamesRadar's headline puts fear first, like the players: "I haven't felt this petrified in a video game since Resident Evil 7" (title only). Niche Gamer's is "It's Better Down Where it's Wetter" (title only). Their arguments are therefore missing here, and everything below comes from **players**.
 
 ## In one table
 
@@ -90,7 +90,7 @@ Story rose from 6 to 121 mentions once the end was built in. Before that, player
 - "What is a wave without the ocean?" This farewell of the Emperor is quoted again and again (P371, P658, P932)
 - "trust me, it's worth the read and you'll see yourself searching for new PDAs to learn more" (P410)
 
-**For a new game:** one clear hope after two hours, and take it away in front of the player (P249 names the message "rescue is coming" as the moment that caught him°).
+**For a new game:** one clear hope after two hours, and take it away in front of the player (P249 names the message "rescue is coming" as the moment that changed everything).
 
 ### 6. Sound and music
 
@@ -202,7 +202,7 @@ Story rose from 6 to 121 mentions once the end was built in. Before that, player
 
 **Why:** after 30 lonely hours a human hand reaches out. P445 was moved to tears on the rocket, understanding at last who had once sent the gear that was needed most°; P511 filled the box with mineral water, remembering what had been missing most at the beginning°.
 
-- Bad side: P943 opened the first one full of joy and found posters and soft toys° (three better ones followed); N683 and N696 dislike late things and hints at the plot so early
+- Bad side: P943 opened the first one full of joy and found posters and soft toys° (three better ones followed); N683 dislikes getting late things and hints at the plot so early
 
 **For a new game:** one gift per finished game, checked words, useful things only.
 

@@ -5,11 +5,12 @@
 - [x] store.md, achievements.md (17, names hidden), review-history.tsv, news.md read in full (91 posts, long ones cut by the collector)
 - [x] reviews: ALL read (1,086 negative, 950 positive, plus second halves). Tallies: _work/tmp/themes.txt (negative), themes-pos.txt (positive); count with count.py [positive]
 - [x] pictures: 51 kept (30 Dec 2026), all 12 sheets + single views looked at; left out: jokes with faces, creatures and tools of mods (dark blue giant with "heart hands"), fan art, one black-white edit
-- [x] 10 WebSearches used (30 Dec 2026), titles only: soundtrack, achievements, sales, age rating, mobile (8 July 2025 iOS/Android), Switch/PS5, press scores, no guns (Kotaku, MCV), similar games, zones
-- [x] files 00, 01, 02, 03 written and quotes checked; [ ] 04-12; [ ] gm check 084; [ ] last reading as a designer
+- [x] 12 WebSearches used (30 Dec 2026), titles only: soundtrack, achievements, sales, age rating, mobile (8 July 2025 iOS/Android), Switch/PS5, press scores, no guns (Kotaku, MCV), similar games, zones
+- [x] ALL 13 files written, quotes looked at, contradictions settled (soundtrack date, count of Below Zero posts, slump count 57 of 58); `gm check 084`: form complete (30 Dec 2026)
+- [ ] check by a fresh teammate (section 6 of instructions.md)
 
 ## Problems and blockers
-- Web pages can't be opened here (30 Dec 2026). Only saved _work + WebSearch titles.
+- Web pages can't be opened here (30 Dec 2026; one address tried, refused). Only saved _work + WebSearch titles.
 - achievements.md: Steam shows "17 hidden achievements", no names, no shares.
 - news.md: the collector cut long posts (end missing on several, e.g. 2018-01 launch has only the trailer post; 2.0 notes end mid-sentence; loot system 2015-02-24 ends at "con").
 
@@ -411,3 +412,10 @@ rest-negative-07..09 read: ALL NEGATIVE TEXTS READ (1,086 portions + all second 
 
 ## Tally of positives (950; before 2018: 273) - counted by hand while reading, one review can stand in several
 fear/horror as a strong point 243; beauty 229; exploring/curiosity 189; atmosphere 128; story 127; wish for multiplayer in a positive 79; honour for the Chinese fan translator 76; sound/music 74; good early access 56; base building 51; progress/unlocking 40; crafting 28; overcame own fear 26; "not my genre, but" 21; play blind 20; liked being alone 18; wish to forget and replay 17; time capsules 15; childhood 14; calm/peaceful 13; real divers praise 11; Titan jokes 8; co-op mod 7.
+
+## Last quote test (30 Dec 2026): what stays shown and why
+- 00 "news 2015-09-10" is the explanation of a mark; 00, 08, 12: titles of web pages seen in the search list (title only); 01 "over O2, food or water" stands in P164, named in the same sentence; 06 "bored of watching you die" stands in P883, named in the same cell.
+
+## For the checker
+- Not proven and marked so: bag size, day length, exact recipes, achievement names, age rating, key list, composer, press arguments, whether air counts in Freedom, whether time capsules still arrive.
+- Own tallies: _work/tmp/themes.txt and themes-pos.txt, counted by _work/tmp/count.py.

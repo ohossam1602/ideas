@@ -42,7 +42,7 @@ A Chinese review of July 2026 says the modes can be adjusted by oneself (P928); 
 ## 3. The first 15 minutes, step by step
 
 1. **Crash.** A filmed scene since March 2016 (news 2016-03-16): you strap into an escape pod, it is shot out of the breaking ship, a loose panel hits you on the head (P426).
-2. **Fire.** You wake, the pod burns. Take the extinguisher and spray until no spark is left. One player died here in his very first two minutes because nobody told him how to use it (P574), another lost the mood because the pad showed the wrong trigger (P561).
+2. **Fire.** You wake, the pod burns. Take the extinguisher and spray until no spark is left. One player died here in the very first two minutes because nobody explained the extinguisher (P574), another lost the mood because the pad showed the wrong trigger (P561).
 3. **What the pod gives.** A printer ("Fabricator"), a box with 2 bottles of water and 2 biscuits and some flares (P183, P472), a machine that makes a first-aid kit again and again (N796), a broken radio, broken second systems. The PDA says that most recipes were lost in the crash.
 4. **Up the ladder.** You stand on the roof: water to the horizon and the huge burning Aurora. In an early test version players swam towards this ship "ignoring objectives, vehicles, creatures" (news 2015-03-29, in short); that is why it became a real place.
 5. **First dive.** Air for 45 seconds (display in picture 018). Warm light, coral, small fish: the Safe Shallows.
@@ -224,7 +224,7 @@ The boat says of itself that it needs a crew of three (N93, P373, P424): players
 
 Many simply load the last save instead (P295 advises it). N537 finds death too cheap ("You just respawn"), N989 and P933 find it too dear: far down it costs the bag **and** the vehicle, and with it hours.
 
-What kills? One player with 15 starts in Hardcore wrote his list: ten times drowned, once eaten, once blown up, once crushed on the windscreen of his own Seamoth, two finished (P870). So the sea kills, not the monsters.
+What kills? One player with 15 starts in Hardcore wrote a list: ten times drowned, once eaten, once blown up, once crushed on the windscreen of the own Seamoth, two finished (P870°). So the sea kills, not the monsters.
 
 ## 13. Animals: what they notice, what they do, how to be rid of them
 

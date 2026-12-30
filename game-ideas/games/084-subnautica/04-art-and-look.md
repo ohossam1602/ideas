@@ -2,6 +2,26 @@
 
 Every statement names the picture in `images/` in which it can be seen. The pictures are Steam store pictures (1 to 3, 10, 11, 34 to 36, 39, 40) and players' screenshots.
 
+**The pictures to open first** (a number in brackets below means the file that begins with it):
+
+| File | Look at |
+|---|---|
+| `001-shallow-reef-scanner-seamoth.jpg` | tone of the whole game: bright zone, white round machine, a tool that reads |
+| `002-kelp-forest-stalkers.jpg` | one water colour, one warm glow on the thing one needs |
+| `005-shadows-of-diver-and-big-fish.jpg` | danger told by a shadow |
+| `012-reaper-comes-seen-over-seaglide.jpg` | empty water and one shape |
+| `015-ghost-leviathan-at-cyclops-window-red-alarm.jpg` | red room inside, cold glow outside |
+| `023-large-base-at-893-m.jpg` | the only warm light in the deep |
+| `027-base-beside-alien-gun-sunset.jpg` | round and white against square and black |
+| `032-cuddlefish-gets-a-treat.jpg` | how love is drawn |
+| `034-reaper-leviathan-stasis-rifle.jpg` | how fear is drawn |
+| `036-ghost-leviathan-prawn-giant-skull.jpg` | scale by a known thing |
+| `039-lava-zone-from-prawn-cockpit.jpg` | the light turned over: from below, red |
+| `041-lost-river-glowing-trees-green-brine.jpg` | a whole zone out of two glow colours |
+| `042-dark-cave-violet-glow-from-seamoth.jpg` | two lights become a face |
+| `048-night-two-moons-aurora.jpg` | really black night with a landmark |
+| `050-alien-hall-heat-blade-infected-hand.jpg` | illness shown on the hand, not as a number |
+
 ## 1. The look in one paragraph
 
 A bright, slightly toy-like science-fiction sea. Machines are white, round, smooth, with dark blue bands and small glowing cyan lights, like household goods from the future (001, 011). Nature is painted in strong single colours and full of glowing dots (002, 034, 041). Aliens build in black-green stone with straight lines (027, 050). Shapes are simple and readable, textures rich but not photo-true. Light comes from above and dies with depth; below that, every plant, animal and tool makes its own. One player calls it a "cartoon-like atmosphere" that "lets the ocean shine in a way realistic graphics never could" (N485).

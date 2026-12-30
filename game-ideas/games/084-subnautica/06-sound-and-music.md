@@ -7,7 +7,7 @@ Sound is, by the players' own words, half of the fear and half of the beauty. 74
 | Point | Fact | Source |
 |---|---|---|
 | Sound and music | creature sounds, ambient sound and "sound work" by "Simon" in the makers' posts; N440 gives the full name Simon Chylinski, N390 calls him sound director. Whether he also wrote all the music: not found | news 2015-03-29, 2015-07-27, 2015-08-25, 2015-11-05; N390, N440 |
-| His leaving | dismissed in early February 2018, days after release, for his public posts; 77 negative reviews are about it (52 from that month) | own count |
+| Leaving | dismissed in early February 2018, days after release, for his public posts; 77 negative reviews are about it (52 from that month) | own count |
 | Soundtrack | part of the game files at first, sold apart since 30 April 2021 for 9.99 USD, free for older owners | news 2021-04-30 |
 | Below Zero (second game) | music by Ben Prunty | news 2021-02-25 |
 | Full credits | not found (web pages not reachable, 30 December 2026) | – |

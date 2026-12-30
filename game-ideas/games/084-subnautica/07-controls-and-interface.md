@@ -80,22 +80,22 @@ Small orange counters show what is new. Missing: a page of tasks and aims (P776�
 
 ## 4. Menus and building
 
-- **Printer:** a fan of small round pictures that opens by group (tools, food, parts). Things known but still locked are grey (news 2016-07-06).
-- **Habitat Builder:** a page with tabs and pictures; a blue shadow shows the place, red when impossible (guess); parts snap.
+- **Printer:** groups of small pictures that open one after the other (tools, food, parts: guess for the exact groups). Things known but still locked are grey (news 2016-07-06).
+- **Habitat Builder:** a page with pictures of the parts (right mouse button); a coloured shadow shows the place (guess); parts snap together.
 - **Hull strength** of a base changes with each part you build; P776 finds the way it is counted without logic°.
 - **Vehicle modules:** a hatch on the hull opens the places for modules (guess: as a figure of the boat).
 - **Door codes:** number field on the wall; "Code entering UI is trash" (N882).
-- **Main menu:** play, options, credits, news window that can pop up (news 2025-08-12). Pause menu: picture 019.
+- **Main menu:** since August 2025 with a news window that pops up (news 2025-08-12); the rest: not found. Pause menu: picture 019.
 
 ## 5. Options
 
 | Kind | Known options |
 |---|---|
-| Picture | quality steps, resolution, frame limit, colour style (among them "Filmic"), and since December 2017 colour fringes, glow, lens effects, dithering, motion blur, depth of field, each by strength (news 2017-12-07) |
+| Picture | presets (N882 plays on "High"), frame limit (since 2.0), colour style (among them "Filmic"), and since December 2017 colour fringes, glow, lens effects, dithering, motion blur, depth of field, each by strength (news 2017-12-07) |
 | Field of view | could not be set in 2015 (N80); later yes (N882 plays at 90) |
-| Sound | main, music, effects |
+| Sound | music and effects apart (news 2015-11-05) |
 | Text | subtitles on or off, language (27), size of the interface |
-| Help | time stops in the PDA; no light flashes; run by hold or press (guess) |
+| Help | time stops in the PDA; no light flashes; "run mode" and swimming on by itself |
 | Keys | free on keyboard; limits on the pad |
 
 **Accessibility** came late, with 2.0 (December 2022): scale of the interface, PDA pause, no flashes. Not found in posts or reviews: help for colour blindness, larger subtitles, picture signs for sounds, one-hand mode, a mode against fear of deep water. For fear, players help themselves with the developers' commands: P558° tells the fearful of one that lets animals ignore you, P826 got to the end of the story that way.

@@ -18,7 +18,7 @@ How to read the marks in this manual: **P** or **N** with a number is one collec
 | Last updates | 2.0 "Living Large" 13 December 2022; "2025 Patch" 12 August 2025; security fix 3 October 2025 | news |
 | Engine | Unity, with a terrain engine of their own made of small cubes ("voxel terrain engine") | news 2015-01-21, 2019-11-05 |
 | Price | 29.99 USD, on sale at 7.49 USD (25 December 2026). Raised on 5 January 2021 from about 25 USD, in Russia doubled (P451, N598, N599); more rises in single countries later, see 03 | Steam |
-| Add-ons | one: the soundtrack, 9.99 USD since 7 May 2021, before that part of the game | news 2021-04-30 |
+| Add-ons | one: the soundtrack, sold apart since 30 April 2021 (free with the game for one more week, then 9.99 USD), before that part of the game | news 2021-04-30 |
 | Genre | underwater adventure with survival, crafting and building; many players also call it horror | Steam; 243 of 950 positive reviews praise the fear |
 | Camera | first person, seen through a diving mask when a mask is worn (picture 001) | pictures |
 | Players | one. Two or more only with the fans' mod "Nitrox" (P361, P790, P925) | Steam |
@@ -39,7 +39,7 @@ Yes. The owner's list says "Subnautica", Steam number 264710, and that is the fi
 | Subnautica: Below Zero | Early Access 30 January 2019, finished 14 May 2021; started as an add-on, became a game of its own (news 2018-12-04, 2019-01-30) | same planet, ice region, more land and cold, a speaking heroine, a modular boat "Seatruck", a sled bike "Snowfox"; smaller and safer. Several players of game one like it less (for example N693) |
 | Subnautica 2 | Early Access announced 17 October 2024 for 2025, started in May 2026 (titles, 12) | new planet, Unreal Engine 5, up to four players together (news 2026-04-01) |
 
-The Steam news list of game one also carries about 20 posts on Below Zero and two on Subnautica 2. Nothing from them is used here as a fact on game one.
+The Steam news list of game one also carries 15 posts on Below Zero and one on Subnautica 2 (a free-weekend post of April 2026 mentions it, too). Nothing from them is used here as a fact on game one.
 
 ## Numbers that show the success
 

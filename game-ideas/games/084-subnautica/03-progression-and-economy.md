@@ -58,7 +58,7 @@ A player who knows the way needs about 20 hours for all of it (P547).
 | Last fetch tour | plants, tablets, kyanite | P548: "bring this, go to the other end, return, repeat five times"° in short; N632 |
 | End | a corridor and then goodbye | P920, P598 |
 
-58 negative reviews speak of a slump in the second half, 64 of grind, 31 of long ways back and forth; 53 of the 58 came after release, so it is a problem of the finished game. One player's short verdict: "Great at the start, good at the end, empty in the middle." (N1081). P357 counted: of 34 hours of play about 25 went into collecting ore.
+58 negative reviews speak of a slump in the second half, 64 of grind, 31 of long ways back and forth; 57 of the 58 came after release, so it is a problem of the finished game. One player's short verdict: "Great at the start, good at the end, empty in the middle." (N1081). P357 counted: of 34 hours of play about 25 went into collecting ore.
 
 On the other side stand voices that see no grind at all: "Crafting recipes are fair and balanced" (P516), amounts are "very modest"° (P221), P363 and P522 agree. The difference: those who explore meet what they need by the way (P542, P749), those who chase one recipe or build large don't.
 
@@ -75,7 +75,7 @@ On the other side stand voices that see no grind at all: "Crafting recipes are f
 | Food and fuel can be grown | the survival part fades out after about a third of the game |
 | No sink for surplus | "your grandest hoard is rendered instantly meaningless" at the end (P438) |
 
-**Where the makers added a sink:** kyanite in the third rocket stage "(resource sink)" (news 2017-01-26). P357 had to go back to the lava for it: 30 minutes there and back, because the need was only shown when stage 3 stood in front of him.
+**Where the makers added a sink:** kyanite in the third rocket stage "(resource sink)" (news 2017-01-26). P357 had to go back to the lava for it: 30 minutes there and back, because the need was only shown when stage 3 stood ready.
 
 **What is short:** copper, silver, quartz early; magnetite and lithium in the middle; room in the bag always.
 

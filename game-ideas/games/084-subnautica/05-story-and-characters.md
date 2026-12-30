@@ -69,7 +69,7 @@ There is **one ending**. One can also simply stay: P326 and P651 did; P318 wante
 | **Her five young** | small, playful | – | the cure | they swim off without looking back |
 | **Paul Torgal** | voice only | careful, stubborn father, wants to stay hidden | Degasi captain | is wrong, and right |
 | **Bart Torgal** | voice only | gentle, studies plants and germs | son | his last note |
-| **Marguerit** | voice only | fearless, harsh, goes to the deep | hired guard | kills a Reaper; last seen fighting one. She comes back in Below Zero (general knowledge: guess) |
+| **Marguerit** | voice only | fearless, harsh, goes to the deep | hired guard | kills a Reaper; last seen fighting one. She comes back in Below Zero (news 2020-06-25 names her greenhouse there) |
 | **Keen and Yu** | voice only | duty and will | officers | miss you by hours |
 | **Captain of the Sunbeam** | voice only | friendly (guess) | false hope | the most trusted voice dies first |
 | **People in the pods** | voice only | cook, officer, pairs; one joke about a sandwich (P598) | show how lucky you were | N809 asks why every pod is bitten open |
@@ -102,7 +102,7 @@ One bitter voice: N93 mends the radio, follows every call and finds that of livi
 
 ## 8. A story outside the story: the translator
 
-76 of the 950 positive reviews, nearly all Chinese, thank a fan with the net name "Not worried about food and drink's Live"°, who made the first Chinese texts for the game, without pay, up to his death from cancer on 15 March 2017 (P226 and others). The makers put a memorial for him into the Emperor's prison and named him in the credits (P634, P286, P226). Players thank him with the Emperor's farewell: "We are different, but we go, together." (P585). For many Chinese players this is the heart of the game. What it teaches: honour the people who carry a game to others, inside the game itself.
+76 of the 950 positive reviews, nearly all Chinese, thank a fan with the net name "Not worried about food and drink's Live"°, who made the first Chinese texts for the game, without pay, up to a death from cancer on 15 March 2017 (P226 and others). The makers put a memorial for this fan into the Emperor's prison and into the credits (P634, P286, P226). Players say thanks with the Emperor's farewell: "We are different, but we go, together." (P585). For many Chinese players this is the heart of the game. What it teaches: honour the people who carry a game to others, inside the game itself.
 
 ## 9. What players say about the story
 

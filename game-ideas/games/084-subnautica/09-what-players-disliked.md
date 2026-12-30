@@ -17,7 +17,7 @@
 | 7 | Stutter, late appearing ground | 81 | 56 | 25 | better |
 | 8 | Bag and boxes | 23 | 2 | 21 | hardly changed |
 | 9 | Too little to do, no second run | 62 + 6 | 33 | 35 | grown until 2018 |
-| 10 | Behaviour of the companies | 77 + 61 | 24 | 114 | – |
+| 10 | Behaviour of the companies | 77 + 61 | 24 (written or changed later) | 114 | – |
 | 11 | Nobody to play with | 54 | 24 | 30 | fans' mod; the second game has it |
 | 12 | No weapons, no real enemy | 33 | 16 | 17 | by choice |
 | 13 | Hunger and thirst | 28 | 4 | 24 | can be switched off |
@@ -65,7 +65,7 @@
 
 **How often:** 109 of 1,086, 95 after release. **The largest complaint about play itself.** Good reviews name it too (P115, P925).
 
-**Why:** in September 2016 the makers moved recipes from open ground into wrecks, so that wrecks pay (01). Chance decides part of the places. The rule "don't take the player by the hand" was applied to the necessary things as well as to the extras.
+**Why:** in September 2016 the makers moved recipes from open ground into wrecks, so that wrecks pay (01). Chance decides part of the places. The makers' wish not to lead the player by the hand was applied to the necessary things as well as to the extras.
 
 - "After playing 4 hours I still have no fucking clue what to do." (N653)
 - "It is so easy to miss something crucial and then you're just swimming around, wasting time because you don't know what you're meant to do." (N676)
@@ -77,7 +77,7 @@
 
 **What exactly:** from the Cyclops on everything slows down: 20 to 30 minutes down, a locked door, the key's recipe behind it, back up (N1081). One copper short means another trip (N659). Large boats creep.
 
-**How often:** slump 58, grind 64, back and forth 31; 53 of the 58 after release.
+**How often:** slump 58, grind 64, back and forth 31; nearly all of it after release (146 of 153 mentions).
 
 **Why:** new things run out (boats, tools, animals), while the ways get longer. The last tasks are fetch tasks: five plants, tablets, kyanite.
 
@@ -105,7 +105,7 @@
 
 **What exactly:** no hands, menu too near, subtitles out of sight (07).
 
-**How often:** 81 of 1,086, 7 in 100. Many of them after less than an hour.
+**How often:** 81 of 1,086, 7 in 100; 49 of them after less than an hour of play.
 
 **Why:** built in as an extra in 2015–2016, never finished, but written on the shop page.
 
@@ -118,7 +118,7 @@
 
 **What exactly:** walls and plants appear a few metres before your face; pauses when boats enter new ground; low frame rates even on strong machines.
 
-**How often:** 81 of 1,086, 56 before release. The update of January 2016 was the worst time (own notes on N223 to N303).
+**How often:** 81 of 1,086, 56 before release. The worst months were December 2016 to February 2017 (21 of those 56), when the good share of all reviews fell to 89 % (Steam).
 
 **Why:** the same loading in pieces as in point 1.
 
@@ -158,7 +158,7 @@
 | When | What | Counted | Effect |
 |---|---|---|---|
 | February 2018 | the studio dismissed its sound designer for public posts | 77 (52 in that month) | good share fell to 88 % in that month (Steam) |
-| July 2025 and after | the owner Krafton dismissed the heads of the studio; dispute over a bonus of 250 million USD; delay of the second game; later "AI first" | 61 (56 after 2018) | 91 % in July 2025 |
+| July 2025 and after | the owner Krafton dismissed the heads of the studio; dispute over a bonus of 250 million USD; delay of the second game; later "AI first" | 61, among them older reviews that were changed from good to bad (N102, N386) | 91 % in July 2025 |
 
 **Why:** players had grown up with this small studio and feel that it belongs to them a little.
 
@@ -175,7 +175,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **How often:** 54 of 1,086, and 79 of 950 good reviews. The most frequent **wish** of all.
 
-**Why:** the game itself wakes it up: a boat "for a crew of three", large empty rooms. The makers had once thought of it and gave it up, since the team was small (P179°).
+**Why:** the game itself wakes it up: a boat that is said to need three people (P373°), large empty rooms. The makers had once thought of it and gave it up, since the team was small (P179°).
 
 - P373: why does a game for one have a boat for three, and when will there be a common mode?° (139 readers agreed)
 - Against it: "multiplayer would cheapen its impact" (P285, 822 readers)
@@ -224,7 +224,7 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **What exactly:** the big update of December 2022 and the patch of August 2025 broke the fans' additions; in October 2025 the old version was switched off, too.
 
-**How often:** 22 of 1,086, all from 2022 on (August to October 2025 above all).
+**How often:** 22 of 1,086, 18 of them from August 2025 on.
 
 **Why:** the patch brought changes from the phone version and little that players on PC noticed; the reason for closing the old version was security (news 2025-10-03).
 
@@ -251,6 +251,8 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 
 **How often:** 18 of 1,086, 17 after release.
 
+**Why:** the player compares with the price of yesterday, not with the worth of the game; and a rise years after release brings nothing new with it (N599°, N864°, N910°).
+
 - "Great game, but had it's price increased twice why exactly?" (N595)
 - N864: 124 reais is insane for a digital game that has been on sale since 2018°
 
@@ -274,6 +276,8 @@ One more case: N484, the bad review most people found helpful (2,751), is about 
 **What exactly:** pads that don't work, wrong names of buttons, slots that push each other (07); weak translations (N535°).
 
 **How often:** 13, 9 and 5.
+
+**Why:** the pad was put on top of a game made for the mouse (2016), so buttons do two jobs at once; on the Mac the button table of Windows is used (N826). Texts were translated by volunteers at first (05).
 
 - "It says full controller support but a controller will not work and has not for 2+ years." (N724)
 
@@ -304,5 +308,5 @@ What achievements say, as told by players: 53 % had built the Seamoth, 33 % the 
 
 1. The first two points are **craft**, not design: 252 and 109 reviews could have been avoided without a new idea.
 2. Points 3 and 4 are the price of the strength: freedom without a net. The answer is a net one doesn't see.
-3. What the makers left out on purpose (map, weapons, friends) costs 132 mentions in all, about as much as the save problem alone. A clear "no" is affordable, a lost evening isn't.
-4. Fewer than 2 % complain about fear, the riskiest idea of the game.
+3. What the makers left out on purpose (map, weapons, friends) costs 132 mentions in all, hardly more than the save problem alone (109). A clear "no" is affordable, a lost evening isn't.
+4. Only 1 in 100 complains about fear, the riskiest idea of the game.
