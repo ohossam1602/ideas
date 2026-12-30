@@ -156,7 +156,7 @@ P919 asks for the obvious repair: the wizard shows missing presents, so somebody
 | Sale | 16.24 $ on 25 December 2026 |
 | Phones | 9.99, started at 8.99, no advertisements |
 | Switch | £19.99; Switch 2 as upgrade pack |
-| Reaction | 102 of 998 positive writers call the price fair or cheap, 50 of 861 negative ones too high. Share of price complaints: 5.0 % of the negatives before 1.0, 8.0 % after it |
+| Reaction | 64 of 998 positive writers call the price fair, cheap or worth it, 3 say the opposite (all 102 word hits read); 49 of 861 negative ones find it too high. Share of price complaints: 5.0 % of the negatives before 1.0, 7.5 % after it |
 | Length of early access | five years and two months; the end was moved twice (news, 2021-07-01, 2022-03-07) |
 | Keeping people | winter events, contests for clothes, pets, cars (won designs come into the game), previews |
 | Goods | plush figures, board game, box with stickers and map, goods with a YouTuber |

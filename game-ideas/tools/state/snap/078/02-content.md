@@ -1,0 +1,343 @@
+# Wobbly Life: Content
+
+Marks: (news, date) = makers' post on Steam; N / P + number = our numbered reviews; **°** = our own or our translated name; "guess" is written out. The store counts "+100 unique missions & jobs", "+20 exciting jobs", "+90 vehicles", "+500 clothes items" (Steam, 2025-12). No complete list could be opened; each table says how much is missing.
+
+## 1. The world
+
+Wobbly Island is one connected land with a snow mountain in the middle, sea round it and smaller islands beside it. By September 2021 a player counted four islands (P161); two more came in November 2021. Space is a second open world.
+
+### 1a. The main island
+
+| Place | What is there | Known since |
+|---|---|---|
+| **Village** | Grandma's house, houses for $1,000, the Jelly Man's blue house, pizza, playground, taxi stand, manhole to the sewers | start; sewers 0.9.4 |
+| **City** | Tall coloured blocks, bank, police station, hospital with lifts and ward rooms, disco, cinema, Wobbly TV tower, shops, mall, apartments, office of RubberBandGames, subway | start and later |
+| **Museum** | At the edge of the city beside the power plant: fossils, history, empty places for your finds | 0.6.5, 2021-08-10 |
+| **Power plant** | Cooling towers with green smoke; job with barrels; below it the monster Louie in a pool of waste | 0.2.0, 2020-08-08 |
+| **Docks, marina, containers** | Garbage tours, furniture, treasure spots, a hidden rocket car (P821), "one of the containers near the docks" hides something (P285), an old man who misses his boot (P579) | start |
+| **Fairground and water park** | Roller coaster, big wheel, bumper cars, bumper boats, trampolines, bouncy castles, slides | start; music 0.2.0 |
+| **Forest** | Woodcutter job; building site with three jobs | 0.6.0; 0.7.7, 2022-08-03 |
+| **Snow mountain** | Snow line that grows and shrinks, mine, Wobbly Mine entrance, chalets, bob sled, ice lake for fishing, Weather Station, lift and stairs to the Ice Cave, locked doors to the laboratory | snow 0.4.0; doors open 0.6.0; Ice Cave 0.8.1; station 0.9.1 |
+| **Beach and bridges** | Hovercraft, zip lines, caves under bridges reached by water (N654) | start; caves 0.7.5 |
+| **Racing** | Kart track and several street races | start |
+| **Arcade hall** | Bowling, game machines, air hockey, rides, snack machine (picture `019-arcade-hall-with-bowling-lanes.jpg`) | start, rebuilt 0.8.0 |
+
+### 1b. The other islands
+
+| Island | What is there | Since |
+|---|---|---|
+| **Farm Island** | Fields, barn, windmill, farmhouse for sale, tomato cannon, cows | 0.4.0, 2020-11-09 |
+| **Jungle Island** | The Temple, Ancient Trials door, dinosaur figure, coral reefs, river with the sword, rocket and Space Centre, jungle huts, giant crab secret | early; reefs 0.7.5; huts 0.9.1; Space Centre 1.0 |
+| **Paradise Island** | Beach, Ice Cream World, golf club, observatory, Magic Motors (fine cars), paper round, sewer entrance | 0.7.0, 2021-11-18 |
+| **Mansion Island** | Four mansions with gadgets, some with a helipad | 0.7.0 |
+| **Desert Island** | Scene of a mission (named in a patch note of 0.8.1) | by 0.8.0 |
+| **"Hidden Isle"** | A monkey that wants a giant banana; the writer never found one (N837) | seen 2026 |
+
+### 1c. Below and above
+
+| Place | What you do there |
+|---|---|
+| **The Temple** (jungle) | Old corridors with swinging axes, moving floors, orbs, puzzles for one or more; prize: explorer and mummy outfits (N159). First version September 2020, complete new art in 0.9.6 (2024-12-02) with "maybe a couple of new secrets" |
+| **Ancient Trials** (jungle) | Behind a mysterious door. Tests of old Wobblies with light beams; at the end a timed race on the **Ancient Hoverboard**, which N268 calls impossible for children. Prize: armour and hoverboard |
+| **Caves** | Flower cave, crystal cave, pond cave (platforms, one direction), golf cave (from the golf course), jungle cave with three or more puzzles, cave maze with a ball. Each has gems or pieces for the museum |
+| **Ice Cave** | Very slippery; slides for a fast way down; own museum collection |
+| **Laboratory in the mountain** | Test rooms, science machine job, shrinking machine with the giant hamster, rocket books, a sneaking part with robots ("space sneaking robot level", N407), a note on climate change (P26) |
+| **Sewers** | Four parts, entered through manholes in village, Paradise Island and elsewhere. Valves, frog jumps over rising water, monsters. The fourth is the hated one (N388, N422, N764) |
+| **Dream world** | Reached by lying down in the "Sleepy Sleeper 3000" at Pine Design Furniture. Cloud land and the castle of the Sleep King (`5`) |
+| **Haunted House** | Named in a patch note of 0.9.2; ghost pet belongs to another place. Content: not found |
+
+### 1d. Space (1.0, 18 September 2025)
+
+| Place | What is there |
+|---|---|
+| **Wobbly Space Centre** (on the jungle island) | Training course, exhibition on space history, rocket |
+| **Space Station** | Hub: Space Port, homes, hotel with garden dome, disco, Space Garage ("Larry's Garage"), ring road, gun post |
+| **Space Mall** | Shops for Space Credits, escalator to Detective Biff, climbing wall |
+| **Space Diner** | Restaurant job |
+| **Asteroid Mine** | Mining job with worms that chase you (N837), platform building, Professor Peats' garden classes |
+| **Space Museum** | Run by the robot "The Collector" |
+| **Asteroid field** | Storms of rocks; the station lies in it |
+| **Outer places** | Crash site, shipwreck with a coffee robot, Obelisk Garden, bugs' nest, small wormhole, "Void" area, obstacle rooms of the aliens, a resort with a clothes shop, Space Mansion |
+
+Size: "probably about 1/3rd as big as the original game" (P231); "basically a full fleshed out second game" (P942).
+
+## 2. Jobs
+
+First time a job is done well it gives an achievement; most give clothes after some rounds.
+
+| Job | What you do | Since | What players say |
+|---|---|---|---|
+| **Jelly** | Bring five jellies to the Jelly Man | tutorial 0.5.5 | 84.8 % have it |
+| **Pizza** | Load boxes into the van, find the flag, ring | start | first timed job; hard to find the house |
+| **Pizza at midnight** | The client is a flying saucer: jetpack, alien suit | start | must be taken between about 12:00 and 12:30 at night (P136), or until 1:00 (P495) |
+| **Burger** | Build burgers from picture strips with the Burger-Omatic | start; easier 0.7.5 | short ways, steady pay (P125) |
+| **Furniture delivery** | Sofas and beds by lorry | start | - |
+| **Cake delivery°** | Named by one player (P145) | by 2021 | - |
+| **Emergency** | Drive the ambulance, push the patient in, back to hospital | start | nobody explains the button on its side (N587) |
+| **Air Rescue** | The same by helicopter in places without road | 0.7.0 | two to three minutes to another island (N617, N737) |
+| **Garbage** | Collect trash at chance places, press it | start; more pay 0.3.0 | some spots need jumping (N560) |
+| **Power plant** | Carry barrels of toxic waste, feed or avoid Louie | 0.2.0 | too much for one (N328) |
+| **Newspaper** | Drive the van; a cannon shoots papers at targets | 0.2.0; round on Paradise Island 0.7.6 | "impossible" alone for many, yet the best pay (P214, P401). At first every paper counted; later ten (P76) |
+| **Farm: plough, seed, harvest** | Three jobs in a row by tractor, seeder, combine | 0.4.0 | harvest is liked; money bags get in the way (N705) |
+| **Mining** | Ride down, break gems, carry up before time ends | 0.5.0 | best pay for one (P479: mine to buy the $10,000 villa) |
+| **Woodcutter** | Fell trees, bring logs | 0.6.0 | too much handling for the time (N521) |
+| **Science Machine** | Solve a code of colours or parts at the machine | 0.6.0; slightly improved 0.6.6 | machine slow (N249) |
+| **Fire Fighter** | Drive the engine, put out fires, jungle fires with the Water Balloon Tank | 0.6.0, tank 0.6.6 | one player's fire never went out (N423) |
+| **Jet flights°** | "you may even find yourself flying a jet" | 0.6.0 | detail not found |
+| **Wonderful Wobbly Quiz** | Quiz in the studio of Wobbly TV, questions about the game (P156) | 0.6.0 | quiz master outfit |
+| **Treasure hunting** | Buy a map ($25, $50, $75), search the red circle with a beeping detector, dig, sell or bring to the museum | 0.6.5 | loved by some, main grind for others |
+| **Ice cream** | Build sundaes, sauces by colour | 0.7.0; easier 0.7.7 | hard alone; colours alike for the colour-blind (P281) |
+| **Taxi** | Guests to flags | 0.7.0 | start in Paradise Island, village, city or in any taxi. Every guest pays |
+| **Disco** | Step on squares in rhythm | 0.7.5 | "the only accessible job and fun one" beside harvest (N560); too long, a miss counts more than a hit (N737) |
+| **Fishing** | Boats and piers, seven waters, fish book | 0.7.5; ice lake and book 0.7.6 | see section 7 |
+| **Recycling → Construction → Demolition** | Rubble to building material; lay walls with sacks and hammer; knock them down | 0.7.7 | demolition is a favourite (P938, P342) |
+| **Weather Researcher** | Catch weather balloons with a drone | 0.9.1 | - |
+| **Art Studio** | Chisel and paint a statue without painting too much | 0.9.1 | done once, never again (N560) |
+| **Asteroid Defence** (space) | Shoot rocks from the gun post, station has 100 health | 1.0; fewer rocks 1.0.0.3 | - |
+| **Space Rescue** | Find people in broken ships; the plan of the ship differs each time | 1.0 | - |
+| **Space Diner** | Serve guests | 1.0 | - |
+| **Asteroid Mine** | Mining with a pick and worms | 1.0 | bag did not appear for N670 |
+| **Space Disco** | Dance | 1.0 | no "complete" at full (N716), too hard (N820) |
+| **Ship cleaning and repair°** | Clean and mend ships that arrive | 1.0 | two ships overlapped and blocked the job (P847) |
+| **Space delivery°** | Blue ship "Wobbly Delivery" in picture `058-space-hotel-ring-road-delivery-ship.jpg` | 1.0 | detail not found |
+
+Announced as wishes only, not in the game: police work, prison, shop owner, bank robber as a job.
+
+## 3. Races and games in the world
+
+| Thing | Detail |
+|---|---|
+| **Races** | Kart, dock, city (one lap since 0.3.0), jet ski, biplane through rings, to Farm Island (0.6.6), hoverboard, a race in space (guess by the chequered flag on the map in a picture) |
+| **Sport** | Golf with own balls and clubs, football with goals, hockey and air hockey, bowling (pins must be set and balls fetched by hand, N30, P805), tennis court at a mansion |
+| **Play** | Swings, slides, trampolines, bouncy castles large and small, hot tubs, paddling pools, inflatables, showers, fireworks machines, musical instruments, treadmill, rides |
+| **Travel** | Train, subway, bus, zip lines; **parachute travel**: four places of "Perfect Parachutes" fly you for a fee over a place you choose (0.9.1); wormhole gates in space (guess by the picture) |
+| **Cinema** | Since 0.9.6 real little films, "action, adventure, romance and comedy". Romance: not for ours; a slapstick or nature film does the same |
+
+## 4. Missions on the island
+
+About a hundred jobs and missions by the store; named in the sources:
+
+| Mission | What it asks | Prize or note |
+|---|---|---|
+| **Jelly Man's secret** (0.7.6) | He collects jelly and hides something in his cellar. Collect parts for a machine, many trampolines, then build the **Jelly Car** | Car. The steering wheel vanished three times for N448 |
+| **Aliens' pizza** | Pizza job at midnight | Jetpack and alien suit |
+| **Flying saucer** | Find UFO parts; listen to beeps at telescopes | UFO, UFEgg. The beeps have no picture for the deaf (P281) |
+| **Ancient Trials** (0.7.5) | Help the archaeologists behind the door | Hoverboard, armour |
+| **Sword in the river°** | Only in a thunderstorm the sword can be pulled in the jungle river; carry it over half the map | A prize of the knight kind (guess). Lightning can destroy it on the way (N154, N504, P847) |
+| **Ghost pet°** | Two pearls, blue and green, from temple and cave to a secret place in the mine before the mine clock ends | Ghost. Fail once: both pearls gone (N354) |
+| **Detective Buck** (0.8.0; two more in 0.9.1) | Cases at the police station: lost sandwich, cat, cheese and others. One case a day | Praised by N560. Players hang in the third case, a cat that nobody finds under the trees (N661), and in the cheese case (P757) |
+| **Lost Sandwich, Desert Island** | Named in patch notes | - |
+| **Bobble Brothers, lost cow, bank** (0.9.1) | Side missions. In the bank you slip past guards and lasers | The bank is one of the hardest places (N408, N467, N519, N625) |
+| **Weather Station** | Help the Wobbly Climate Club | leads to the clouds (0.9.1 is called "Up in the clouds") |
+| **Sleepy Sleeper 3000** | Dream world, section 5 | sofa car, cloud outfit or moon boots |
+| **Deep in the Sewers** (0.9.4) | Main mission in four sewers; favour for Louie, a "delicious (but toxic) recipe" | Sewer Monster outfit |
+| **Rocket science in the jungle** (0.9.4) | Help the engineers | Rocket outfit; N440 calls it luck; day count mended in 1.2 |
+| **Observatory** | No mission proven: on a clear night one looks at the stars (news, 2021-11-18) | - |
+| **Giant crab** | A giant dancing crab (P297, P889) | detail not found |
+| **Crystal animal°** | Jumping course without check-points (N752) | detail not found |
+| **Old man's boot** | Marina (P579) | - |
+
+## 5. The dream world step by step (0.9.1)
+
+Told by N697 and N459; the words are ours.
+
+1. Try the bed in the furniture shop; you wake above the clouds.
+2. Errands for the "idea wobblies": bring four things, they become a "bridge" that you must still jump over.
+3. The castle of the Sleep King. A shop on the ground floor sells the invitation for $0 that opens the bridge upstairs.
+4. Last part: carry an **alarm clock** that must be kept wound with keys. If it stops, you begin again.
+   - Kitchen: ten of cake, fish, apple, meat, bread, turnip and cheese into the pot.
+   - Jumping room with the clock in hand and four banana skins on the way.
+   - Picture puzzle; pieces snap in at wrong places too.
+5. For the **sofa car** go up once more with a light bulb.
+
+No check-points between the parts (N367). Many of the angriest reviews of the game are about this mission.
+
+## 6. Missions in space (1.0)
+
+| Mission | Note |
+|---|---|
+| **Astronaut training** | Questions, courses, second gravity room made easier in 1.0.0.3 |
+| **Space Cadets** (at least three) | Dangerous tasks; Mission 03 has a ball-count puzzle. In the second the robot did not take the chip (N701) |
+| **Detective Biff** | Cases in the mall, upstairs |
+| **Professor Peats** | Garden lessons on the mine |
+| **Moo in space** | A cow lost in space; search ring on the map (P372) |
+| **Lost Glasses, Coffee Robot, crash site** | Named in 1.0.0.3 |
+| **Alien tests** | At least four rooms; count balls, first all, then one colour; hints are a single picture (P847) |
+| **Space crystal** | A children's game of stop and go: move only while nobody looks (P847) |
+| **A Moon in Space** | known only as the title of a guide |
+| **Mosquito piece** | Shrink yourself to get it (1.0.0.3) |
+
+Many go on only the next day, and much of the time is flying to somebody and back (N723).
+
+## 7. Collecting
+
+| Collection | Size and rule | Prize |
+|---|---|---|
+| **Presents** on the island | The number grew: 100 (2022), 125, 130 (N199); 120 named in one guide title (P670); 150 (P584, 2024). Each holds money or clothes. Since 0.9.5 the Present Wizard shows a missing one in his crystal ball for a fee | **Propeller hat** (flying) |
+| **Space Presents** | 50 (P670) | Wizard's spaceship |
+| **Museum** | Collections: Treasure, Paradise Island, Caves, Ocean, Ice Cave, Sewers (four pieces), Wizard (last, 0.9.5), and the first ones of 0.6.5. A piece glows yellow | Costumes for each; at the end the opening party, mayor's outfit and a surprise (N845: poor) |
+| **Space Museum** | "All three collections" by a guide's title | money, detail not found |
+| **Fish Book** | 47 kinds in 7 waters: shallow, deep, tropical, ice and others (N674). Colours tell rarity, violet is the rarest | **Super Yacht** |
+| **Candy canes** (winter) | every 10 brought to one of three gingerbread houses | winter clothes |
+| **Snowmen** (winter) | every 10 crushed | winter clothes |
+| **Toxic barrels** | counted since 0.4.5 | not found |
+
+**Pieces that come only out of treasure maps** (by luck): **city:** crown, fossil, wheel, dinosaur leg, spear; **jungle:** six, one of them the ancient mask; **mountain in the north:** five, among them a bone (all by N688 and N799). Place not told: a trilobite (N814), clubs and necklaces of cave people, dinosaur dung (N726), a piece with uranium whose chance is under 1 % by P917. Players count between 10 (P797) and 15 (N577) such pieces.
+
+**How the detector works:** hold it, walk in the red circle, beeps get faster; since 0.7.6 a light and since 0.9.1 a shake of the pad say the same. Dig with key 2 or d-pad left. Harder maps have a better chance.
+
+**Not for ours:** paying earned money for a map whose content is chance is close to a random box. Clean replacement: every map names one missing piece and always leads to it; skill and way make the price.
+
+## 8. Vehicles (more than 90 by the store; about 65 named here)
+
+| Group | Names found |
+|---|---|
+| Work | Pizza van, ambulance, fire engine, garbage truck, taxi, newspaper van, ice-cream truck, lorry with trunk, forklift, tractor, plough and seeder trailers, combine harvester, water balloon tank, vehicles for building and demolition (not named) |
+| Road | Estate car, pick-up, jeep, sports car, monster truck, bus, camper van (enter inside), quad, scooter, motor chopper (won, not bought), go-kart, lawnmower, Formula Wobbly (sandbox racetrack) |
+| Odd | Jelly Car, sofa car, caveman car, tomato cannon, rocket car, rocket dragster, rocket bike (sandbox since 1.2), space hopper, hamster ball, bouncy ball, bob sled, shopping cart |
+| Rail | Train, subway, roller coaster |
+| Air | Biplane, sea plane, jet, helicopters small and big, hot-air balloon, glider, hoverboard, UFO, UFEgg, weather drone, parachute |
+| Water | Jet ski, speedboat, yacht, Super Yacht, tugboat, large and small fishing boat, hovercraft, bumper boat |
+| Space | Small fighters, cargo ships, delivery ship, Wizard's spaceship, personal ship |
+| Winners of the drawing contest | in the game since 0.6.0; names not found |
+
+Shops: a normal car shop and **Magic Motors** on Paradise Island for the dear ones. Found vehicles are often better than bought ones (P479). A player's list of prices: not found.
+
+## 9. Houses
+
+| House | Price | Source |
+|---|---|---|
+| House in the village | $1,000 | picture `007-house-for-sale-1000-dollars.jpg` |
+| Log cabins | not found | 0.5.0 |
+| Chalet on the mountain | not found | P611 |
+| Apartments in the city, three more since 0.9.1 | lowered in 0.4.0 | news |
+| Farmhouse | not found | 0.4.0 |
+| Jungle huts | not found | 0.9.1 |
+| Mansions | $10,000 with tennis court, $11,000, $12,000 | P448, P540, P57 |
+| Home on the station, Space Mansion | Space Credits, not found | 1.0 |
+
+**What a house does:** place to start, own vehicle, wardrobe, bed, leave pets. **Rules:** only one at a time; sell it first, for half the price (N222, P193, P220, P467, P479). Two texts speak of several houses (P254, P611), but nobody describes owning two. You cannot furnish it (N705), nor lock it (N158). Things you leave inside are gone next time (P641).
+
+## 10. Pets
+
+Bought in the pet shop or first found, then still paid for (N661, N705). Up to three (N586, N737); names are filtered (P84, P901).
+
+| Pets named |
+|---|
+| Dog, big cat (own move since 0.8.1), parrot, snail, SpiderBurger (burger on legs), dinosaur, golf ball, snake, frog (new model 0.9.5), Gemmy, Gnome, Hedgehog, Outlet Monster (four winners of a contest), ghost, trash monster, "Doktor Auge" (a fish that costs $1,000, N223), five space pets (title only) |
+
+The **Unspeakable** pet, a guest figure after a YouTuber (guess), was exchanged for a plain frog; buyers were angry (N548, P737). You can lay a pet into a bed at home or at grandma's so that it does not follow (makers' answer to N29).
+
+## 11. Clothes (more than 500 by the store)
+
+Three slots: hat, top, pants; hair, glasses and beard use the hat slot (P422, N459). Each shop has its own goods; dye shops colour almost all.
+
+| Kind | Examples by update |
+|---|---|
+| Work clothes | hazmat, news round, farmer, miner, builder, fisher, fire, quiz master, disco, space captain |
+| Animals | chicken, crocodile, bee, monkey, cow, T. rex, sheep cardigan, frog hat, axolotl hat |
+| Food | fried egg, burger, pizza slice, spaghetti, pineapple, jelly hat |
+| Story | explorer, mummy, archaeologist, caveman, ancient armour, knight, robber, wizard, mayor, sewer monster, rocket |
+| Contest winners | Old Timey Fancy Pants, Rocket Suit, Sewer Monster, Whimsical Elf, Bunny Pajamas (2024, out of "over 1700" entries) |
+| Winter | elf, Santa, snowman, pudding, tree, cracker, roast dinner hat |
+| With a function | propeller hat, gadget hat, jetpack, moon boots, cloud pack, treasure backpack, magic cape, space helmets |
+| Hair | long, bushy, afro, bowl cut, plaits, daisy chain |
+
+### New clothes by update (as far as the patch notes list them)
+
+| Update | New pieces |
+|---|---|
+| 0.1.1, 2020-07 | Suit |
+| 0.2.0, 2020-08 | Hazmat costume, news round clothes, bushy eyebrows, long hair, monocle, big nose, sombrero, clown hat, suit pants, pipe |
+| 0.3.0, 2020-09 | Viking hat, fried egg hat, chicken costume, big crown, explorer outfit, mummy outfit |
+| 0.4.0, 2020-11 | Farmer's outfit, pyjamas, boxing set, snorkel set, vampire, traffic cone hat, wizard hat |
+| 0.4.5, 2020-12 | Snowman, Santa, Mrs Claus, elf, jester hat, laurel, rice farmer, burger hat, face mask, wispy moustache, Christmas jumpers, propeller hat |
+| 0.5.0, 2021-02 | Miner, bee, rainbow girl, pineapple, crocodile, raincoat, dangling tongue hat, cheap angel, Kappa, bow, flower |
+| 0.5.5, 2021-03 | Barrel, knight, tree, disguise glasses, plant pot, gnome, googly eyes, cyborg visor, flat cap, backwards cap, star glasses |
+| 0.6.5, 2021-08 | Archaeologist, T. rex, caveman, gold pants, amulet shirt, ancient mask |
+| 0.6.6, 2021-09 | Mushroom hat, wavy hair with daisy chain, paper bag hat, saucepan hat, chopsticks hair, treasure chest top, camouflage, toga, VR goggles, monkey |
+| 0.7.1, 2021-12 | Robber outfit, candy cane jumper, Christmas tree jumper and costume, reindeer, bauble shirt, pudding, cracker, roast dinner hat |
+| 0.7.5, 2022-04 | Candle hat, disco clothes, afro hair, spaghetti hat, Ancient Trial armour, toaster hat, fishing clothes, sweatpants, gemstone hat, Ocean Collection outfit |
+| 0.7.6, 2022-06 | Sheep cardigan, cow costume, dressing gown, umbrella hat, bunny ears |
+| 0.7.7, 2022-08 | Construction gear, bowl cut, pizza slice hat, frog face hat, giant top hat, axolotl hat, cardboard box, kimonos, frilled shirts, bushy hair, plaits, farm hat with pigtails, striped T-shirt, dungarees skirt, ski helmet |
+| 0.8.1, 2022-12 | Ripped jeans, beanies, ice block shoes, pumpkin hat, vest, turtle neck |
+| 0.9.4, 2024-03 | Nine outfits and pieces, five of them from the contest |
+| 0.9.5, 2024-07 | Present Wizard outfit, mayor's outfit, magic cape |
+| 1.0, 2025-09 | Space clothes; only the space captain's pants are named |
+
+Lists for 0.6.0, 0.7.0, 0.8.0, 0.9.1 and 0.9.6 are cut off or were never given.
+
+**Not for ours:** pipe (tobacco) and vampire; a bubble blower and a dragon are clean replacements. The wizard with "potions and spells" too: a tinkerer with odd inventions could sell the same double jump and finder.
+
+## 12. Props
+
+Prop shops since 0.5.5: food, fruit, coffee and cake, fast food, meat and others. Clothes are sold in six different shops (news, 2022-08-03). Toys in the world: toy helicopter, rocking horse, horse on a stick (0.2.0), surfboards and hatching sea turtles as decoration on Paradise Island (0.7.5, 0.7.6), swimming rings, trampolines. Other objects: fire extinguisher (flies like a rocket, P359), TNT and bombs, balloons, buckets, sofas and beds, instruments, inflatables, candy canes, telescopes. Bombs from the ground do not all explode: one museum piece looks like a bomb and does not (P235).
+
+## 13. Achievements
+
+68 in all, 20 of them rare. The saved page was cut after 26; shares of 25 December 2026:
+
+| Name | For | Share |
+|---|---|---|
+| A Wobbly Start | Jelly job | 84.8 % |
+| A Speedy Slice | Pizza | 48.7 |
+| Putting The Pedal To The Metal | kart race | 48.1 |
+| Look At Me Grandma! | $1,000 in the bank | 43.1 |
+| Dazzling On The Dance Floor | Disco | 42.0 |
+| Making Grandma Proud | first house | 40.0 |
+| Speedy Nee-Naw | Emergency | 38.9 |
+| Frantic Fares | Taxi | 38.8 |
+| Taking To The Skies! | plane race | 37.9 |
+| Monster Manager | Power plant | 36.1 |
+| Awesome Archaeologist | Temple | 35.0 |
+| Your New Best Friend | first pet | 34.6 |
+| A Daring Demolition | Demolition | 33.7 |
+| The Rapid Recycler | Recycling | 33.2 |
+| One Happy Hammerer | Construction | 32.3 |
+| Growing Your Own | Seeding | 31.1 |
+| Plowing Ahead | Ploughing | 29.9 |
+| Lumber Legend | Woodcutter | 29.4 |
+| You're My Wobbly Hero | Fire Fighter | 29.1 |
+| Rapid Delivery To Your Door | Newspaper | 28.9 |
+| What A Clever Wobbly | Quiz | 28.2 |
+| A Supernatural Delivery | pizza to the UFO | 26.8 |
+| Cleaning Up The Island | Garbage | 26.3 |
+| Flipping The Perfect Burger | Burger | 24.2 |
+| Cream Of The Crop | Harvest | 24.2 |
+| A New Frontier | go to space | 23.2 |
+
+Missing: 42. Reviews name three of them by content: $10,000 in the bank (N105, P919), every fish (P919), the whole museum (P919, added with 0.9.5).
+
+## 14. What each update brought
+
+| Version | Date | New | Changed rules |
+|---|---|---|---|
+| 0.1.1 | 2020-07-14 | Suit | Start of early access |
+| 0.2.0 | 2020-08-08 | Power plant, newspaper, sea plane, scooter | - |
+| 0.3.0 | 2020-09-15 | Temple puzzles, large map, lobby list, jet ski and biplane races, apartments | Public worlds; more pay for garbage and burger, cheaper clothes, dearer houses |
+| 0.4.0 | 2020-11-09 | Farm island, three farm jobs, clock, snow line, achievements | cheaper apartments |
+| 0.4.5 | 2020-12-03 | Snow time, inflatables | world-wide lobby list |
+| 0.5.0 | 2021-02-11 | Pets, mining, log cabins, hot tubs | - |
+| 0.5.5 | 2021-03-31 | Prop shops, emote wheel, tutorial, storm weather, house scene | Jelly job repeatable |
+| 0.6.0 | 2021-07-01 | Mountain laboratory, woodcutter, science, fire, quiz, contest vehicles | Worlds with four figures each; shops with own goods; side-by-side split screen. Many savegames were lost at this change |
+| 0.6.5 | 2021-08-10 | Museum, treasure hunting | - |
+| 0.6.6 | 2021-09-09 | Sleeping, fireworks, balloon tank, Treasure Collection, bouncy castles, race to Farm Island | Helicopters hover; buttons easier to press; time and weather saved |
+| 0.7.0 | 2021-11-18 | Paradise and Mansion Island, ice cream, taxi, air rescue, golf | Physics Precision |
+| 0.7.1 | 2021-12-09 | Candy canes | flying clothes off in the flower cave |
+| 0.7.5 | 2022-04-14 | Ancient Trials, caves, fishing, disco, boats | new water; burger easier |
+| 0.7.6 | 2022-06-24 | Jelly Man's secret, fish book, ice fishing, second paper round | light on the detector |
+| 0.7.7 | 2022-08-03 | Three building jobs | last 20 savegames kept on PC; ice cream easier |
+| 0.8.0 | 2022-10-19 | Many missions, Detective Buck, To Do list | Damage and free repair, Easy Grab, handbrake, very wide screens |
+| 0.8.1 | 2022-12-01 | Ice Cave with collection | Easy Grab can be switched off |
+| 0.9.0 | 2023-04-26 | Arcade with four modes, mod tools | - |
+| 0.9.1 | 2023-10-17 | Dream world, Weather Station, art studio, bank, apartments, huts, parachutes | Keys can be changed (keyboard and mouse), pad shakes |
+| 0.9.2 | 2023-12-01 | Winter | less memory, faster loading |
+| 0.9.4 | 2024-03-25 | Sewers, manholes, five contest outfits | 11 more languages |
+| 0.9.5 | 2024-07-24 | Present Wizard, last museum collection, opening day | Jumps more reliable |
+| 0.9.6 | 2024-12-02 | Films, new temple, racetrack, many new figures | map signs fade by height; brightness and contrast |
+| **1.0** | 2025-09-18 | Space | End of early access, higher price |
+| 1.0.0.3 | 2025-10-03 | - | Gravity room easier, fewer asteroids |
+| **1.1** | 2026-08-27 | - | Crossplay, invite codes |
+| **1.2** | 2026-11-20 | Winter again | achievements work again, sewer money fault closed, own keyboard for each player when naming a pet |
+
+The long patch notes were cut by the collector after about 4,000 signs, so small points at their ends are missing.

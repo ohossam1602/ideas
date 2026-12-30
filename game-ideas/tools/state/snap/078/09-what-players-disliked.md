@@ -1,0 +1,221 @@
+# Wobbly Life: What players disliked
+
+**Basis.** The same 1,859 Steam reviews as in `08`: 861 negative (**N**, nearly all that exist) and 998 positive (**P**, a sample), all read in full. The N figures were **counted by reading**: every negative review was put into the themes it names; one can stand in several. The P column says how many *positive* writers make the same complaint. N and P are never added up. "(translated)" = our translation.
+
+**How to weigh it.** 1,076 negative reviews stand against 36,440 positive ones. This file shows where the game hurts, not how most people feel. 231 of the 861 negative texts are shorter than 40 characters; many are written by children in anger, in capitals. "macht nicht wirklich spaß" (N61, "not really fun") is counted under boredom and says no more than that.
+
+**Before and after 1.0.** The last column compares the share among negative reviews before (635 reviews) and since 18 September 2025 (226 reviews).
+
+| # | What is disliked | N of 861 | P of 998 | before → since 1.0 |
+|---|---|---|---|---|
+| 1 | Boring, empty, money without a purpose | 132 (15 %) | few | 14.3 → 18.1 % |
+| 2 | Too hard, clocks, no checkpoints | 97 (11 %) | 11 | 11.3 → 11.1 % |
+| 3 | Steering, grabbing, buttons, driving | 93 (11 %) | not counted | 9.3 → 15.0 % |
+| 4 | Lost savegames | 84 (10 %) | not counted | 11.3 → 5.3 % |
+| 5 | Things vanish, fall through, fly off (bugs) | 84 (10 %) | not counted | 8.3 → 13.7 % |
+| 6 | Moving camera, sickness | 32 (4 %) | 4 | 2.8 → 6.2 % |
+| 7 | Online: delay, no way in | 67 (8 %) | 23 | 6.6 → 11.1 % |
+| 8 | Does not start, crashes | 61 (7 %) | - | 8.2 → 4.0 % |
+| 9 | Too dear | 50 (6 %) | few | 5.0 → 8.0 % |
+| 10 | Grind and luck | 40 (5 %) | 20 | 3.6 → 7.5 % |
+| 11 | Only for children | 22 (3 %) | - | - |
+| 12 | Only good with friends | 20 (2 %) | several | - |
+| 13 | Keys and pads | 20 (2 %) | - | - |
+| 14 | Rude strangers, theft of money | 18 (2 %) | - | - |
+| 15 | Space | 12 (1 %) | - | new |
+| 16 | Slow updates, long early access | 12 (1 %) | - | - |
+| 17 | Security of players' maps | 3 | - | two of them in November and December 2026 |
+| 18 | No play between machines | 10 | 9 | mended August 2026 |
+| 19 | Only four players, no chat | in others | 11 and 10 | - |
+| 20 | Achievements did not count | 6 | - | August to November 2026, mended |
+
+(Point 6 stands higher than its number, because it shuts people out completely and was promised.) No press review could be opened, so this file holds players only.
+
+### 1. Boring, empty, money without a purpose
+
+**What exactly.** After a few hours the jobs repeat, streets are empty, people stand still, food cannot be eaten, the house has no use. Money buys more things that do nothing.
+**How often.** 132 of 861; the most frequent complaint.
+**Why:** The best parts are hidden and the game does not say so. Who only follows the job icons sees a job board. N206, N298 and N365 stopped after one to three hours. For others the end comes when all is bought: "I have made $1,000,000 in this and I don't know what to freaking do now" (N275).
+**Voices.** "the game simply feels empty and hollow" (N561, aunt of two boys). "The world is dead and cold" (N860). "it gets old after 200 hours" (N87) belongs here, too, and shows how different the voices are.
+**For a new game.** Three cures: (1) show one secret early; (2) let people of the island do something all day; (3) give money a long purpose: furnish, build, give away.
+
+### 2. Too hard, clocks, no checkpoints
+
+**What exactly.** Jobs of about four minutes with a figure that slips; long missions that begin again from the start: dream castle with alarm clock, fourth sewer, bank, trials, hoverboard race.
+**How often.** 97 of 861; 11 positive writers as well.
+**Why:** The clocks were made for skilled adults, the look promises a game for small children. A soft body makes each try a matter of chance. Nothing lowers the difficulty.
+**Voices.** "Timed jobs are crazy hard for kids" (N32, 161 hours). "THERE ARE NO FLAMING CHECKPOINTS!!!" (N367). "It is simply NOT FUN" (N790, 97 hours). N407: the own child "had a meltdown" at the robot level.
+**Other side.** P62 finds the tight clocks right: "never boring" because of them (translated).
+**What changed.** Burger easier (April 2022), ice cream easier (August 2022), science machine slightly improved (September 2021), gravity room and asteroids easier (October 2025). Dream castle and sewers: no easing found.
+**For a new game.** Clock off as an option for everybody. Pay less for slow work, never nothing (idea of N608). A checkpoint after every hard part.
+
+### 3. Steering, grabbing, buttons, driving
+
+**What exactly.** The hand sticks to the wall instead of the button; objects slip; the figure falls after a jump; cars slide "as if on butter" (N496, translated).
+**How often.** 93 of 861, and rising since 1.0.
+**Why:** Clumsiness is the joke of the game, but the jobs ask for precision. N608 asks why one has free arms and cannot climb. And the button of a van is tiny: "such a small hit box that it takes dozens of attempts" (N811).
+**Voices.** "The floppiness is so unpredictable and uncontrollable" (N718). "after struggling to pick something up off the ground for 10 minutes I quit playing" (N346).
+**What changed.** Buttons "should now be easier" to press (September 2021), better grabbing (August 2022), Easy Grab (October 2022), better jumps (July 2024). The complaints about buttons went on after each of these (N346 in 2023, N811 in September 2026).
+**For a new game.** Clumsy when running free, sure when working: near a button or handle the hand must snap.
+
+### 4. Lost savegames
+
+**What exactly.** The world, the money or all things are gone after a crash, an update or simply the next day.
+**How often.** 84 of 861. Share halved since 1.0, but not gone (N709, N753, N853 in 2026).
+**Why:** Broken files, above all when the save system was rebuilt in July 2021. The makers wrote that they did not know "exactly what causes the save issues" (news, 2022-08-03).
+**Voices.** "He lost everything he worked so long and hard for." (N139, a boy of seven, 52 hours). "Kids are pretty disappointed." (N19).
+**What changed.** Protection in March 2021; since August 2022 the last 20 states are kept on PC. To get one back you must copy files in a hidden folder; many never learn of it.
+**For a new game.** Keep ten states and show them in the menu as pictures with date: "Go back to yesterday". That is a duty where children play.
+
+### 5. Things vanish, fall through, fly off
+
+**What exactly.** Quest pieces sink or disappear in a car, bags fly away when the van is touched, people of a mission vanish, heads stick in ceilings.
+**How often.** 84 of 861; 8.3 % before 1.0, 13.7 % since.
+**Why:** Everything is a loose body, and far things are deleted to save power. In this game a lost thing is lost work of half an hour.
+**Voices.** "I HAD FIFTY MONEY BAGS AND THEY ALL FLEW IN DIFFERENT DIRECTIONS!!!" (N195). "my car glitched an over $4,000 went flying" (N507, after 13 hours). A piece fell into water after lightning struck (N505, N665).
+**What changed.** Repairs in every update; museum pieces got better protection against falling through the world (July 2024).
+**For a new game.** Important things may never be deleted: they return to the last safe place and the map shows them. Tie loads down in vehicles.
+
+### 6. Moving camera, sickness
+
+**What exactly.** The view hangs on the swaying figure and shakes with every step; it cannot be calmed.
+**How often.** 32 of 861, 27 of them plainly about sickness; 4 positive writers too.
+**Why:** It is a decision of the makers. In April 2021 they promised to look into an option (answer to N25). N669 reports that they do not see a problem. In June 2026 N773 finds the old promise and no switch.
+**Voices.** "makes you VERY VERY DIZZY" (N25, +36, the most helpful negative review of all). Many stopped within half an hour: N264, N563, N651, N653. "This game almost made my wife puke." (P611).
+**For a new game.** Steady camera as the standard, sway as an option. It costs little and saves whole families.
+
+### 7. Online: delay, no way in
+
+**What exactly.** All guests feel a delay between key and movement; joining fails; the connection breaks and money is lost.
+**How often.** 67 of 861 and 23 of 998. Since crossplay came (August 2026) 16 of 70 negative reviews speak of it.
+**Why:** The figure of a guest is computed on the host's PC, so every step waits for the way there and back. With jumps to the second that is deadly. Improved in August 2021, never removed.
+**Voices.** "it completely unplayable no matter who the host is" (N260, +28, two people in one house). "our first 30-45 minutes or gameplay is : Restarting the game until everyone is able to join" (N818, October 2026). A parent bought two copies for the child's sake and could never connect (N851).
+**For a new game.** The own figure must react at once on the own machine. Play in one house must work without the internet.
+
+### 8. Does not start, crashes
+
+**What exactly.** Black screen after "play", endless loading, freezing; one new PC fails when flying to space (N850).
+**How often.** 61 of 861, halved since 1.0.
+**Why:** Different causes; many reports have ten words and no detail.
+**Voices.** "Crashes constantly, freezes the whole computer up" (N167). "when i press play the screen gose black" (N148).
+**For a new game.** A safe start with lowest settings after a failed start, and a plain message.
+
+### 9. Too dear
+
+**What exactly.** From 9 to 25 dollars within five years, in some countries far more.
+**How often.** 50 of 861; share up from 5.0 to 8.0 % since 1.0.
+**Why:** Early buyers compare with the old price (N140, N768, N861); new ones with bigger games (N736 with Goat Simulator 3 in the same sale).
+**Voices.** "they jacked up the price form 10$ to 22$" (N768). "it was worth it when it was thirteen bucks" (N861).
+**For a new game.** Say early and openly that the price will rise with the content; set fair prices by country.
+
+### 10. Grind and luck
+
+**What exactly.** 47 fish and 10 to 15 museum pieces come by chance, with doubles without end; jobs pay little.
+**How often.** 40 of 861, share doubled; 20 positive writers too.
+**Why:** The long goals are chance and not skill. No help grows with the number of tries; N688, after a week on the maps, asks for exactly that ("pity timer").
+**Voices.** "completely random on whether you get a new artifact, junk or an artifact you already got" (P919). "3 hours and didnt get the artifact yet, guess it needs a decade." (N846). N665's hand hurt from fishing.
+**For a new game.** Every map leads to a missing piece; the way is the work. See `11`.
+
+### 11. Only for children
+
+**What exactly.** Adults feel cheated by the many good reviews.
+**How often.** 22 of 861.
+**Why:** The shop page does not say it plainly; videos show the funniest minutes.
+**Voices.** "this is a children's game and that wasn't obvious from the store page" (N693). N201 gives an adult two hours of play and a child sixty.
+**For a new game.** "For families" on the first line.
+
+### 12. Only good with friends
+
+**What exactly.** Alone the jokes have no audience and some jobs need more hands (newspaper, ice cream, power plant).
+**How often.** 20 of 861; many positive writers say the same in kind words.
+**Voices.** "this game can get very boring on your own" (N647, +5).
+**Why:** Bodies and pranks are the content; the island answers little.
+**For a new game.** A helper that can be called for every two-person job.
+
+### 13. Keys and pads
+
+**What exactly.** Player one is forced to the keyboard, or the pad opens a second player by mistake; not all keys can be changed; other pads than Xbox ones do badly.
+**How often.** 20 of 861.
+**Why:** One hidden switch (`07`, section 4).
+**Voices.** "I have to get up, walk to the desk and press Spacebar." (N601). "FORCES player one to use keyboard & mouse" (N703).
+**For a new game.** Ask by picture at the start who holds what.
+
+### 14. Rude strangers, theft of money
+
+**What exactly.** Being thrown out at once, thrown into the sea, robbed of bags. Some also complain about the tone in the game's chat groups outside.
+**How often.** 18 of 861.
+**Why:** Bags belong to whoever carries them, and an open world is one click away; N28 landed there by accident.
+**Voices.** "If You Even Think About Playing With Others Don't They Will Kick You" (N837). "I cant join any lobbies everyone just kicks me" (N644).
+**For a new game.** Own money goes to the own account; friends only as the standard.
+
+### 15. Space
+
+**What exactly.** New money, dear goods, long flights, waiting for the next day.
+**How often.** 12 of 861; 26 of 998 praise space.
+**Why:** Rich players start from zero; missions are stretched.
+**Voices.** "most make you wait until the next day" is what N723 means by "artificially lengthened". "space to hard" (N645).
+**For a new game.** A new world may have new shops, but the old wealth should count.
+
+### 16. Slow updates, long early access
+
+**How often.** 12 of 861.
+**What exactly.** Five years in early access, the end moved twice; months without news.
+**Why:** A small team; toys and shirts were announced meanwhile ("merch slop", N231).
+**Voices.** "Why is it still early access? It's clearly a complete game" (N361).
+**For a new game.** Small, frequent signs of life, and no goods before the promised part is there.
+
+### 17. Security of players' maps
+
+**What exactly.** Two players report in November and December 2026 that foreign code ran on their PC through the Workshop or an invitation; one lost mail and other accounts. An older one had an alarm of the virus scanner (N146, 2022).
+**How often.** 3 of 861, but the heaviest harm of all.
+**Why:** Maps made with Unity can carry program parts (guess). No note of the makers speaks of it up to 1.2; the only security item in the notes is a Unity patch in 1.0.0.3 (news, 2025-10-03). The three reports are players' words and were not checked.
+**Voices.** "Got hacked when joining someone under the 'steam workshop' setting." (N833, +9).
+**For a new game.** Players' maps as pure data, never as code; and none for children's accounts without a check.
+
+### 18. No play between machines
+
+**How often.** 10 of 861, 9 of 998, all before August 2026.
+**What exactly.** Cousins on console and PC could not meet.
+**Why:** Families own mixed machines.
+**What changed.** Since 1.1 it works with a code; phones stay among themselves. When Nintendo had not yet passed version 1.2, Switch and PC were parted again (N795).
+**Voices.** "I got the game to play with my friend on Xbox, cant play with him since there is no crossplay." (N509).
+**For a new game.** Plan it from the first day; let neighbouring versions play together.
+
+### 19. Only four players, no chat
+
+**How often.** Among positive writers 11 want more places and 10 a chat; five praise the missing chat.
+**What exactly.** Families of five, groups of six.
+**Why:** The market of parties has grown to eight and more (guess); some use a mod for eight (P847).
+**Voices.** "only wish i could play with more people than 4." (P414, +217).
+**For a new game.** Six in the free world; ready phrases in place of a chat.
+
+### 20. Achievements did not count
+
+**How often.** 6 of 861, all from August to November 2026.
+**What exactly.** After 1.1 nothing was counted on Steam.
+**Voices.** "fix the achievements and i'll give this a better review" (N806).
+**What changed.** Mended with 1.2 on 20 November 2026.
+**Why:** A side effect of the crossplay work (guess).
+**For a new game.** Test the reward system of each shop with every update; collectors are the most loyal players.
+
+## When the mood sank
+
+| Time | Share of good reviews | Reason by the reviews |
+|---|---|---|
+| Usual | 96 to 97 % | - |
+| April to June 2024 | 94 % | Sewers: too hard, water clock (N402, N408, N422, N436) |
+| Since September 2025 | normal, but new tone | higher price, buggy start of space (N662, N682), sickness |
+| October, November 2026 | 94 and 93 % | crossplay: joining fails, achievements dead, pads (N806, N818, N819, N839) |
+
+## Why people stopped
+
+| Reason | Where it shows |
+|---|---|
+| Sick within the first half hour | point 6 |
+| The first clock could not be beaten with a child | point 2 |
+| "Saw everything" after two hours, no secret found | point 1 |
+| Savegame gone | point 4 |
+| Friend could not join | point 7 |
+| All bought, only luck left | point 10 |
+
+108 of the 861 gave the game back.

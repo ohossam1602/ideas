@@ -52,7 +52,7 @@ Clean, thick, toy-like shapes in strong flat colours under warm light; "charming
 | `019-arcade-hall-with-bowling-lanes.jpg` | Hall with lanes, machines, palms, rides for children | One pattern on the floor and one odd light colour are enough to say "arcade". The machines themselves are simple boxes |
 | `048-wobbly-mine-entrance-night.jpg` | Wooden gate in the mountain, miner with lamp before it | The giver of the job stands beside the door in work clothes: person, place and sign are one group |
 | `044-van-full-of-money-at-the-atm.jpg` | Two cash machines beside a clothes shop | Earning and spending lie ten steps apart |
-| `009-space-station-space-port.jpg` | Hexagon plates, chequered rockets | The hexagon belongs to space alone; on the island nothing has that form, so one knows at once where one is |
+| `009-space-station-space-port.jpg` | Hexagon plates, chequered rockets | The hexagon is the mark of space; in our pictures of the island no ground has that form, so one knows at once where one is |
 | `027-pink-spaceship-at-larrys-garage.jpg` | Angular ship in pink and yellow, neon sign | In black space colours may be louder than on the island |
 | `033-space-fighter-and-cow-suit.jpg` | Slim green-white fighter | Fast things are slim and pointed, carriers are blocks (compare `058-space-hotel-ring-road-delivery-ship.jpg`) |
 | `037-three-space-suits-with-ghost-pet.jpg` | Three suits with lamps and stripes | Lights on the body keep a figure readable in the dark |
@@ -105,16 +105,48 @@ White rounded letters, dark see-through plates, large pictures as buttons (`004-
 | 2024-12 | dozens of new people with small scenes; faster jungle; temple, grass without flat pictures, brightness and contrast to choose |
 | 2026-08 | sharper picture on Switch 2 |
 
-## 9. What players say
+## 9. Speed, faults of the picture, and what looks dated
 
-**Liked:** 99 of 998 positive writers praise the look as cute, colourful or charming; P417 says it speaks to children and adults alike; P681 calls it "a wonderful comic book like theme". 14 negative writers like it as well (N28, N166, N782 among them).
-**Disliked:** plain blocks appear early in the distance, and P467 calls them ugly; the city is empty; "very childish" (N637). To N791 it is "just straight up bare bones"; N545 finds it twenty years old; N736 calls picture details and screen design rough. Seven negative writers dislike the look. All in all little is said of the picture in negative reviews: it is not the reason why people leave.
+No own test was possible; this is what players and makers write. The good and the bad voices are nearly even, and they come from strong and from weak machines alike, so the graphics card alone does not decide (our judgement).
 
-## 10. What can be learnt
+| Side | Who | What |
+|---|---|---|
+| **Runs well** | 16 positive writers and one negative one (read) | "potato PC" (P156), chip without own graphics card (P336), old PC (P262), "in spite of my bad computer" (P516, translated), low equipment (P565), Steam Deck (P281, P446, P942), "very good performance, even with 4x split screen" (N737, March 2026), good optimisation (P727), "runs great on every platform" (P916) |
+| **Runs badly** | 16 negative writers (read) | i7-13700K with 32 GB: playable only at 800x600 and lowest settings (N277); stutter down to one frame for 20 seconds on several new PCs, worse with each update (N494); about 5 frames with two children on one screen, a "slide show" as soon as it rains (N802, September 2026); more players on one PC make the game slower (N230); jerky picture for N557, N778, N280, N404; a laptop that lags (N855); a warning to owners of weak PCs (N308) |
+| **Also from fans** | 4 positive writers | weak laptop does not manage it (P77, P533); drops with several players in busy places (P713); slow even with low settings (P545). Beside that hiccups in the city on the Steam Deck (P281) and loud fans on a laptop with an RTX 5070 (P847) |
+
+**What costs speed, by these voices:** a second, third and fourth picture on one PC, rain, the city, places with many things.
+
+| Date | What the makers did for speed |
+|---|---|
+| 2020-11-09, 2020-12-03, 2021-01-05 | render distance to choose, faster change between areas, help for weak PCs |
+| 2021-08-10 | shorter first loading, "Support for low end computers (To some degree)" |
+| 2021-11-18 | Physics Precision: 45 steps a second in place of 60 |
+| 2023-12-01 | "Massive memory improvements", faster loading |
+| 2024-07-24 | areas no longer load everything at once |
+| 2024-12-02 | jungle, drawing and animation, above all for weak machines |
+| 2026-11-20 | with split screen the first area no longer stays loaded for ever |
+
+**What looks dated or poor:**
+
+- The world turns into plain blocks close to the player, also on a PC with an RTX 4090 (P467).
+- N545 calls the picture out of date, like one of the early 2000s (translated); N791 "just straight up bare bones"; N557 "looks like crap"; N749 "sterile"; N736 finds details and screen design rough.
+- Signs shrink with the picture: with split screen the icons on the round map become "horribly tiny" (N563).
+- A wide field of view bends the picture strongly at the edges (N563).
+- The own figure vanishes when the camera comes too close, just when one needs to see the hand (P714, N808, N521).
+
+**For ours:** measure with four pictures, in rain, in the busiest street, on a family laptop. If the machine becomes too slow, every clock must become slower with it.
+
+## 10. What players say
+
+**Liked:** 79 of 998 positive writers praise the look in their own words as cute, colourful, charming or well made, 8 more only in tick lists (all 99 word hits read); P417 says it speaks to children and adults alike; P681 calls it "a wonderful comic book like theme". 14 negative writers like it as well (N28, N166, N782 among them).
+**Disliked:** the points of section 9; the city is empty; "very childish" (N637). Seven negative writers dislike the look. All in all little is said of the picture in negative reviews: it is not the reason why people leave.
+
+## 11. What can be learnt
 
 1. A face of two dots is enough when the body acts.
 2. One sign per building replaces a map for small children.
 3. Give each district one colour and one light, then a view from the air explains the world.
 4. Let the ground remember: furrows, tracks in snow, paint steps. It is cheap and gives a feeling of effect.
 5. Keep night violet, not black.
-6. Do not hide the button of a machine in the same colour as the wall; here the art makes the most hated movement harder (guess, from N346, N351).
+6. Do not hide the button of a machine in the same colour as the wall; here the art makes the much complained-of pressing of buttons harder (guess, from N346, N351).

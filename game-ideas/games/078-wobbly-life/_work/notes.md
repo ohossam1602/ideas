@@ -33,7 +33,10 @@
 - No website could be opened (network refuses them); WebSearch gave titles only, 12 of 12 used.
 - The posts never give prices or pay; both had to be taken from pictures and reviews.
 - `gm` must be called by its full address, the relative one is refused.
-- A wrong line on Workshop protection in 1.2 stood in 02 and 09 for a while; the patch note says nothing of it, so it was taken out.
+- First repair: the word list for "friends" in tmp/pos.py holds "SO", which also finds every "so", and "friend", which finds "family friendly": 563 hits now, about 350 real ones (tmp/friends2.py). Don't use pos.py for figures without reading the hits.
+- First repair: many figures of 08 were word hits and stood as opinions; all hits were read, the excluded ones stand by number in tmp/read_counts.py.
+- First repair: no website could be opened; 4 of 4 WebSearch used (titles only; nothing on Lost Glasses, Buck's cases or the last space mission; new: addresses that speak of 12 space museum pieces); steps of missions, key list, prices and names of pieces stay open for that reason.
+- Correction (first repair): the line on Workshop protection in 1.2 was right after all. It stands in the running text of the post of 2026-11-20, just before the patch list, and is told again in 02 and 09.
 
 ## Negative reviews: all 861 read whole (with cut-off ends)
 Dates = first writing; texts may be edited later (N120, N140 2022 speak of the space update; N282 2023-06 of the sewers). Tally = tmp/themes.py -> tmp/neg-counts.txt (one review can count in several themes).
@@ -76,6 +79,14 @@ Complaints inside positives (read): online lag 23; job timers 11 (one likes them
 - P350: same job with more than 2 people at once glitches; construction 3 work, 2 paid. P552: both must stand near for hand-in. P847: some quests count only for who does them himself; mod for 8 players; space: 'red light green light' crystal; alien ball-count test; repair-ship job overlap bug; nuclear jetpack; sword in the stone in the jungle river during thunder.
 - P326 respawn by nearest spawn axis. P361 sandbox options: faster, higher jump. P417 zip lines, bus company; slow cars safer for loads, fast for time. P426: grab helicopter outside, chain of hands. P396: cars better by price; clothes with powers. P420 some unlocks happen inside a job or race. P421 lost important items respawn where found. P444 lab: shrink level. P465 music shop. P513 pets: ghost, burger-spider, trash monster. P518 treasure spots under ground. P553 no map icon for lost cash. P577/P76 newspaper: all must be delivered; later only 10.
 - P670: all 120 presents -> Propeller Hat; 50 space presents -> Wizard's spaceship. P584 150 presents (2024-04). P812: dream kingdom reward moon boots instead of cloud outfit. P917: uranium artifact <1%. P919: 100% on 2024-03-31, then museum achievement. P797: 100% in 99 h; about 500 fish. P810 about 200 h. P821 rocket car at shipping dock. P285 container near docks. P889 giant crab secret. P902..; P967/P777: always start at the house (or granny). P998: a toddler deletes saves. P885 no progress transfer between platforms. P894 BepInEx. P849 Backrooms mode in the arcade (mod). P897 R3 = sandbox menu. P968 crashes with crossplay; P970 code entry.
+## First repair, 2026-12-30 (figures read again)
+- Fair price 64 (102 hits: 15 accidents, 20 "worth it" without money, 3 against). Physics praised 43 of 71. Makers praised 109 of 201 (55 wait, 27 neutral, 10 complain). Jobs and content praised about 300 of 391. Laughter 153 of 159. Clothes etc. 152 of 221. Family in own words 216 of 248. Split screen 46 of 54. No violence 41 of 45. Look 79 of 99 and 8 tick lists. Friends about 350. Secrets about 240.
+- Runs well 16 P (P11 P101 P155 P156 P262 P281 P336 P379 P446 P516 P565 P580 P727 P771 P916 P942) and N737; runs badly 16 N (N10 N38 N75 N230 N277 N280 N308 N402 N404 N406 N477 N494 N557 N778 N802 N855) and P77 P533 P545 P713.
+- Sickness by name 22 N. Things that vanish 45 N: 38 in the bug list (N4 N149 N152 N194 N195 N226 N229 N354 N405 N412 N419 N430 N448 N450 N488 N492 N494 N505 N507 N542 N566 N570 N602 N608 N617 N627 N654 N662 N665 N670 N705 N707 N739 N767 N769 N770 N810 N816) and N154 N162 N515 N521 N688 N702 N737.
+- Too dear 49 N (N767 taken out: it speaks of money inside the game).
+- Dream castle: complaints N352 N359 N367 N459 N500 N522 N697 N831 (8), P697 mildly. Last search for open places: tmp/open.py, tmp/open2.py (results open.txt, open2.txt).
+- Fun alone, too: about 45 P; weaker alone: about 20 P; repetitive or empty: 17 P.
+
 ## Pictures: 59 kept (17 store, 42 players'). 18 left out as posed jokes, cheats, doubles.
 Facts read from pictures: maps $25/$50/$75; house $1000, four uses; viking helmet $200; minimap time + weather sign; hint "2 Turn Off Gadget Hat"; "Gears down" key C / d-pad; "Press A to join!"; job badge upper left, clock on top; "Health: 100" asteroid defence; "Larry's Garage" in space; "Wobbly Delivery" ship; hotel; Steve leads the expedition; Jelly Man line "Would you go grab some jelly for me?"; Wobbly Mine; Magic Motors; Joe's Repairs; emotes "Need Help", heart; sums $30 $38 $50 on bags; sandbox "Menu R".
 ## WebSearch: 12 of 12 used (titles only)

@@ -17,12 +17,12 @@ Marks as in `00-overview.md`: (news, date) = makers' post; N / P + number = our 
 | Jump | Many jumping puzzles. Update 0.9.5 (July 2024) mended faults so that jumps come more reliably; in May 2026 N764 still reports that the jump key fails half the time and that one slides off clean pipes | news, 2024-07-24; N764 |
 | Two arms | Each arm has its own button. While you hold it, the arm stretches forward; the hand sticks to whatever it touches until you let go. "Everything can be dual-wielded!!" (P478) | P611, P281 |
 | Easy Grab | Since 0.8.0 (October 2022) the arm moves by itself towards a near object. Can be switched off since 0.8.1 | news |
-| Buttons | Doors of trucks, trunks, machines and lifts have real buttons that must be pushed with the hand. The most hated movement of the game: the hand grips the wall beside it (N346, N351, P883) | reviews |
+| Buttons | Doors of trucks, trunks, machines and lifts have real buttons that must be pushed with the hand. At least ten negative writers complain of just this movement; the hand grips the wall beside it or misses (N346, N351, N450, N655, N706, N707, N733, N782, N811, N824) | reviews |
 | Falling over | A button makes the figure go limp on purpose; high falls, blasts, trampolines and hard knocks do it too: stars circle round the head (picture `030-knocked-out-stars-round-the-head.jpg`). You get up only after touching the ground (N705) | P5, N544, N448 |
 | Climb | The figure cannot pull itself up a wall as in Human Fall Flat (N150, N496, N608) | reviews |
 | Swim | It cannot. Deep water means drowning (animation since 0.7.6) and coming back at the nearest spot. Rings, inflatables and boats float | N459, P318, P528; news, 2022-06-24 |
 | Holding people | You can hold other players by hand, hang on wings, bumpers and propellers, or build a chain of four on a zip line (picture `002-four-wobblies-on-the-zip-line.jpg`). Computer figures cannot be grabbed or knocked over (N608) | P426, P29 |
-| Stuck | Pause menu → Respawn. It sends you to the nearest spawn point, which on a mountain can be the beach below (P326) | P343 |
+| Stuck | Pause menu (Esc) → Respawn. It sends you to the nearest spawn point, which on a mountain can be the beach below (P326) | P343 |
 | Scale | In the laboratory a machine shrinks you: a hamster becomes a giant | P444, P26, picture `039-giant-hamster-in-the-shrink-lab.jpg` |
 
 **Clothes with a function** change these rules: propeller or "gadget" hat (flies), jetpack of the alien suit (flies), moon boots and cloud pack (double jump, news 2024-07-25), treasure backpack that shoots coins, wizard's outfit with "a few surprising tricks", space helmet. Some places switch them off: in the flower cave such clothes do not work since 0.7.1 (news, 2021-12-09).
@@ -33,7 +33,7 @@ Marks as in `00-overview.md`: (news, date) = makers' post; N / P + number = our 
 2. **Load is loose.** It slides, falls out in bends and flies away in a crash. Slow cars are safer for goods, fast ones win against the clock (P417). Doors of the big helicopter stay open, so things fall out (P281, P946, N705).
 3. **Distance deletes.** When you move too far away, loose things disappear (N608, P467, P610).
 4. **Water deletes** most things that sink: it is enough when the water would reach over your head (N705, P463). N705 adds "UNLESS you have certain late game items"; which ones: not found.
-5. **Quest things** came back at the place of finding in one player's experience (P421); many others had to repeat the whole search (N292, N354, N602). Both are reported; no patch note settles it.
+5. **Quest things** came back at the place of finding in one player's experience (P421); three others had to repeat the whole search (N292, N354, N602). Both are reported; no patch note settles it.
 6. **Museum pieces** glow yellow and must be carried like everything else. Only the rescue helicopter holds them safely in flight (N816); with a plane one needs a friend as holder or the propeller hat (P267); P235 brought one by hot-air balloon and truck.
 7. **Props** bought in shops are never kept. There is no limit how many you buy (news, 2021-03-31).
 8. **Food cannot be eaten.** It is a toy (P419, P479, N60).
@@ -54,7 +54,7 @@ Prices and pay: `03-progression-and-economy.md`.
 |---|---|
 | Taking | Any car, parked or driving, can be used. When you hit a driver's car, some get angry, follow you and ram you (P396, P522, P549). No police follows |
 | Seats | Friends sit inside or hold on outside. Pets do not get in properly (N521, N561), although one player's snake followed in a car (P295) |
-| Driving | Left-hand traffic (P467). Cars slip and turn very sharply; many find them the worst part, others funny. The handbrake was rebuilt in 0.8.0 for "cool skids" |
+| Driving | Left-hand traffic (P467). Cars slip and turn very sharply; N463 and N791 count them among the worst parts, P108 finds them funny. The handbrake was rebuilt in 0.8.0 for "cool skids" |
 | Damage | Since 0.8.0 (October 2022): body bends, windows break, in the end the car explodes. Joe's Repairs mends for free, near the paint shops |
 | Flying | In spring 2021 planes and helicopters simply flew where you looked (P108, P109). Since 0.6.6 (news, 2021-09-09) the helicopter steering is improved and helicopters can hover; how planes are steered today: not found. Aircraft burst easily (N661, P781); the flying saucer cannot be destroyed (P297) |
 | Boats | New water physics since 0.7.5 (April 2022): yacht, speedboat, tug, fishing boats |
@@ -89,7 +89,7 @@ Prices and pay: `03-progression-and-economy.md`.
 4. **First bag.** Carry it to the cash machine. In an online world a stranger may already jump into your car (N28).
 5. **The map opens** with dozens of icons: jobs, shops, taxis, telephone boxes, stars.
 6. **First own job**, mostly pizza (48.7 % of owners have done it, against 84.8 % for the jelly).
-7. **First dead end:** the clock of the next jobs. Several players gave up here within two hours (N230: only the tutorial done, five other jobs failed; N257, N276).
+7. **First dead end:** the clock of the next jobs. Several players gave up here within two hours (N230: only the tutorial done, five other jobs failed, on a PC that slowed down while the clock did not; N257, N276).
 8. **First discovery:** a zip line, a cave under a bridge, a playground, a present.
 
 **How the game teaches itself:** pictures on boards (burger strip, treasure board), one line of speech, key hints at the left edge, a To Do list since 0.8.0. What it does not teach: fishing (N443), how patients get into the car, why something counts or does not. Many go to YouTube for it.
@@ -112,9 +112,13 @@ The single jobs stand as a table in `02-content.md`.
 | Alone | Even alone the network host is your own PC |
 | Split screen | 2 to 4 on one PC, side by side or one above the other (option since 0.6.0). Each has an own map, field of view and purse. Works while online too: free places are filled |
 | Online | Up to 4. Public or friends only; kick and invite in the pause menu. Since 1.1 also with an invite code. One player's PC is the host: only this player has no delay |
-| Talk | No text, no voice. Emote wheel (since 0.5.5): ready words and pictures such as "Need Help", heart, "How do I get down from here?". Parents praise it as safe, others miss a chat |
+| Talk | No text, no voice. Emote wheel (since 0.5.5): ready words and pictures such as "Need Help", heart, "How do I get down from here?"; more were added later (P281). Parents praise it as safe, others miss a chat |
 | Whose progress? | A **world** keeps missions, house story, museum. A **figure** keeps money, clothes, vehicles, house (news, 2021-07-01). A guest's finds go to the host's museum (P568). Some quests count only for the player who did the act (N687, N764, P847) |
 | More than four | Only with mods (P787, P847) |
+| Over the home network | Not offered: "I'm afraid we don't support LAN" (makers' answer to N295, July 2023); P772 misses it in July 2025. Two PCs in one house must both go through the internet, with the same delay (N260, N275) |
+| Steam's Remote Play Together | Not offered, although one copy on one screen would suit it: asked for by P108 (2021), N451 (2024), N656 (2025) and N777 (June 2026). N656 used an outside program instead |
+
+**Why guests feel a delay.** One player's PC is the host for all. Two players name a second cause: the makers add an own delay to the input of online play so that nothing stutters (N260, from reading in the game's forums; N275). Told are about one second (N68, N235, N244, N286), four (N356) and five (N260, N406), also between two people in one house.
 
 ## 11. Arcade
 
@@ -152,4 +156,6 @@ Reached from the main menu since 0.9.0 (April 2023), with an own lobby. Each mod
 
 - **Physics Precision** (since 0.7.0): High = 60 steps a second, Low = 45; the host's choice counts for all.
 - Optimize Physics (since 0.4.0) can be switched off when things jump about (maker's answer to N4).
-- Areas load in pieces; far things become plain blocks early (P467).
+- Areas load in pieces; far things become plain blocks early (P467), and no option can switch that off.
+- **When the PC is too slow, the job clock is not.** "the more local players you add, the slower the game runs (but time remains consistent)": so a job on a split screen can become impossible (N230).
+- What players say about the speed of the game, and what the makers did for it: `04`, section 9.

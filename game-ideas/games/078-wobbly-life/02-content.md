@@ -40,7 +40,7 @@ Wobbly Island is one connected land with a snow mountain in the middle, sea roun
 | **The Temple** (jungle) | Old corridors with swinging axes, moving floors, orbs, puzzles for one or more; prize: explorer and mummy outfits (N159). First version September 2020, complete new art in 0.9.6 (2024-12-02) with "maybe a couple of new secrets" |
 | **Ancient Trials** (jungle) | Behind a mysterious door. Tests of old Wobblies with light beams; at the end a timed race on the **Ancient Hoverboard**, which N268 calls impossible for children. Prize: armour and hoverboard |
 | **Caves** | Flower cave, crystal cave, pond cave (platforms, one direction), golf cave (from the golf course), jungle cave with several puzzles (number not found), cave maze with a ball. They hold the gems and crystals of the museum's Cave Collection (news, 2022-04-14); which piece lies in which cave: not found |
-| **Ice Cave** | Very slippery; slides for a fast way down; own museum collection |
+| **Ice Cave** | Very slippery; slides for a fast way down (P364 went by sled); own museum collection |
 | **Laboratory in the mountain** | Test rooms, science machine job, shrinking machine with the giant hamster, a rocket (P467), a note on climate change (P26). "Everything Is Hard There And They Punish You For Taking To Long", and you do not start again where you would like to (N837). A sneaking part with robots may lie here, too (guess: N407 says only "space sneaking robot level") |
 | **Sewers** | Four parts, entered through manholes in village, Paradise Island and elsewhere. Valves, frog jumps over rising water, monsters. The fourth is the hated one (N388, N422, N764). One player writes that the sewers need a permit before one may enter, as space does (P892, translated); nobody else says so |
 | **Dream world** | Reached by lying down in the "Sleepy Sleeper 3000" at Pine Design Furniture. Cloud land and the castle of the Sleep King (`5`) |
@@ -69,7 +69,7 @@ First time a job is done well it gives an achievement; most give clothes after s
 |---|---|---|---|
 | **Jelly** | Bring five jellies to the Jelly Man | tutorial 0.5.5 | 84.8 % have it |
 | **Pizza** | Load boxes into the van, find the flag, ring | start | first timed job; hard to find the house |
-| **Pizza at midnight** | The client is a flying saucer: jetpack, alien suit | start | must be taken between about 12:00 and 12:30 at night (P136), or until 1:00 (P495) |
+| **Pizza at midnight** | The client is a flying saucer: jetpack, alien suit | start | must be taken between about 12:00 and 12:30 at night (P136), or until 1:00 (P495). P430 wrote in March 2023 that it no longer worked; P495 got the jetpack in September 2023 |
 | **Burger** | Build burgers from picture strips with the Burger-Omatic | start; easier 0.7.5 | short ways, steady pay (P125) |
 | **Furniture delivery** | Sofas and beds by lorry | start | - |
 | **Cake delivery°** | Named by one player (P145) | by 2021 | - |
@@ -81,7 +81,7 @@ First time a job is done well it gives an achievement; most give clothes after s
 | **Farm: plough, seed, harvest** | Three jobs in a row by tractor, seeder, combine | 0.4.0 | harvest is liked; money bags get in the way (N705) |
 | **Mining** | Ride down, break gems, carry up before time ends | 0.5.0 | best pay for one (P479: mine to buy the $10,000 villa) |
 | **Woodcutter** | Fell trees, bring logs | 0.6.0 | too much handling for the time (N521) |
-| **Science Machine** | Solve a code of colours or parts at the machine | 0.6.0; slightly improved 0.6.6 | machine slow (N249) |
+| **Science Machine** | Solve a code of colours or parts at the machine | 0.6.0; slightly improved 0.6.6 | machine slow (N249). P328 names "making fuel for spaceships" (translated) among the jobs of 2022; probably this one (guess) |
 | **Fire Fighter** | Drive the engine, put out fires, jungle fires with the Water Balloon Tank | 0.6.0, tank 0.6.6 | one player's fire never went out (N423) |
 | **Jet flights°** | "you may even find yourself flying a jet" | 0.6.0 | detail not found |
 | **Wonderful Wobbly Quiz** | Quiz in the studio of Wobbly TV, questions about the game (P156) | 0.6.0 | quiz master outfit |
@@ -169,7 +169,7 @@ Told by N697 and N459; the words are ours.
    - Picture puzzle; pieces snap in at wrong places too.
 5. For the **sofa car** go up once more with a light bulb.
 
-No check-points between the parts (N367). Many of the angriest reviews of the game are about this mission.
+No check-points between the parts (N367). Eight negative reviews complain about this mission (N352, N359, N367, N459, N500, N522, N697, N831), and P697, a fan, calls it somewhat stressful. N831 was playing with a friend, was suddenly shut in the dream land alone, and gave the game back.
 
 ## 6. Missions in space (1.0)
 
@@ -195,7 +195,7 @@ Many go on only the next day, and much of the time is flying to somebody and bac
 | **Presents** on the island | The number grew: 100 (2022), 125, 130 (N199); 120 named in one guide title (P670); 150 (P584, 2024). Each holds money or clothes. Since 0.9.5 the Present Wizard shows a missing one in his crystal ball for a fee | **Propeller hat** (flying) |
 | **Space Presents** | 50 (P670) | Wizard's spaceship |
 | **Museum** | See the table "How each collection is filled" below. A piece glows yellow. Number of all pieces: not found | A costume for a collection (news, 2021-08-10, 2022-04-14, 2024-07-24); at the end an opening day with a special reward that the makers keep secret, probably the mayor's outfit (guess: it is new in the same update). N845 finds the reward poor |
-| **Space Museum** | "All three collections" by a guide's title | money, detail not found |
+| **Space Museum** | "All Three Collections" by a guide's title; 12 pieces by the web address of another ("all-12-emporium-museum-artifacts"; pages not opened, so whether the 12 are all: not proven) | money, detail not found |
 | **Fish Book** | 47 kinds in 7 waters (N674), see section 2b | **Super Yacht** |
 | **Candy canes** (winter) | every 10 brought to one of three gingerbread houses | winter clothes |
 | **Snowmen** (winter) | every 10 crushed | winter clothes |
@@ -234,7 +234,7 @@ Many go on only the next day, and much of the time is flying to somebody and bac
 | Road | Estate car, pick-up, jeep, sports car, monster truck, bus, camper van (enter inside), quad, scooter, motor chopper (won, not bought), go-kart, lawnmower, Formula Wobbly (sandbox racetrack) |
 | Odd | Jelly Car, sofa car, caveman car, toxic car (N551), tomato cannon, rocket car, rocket dragster, rocket bike (sandbox since 1.2), space hopper, hamster ball, bouncy ball, bob sled, shopping cart |
 | Rail | Train, subway, roller coaster |
-| Air | Biplane, sea plane, jet, helicopters small and big, hot-air balloon, glider, hoverboard, UFO, UFEgg, weather drone, parachute |
+| Air | Biplane, sea plane, jet (fighter jets, P519, P891), helicopters small and big, hot-air balloon, glider, hoverboard, UFO, UFEgg, weather drone, parachute |
 | Water | Jet ski, speedboat, yacht, Super Yacht, tugboat, large and small fishing boat, hovercraft, bumper boat |
 | Space | Small fighters, cargo ships, delivery ship, Wizard's spaceship, personal ship |
 | Winners of the drawing contest | in the game since 0.6.0; names not found |

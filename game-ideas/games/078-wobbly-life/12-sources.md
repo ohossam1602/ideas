@@ -4,7 +4,7 @@
 
 - **Steam's own data** (store page, posts, achievements, reviews) were collected on 25 December 2026 and lie in `_work/steam/` and `_work/reviews/`. All 72 posts and patch notes were read whole, as far as they were saved: long ones are cut after about 4,000 signs.
 - **Players:** 1,859 Steam reviews with text (861 negative, 998 positive), all read in full and in every language, the cut-off ends of long ones too. 164 more consist of one word, number or sign and are only counted. Facts that only players name carry their number (N or P) in the text.
-- **Other websites could not be opened** while this manual was made: the computer's network refuses them. Twelve web searches gave titles alone. Nothing in the manual rests on the content of such a page; where a title is used, "title only" stands beside it.
+- **Other websites could not be opened** while this manual was made: the computer's network refuses them. Sixteen web searches (four of them on 30 December 2026) gave titles and addresses alone. Nothing in the manual rests on the content of such a page; where a title is used, "title only" stands beside it.
 - **Pictures:** 59; 17 from the Steam store, 42 from players' public screenshots on Steam. The address of each stands in `images/index.md`.
 
 ## Steam
@@ -34,7 +34,8 @@
 | 2024-03-25, 07-24, 12-02 | 0.9.4, 0.9.5, 0.9.6 | sewers, wizard, films |
 | 2025-06-27, 07-31, 08-29, 09-18, 10-03 | space previews, 1.0, 1.0.0.3 | space |
 | 2025-05-29, 2026-07-22, 07-30, 08-20 | Switch, phones, Switch 2 | versions |
-| 2026-08-27, 2026-11-20 | 1.1, 1.2 | crossplay, winter, repairs |
+| 2021-12-09, 2024-01-16 | 0.7.1, 0.9.3 | lost savegames on laptops, mission of the observatory |
+| 2026-08-27, 2026-11-20 | 1.1, 1.2 | crossplay, winter, repairs, measures against harmful Workshop uploads |
 
 ## Seen only as search result, page not opened
 
@@ -59,7 +60,11 @@
 | pcgamer.com, windowscentral.com, news.xbox.com, pockettactics.com | articles (titles only) | opinions, news |
 | grindnstrat.com | guide to space artifacts, "All Three Collections" (title only) | list of the pieces |
 | patchcrazy (videos or guides) | five space pets, rocket bike, big spender jacket, multidimensional block outfit (titles only) | secret unlocks |
-| gamerblurb.com, gamepur.com, progameguides.com, bloxodes.com | guides (titles only) | steps of missions, key list |
+| https://patchcrazy.co.uk/all-12-emporium-museum-artifacts-for-the-cosmic-collector-wobbly-life/ and https://xboxplay.games/wobbly-life/all-12-emporiummuseum-artifacts-in-wobbly-life-67505 | the 12 pieces of the space museum (address only) | names and places of the pieces |
+| https://bloxodes.com/wiki/wobbly-life/artifacts | list of artifacts (address only) | number and places of all museum pieces |
+| https://www.gameskinny.com/tips/wobbly-life-wizard-locations-curious-collectors-update/ | places of the wizard (address only) | his places and goods |
+| https://progameguides.com/wobbly-life/wobbly-life-1-0-beginners-guide-space-update-tips/ | first steps in space (title only) | fee, licence, prices in space |
+| gamerblurb.com, gamepur.com | guides (titles only) | steps of missions, key list |
 
 These pages were not refused by their owners; this computer could not reach them.
 
@@ -75,7 +80,9 @@ These pages were not refused by their owners; this computer could not reach them
 | First day on Xbox and PlayStation | shops |
 | Critics' scores, copies sold, age rating, team size, composer | press, shops, credits |
 | Exact number of presents today | wiki |
-| Content of the Haunted House, Desert Island mission, giant crab | videos |
+| Content of the Haunted House, Desert Island mission, Lost Sandwich, observatory mission, giant crab | videos |
+| Number and names of all museum pieces; names of 42 of the 47 fish | wiki |
+| What the measures against harmful Workshop uploads are | the makers' own channels |
 
 ## Where sources disagree
 
@@ -87,5 +94,10 @@ These pages were not refused by their owners; this computer could not reach them
 | Keys | can be changed (news, 2023-10-17) | cannot (N629, N638, N832) | changed with exceptions |
 | Lost quest pieces | come back (P421) | must be fetched again (N292, N354, N602) | both |
 | Alien pizza | 12:00 to about 12:30 (P136) | until 1:00 (P495) | both |
+| Newspaper round | only ten papers (P76, February 2021) | every house must get one (P577, 2024; N657, 2025) | newest form first |
+| Speed of the game | runs well (16 positive writers, N737) | runs badly (16 negative ones, four positive) | both, `04`, section 9 |
+| Cause of the online delay | the host's PC (makers' note on physics, 2021-11-18) | an added input delay (N260, N275) | both |
+| Steady camera | "we will look into" it (answer to N25), noted again in 2025 (N643, N655) | the maker sees no problem (retold by N669) | both |
+| Music while walking | "even throughout the game" (P5, 2020) | none (P633, 2024) | both |
 | Best pay | mining (P479, P540) | newspaper (P214, P401) | both |
 | Switch 1 and space | "PlayStation, Xbox, and Steam only" for September 2025 | crossplay with Switch 1 since August 2026 | open |

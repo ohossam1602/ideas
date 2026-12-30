@@ -6,8 +6,8 @@ Nothing here is a copy: names, figures, places, tunes and missions of Wobbly Lif
 
 | Idea | Why |
 |---|---|
-| One free open land with many small trades, each with an own hand movement | point 1 of `08` |
-| Two arms that hold everything, friends too | points 2, 7, 11 |
+| One free open land with many small trades, each with an own hand movement | point 2 of `08` |
+| Two arms that hold everything, friends too | points 1, 5, 12 of `08` |
 | Won things better than bought things | makes curiosity pay |
 | Secrets inside dull jobs, at another hour or in other weather | the best storyteller of the game |
 | Pictures in place of words in shops and on job boards | even four-year-olds play alone |
@@ -97,7 +97,7 @@ Answers 09-15. A new land may have new goods; old riches are changed at a fair, 
 Answers 09-16 and 09-9. One short page a month: what was made, what comes, what was put off. A price rise is told three months before.
 
 ### 22. Players' maps without danger
-Answers 09-17. Maps are built inside the game from given parts and hold data only, never program parts. A person looks at each before children see it.
+Answers 09-17. The makers of Wobbly Life had to bring measures against harmful uploads three years after the start of their Workshop (news, 2026-11-20); ours begins with them. Maps are built inside the game from given parts and hold data only, never program parts. A person looks at each before children see it.
 
 ### 23. Six friends
 Answers 09-19. Six in the free world, four on one screen. More only in party rounds.
@@ -125,7 +125,8 @@ Answers 09-1. When the village is full of what you built, the people invite you 
 - Split screen for four without a graphics card of the newest kind; test on a family laptop.
 - Very wide screens, text size, steady view.
 - Savegames in a visible place with a button "copy".
-- Same-house play without the internet.
+- Same-house play without the internet, and one copy shared over the shop's own remote play.
+- The job clock runs with the game and not with the wall: if a weak PC slows down with four pictures, the clock slows down, too (answers N230, `04`, section 9).
 
 ## Fresh ideas
 

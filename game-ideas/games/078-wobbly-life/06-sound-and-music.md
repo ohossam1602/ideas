@@ -13,15 +13,15 @@ No recording could be listened to for this manual. Everything comes from the mak
 | **Disco** | Dance tracks in a rhythm job, own ones in space | news, 2022-04-14 |
 | **Fairground** | Own music since 0.2.0 | news, 2020-08-08 |
 | **Space** | Tunes for the space jobs and for places such as the Space Museum | news, 2025-10-30 |
-| **Open world** | P633 (2024) misses music while walking about | P633 |
+| **Open world** | P633 (2024) misses music while walking about; P5 wrote at the start in 2020 that the happy music runs "even throughout the game". So it was changed, or P5 meant the jobs (guess) | P633, P5 |
 
-**Soundtrack:** sold on Steam as an add-on (app 3106460, number by search title only) and free to hear as a list on YouTube; space tracks added on 30 October 2025, after "a lot of requests".
+**Soundtrack:** sold on Steam as an add-on (app 3106460, Steam store) and free to hear as a list on YouTube; space tracks added on 30 October 2025, after "a lot of requests".
 
 **Style by players' words:** "light-hearted and adorable" and near to Stardew Valley (P304); "catchy" (P336); "cheerful" (P713). Composer: not found.
 
 ## 2. Voices
 
-Figures do not speak words. They babble in small bubbling sounds; text stands in the box. P578 likes to listen to these noises and to the emotes; for N652 they grate, and there is no slider for them alone. No spoken language had to be translated, so 11 languages came with text alone.
+Figures do not speak words. They babble in small bubbling sounds; text stands in the box. P578 likes to listen to these noises and to the emotes; for N652 they grate, and there is no slider for them alone. N702 misses spoken instructions: too much must be read aloud to a child. No spoken language had to be translated, so 11 languages came with text alone.
 
 ## 3. Sounds of the world
 

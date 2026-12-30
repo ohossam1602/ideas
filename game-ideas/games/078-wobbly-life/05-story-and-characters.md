@@ -106,7 +106,8 @@ Advertisements look for astronauts. You pay, answer questions, pass gravity room
 | Wizard, spells, crystal ball | An old parcel driver who lost all parcels and has a radio finder |
 | Bank break-in | A lost purse must be brought back into the closed bank without waking the guard |
 | Love film in the cinema | A film on the sea or on building a bridge |
-| Vampire clothes | Animals, trades, food |
+| Vampire and devil clothes | Animals, trades, food |
+| A painting that, by the words of N275, "mocks God" (which one: not found) | No pictures that play with anybody's faith |
 
 ## 6. What can be learnt
 

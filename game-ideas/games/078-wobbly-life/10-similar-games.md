@@ -18,7 +18,7 @@
 
 ### 1. Grand Theft Auto (GTA)
 
-- **Better there:** a living city with people, traffic and police that answer (gk); N812 and N736 say that jobs and shopping are richer in GTA.
+- **Better there:** a living city with people, traffic and police that answer (gk); N736 sends those who want to work, earn and shop to GTA (translated); N812 says only "Just get GTA at this point".
 - **Worse there:** violence and strangers who spoil the game. "Basically GTA Online without the griefers and toxicity." (P315)
 - **Worth learning:** the wish is the free map. N536 left because one cannot do anything with the people of the island: a clean world still needs people who react. **Not for ours:** crime, weapons, gambling places.
 
@@ -32,7 +32,7 @@
 
 - **Better there:** a story with known figures and voices, missions one after the other (gk).
 - **Worse there:** one player only in the story, hitting people is part of the fun (P412 names that difference).
-- **Worth learning:** a small town with secret cards and cars in every corner stays in memory for twenty years (P254, N449).
+- **Worth learning:** a small town with something hidden in every corner (gk) stays in memory for twenty years (P254, N449).
 
 ### 4. Totally Reliable Delivery Service
 
@@ -43,7 +43,7 @@
 ### 5. Roblox
 
 - **Better there:** free to begin (N443, N217), endless number of games by users (gk).
-- **Worse there:** shops for real money: "predatory loot box and pay to win crap" (P303). P444 and P637: children preferred Wobbly Life.
+- **Worse there:** shops for real money: "predatory loot box and pay to win crap" (P303). P637 tells of a son of eight who loves this game more than Roblox; P444, a parent, judges the same way because of the shop.
 - **Worth learning:** parents pay gladly once to be rid of the shop. **Not for ours:** paid random boxes.
 
 ### 6. Gang Beasts
