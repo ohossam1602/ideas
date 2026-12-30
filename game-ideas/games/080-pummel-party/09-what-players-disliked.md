@@ -96,7 +96,7 @@ So connection and repetition got better, controls and waiting never did.
 ### 9. Nothing is explained
 
 - **What exactly:** spaces, board events, health and items without a word; no practice round; bad translations.
-- **How often:** 22 of 999 miss explanations or practice; 12 complain about translation. P27, P60 and P371 as well.
+- **How often:** 24 of 999 miss explanations or practice (the 22 listed in 12, and N805 and N867); 12 complain about translation. P27, P60 and P371 as well.
 - **Why:** new players lose their first match to friends who know everything.
 - **Quotes:** "You start a game, and you go straight in, no explanations whatsoever." (N30). "it has no practice option" (N113)
 - **For a new game:** one short sentence when something happens for the first time; a trial run while the others get ready.
@@ -144,7 +144,7 @@ So connection and repetition got better, controls and waiting never did.
 ### 15. The present box and the swap portal
 
 - **What exactly:** a present can take one to the goal, or lock one up for rounds. The portal takes away in one move what somebody has walked for several rounds.
-- **How often:** 14 of 999 on presents. Portal: at least six in our reading find it too strong (N2, N5, N151, N675, N767, N978), N38 only too slow to watch (January 2019, made faster in September 2019); P93 and P97 advise to switch it off, too.
+- **How often:** 16 of 999 on presents (the 14 listed in 12, and N294 and N997). Portal: at least six in our reading find it too strong (N2, N5, N151, N675, N767, N978), N38 only too slow to watch (January 2019, made faster in September 2019); P93 and P97 advise to switch it off, too.
 - **Why:** the victim could have done nothing against it; the winner did nothing for it.
 - **Quotes:** "The warps/present boxes completely break any balancing this game might've had." (N767)
 - **For a new game:** strong things need a warning and an answer: one turn of announcement, one way to defend.

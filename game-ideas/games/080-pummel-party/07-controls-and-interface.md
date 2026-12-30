@@ -6,7 +6,7 @@ A full list of keys was not found: the guides couldn't be opened, and no review 
 
 | Key or button | Use | Source |
 |---|---|---|
-| W A S D | walk or steer in nearly every minigame, also move the map of the board, which can be opened during play (key not found) | N984, P30 |
+| W A S D | walk or steer in nearly every minigame, also move the map of the board, which can be opened during play (key not found) | N984, P30; that the map can be opened: news 2024-08-02 |
 | Space | the die; jump; nearly every single action in minigames; count in Animal Arithmetic | P599, N984, P268 |
 | Q | open and close the item bar; duck in minigames | picture 001; N455, P73 |
 | Mouse | aim; strike; choose the way at a fork | N984, N141 |

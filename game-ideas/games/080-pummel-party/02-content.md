@@ -97,7 +97,7 @@ All for up to eight players since 8 December 2022; before that eight of them onl
 | Daring Dogfight | 17 May 2019 | F | air fight with planes seen from behind | N100 finds it a mere aiming contest without a choice for up and down; N115, P204, P457 and P513 complain about the steering of the plane games in general, P181 finds it so clumsy that it is funny |
 | Sidestep Slope | 17 May 2019 | L | run up a steep street while cars and tanks slide down (picture 022); whoever is hit starts again (N843), running on after the finish still brings points (N542) | liked (N98, P122); hit though the car missed (N843) |
 | Miniature Motors | 25 Jun 2019 | R | race with toy cars, seen by N212 as remote-controlled cars | dull for P181 |
-| Rockin Rhythm | 25 Jun 2019 | S | press keys in time with the music, a dance | notes invisible for some, 2021 and 2022 (N333, N363, N373, N394, N404) |
+| Rockin Rhythm | 25 Jun 2019 | S | press keys in time with the music, a dance | notes invisible for some in 2021 (N333, N373, N394); N363 (2021) and N404 (2022) only say that it is broken |
 | Motor Murder | 19 Dec 2019 | F | armed cars collect extras and destroy each other | hard to steer (N472) |
 | Sharky Swim | 19 Dec 2019 | F | swimmers collect beacons and flee, one is the shark (news 2019, 2024-08-27) | |
 | Batty Batters | 26 Mar 2020 | S | hit falling things at the right moment with a bat | N162 dislikes it, N352 lost his controller |

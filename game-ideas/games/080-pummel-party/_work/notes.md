@@ -84,3 +84,5 @@ Steam store.md, achievements.md, review-history.tsv, news.md (45 posts): read wh
 
 - Five gaps of `checks/080-2.md` looked up in the whole reviews and the saved news and mended, with the small things: keys lost by a plain hit now stand as open (01, 03); the way back before July 2024 (01, 09); bots' level (01, news 2018-09-27); swap made faster on 19 September 2019 (02, 04, 09); points in tens, shop, N7 (01, 02, 06).
 - Searched for later complaints that the swap is slow: none but N38. No web search.
+
+Final state 2026-12-30: third check (checks/080-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.
