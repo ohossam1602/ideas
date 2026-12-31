@@ -27,7 +27,7 @@
 | 14 | One bar for everything | 88 (8 %) | 12 of 12 |
 | 15 | Calm | 64 (6 %) | 10 of 14 |
 | 16 | Sound and music | 43 (4 %) | 9 of 14 |
-| 17 | Ghosts and dead friends stay | 27 (2 %) | 9 of 14 |
+| 17 | Ghosts and dead friends stay | 27 (2 %) | 16 of 36 in a wider list |
 
 ## Points
 
@@ -129,7 +129,7 @@
 **For a new game:** see `06-sound-and-music.md`.
 
 ### 17. The dead are still there
-**How often:** 27 name ghosts or skeletons.
+**How often:** 27 by the list. A wider list gave 36 hits; all were read, and 16 speak of dead friends who stay as ghosts, nearly always as help or fun.
 **Why:** a ghost can show the way, tease and talk, so the group stays one group.
 **Voices:** "ironically i found it easier when she is the ghost, guide me the way and i climb it alone" (P10). P380 puts a helpful ghost first on the list of what you need for the hard steps (translated).
 **For a new game:** give ghosts one small power. In Peak they can only look and talk, and after a while that is dull (`09`, point 8).

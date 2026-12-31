@@ -31,7 +31,7 @@ P1063 strongly advises to use it instead of Discord. In the good reviews, 101 of
 - **It calms while you panic:** "Calm, peaceful music… too calm" (P55).
 - **Alone it matters more.** "The music, or lack thereof at times, also emphasizes the feelings of isolation" (P298). P480 praises "the beautiful soundtrack" after 100 won climbs, mostly alone.
 - **Critics:** P174 finds nothing he would put on his list; N461 calls the concert music "obnoxious".
-- The first menu music was brought back by wish in September 2026 (news 2026-09-28).
+- The first menu music was brought back in September 2026 (news 2026-09-28).
 
 **The concert.** From 12 to 14 December 2025 the rapper bbno$ stood as a giant in the sea and sang three songs. A player started it by blowing a bugle at a statue. It doubled the number of players (news 2025-12-12, 2025-12-16).
 

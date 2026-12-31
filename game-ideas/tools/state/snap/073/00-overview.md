@@ -9,7 +9,7 @@ Read this first. It says what the game is, what a round looks like, and what the
 | Title | PEAK | Steam, 2026-12-25 |
 | Steam number | 3527290 | Steam |
 | Release | 16 June 2025 on Windows (Steam) | Steam |
-| Console release | 22 October 2026: PlayStation 5, Xbox Series X and S, Nintendo Switch 2, with play across all of them and Steam | news 2026-10-22 |
+| Console release | 22 October 2026: PlayStation 5, Xbox Series X and S, Nintendo Switch 2, with play across all of them and Steam. Badges and progress do not move from Steam to a console, and mods do not work together with console players | news 2026-10-22 |
 | Developer | "Team PEAK": parts of two studios, Aggro Crab and Landfall. They sign some posts "Landcrab" | Steam; news 2025-06-16, 2025-06-17 |
 | Publisher | Aggro Crab and Landfall. The store data prints the second name as a joke, "Evil Landfall?" | Steam |
 | Team size | Not given as a number. The makers call themselves "a small team" | news 2025-06-25 |
@@ -22,7 +22,7 @@ Read this first. It says what the game is, what a round looks like, and what the
 | Players | 1 to 4 online; offline alone | Steam |
 | Length of one climb | About 1 to 2 hours; beginners report 2.5 to 3 hours | P424, P868, P1012, P980 |
 | Time to the first win | From 8 hours with a skilled guide (P552) to about 20 hours (P543); others count tries: about 10 (P680), about 15 (P424) | reviews |
-| Time to everything | About 40 hours (P478), 70 hours (P913), 99.9 hours (P884) | reviews |
+| Time to everything | Before the last update 35 hours (P164, September 2025) and about 40 (P478, March 2026); after it 70 (P913) and 99.9 (P884) | reviews |
 | Languages | 15 | Steam |
 | Achievements ("badges") | 64 | Steam |
 | Age rating | Not found (not in the saved store data; P459 finds it fit for all ages, translated) | review |

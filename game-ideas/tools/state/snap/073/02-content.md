@@ -22,15 +22,15 @@ Lists of everything that could be found. No wiki could be opened, so the lists r
 | 2 | **Tropics** | Jungle; rain that makes walls slippery, thorn vines, poison and exploding plants, bees, ticks, a giant tree, banana plants, lava streams (N639) | 16 June 2025 | Trailblazer 62.1 % |
 | 2 | **Roots** | Redwood forest with purple air; wind, spores, zombies, spiders, beetles, mandrakes, hidden mines, freezing red mist, rivers of poison, bouncing mushrooms | 5 November 2025 | Forestry 33.6 % |
 | 3 | **Alpine** | Snow and blue ice; storms, slippery ledges, geysers, hot spring with capybaras, tall ice spires | 16 June 2025 | Alpinist 43.9 % |
-| 3 | **Mesa** | Desert, then a high red rock; burning sun, tornado, tumbleweed, cactus, scorpions, antlion pits, dynamite, mirages that vanish, oasis with capybaras, a tomb with a maze | 11 August 2025 | Nomad 36.5 % |
+| 3 | **Mesa** | Desert, then a high red rock; burning sun, tornado, tumbleweed, cactus, scorpions, antlion pits, dynamite, mirages that vanish, oasis with capybaras, a tomb with a maze, whose hidden entrance is open on half of the days since 27 August 2025 | 11 August 2025 | Nomad 36.5 % |
 | 4 | **Caldera** | Black rocks in a lava sea that rises and falls; hot rock, nests with eggs, a temple with the last statue; condors since September 2026 | 16 June 2025 | Volcanology 45.6 % |
 | 4 | **Gloom** | Purple swamp at night; water slows you, fog makes you sleepy, frogs, big ghosts, flytraps, crows, worms, iron fences, bell towers, statues | 11 August 2026 | Wanderer 15.7 % |
 | 5 | **The Kiln** | Inside of the volcano: a steep, dark shaft; hot rock, rising lava, lava streams, petrifying rocks and hot rock bridges since September 2026 | 16 June 2025 | (Peak 33.0 % for the top) |
-| 5 | **The Citadel** | A round tower: spikes, swinging weights, arrow traps with a warning beam, chains, little food | 11 August 2026 | Medieval History (condition not found; linked to Gloom and Citadel) |
+| 5 | **The Citadel** | A round tower: spikes, swinging weights, arrow traps with a warning beam, chains, little food | 11 August 2026 | None known. Medieval History asks for 5 bells; their towers stand in the Gloom (P1010, N287) |
 | End | **The Peak** | Small green hill with flowers, flag and a crate of flares | 16 June 2025 | Peak 33.0 % |
-| Hidden | **Nadir** | One more climb in the dark, open only with the amulets | 11 August 2026 | Rule Zero (search title only) |
+| Hidden | **Nadir** | One more climb in the dark, open only with the amulets | 11 August 2026 | Rule Zero (name in a search title only) |
 
-Sources: P680, P659, P1026, P585, N356, N344, N439, N1019, N360, N541, N938, N771, P889, N965, P887, news with the dates shown, 2025-06-18 (temple), 2025-09-02 and 2025-09-08 (nest eggs), 2026-09-02; pictures 001 to 010, 046, 052.
+Sources: P680, P659, P1026, P585, N356, N344, N439, N1019, N360, N541, N938, N771, P889, N965, P887, news with the dates shown, 2025-06-18 (temple), 2025-08-27 (tomb), 2025-09-02 and 2025-09-08 (nest eggs), 2026-09-02; pictures 001 to 010, 046, 052.
 
 **Which one comes when:** level 1 and the top are always the same. Levels 2, 3 and the pair 4 + 5 change by day (P960, P424). The map is never the same setup two days in a row, and no biome comes three days in a row (news 2025-11-17). Day change is at 2:00 at night in Japan (P108) and in the evening in Moscow (P796).
 
@@ -80,25 +80,25 @@ Sources: P680, P659, P1026, P585, N356, N344, N439, N1019, N360, N541, N938, N77
 
 ## Rare "mystical" things
 
-Come from the statue at the campfire when nobody is dead, or from special luggage. The studio does not make magic: **not for ours**. A clean replacement stands in the last column.
+Come from the statue at the campfire when nobody is dead, or from Ancient Luggage; the Cursed Skull only from the luggage (news 2025-06-17). The studio does not make magic: **not for ours**. A clean replacement stands in the last column.
 
 | Thing | What it does | Clean replacement |
 |---|---|---|
 | Scout Effigy | Brings one dead friend back; not in solo play | A rescue drone that fetches the lost friend |
-| Cursed Skull | Kills the holder and gives all others extra stamina | A signal horn that costs the user a rest |
+| Cursed Skull | Kills the holder and gives all others extra stamina; not in solo play | A signal horn that costs the user a rest |
 | Book of Bones | Revives a friend as a skeleton with more curse; nerfed in August 2026 | A spare robot body |
 | Ritual Dagger | Stabs a friend; it heals or revives with a price (badge "Last Resort", P1090) | none needed |
 | Cure-All | Clears all blocks, even curse; three uses | A big medical case |
 | Pandora's Lunchbox | Random good and bad effects, sometimes curse | A mystery lunch box with only funny effects |
-| Bugle of Friendship | Endless stamina for the friends who hear it, for as long as it has "juice" | A song on a loudspeaker |
+| Bugle of Friendship | Endless stamina for the friends who hear it, for as long as it has "juice"; not in solo play. Since 13 August 2026 endless stamina no longer fills the bar, it only stops the loss | A song on a loudspeaker |
 | Scoutmaster's Bugle | Calls the monster; "never useful", says N340 | Whistle that wakes a guard dog |
 | Faerie Lantern | See above | Warm lamp |
 | Warp Compass | Took players to another place; removed on day two because it sent them "to the void"; news from 2025 calls it a hope for later | none |
-| Ancient Idol, golden Bing Bong | Heavy gold from the Mesa tomb. Holding it gives a kind of shield but blocks the view (N720). It must be thrown into the Kiln for a badge (P1011) | A heavy trophy |
+| Ancient Idol, golden Bing Bong | Heavy gold from the Mesa tomb. Picking it up halves the bar (N222); dropped, it bounces away (N720). Holding it gives a kind of shield but blocks the view (N720). It must be thrown into the Kiln for a badge (P1011, P164): an offering to a volcano, not for ours | A heavy trophy that is carried home |
 | Strange Gem | "still absolutley useless" as the makers wrote in December 2025 | none |
 | Amulets | See next table | Four lost badges of an old crew |
 
-Sources: news 2025-06-17, 2025-06-18, 2025-06-24, 2025-07-10, 2025-07-22, 2025-08-12, 2025-11-05, 2025-12-12, 2026-08-11 to 2026-08-18; N22, N639, N994, N1042.
+Sources: news 2025-06-17, 2025-06-18, 2025-06-24, 2025-07-10, 2025-07-22, 2025-08-12, 2025-11-05, 2025-12-12, 2026-08-11 to 2026-08-18; N22, N222, N639, N720, N994, N1042, P164.
 
 ### The four amulets (since 11 August 2026)
 
@@ -113,7 +113,7 @@ They stand at statues all over the island (news 2026-08-11). They can't be cooke
 
 ## Toys and jokes
 
-Bugle (annoys friends, pleases capybaras), flying disc and coconut (both knock friends over when thrown hard), binoculars, blowgun with darts (not in solo), basketball, chess pieces, snowballs in the Alpine that grow when rolled, dynamite, clown luggage. Bing Bong himself: a green plush toy with a voice box that answers yes-or-no questions since September 2025 (news 2025-07-10, 2025-07-21, 2025-09-23, 2026-01-27, 2026-08-11; P222, P319, P604).
+Bugle (annoys friends, pleases capybaras), flying disc and coconut (both knock friends over when thrown hard), binoculars, blowgun with darts (not in solo), basketball, chess pieces, snowballs in the Alpine that grow when rolled, dynamite, clown luggage. Bing Bong himself: a green plush toy with a voice box that answers yes-or-no questions since September 2025, which is fortune-telling as a joke and **not for ours** (clean replacement: a toy that only repeats what a friend said last) (news 2025-07-10, 2025-07-21, 2025-09-23, 2026-01-27, 2026-08-11; P222, P319, P604).
 
 ## Food
 
@@ -138,14 +138,14 @@ Bugle (annoys friends, pleases capybaras), flying disc and coconut (both knock f
 | Worms | In the Gloom; edible | P889 |
 | Cactus ball | Food with thorns | N267 |
 | Energy drink | Fast stamina for a time, then sleepy | news 2025-06-17, N33 |
-| Lollipop, big lollipop | Endless stamina for a short time, then a deep drop | news 2025-07-04, N7, P659 |
+| Lollipop, big lollipop | Endless stamina for a short time, then a deep drop; since 13 August 2026 it no longer fills the bar at once | news 2025-07-04, N7, P659 |
 | A friend | Looks like a roast chicken when you are 70 % hungry; costs 10 % curse; can be switched off | news 2025-08-01 |
 
-**Not for ours:** strange mushrooms that change the senses, eating friends, and pork sausages. Clean replacements: silly sour fruits, a joke picture without eating, beef or vegetable sticks. An energy drink with a hard crash afterwards is shown as a risk, not as something good.
+**Not for ours:** strange mushrooms that change the senses, eating friends, sausages and what looks like bacon strips in a pocket of picture 012 (pork, a guess). Clean replacements: silly sour fruits, a joke picture without eating, beef or vegetable sticks. An energy drink with a hard crash afterwards is shown as a risk, not as something good.
 
 ## Conditions (blocks on the bar)
 
-Injury, hunger, poison, cold, heat, sleepiness, spores, thorns, weight, curse, petrification; helpful: extra stamina, endless stamina, cannot be hurt, wind walking. Rules are in `01-gameplay.md`. Eleven bad ones were found; whether there are more is not known.
+Injury, hunger, poison, cold, heat, sleepiness, spores, thorns, weight, curse, petrification; helpful: extra stamina, endless stamina (since 13 August 2026 it no longer fills the bar; it stops the loss, lets the bar refill while you climb and lets you climb even with an empty bar), cannot be hurt, wind walking. Rules are in `01-gameplay.md`. Eleven bad ones were found; whether there are more is not known.
 
 ## Creatures
 
@@ -173,7 +173,7 @@ Sources as in `01-gameplay.md`; P680, P889, N356.
 
 ## Badges
 
-64 in all. The saved Steam page shows 26 with their share of players; 17 more names or conditions were found in news and reviews. So 21 are missing here.
+64 in all. The saved Steam page shows 26 with their share of players; 18 more names were found in news, reviews and one web title, so 20 names are missing here. Six conditions whose badge name is not known stand in the row "Without name".
 
 | Badge | How to get it | Share |
 |---|---|---|
@@ -203,7 +203,7 @@ Sources as in `01-gameplay.md`; P680, P889, N356.
 | Bing Bong | Bring Bing Bong home | 15.9 % |
 | Wanderer | Climb past the Gloom | 15.7 % |
 | Animal Serenading | Play the bugle for a capybara | 15.1 % |
-| Bookworm | Read all 8 pages of the Scoutmaster | not seen (P164, N1034) |
+| Bookworm | Read all 8 pages of the Scoutmaster. Since July 2025 they come in order, wherever you are, with a chance on every climb; not in custom runs | not seen (P164, N1034, news 2025-07-21, 2026-04-22) |
 | Speedrun | Finish in under one hour | not seen (P680, news 2025-07-21) |
 | Naturalist | No packaged food | not seen (news 2025-08-11, P680) |
 | Leave No Trace | Place nothing on the mountain | not seen (P164) |
@@ -218,11 +218,11 @@ Sources as in `01-gameplay.md`; P680, P889, N356.
 | Last Resort | Heal more than 75 % at once with the Ritual Dagger | not seen (N1042) |
 | Aeronautics, Daredevil | Rules not found | not seen (news 2026-09-14) |
 | Jester | Open 2 clown suitcases (first 3) | not seen (news 2026-08-18) |
-| Medieval History | Ring 5 bells, by P1010; tied to Gloom and Citadel | not seen (news 2026-10-06) |
-| Without name | 100 m of rope; heal 200 poison with things; heal your own zombie bite; look at the desert sun through binoculars; win alone | not seen (N518, P802, P765, N180) |
-| Rule Zero | Free the Scoutmaster | search title only |
+| Medieval History | Ring 5 bells (P1010); the bell towers stand in the Gloom and are hard to find (N287) | not seen (news 2026-09-28, 2026-10-06) |
+| Without name | 100 m of rope; heal 200 poison with things; heal your own zombie bite; look at the desert sun through binoculars; win alone; fly over the canyon of the Mesa (N180 got it wrongly after a cannon shot on the first level) | not seen (N518, P802, P765, N180) |
+| Rule Zero | Free the Scoutmaster (P1026 counts this among the badges earned); perhaps the same as the badge for "collecting all gems" of N920 (guess) | name in a search title only |
 
-**What the shares say:** 89 of 100 owners leave the beach, 62 leave the Tropics, 33 reach the top. That is a high share for a hard climbing game; P108 compared it in August 2025 with 9.7 % for Jump King and 9.2 % for Getting Over It.
+**What the shares say:** 89 of 100 owners have left the beach, 33 have reached the top. The 62 of the Tropics are no step between them, because on many days the Roots take their place. That is a high share for a hard climbing game; P108 compared it in August 2025 with 9.7 % for Jump King and 9.2 % for Getting Over It.
 
 ## Modes, places and events
 
@@ -241,13 +241,13 @@ Sources as in `01-gameplay.md`; P680, P889, N356.
 |---|---|
 | 17 to 24 June 2025 | Less sleepiness from the energy drink, kinder bees, give-up key, new fungi, grass removed because it crashed AMD cards |
 | July 2025 | 12 languages, pause offline, less camera shake, dead players no longer win, eating friends |
-| August 2025 | Mesa, then softer Mesa; DX11; photosensitive mode |
+| August 2025 | Mesa, then softer Mesa; fog no longer rises from the Caldera on, and a little slower in the Tropics; DX11; photosensitive mode |
 | September 2025 | Own keys, colour patterns, airport games |
 | November 2025 | Roots, then weaker zombies; new cooking |
 | March 2026 | Saving at campfires, custom and mini runs |
-| August 2026 | Gloom, Citadel, amulets, Ascent 8; three rounds of weaker frogs |
+| August 2026 | Gloom, Citadel, amulets, Ascent 8; revival allowed again on Ascent 7; two rounds of weaker frogs; endless stamina weakened for every source (13 August) |
 | September 2026 | Caldera back with condors, room codes |
 | October 2026 | Consoles, 208 maps |
-| 18 December 2026 | Falling through the ground at high speed fixed, new controller layout |
+| 18 December 2026 | Falling through the ground at high speed fixed, new controller layout, new maps because many had a similar-looking Shore |
 
 Source: news with these dates.

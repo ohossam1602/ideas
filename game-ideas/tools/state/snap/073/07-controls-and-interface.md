@@ -13,11 +13,12 @@
 | Throw | hold Q | pictures 012, 021 |
 | Pockets 1, 2, 3; backpack | 1, 2, 3, 4 | pictures 011, 012 |
 | Put the thing away | Tab | news 2025-09-25 |
-| Jump; also grabs a wall in the air | name of the key not found | news 2025-09-25 |
+| Jump; also grabs a wall in the air | space bar (as N1047 used it) | N1047, news 2025-09-25 |
 | Sprint; on the wall: lunge | name of the key not found | news 2025-06-22 |
-| Crouch, point at something, emote wheel, talk | names of the keys not found | N733, P298, news 2025-11-13 |
+| Crouch, point at something, emote wheel, talk | names of the keys not found (all reviews searched for key names, news, pictures) | N733, P298, news 2025-11-13 |
+| Look up all keys | page "controls" in the pause menu since 17 June 2025, called "Rebind Controls" since 23 September 2025 | news |
 | Give up when fainted | hold E | picture 041, N459 |
-| Pause menu | name of the key not found | |
+| Pause menu | Esc | N588, P952 |
 
 Own keys can be set since 23 September 2025, but only in the pause menu in the airport or on the island, not in the main menu (news 2025-09-23). Until then left-handed and disabled players could not play well (N241, N186, N88). Holding or pressing once for sprint and climb can be chosen since 9 November 2026 (news). For a player with tendon pain the constant holding of the mouse button was a real problem (N88).
 
@@ -26,7 +27,8 @@ Own keys can be set since 23 September 2025, but only in the pause menu in the a
 - Supported from the start; the settings menu only since 11 August 2025 (news).
 - Its look speed depended on the frame rate until 13 November 2025, a fault from the game jam (news).
 - Sprint and climb are held since 9 November 2026. On 18 December 2026 dead-zone settings came, and the four directions now choose the pockets; the old way stays as an option (news).
-- P1031 gets sick with the mouse and is fine with a controller. N628 finds the layout "not made for humans" (translated).
+- P1031 gets sick with the mouse and is fine with a controller. N628 finds the layout "not made for humans" (translated) and hates most that you sprint by pressing the stick.
+- Push to talk is on the Select button (news 2025-07-04).
 
 ## What is on the screen while climbing
 
@@ -34,7 +36,7 @@ Own keys can be set since 23 September 2025, but only in the pause menu in the a
 |---|---|---|
 | Bottom left | The big bar | Green with striped blocks; small signs above: weight, stomach, broken heart, snowflake, flame, skull (011, 041, 051) |
 | Under it | Extra stamina, light green with a lightning sign | Only when you have some (012, 014) |
-| Above the bar | Short messages such as "Morale boost!! x4 scouts" | 012 |
+| Above the bar | Short messages such as "Morale boost!! x4 scouts" | 012; pictures 011 and 012 carry the words "Development Build", so texts may differ in the finished game |
 | Bottom right | Three pockets and the backpack with a number of things in it | Small orange line above a tool = uses left (011) |
 | Above the pockets | Name of the thing and its keys: use, drop, throw | Words fit the thing: "lick" for a lollipop (034) |
 | Centre | Small dot; name and key of what you look at | 011, 012 |

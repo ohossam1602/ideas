@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 3 waiting, 2 researching, 8 checking, 15 repairing, 40 done, 0 stuck (2026-12-31 21:50)
+**Now:** 3 waiting, 2 researching, 7 checking, 16 repairing, 40 done, 0 stuck (2026-12-31 21:56)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -82,7 +82,7 @@
 | 070 | Human: Fall Flat | games/070-human-fall-flat | researching | duet-070-w | 2026-12-31 | Steam 477160; began: writing |
 | 071 | Moving Out | games/071-moving-out | removed |  | 2026-12-25 | Steam 996770; taken off the list by the owner 2026-12-26 |
 | 072 | Fall Guys | games/072-fall-guys | removed |  | 2026-12-25 | Steam 1097150; taken off the list by the owner 2026-12-26 |
-| 073 | Peak | games/073-peak | checking | duet-073 | 2026-12-31 | Steam 3527290; began: writing; written 30.12.: 2,194 reviews and 100 Steam posts read whole, 53 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, hand counts of 09 made again; next: check round 2 |
+| 073 | Peak | games/073-peak | repairing | duet-073 | 2026-12-31 | Steam 3527290; began: writing; written 30.12.: 2,194 reviews and 100 Steam posts read whole, 53 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, hand counts of 09 made again; next: check round 2; check 2: 6 gaps (second repair) |
 | 074 | Getting Over It with Bennett Foddy | games/074-getting-over-it-with-bennett-foddy | removed |  | 2026-12-25 | Steam 240720; taken off the list by the owner 2026-12-26 |
 | 075 | Only Up! | games/075-only-up | removed |  | 2026-12-25 | Steam 2381590; taken off the list by the owner 2026-12-26 |
 | 076 | A Difficult Game About Climbing | games/076-a-difficult-game-about-climbing | removed |  | 2026-12-25 | Steam 2497920; taken off the list by the owner 2026-12-26 |
