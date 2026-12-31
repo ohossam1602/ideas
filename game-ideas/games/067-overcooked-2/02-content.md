@@ -50,7 +50,7 @@ What the sources say about single levels:
 | 1-2 to 1-6 | no single facts; rice, seaweed and sinks come in here (guess), so the sushi yard of `015` and `018` with its clock of 2:30 most likely belongs here | not found | N58, `015`, `018` |
 | 2-2 | the "buffet balloon": five pots cook at once; the first wall for one group (P349); another was stuck there online because of the loading fault, until one of them passed it alone (N63) | 260/360/480 (2); 340/460/620 (4) | P349, N63, `039` |
 | 2-3 | a moving platform on which pots and pans could get stuck (mended in 2018); from here on dishes with 3 to 4 ingredients that need two steps each (N652 speaks of world 2 to the start of world 3) | 260/360/480 (3); another "2-3", probably from an add-on, has 360/780/1,220 | News 2018-12-14, `041` |
-| 2-4 | gives Kevin 3 | not found | P24, P584 |
+| 2-4 | gives Kevin 3 | not found | P24 |
 | 2-6 | an error stops its clock, so the story ends there for some (still in 2026) | not found | N430, N956 |
 | 3-1 | boards and sinks worked by themselves through an error (mended); gives Kevin 4 | not found | News 2018-12-14, P24 |
 | 3-3 | dishes at 90 points | 440/600/800 (3) | `042` |

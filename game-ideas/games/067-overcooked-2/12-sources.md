@@ -82,7 +82,7 @@ Fifteen searches on 2027-01-01 (eleven by the writer, four at the first repair).
 - Full lists of chefs and emotes, 28 achievement names, names of the horde monsters.
 - Composer, team size, age rating, sales of this game alone.
 - A picture or a sentence that names the pad buttons for chop, throw and dash outright: X and B in `07` are conclusions, and so is Left Alt for the dash.
-- The star scores of today for the fourth star: the one number after 2018 is the 900 of N901.
+- The star scores of today for the fourth star: after 2018 there are only the 900 of N901 and the "4x more points" of N268 (December 2020).
 - The last scene of the story in words.
 - Console versions: only single remarks.
 

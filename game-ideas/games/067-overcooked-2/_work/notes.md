@@ -2,6 +2,7 @@
 ## State
 - 2027-01-01 started: order, brief, lead notes, instructions read.
 ## Problems and blockers
+- **State at the end (2026-12-31): done.** Check 1: 5 gaps, check 2: 3 gaps, all mended; check 3: PASS, 5 small corrections put in. No website could be opened from this computer. Open: the names of nearly all kitchens and about half of their layouts; most star scores and today's fourth-star scores; the full lists of chefs and emotes; 28 of 54 achievement names; whether Survival and Practice work in the later add-ons; a source that names the buttons for chop, throw and dash outright; pictures of kitchens from Surf 'n' Turf, Carnival and Moon Harvest; composer, team size, age rating, sales of this game alone and press opinions.
 - The network of this computer refuses every website: only saved material used.
 - First repair (2027-01-01): searches show only titles, so what opens the fourth star in the later add-ons, whether Survival and Practice work there, and the names of the kitchens could not be settled. The button for chop and throw on the pad stands in no saved picture or review.
 - Second repair (2027-01-01): three things stay open and are marked in the manual: whether the 900 of N901 is the fourth star of 1-1 and for how many players; X and B on the pad and Left Alt as dash are conclusions (the pairs of the result page do not hold on the map, where Y stands against Ctrl, nor in the menu, where B stands against Esc); which part of the tip a slow dish loses.
