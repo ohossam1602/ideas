@@ -126,7 +126,7 @@ There are no enemies until Jail (2026), where cameras throw an orange beam and a
 | 8 to 10 | living room with a television, EXIT sign, jump | the exit is a fall |
 | 10 to 15 | Train: push wagons, move a dumpster, call a lift | push heavy things together; there is more than one way |
 
-The minutes are our guess from the reviews; one player says that the body obeys after 10 to 15 minutes (P432), others never got there (N609, N862).
+The minutes are our guess from the reviews; one player says that the body obeys after 10 to 15 minutes (P432), others never got there (N609, P862).
 
 ## 9. How the game teaches
 

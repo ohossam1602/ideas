@@ -2,6 +2,8 @@
 
 For study only: never use these in a game, a shop page or anything public.
 
+Where a picture was taken: the shop pictures stand in the order of the updates, and we matched them with the texts of the news. Players' pictures seldom name a level; there the place is judged by eye from the things to be seen (least sure: 003, 009, 015 and 016). No picture of Train, Mountain, Steam, Thermal, Factory or Golf was among the candidates in a usable form. Pictures showing players' names, underwear or jokes were left out.
+
 | File | Kind | What it shows | What an artist or designer can learn | Source |
 |---|---|---|---|---|
 | 001-mansion-living-room-exit.jpg | start | The first level, Mansion: a bare room with a television, a green sofa, a loudspeaker and a dark double door under a green running-man sign | One lit sign says where to go, so the room needs no arrow and no text | https://steamcommunity.com/sharedfiles/filedetails/?id=3781176431 |
