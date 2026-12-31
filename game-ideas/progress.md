@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 2 waiting, 1 researching, 9 checking, 15 repairing, 41 done, 0 stuck (2026-12-31 22:25)
+**Now:** 2 waiting, 1 researching, 8 checking, 16 repairing, 41 done, 0 stuck (2026-12-31 22:27)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -78,7 +78,7 @@
 | 066 | Surgeon Simulator | games/066-surgeon-simulator | waiting |  | 2026-12-25 | Steam 233720 |
 | 067 | Overcooked! 2 | games/067-overcooked-2 | waiting |  | 2026-12-25 | Steam 728880 |
 | 068 | Among Us | games/068-among-us | removed |  | 2026-12-25 | Steam 945360; taken off the list by the owner 2026-12-26 |
-| 069 | Gang Beasts | games/069-gang-beasts | checking | duet-069 | 2026-12-31 | Steam 285900; began: writing; written 31.12.: 1,998 reviews and 66 Steam posts read whole, 61 pictures (web pages not reachable); next: check round 1 |
+| 069 | Gang Beasts | games/069-gang-beasts | repairing | duet-069 | 2026-12-31 | Steam 285900; began: writing; written 31.12.: 1,998 reviews and 66 Steam posts read whole, 61 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps |
 | 070 | Human: Fall Flat | games/070-human-fall-flat | checking | duet-070-r1 | 2026-12-31 | Steam 477160; began: writing; written 31.12.: 1,985 reviews read, 79 pictures (web pages not reachable); next: check round 1; check 1: 6 gaps; check 1: 6 gaps, all mended, 86 pictures; next: check round 2 |
 | 071 | Moving Out | games/071-moving-out | removed |  | 2026-12-25 | Steam 996770; taken off the list by the owner 2026-12-26 |
 | 072 | Fall Guys | games/072-fall-guys | removed |  | 2026-12-25 | Steam 1097150; taken off the list by the owner 2026-12-26 |
