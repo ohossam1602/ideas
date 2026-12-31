@@ -136,3 +136,14 @@
 - P950 free copy by Lenovo giveaway, Steam Deck good. P909 "Steam Deck Verified, 500 MB".
 - P963 official Ukrainian localisation. P985 Test Chamber (後室/backrooms) hated-loved joke. P976 "jail map".
 - P921 father and son 10 y split screen, 33 h. P912 split screen with child. P957 11-year-old player. P934 played nearly all escape-room / murder-mystery / amusement-park workshop maps with friends abroad.
+### Web searches (12 of 12 used, titles only, no page opened)
+- trueachievements walkthrough page titles: Level 11 Steam, 12 Ice, 13 Thermal, 14 Factory, 15 Golf, 16 City, 17 Forest -> my numbering confirmed (title only).
+- "ugc contest winning level Thermal now out on PC" (gamingcypher), "free update to feature user generated contest winning Factory level" (gamingcypher), "Thermal and Factory levels arrive" (505games), "10,000 grand prize competition" (worthplaying 2020-01-23), "gets new Golf level, $10,000 UGC contest" (worthplaying 2020-04-27).
+- New Steam level on Xbox One 2019-08-27 (news.xbox.com). Golf + City on Xbox 2020-11-17. City: "near-future city" (Game*Spark, Japanese title 2020-11-18).
+- 8-player online on Xbox One 2018-08-28. "sells over four million copies; PC patch 1.4" (dualshockers). "surpasses 50 million" (gamespress; worthplaying 2023-12-14).
+- Mobile: iOS/Android June 26th 2019 (engadget 2019-06-20), publisher 505 Games; later updates Thermal+Factory, Laboratory, Copper World & Miniature, Museum, Candyland ("Sugar, spice...").
+- HFF2: announced June 2023 at Devolver Direct; delayed to 2026 (VGC, worthplaying 2024-04-18); Switch 2 version added (gematsu 2025/04); no title says that it is out.
+- Switch 2 Edition announced 2025/09, available 2026/03 (gematsu); upgrade pack exists (nintendo.com). Steam news speaks of it on 2026-05-04.
+### Word count over the 1,989 saved reviews (tmp/tally.py; rough)
+negative (996): online/connection 239 (24%), controls 220 (22%; my own reading ~255), friends 277, alone 98 (10%), sick 75 (8%; own reading ~89), camera 70, music 71, price 63, achievements 50, crash 39, linux 39, boxes 26, saves 22, kicked 18, split screen 14. Median 8.9 h.
+positive (993): friends 551 (55%), laugh 253 (25%), alone 202 (20%), controls 183 (18%), workshop 154 (16%), price 117 (12%), online 112, music 111 (11%), climb 105 (11%), achievements 101 (10%), free ways 81 (8%; own reading ~166), skins 72 (7%), updates 61 (6%), kids 45 (5%). Median 21.3 h.
