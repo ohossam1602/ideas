@@ -71,7 +71,7 @@
 ### 9. It belongs in VR, and the label misled
 
 - **What exactly:** Players wish for VR gloves, or bought the game because of its VR label and got none. Early support was taken out and sold apart.
-- **How often:** 63 of 995; 18 of 1,096. None before 2015, 36 of the 289 bad reviews of 2023 to 2026.
+- **How often:** 63 of 995; 18 of 1,096. None of these before 2016, though one early review already names the Oculus Rift as something that might help (N8, 2013); 36 of the 289 bad reviews of 2023 to 2026.
 - **Why:** A hand game asks for a hand. And buyers felt cheated.
 - **Voices:** "Also for some reason it is branded on steam as vr compatible, however this is not the case." (N705)
 - **For a new game:** On phones the finger is on the thing: use that. Promise only what is in the box.
@@ -102,7 +102,7 @@
 
 ### 13. Crashes, wrong screens, lost progress
 
-- **What exactly:** Crash after an operation on new computers, two screens not handled, progress gone, no working cloud saves.
+- **What exactly:** Crash after an operation on new computers, two screens not handled, progress gone, no working cloud saves. One player names a freeze after choosing an operation, about five times (P996). On a Mac it didn't start (N15), didn't fit the screen (N276) or didn't open with the add-on (P354); the Linux version was not kept up (N274).
 - **How often:** 30 of 995 for faults, 18 for slow running; 12 and 5 of 1,096.
 - **Why:** The last news is from 2019; computers changed, the game didn't.
 - **Voices:** "They've known about this since 2013 and just...never fixed it." (N637). "Steam page says it has steam cloud. This is incorrect." (N971)
@@ -126,8 +126,8 @@
 
 ### 16. Achievements that are wrong or need luck
 
-- **What exactly:** Wrong times in the text, tasks that don't unlock while the add-on is on, a million-dollar bill that hangs on screen settings.
-- **How often:** 21 of 995; 16 of 1,096.
+- **What exactly:** Wrong times in the text, tasks that don't unlock while the add-on is on, a million-dollar bill that hangs on screen settings and luck (14 reviews name this one, see `02-content.md`).
+- **How often:** 21 of 995; 18 of 1,096.
 - **Why:** The most loyal players meet the worst faults.
 - **Voices:** "some achievements are either completely wrong or just plain tedious filled with RNG" (N854)
 - **For a new game:** Every goal must be reachable by skill alone, checked again after each update.
@@ -168,14 +168,22 @@
 
 | Wish | Bad reviews | Good reviews |
 |---|---|---|
-| Playing together | 6 | 8 |
+| Playing together | 6 | 9 |
 | Own language (Chinese seven times, also Turkish and Japanese) | 8 | 2 |
 | Pad support | in point 12 | |
-| Quieter or more varied music | 5 | 2 |
+| Quieter or more varied music | 5 | 4 |
 
 **Why:** The game is at its best with company and hard to follow without words one can read (players' own reasons for the first two; guess for the others).
 
 **For a new game:** Two on one device from the first day; pictures instead of text.
+
+### 22. Settings that fight back
+
+- **What exactly:** The list of settings is worked with the same clumsy hand, can't be opened during an operation, and some entries do little.
+- **How often:** 7 of 995 (N243, N430, N574, N731, N735, N876, N891); 2 of 1,096 (P101, P380).
+- **Why:** Those who need the settings most, with a slow computer or a wrong mouse speed, have the hardest time reaching them.
+- **Voices:** "you cant change any of your options mid mission" (N243). "it took me a whole hour before I could move my mouse properly" (P380)
+- **For a new game:** An ordinary list, open at any time; the joke hand stays out of it.
 
 ## Why people stopped
 
@@ -194,5 +202,5 @@
 | April to October 2013 | 94 to 98% | Release; free additions |
 | From November 2013 | 85 to 89% through the winter | Sales bring people from videos; complaints about price and length |
 | 2015 to 2018 | 76 to 78% a year | Repeats, faults of the new edition, no more operations except the one of 2016 |
-| 2019 to 2023 | 80 to 85% | Cheap, seen with fondness |
-| 2024 to 2026 | 79, 76, 74% | No care since 2019; VR label; new computers |
+| 2019 to 2023 | 81 to 86% | Cheap, seen with fondness |
+| 2024 to 2026 | 80, 76, 74% | No care since 2019; VR label; new computers |

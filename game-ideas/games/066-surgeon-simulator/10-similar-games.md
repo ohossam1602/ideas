@@ -9,7 +9,7 @@ Only what the saved reviews say about other games is used here, plus the maker's
 - **Worse:** "only fun for about 10 minutes", which that player says of both games (N156). Surgeon Simulator is "much more than that. Each surgery is like a puzzle" (P11) and has "better controls" (P4).
 - **Worth learning:** one body part per key is an old joke; tasks and riddles on top make it a game.
 
-### 2. I am Bread (22 reviews)
+### 2. I am Bread (26 reviews)
 
 - **What it is:** by the same maker; the story before this one (news 2015-05-29).
 - **Better:** some prefer it: "at least that was better" (N220); its top grades bring all achievements, without luck (N557).
@@ -58,7 +58,7 @@ Only what the saved reviews say about other games is used here, plus the maker's
 - **Worse:** not said; old look (guess).
 - **Worth learning:** finding out what is wrong with the patient first would add a layer that Surgeon Simulator lacks.
 
-### 9. The board game Operation (7 reviews, with its French and Italian names)
+### 9. The board game Operation (8 reviews, with its French and Italian names)
 
 - **What it is:** taking small parts out of a figure with tweezers; touching the edge costs you.
 - **Better:** simple and social; "I'd rather play the board game Operation" (N18).

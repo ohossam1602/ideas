@@ -40,7 +40,7 @@ None. The first jam build let Nigel say "Oops" and the like; a player who expect
 | View | Count | Voices |
 |---|---|---|
 | Praise for the music | 61 of 1,096 good reviews; praise inside bad reviews too (N190, N569, N719) | "The music is a GODSEND and is perfect." (P747); "it's my favorite soundtrack in any game" (P473) |
-| Too few or repeating pieces, annoying | 5 of 995 bad reviews, 2 good ones | "The music is cool retro style but then it starts looping and gets super annoying." (N8); P68 heard one piece only; P158 turned it off after an hour or two |
+| Too few or repeating pieces, annoying | 5 of 995 bad reviews, 4 good ones (P68, P158, P453, P898) | "The music is cool retro style but then it starts looping and gets super annoying." (N8); P68 heard one piece only; P158 turned it off after an hour or two |
 | Too loud at the start | 1 bad review | N988 |
 
 **For ours:** a short theme per task in several arrangements, a beat that follows danger, and after three failed tries a calmer version of the same piece, so that repeating doesn't wear the ear out.

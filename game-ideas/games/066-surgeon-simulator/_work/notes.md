@@ -100,9 +100,14 @@ Marks in _work/tags.txt, numbers per mark in _work/counts.md. Second look with w
 
 ## Problems and blockers
 - The network settings of this computer refuse every outside page. So no press review, interview, wiki, guide, rating board page or film could be opened; only the material collected on 2026-12-25 was used. In 08 and 09 the press part therefore holds just the Metacritic mark.
-- All 12 allowed web searches were used; they give titles and addresses only.
+- All 12 allowed web searches were used; they give titles and addresses only. The first repair used 3 more: iPad version (out 12/13 March 2014, called Surgeon Simulator Touch), BAFTA 2014 (Papers, Please won strategy and simulation; no title names this game), achievement list (exophase.com, not opened).
 - The saved achievement page shows 26 of 123 achievements; 97 names and shares are missing.
 - No picture of the corridor, the settings menu or the whole reception desk among the 79 candidates. Picture 057 is only 700 pixels wide, one more is under 1280.
 - Sound could not be heard; 06 rests on reviews and news.
-- Not found: age rating, start price of the Anniversary Edition, exact limits of the grades, names of the alien organs, the second alien code in words (picture 043 shows 4948), full text of notes and letters, form of the end credits.
+- Not found: age rating, start price of the Anniversary Edition, exact limits of the grades, names of five of the six alien organs (one is Robbaloraz, P31), the second alien code in words (picture 043 shows 4948), full text of notes and letters, form of the end credits.
 - The review sample takes the most helpful reviews of ten periods, so shares are shares of the sample.
+- Still open after the first repair: what the cassette "Nigel's Research" (picture 012) shows; the end of the story (only P901 names credits; P441 is a joke); what the three achievements named by P62 ask for.
+- Sources differ on the starting hand: 17 reviews left, 3 right (numbers in 12-sources.md).
+
+## First repair (2027-01-01)
+All 13 gaps of checks/066-1.md looked up and mended, also points 2b and 2c of LOCAL.md. Found besides: the diploma comes after the first space operation (P251), not after all; 2024 has 80% (79.52), not 79; three missing marks (P316 A, P583 A, P607 M) added to tags.txt and counts.md; new point 09-22 (settings).

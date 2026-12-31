@@ -1,0 +1,56 @@
+import os
+B='/home/claude/gmwork/games/066-surgeon-simulator/'
+def ed(f,rows):
+    p=B+f; s=open(p,encoding='utf-8').read()
+    for o,n in rows:
+        c=s.count(o)
+        if c!=1: print('!!',c,f,o[:80]); continue
+        s=s.replace(o,n)
+    open(p,'w',encoding='utf-8',newline='\n').write(s); print(f,len(rows))
+ed('00-overview.md',[
+("| N26, P332, P441, P800 |","| N26, P332, P441, P800. One player quotes Wikipedia for a making time of three months (N420) |"),
+("| Windows, Mac, Linux; also PlayStation 4, phones and tablets, Nintendo Switch, separate VR versions | Steam store; news 2016-04-05, 2016-12-05, 2018-09-13; P920, N275 |",
+ "| Windows, Mac, Linux; also PlayStation 4 (played on PlayStation 5 too), iPad and phones, Nintendo Switch, separate VR versions for PC and PlayStation VR | Steam store; news 2016-04-05, 2016-12-05, 2018-09-13; P920, N929, N275, N687, P981 |\n| State on Mac and Linux | The store still lists both. Players write that the Linux version was not kept up (N274, 2016); that on a Mac it didn't start (N15, 2013), didn't fit the screen (N276, 2016), didn't open with the add-on (P354, 2017), and ran badly (N760, 2023) | reviews |\n| System needs | Windows XP, 2.0 GHz, 2 GB memory, GeForce 7800 GT, 500 MB of disk, DirectX 9; Windows 7 advised. A keyboard is a must, a mouse strongly advised, a touchpad works | Steam store, 2026-12-25 |"),
+("72 for one (P968, P996, N557, P915, P1007)","72 for one (P968, P996, N557, P915, P1007); 14 in the first year, when there were fewer (P26)"),
+("| Achievements | 123 | Steam store, 2026-12-25 |","| Achievements | 123 | Steam store, 2026-12-25 |\n| Awards | \"BAFTA-nominated\", says the maker; a shop text that a player copied names the 2014 award for strategy and simulation | news 2014-08-08; P223 |"),
+("| 92% | 86% | 78% | 77% | 77% | 76% | 80% | 85% | 83% | 81% | 82% | 79% | 76% | 74% |","| 92% | 87% | 78% | 77% | 77% | 76% | 81% | 86% | 84% | 82% | 82% | 80% | 76% | 74% |"),
+("| PlayStation 4 | Hand turned by tilting the pad; no Team Fortress and no Trump operation | P920, P922, N621 |",
+ "| PlayStation 4 (and 5) | Hand turned by tilting the pad; two hands at work (P928); no Team Fortress and no Trump operation | P920, P922, N621, N929 |"),
+("| Phones and tablets | Easier to control, less content | N275, N427, P423 |",
+ "| Phones and tablets: \"Surgeon Simulator Touch\" (iPad from March 2014) | The player's own fingers move the hand; easier to control, less content. A text that a player copied, probably from its shop page, promises six alien transplants, over 50 achievements and a mode for several players (P223) | P252, N275, N427, P423; date from search titles only |"),
+("| VR versions | \"Meet The Medic\" free for HTC Vive (April 2016); \"Experience Reality\" sold apart | news 2016-04-05, 2016-12-05 |",
+ "| VR: \"Meet The Medic\" (April 2016) | Free, for HTC Vive: the operation on the Heavy with pencil, machete, axe and baseball bat | news 2016-04-05 |\n| VR: \"Experience Reality\" (pre-order December 2016) | Sold apart, for 19 dollars (P296), also for PlayStation VR (N687, P922, P981). Announced with a dying alien in the medical bay of a starship without weight. Called much easier (P327, P922) | news 2015-10-15, 2016-12-05 |"),
+])
+ed('01-gameplay.md',[
+("| Damage | A hit","| Time | No clock ends an operation: only the blood does. Time counts for grade and achievements. Successful and long tries stand side by side: 1:23 (picture 040), 12:29 and still going (picture 032) | P126, P178, N44 |\n| Damage | A hit"),
+("| Saving | Between operations only: opened places, grades and records |","| Saving | Between operations: opened places, grades and records. No review names a way to save within an operation |"),
+("- Thumb and first finger are enough","- Nigel uses his left hand at the start: 17 reviews describe it so (for example P23, P126, P156, P507, P909, P993), three speak of a right one (P102, P190, N448). The other can be chosen (P605, picture 015).\n- Thumb and first finger are enough"),
+("cut the two big vessels; take the old heart out, throw the new one in (P126, P153) | Losing the new heart; hand stuck in the ribs (N69) |",
+ "cut the two big vessels; take the old heart out, throw the new one in (P126, P153) | Exactly this cut of the gullet: one player lost more than ten times before looking it up (N762). Losing the new heart; hand stuck in the ribs (N69); a loose end of gullet or stomach lying where the heart must go (N708) |"),
+("put new eyes in (P515, P605). The pencil costs no blood (P605)","put new eyes in (P515, P605). The pencil costs no blood (P605). Others lever the eye out with the spoon (P259, P230) or knock it out with the pen pot (P214)"),
+("| Cut the mask at its dark spot; knock the teeth out with the small hammer or a dental tool; take","| Cut the mask at its dark spot; knock the teeth out with the small hammer or a dental tool; the laser loses the least blood (P605); take"),
+("put the three-spiked device on the heart, charge it with the beam, put it in |","put the three-spiked device on the heart, charge it with the beam, put it in, close the hole with the beam |"),
+("some things come back after minutes (P665) |","what drifts off the picture came back for one player after more than three minutes (P665), for another never (P993). One lets the running drill fly about to knock a lost organ back (P327) |"),
+("only a restart helps. What falls into the body","only a restart helps, and so it is with the one tool that frees the kidneys (N220). What falls into the body"),
+("| Curiosity | Things on the desk that seem to do nothing | Cassette, keypad, black disk |","| Curiosity | Things on the desk that seem to do nothing | Cassettes, black disk |"),
+("The Steam version has no mode for two. Players","The Steam version has no mode for two; one buyer complains that a much advertised one was dropped without a word (N390, 2018). Players"),
+("have a real mode for two on one machine (P902; news 2018-09-13).","have a real mode for two on one machine (P902; news 2018-09-13); on PlayStation there are two hands (P928).\n\n## What the game does not have\n\nNo review, news post or picture shows any of these: sleep, hunger or a calendar; tools that wear out or are repaired; a bag or store room; money to spend; helpers; a choice of difficulty (N151, P834); a way to save in the middle of an operation. Death costs nothing but the try: Bob lies there again, and what was opened stays open."),
+])
+ed('02-content.md',[
+("| Space | Round station with a great window, the Earth outside, blue light | No weight | 036 to 040 |","| Space | Station with a great window, the Earth outside, blue light | No weight | 036 to 040 |"),
+("whose beam hangs above (N158, pictures 003, 004); put it into the chest. A burst heart (picture 005) has its own achievement.",
+ "whose beam hangs above (N158, pictures 003, 004); put it into the chest; at the end the beam must close the hole.\n- **Traps:** the door of the fridge (N6, N187, N260, N805) and hearts that get stuck in it (N800). The heart can burst while it is charged (P449; picture 005 shows a burst heart beside the beam); that has its own achievement. And the hole can open again just before it is closed: one player worked the lever for hours without success (N158). Whoever throws the three-spiked device away finds out too late what it was for (P1052)."),
+("- **Jokes:** a dove on the monitor (picture 005)","- **Jokes:** a dove on the monitor, called Archimedes (picture 005; news 2016-04-05)"),
+("The arms are loose and lie in the way (N413)","One name is on record: \"Robbaloraz\". The arms are loose and lie in the way (N413)") if False else ("Each organ stands in a glass tube that needs one certain tool (N220).","Each organ stands in a glass tube that needs one certain tool (N220), and that tool may float away."),
+("one player reckons about 1,000 dollars for 5.6 ml of blood, so a million costs nearly all of it (P920)","see \"The bill\" below"),
+("## Tools and things","**The bill.** It is the rule behind the most complained about achievement, \"A Small Loan From My Father\" (a bill of a million dollars), which 14 reviews curse (N210, N557, N698, N919, P316, P414, P495, P583, P915, P920, P932, P1003, P1059, P1086).\n\n| Rule or fact | Source |\n|---|---|\n| The harder the blow, the more money | N210 |\n| About 1,000 dollars for each 5.6 ml of blood, so a million costs almost the whole 5,600 ml | P920, own reckoning of a player who wrote a small program for it |\n| His way: tear the ribs off in one blow, look at the bill and the blood left, and start again if the blood is too low. The new heart itself costs about 30 ml more | P920 |\n| A run that worked: 1,002,965 dollars, 25.6 ml left, 2:41 minutes, grade D; 932,796.60 of it came from the golden axe | picture 056 |\n| A run that will hardly work: 756,116.90 dollars with only 110 ml left. Blood that merely runs out seems to bring no money (guess) | picture 053 |\n| Screen settings change the result; tools stuck inside the body help | N919, N698, N210 |\n| About 50 tries for one player, nine hours for another, a month for a third | P495, N919, N210 |\n| The makers called it \"ALMOST IMPOSSIBLE\" and made it a little easier on 9 June 2016; the complaints go on until 2026 | news; P1086 |\n\n## Tools and things"),
+("| Plastic spoon | Lifts kidneys and pushes organs | P507, P577, picture 032 |","| Plastic spoon | Lifts kidneys, pushes organs, digs out eyes | P507, P577, P259, picture 032 |"),
+("| Beaker, cup | Holds pencils; scoops | P605, P269 |","| Beaker, cup, pen pot | Holds pencils; scoops; knocks an eye out | P605, P269, P214 |"),
+("your","your") if False else ("| Computer | Two moving pictures of the controls; plays floppy disks | N791, P490, N44 |","| Computer | Two moving pictures of the controls, which lie on a floppy disk of their own; a button throws the disk out. Plays the other disks too | N791, P490, P769, N44 |"),
+("| Recorder and television | Cassettes for the Team Fortress 2 and alien operations | P251, P527 |","| Recorder and television | Cassettes for the Team Fortress 2 and alien operations. In picture 012 lies a cassette with the label \"Nigel's Research\"; what it shows: not found | P251, P527, picture 012 |"),
+("| Notes and letters | Little story | P441, picture 012 |","| Notes and letters | Little story; one readable note, from Trisha, stands in `05-story-and-characters.md` | P441, picture 012 |"),
+("The store counts 123. The saved Steam page gives","The store counts 123 (the saved Steam page has 123 in its head and 122 over its list). The page gives"),
+("eyes under two minutes (picture 042); operating while drugged","eyes under two minutes, in Russian \"Blink and it will pass\" (translated), which 1.3% of players have (picture 042); three that a player couldn't get, \"Electro-surgeon\", \"Potion of effectiveness?\" and \"And they said it was impossible\" (P62, translated from Russian; what they ask for: not found); operating while drugged"),
+("a spoon turned by 180 degrees (N210)","a spoon turned by 180 degrees, given already after a small turn (N210)"),
+("and with A++ (P293, P786).","and with A++ (P293, P786). Own reckoning: 20 operations by three make 60 of 123. One player had 41 of them after winning every operation once (P952)."),
+])

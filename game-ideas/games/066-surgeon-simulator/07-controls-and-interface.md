@@ -12,8 +12,8 @@
 | Right button held + mouse up or down | Hand tilts | N134 |
 | Esc | Leads to a computer screen; a player finds it slow | N984 |
 
-- Keys can be changed (P464, N313, N263). Some reviews name Q, W, E, R as the row (P464 by choice; N389, P292); on a French keyboard the row is A, Z, E, R (P210).
-- Left or right arm can be chosen (P141, P605). The menu advises right-handers to take the left arm, since the right hand holds the mouse (N134). Choosing it doesn't move the keys to the other side of the keyboard (N876); a left-handed player gave up on this (N448).
+- Keys can be changed (P464, N313, N263). Some reviews name Q, W, E, R as the row (P464 by choice; N389, P292); on a French keyboard the row is A, Z, E, R (P210). Players' own rows: A, S, D, F with space (P952); Shift, A, W, D with space (P789).
+- Left or right arm can be chosen (P141, P605). 17 reviews describe the left one as the start (for example P23, P126, P156, P909, P993), three the right one (P102, P190, N448). The menu advises right-handers to take the left arm, since the right hand holds the mouse (N134). Choosing it doesn't move the keys to the other side of the keyboard (N876); a left-handed player gave up on this (N448).
 - Mouse speed has a slider; for some it does nothing or too much (N243, N731).
 - Many keyboards can't report five keys at once; the hand then refuses a finger (P281, N186, N6).
 
@@ -24,6 +24,7 @@
 | Use thumb and first finger only | P327, P605 |
 | Press all five fingers in the same good order | N439 |
 | Middle finger up: hold the other keys | picture 014 |
+| Keep the hand at a height: press and let go of the left button quickly, again and again. It holds only roughly | N134 |
 | Grab a tool as it lies best, not as a real person would | P178 |
 
 ## Pads and other devices
@@ -32,7 +33,7 @@
 |---|---|---|
 | Pad on PC | Not supported; helper programs map it a little (P158). A few say it works badly (N258, N901), one that it works but advises mouse and keyboard (P909) | N304, N455, N978 |
 | Steam Deck | Marked as playable; players warn against it or miss pad controls | N834, N921, P913 |
-| PlayStation 4 and 5 | Tilt of the pad turns the hand: called more natural | P920, P922, N621 |
+| PlayStation 4 and 5 | Tilt of the pad turns the hand: called more natural; two hands (P928) | P920, P922, N621 |
 | Phones and tablets | Fingers directly on the glass; called easier | N427, N660, P749, N275 |
 | Switch | Motion controls; praised (P397, N684) and blamed for bad tracking (P492) | |
 | VR glasses, motion sticks | Worked in the game in 2013, then only in a separate test version, later sold as another title | news 2013-09-24; N316, N323, P296 |
@@ -43,10 +44,10 @@
 |---|---|---|
 | Clipboard | Pages by place; for each operation best blood, best time, stamp | picture 012 |
 | Settings tab | Keys, hand, sensitivity, picture quality | P490, P380 |
-| Computer | Shows the controls in two moving pictures; plays the hint disks | N791, P490 |
+| Computer | Shows the controls in two moving pictures, which come from a floppy disk in the slot: a button throws it out (P769). Plays the hint disks | N791, P490 |
 | Tidy up | Puts everything back | P460, P576 |
 
-All buttons are pressed with the virtual finger. That is charming (28 of 1,096 good reviews praise the desk) and hard: one player with a weak computer needed an hour to lower the picture quality (P380). The Anniversary Edition made the menus larger, for touch, and clumsier for a mouse (P101).
+All buttons are pressed with the virtual finger. That is charming (28 of 1,096 good reviews praise the desk) and hard: one player with a weak computer needed an hour to lower the picture quality (P380). The Anniversary Edition made the menus friendlier for touch and clumsier for a mouse, and brought a longer list of options (P101).
 
 ## On the screen
 
@@ -66,7 +67,7 @@ Two moving pictures on the desk computer. How to get a disk into the computer is
 
 ## Saving
 
-Automatic, between operations. Progress sits in the Windows registry (N742); a new computer or a fresh system means starting over (P142, P608), although the store names Steam Cloud. See `03-progression-and-economy.md`.
+Automatic, between operations. Progress sits in the Windows registry (N742); a new computer or a fresh system means starting over (P142, P608), although the store names Steam Cloud. Five reviews say that the cloud doesn't work (N318, N742, N971, P142, P1039), one that it does (P373). See `03-progression-and-economy.md`.
 
 ## Accessibility and comfort
 
