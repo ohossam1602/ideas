@@ -115,3 +115,5 @@ All 13 gaps of checks/066-1.md looked up and mended, also points 2b and 2c of LO
 
 ## Second repair (2027-01-01)
 The 4 gaps and the small things of checks/066-2.md looked up and mended; no web search used. Found beyond the report: starting hand 23 left (also P89, P605), 4 right; second part 25 (also P638, Turkish); hard games 20 (also N238, Flappy Bird, Turkish); a third review of 2013 on the Oculus Rift (P10); P889 also names the add-on as cause of locked achievements. The numbers for all similar games stand now in 12-sources.md. P544 doesn't say which of the two number boxes has the cut wires.
+
+Final state 2026-12-31: third check (checks/066-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.

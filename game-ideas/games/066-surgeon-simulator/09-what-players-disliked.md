@@ -126,7 +126,7 @@
 
 ### 16. Achievements that are wrong or need luck
 
-- **What exactly:** Wrong times in the text, tasks that don't unlock while the add-on is on, a million-dollar bill that hangs on screen settings and luck (16 reviews name this one, see `02-content.md`). Six bad reviews say, without naming the add-on, that achievements don't unlock, aren't noticed or don't reach Steam at all (N265 in 2016, N627, N649, N848, N876, N944 in 2026); one finds only empty descriptions in the game's own list (N649).
+- **What exactly:** Wrong times in the text, tasks that don't unlock while the add-on is on, a million-dollar bill that hangs on screen settings and luck (16 reviews name this one, see `02-content.md`). Seven bad reviews say, without naming the add-on, that achievements don't unlock, aren't noticed or don't reach Steam at all (N210 and N265 in 2016, N627, N649, N848, N876, N944 in 2026); one finds only empty descriptions in the game's own list (N649).
 - **How often:** 21 of 995; 18 of 1,096.
 - **Why:** The most loyal players meet the worst faults.
 - **Voices:** "some achievements are either completely wrong or just plain tedious filled with RNG" (N854)
@@ -169,7 +169,7 @@
 | Wish | Bad reviews | Good reviews |
 |---|---|---|
 | Playing together | 6 | 9 |
-| Own language (Chinese seven times, also Turkish and Japanese) | 8 | 2 |
+| Own language (Chinese eight times, also Turkish and Japanese) | 8 | 2 |
 | Pad support | in point 12 | |
 | Quieter or more varied music | 5 | 4 |
 

@@ -76,7 +76,7 @@ Automatic, between operations. Progress sits in the Windows registry (N742); a n
 | Hearing | Nothing is told by sound alone | P490 |
 | Colour sight | Red and green carry the most important messages | P490 |
 | One-handed play | Not possible without changing keys and device (guess) | |
-| Pain | Hands hurt after 30 to 60 minutes for several players | P158, P260, P530, P980, N617 |
+| Pain | Hands get tired or hurt for several players; one names 30 minutes (P260), one more than an hour (P158) | P158, P260, P530, P980, N617 |
 | Dizziness | From the needle's picture, the ambulance and the corridor | N617, P428, P996, N22 |
 | Flashing, swimming picture | Can't be turned off as far as the sources tell | N712, N828 |
 | Languages | 13; no Turkish, Chinese, Japanese, Korean, and players ask | N478, N441, N923, P1070; one made the Japanese text show through the registry (P624) |
