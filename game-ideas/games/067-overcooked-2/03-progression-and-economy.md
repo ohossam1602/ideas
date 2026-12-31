@@ -1,0 +1,113 @@
+# Overcooked! 2: progression and economy
+
+Signs (N12, P34, news, °) are explained in `00-overview.md`.
+
+## There is no money to spend
+
+The coins of a level are points and nothing else: "the game has no coins or economy, the tip is a bonus of points" (P69, translated). You buy no tools, no food, no decoration. The only place where coins buy something is the horde mode: they mend the castle and open short ways inside that one round (News 2019-06-13). So progress has three forms: **stars**, **new kitchens** and **new chefs**.
+
+## The path through the game
+
+| Step | What opens it | What it gives |
+|---|---|---|
+| Tutorial | nothing | the map |
+| Levels of world 1 | the level before, plus enough stars | recipes, next flags |
+| Castle visit | all six levels of a world | a scene with the king, a trophy in his throne room, the next world (P214, N44, `010`) |
+| Worlds 2 to 6 | stars and the castle | new places, new dishes |
+| Ramps and bridges | switches on the map | the way to the next flag |
+| Kevin levels | a hidden task in a normal level (list in `02`) | 8 more kitchens |
+| Final level 6-6 | all of world 6 | credits, New Game+ |
+| Fourth star | story finished, then play every level again | a "couple of treats" (News 2018-08-24; what they are: not found) |
+| Chefs | stars and progress | looks only (P69, P98, P100) |
+| Add-ons and seasons | buy, or update; open from the first minute in the menu Extras | own maps, own saves |
+
+**Stars.** Three for a level in the story. The 36 levels and 8 Kevin levels can give 132 (our reckoning). The map counter in pictures shows 24, 63 and 74 (`013`, `014`, `056`). How many a level needs is not found, but players agree that it is little: "the number of stars to open the next level is quite easy to reach" (P19, translated); P356 says it is lower than in the first game. In one late add-on level the need was felt (N121).
+
+## Star scores
+
+All scores we could read from pictures and reviews. They move with the number of players.
+
+| Level | Players | 1 star | 2 stars | 3 stars | 4 stars |
+|---|---|---|---|---|---|
+| 1-1 | 1 | 20 | 60 | 240 | 1,300 (Aug 2018) |
+| 1-1 | 2 | 20 | 160 | 300 | 2,650 (Aug 2018) |
+| 2-2 | 2 | 260 | 360 | 480 | |
+| 2-2 | 4 | 340 | 460 | 620 | |
+| 2-3 | 3 | 260 | 360 | 480 | |
+| 2-3, probably of an add-on | 3 | 360 | 780 | 1,220 | |
+| 3-3 | 3 | 440 | 600 | 800 | |
+| 4-5 | 2 | 280 | 360 | 480 | |
+| 5-6 | 3 | 320 | 400 | 500 | |
+| 6-3 | 4 | 540 | 680 | 920 | |
+| Kevin 1 | not known | 480 | 600 | 820 | |
+| Christmas kitchen 1-3 (hot chocolate) | 2 | | | 760 | |
+| the same | 3 | | | 680 | |
+
+In August 2018 one player saw 140 as the third star for one player in 1-1 (N51); later pictures show 240. So the scores were changed at least once; N524 also says later updates changed them.
+
+**What the numbers show.** Three stars in 1-1 need fewer than ten dishes (alone, 14 dishes in order brought 560 points, `016`). The fourth star needs over forty in a row without one mistake, with the clock standing still at the start. Between "nice" and "perfect" there is no step. This hole is the most named fault of the whole ladder; see `09`, points 6 and 7.
+
+## Pace
+
+| Hour | What happens |
+|---|---|
+| 0 to 1 | tutorial, world 1; almost every level three stars at once |
+| 1 to 3 | worlds 2 and 3: balloon, rafts, belts, pasta, burgers; first levels that need three tries |
+| 3 to 6 | worlds 4 and 5: joystick platforms, wizard school, wind; first evenings that end in anger |
+| 6 to 8 | world 6, final level, credits |
+| 8 to 15 | Kevin levels, first add-ons |
+| 15 to 40 | all add-ons, seasons, last achievements |
+| 40 and more | fourth stars, arcade, record hunting |
+
+(Our picture from the playing times in `00`; players differ by a factor of two.)
+
+New things come steadily: "every few levels" a new recipe or layout (P728). Each world adds one or two dishes; each add-on two to four.
+
+## Grind
+
+- The main story needs no grind.
+- The fourth star makes you play everything **at least twice** (N58), because a score reached before the end of the story is not counted (N962, P254). Tip of a player who would do it again: play each level only once in the story, don't polish it, the real ladder comes afterwards (P749, translated in our words).
+- The add-on achievements are grind: "an achievement that requires you to use ketchup or mustard 300 times on a hotdog, where you'll do this only 60-70 times naturally" (N839). P353 says the real number needed is far higher than the text claims; P803 hates the washing achievement.
+- There are no daily tasks, no season points, no log-in gifts.
+- There is no ranking list, which score hunters miss (P19). They film their records and compare them on video sites (P349, P433).
+
+## How the game earns money
+
+| Source | Price | Date |
+|---|---|---|
+| Base game | 24.99 dollars, 22.99 euros | since 2018 |
+| Pre-order gift: five chefs | 0 | July 2018 |
+| Surf 'n' Turf | not in our sources | Oct 2018 |
+| Season Pass (three add-ons) | 14.99 pounds, 16.99 euros, 19.99 dollars | Apr 2019 |
+| Campfire Cook Off | 4.79 pounds, 4.99 euros, 5.99 dollars | Apr 2019 |
+| Night of the Hangry Horde | 7.99 pounds, 8.99 euros, 9.99 dollars | June 2019 |
+| Carnival of Chaos | 4.79 pounds, 4.99 euros, 5.99 dollars | Sept 2019 |
+| Gourmet Edition (all) | price not found; one player names 42.49 euros for what may be this bundle (N918, guess) | Apr 2020 |
+| Seasons | free | 2018 to 2020 |
+| Ads, paid boxes, paid coins | none | |
+
+**Sales** are the engine. First 20% off in October 2018, 40% in October 2019, 50% in May 2021, 75% since November 2021 and again and again (News). The good months for reviews are the sale months. Players advise each other to wait: "it comes on sales very often" (P728); "For 200 roubles in a sale you can buy it, but not at the original price" (P421, translated).
+
+**One copy feeds a table.** Up to four on one screen need one copy, friends over the internet can join by Remote Play without owning it (P223, P274, P655). Only one friend needs the add-ons (P109). This makes the price feel fair to groups and unfair to four people who each buy it to play online: "a lobby of 4 online buyers is spending 120 dollars collectively rather than an entire family" (N816).
+
+**Then the maker changed horses.** In March 2021 AYCE came to Steam for 40 dollars with everything from both games. Owners got 15% off at first; a 75% offer came only in December 2022 and again in March 2023 (News). From October 2020 on, new kitchens went only to AYCE. This cost trust: see `09`, point 12.
+
+## What players find fair and unfair
+
+| Fair | Unfair |
+|---|---|
+| Free seasons with real kitchens (P257, P300) | "a cash grab": two hours for each add-on (P223) |
+| Only the host pays for add-ons (P98, P426) | half of the achievements stand behind add-ons (P523, N796) |
+| Few stars needed to go on (P19, P231) | one broken level (2-6) or a stuck lock ends the whole story (N430, N956, N954) |
+| Sale price | full price for 5 to 7 hours (N23, N55, N197, N345, N432) |
+| Scores that follow the number of players (P411) | they don't fit for two (N547, N548, N693, P925) |
+| No paid advantage at all | hidden levels without any hint (N962) |
+
+## Losing progress
+
+- At the start only the host kept progress; friends had to play everything again alone. Mended on 17 September 2018.
+- Even today a guest who jumps ahead keeps his score, but at home he must open the levels before it first (P98).
+- Saves vanished in 2018 through a fault with the Steam cloud (News 2018-09-04); single cases later (N57, N104, N574, N888, N947).
+- "New game" stands right beside "Load game" and writes over the old slot with little warning (N832).
+- Leaving during the credits lost the last level (N76); the makers answered that the game saves after every level.
+- The Epic save cannot be carried to Steam (N867).
