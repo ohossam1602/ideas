@@ -58,9 +58,9 @@
 | 09-21 together | M | 6 | 9 | co-op, multiplayer, кооп, 联机, two players |
 | 09-21 language | counted by words | 8 | 2 | 中文, 汉化, 日本語, türkçe, 한국어, русский язык, chinese, idioma |
 | 09-21 music, too much or too few pieces | u, for good reviews by words | 5 | 4 (P68, P158, P453, P898) | music, soundtrack, BGM, музык, 音乐, música, müzik with annoy, loop, repeat, turn off, mute, only one |
-| 09-22 settings | by words, read | 7 | 2 | setting, options, настройк, 设置, ayar, einstellung, opciones, configura, ustawie, paramètre, opzioni; the numbers stand in 09-22 |
-| 02 the million-dollar bill | by words, read | 4 | 10 | small loan, million, 1,000,000, 100w, trump achievement, достижение с Трампом; the numbers stand in 02 |
-| 01 left or right hand | by words, read | - | - | left hand, left arm, левая рука, 左手, main gauche, mano izquierda; left: N52 P23 P31 P39 P126 P154 P156 P272 P314 P344 P394 P471 P507 P769 P909 P993 P1024; right: P102 P190 N448 |
+| 09-22 settings | by words, read | 8 | 2 | setting, options, настройк, 设置, ayar, einstellung, opciones, configura, ustawie, paramètre, opzioni; the numbers stand in 09-22 |
+| 02 the million-dollar bill | by words, read | 4 | 12 | small loan, million, millon, 1,000,000, 100w, "achievement" near "Trump" in several languages, достижение с Трампом; the numbers stand in 02 |
+| 01 left or right hand | by words, read | - | - | left hand, left arm, левая рука, 左手, main gauche, mano izquierda; левша, zurdo, esquerdo, right hand, 右手, 右腕; left, 23: N52 P23 P31 P39 P58 P89 P126 P154 P156 P272 P306 P314 P344 P394 P471 P507 P605 P697 P769 P785 P909 P993 P1024 (P58 and P89 in jest; P605 and P785 by saying that one can change to the right hand); right, 4: P102 P173 P190 N448 |
 | 08-1 humour | h | - | 858 | read by eye |
 | 08-2 learnable | c | - | 320 | read by eye |
 | 08-3 places | v | - | 96 | ambulan, скор, 救护, corridor, location, environment, places, space |
@@ -75,12 +75,12 @@
 | 08-12 secrets | a, e | - | 47, 45 | alien, инопл, 外星; easter, пасхал, secret, 彩蛋, hidden |
 | 08-13 friends | f | - | 45 | friend, amigos, друз, 朋友, party, freund |
 | 08-14 new | n | - | 45 | unique, original, уникал, 独特, único |
-| 08-15 pride | s | - | 35 | satisf, rewarding, proud, 成就感, accompl |
+| 08-15 pride | s | - | 34 | satisf, rewarding, proud, 成就感, accompl |
 | 08-16 steam off | o | - | 30 | read by eye |
 | 08-17 desk | u | - | 28 | menu, reception, desk, меню, office |
 | Praise inside bad reviews | x | 263 | - | read by eye |
 
-Similar games in 10 were counted by name (word hits, each read). I am Bread, 26: N206 N220 N245 N249 N309 N391 N416 N519 N533 N557 N723 N828, P186 P295 P314 P345 P360 P364 P402 P441 P467 P479 P525 P596 P638 P910. Operation, 8: N14 N18 N96 N132 N358 N542 N729 P800. Hours at the time of writing come from Steam's own field.
+Similar games in 10 were counted by name (word hits, each read). I am Bread, 26: N206 N220 N245 N249 N309 N391 N416 N519 N533 N557 N723 N828, P186 P295 P314 P345 P360 P364 P402 P441 P467 P479 P525 P596 P638 P910. Operation, 8: N14 N18 N96 N132 N358 N542 N729 P800. QWOP, 21: N1 N5 N27 N49 N92 N156 N172 N340 N368 N540 N686 N698 N739, P4 P11 P158 P324 (spelt QUOP) P385 P451 P698 P800. GIRP, 1: N49. Octodad, 9: N476 N828, P109 P135 P295 (spelt Octo-Dad) P385 P441 P517 P920. Goat Simulator, 10: N97 N212 N335 N513 N524, P39 P82 (in Chinese) P147 P364 P385. Hand Simulator, 6: N479 N734 P596 P609 P698 P946. The second part, 25: N521 N529 N531 N538 N613 N616 N795 N796 N881 N890 N951, P519 P528 P614 P638 (in Turkish) P661 P681 P691 P698 P712 P783 P828 P959 P1033 P1096. Hard games, 20: Dark Souls N215 N763, P80 P109 P205 P361 P426 P729 P901 P1007 P1017; other or all Souls games N42 N946 P907; I Wanna Be The Guy N44, Super Meat Boy N92, Flappy Bird N238 (in Turkish), Getting Over It N416 P803, Geometry Dash N430 (P1077 is only an empty box of a form and isn't counted). Hours at the time of writing come from Steam's own field.
 
 ## Seen only as search results, page not opened
 
@@ -110,7 +110,8 @@ Twelve searches on 1 January 2027, three more in the first repair on the same da
 |---|---|
 | Names of 97 achievements | The saved Steam page shows 26; reviews give some more names (see 02) |
 | Age rating | Store file, reviews, search titles |
-| Second code of the alien operation in words | Reviews (all languages), news; picture 043 shows 4948 |
+| Second code of the alien operation in words | Reviews (all languages: code, password, keypad, wires), news; picture 043 shows 4948 on an opening capsule |
+| How the cut wires at a number box are repaired | Reviews: only P544 names them, as a question; picture 043 shows wires |
 | Names of the six alien organs | Reviews: only one, "Robbaloraz" (P31, also a page title); the other five not found |
 | Exact limits of the grades | Reviews and news; three result cards in the pictures give examples |
 | Full text of notes, letters and hint disks | Reviews, pictures (one note readable in part) |

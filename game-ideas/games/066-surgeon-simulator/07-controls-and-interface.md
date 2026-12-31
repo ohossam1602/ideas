@@ -13,7 +13,7 @@
 | Esc | Leads to a computer screen; a player finds it slow | N984 |
 
 - Keys can be changed (P464, N313, N263). Some reviews name Q, W, E, R as the row (P464 by choice; N389, P292); on a French keyboard the row is A, Z, E, R (P210). Players' own rows: A, S, D, F with space (P952); Shift, A, W, D with space (P789).
-- Left or right arm can be chosen (P141, P605). 17 reviews describe the left one as the start (for example P23, P126, P156, P909, P993), three the right one (P102, P190, N448). The menu advises right-handers to take the left arm, since the right hand holds the mouse (N134). Choosing it doesn't move the keys to the other side of the keyboard (N876); a left-handed player gave up on this (N448).
+- Left or right arm can be chosen (P141, P605). 23 reviews show the left one as the start (for example P23, P126, P156, P909, P993), four the right one (P102, P173, P190, N448). The menu advises right-handers to take the left arm, since the right hand holds the mouse (N134). Choosing it doesn't move the keys to the other side of the keyboard (N876); a left-handed player gave up on this (N448).
 - Mouse speed has a slider; for some it does nothing or too much (N243, N731).
 - Many keyboards can't report five keys at once; the hand then refuses a finger (P281, N186, N6).
 

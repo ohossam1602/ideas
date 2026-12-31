@@ -43,10 +43,10 @@ That makes 20, plus three special patients. The maker speaks of "over 20 operati
 
 - **Way in:** push the cassette marked Team Fortress 2 into the recorder on the desk (N178, P251, picture 011). It is there from the start.
 - **Role:** you are the Medic and replay his film (P251).
-- **Steps the sources give:** break the ribs with bat, hammer or the like; open the fridge at the side; take out the heart; put the grey device with three spikes on a heart from the fridge (P449, P1052, P233); charge it by pulling the lever of the medical gun, whose beam hangs above (N158, pictures 003, 004); put it into the chest; at the end the beam must close the hole (N158).
-- **Traps:** the door of the fridge (N6, N187, N260, N805) and hearts that get stuck in it (N800). The heart can burst while it is charged (P449; picture 005 shows a burst heart beside the beam); that has its own achievement. And the hole can open again just before it is closed: one player worked the lever for hours without success (N158). Whoever throws the three-spiked device away finds out too late what it was for (P1052).
+- **Steps the sources give:** break the ribs with bat, hammer or the like; open the fridge at the side; take out the heart; put the grey device with three spikes on a heart from the fridge (P449, P1052, P233); charge it by pulling the lever of the medical gun, whose beam hangs above (N158, pictures 003, 004); put it into the chest; at the end the beam must close the hole (N158). The order at the start seems free: one player opened the fridge first and broke the ribs afterwards (P449).
+- **Traps:** the door of the fridge (N6, N187, N260, N805) and hearts that get stuck in it (N800). The heart can burst while it is charged (P449; picture 005 shows a burst heart beside the beam); that has its own achievement. And the hole can open again just before it is closed: one player worked the lever for hours without success (N158). It is easy to miss that the three-spiked device matters: one player understood it only after tearing out heart and lungs (P1052).
 - **Tools:** bat, machete, wrench, butterfly knife, screwdriver, scalpel, pencil (P449, N347, pictures 002, 007).
-- **Jokes:** a dove on the monitor, called Archimedes (picture 005; news 2016-04-05), a big sandwich to feed him (010), a brown bottle for his mouth (008, 009). **Not for ours:** the bottle. Replacement: hot soup.
+- **Jokes:** a dove on the monitor, called Archimedes (picture 005; news 2016-04-05), a big sandwich to hold to his mouth (010), a brown bottle for his mouth (008, 009). **Not for ours:** the bottle. Replacement: hot soup.
 - **Reward:** a small figure of the Medic on the desk (P251).
 
 ### The alien (secret, 2013)
@@ -59,7 +59,7 @@ That makes 20, plus three special patients. The maker speaks of "over 20 operati
 | 4 | Play it. A capsule with a second number box appears, here another code is needed | P251, P483 |
 | 5 | The capsule opens; transplant six organs | P251, P223 |
 
-The second code: not found in words. Picture 043, a picture from the store page, shows the capsule with 4948 on its display and loose wires; whether that is the code is not proven. Two players stood before it without help (P483, P544). In A&E the alien can be chosen like any other operation (P316).
+The second code: not found in words. Picture 043, from the store page, shows the capsule with 4948 on its display. The display is lit green, and light and smoke come through the gap: the capsule is just opening. So 4948 is very probably the code (guess; no review or news post says it). One player found no hint for this code anywhere (P483). Another writes that the place where the code for the alien is typed in is broken, as its wires are cut, and asks how to repair it (P544, in Korean, told in own words); the review doesn't say which of the two boxes is meant. In picture 043 coloured wires lie open at the lower corner of the box. So joining wires may be a small puzzle of its own (guess); how it is solved: not found. In A&E the alien can be chosen like any other operation (P316).
 
 - The organs have names nobody can say (P223); they change with every try (N220), and some are named after video makers (N210), as are some achievements (N210, P39, P143). One organ is called Robbaloraz (P31).
 - Each organ stands in a glass tube that needs one certain tool (N220), and that tool may float away. The blood is blue (045). The arms are loose and lie in the way (N413) or give you a "high five" (047).
@@ -80,7 +80,7 @@ A real politician as patient, made during an election. Described soberly here; f
 | Vote | The two hearts were counted: 41% gold, 59% stone | news 2016-11-03 |
 | Result | A letter from the "Townsvilleland Medical Center" with all charges, in the picture 1,002,965 dollars | picture 056 |
 
-**The bill.** It is the rule behind the most complained about achievement, "A Small Loan From My Father" (a bill of a million dollars), which 14 reviews curse (N210, N557, N698, N919, P316, P414, P495, P583, P915, P920, P932, P1003, P1059, P1086).
+**The bill.** It is the rule behind the most complained about achievement, "A Small Loan From My Father" (a bill of a million dollars), which 16 reviews curse (N210, N557, N698, N919, P316, P414, P495, P583, P795, P915, P920, P932, P999, P1003, P1059, P1086).
 
 | Rule or fact | Source |
 |---|---|
@@ -172,9 +172,9 @@ The store counts 123 (the saved Steam page has 123 in its head and 122 over its 
 | The Sound Of Progress My Friend! | Let a heart explode | 8.9% |
 | Heterochromia | Give the patient eyes of two colours | 8.8% |
 
-(Steam, 2026-12-25.) Others that reviews name: a bill of a million dollars ("A Small Loan From My Father", N698, P920); ambulance kidneys in three minutes ("A Surgeon's Merit Is Based On Speed", P996); eyes in the ambulance ("I can see miles... per hour") and a spoon turned by 180 degrees, given already after a small turn (N210); a dead patient within 15 seconds (P20, P106); bowel round the neck like a scarf (P293, P577); corridor teeth under 2:20 (P225); eyes under two minutes, in Russian "Blink and it will pass" (translated), which 1.3% of players have (picture 042); three that a player couldn't get, "Electro-surgeon", "Potion of effectiveness?" and "And they said it was impossible" (P62, translated from Russian; what they ask for: not found); operating while drugged (P74, **not for ours**).
+(Steam, 2026-12-25.) Others that reviews name: a bill of a million dollars ("A Small Loan From My Father", N698, P920); ambulance kidneys in three minutes ("A Surgeon's Merit Is Based On Speed", P996); eyes in the ambulance ("I can see miles... per hour") and a spoon turned by 180 degrees, given already after a small turn (N210); a dead patient within 15 seconds (P20, P106); bowel round the neck like a scarf (P293, P577); slapping the patient during an operation (P714); being electrocuted and drugged (N848, **not for ours**: being drugged; perhaps the "Electro-surgeon" named below, guess); corridor teeth under 2:20 (P225); eyes under two minutes, in Russian "Blink and it will pass" (translated), which 1.3% of players have (picture 042); three that a player couldn't get, "Electro-surgeon", "Potion of effectiveness?" and "And they said it was impossible" (P62, translated from Russian; what they ask for: not found, but see the guess above); operating while drugged (P74, **not for ours**).
 
-About half of the list are three tasks for each operation: finish it under a time limit, with little blood lost, and with A++ (P293, P786). Own reckoning: 20 operations by three make 60 of 123. One player had 41 of them after winning every operation once (P952). Some of the older tasks don't unlock while the Anniversary Edition is switched on; players switch it off for them (N518, P316). Several time limits in the texts are wrong. A developer admitted it in 2016, and in 2019 and 2025 players still found it so (N434, P996).
+About half of the list are three tasks for each operation: finish it under a time limit, with little blood lost, and with A++ (P293, P786). Own reckoning: 20 operations by three make 60 of 123. One player had 41 of the 123 when all operations were done, after 10 hours (P952). Some of the older tasks don't unlock while the Anniversary Edition is switched on; players switch it off for them (N518, P316, P889). Others say that achievements don't unlock, aren't noticed or don't reach Steam, without giving that reason (N265, N627, N649, N848, N876, N944). The game also has a list of its own; one player found its descriptions empty (N649, 2022). Several time limits in the texts are wrong. A developer admitted it in 2016, and in 2019 and 2025 players still found it so (N434, P996).
 
 ## Free and paid additions
 

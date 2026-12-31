@@ -33,11 +33,11 @@ What isn't known from the sources: the text of the other notes and letters, the 
 |---|---|---|---|---|
 | Nigel Burke | One bare arm with a cheap watch | Unqualified, stubborn, untidy; one player wonders whether he "is either desperately trying his best or is a complete maniac" (P750) | The player | He exists only through his clumsiness. In the jam build he said "Oops"; one player missed that voice later (N81) |
 | Bob Murton | Heavy man in cap and mask | Asleep; gets everything done to him and lives with half his organs | The patient, always | The world's unluckiest man; players speak of him like an old friend (P200, P1035) |
-| Trisha | Only handwriting | Friendly, practical, cooks liver and onions, mocks Nigel's kitchen | A friend or partner outside the hospital (guess from the note); whether she is also the secretary who tidies the desk (P576) is not known | The only warm voice in the game |
+| Trisha | Only handwriting | Friendly, practical, cooks liver and onions, mocks Nigel's kitchen | A friend or partner outside the hospital (guess from the note); whether she is also the secretary who tidies the desk (P576) is not known. Two reviews joke about her as a sweetheart (P21, N291), which proves nothing | The only warm voice in the game |
 | Ambulance driver | Never seen | Reckless | Source of chaos | Players curse him by name of his trade: "a drunk ambulance driver" (P95) |
 | The agency | A disk | Orders by post | Sends Nigel into space | Question marks instead of a name |
-| Heavy and Medic | Figures of Team Fortress 2 | The patient sleeps with open mouth and takes a sandwich (pictures 005, 010); the doctor is only your red-gloved hand | Guest act | A known film becomes playable |
-| Alien | Pale, black eyes | Asleep, arms in the way | Secret last patient | Unknown body: the expert is a beginner again |
+| Heavy and Medic | Figures of Team Fortress 2 | The patient sleeps with open mouth; one can hold a sandwich to it (pictures 005, 010); the doctor is only your red-gloved hand | Guest act | A known film becomes playable |
+| Alien | Pale, tall wrinkled head, few teeth | Lies on its back with wide open black eyes and open mouth (pictures 044 to 046); its loose arms get in the way (N413) | Secret last patient | Unknown body: the expert is a beginner again |
 | Donald Trump | Caricature | Asleep | Guest act of 2016 | Divides players: praised by 71 of 1,096 good reviews, disliked by 14 of 995 bad ones as politics or bad taste |
 
 ## Humour and tone
@@ -45,7 +45,7 @@ What isn't known from the sources: the text of the other notes and letters, the 
 | Kind of joke | Example |
 |---|---|
 | Wrong scale | A heart transplant is lesson one (P126, P441) |
-| Dry understatement | The result card says "Looks fine to me, I'm sure he'll live..." (picture 040, in Russian also 042); the letter to Trump says "Your heart has been replaced with one made of Stone. Good for you..." (picture 056); achievement names such as "It's Life Jim, But Not As We Know It" (Steam, 2026-12-25) |
+| Dry understatement | The result card says "Looks fine to me, I'm sure he'll live..." (pictures 040 and 041, in Russian also 042); the letter to Trump says "Your heart has been replaced with one made of Stone. Good for you..." (picture 056); achievement names such as "It's Life Jim, But Not As We Know It" (Steam, 2026-12-25) |
 | Wrong tool | Radio, spoon, bottle, extinguisher |
 | Careless medicine | Organs on the floor; nothing is sewn; success with 1 ml of blood |
 | References | Team Fortress 2, films, other games (P242, P383) |

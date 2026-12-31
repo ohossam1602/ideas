@@ -35,7 +35,7 @@
 - Mouse = arm over the table. Left button held = the whole arm goes down; let go and it springs up. Right button held = the wrist turns and tilts (N134, N19, P158). The full key list is in `07-controls-and-interface.md`.
 - A, W, E, R and space bend the five fingers. A finger stays bent only while its key is held (N134).
 - The hand has no key for a middle height: it is up or down (N219, N72). Only by quickly pressing and letting go of the left button can it roughly be kept at a height (N134). Players miss a sideways turn of the wrist (N147, N294).
-- Nigel uses his left hand at the start: 17 reviews describe it so (for example P23, P126, P156, P507, P909, P993), three speak of a right one (P102, P190, N448). The other can be chosen (P605, picture 015).
+- Nigel uses his left hand at the start: 23 reviews show it so (for example P23, P126, P156, P507, P909, P993), four speak of a right one (P102, P173, P190, N448). The other can be chosen (P605, picture 015).
 - Thumb and first finger are enough to hold almost everything (P327, P605). With five fingers the order of the keys matters, or two fingers don't close on the thing (N439).
 - The hand grabs by touch, not by aim: "you grab the thing near the thing you wanted to grab" (N993).
 - The arm is a solid thing. It sticks under the rail of the tool table, in the ribs or in the table (N6, N32, N230, picture 035).
@@ -80,7 +80,7 @@
 | Theatre | Everything lies ready and stays where it is | - |
 | Corridor (A&E) | The bed rolls; doors bang against it, lights flicker (P254, P577). Carts with random tools stop beside you for about 15 seconds (N453). No laser (P316) | Take the organ or needle as soon as it comes; it may take 40 seconds or never come (P501, N973). There is one supply of eyes only, while the teeth stay (P712); fallen tools are not brought again (N210) |
 | Ambulance | Bumps and sudden swerves throw tools and arm about; the back doors open and things fly out (P712, P434, P66) | Throw the loose fire extinguisher away first (P507); be quick (P712). Waiting doesn't help: the car never arrives (P66) |
-| Space | No weight: what is touched once drifts on and pushes other things (N453) | Few, slow movements; organs drift out of their place (N453), behind the bed (P665) or under the chair (P1092); what drifts off the picture came back for one player after more than three minutes (P665), for another never (P993). One lets the running drill fly about to knock a lost organ back (P327) |
+| Space | No weight: what is touched once drifts on and pushes other things (N453) | Few, slow movements; organs drift out of their place (N453), behind the bed (P665) or under the chair (P1092); what drifts off the picture came back for one player after more than three minutes (P665), for two others never (N413, P993), and N413 saw tools drift off that nobody had touched. One lets the running drill fly about to knock a lost organ back (P327) |
 
 Nobody walks about and no nurse helps. Bob sleeps; he gets paler as he loses blood (P1014). Other people are only voices of paper: a secretary who tidies the desk (P576), Trisha who leaves a note (picture 012), and a driver you never see.
 

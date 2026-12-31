@@ -71,7 +71,7 @@
 ### 9. It belongs in VR, and the label misled
 
 - **What exactly:** Players wish for VR gloves, or bought the game because of its VR label and got none. Early support was taken out and sold apart.
-- **How often:** 63 of 995; 18 of 1,096. None of these before 2016, though one early review already names the Oculus Rift as something that might help (N8, 2013); 36 of the 289 bad reviews of 2023 to 2026.
+- **How often:** 63 of 995; 18 of 1,096. None of these before 2016, though three reviews of 2013 already name the Oculus Rift: one thinks it might help (N8), one would like to try it (P26), one praises the support the game had then (P10); 36 of the 289 bad reviews of 2023 to 2026.
 - **Why:** A hand game asks for a hand. And buyers felt cheated.
 - **Voices:** "Also for some reason it is branded on steam as vr compatible, however this is not the case." (N705)
 - **For a new game:** On phones the finger is on the thing: use that. Promise only what is in the box.
@@ -102,7 +102,7 @@
 
 ### 13. Crashes, wrong screens, lost progress
 
-- **What exactly:** Crash after an operation on new computers, two screens not handled, progress gone, no working cloud saves. One player names a freeze after choosing an operation, about five times (P996). On a Mac it didn't start (N15), didn't fit the screen (N276) or didn't open with the add-on (P354); the Linux version was not kept up (N274).
+- **What exactly:** Crash after an operation on new computers, two screens not handled, progress gone, no working cloud saves. One player names a freeze and crash after choosing an operation, about five times (P996), another an error at every entry into an operation, which threw the player out (N848). On a Mac it didn't start (N15), didn't fit the screen (N276) or didn't open with the add-on (P354); the Linux version was not kept up (N274).
 - **How often:** 30 of 995 for faults, 18 for slow running; 12 and 5 of 1,096.
 - **Why:** The last news is from 2019; computers changed, the game didn't.
 - **Voices:** "They've known about this since 2013 and just...never fixed it." (N637). "Steam page says it has steam cloud. This is incorrect." (N971)
@@ -126,7 +126,7 @@
 
 ### 16. Achievements that are wrong or need luck
 
-- **What exactly:** Wrong times in the text, tasks that don't unlock while the add-on is on, a million-dollar bill that hangs on screen settings and luck (14 reviews name this one, see `02-content.md`).
+- **What exactly:** Wrong times in the text, tasks that don't unlock while the add-on is on, a million-dollar bill that hangs on screen settings and luck (16 reviews name this one, see `02-content.md`). Six bad reviews say, without naming the add-on, that achievements don't unlock, aren't noticed or don't reach Steam at all (N265 in 2016, N627, N649, N848, N876, N944 in 2026); one finds only empty descriptions in the game's own list (N649).
 - **How often:** 21 of 995; 18 of 1,096.
 - **Why:** The most loyal players meet the worst faults.
 - **Voices:** "some achievements are either completely wrong or just plain tedious filled with RNG" (N854)
@@ -180,7 +180,7 @@
 ### 22. Settings that fight back
 
 - **What exactly:** The list of settings is worked with the same clumsy hand, can't be opened during an operation, and some entries do little.
-- **How often:** 7 of 995 (N243, N430, N574, N731, N735, N876, N891); 2 of 1,096 (P101, P380).
+- **How often:** 8 of 995 (N243, N430, N574, N731, N735, N743, N876, N891); 2 of 1,096 (P101, P380).
 - **Why:** Those who need the settings most, with a slow computer or a wrong mouse speed, have the hardest time reaching them.
 - **Voices:** "you cant change any of your options mid mission" (N243). "it took me a whole hour before I could move my mouse properly" (P380)
 - **For a new game:** An ordinary list, open at any time; the joke hand stays out of it.

@@ -119,7 +119,7 @@
 ### 15. The proud moment
 
 - **What exactly:** Finishing after many failures.
-- **How often:** 35 of 1,096.
+- **How often:** 34 of 1,096.
 - **Why:** The way there was truly hard.
 - **Voices:** "they work somehow and make you feel like a god when you actually get something done" (P317)
 - **For a new game:** Keep a real peak of difficulty, but let the first small success come within two minutes.

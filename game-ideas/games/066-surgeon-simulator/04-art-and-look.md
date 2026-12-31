@@ -51,8 +51,8 @@ First person and fixed above the patient; it leans a little with the arm and sha
 
 - Almost nothing is animated by hand. The fingers bend, everything else is moved by the physics. One player: "There's not a lot of animation considering few things actually move" (P490).
 - Good: fingers close one by one; cloth folds; lungs and bowels swing and stretch (`019-ambulance-lung-lifted-out.jpg`, `033-theatre-kidneys-bowel-as-wig.jpg`); things tumble slowly without weight (`036-space-kidneys-floating.jpg`).
-- Weak: tools spin in the hand; arms bend wrongly (`035-arm-bent-under-rail.jpg`); jaws and necks stretch (`023-ambulance-teeth-jaw-glitch.jpg`). Cutting has no in-between: an organ hangs, then it is loose.
-- Bob doesn't breathe visibly or react. The liveliest patient is the Heavy, whose mouth takes the sandwich (`010-heavy-sandwich.jpg`).
+- Weak: tools spin in the hand; arms bend wrongly (`035-arm-bent-under-rail.jpg`); jaws and necks stretch (`023-ambulance-teeth-jaw-glitch.jpg`). Cutting has no in-between: an organ hangs, then it is loose (guess from pictures and reviews).
+- Whether Bob breathes or reacts by himself was not found: no review says it, and still pictures can't show it. The Heavy's mouth stands open, also with the sandwich held against it (`010-heavy-sandwich.jpg`); whether he eats it was not found. Trump's opens when the bottle is picked up (news 2016-06-09).
 
 ## Effects
 
@@ -96,6 +96,6 @@ White and red ink splashes in the upper corners hold time, blood and loss per se
 
 - Hard, simple shadows and low detail in the background; small, blurred writing.
 - Organs without softness: they are stiff shells, apart from the bowels.
-- No reaction of skin or cloth to a cut; blood appears as flat stains.
+- Blood appears as flat stains on skin and cloth (`018-ambulance-laser-on-ribs.jpg`); no deeper reaction to a cut can be seen in the pictures.
 - The hand has no weight: it swings and springs without the arm of a person behind it.
 - What has aged well: the clear shapes, few colours and the room as menu. "Eleven years old and still holds up pretty well" (P951).

@@ -27,7 +27,7 @@ The sound could not be listened to; this file rests on reviews and news.
 
 ## Voices
 
-None. The first jam build let Nigel say "Oops" and the like; a player who expected more of it was disappointed that the voice was gone (N81). The silence helps translation, and one review says that deaf people can play too, as everything can be seen (P490).
+No spoken lines. The only voice the sources name is the rap on the clock radio (P39, P638). The first jam build let Nigel say "Oops" and the like; a player who expected more of it was disappointed that the voice was gone (N81). The silence helps translation, and one review says that deaf people can play too, as everything can be seen (P490).
 
 ## How the sound helps play
 

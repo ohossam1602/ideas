@@ -107,7 +107,11 @@ Marks in _work/tags.txt, numbers per mark in _work/counts.md. Second look with w
 - Not found: age rating, start price of the Anniversary Edition, exact limits of the grades, names of five of the six alien organs (one is Robbaloraz, P31), the second alien code in words (picture 043 shows 4948), full text of notes and letters, form of the end credits.
 - The review sample takes the most helpful reviews of ten periods, so shares are shares of the sample.
 - Still open after the first repair: what the cassette "Nigel's Research" (picture 012) shows; the end of the story (only P901 names credits; P441 is a joke); what the three achievements named by P62 ask for.
-- Sources differ on the starting hand: 17 reviews left, 3 right (numbers in 12-sources.md).
+- Sources differ on the starting hand: 23 reviews left, 4 right (numbers in 12-sources.md).
+- Still open after the second repair: the second alien code stays a guess (4948, picture 043), and so does the puzzle of the cut wires (only P544, as a question).
 
 ## First repair (2027-01-01)
 All 13 gaps of checks/066-1.md looked up and mended, also points 2b and 2c of LOCAL.md. Found besides: the diploma comes after the first space operation (P251), not after all; 2024 has 80% (79.52), not 79; three missing marks (P316 A, P583 A, P607 M) added to tags.txt and counts.md; new point 09-22 (settings).
+
+## Second repair (2027-01-01)
+The 4 gaps and the small things of checks/066-2.md looked up and mended; no web search used. Found beyond the report: starting hand 23 left (also P89, P605), 4 right; second part 25 (also P638, Turkish); hard games 20 (also N238, Flappy Bird, Turkish); a third review of 2013 on the Oculus Rift (P10); P889 also names the add-on as cause of locked achievements. The numbers for all similar games stand now in 12-sources.md. P544 doesn't say which of the two number boxes has the cut wires.
