@@ -1,0 +1,1 @@
+grab|cling|hang(ing)? (on|from|off)|hold(ing)? on|drag(ged|ging)?|last second|взял|хват|цепл|держ|тащ|скинут|скинул|сброс|agarr|arrastr|jogar.{0,15}(fora|pra baixo|pr[eé]dio)|festhalten|s'accroch|tutun|抓|拖|잡|throw|toss|выкин|tirar

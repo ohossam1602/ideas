@@ -1,0 +1,1 @@
+\bmaps?\b|\blevels?\b|\bstages?\b|arenas?\b|карт[аыеу]?\b|локаци|уровн|mapas?\b|escenario|cen[aá]rio|niveau|mapp[ea]|mapy|harita|地图|场景|맵|ステージ|hazard|environment
