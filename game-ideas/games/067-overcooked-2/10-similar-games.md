@@ -42,7 +42,7 @@ Named by N871 and P595; described in our manuals 007, 011, 013.
 Same publisher; recommended by P232, named by P595, played by P965 and a younger brother, who found the kitchen the harder of the two because it has no help options (translated in our words); our manual 009.
 
 - **Better:** heavy things that two must carry, so talking is the control; an assist mode without shame.
-- **Worse:** no online play of its own, only Remote Play; 80% good on Steam against 90% here (our manual 083).
+- **Worse:** no online play of its own, only Remote Play; 80% good on Steam against 90% here (our manual 083: 80%, all reviews on 2026-12-25; our manual 009 gives 82% of 1,711).
 - **Worth learning:** a task that physically joins two people is stronger than one that only lies beside another.
 
 ### 5. It Takes Two (2021)

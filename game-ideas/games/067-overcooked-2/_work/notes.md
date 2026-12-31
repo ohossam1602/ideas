@@ -4,6 +4,7 @@
 ## Problems and blockers
 - The network of this computer refuses every website: only saved material used.
 - First repair (2027-01-01): searches show only titles, so what opens the fourth star in the later add-ons, whether Survival and Practice work there, and the names of the kitchens could not be settled. The button for chop and throw on the pad stands in no saved picture or review.
+- Second repair (2027-01-01): three things stay open and are marked in the manual: whether the 900 of N901 is the fourth star of 1-1 and for how many players; X and B on the pad and Left Alt as dash are conclusions (the pairs of the result page do not hold on the map, where Y stands against Ctrl, nor in the menu, where B stands against Esc); which part of the tip a slow dish loses.
 - First repair: `gm view` and `images` work; one picture detail first read as a whirlwind (`020`, between the baskets) is the falling cook. Nothing about it stands in the manual.
 ## Sources read
 - store.md, achievements.md (53 shown), review-history.tsv, news.md whole (82 posts) = read. Reviews: full-length dump in tmp/full-neg-01..10, full-pos-01..16 (nothing cut off).
@@ -268,3 +269,10 @@ Data read from pictures (numbers under stars; players):
 - Later add-ons have fourth stars: P141, N460, P234. World 6 = alien swamp: P919, P548, N503, N610.
 - Servers: P349, N867, N714, N194; News 2022-01-19 (GameLift, T17OS).
 - WebSearch: 4 calls, titles only, new addresses in 12.
+
+## 2027-01-01, second repair (other teammate), report checks/067-2.md
+- 3 gaps, 13 rows and the small things mended, each looked up in the review, news post or picture first.
+- Tip rule tested on all 12 result sheets (14 sums) and 4 kitchen pictures: at most 8 x factor (1, 1, 2, 3, then 4); fits `017` exactly, N64 within one point, no sheet goes over it. Needed in 1-1: 240 = 6 dishes, 300 = 8, 900 = 19, 1,300 = 27, 2,650 = 53.
+- New proof for the keys, not in the report: P18 (reached for the switch key, hit throw; meant the dash, hit the Windows key); `004` shows the menu bar with keys (space, E, Esc).
+- Also found: 40% off on 2020-05-28; Moving Out 1,922 good and 472 bad (80%) in our own data of 071.
+- No WebSearch used.

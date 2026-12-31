@@ -58,7 +58,7 @@ Signs (N12, P34, news, °) are explained in `00-overview.md`.
 **How often:** in 2018 about 12 of the first 76 praise it (our running count); later it is taken for granted, and the trouble with it comes up more often (see `09`).
 **Quotes:** "Bringing Online Play to the table, Overcooked 2 already is an immense improvement from Overcooked." (P426) "it was nice to be able to sit at our own desks and all play!" (P845)
 **Why:** friends and couples live far apart; in the lockdowns of 2020 and 2021 many bought it for exactly this (N287, N306).
-**For a new game:** plan online from the first day, with servers of your own. It is half of the reason to buy.
+**For a new game:** plan online from the first day, with servers near the players, and test them for months: when the makers here moved the play to servers later, it got worse (P349, see `09`, point 1). It is half of the reason to buy.
 
 ### 8. One more try: stars, scores and mastery
 
@@ -134,4 +134,4 @@ Signs (N12, P34, news, °) are explained in `00-overview.md`.
 
 ## What the press says
 
-We could not open one press page. From search results we know only names and titles: reviews by PC Gamer, GamesRadar (its title calls the game mad, manic and utterly hilarious), Destructoid, Nintendo Life (Gourmet Edition). The Store shows 81 on Metacritic; the award as Best Family Game came from The Game Awards in December 2018 (News). More cannot be said honestly.
+We could not open one press page. From search results we know only names and titles: reviews by PC Gamer, GamesRadar (its title calls the game mad, manic and utterly hilarious), Destructoid, Nintendo Life (Gourmet Edition), Fandom (its title speaks of the perfect co-op dish). The Store shows 81 on Metacritic; the award as Best Family Game came from The Game Awards in December 2018 (News). More cannot be said honestly.

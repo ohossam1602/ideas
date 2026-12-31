@@ -1,6 +1,6 @@
 # Overcooked! 2: content
 
-The complete inventory, as far as the saved sources go. Signs (N12, P34, news, °) are explained in `00-overview.md`. Names of single kitchens are not in our sources (the level list of a wiki exists, title only), so kitchens are called by number or by a name of our own with the mark °.
+The complete inventory, as far as the saved sources go. Signs (N12, P34, news, °) are explained in `00-overview.md`. Of all kitchens our sources name only two, both for versus and both in Chinese (see the table of versus, add-ons and seasons below); the level list of a wiki exists, title only. So kitchens are called by number or by a name of our own with the mark °.
 
 ## How much there is
 
@@ -10,7 +10,7 @@ The complete inventory, as far as the saved sources go. Signs (N12, P34, news, �
 | Hidden Kevin levels | 8 | P17, P24, P141 |
 | Total named by the makers | "all 45 levels" (36 + 8 + most likely the tutorial) | News 2018-08-13 |
 | Versus kitchens | 6, plus 2 in Surf 'n' Turf | P514, News 2018-10-03 |
-| Kitchens with all add-ons and seasons up to spring 2020 | 130 | News 2020-04-16 |
+| Kitchens with all add-ons and seasons up to spring 2020 | 130, **without** the versus kitchens: 45 main game + 13 Surf 'n' Turf + 15 Campfire + 20 Horde + 15 Carnival + 22 in four seasons (our sum; it fits exactly) | News 2020-04-16 and the posts of the add-ons |
 | Recipes up to spring 2020 | 26 | News 2020-04-16 |
 | Chefs up to spring 2020 | 58 | News 2020-04-16 |
 | Paid add-ons | 6 numbers in the shop: Too Many Cooks, Surf 'n' Turf, Season Pass, Campfire Cook Off, Night of the Hangry Horde, Carnival of Chaos | Store, News |
@@ -18,11 +18,11 @@ The complete inventory, as far as the saved sources go. Signs (N12, P34, news, �
 | Modes | Story, Arcade, Versus, New Game+, Practice, Survival, Horde | News, P214 |
 | Achievements | 54 (26 names saved, list below) | Store, Steam |
 
-After spring 2020 two more free seasons came (5 kitchens each), so the full game has about 140 kitchens (our sum). One player counts 43 base levels (P206), one 44 (P141); a third says "only 4 islands with 4 levels" (N521), which is wrong or was written after a few hours.
+After spring 2020 two more free seasons came (5 kitchens each), so the full game has 140 kitchens, and 148 with the eight for versus (our sum). One player counts 43 base levels (P206), one 44 (P141); a third says "only 4 islands with 4 levels" (N521), which is wrong or was written after a few hours.
 
 ## The world map
 
-- **The bus.** An orange and white food truck, driven like a toy car over a map that looks like a board game (`013`, `014`, `056`). It changes its form for the ground it is on (News 2018-10-24; the store promises a journey "by land, sea and air").
+- **The bus.** A small food truck in orange and cream, driven like a toy car over a map that looks like a board game (`013`, `014`, `056`). It changes its form for the ground it is on (News 2018-10-24; the store promises a journey "by land, sea and air").
 - **Flags** mark levels. A grey or white flag is not done; a green flag carries the stars you have. The level number lies on the ground in big white letters.
 - **The level card** opens when the truck stands on a flag: picture of the kitchen, star scores, best score of each player (`013`).
 - **Clouds** hide what is still closed (`014`).
@@ -35,35 +35,40 @@ After spring 2020 two more free seasons came (5 kitchens each), so the full game
 
 ## The six worlds
 
-The worlds are numbers on the map more than themes. Kitchens of the same kind come back in several worlds: "you jump from theme to theme and back again on a per level basis at random" (N44; also N31, N46, N49). Others find a colour of its own in each region (P231, P254, P635). The trophies in the throne room give each world one sign: the sushi roll and the balloon stand there first (`012`), so world 1 means sushi and world 2 the balloon; wizard hat, mine cart, rocket and raft follow (`010`), in an order that our sources don't show. P349 calls the alien swamp the last stop.
+The worlds are numbers on the map more than themes. Kitchens of the same kind come back in several worlds: "you jump from theme to theme and back again on a per level basis at random" (N44; also N31, N46, N49). Others find a colour of its own in each region (P231, P254, P635). The trophies in the throne room give each world one sign: the sushi roll and the balloon stand there first (`012`), so world 1 means sushi and world 2 the balloon; wizard hat, mine cart, rocket and raft follow (`010`), in an order that our sources don't show. They stand round the room as sushi, balloon, hat on the left and cart, rocket, raft on the right. If that were the order of the worlds, the raft would stand for world 6; but a crashed rocket lies in the swamp of world 6 (`034`, `037`), so the rocket belongs there more likely (guess).
+
+**World 6 is the alien swamp.** Four players point the same way: P919, who finished the story, names the "swamp poison pool" as the ground of the cake level and of the levels before it (translated); P548, who also finished it, remembers the cakes in the swamp as the last part (translated in our words); N503 calls the swamp with the narrow sinking boards and the cakes the later part. N610 puts the honey cakes into the sixth world by number. (P349 lists the place last too.) Which world belongs to the wizard school, the mine and the raft stays open.
+
+**Levels that change their place** are few: "about 3 of them the entire game" (N44). N36 counts levels that change two or three times in one round. P406 loves them and wishes for more; P141 calls the final level one long chain of scenes (translated in our words).
 
 What the sources say about single levels:
 
 | Level | Known facts | Star scores seen (players) | Source |
 |---|---|---|---|
 | Tutorial | first dishes; long scene before it each time you repeat it | not found | N519, P411, P675 |
-| 1-1 | still sushi kitchen; the simplest dish, worth 20 points, most likely plain chopped fish ("sashimi", P519; the match is a guess); the clock waits for the first dish | 20/60/240 (1); 20/160/300 (2); 4th star 1,300 (1) and 2,650 (2) in August 2018 | `016`, `017`, N51, N64 |
+| 1-1 | still sushi kitchen, clock of 2:30 if it is the yard in `018` (guess); the simplest dish, worth 20 points, most likely plain chopped fish ("sashimi", P519; the match is a guess); the clock waits for the first dish | 20/60/240 (1); 20/160/300 (2); 4th star 1,300 (1) and 2,650 (2) in August 2018 | `016`, `017`, N51, N64 |
 | 1-2 to 1-6 | no single facts; rice, seaweed and sinks come in here (guess) | not found | N58 |
-| 2-2 | the "buffet balloon": five pots cook at once; for many the first wall; some online groups never got past it | 260/360/480 (2); 340/460/620 (4) | P349, N63, `039` |
+| 2-2 | the "buffet balloon": five pots cook at once; the first wall for one group (P349); another was stuck there online because of the loading fault, until one of them passed it alone (N63) | 260/360/480 (2); 340/460/620 (4) | P349, N63, `039` |
 | 2-3 | a moving platform on which pots and pans could get stuck (mended in 2018); from here on dishes with 3 to 4 ingredients that need two steps each (N652 speaks of world 2 to the start of world 3) | 260/360/480 (3); another "2-3", probably from an add-on, has 360/780/1,220 | News 2018-12-14, `041` |
 | 2-4 | gives Kevin 3 | not found | P24, P584 |
 | 2-6 | an error stops its clock, so the story ends there for some (still in 2026) | not found | N430, N956 |
 | 3-1 | boards and sinks worked by themselves through an error (mended) ; gives Kevin 4 | not found | News 2018-12-14, P24 |
 | 3-3 | dishes at 90 points | 440/600/800 (3) | `042` |
-| 3-5, 3-6 | first real quarrels; one player could not open 3-6 though 3-5 had two stars | not found | P391, N494, N954 |
+| 3-4 | from here on friends turn into enemies, says P786 as a joke | not found | P786 |
+| 3-5, 3-6 | first real quarrels; one player could not open 3-6 though 3-5 had two stars (perhaps only for want of stars, see `09`, point 15) | not found | P391, N494, N954 |
 | 4-3 | belts with a bend, where things fall off online; gives Kevin 5 | not found | N175, P24 |
 | 4-5 | the Negi Sushi bar: a ring of black belts around two tiled pools°, two stoves and two boards in the middle, a green and a blue round button beside the belts, fires burning left and right; sushi with cucumber and fish; gives Kevin 6 | 280/360/480 (2) | `013`, P24 |
 | 4-6 | hard for two: one couple tried for a month | not found | N179 |
 | 5-2 | nothing but the number | not found | P209 |
-| 5-3 | platform that one cook steers by coordinates while pots, sink, boards and food stand on different sides; most likely the burrito kitchen in the mine (`028`) | not found | N134, N243, N548 |
+| 5-3 | platform that one cook steers by coordinates while pots, sink, boards and food stand on different sides; most likely the burrito kitchen in the mine (`028`); very hard on teamwork (P368), tiring to steer (N404); in September 2018 it could not be loaded online (N66) | not found | N134, N243, N548, N66, N404, P368 |
 | 5-4 | for one player not to be passed without a run free of mistakes | not found | N627 |
 | 5-5 | a wall for two; one says it needs four; gives Kevin 7 | not found | N165, N852, P24, P669 |
-| 5-6 | the picture bends and swims in the middle of the level; nausea | 320/400/500 (3) | N383, N638, N918, P30 |
+| 5-6 | the picture bends and swims in the middle of the level; nausea. Perhaps the space whirlpool (`035`) is its second half: a swimming purple picture, and 130 coins there fit two dishes at 60 each, the value of the dishes in 5-6 (guess) | 320/400/500 (3), dishes at 60 | N383, N638, N918, P30; ?id=3514756827 |
 | 6-2 | very exact ways to walk, water | not found | N211, N902, P669 |
 | 6-3 | belts whose direction can be changed | 540/680/920 (4), dishes at 100 | News 2018-12-14, `040` |
 | 6-4 | gives Kevin 8 | not found | P24 |
 | 6-5 | could not be entered with the space bar (error) | not found | N688 |
-| **6-6** | the last level, see below | 1,377 points were two stars (2 players) | N779 |
+| **6-6** | the last level, see below: only the last dish counts | 1,377 points would have been two stars (number of players not named), but the level did not count | N779 |
 
 For the other levels the sources give no single facts. The makers asked for the best scores of 1-4, 1-6, 2-3, 2-5, 3-2, 3-4, 4-3, 4-6, 5-2, 5-5, 6-2, 6-5, Kevin 4 and Kevin 8 when they set the fourth star (News 2018-08-16).
 
@@ -79,7 +84,7 @@ Seen in the pictures and named by players. This is the best view of the variety,
 | **Balloon, one basket** | burgers over the clouds; fires; can crash | burgers | `019` |
 | **Balloon, two baskets** | sink, crates and hatch in one basket, stoves in the other; they drift apart | pasta with meat, with mushroom | `020` |
 | **Crash into the Negi Sushi bar** | the balloon falls through the roof, lights go out, fires everywhere; new menu in the same level | salads, sushi | `021`, P334 |
-| **Swamp rafts with belts** | two dark rafts with lanterns; belts bring plates over the water | chips, chicken and chips, salad | `024` |
+| **Swamp rafts with belts** | two dark rafts that never touch in the picture, with lanterns; above lettuce, tomatoes, sink and fryers, below chicken, potatoes, plates and the hatch. On each raft a belt runs along the edge and **ends in a bin**: what lies on it is thrown away unless somebody takes it off | chips, chicken and chips, salad | `024` |
 | **Mine with turntable** | round wooden disc with three stoves in the middle, sink on a mine cart | burgers | `026` |
 | **Mine with a crack** | two halves, two belts in opposite directions, open fires | burritos | `027` |
 | **Mine lift with joystick** | counters around a pit, a platform on ropes in the middle carries the plates and the cooks | burritos | `028` |
@@ -87,17 +92,40 @@ Seen in the pictures and named by players. This is the best view of the variety,
 | **Wizard school, burgers** | three islands over glowing mist; portals on the outer ones; a stair of three slabs that changes sides | burgers with cheese, lettuce | `029` |
 | **Wizard school, library** | mixers above, pans and sink below, floating stairs left and right, a portal | pancakes, chocolate pancakes | `030` |
 | **Wizard school, pizza hall** | two floors joined by one stair, two ovens in the middle | pizza | `031`, `032` |
-| **Town road** | cars run through the kitchen, no lamp warns; tables move, wind blows | not found | N403, N492, N746 |
-| **Alien swamp** | red islands in green slime with a crashed rocket; two mixers, ovens far away on another island; sinking boards in some | honey cake, chocolate honey cake, pancakes | `034`, N503, P919 |
-| **Space whirlpool** | pieces of black floor and counters drift apart and together in a purple vortex | pasta | `035` |
-| **Volcano ground with changing paths** | thin paths over lava, fireballs | not found (N95 may speak of an add-on) | N95, P334, P607 |
+| **Wizard school, pasta hall** | rooms on both sides of a deep channel of coloured mist: at the top right the pots, at the bottom right pasta, mushrooms, dirty plates and bin, the sink between them; on the left pans, tomatoes and meat (half hidden by a bug in our picture). In the channel a strip of wood one tile wide, a bridge or a row of tables, and on each side of it a square platform; **four green joysticks**, one in each corner, most likely move the platforms (guess) | pasta with mushroom, tomato or meat | `036` |
+| **Town road** | cars run through the kitchen, no lamp warns; tables move, wind blows; a run-over cook loses the dish (P676) | not found; P214 jokes about sushi on the road | N403, N492, N746, P676 |
+| **Alien swamp (world 6)** | red islands in green slime with a crashed rocket; two mixers, ovens far away on another island; sinking boards in some | honey cake, chocolate honey cake, pancakes | `034`, N503, P919 |
+| **Space whirlpool** | four or five pieces of black floor drift apart and together in a purple vortex: a row of crates with two hobs, a block with pans and boards, the hatch with bin and extinguisher, the sink alone. In two pictures the same tables stand in other groups | pasta with tomato, mushroom or meat | `035`, ?id=3525613420 |
+| **Volcano ground with changing paths** | thin paths over lava, fireballs | not found (N95 wrote in April 2019 and P607 after 5.8 hours of play, so most likely both mean the main game: guess) | N95, P334, P607, P786 |
+
+### Versus, add-ons and seasons
+
+Read from the pictures; no source describes these kitchens in words. The two Chinese names stand on the result pages of versus rounds.
+
+| Place ° | Belongs to | Layout and trouble | Dishes seen | Picture |
+|---|---|---|---|---|
+| **Alien planet, two halves** | versus | the upper half for red, the lower for blue, one the mirror of the other: hatch on the left, pans and pots on the right. Between them one shared belt comes out of a box with raw meat and pasta on it and **ends in a bin**; both teams reach it over their boards | pasta with tomato, meat or mushroom | `037` |
+| "吃不停矿井" (about: Non-stop Eating Mine°) | versus | only the result page is known: 11 and 4 orders | dishes at 80 points | `038` |
+| "吞咽激流" (about: Gulping Rapids°) | versus | only the result page is known: 5 and 3 orders, four lost on each side | dishes mostly at 40 points | ?id=3781700952 |
+| **Tree house** | Campfire Cook Off | one large wooden floor; in the middle a core with four ovens and tables all round, a chopping board in each of the four corners, sink far left, hatch far right; olives and tomatoes in crates, cooks with backpacks | pizza, with and without olives | `045`, ?id=3724269676 |
+| **Forest clearing at night** | Campfire Cook Off | cut in two by a long table: on the left the hatch, chocolate, logs and the axe; on the right four campfires, marshmallows, sink and dirty plates. So everything is handed over the table | s'mores, with and without chocolate | `046` |
+| **Snowy castle yard** | horde kitchen of Winter Wonderland | four monster hatches: two at the back, one at each side; ovens at the back, five crates along the left wall, boards along the right; in the middle a small court with plates behind two spiked gates, most likely a short way to buy open (guess) | roast beef or roast chicken with vegetables | `049` |
+| **Fair with an ice channel** | Winter Wonderland, circus | two snowfields with drifting ice blocks between them: on the left crates, boards, three mixers and the cannon, on the right pans, ovens, sink and hatch; a portal on each side | strawberry and chocolate pancakes | `051` |
+| **Camp on two floors** | Winter Wonderland, camp | wooden floor above with the hatch, snow below with crates, boards and sink; between them a wall of four mixers and three ovens; stairs at both ends; oranges in backpacks | mince pies, Christmas pudding | `052` |
+| **Snowy circus yard** | Winter Wonderland, circus | one open yard between straw bales: three hobs at the back, milk and chocolate on the left, marshmallows on the right, a long table with a green button in the middle, cream machine, hatch in front | hot chocolate: plain, with marshmallow, with cream, with both | `053` |
+| **Dragon courtyard** | Spring Festival | red yard, everything in long rows; between the row of pots and the row of boards **the dragon runs**, so the way across is closed for a while | sushi, two fruit platters | `057` |
+| **Garden with a ditch** | Spring Festival | a ring way round a fenced ditch; a floor fire in each of four corners, huge pots that are carried from fire to fire; hatch at the back, sink in front | hot pots with prawn or meat | `058` |
+| **Bridge between two shores** | Spring Festival | the tools stand on the bridge (boards, four mixers, steamers), crates in front of it; hatch on the left shore, sink on the right one; a green button on each shore (what they move does not show) | dumplings with meat or carrot, steamed fish | `060` |
+| **Swimming pool** | Suns Out Buns Out | crates, boards, sink and hatch stand on the edge, where nobody can walk; all cooks stand on **one platform with a joystick** that they steer from edge to edge; fireworks at two edges | crates of corn, onion, cucumber, lettuce and tomato: most likely the summer salad (guess) | `062`, `063` |
+| **Parade street** | Suns Out Buns Out | wooden floats on a road, with gaps between them; boards and the sauce machine on one, pans on the next; fireworks beside the tables | hot dogs, summer salad, ice cream float | `064`, `065` (close views only) |
 
 ## The final level, 6-6
 
-- One clock of **fifteen minutes** (N489, N779, N949) and several kitchens after each other (N44, N368). That the space whirlpool (`035`) belongs to it is a guess.
-- The very last dish must be served. If it is not, there are **no stars at all**, even with 1,377 or 1,500 points (N489, N779).
+- **A race, not a hunt for points.** One clock of **fifteen minutes** (N489, N779, N949) and several kitchens after each other (N44, N368, P141). The very last dish must be served, and then the level is over: N80 finished "with several minutes left on the clock". So the clock is a limit for a row of dishes; that this row is fixed is our conclusion.
+- **Without the last dish the level does not count**, whatever the points. N489 had over 1,500 and not even one star, twice; N779 had 1,377, enough for two stars, and still did not pass. The game seems not to say so clearly: N489 had to look it up.
+- The space whirlpool (`035`) most likely does not belong to it: its clock shows 3:45 with about three quarters of the bar left, so that level lasts about five minutes (our reckoning; ?id=3525613420 with 3:04 gives the same).
 - Repeating it starts with minutes of film each time (N519).
-- Dishes seen by players: steamed carrots that would not go into the steamer (N949).
+- Dishes named by players: something steamed with chopped carrots, which would not go into the steamer (N949); most likely honey cake: N610 writes, as a joke, that nobody passes the last small level without knowing that the oven of the sixth world refuses every cake without honey (translated in our words).
 - The Unbread are not in it. Eight early reviews call it a let-down: "The final boss was an extreme letdown - we 3 starred it on our first try." (N44; also N23, N49, N60, N76, N79, N80, P19). P141 wishes for a real final boss like in the first game.
 - For others it is the hardest wall of the game (N444, N489, N779).
 - Online it is where games break: when the scene changes, one player may not get in (N368).
@@ -135,9 +163,9 @@ Steps from the tickets in the pictures and from reviews. "Raw" means straight fr
 | **Pizza** | tomato and cheese; + sausage; + chicken | chop the dough, tomato, cheese and topping, build on the dough, bake, plate; the pizza needs no plate before (P98; N652 says the base must first stand on one) |
 | **Steamed food** | dumplings with meat or carrot; fish | mix flour and filling, steam; fish: chop, steam |
 | **Pancakes** | plain; chocolate; more in add-ons | mix flour and egg (+ chopped chocolate), fry in the pan |
-| **Cakes** | honey; chocolate; carrot | mix flour, egg, honey (+ chopped chocolate or carrot), bake |
+| **Cakes** | honey; chocolate; carrot | mix flour, egg, honey (+ chopped chocolate or carrot), bake; without honey the oven does not take it (N610) |
 
-Things that surprise people: a chopped potato can go on a plate with tomato or cheese (P30); the tortilla takes rice and meat but no seaweed (P30); rice on one tortilla and meat on another can no longer be joined (P353); two of the same ingredient in one dish spoil it (P338); cucumber and seaweed have nearly the same green (P19); pancakes are fried but cakes are baked, though both come out of the same mixer (P19).
+Things that surprise people: a chopped potato can be joined with tomato or cheese without any plate (P30); the tortilla takes rice and meat but no seaweed (P30); rice on one tortilla and meat on another can no longer be joined (P353); two of the same ingredient in one dish spoil it (P338); cucumber and seaweed have nearly the same green (P19); pancakes are fried but cakes are baked, though both come out of the same mixer (P19).
 
 **Ingredients seen:** rice, seaweed, fish, shrimp, cucumber, lettuce, tomato, onion, corn, potato, carrot, broccoli, mushroom, pasta, noodles, meat, chicken, sausage, cheese, olives, bun, tortilla, dough, flour, egg, honey, chocolate, strawberry, blueberry, cabbage, orange, grapes, a yellow fruit, dried fruit, milk, cream, marshmallow, cracker, watermelon (P243), pineapple (News 2018-10-01).
 
@@ -159,7 +187,7 @@ Things that surprise people: a chopped potato can go on a plate with tomato or c
 | Bin | throw away | finished food lands in it by mistake | P141 |
 | Extinguisher | stop fire, push people | far away when needed | `018`, N404 |
 | Hatch | serve | wrong dish not paid | |
-| Belt | carries things, or cooks | changes direction | `024` |
+| Belt | carries things, or cooks | changes direction; may end in a bin | `024`, `037` |
 | Portal | carries cooks and thrown food | sucks in things you did not aim at (N825); online food vanished in it (N623) | |
 | Joystick | steers a platform | takes a cook away from the food | `028` |
 | Round button | works something nearby: a belt, a stair, a gate | | `013`, `053`, `060` |
@@ -180,7 +208,7 @@ All chefs play the same; only the look differs (P69, P98). They unlock with star
 | Where from | Chefs |
 |---|---|
 | Main game (seen or named) | brown-haired cook with moustache, dark-skinned cook, bearded and other humans, a cook with round glasses, crocodile, raccoon in a wheelchair, panda, cat, mouse, octopus, eagle, blue parrot, and more | 
-| Too Many Cooks (order bonus, later for sale; price not found) | Alien, Walrus, Unicorn, Monkey, Calico Cat |
+| Too Many Cooks (pre-order gift, later for sale; price not found) | Alien, Walrus, Unicorn, Monkey, Calico Cat |
 | Surf 'n' Turf | three chefs (names not found) |
 | Kevin's Christmas Cracker | Elf, Snowman |
 | Chinese New Year | Dragon, Pig |
@@ -196,17 +224,18 @@ The two dogs were a wish of players: a player complained in 2019 that there were
 
 ## Emotes
 
-An emote shows a speech sign over the cook for a moment. Seen or named: "OK!" (`012`), hello (P30), an angry face (N122, N556, P617). Using every one gives an achievement ("It's Bean Emotional"). The full list was not found. Useful only with strangers: "hardly a replacement" for talking (P334). Strangers use the angry one to insult beginners (N122, P617).
+An emote shows a speech sign over the cook for a moment. Seen or named: "OK!" (`012`, P377), "We did it!" and "Well played" (`017`, translated), hello (P30, P31, P377), an angry face (N122, N556, P617). Using every one gives an achievement ("It's Bean Emotional"). The full list was not found. Useful only with strangers: "hardly a replacement" for talking (P334). Strangers use the angry one to insult beginners (N122, P617).
 
 ## The six add-ons
 
 "Only the host needs the DLCs" (P214; also P98, P109, P132, P426): friends in the same game can play them, and even earn achievements and chefs (P17, P98). Every add-on has its own map, court of the king, main menu scene and save (P98, P232, P902; `043` to `048`). They are found in the menu under Extras.
 
-### 1. Too Many Cooks (order bonus, August 2018)
+### 1. Too Many Cooks (pre-order gift, August 2018)
 Five chefs, no kitchens. "Not much use" (P98, translated).
 
 ### 2. Surf 'n' Turf (3 October 2018)
 - 12 kitchens in three groups of four (P311), 2 versus kitchens, 1 Kevin level, 3 chefs, own achievements.
+- A New Game+ of its own: the fourth star opens when all its kitchens have three stars (News). The later add-ons have fourth stars too (P141 reached them all by October 2019; N460), but what opens them is not in our sources.
 - Dishes: kebabs, smoothies. Tools: grill, blender, water pistol.
 - Place: beach, sun, sea; old people walk through the kitchen in a conga line, "so cute" (P884, translated; P214).
 - Players: best balanced (P54), "far better balanced" stars; favourite of P884 and P925; "well worth it" for the versus kitchens (P514). Four stars there made N105 give up.
@@ -304,9 +333,9 @@ The other 28 are not in our list. Players name some: ketchup or mustard 300 time
 
 | | Overcooked! (first game) | **Overcooked! 2** | AYCE |
 |---|---|---|---|
-| Online | none | yes, peer to peer | yes, for both games' levels |
+| Online | none | yes, peer to peer; over servers of Team17 and Amazon only in trials and on the side branch (see `09`, point 1) | yes, for both games' levels |
 | Throwing | no | yes | yes |
-| Levels | not in our sources | about 140 | 200 and more |
+| Levels | fewer than this one (N64); number not in our sources | 140 | 200 and more |
 | Look | flatter, clearer | rounder, brighter, more detail | made anew, up to 4K and 60 pictures a second |
 | Help options | not found | none; only Practice | longer clock, more points per dish, longer cooking, orders that never run out; colour-blind signs, bigger interface, clear font |
 | Crossplay | no | only Steam with Epic, on a side branch | yes |
@@ -321,4 +350,4 @@ The other 28 are not in our list. Players name some: ketchup or mustard 300 time
 
 ## What we could not find
 
-Names of the kitchens; layouts and scores of about half of the levels; the full chef and emote lists; the 28 other achievement names; the arcade themes; names of the Surf 'n' Turf chefs; names of the horde monsters; what the "couple of treats" for finishing New Game+ are (News 2018-08-24).
+Names of the kitchens, except two for versus; layouts and scores of about half of the levels; five of the eight versus kitchens; kitchens of Surf 'n' Turf, Carnival and Moon Harvest in pictures; the full chef and emote lists; the 28 other achievement names; the arcade themes; names of the Surf 'n' Turf chefs; names of the horde monsters; what the "couple of treats" for finishing New Game+ are (News 2018-08-24).

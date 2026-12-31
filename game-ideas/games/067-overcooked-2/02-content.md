@@ -37,7 +37,7 @@ After spring 2020 two more free seasons came (5 kitchens each), so the full game
 
 The worlds are numbers on the map more than themes. Kitchens of the same kind come back in several worlds: "you jump from theme to theme and back again on a per level basis at random" (N44; also N31, N46, N49). Others find a colour of its own in each region (P231, P254, P635). The trophies in the throne room give each world one sign: the sushi roll and the balloon stand there first (`012`), so world 1 means sushi and world 2 the balloon; wizard hat, mine cart, rocket and raft follow (`010`), in an order that our sources don't show. They stand round the room as sushi, balloon, hat on the left and cart, rocket, raft on the right. If that were the order of the worlds, the raft would stand for world 6; but a crashed rocket lies in the swamp of world 6 (`034`, `037`), so the rocket belongs there more likely (guess).
 
-**World 6 is the alien swamp.** Four players point the same way: P919, who finished the story, names the "swamp poison pool" as the ground of the cake level and of the levels before it (translated); P548, who also finished it, remembers the cakes in the swamp as the last part (translated in our words); N503 calls the swamp with the narrow sinking boards and the cakes the later part. N610 puts the honey cakes into the sixth world by number. (P349 lists the place last too.) Which world belongs to the wizard school, the mine and the raft stays open.
+**World 6 is the alien swamp.** Four players point the same way: P919, who finished the story, names the "swamp poison pool" as the ground of the cake level and of the levels before it (translated); P548, who also finished it, remembers the cakes in the swamp as the last part (translated in our words); N503 calls the swamp with the narrow sinking boards and the cakes the later part. N610 puts the honey cakes into the sixth world by number. (P349 lists the place last too.) The turntable in the mine (`026`) most likely lies in world 2 or just after it: the player of ?id=3470730572 writes under this kitchen that things became hectic once the levels beginning with 2 came (caption of the picture, translated in our words). Which world belongs to the wizard school and the raft stays open.
 
 **Levels that change their place** are few: "about 3 of them the entire game" (N44). N36 counts levels that change two or three times in one round. P406 loves them and wishes for more; P141 calls the final level one long chain of scenes (translated in our words).
 
@@ -46,13 +46,13 @@ What the sources say about single levels:
 | Level | Known facts | Star scores seen (players) | Source |
 |---|---|---|---|
 | Tutorial | first dishes; long scene before it each time you repeat it | not found | N519, P411, P675 |
-| 1-1 | still sushi kitchen, clock of 2:30 if it is the yard in `018` (guess); the simplest dish, worth 20 points, most likely plain chopped fish ("sashimi", P519; the match is a guess); the clock waits for the first dish | 20/60/240 (1); 20/160/300 (2); 4th star 1,300 (1) and 2,650 (2) in August 2018 | `016`, `017`, N51, N64 |
-| 1-2 to 1-6 | no single facts; rice, seaweed and sinks come in here (guess) | not found | N58 |
+| 1-1 | still sushi kitchen, but not the yard in `015` and `018`: there the dish is a fish roll with boiled rice worth 60 (the 212 coins in `015` are three of them with their tips); the simplest dish, worth 20 points (`016`, `017`), most likely plain chopped fish ("sashimi", P519; the match is a guess); the clock waits for the first dish | 20/60/240 (1); 20/160/300 (2); 4th star 1,300 (1) and 2,650 (2) in August 2018, later most likely lowered: 900 in March 2026 (players not named; see `03`) | `015` to `018`, ?id=3451862263, N51, N64, N524, N901 |
+| 1-2 to 1-6 | no single facts; rice, seaweed and sinks come in here (guess), so the sushi yard of `015` and `018` with its clock of 2:30 most likely belongs here | not found | N58, `015`, `018` |
 | 2-2 | the "buffet balloon": five pots cook at once; the first wall for one group (P349); another was stuck there online because of the loading fault, until one of them passed it alone (N63) | 260/360/480 (2); 340/460/620 (4) | P349, N63, `039` |
 | 2-3 | a moving platform on which pots and pans could get stuck (mended in 2018); from here on dishes with 3 to 4 ingredients that need two steps each (N652 speaks of world 2 to the start of world 3) | 260/360/480 (3); another "2-3", probably from an add-on, has 360/780/1,220 | News 2018-12-14, `041` |
 | 2-4 | gives Kevin 3 | not found | P24, P584 |
 | 2-6 | an error stops its clock, so the story ends there for some (still in 2026) | not found | N430, N956 |
-| 3-1 | boards and sinks worked by themselves through an error (mended) ; gives Kevin 4 | not found | News 2018-12-14, P24 |
+| 3-1 | boards and sinks worked by themselves through an error (mended); gives Kevin 4 | not found | News 2018-12-14, P24 |
 | 3-3 | dishes at 90 points | 440/600/800 (3) | `042` |
 | 3-4 | from here on friends turn into enemies, says P786 as a joke | not found | P786 |
 | 3-5, 3-6 | first real quarrels; one player could not open 3-6 though 3-5 had two stars (perhaps only for want of stars, see `09`, point 15) | not found | P391, N494, N954 |
@@ -68,7 +68,7 @@ What the sources say about single levels:
 | 6-3 | belts whose direction can be changed | 540/680/920 (4), dishes at 100 | News 2018-12-14, `040` |
 | 6-4 | gives Kevin 8 | not found | P24 |
 | 6-5 | could not be entered with the space bar (error) | not found | N688 |
-| **6-6** | the last level, see below: only the last dish counts | 1,377 points would have been two stars (number of players not named), but the level did not count | N779 |
+| **6-6** | the last level, see below: the points give the stars as elsewhere, but they count only if the last dish was served | 1,377 points would have been two stars (number of players not named), but the level did not count | N44, N76, N489, N779 |
 
 For the other levels the sources give no single facts. The makers asked for the best scores of 1-4, 1-6, 2-3, 2-5, 3-2, 3-4, 4-3, 4-6, 5-2, 5-5, 6-2, 6-5, Kevin 4 and Kevin 8 when they set the fourth star (News 2018-08-16).
 
@@ -78,9 +78,9 @@ Seen in the pictures and named by players. This is the best view of the variety,
 
 | Place ° | Layout and trouble | Dishes seen | Picture |
 |---|---|---|---|
-| **Sushi yard between canals** | square room, crates in the middle, stove below, boards above; two bridges with passers-by | sushi | `015`, `018` |
+| **Sushi yard between canals** | square room, crates in the middle, stove below, boards above; two bridges with passers-by | sushi (fish rolls with rice, worth 60) | `015`, `018` |
 | **River raft street** | two shores of a sushi street, a wooden raft with a long table goes back and forth; stoves left, sink and hatch right | sushi with two fillings, burgers | `022` |
-| **Log rafts** | two rafts that never touch; only boards on the upper one, everything else below, so food is thrown over, chopped and thrown back; in a two-player game one cook has only boards all level long (N64) | chicken, chips, chicken and chips | `023` |
+| **Log rafts** | two rafts that never touch; only boards on the upper one, everything else below, so food is thrown over, chopped and thrown back; in a two-player game one cook has only boards all level long (N64). It most likely comes early: the player of this picture had "just learned" to throw (caption, translated) | chicken, chips, chicken and chips | `023` |
 | **Balloon, one basket** | burgers over the clouds; fires; can crash | burgers | `019` |
 | **Balloon, two baskets** | sink, crates and hatch in one basket, stoves in the other; they drift apart | pasta with meat, with mushroom | `020` |
 | **Crash into the Negi Sushi bar** | the balloon falls through the roof, lights go out, fires everywhere; new menu in the same level | salads, sushi | `021`, P334 |
@@ -121,7 +121,7 @@ Read from the pictures; no source describes these kitchens in words. The two Chi
 
 ## The final level, 6-6
 
-- **A race, not a hunt for points.** One clock of **fifteen minutes** (N489, N779, N949) and several kitchens after each other (N44, N368, P141). The very last dish must be served, and then the level is over: N80 finished "with several minutes left on the clock". So the clock is a limit for a row of dishes; that this row is fixed is our conclusion.
+- **First a race, then a hunt for points.** One clock of **fifteen minutes** (N489, N779, N949) and several kitchens after each other (N44, N368, P141). The very last dish must be served, and then the level is over: N80 finished "with several minutes left on the clock". So the clock is a limit for a row of dishes; that this row is fixed is our conclusion. The points still decide the stars: N44 and N76 had three at the first try, and N949 says that after a jam in the middle only a new start leads to three.
 - **Without the last dish the level does not count**, whatever the points. N489 had over 1,500 and not even one star, twice; N779 had 1,377, enough for two stars, and still did not pass. The game seems not to say so clearly: N489 had to look it up.
 - The space whirlpool (`035`) most likely does not belong to it: its clock shows 3:45 with about three quarters of the bar left, so that level lasts about five minutes (our reckoning; ?id=3525613420 with 3:04 gives the same).
 - Repeating it starts with minutes of film each time (N519).

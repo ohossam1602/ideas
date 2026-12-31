@@ -12,9 +12,9 @@ All saved pages were read by the collector on 2026-12-25 and worked through by t
 | Steam community page | https://steamcommunity.com/app/728880 | 2026-12-25 | 1,486 players at 00:28 |
 | Steam reviews by Valve's interface | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | totals (77,859 good, 8,309 bad), reviews for each month, and our sample of 2,000: 998 negative and 997 positive ones had something to read; all of these were read whole, in about 20 languages, with their cut-off ends |
 | Answers of the makers to reviews | same interface | 2026-12-25 | 48 answers, 47 of them August 2018 to August 2019, one of March 2022: advice on drivers, routers and VPN; no servers of their own (13 answers from February to July 2019), all through Steam (August 2019); who can play with whom |
-| Pictures of the shop and of players | one address each in `images/index.md` (39 addresses) | 2026-12-25 | 86 candidates seen on 15 sheets, 67 kept |
+| Pictures of the shop and of players | one address each in `images/index.md` (39 addresses) | 2026-12-25 | 86 candidates seen on 15 sheets, 67 kept. The captions that players gave their own pictures were read too: one places the turntable in the mine near world 2 (?id=3470730572), one the log rafts early (?id=3745337632, `023`) |
 
-**Pictures used for facts but not kept** (doubles or poor views): https://steamcommunity.com/sharedfiles/filedetails/?id=3716617762 (2-2 with two players), ?id=3736108925 (2-3), ?id=3781700952 (versus by a river), ?id=3469994154 (1-1 with 25 orders), ?id=3514756827 (5-6), ?id=3496040492 and ?id=3592893427 (throne rooms), ?id=3525613420 (the space whirlpool a second time, clock at 3:04), ?id=3724269676 (the tree house a second time), ?id=3451862263 (the first sushi yard with the clock at 1:49), ?id=3454208964 and ?id=3470730572 (the turntable in the mine). The clock lengths in `01` come from measuring the bar beside the clock in all kitchen pictures.
+**Pictures used for facts but not kept** (doubles or poor views): https://steamcommunity.com/sharedfiles/filedetails/?id=3716617762 (2-2 with two players), ?id=3736108925 (2-3), ?id=3781700952 (versus by a river), ?id=3469994154 (1-1 with 25 orders), ?id=3514756827 (5-6), ?id=3496040492 and ?id=3592893427 (throne rooms), ?id=3525613420 (the space whirlpool a second time, clock at 3:04), ?id=3724269676 (the tree house a second time), ?id=3451862263 (the sushi yard of `015` with the clock at 1:49), ?id=3454208964 and ?id=3470730572 (the turntable in the mine). The clock lengths in `01` come from measuring the bar beside the clock in all kitchen pictures.
 
 **About the sample.** It holds the most helpful reviews of ten equal periods from August 2018 to December 2026, half good, half bad. It shows what is said and in which years, not how many buyers think so: over all reviews 90% are good. Two thirds of the negative ones are written in simplified Chinese (666 of 1,000), so trouble inside China weighs more than elsewhere.
 
@@ -26,7 +26,7 @@ Used only in `10` (and named there): 007 Fast Food Simulator, 009 Viscera Cleanu
 
 ## 3. Seen only as search result, page not opened
 
-Fifteen searches on 2027-01-01 (eleven by the writer, four at the first repair). Only titles and addresses were visible. The first check of this manual made two more.
+Fifteen searches on 2027-01-01 (eleven by the writer, four at the first repair). Only titles and addresses were visible. The first and the second check of this manual made two more each.
 
 | Address | What title or address says |
 |---|---|
@@ -70,6 +70,9 @@ Fifteen searches on 2027-01-01 (eleven by the writer, four at the first repair).
 | https://support.team17.com/en/articles/319397-overcooked-2-cross-play-steam-epic | help page on crossplay between Steam and Epic |
 | https://shapes.inc/fandom/overcooked-2/kitchens | a page on kitchens and hazards |
 | https://music.amazon.in/podcasts/1e84f7ad-b0c2-4bf9-ac53-b75ffb79f3c2/episodes/dae99290-7f9b-42be-9fdd-9b21c6b66440/8-minutes-of-music-history-the-themes-of-overcooked-2---episode-25 | a podcast episode, "The Themes of Overcooked! 2" |
+| https://n4g.com/articles/how-to-get-4-stars-in-overcooked-2 | a guide "How to Get 4 Stars in Overcooked 2" (second check) |
+| Destructoid (the check kept the title, not the address) | "Overcooked 2 gets even more tense with four-star challenges on PC" (second check) |
+| https://www.mejoress.com/en/overcooked-2-keyboard-controls-pc/ | a list "Overcooked 2 Keyboard Controls PC (2024)" (second check) |
 
 ## 4. What is missing because of this
 
@@ -78,7 +81,8 @@ Fifteen searches on 2027-01-01 (eleven by the writer, four at the first repair).
 - What opens the fourth star in the later add-ons, and whether Survival and Practice work there.
 - Full lists of chefs and emotes, 28 achievement names, names of the horde monsters.
 - Composer, team size, age rating, sales of this game alone.
-- The exact keys at the first start and after the change of 4 September 2018; pad signs for chop and dash.
+- A picture or a sentence that names the pad buttons for chop, throw and dash outright: X and B in `07` are conclusions, and so is Left Alt for the dash.
+- The star scores of today for the fourth star: the one number after 2018 is the 900 of N901.
 - The last scene of the story in words.
 - Console versions: only single remarks.
 
@@ -89,8 +93,12 @@ Fifteen searches on 2027-01-01 (eleven by the writer, four at the first repair).
 | Title, makers, date, systems | Store; News 2018-06-12 and 2018-08-07 |
 | 36 levels and 8 Kevin levels | P17, P24, P141, P231; "45 levels" in News 2018-08-13 |
 | Conditions of the Kevin levels | one list only (P24, August 2018), said to come from the makers |
-| Star scores | pictures of result pages and level cards; N51 and N64 agree on 1-1 with two players |
+| Star scores for one to three stars | pictures of result pages and level cards |
+| Fourth star of 1-1 in August and September 2018: 2,650 for two players | N51 and N64 |
+| Pass scores changed later | N524 in words; N51 (140) against `016` (240) for one player. The 900 of March 2026 stands in N901 alone |
 | Tip up to four times, order from left to right | pictures; P132, P338, P349 |
+| Tip of at most 8 coins times the factor, whatever the dish | our reckoning; `017` and N64 agree on 1-1, `015` and ?id=3451862263 on dishes at 60, ?id=3724269676 on one at 100 |
+| Space takes, Ctrl chops and throws, Left Alt dashes | N564 and N804; N901 and P18; P18 and P742 for the place beside the Windows key; key signs in `016`, `039` against pad signs in `040` |
 | Fifteen minutes for 6-6 | N489, N779, N949 |
 | 6-6 counts only with its last dish, and ends with it | N489, N779; N80 for the early end; a help page of the maker for people stuck there exists (title only) |
 | Alien swamp is world 6 | P919, P548, N503; N610 names the number |

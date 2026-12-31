@@ -4,7 +4,7 @@ Every rule and system. The signs (N12, P34, news, °) are explained in `00-overv
 
 ## What the player does, sees and decides
 
-**Does.** Walks with one stick, picks up and puts down with one button, chops or throws with a second, dashes with a third. P69 and P151 count exactly these three buttons. Everything else in the game grows out of them.
+**Does.** Walks with one stick, picks up and puts down with one button (A on the pad, space on the keyboard), chops or throws with a second (X, Ctrl), dashes with a third (B, Left Alt; how sure each of these is stands in `07`). P69 and P151 count exactly these three buttons. Everything else in the game grows out of them.
 
 **Sees.** The whole kitchen from above. Order tickets hang at the top left, the newest on the right. Coins and tip stand at the bottom left, the clock with an hourglass at the bottom right. Small bubbles over pots and plates show what is inside, white plus signs show how many places in a tool are still empty (a mixer has four, `034`); bars show how far the cooking is; a red warning sign means that it is about to burn (`018`, `026`, `027`).
 
@@ -17,7 +17,7 @@ Every rule and system. The signs (N12, P34, news, °) are explained in `00-overv
 
 ## The goal of a level
 
-A level is one kitchen and one clock. Usual length: two and a half to five minutes. Full clocks in our pictures show 2:30 (the first sushi yard, `018`), 3:30 (`031`, `046`) and 4:00 (`045`, `051`); from the bar beside the clock we reckon 3:30 to 4:00 for most of the others, a little over two minutes for the log rafts (`023`) and about 5:00 for the longest, the space whirlpool (`035`). P141 says three to five minutes, P151 three to four. The final level has fifteen (N489, N779, N949).
+A level is one kitchen and one clock. Usual length: two and a half to five minutes. Full clocks in our pictures show 2:30 (an early sushi yard, `018`), 3:30 (`031`, `046`) and 4:00 (`045`, `051`); from the bar beside the clock we reckon 3:30 to 4:00 for most of the others, a little over two minutes for the log rafts (`023`) and about 5:00 for the longest, the space whirlpool (`035`). P141 says three to five minutes, P151 three to four. The final level has fifteen (N489, N779, N949).
 
 **In an ordinary kitchen** the round runs until the clock reaches zero. Then a big banner says that the time is up (`033`) and the points are counted. No source tells of a way to lose earlier: even the worst round ends with a score, only without stars.
 
@@ -25,7 +25,7 @@ A level is one kitchen and one clock. Usual length: two and a half to five minut
 
 | Where | How it is won | How it is lost |
 |---|---|---|
-| The final level, 6-6 | the very last dish must be served; then the level is over, even with minutes left on the clock (N80). So it is a race through a row of dishes, not a hunt for points until zero (that the row is fixed is our conclusion) | the fifteen minutes run out before the last dish: the level does not count, whatever the points (N489 with over 1,500, N779 with 1,377) |
+| The final level, 6-6 | the very last dish must be served; then the level is over, even with minutes left on the clock (N80). The points still decide how many stars there are (N44 and N76 got three at the first try, N779 had enough for two). So it is first a race through a row of dishes and only then a hunt for points (that the row is fixed is our conclusion) | the fifteen minutes run out before the last dish: the level does not count, whatever the points (N489 with over 1,500, N779 with 1,377) |
 | Horde | feed all waves; no stars to earn (P254) | the monsters break the castle (News 2019-06-13; that an empty castle bar ends the round is our reading of `049`) |
 | Survival | no end to reach, only a longer time: each dish adds seconds (News 2019-02-05) | the clock runs out |
 
@@ -51,18 +51,23 @@ Players say the number of stars needed for the next level is low (P19, P356).
 | Part | Rule | Source |
 |---|---|---|
 | Value of a dish | by the dish, not by the world: 20 for the simplest one in 1-1; on average 70 in 2-2, 60 in 2-3, 90 in 3-3, 60 in 5-6, 100 in 6-3; in two versus kitchens 40 and 80; 116 in an add-on kitchen. More steps most likely bring more (guess) | our reckoning from the result sheets: `016`, `017`, `038` to `042` and five sheets that were not kept (addresses in `12`) |
-| Tip | serve strictly from left to right and the tip factor grows from 1 to 4; at 4 the coin in the corner burns | `026`, P25, P98, P132, P338, P349 |
+| Tip factor | serve strictly from left to right and the tip factor grows from 1 to 4; at 4 the coin in the corner burns. The number under the coin counts for the **next** dish | `026`, P25, P132, P338, P349, P445; next dish: our reckoning, see below |
+| Size of the tip | at most **8 coins times the factor, whatever the dish is worth**: 8 for the first and for the second dish in a row, 16 for the third, 24 for the fourth, 32 for the fifth and every later one. A slow dish brings less; most likely the tip follows the three parts of the time bar on the ticket (guess) | our reckoning, see below |
 | Chain broken | serving out of order or losing a ticket sets the factor back | P132, P338 |
 | Lost ticket | minus 30 | `038`, `039`, `041` |
 | Wrong dish | not paid; a dish with a double ingredient is not accepted. P29 says that points are even taken off for a wrong, missing or extra ingredient; no picture shows such a line on the result sheet | P338, P29 |
 
 How much the order matters: in level 1-1 two players served 44 orders for 880 points and got **1,336 points of tips** on top (`017`). Another pair with 25 orders and 500 points got 448 in tips. So the tip can be worth more than the food. One guide calls the tip "the key" to passing (P461, translated).
 
+**How we found the size of the tip.** No source gives the rule in words, but the pictures fit it exactly. `017`, 44 dishes in order: 8 x (1 + 1 + 2 + 3 + 40 x 4) = 1,336, the very sum on the sheet. N64, 43 dishes in order: reckoned 2,164 points, told 2,165. `015` and ?id=3451862263, both at "Tip x 3" with 212 coins: three fish rolls at 60 are 180, and 8 + 8 + 16 are 32. ?id=3724269676, at "Tip x 1" with 108 coins: one pizza at 100 and a tip of 8. Slower dishes stay below: two dishes brought 10 of 16 (`035`, at "Tip x 2", so still in order), four dishes 41 of 56 (?id=3525613420, at "Tip x 4"). The same shows on whole sheets, where a broken row may also have cost something: 14 dishes 280 of at most 376 (`016`), 25 dishes 448 of 728 (?id=3469994154). None of our result sheets goes over the limit.
+
+**What a designer learns from it.** A tip that does not grow with the dish weighs most where the food is cheap. At full factor it is 32 on a dish of 20 in 1-1, more than the food itself, but 32 on a dish of 100 in 6-3, only a third. So the order rules the first level, the number of dishes the last ones. In the result sheets of all other levels the tips came to only 6 to 20 points for every 100 points of food (`038` to `042` and the sheets that were not kept), so P461's "key" is true for good teams and high scores, not for a normal evening (our judgement).
+
 An exception that good players use: in the last seconds the order no longer matters, serve whatever is ready (P132).
 
 ### The clock that waits
 
-In levels that bring in a new recipe the clock **stands still until the first dish is served** (P98, P223, P338, P574, N51). P98 met it mainly in levels with an oven or a grill; `018` shows it in the first sushi yard too. It is meant as time to learn. In practice teams cover every table and the floor with half-made or finished food, then serve in one go. Pictures: `031` (pizzas on every counter, 0 coins, full clock) and `045` (over a dozen pizzas, clock still at 4:00). For the fourth star this is close to a duty, and many hate it: see `09`, point 7.
+In levels that bring in a new recipe the clock **stands still until the first dish is served** (P98, P223, P338, P574, N51). P98 met it mainly in levels with an oven or a grill; `018` shows it in an early sushi yard too. It is meant as time to learn. In practice teams cover every table and the floor with half-made or finished food, then serve in one go. Pictures: `031` (pizzas on every counter, 0 coins, full clock), `045` (over a dozen pizzas, clock still at 4:00), `046` (3:30, 0 coins, the table full of half-made s'mores) and `051` (4:00, 0 coins, a mixer already at work). For the fourth star this is close to a duty, and many hate it: see `09`, point 7.
 
 ## Steps of cooking
 
@@ -147,7 +152,7 @@ Two things from the first game are gone, and some miss them: the rats that steal
 
 ## Difficulty
 
-- **The numbers move with the team.** The star scores differ for one, two, three and four players (table in `03`). Several players notice it (P73, P311, P320, P356, P411). It does not always feel right: in one Christmas kitchen two players needed 760 for three stars but three players only 680 (N213), and one says the fourth star is the same for all team sizes (N95).
+- **The numbers move with the team.** The star scores differ for one, two, three and four players (table in `03`). Several players notice it (P73, P311, P320, P356, P411). It does not always feel right: in one Christmas kitchen two players needed 760 for three stars but three players only 680 (N213), and one says the fourth star is the same for two, three and four players (N95, April 2019), while P17 says that the scores for three and for four stars both change with the number of players.
 - **Which team size is easiest?** No agreement. Four is far better than three, three better than two, two far better than one (P30, as fun); four 9/10, three 7/10, two 8/10 (P433); one or four is best, two is hell (N168); two or three is right, four is chaos (P98).
 - **The curve.** World 1 is gentle. From 3-4 or 3-6 on players speak of anger (N494, P391, P786); 4-6, 5-3, 5-5, 5-6 and 6-2 are named as walls (N134, N165, N179, N211, N243, N852, P669). In between come easy levels, so the curve jumps (N46, N180).
 - **For people who know the first game** three stars are too easy: "3 starring almost all levels first try" (N5). For new pairs the second half is too hard. Both groups complain; see `09`.

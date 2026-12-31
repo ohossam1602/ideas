@@ -30,7 +30,8 @@ All scores we could read from pictures and reviews. They move with the number of
 | Level | Players | 1 star | 2 stars | 3 stars | 4 stars |
 |---|---|---|---|---|---|
 | 1-1 | 1 | 20 | 60 | 240 | 1,300 (Aug 2018) |
-| 1-1 | 2 | 20 | 160 | 300 | 2,650 (Aug 2018) |
+| 1-1 | 2 | 20 | 160 | 300 | 2,650 (Aug and Sept 2018) |
+| 1-1 | not named | | | | most likely 900 (March 2026, N901) |
 | 2-2 | 2 | 260 | 360 | 480 | |
 | 2-2 | 4 | 340 | 460 | 620 | |
 | 2-3 | 3 | 260 | 360 | 480 | |
@@ -43,9 +44,27 @@ All scores we could read from pictures and reviews. They move with the number of
 | Christmas kitchen 1-3 (hot chocolate) | 2 | | | 760 | |
 | the same | 3 | | | 680 | |
 
-In August 2018 one player saw 140 as the third star for one player in 1-1 (N51); later pictures show 240. So the scores were changed at least once; N524 also says later updates changed them.
+**The scores were changed later.** In August 2018 one player saw 140 as the third star for one player in 1-1 (N51); later pictures show 240. N524 writes in December 2022 that later updates balanced the difficulty by changing the pass scores a great deal (translated in our words). **The fourth star was most likely lowered too:** N901 had just reached the fourth stars on 19 March 2026 and asks how anybody can make 900 in the very first level (translated in our words). That this 900 is the fourth star of 1-1 is our reading; the number of players is not named, and no patch note in the saved news speaks of new scores. So 1,300 and 2,650 are the bar of 2018, not today's.
 
-**What the numbers show.** Three stars in 1-1 need fewer than ten dishes (alone, 14 dishes in order brought 560 points, `016`). The fourth star for two players (2,650 in August 2018) needs more than fifty in a row without one mistake, with the clock standing still at the start. (Our reckoning: 44 in order brought only 2,216, `017`, and 43 brought 2,165, N64; at four times the tip every further dish adds about 52.) Between "nice" and "perfect" there is no step. This hole is the most named fault of the whole ladder; see `09`, points 6 and 7.
+**How the points grow in 1-1.** A dish is worth 20, its tip at most 8 times the factor (rule and proof in `01`). From the fifth dish in a row on, each one brings 52. A row without a mistake and without delay gives:
+
+| Dishes in a row | Points | Enough for |
+|---|---|---|
+| 6 | 240 | third star, one player |
+| 8 | 344 | third star, two players (300) |
+| 19 | 916 | 900, most likely the fourth star in March 2026 |
+| 27 | 1,332 | fourth star, one player, August 2018 (1,300) |
+| 44 | 2,216 | what the pair in `017` reached |
+| 53 | 2,684 | fourth star, two players, August and September 2018 (2,650) |
+
+(Our reckoning. It agrees with `017` to the point and with N64, who had 2,165 points with 43 dishes, within one.)
+
+**What the numbers show.**
+
+- **Three stars are near.** P270 (November 2020) says that five or six dishes served are mostly enough. Our result pages give about seven for two players in 2-2 and eight or nine for three or four players in 2-3, 3-3, 5-6 and 6-3 (third star divided by the points of one dish with its tip).
+- **The fourth star was set too high at first.** The makers asked for the players' best scores on 16 August 2018, and eight days later the mode was there (News). In 1-1 the new bar stood at nearly nine times the third star: 44 dishes in order with full tips were not enough for two. Later the makers most likely had to lower it (our conclusion).
+- **The step is smaller now, but still a step.** If the 900 is meant for two players, it is three times the third star, and one pair had 948 with 25 dishes and far from full tips (?id=3469994154). For one player it would be nearly four times. Between the third star and the fourth there is still nothing. In 2025 and 2026 players ask whether human beings can do it at all (P849, P937, translated in our words) or rage at it (N901, N918, N962); see `09`, points 6 and 7.
+- **Lesson (our conclusion):** the best scores of eager players are a poor measure for a bar that everybody sees. Test it with ordinary pairs first, and put steps in between.
 
 ## Pace
 
@@ -86,7 +105,7 @@ New things come steadily: "every few levels" a new recipe or layout (P728). Each
 | Seasons | free | 2018 to 2020 |
 | Ads, paid boxes, paid coins | none | |
 
-**Sales** are the engine. First 20% off in October 2018, 40% in October 2019, 50% in May 2021, 75% since November 2021 and again and again (News). Months with unusually many reviews, such as November 2018, July 2019 and November 2023, are probably sale months (guess; the saved news name only some of the sales). A lower price brings people, not yet good will: October 2018, with 20% off, stayed at 78.5% positive (see `00`). Players advise each other to wait: "it comes on sales very often" (P728); "For 200 roubles in a sale you can buy it, but not at the original price" (P421, translated).
+**Sales** are the engine. First 20% off in October 2018, up to 25% in December 2018, 40% in October 2019 and in April and May 2020, 50% in May 2021, 75% since November 2021 and again and again (News). Months with unusually many reviews, such as November 2018, July 2019 and November 2023, are probably sale months (guess; the saved news name only some of the sales). A lower price brings people, not yet good will: October 2018, with 20% off, stayed at 78.5% positive, December 2018, with up to 25% off, at 78.2% (see `00`). Players advise each other to wait: "it comes on sales very often" (P728); "For 200 roubles in a sale you can buy it, but not at the original price" (P421, translated).
 
 **One copy feeds a table.** Up to four on one screen need one copy, friends over the internet can join by Remote Play without owning it (P223, P274, P655). Only one friend needs the add-ons (P109). This makes the price feel fair to groups and unfair to four people who each buy it to play online: "a lobby of 4 online buyers is spending 120 dollars collectively rather than an entire family" (N816).
 

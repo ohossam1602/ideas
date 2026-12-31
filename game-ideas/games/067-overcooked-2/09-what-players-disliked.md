@@ -74,11 +74,11 @@ P349, with over 2,000 hours, sums up: once all players were moved to Team17's se
 
 ### 6. A fourth star like a slap
 
-**What:** in 1-1 two players needed 300 for three stars and 2,650 for the fourth.
+**What:** when the fourth star came in August 2018, two players needed 300 points for three stars in 1-1 and 2,650 for the fourth, nearly nine times as many. The bar was most likely lowered later: in March 2026 N901 names 900 for the first level (number of players not named), and N524 says in December 2022 that updates had changed the pass scores a great deal (reckoning in `03`). The jump became smaller, the anger stayed: P849 (2025) and P937 (2026) ask whether human beings can do it, N901, N918 and N962 (all 2026) rage at it.
 **How often:** in 20 of 996 negative and 43 of 996 positive reviews four stars are named (word count); in the negative ones nearly always with anger.
-**Quotes:** "See the progression for the 1-1 world: 20 - 160 - 300 - 2650, it's an incredible jump." (N64) "4 star was almost impossible in 2 players mode, for most stages." (N95)
-**Why:** no steps between nice and perfect; all levels must be played again because old scores don't count (N58, N962); no achievement and only a small gift at the end (N58).
-**For a new game:** five or six small steps, and old scores count.
+**Quotes:** "See the progression for the 1-1 world: 20 - 160 - 300 - 2650, it's an incredible jump." (N64, September 2018) "4 star was almost impossible in 2 players mode, for most stages." (N95, April 2019)
+**Why:** the makers asked the players for their best scores (News 2018-08-16) and most likely set the bar by them (guess); no steps between nice and perfect; all levels must be played again because old scores don't count (N58, N962); no achievement and only a small gift at the end (N58).
+**For a new game:** five or six small steps, and old scores count. Test the highest step with ordinary pairs before it goes out: a bar that is lowered later does not take the first anger back (our conclusion).
 
 ### 7. The clock that waits rewards tedium
 
@@ -116,7 +116,7 @@ P349, with over 2,000 hours, sums up: once all players were moved to Team17's se
 
 **What:** Xbox pads dead on the Mac for years; keys fixed at first; signs only for Xbox; no change of device in the middle.
 **How often:** about 30 of 998 (our running count).
-**Quotes:** "Gamepad support on Mac is broken, which is conceded by the publisher's official support" (N684). "How in the world do you release a game that you can't reset the key bindings for!?" (N198)
+**Quotes:** "Gamepad support on Mac is broken, which is conceded by the publisher's official support" (N684). "How in the world do you release a game that you can't reset the key bindings for!?" (N198, March 2020; by then the keys could be changed for a year and a half, see `07`; it seems that this group did not find out)
 **Why:** for a sofa game the pads are the ticket. The shop promises "full controller support". The one repair for the Mac was taken back after a day (May 2023).
 **For a new game:** test ten kinds of pads on every system; let any device join at any time.
 
@@ -150,7 +150,7 @@ P349, with over 2,000 hours, sums up: once all players were moved to Team17's se
 
 | Bug | Since | Reviews |
 |---|---|---|
-| Clock of 2-6 stands, the story cannot go on | at least March 2022, still in December 2026 | N430, N956 |
+| Clock of 2-6 stands, the story cannot go on | March 2022 and again in October 2026 | N430, N956 |
 | 3-6 does not open (perhaps only for want of stars, which P206 says must be collected; not proven); levels in the middle lock again | 2023, 2026 | N954, P206; N574 |
 | 6-6: one player does not get into the next scene; food will not go into the steamer | 2021, 2026 | N368, N949 |
 | Fall, countdown, thrown out of the game | 2020, 2021 | N339 |

@@ -9,7 +9,7 @@ Signs (N12, P34, 08-3, 09-5) as in `00-overview.md`; "09-5" means point 5 in fil
 | Five easy things at once instead of one hard thing | everybody understands, nobody can do it alone | 08-1, 08-4 |
 | The room hands out the jobs | shy players are needed too | 08-9 |
 | One physical trick with aim (throwing) | saves steps, brings applause and laughter | 08-5 |
-| Rounds of three to five minutes, open sum, restart with one press | "one more" | 08-8 |
+| Rounds of two and a half to five minutes, open sum, restart with one press | "one more" | 08-8 |
 | A place that breaks or changes in the middle | the scene people tell others | 08-6 |
 | Tools work alone but call for you | planning without menus | 01 |
 | Serve in order, tip grows, coin burns | a goal for good players that beginners don't notice | 03 |
@@ -21,7 +21,7 @@ Signs (N12, P34, 08-3, 09-5) as in `00-overview.md`; "09-5" means point 5 in fil
 
 | Drop | Instead | Answers |
 |---|---|---|
-| players' computers joined directly, host as judge | own servers near the players | 09-1 |
+| players' computers joined directly, host as judge | servers near the players **and** a figure that obeys at once; a server alone made it worse here (P349, N867) | 09-1 |
 | waiting for floors and platforms | hindrances with a beat and a use | 09-2 |
 | clock that stands until the first dish | a set minute to prepare | 09-7 |
 | old scores that don't count | one ladder from the first day | 09-6 |
@@ -34,7 +34,7 @@ Signs (N12, P34, 08-3, 09-5) as in `00-overview.md`; "09-5" means point 5 in fil
 ## Improvements
 
 ### 1. A connection that holds
-Own servers in each large region. Your own figure obeys at once; the server corrects gently. An object belongs to the hand that took it first, and everyone sees a hand sign on it. A coloured dot per player shows the line **before** the round, and the game proposes the best place for the four. (answers 09-1)
+Servers in each large region. Your own figure obeys at once; the server corrects gently. Both belong together: when the makers here moved the play from the host to their servers, all players had a worse game (P349), and the branch that runs over a server is still called hopeless (N867). N194 asks for exactly this second half: let each player's own screen count for the own figure. An object belongs to the hand that took it first, and everyone sees a hand sign on it. A coloured dot per player shows the line **before** the round, and the game proposes the best place for the four. (answers 09-1)
 
 ### 2. A guest falls out, the round goes on
 If a line breaks, a helper takes over that figure for thirty seconds, then the player drops back in, in the middle of the round. No round is ever lost to a line. (answers 09-1, 09-15)
@@ -64,7 +64,7 @@ One figure for the player and one helper with four orders by button: fetch, chop
 Each ticket carries a face. Regular guests come back in several levels, with wishes and moods; at the end of a round a picture shows whom you made happy. Points stay, but the sentence comes first. (answers 09-10; after the wish in P151)
 
 ### 11. A final that pays the promise
-What the story announces must come on stage. The last level: the whole hungry crowd sits at one endless table, all guests from before among them, and the kitchens of all worlds pass by in turn. Four checkpoints, no full restart, no long scene twice. (answers 09-10)
+What the story announces must come on stage. The last level: the whole hungry crowd sits at one endless table, all guests from before among them, and the kitchens of all worlds pass by in turn. The screen says from the start what must be done to pass. Four checkpoints, no full restart, no long scene twice. (answers 09-10)
 
 ### 12. Thanks, not blame
 The result page counts helping: caught, washed, put out, saved from the edge. Four small honours, one for each player, chosen so that everybody gets one. Never a list of who failed. (answers 09-18; 08-2)
@@ -106,7 +106,7 @@ The map has no switches for their own sake. Each world hides three small scenes 
 ## On PC
 
 - Pads first, keys fully equal: walking with one hand, throwing in the direction of the mouse.
-- Own servers plus a direct mode for people in one house.
+- Servers near the players plus a direct mode for people in one house.
 - Wide screens show more of the frame, never more of the board.
 - Runs with 60 pictures a second on a ten-year-old laptop and on small handhelds; text readable at arm's length on 7 inches.
 - Streamers: a mode that hides the room code and lets watchers vote on the next dish.

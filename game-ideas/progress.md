@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 0 waiting, 1 researching, 7 checking, 16 repairing, 44 done, 0 stuck (2026-12-31 23:42)
+**Now:** 0 waiting, 1 researching, 8 checking, 15 repairing, 44 done, 0 stuck (2026-12-31 23:49)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -76,7 +76,7 @@
 | 064 | I Am Bread | games/064-i-am-bread | removed | a100f179eabb79c9a | 2026-12-25 | Steam 327890; finished 25.12. 10:07, 1,913 reviews read; check round 1; check 1: 13 gaps; NO repairer yet (kept back for the 50 % pause); check 1: 13 gaps; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 065 | I Am Fish | games/065-i-am-fish | removed |  | 2026-12-25 | Steam 1472560; begun in the first run, has a handover; next free place; taken off the list by the owner 2026-12-26 |
 | 066 | Surgeon Simulator | games/066-surgeon-simulator | done | duet-066 | 2026-12-31 | Steam 233720; began: writing; written 31.12.: 2,091 reviews and 62 Steam posts read whole, 57 pictures (web pages not reachable); next: check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended; next: check round 2; check 2: 4 gaps (second repair); check 2: 4 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 57 pictures, web pages not reachable; open points in _work/notes.md; done |
-| 067 | Overcooked! 2 | games/067-overcooked-2 | repairing | duet-067-c2 | 2026-12-31 | Steam 728880; began: writing; written; next: check round 1; check 1: 5 gaps (first repair); check 1: 5 gaps, all mended; next: check round 2; check 2: 3 gaps (second repair) |
+| 067 | Overcooked! 2 | games/067-overcooked-2 | checking | duet-067-r2 | 2026-12-31 | Steam 728880; began: writing; written; next: check round 1; check 1: 5 gaps (first repair); check 1: 5 gaps, all mended; next: check round 2; check 2: 3 gaps (second repair); check 2: 3 gaps, all mended; next: check round 3 |
 | 068 | Among Us | games/068-among-us | removed |  | 2026-12-25 | Steam 945360; taken off the list by the owner 2026-12-26 |
 | 069 | Gang Beasts | games/069-gang-beasts | done | duet-069 | 2026-12-31 | Steam 285900; began: writing; written 31.12.: 1,998 reviews and 66 Steam posts read whole, 61 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, figures of 08 and 09 counted again; next: check round 2; check 2: 8 gaps (second repair); check 2: 8 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 61 pictures, web pages not reachable; open points in _work/notes.md; done |
 | 070 | Human: Fall Flat | games/070-human-fall-flat | done | duet-070-c3 | 2026-12-31 | Steam 477160; began: writing; written 31.12.: 1,985 reviews read, 79 pictures (web pages not reachable); next: check round 1; check 1: 6 gaps; check 1: 6 gaps, all mended, 86 pictures; next: check round 2; check 2: 4 gaps (second repair); check 2: 4 gaps, all mended; next: check round 3; check 3: PASS, 9 small corrections put in; 86 pictures, no web pages, open points in _work/notes.md; done |

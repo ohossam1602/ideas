@@ -17,10 +17,25 @@ There are only five: **walk, take or put down, chop or throw or use, dash, emote
 
 That chopping and throwing share a button is the source of a thousand jokes and errors: somebody wants to go on chopping, catches a flying steak and throws it straight back, ten times (P520). N962 and N544 want separate buttons.
 
+## Buttons and keys side by side
+
+The first setting, before anybody changes it. Pad signs are those of the Xbox.
+
+| Action in the kitchen | Pad | Keyboard | How we know |
+|---|---|---|---|
+| Walk | stick or cross pad | W A S D | P69, P151; P231 |
+| Take, put down | **A** | **space** | the sign A stands over the extinguisher (`018`, `037`); N564 wears out the space key and still cannot get the food into the fryer, N804 likewise gets no answer from it (translated in our words) |
+| Chop, wash, throw, use | **X** (conclusion) | **Ctrl** | N901 has a crooked little finger from pressing Ctrl; P18 reached for the switch key and hit throw instead, and Ctrl lies right below Shift (both translated in our words) |
+| Dash | **B** (conclusion) | **Left Alt** (conclusion) | P18 meant the dash and hit the Windows key; P742 says the same of throw and dash together. Beside the Windows key lie Ctrl and Left Alt, and Ctrl is the throw |
+| Emote | **Y** | **E** | the same pair on the result page (`017`, `016`) and for inviting in the menu (`002`, `004`) |
+| Switch cook | **RB** | **Shift** | P574; P98 |
+
+**Where the conclusions come from.** The bar at the foot of the result page shows the same four commands in both forms: A, X, Y, B with a pad (`040`, ?id=3716617762) and space, Ctrl, E, Left Alt with keys (`016`, `039`). So X goes with Ctrl and B with Left Alt. No picture or review names X or B in the kitchen outright, and the pairs do not hold on every screen: on the map the mode button is Y on the pad (`056`) but Ctrl on the keyboard (`014`), and in the menu the partner of B is Esc (`002`, `004`).
+
 ## Controller
 
 - **Best way to play**, by far the most common advice (P1, P30, P98, P433, P598, P874, P917). Reason: throwing in any direction.
-- Seen in the pictures (Xbox signs): A accept, take; B back; Y invite, or change the mode on the map; X most likely chop and throw (guess). On the result page A goes on, X shows the players, Y is the emote and B plays again (`017`, `040`). RB switches the cook (P574).
+- **In the kitchen:** A take and put down, X chop and throw, B dash, Y emote, RB switch cook (table above; X and B are conclusions). **In the menus:** A accepts, B goes back, Y invites (`002`) or changes the mode on the map (`056`). **On the result page** A goes on, X shows the players, Y is the emote and B plays again (`040`).
 - **Cross pad or stick?** P151 and P353 prefer the cross pad for speed. With the stick you don't walk quite straight, which is deadly on narrow planks without a rail (P98, P349).
 - **Two on one controller:** each takes one half: one stick and the buttons of that side (P76, P98, P223: "would not recommend"; P693, P735).
 - **Shown signs are always Xbox signs**, also with a PlayStation pad (N836).
@@ -32,17 +47,18 @@ That chopping and throwing share a button is the source of a thousand jokes and 
 
 | Key | Use | Source |
 |---|---|---|
-| W A S D | walk | P231, P98 |
-| Space | accept; continue | `001`, `017`, `039` |
-| E | emote (result page); invite friends (menu) | `039`, menu pictures that we looked at |
-| Ctrl | mode on the map; view players | `014`, `039` |
-| Left Alt | restart (result page) | `039` |
+| W A S D | walk | P231 |
+| Space | take and put down; accept; continue | N564, N804; `001`, `004`, `016`, `039` |
+| Ctrl | chop, wash, throw, use; mode on the map; view players | N901, P18; `014`, `039` |
+| Left Alt | dash (conclusion, see the table above); restart on the result page | P18, P742; `039` |
+| E | emote; invite friends (menu) | `004`, `016`, `039` |
+| Esc | leave the menu | `004` |
 | Space at the title | must be pressed to get in; a player with a broken space key could not start the game (N658) | N658 |
-| Shift | switch cook, or dash | P98 |
+| Shift | switch cook; P98 advises to put the dash on it when several play | P98 |
 
 - **At the start (August 2018) keys could not be changed** and the old layout with arrows, Ctrl and space was gone (N2, N11, N29). Since **4 September 2018** they can: Settings, Controls, choose player 1 or split keyboard (News). Some keys stay barred.
 - P231 writes in 2020 that keys cannot be changed: wrong by then; P25, P34 and P232 confirm the change.
-- **Good layouts by players:** left mouse button to take, right one to chop and throw, Shift to dash (P98); F to throw and J to dash, because the default lies beside the Windows key and one hits it in the heat (P742).
+- **Good layouts by players:** left mouse button to take, right one to chop and throw, Shift to dash, or E for the dash when playing alone, because Shift switches the cook (P98); F to throw and J to dash, because the first setting lies beside the Windows key and one hits it in the heat (P742; it happened to P18).
 - **In May 2023 an update broke mouse buttons and some keys** (N569, N570); it was taken back one day later (News 2023-05-31).
 - Keyboard walks in eight directions. That is worse for throwing at a small angle but better on straight belts and planks (P98, P349, P965: no help with aiming on keys).
 - Views: "This is *not* keyboard friendly." (N44); N197, N244, N275, P69, P917 agree. P349 played 2,000 hours mainly on keys.
@@ -53,7 +69,7 @@ One keyboard for two: left half and right half. Rules found by players:
 
 - The person on the keyboard must be **player 1** (P75).
 - No more than two on one keyboard. For four at one computer you need at least one pad (P98).
-- Right Alt and right Ctrl are other keys on Korean and some other keyboards; P36 explains how to change the layout in Windows.
+- The right half works with right Ctrl and right Alt (P25, P36), most likely for the same two actions as Ctrl and Left Alt on the left (guess). On Korean and some other keyboards these are other keys; P36 explains how to change the layout in Windows.
 - Online each player needs a controller or keyboard of their own (makers' answer to N86, 29 December 2018).
 
 ## Changing between devices
@@ -94,7 +110,7 @@ You cannot change from pad to keys and back in the middle; N859 and N971 name it
 | Place | What | Note |
 |---|---|---|
 | Top left | tickets, oldest on the left, up to five | dish big, ingredients below, tool sign below that; time bar in three parts above |
-| Bottom left | coins; under it the tip factor and its bar | coin burns at four times |
+| Bottom left | coins; under it the tip factor for the next dish and its bar | coin burns at four times |
 | Bottom right | clock with hourglass and bar | green, yellow, orange, red |
 | Over tools | round food signs, white plus signs for empty places | many at once can cover other things (`031`) |
 | Over tools | green bar; red triangle; black flame sign | |
