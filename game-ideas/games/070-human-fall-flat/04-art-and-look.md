@@ -38,7 +38,7 @@ Low-poly without outlines: big simple bodies, flat single-colour faces, hardly a
 
 | Level | Ground | Strong colour |
 |---|---|---|
-| Mansion | white, as a player tells it (N802); no picture of ours shows it | not known |
+| Mansion | white, as a player tells it (N802); very probably seen in `077-split-screen-two-players.jpg` (judged by eye) | not known |
 | Carry | beige and grey | red gates, green plate (`003-…`) |
 | Mountain | sand brown | hardly any: grey-blue sky, one bare tree (`080-…`) |
 | Demolition | sand and concrete | yellow machines, red cable (`004-…`, `005-…`) |

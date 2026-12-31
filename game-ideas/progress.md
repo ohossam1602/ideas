@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 2 waiting, 1 researching, 8 checking, 16 repairing, 41 done, 0 stuck (2026-12-31 22:46)
+**Now:** 2 waiting, 1 researching, 7 checking, 16 repairing, 42 done, 0 stuck (2026-12-31 22:47)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -79,7 +79,7 @@
 | 067 | Overcooked! 2 | games/067-overcooked-2 | waiting |  | 2026-12-25 | Steam 728880 |
 | 068 | Among Us | games/068-among-us | removed |  | 2026-12-25 | Steam 945360; taken off the list by the owner 2026-12-26 |
 | 069 | Gang Beasts | games/069-gang-beasts | repairing | duet-069 | 2026-12-31 | Steam 285900; began: writing; written 31.12.: 1,998 reviews and 66 Steam posts read whole, 61 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, figures of 08 and 09 counted again; next: check round 2; check 2: 8 gaps (second repair) |
-| 070 | Human: Fall Flat | games/070-human-fall-flat | checking | duet-070-r2 | 2026-12-31 | Steam 477160; began: writing; written 31.12.: 1,985 reviews read, 79 pictures (web pages not reachable); next: check round 1; check 1: 6 gaps; check 1: 6 gaps, all mended, 86 pictures; next: check round 2; check 2: 4 gaps (second repair); check 2: 4 gaps, all mended; next: check round 3 |
+| 070 | Human: Fall Flat | games/070-human-fall-flat | done | duet-070-c3 | 2026-12-31 | Steam 477160; began: writing; written 31.12.: 1,985 reviews read, 79 pictures (web pages not reachable); next: check round 1; check 1: 6 gaps; check 1: 6 gaps, all mended, 86 pictures; next: check round 2; check 2: 4 gaps (second repair); check 2: 4 gaps, all mended; next: check round 3; check 3: PASS, 9 small corrections put in; 86 pictures, no web pages, open points in _work/notes.md; done |
 | 071 | Moving Out | games/071-moving-out | removed |  | 2026-12-25 | Steam 996770; taken off the list by the owner 2026-12-26 |
 | 072 | Fall Guys | games/072-fall-guys | removed |  | 2026-12-25 | Steam 1097150; taken off the list by the owner 2026-12-26 |
 | 073 | Peak | games/073-peak | done | duet-073 | 2026-12-31 | Steam 3527290; began: writing; written 30.12.: 2,194 reviews and 100 Steam posts read whole, 53 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, hand counts of 09 made again; next: check round 2; check 2: 6 gaps (second repair); check 2: 6 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 53 pictures, web pages not reachable; open points in _work/notes.md; done |

@@ -67,7 +67,7 @@ Plain white letters on a picture of the white platform in the clouds (`076-edit-
 |---|---|
 | Local | two on one screen, picture always split. With keyboard and pad the second player is often not recognised, or the keyboard goes dead when a pad joins (N441, N654, N817, N826, N868); two pads can fail too (N681, N924) |
 | Host | the strongest line should host. Far players slide and jump late (N286, N770, P780) |
-| Room list | moving the mouse over a room may start to download its Workshop level, from 2019 to 2026 (N274, N395, P954): one disk went from 3 to 53 GB (N395) |
+| Room list | moving the mouse over a room may start to download its Workshop level, from 2019 to 2026 (N274, N379, N548, P954); one player's disk use grew from 3 to 53 GB in six hours of play (N395, who doesn't name the cause) |
 | Kicking | through the menu or by a chat command (N213); it failed against one intruder who had joined an invite-only room (N213) |
 | Strangers | open is the usual setting that people forget; "forget to change the settings to private" (P683) |
 | Linux | Steam installs the old Linux version by itself; it can't join others (N894, N900, N945, N964). Set Steam's Proton layer for the game first, then the current version is loaded (N900, N962) |

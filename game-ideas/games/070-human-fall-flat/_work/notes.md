@@ -62,6 +62,7 @@
 - Remote Play Together: only host needs the game.
 
 ## Problems and blockers
+- **State at the end (2026-12-31): done.** Check 1: 6 gaps, check 2: 4 gaps, all mended; check 3: PASS, 4 exact corrections and 5 small additions put in by the lead (picture 077 is very probably Mansion; levels 2, 3 and 22 confirmed by page titles). No website could be opened from this computer. Open: what happens in Steam, Thermal, Factory and Golf and who made Factory, Golf and City; the makers' posts before February 2021; about 115 of 155 achievements; PlayStation and phone controls; the option menus; the age rating; press reviews; whether the living room of pictures 001 and 002 is Demolition.
 - news.md begins only 2021-02-11: the posts for 2016 to 2020 (multiplayer, workshop, Dark, Steam, Ice, Thermal, Factory, Golf, City...) are not saved.
 - achievements.md holds only 26 of 155 names.
 
