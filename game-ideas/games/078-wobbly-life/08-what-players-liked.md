@@ -188,9 +188,9 @@ No press review could be opened, so this file holds players only.
 | Delay for guests online | 23 |
 | Luck with artifacts and fish | 20 |
 | Too short clocks | 11 |
-| Only four players | 11 |
+| Only four players | 12 |
 | A chat is missing | 10 |
-| No crossplay (before August 2026) | 9 |
+| No crossplay (before 27 August 2026) | 11 |
 | Crossplay that fails or shuts out (since then) | 3 (P961, P968, P970) |
 | No bag, no direct way to the bank | 6 |
 | Motion sickness | 4 |

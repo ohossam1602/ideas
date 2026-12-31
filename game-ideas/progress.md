@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 4 waiting, 1 researching, 8 checking, 16 repairing, 39 done, 0 stuck (2026-12-31 21:42)
+**Now:** 4 waiting, 1 researching, 7 checking, 16 repairing, 40 done, 0 stuck (2026-12-31 21:48)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -87,7 +87,7 @@
 | 075 | Only Up! | games/075-only-up | removed |  | 2026-12-25 | Steam 2381590; taken off the list by the owner 2026-12-26 |
 | 076 | A Difficult Game About Climbing | games/076-a-difficult-game-about-climbing | removed |  | 2026-12-25 | Steam 2497920; taken off the list by the owner 2026-12-26 |
 | 077 | Party Animals | games/077-party-animals | removed |  | 2026-12-25 | Steam 1260320; taken off the list by the owner 2026-12-26 |
-| 078 | Wobbly Life | games/078-wobbly-life | checking | duet-078-r2 | 2026-12-30 | Steam 1211020; began: writing; written 30.12.: 1,859 reviews read, 59 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2; check 2: 8 gaps (second repair); check 2: 8 gaps, all mended; next: check round 3 |
+| 078 | Wobbly Life | games/078-wobbly-life | done | duet-078-c3 | 2026-12-31 | Steam 1211020; began: writing; written 30.12.: 1,859 reviews read, 59 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2; check 2: 8 gaps (second repair); check 2: 8 gaps, all mended; next: check round 3; check 3: PASS, 6 small corrections put in; 59 pictures, no web pages, open points in _work/notes.md; done |
 | 079 | Totally Accurate Battle Simulator (TABS) | games/079-totally-accurate-battle-simulator-tabs | done | duet-079 | 2026-12-30 | Steam 508440; began: writing; written 30.12.: 1,998 reviews and 110 Steam posts read whole, 59 pictures (web pages not reachable); next: check round 1; check 1: 15 gaps; check 1: 15 gaps, all mended, the counts of 09 made again over all negative reviews; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 59 pictures, web pages not reachable; open points in _work/notes.md; done |
 | 080 | Pummel Party | games/080-pummel-party | done | duet-080 | 2026-12-30 | Steam 880940; began: writing; written 30.12.: 1,996 reviews and 45 Steam posts read whole, 38 pictures (web pages not reachable); next: check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended, all 421 cited reviews tested; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 38 pictures, web pages not reachable; open points in _work/notes.md; done |
 | 081 | It Takes Two | games/081-it-takes-two | done | duet-081-c3 | 2026-12-30 | Steam 1426210; began: writing; written 30.12.: 1,994 reviews read, 59 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2; check 2: 8 gaps (second repair); check 2: 8 gaps, all mended; next: check round 3; check 3: PASS, 6 small corrections put in; 59 pictures, no web pages, open points in _work/notes.md; done |

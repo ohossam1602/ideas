@@ -25,8 +25,8 @@
 | 15 | Space | 12 (1 %) | - | new |
 | 16 | Slow updates, long early access | 12 (1 %) | - | - |
 | 17 | Security of players' maps | 3 | - | two of them in November and December 2026 |
-| 18 | No play between machines; since August 2026 it does not work reliably | 10 before, 5 since | 9 before, 3 since | possible since August 2026, not reliable |
-| 19 | Only four players, no chat | in others | 11 and 10 | - |
+| 18 | No play between machines; since August 2026 it does not work reliably | 10 before, 5 since | 11 before, 3 since | possible since August 2026, not reliable |
+| 19 | Only four players, no chat | in others | 12 and 10 | - |
 | 20 | Achievements did not count | 6 | - | August to November 2026, mended |
 
 (Point 6 stands higher than its number, because it shuts people out completely and the makers said already in 2021 that they would look into it.) No press review could be opened, so this file holds players only.
@@ -177,7 +177,7 @@
 
 ### 18. No play between machines, and since August 2026 not a reliable one
 
-**How often.** Missed by 10 of 861 and 9 of 998, all before August 2026. Since it came, five negative writers (N795, N803, N804, N807, N828) and three positive ones (P961, P968, P970) report trouble with it; five positive ones are glad of it (P950, P952, P956, P960, P996).
+**How often.** Missed by 10 of 861 and 11 of 998, all before version 1.1 (27 August 2026). Since it came, five negative writers (N795, N803, N804, N807, N828) and three positive ones (P961, P968, P970) report trouble with it; five positive ones are glad of it (P950, P952, P956, P960, P996).
 **What exactly.** First cousins on console and PC could not meet. Since 1.1 (27 August 2026) they can, with a code; phones stay among themselves. It does not work reliably: it is "broken half the time" (N807, 26 September); for N828 (30 October) it does not work at all, although it was the way in which this couple mainly wanted to play; N803 and P968 tell of crashes, P961 of many faults with a friend on a console; N804 asks why only the Japanese version cannot do it; P970 (8 October) no longer gets into open games without a code. When Nintendo had not yet passed version 1.2, Switch and PC were parted again (N795).
 **Why:** Families own mixed machines. Why it fails: not told by the makers; versions of different age are one cause (N795).
 **Voices.** "I got the game to play with my friend on Xbox, cant play with him since there is no crossplay." (N509).
@@ -185,7 +185,7 @@
 
 ### 19. Only four players, no chat
 
-**How often.** Among positive writers 11 want more places and 10 a chat; five praise the missing chat.
+**How often.** Among positive writers 12 want more places and 10 a chat; five praise the missing chat.
 **What exactly.** Families of five, groups of six.
 **Why:** The market of parties has grown to eight and more (guess); some use a mod for eight (P847).
 **Voices.** "only wish i could play with more people than 4." (P414, +217).

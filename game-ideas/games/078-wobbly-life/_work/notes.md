@@ -28,6 +28,7 @@
 - Full release was postponed: 2021-07-01 (one more year), 2022-03-07 (before summer 2023), in fact Sept 2025.
 
 ## Problems and blockers
+- **State at the end (2026-12-31): done.** Check 1: 12 gaps, check 2: 8 gaps, all mended; check 3: PASS, its six rows put in. No outside page could be opened, and the saved news posts are cut at about 4,000 characters. Whoever works with open web access can settle: 42 achievement names, pay per job, prices of vehicles, houses and pets, the steps of several missions (above all space and its last one), names of museum pieces and fish, the full key list, first day on Xbox and PlayStation, whether the first Switch has the space area, whether the game has a report button, whether the bank can be robbed, what the small figure in picture 059 means, critics' scores, sales, age rating and composer.
 - N859 holds an unproven accusation against real people. The manual tells only the lesson from it (young players need protection from strangers in outside chat groups); the wording was taken out of checks/078-2.md and our own helper files. The collected raw reviews (`_work/reviews/`) were left as they were.
 - achievements.md is cut at 26 of 68 names.
 - news.md texts are cut at about 4,000 signs each.
