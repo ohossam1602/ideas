@@ -26,7 +26,7 @@ Working picture for this file: an own comedy about a clumsy helper with one hand
 | Borrowed brands | The best secret of this game belongs to somebody else (08-9) |
 | Total loss of a dropped thing | 09-8 |
 | Chance as judge of a timed task | 09-16 |
-| Settings that only the clumsy hand can press | 09-12 |
+| Settings that only the clumsy hand can press | 09-22 |
 | The same list of operations four times | 09-10 |
 
 ## Improvements
@@ -112,7 +112,7 @@ Between jobs the patient tells one sentence more about himself; the notes on the
 | Pad | From the first day; triggers are thumb and finger, tilt turns the wrist where the pad can |
 | Physics | The same steps per second at any picture rate, so that settings change nothing (09-16) |
 | Screens | Window, two screens, wide screens and small hand-held PCs tested (09-13) |
-| Settings | An ordinary list, reachable at any time, also during a job |
+| Settings | An ordinary list, reachable at any time, also during a job (09-22) |
 | VR | Only as a full, own mode, or not at all; the shop label says which (09-9) |
 
 ## Fresh ideas

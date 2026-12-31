@@ -27,7 +27,7 @@
 
 - **Choice:** ten equal periods between the first review and today, the most helpful ones of each. So long and funny reviews are over-represented, and shares here are shares of this sample and not of all buyers.
 - **Reading:** all 2,091 were read whole, one after the other, in their full text and not in the shortened portions. Other languages were read directly; translations are marked.
-- **Counting:** each review got marks for its points while it was read. Afterwards wide word lists in several languages looked for reviews that lacked a mark; every hit was read and 139 marks were added. All counts in 08 and 09 come from these marks. The marks stand in `_work/tags.txt`, the review numbers for each mark in `_work/counts.md`.
+- **Counting:** each review got marks for its points while it was read. Afterwards wide word lists in several languages looked for reviews that lacked a mark; every hit was read and 139 marks were added; the first repair added three more (P316, P583, P607). All counts in 08 and 09 come from these marks. The marks stand in `_work/tags.txt`, the review numbers for each mark in `_work/counts.md`.
 - **Limits:** one reader set the marks; another might differ by some percent, most of all for "humour" (jokes that only play with the game were counted) and "price".
 - **Numbers:** N1 to N995 are bad and P1 to P1096 good reviews, sorted by date. Names of reviewers were not kept.
 
@@ -50,13 +50,17 @@
 | 09-13 faults, slow | B, L | 30, 18 | 12, 5 | crash, freeze, вылет, abstürz, error, resolution, progress, save, cloud, прогресс, сохран, 存档, lag, fps |
 | 09-14 no simulator | R | 29 | 1 | read by eye |
 | 09-15 needle, dizzy | Z | 26 | 5 | needle, syringe, dizzy, nause, motion sick, headache, шприц, укол, 晕, 暈, trip |
-| 09-16 achievements | A | 21 | 16 | achiev, ачив, достиж, conquista, logro, 成就, erfolg |
+| 09-16 achievements | A | 21 | 18 | achiev, ачив, достиж, conquista, logro, 成就, erfolg |
 | 09-17 maker | s | 21 | - | worlds adrift, sequel, epic, company |
 | 09-18 politics | O | 14 | 3 | trump, politic |
 | 09-19 add-on | D (liked: D+) | 5 | 12 (10) | anniversary, A&E, DLC |
 | 09-20 locked | K | 9 | 3 | unlock, next level |
-| 09-21 together | M | 6 | 8 | co-op, multiplayer, кооп, 联机, two players |
+| 09-21 together | M | 6 | 9 | co-op, multiplayer, кооп, 联机, two players |
 | 09-21 language | counted by words | 8 | 2 | 中文, 汉化, 日本語, türkçe, 한국어, русский язык, chinese, idioma |
+| 09-21 music, too much or too few pieces | u, for good reviews by words | 5 | 4 (P68, P158, P453, P898) | music, soundtrack, BGM, музык, 音乐, música, müzik with annoy, loop, repeat, turn off, mute, only one |
+| 09-22 settings | by words, read | 7 | 2 | setting, options, настройк, 设置, ayar, einstellung, opciones, configura, ustawie, paramètre, opzioni; the numbers stand in 09-22 |
+| 02 the million-dollar bill | by words, read | 4 | 10 | small loan, million, 1,000,000, 100w, trump achievement, достижение с Трампом; the numbers stand in 02 |
+| 01 left or right hand | by words, read | - | - | left hand, left arm, левая рука, 左手, main gauche, mano izquierda; left: N52 P23 P31 P39 P126 P154 P156 P272 P314 P344 P394 P471 P507 P769 P909 P993 P1024; right: P102 P190 N448 |
 | 08-1 humour | h | - | 858 | read by eye |
 | 08-2 learnable | c | - | 320 | read by eye |
 | 08-3 places | v | - | 96 | ambulan, скор, 救护, corridor, location, environment, places, space |
@@ -76,11 +80,11 @@
 | 08-17 desk | u | - | 28 | menu, reception, desk, меню, office |
 | Praise inside bad reviews | x | 263 | - | read by eye |
 
-Similar games in 10 were counted by name (word hits, each read). Hours at the time of writing come from Steam's own field.
+Similar games in 10 were counted by name (word hits, each read). I am Bread, 26: N206 N220 N245 N249 N309 N391 N416 N519 N533 N557 N723 N828, P186 P295 P314 P345 P360 P364 P402 P441 P467 P479 P525 P596 P638 P910. Operation, 8: N14 N18 N96 N132 N358 N542 N729 P800. Hours at the time of writing come from Steam's own field.
 
 ## Seen only as search results, page not opened
 
-Twelve searches on 1 January 2027. Only titles and addresses were seen; the text uses them only where it says so.
+Twelve searches on 1 January 2027, three more in the first repair on the same day (the last three rows). Only titles and addresses were seen; the text uses them only where it says so.
 
 | Search | Address | What the title says |
 |---|---|---|
@@ -96,17 +100,22 @@ Twelve searches on 1 January 2027. Only titles and addresses were seen; the text
 | Switch, VR | nintendolife.com; trustedreviews.com; metacritic.com; godisageek.com | Reviews of CPR and Experience Reality |
 | Achievements | gamepretty.com; exophase.com | Help for "A Small Loan From My Father"; lists of other versions |
 | Music | blackheron.bandcamp.com; lightintheattic.net; vgmdb.net (103353) | Soundtrack by Black Heron |
+| iPad version | engadget.com/2014/03/12 and its page for the tag surgeon-simulator-touch; thesixthaxis.com; gamespark.jp/article/2014/05/07; pocketgamer.com; toucharcade.com/2014/05/30 | "Surgeon Simulator Touch" on iPad from 12 or 13 March 2014; a large update with twelve languages and the alien in May 2014 |
+| BAFTA | bafta.org (nominations 2014, category strategy and simulation); dualshockers.com | Papers, Please won that category in 2014; no title names Surgeon Simulator |
+| Achievement list | exophase.com/game/surgeon-simulator-2013-steam/achievements; cheatcc.com | A list exists; no name seen |
 
 ## What could not be found, and where it was looked for
 
 | Missing | Looked in |
 |---|---|
-| Names of 97 achievements | The saved Steam page shows 26 |
+| Names of 97 achievements | The saved Steam page shows 26; reviews give some more names (see 02) |
 | Age rating | Store file, reviews, search titles |
 | Second code of the alien operation in words | Reviews (all languages), news; picture 043 shows 4948 |
-| Names of the six alien organs | Reviews; one title names "Robbaloraz" |
+| Names of the six alien organs | Reviews: only one, "Robbaloraz" (P31, also a page title); the other five not found |
 | Exact limits of the grades | Reviews and news; three result cards in the pictures give examples |
 | Full text of notes, letters and hint disks | Reviews, pictures (one note readable in part) |
+| The end of the story and the credits | Reviews in all languages (credits, ending, титры, エンディング, 结局 and so on): only P901 names credits |
+| What the cassette "Nigel's Research" shows | Reviews, news; seen only as a label in picture 012 |
 | Picture of the corridor, the settings, the whole desk | 79 candidate pictures |
 | Prices of the add-on at its start | News; reviews name sale prices only |
 | Words of the press | No page could be opened |

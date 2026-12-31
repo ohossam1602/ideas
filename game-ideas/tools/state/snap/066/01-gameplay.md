@@ -19,31 +19,33 @@
 | Win | The new organ lies in its place and the old one is cut loose. Everything else may lie on the floor. Nothing is sewn | P126, P577, N518 |
 | Lose | Blood at 0 ml | N518, P178 |
 | Blood at the start | 5,600 ml, in every operation seen | N518, pictures 002, 014 |
+| Time | No clock ends an operation: only the blood does. Time counts for grade and achievements. Successful and long tries stand side by side: 1:23 (picture 040), 12:29 and still going (picture 032) | P126, P178, N44 |
 | Damage | A hit takes a fixed amount at once, or starts a wound that loses so many ml each second. Both numbers stand on the display | N518, picture 037 |
 | Barely alive counts | 1 ml left is a success with grade D | picture 041 |
 | Grade | D to A++, from blood left and time; nothing else counts | P126, P186 |
 | Order | Loose organs that belong out must go out before the new one counts (N404). But an old heart may stay beside the new one if it is cut loose (P577) | |
 | Two organs | Both kidneys must lie the right way round, at the same time | P605, N453 |
-| Dropped things | What falls on the floor or slides out of reach is gone. If it was the new organ, only a restart helps. What falls into the body does no harm to the win: watch, scissors and a cup may stay inside | N129, N435, P243, P153, P269 |
+| Dropped things | What falls on the floor or slides out of reach is gone. If it was the new organ, only a restart helps, and so it is with the one tool that frees the kidneys (N220). What falls into the body does no harm to the win: watch, scissors and a cup may stay inside | N129, N435, P243, P153, P269 |
 | Restart | Any operation can be started again at any time without loss | P490, N915 |
-| Saving | Between operations only: opened places, grades and records | N742, P188, picture 012 |
+| Saving | Between operations: opened places, grades and records. No review names a way to save within an operation | N742, P188, picture 012 |
 | Options | Can't be opened during an operation | N243 |
 
 ## The hand
 
 - Mouse = arm over the table. Left button held = the whole arm goes down; let go and it springs up. Right button held = the wrist turns and tilts (N134, N19, P158). The full key list is in `07-controls-and-interface.md`.
 - A, W, E, R and space bend the five fingers. A finger stays bent only while its key is held (N134).
-- There is no middle height: the hand is up or down (N219, N72). Players miss a sideways turn of the wrist (N147, N294).
+- The hand has no key for a middle height: it is up or down (N219, N72). Only by quickly pressing and letting go of the left button can it roughly be kept at a height (N134). Players miss a sideways turn of the wrist (N147, N294).
+- Nigel uses his left hand at the start: 17 reviews describe it so (for example P23, P126, P156, P507, P909, P993), three speak of a right one (P102, P190, N448). The other can be chosen (P605, picture 015).
 - Thumb and first finger are enough to hold almost everything (P327, P605). With five fingers the order of the keys matters, or two fingers don't close on the thing (N439).
 - The hand grabs by touch, not by aim: "you grab the thing near the thing you wanted to grab" (N993).
-- The arm is a solid thing. It sticks under the bed rail, in the ribs or in the table (N6, N32, N230, picture 035).
+- The arm is a solid thing. It sticks under the rail of the tool table, in the ribs or in the table (N6, N32, N230, picture 035).
 - The wrist watch comes off sooner or later and lands in the patient (P20, N147, picture 053).
 
 ## The needles
 
 | Needle | On the patient | In your own hand |
 |---|---|---|
-| Green | Stops the bleeding, can be put in anywhere (N473, P507) | The picture swims and distorts; working on becomes very hard (N8, N828, P712) |
+| Green | Stops the bleeding, can be put in anywhere (N473, P507); sometimes 1 ml/s stays (P507) | The picture swims and distorts; working on becomes very hard (N8, N828, P712) |
 | Blue | Makes the bleeding faster (P340, P460, P507) | Ends the swimming picture (P507, P515, P528) |
 | Pink with a golden tip, only in the Trump operation | Raises the blood flow (P252) | Shrinks your hand to a baby's hand (P252) |
 
@@ -62,12 +64,12 @@
 
 | Operation | How players do it | Typical trap |
 |---|---|---|
-| Heart | Break the ribs or saw along their edge (P464); tear out both lungs; cut the gullet; cut the two big vessels; take the old heart out, throw the new one in (P126, P153) | Losing the new heart; hand stuck in the ribs (N69) |
+| Heart | Break the ribs or saw along their edge (P464); tear out both lungs; cut the gullet at its upper and lower end (N762); cut the two big vessels; take the old heart out, throw the new one in (P126, P153) | Exactly this cut of the gullet: one player lost more than ten times before looking it up (N762). Losing the new heart; hand stuck in the ribs (N69); a loose end of gullet or stomach lying where the heart must go (N708) |
 | Two kidneys | No ribs to break (P464). Cut large and small bowel at two red spots each, and stomach from gullet and bowel (P507). The curved scalpel frees a kidney at a touch and without loss (P605). Lift the kidneys with a spoon (P507, P209, picture 032) | The left kidney is hard to get out (N453, P209); left and right mixed up (P605) |
 | Brain | Hammer with the blunt side along the edge of the skull (P464), or grind it with the axe (P605). Lift the top off, cut the brain stem with the axe (P178, P507) or the curved scalpel (P605), put in the new brain | Drill and laser on the skull cost very much blood (P507, P316) |
-| Eyes (A&E) | Break the goggles with the axe; push scalpel or pencil into the eye, pull; hit the socket; cut the nerve; put new eyes in (P515, P605). The pencil costs no blood (P605) | The tool goes in only when it wants (N210, N453). Among the new eyes are glass eyes and billiard balls, which count too (P750, P174) |
-| Teeth (A&E) | Cut the mask at its dark spot; knock the teeth out with the small hammer or a dental tool; take new ones from a flip-top box with tweezers (P515, P750) | The head jerks wildly (P316); tweezers pick up or don't, by chance (N453) |
-| The Heavy (Team Fortress 2) | See `02-content.md`: open the fridge, break ribs, put the three-spiked device on the heart, charge it with the beam, put it in | The fridge door (N6, N187, N260) |
+| Eyes (A&E) | Break the goggles with the axe; push scalpel or pencil into the eye, pull; hit the socket; cut the nerve; put new eyes in (P515, P605). The pencil costs no blood (P605). Others lever the eye out with the spoon (P259, P230) or knock it out with the pen pot (P214) | The tool goes in only when it wants (N210, N453). Among the new eyes are glass eyes and billiard balls, which count too (P750, P174) |
+| Teeth (A&E) | Cut the mask at its dark spot; knock the teeth out with the small hammer or a dental tool; the laser loses the least blood (P605); take new ones from a flip-top box with tweezers (P515, P750) | The head jerks wildly (P316); tweezers pick up or don't, by chance (N453) |
+| The Heavy (Team Fortress 2) | See `02-content.md`: open the fridge, break ribs, put the three-spiked device on the heart, charge it with the beam, put it in, close the hole with the beam (N158) | The fridge door (N6, N187, N260); the heart can burst while it is charged (P449); at the end the beam must close the hole, which can open again (N158) |
 | Alien | Six unknown organs, each in a glass tube that opens only with a certain tool (N220, P251) | The alien's arm lies in the opening (N413) |
 | Donald Trump (A&E) | Like the heart, with golden tools, no green needle, and a choice of gold or stone heart (P252) | Nothing stops the bleeding as the green needle does (P252) |
 
@@ -76,11 +78,11 @@
 | Place | New rule | Best counter |
 |---|---|---|
 | Theatre | Everything lies ready and stays where it is | - |
-| Corridor (A&E) | The bed rolls; doors bang against it, lights flicker (P254, P577). Carts with random tools stop beside you for about 15 seconds (N453). No laser (P316) | Take the organ or needle as soon as it comes; it may take 40 seconds or never come (P501, N973) |
+| Corridor (A&E) | The bed rolls; doors bang against it, lights flicker (P254, P577). Carts with random tools stop beside you for about 15 seconds (N453). No laser (P316) | Take the organ or needle as soon as it comes; it may take 40 seconds or never come (P501, N973). There is one supply of eyes only, while the teeth stay (P712); fallen tools are not brought again (N210) |
 | Ambulance | Bumps and sudden swerves throw tools and arm about; the back doors open and things fly out (P712, P434, P66) | Throw the loose fire extinguisher away first (P507); be quick (P712). Waiting doesn't help: the car never arrives (P66) |
-| Space | No weight: what is touched once drifts on and pushes other things (N453) | Few, slow movements; organs drift out of their place (N453) |
+| Space | No weight: what is touched once drifts on and pushes other things (N453) | Few, slow movements; organs drift out of their place (N453), behind the bed (P665) or under the chair (P1092); what drifts off the picture came back for one player after more than three minutes (P665), for another never (P993). One lets the running drill fly about to knock a lost organ back (P327) |
 
-Nobody walks about and no nurse helps. Bob sleeps; he gets paler as he loses blood (P1014). Other people are only voices of paper: a secretary who tidies the desk and leaves notes (P576, picture 012), and a driver you never see.
+Nobody walks about and no nurse helps. Bob sleeps; he gets paler as he loses blood (P1014). Other people are only voices of paper: a secretary who tidies the desk (P576), Trisha who leaves a note (picture 012), and a driver you never see.
 
 ## Difficulty
 
@@ -119,8 +121,12 @@ One player gives 15 minutes for the first success (P175). 45.5% of owners have t
 | Tension | The falling number and the faster music | The theme speeds up with Bob's state (P441) |
 | Tension | One organ, no second | It slides towards the edge of the tray |
 | Pride | You feel the hand obey after some hours | "make you feel like a god when you actually get something done" (P317) |
-| Curiosity | Things on the desk that seem to do nothing | Cassette, keypad, black disk |
+| Curiosity | Things on the desk that seem to do nothing | Cassettes, black disk |
 
 ## Playing with others
 
-The Steam version has no mode for two. Players make one: one at the keyboard, one at the mouse (P22, P387, P453), or friends shout advice over a shared screen (P283). The PlayStation 4 and Switch versions have a real mode for two on one machine (P902; news 2018-09-13).
+The Steam version has no mode for two; one buyer complains that a much advertised one was dropped without a word (N390, 2018). Players make one: one at the keyboard, one at the mouse (P22, P387, P453), or friends shout advice over a shared screen (P283). The PlayStation 4 and Switch versions have a real mode for two on one machine (P902; news 2018-09-13); on PlayStation there are two hands (P928).
+
+## What the game does not have
+
+No review, news post or picture shows any of these: sleep, hunger or a calendar; tools that wear out or are repaired; a bag or store room; money to spend; helpers at the table; a choice of difficulty (N151, P834); a way to save in the middle of an operation. Death costs nothing but the try: the same operation can be started again (P490).

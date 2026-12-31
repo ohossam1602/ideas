@@ -82,12 +82,12 @@ White and red ink splashes in the upper corners hold time, blood and loss per se
 | Light | Flat, strong blur, darker room | Softer shadows, reflections, clearer background (P102) |
 | Skin and organs | Rough, brownish | Smoother, wetter |
 | Display | Torn paint at the edge | Separate round splashes |
-| Speed | Ran well on weak computers for some (P101) | Slower even on the lowest setting (P101) |
+| Speed | Ran on high without slowing on a 3.2 GHz i7 with 8 GB (P101) | Slower even on the lowest setting (P101) |
 | Compare | `008-heavy-bottle-old-look.jpg` | `009-heavy-bottle-new-look.jpg` |
 
 ## Performance and technical quality
 
-- Many call it light: "You could run on a potato if you put it on low, honestly" (P490). 18 of 995 bad reviews report it slow, also on strong machines (N349, N746); space costs most, because so many things float (P39).
+- Many call it light: "You could run on a potato if you put it on low, honestly" (P490). 18 of 995 bad reviews report it slow, also on strong machines (N349, N746); space costs most, because so many things float (P39). It "runs terribly" on one player's MacBook (N760). What the store asks for stands in `00-overview.md`.
 - Three quality steps, chosen with the virtual hand; the default is High (P101, P380).
 - Tools pass through hands, tables and ribs: the most visible fault, still reported in 2026 (N993).
 - Screen settings change the physics (N698, N919); a high picture rate of 144 Hz does it no good (P927).

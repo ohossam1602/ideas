@@ -22,10 +22,10 @@ That makes 20, plus three special patients. The maker speaks of "over 20 operati
 | Theatre | Patient in the middle; green trays with tools left and right; heart monitor and clock radio behind; grey boxes for the new organs | All tools ready; the lesson room | 014, 031, 034 |
 | Corridor | A rolling bed; doors bang, lights flicker (P254); carts come and go after about 15 seconds (N453) | Random supply, no laser (P316) | none in the saved material |
 | Ambulance | Narrow, bed along the car, tray with loose things, oxygen bottle, fire extinguisher | Bumps, swerves, open back doors | 018 to 022 |
-| Space | Round station with a great window, the Earth outside, blue light | No weight | 036 to 040 |
+| Space | Station with a great window, the Earth outside, blue light | No weight | 036 to 040 |
 | Alien ship | Dark hall, round lamps, orange planet in a window, organs in glass tubes | Unknown body | 043 to 047 |
 | The Heavy's room | Red and brown, dirty walls, fridge, tool table, beam from above | Foreign look and tools | 002 to 010 |
-| Trump operation | Blue sheet, golden tools, display like television news; sign "Townsvilleland, TX" | Bill in dollars | 048 to 056 |
+| Trump operation | Blue sheet, golden tools, display like television news; place name "Townsvilleland, TX" (051, 053) or "Barnardshire" (048) | Bill in dollars | 048 to 056 |
 
 ### The operations
 
@@ -43,9 +43,10 @@ That makes 20, plus three special patients. The maker speaks of "over 20 operati
 
 - **Way in:** push the cassette marked Team Fortress 2 into the recorder on the desk (N178, P251, picture 011). It is there from the start.
 - **Role:** you are the Medic and replay his film (P251).
-- **Steps the sources give:** break the ribs with bat, hammer or the like; open the fridge at the side; take out the heart; put the grey device with three spikes on a heart from the fridge (P449, P1052, P233); charge it by pulling the lever of the medical gun, whose beam hangs above (N158, pictures 003, 004); put it into the chest. A burst heart (picture 005) has its own achievement.
+- **Steps the sources give:** break the ribs with bat, hammer or the like; open the fridge at the side; take out the heart; put the grey device with three spikes on a heart from the fridge (P449, P1052, P233); charge it by pulling the lever of the medical gun, whose beam hangs above (N158, pictures 003, 004); put it into the chest; at the end the beam must close the hole (N158).
+- **Traps:** the door of the fridge (N6, N187, N260, N805) and hearts that get stuck in it (N800). The heart can burst while it is charged (P449; picture 005 shows a burst heart beside the beam); that has its own achievement. And the hole can open again just before it is closed: one player worked the lever for hours without success (N158). Whoever throws the three-spiked device away finds out too late what it was for (P1052).
 - **Tools:** bat, machete, wrench, butterfly knife, screwdriver, scalpel, pencil (P449, N347, pictures 002, 007).
-- **Jokes:** a dove on the monitor (picture 005), a big sandwich to feed him (010), a brown bottle for his mouth (008, 009). **Not for ours:** the bottle. Replacement: hot soup.
+- **Jokes:** a dove on the monitor, called Archimedes (picture 005; news 2016-04-05), a big sandwich to feed him (010), a brown bottle for his mouth (008, 009). **Not for ours:** the bottle. Replacement: hot soup.
 - **Reward:** a small figure of the Medic on the desk (P251).
 
 ### The alien (secret, 2013)
@@ -60,8 +61,8 @@ That makes 20, plus three special patients. The maker speaks of "over 20 operati
 
 The second code: not found in words. Picture 043, a picture from the store page, shows the capsule with 4948 on its display and loose wires; whether that is the code is not proven. Two players stood before it without help (P483, P544). In A&E the alien can be chosen like any other operation (P316).
 
-- The organs have names nobody can say (P223); they change with every try (N220), and some are named after video makers (N210).
-- Each organ stands in a glass tube that needs one certain tool (N220). The blood is blue (045). The arms are loose and lie in the way (N413) or give you a "high five" (047).
+- The organs have names nobody can say (P223); they change with every try (N220), and some are named after video makers (N210), as are some achievements (N210, P39, P143). One organ is called Robbaloraz (P31).
+- Each organ stands in a glass tube that needs one certain tool (N220), and that tool may float away. The blood is blue (045). The arms are loose and lie in the way (N413) or give you a "high five" (047).
 
 ### Donald Trump (June 2016, only with A&E)
 
@@ -71,13 +72,26 @@ A real politician as patient, made during an election. Described soberly here; f
 |---|---|---|
 | Way in | A gift and a make-up box on the desk; an e-mail address had to be given in the sign-up box of the maker's club | P235; news 2016-06-09 |
 | Task | Heart transplant with a choice: gold or stone | news 2016-06-02, picture 049 |
-| Display | Like a news channel, with a hospital bill that grows with every hit | P252, N210, pictures 049, 053 |
+| Display | Like a news channel, with a hospital bill that grows with every hit, more for harder ones (N210); see "The bill" below | P252, N210, pictures 049, 053 |
 | Tools | Golden axe, golden dental hammer, golden scalpel, laser, steak, model of a tower, gift, make-up | pictures 048, 054, 056; P316; news 2016-06-02 |
 | Needles | No green, no blue one; a pink one with golden tip (P252). The needle in picture 048 has pale blue content and no golden tip, so versions may differ (guess) | |
 | Vodka | Poured into his mouth; it slows the bleeding (P577). **Not for ours:** alcohol as medicine. Replacement: a cold compress | picture 055 |
 | Steak | Rubbing it over the face earns money on the bill | P305; news |
 | Vote | The two hearts were counted: 41% gold, 59% stone | news 2016-11-03 |
 | Result | A letter from the "Townsvilleland Medical Center" with all charges, in the picture 1,002,965 dollars | picture 056 |
+
+**The bill.** It is the rule behind the most complained about achievement, "A Small Loan From My Father" (a bill of a million dollars), which 14 reviews curse (N210, N557, N698, N919, P316, P414, P495, P583, P915, P920, P932, P1003, P1059, P1086).
+
+| Rule or fact | Source |
+|---|---|
+| The harder the blow, the more money | N210 |
+| About 1,000 dollars for each 5.6 ml of blood, so a million costs almost the whole 5,600 ml | P920, own reckoning of a player who wrote a small program for it |
+| That player's way: tear the ribs off in one blow, look at the bill and the blood left, and start again if the blood is too low. The new heart itself costs about 30 ml more | P920 |
+| A run that worked: 1,002,965 dollars, 25.6 ml left, 2:41 minutes, grade D; 932,796.60 of it came from the golden axe | picture 056 |
+| A run that will hardly work: 756,116.90 dollars with only 110 ml left. Blood that merely runs out seems to bring no money (guess) | picture 053 |
+| Screen settings change the result; tools stuck inside the body help | N919, N698, N210 |
+| About 50 tries for one player, nine hours for another, a month for a third | P495, N919, N210 |
+| The makers called it "ALMOST IMPOSSIBLE" and made it a little easier on 9 June 2016; the complaints go on until 2026 | news; P1086 |
 
 ## Tools and things
 
@@ -97,9 +111,9 @@ A real politician as patient, made during an election. Described soberly here; f
 | Throwing star | A joke weapon | P45, P93 |
 | Clamps | On the trays; no use found | P20, picture 022 |
 | Green and blue needle | See `01-gameplay.md` | P507 |
-| Plastic spoon | Lifts kidneys and pushes organs | P507, P577, picture 032 |
+| Plastic spoon | Lifts kidneys, pushes organs, digs out eyes | P507, P577, P259, picture 032 |
 | Pencil and pen | Into the eye without loss (pencil); drawing on paper (pen) | P605, P259 |
-| Beaker, cup | Holds pencils; scoops | P605, P269 |
+| Beaker, cup, pen pot | Holds pencils; scoops; knocks an eye out | P605, P269, P214 |
 | Soda bottle, pill jars, cotton buds, notepad | No task; get in the way or into the body | P622, P153, P178, picture 025 |
 | Clock radio | Shows the real time; can be thrown and used as a hammer; hit it and the station changes to a rap about the surgeon | P750, P353, P39 |
 | Fire extinguisher | Heavy hammer; dangerous when it rolls about | P149, P259, P434 |
@@ -113,21 +127,21 @@ A real politician as patient, made during an election. Described soberly here; f
 | Thing | What it does | Source |
 |---|---|---|
 | Clipboard | List of operations by place, records and stamps; settings on a tab at the left | picture 012, P490 |
-| Computer | Two moving pictures of the controls; plays floppy disks | N791, P490, N44 |
+| Computer | Two moving pictures of the controls, which lie on a floppy disk of their own; a button throws the disk out. Plays the other disks too | N791, P490, P769, N44 |
 | Floppy disks | One after every operation, a short film with the solution; one advertises another game of the maker | P251, N453; news 2014-10-13 |
 | Black disk "???????" | After the last ambulance operation; leads into space | P251 |
-| Recorder and television | Cassettes for the Team Fortress 2 and alien operations | P251, P527 |
+| Recorder and television | Cassettes for the Team Fortress 2 and alien operations. In picture 012 lies a cassette with the label "Nigel's Research"; what it shows: not found | P251, P527, picture 012 |
 | Phone | Rings, can be answered and dialled | P168, P175, achievement list |
 | Pen and pad | Drawing | P259, picture 012 |
 | Radio | Real time and music | P750, P453 |
-| Notes and letters | Little story | P441, picture 012 |
+| Notes and letters | Little story; one readable note, from Trisha, stands in `05-story-and-characters.md` | P441, picture 012 |
 | Glue stick, pills, markers | To play with | pictures 011, 012 |
 | Diploma, Medic figure | Trophies | P251 |
 | Tidy up | Calls the secretary, puts the desk in order | P576, P460 |
 
 ## Achievements
 
-The store counts 123. The saved Steam page gives names and shares for only 26 of them; 97 are missing here.
+The store counts 123 (the saved Steam page has 123 in its head and 122 over its list). The page gives names and shares for only 26 of them; 97 are missing here.
 
 | Name | For | Owners |
 |---|---|---|
@@ -158,9 +172,9 @@ The store counts 123. The saved Steam page gives names and shares for only 26 of
 | The Sound Of Progress My Friend! | Let a heart explode | 8.9% |
 | Heterochromia | Give the patient eyes of two colours | 8.8% |
 
-(Steam, 2026-12-25.) Others that reviews name: a bill of a million dollars ("A Small Loan From My Father", N698, P920); ambulance kidneys in three minutes ("A Surgeon's Merit Is Based On Speed", P996); eyes in the ambulance ("I can see miles... per hour") and a spoon turned by 180 degrees (N210); a dead patient within 15 seconds (P20, P106); bowel round the neck like a scarf (P293, P577); corridor teeth under 2:20 (P225); eyes under two minutes (picture 042); operating while drugged (P74, **not for ours**).
+(Steam, 2026-12-25.) Others that reviews name: a bill of a million dollars ("A Small Loan From My Father", N698, P920); ambulance kidneys in three minutes ("A Surgeon's Merit Is Based On Speed", P996); eyes in the ambulance ("I can see miles... per hour") and a spoon turned by 180 degrees, given already after a small turn (N210); a dead patient within 15 seconds (P20, P106); bowel round the neck like a scarf (P293, P577); corridor teeth under 2:20 (P225); eyes under two minutes, in Russian "Blink and it will pass" (translated), which 1.3% of players have (picture 042); three that a player couldn't get, "Electro-surgeon", "Potion of effectiveness?" and "And they said it was impossible" (P62, translated from Russian; what they ask for: not found); operating while drugged (P74, **not for ours**).
 
-More than half of the list are pairs for each operation: finish it under a time limit, and with little blood lost (P786, P293). Some of the older tasks don't unlock while the Anniversary Edition is switched on; players switch it off for them (N518, P316). Several time limits in the texts are wrong. A developer admitted it in 2016, and in 2019 and 2025 players still found it so (N434, P996).
+About half of the list are three tasks for each operation: finish it under a time limit, with little blood lost, and with A++ (P293, P786). Own reckoning: 20 operations by three make 60 of 123. One player had 41 of them after winning every operation once (P952). Some of the older tasks don't unlock while the Anniversary Edition is switched on; players switch it off for them (N518, P316). Several time limits in the texts are wrong. A developer admitted it in 2016, and in 2019 and 2025 players still found it so (N434, P996).
 
 ## Free and paid additions
 
