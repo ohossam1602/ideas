@@ -29,10 +29,10 @@ Points such as "09-3" lead to the numbered points of 08 and 09. All proposals ar
 A room with a four-letter code that lives all evening. Who drops out returns to the same place without a new invitation; the others play on, a bot holds the seat. Answers 09-1.
 
 ### 2. Own body first
-Own figure answers at once on the own device; the server only decides about holds and falls. Ping shown before joining, the nearest friend as host. Answers 09-4.
+Own figure answers at once on the own device; the server only decides about holds and falls. Ping shown before joining. The device of the friend who sits best in the middle is the host; whoever likes can start a small free server program at home, and the room code finds it by itself, without router settings. If it drops out, the next friend takes over. Answers 09-4 and 09-1.
 
 ### 3. Four clear actions
-Left hand, right hand, jump, "head". Run by pushing the stick fully. Everything can be moved to other keys, and the signs on screen follow. Answers 09-2.
+Left hand, right hand, jump, "head". Run by pushing the stick fully. Everything can be moved to other keys, and the signs on screen follow. The hands still help to aim, but openly: the thing they would take glows for a moment, a person comes before wall and floor, and letting the stick point down is the only way to take the floor. Answers 09-2.
 
 ### 4. A first minute that teaches
 The first fight for a new player is on a mattress stage: grab a sack, lift it, throw it over a rail; signs float over the hands. Afterwards never again. Answers 09-10.
@@ -97,6 +97,9 @@ Who enters together gets one ribbon colour and plays against other pairs; single
 ### 24. Places that tell the danger
 Three signs everywhere: striped edge = falls, lamp = will move, handle = can be held. Rare full collapse, always announced ten seconds before. Answers 09-10, keeps 08-5 (and avoids the quarrel about the wheel in 09).
 
+### 25. Own rules, own places
+Every private room has a page with six sliders: time on the ground, strength of hits, grip, gravity, length of a round, which places come up. A set of rules gets a name and can be sent to friends as a code. Later a box of blocks: floor, wall, rail, one moving part, one danger; a place is built in ten minutes, tried at once, shared by code, and shown to all only after a look by us. The best one of the month joins the game. Answers 09-21, 09-11 and 09-5.
+
 ## On phones
 
 - Two thumbs: left thumb moves; right side has two big half circles, left hand and right hand; hold to grip; swipe up lifts and throws; tap on the head butts.
@@ -112,7 +115,7 @@ Three signs everywhere: striped edge = falls, lamp = will move, handle = can be 
 - Eight pads at one screen, keyboard for two people, phones as extra pads.
 - Mouse buttons are the hands, as players know it; every key can be changed.
 - Remote play for friends without the game from the first day.
-- Workshop for places and rules: 28 reviews of the sample use words for workshop or mods, most of them to ask for it (raw word hits: N 9, P 19).
+- Workshop for places and rules: 14 negative and 21 positive reviews of the sample ask for it or for own rules (09-21, improvement 25).
 - Runs in a window, starts on the screen with the mouse (N928), keeps playing when another window is on top (N731).
 
 ## Fresh ideas

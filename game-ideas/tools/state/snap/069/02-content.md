@@ -8,8 +8,8 @@ Sources: the makers' posts (names and dates of stages, parts, modes), reviews, 6
 |---|---|---|---|
 | Melee | 2 to 8 | everybody against everybody | called "survival" until April 2017 (Steam post, 2017-04-19) |
 | Gang | 2 to 8 in two teams | team brawl, red and blue | local since September 2017. Can deal out 1 against 3 (P318, N641) |
-| Waves | 1 to 4 | together against computer enemies | not on every stage: 4 stages in 2025 (N833), "3-4 out of the 15" in 2023 (N688). Grind (N732), Subway (Steam post, 2024-11-20) and in early builds Roof (N105) are named; the fourth name was not found |
-| Football | two teams | one stage, the alley | clock, goals, golden ball in extra time. Hardly played online (P652, P361) |
+| Waves | 1 to 4 | together against computer enemies | not on every stage: 4 stages in 2025 (N833), "3-4 out of the 15" in 2023 (N688). Grind (N732), Subway (Steam post, 2024-11-20), Incinerator (Steam post, 2017-06-29) and Roof (N105, 2016; still today is a guess) are named |
+| Football | two teams | one stage, the alley | clock, goals, golden ball in extra time; the ball loses air (Steam post, 2023-10-04). Hardly played online (P652, P361) |
 
 Setting of a match: stage chosen or random, number of wins (P968), local or online, public or private. A list of several stages in a row is missed (P583, N594).
 
@@ -25,7 +25,7 @@ Setting of a match: stage chosen or random, number of wins (P968), local or onli
 | Grind | meat factory: grated walkways with railings, toothed rollers left and right and in the middle, pink paste below | squeezed into rollers | escape from the grinder is possible (achievement). Waves stage; hard (N732) | 005 |
 | Gondola | two window cleaners' cradles at a skyscraper, joined by one loose board | falling | ropes can be cut by headbutts (P121); some want the board gone, to jump (N94) | 016, 055 |
 | Trucks | two trucks side by side on a motorway, containers with doors that open | touching the road | road signs come at head height: jump or duck (P652, P318). Trucks shift against each other (Steam post, 2015-06-26). Colours change | 010, 011, 012 |
-| Incinerator | large factory hall, fire pit, conveyor with boxes and barrels, upper room with stairs | fire | conveyor carries bodies; glass breaks. Rounds can drag because the pit is far from the back room (N215). The old one had vents to climb through and a shop-like back room (N177) | 006, 007, 008, 057, 061 |
+| Incinerator | large factory hall, fire pit, conveyor with boxes and barrels, upper room with stairs | fire | conveyor carries bodies; glass breaks. Rounds can drag: with short knock-outs nobody gets a victim to the pit in time (N215). Waves stage since June 2017 (Steam post, 2017-06-29). The old one had vents to climb through and a shop-like back room (N177) | 006, 007, 008, 057, 061 |
 | Wheel | fairground wheel on a pier, cabins like burgers | drowning, falling | burgers and pier fall away with time. Some hate that (N515), others love to break it (P157). Online only since December 2020 | 021, 022 |
 | Subway | underground station with moving trains | hit by a train, going too far into the tunnel | trains pull bodies near them (since September 2015); a traffic cone lies about (N183); lamps on the stairs can be swung on (Steam post, 2017-04-19) | not found |
 | Vents (also called Fans) | round shaft, middle platform, bridges, huge blades | falling into one of the three holes | green light: air blows everybody up; red light: it sucks in (P5). Bridges can collapse (Steam post, 2018-08-09) | 009, 056, 059 |
@@ -40,18 +40,18 @@ Setting of a match: stage chosen or random, number of wins (P968), local or onli
 | Roof (Rooftop) | flat roof with stairs hut, satellite dish, skylight, fan | falling | first Waves stage (2015); red door for enemies; glass breaks | 036 |
 | Alley | fenced back alley with two small goals | nobody gets out | football only | 050, 051 |
 | Lighthouse (February 2018) | round gallery round the lamp, sea below | falling into the sea | glass and joints break; one player finds it without idea (N331) | 025 |
-| Train (August 2018) | roofs of freight wagons along a cliff | falling, swept off | who stands at the front mostly wins (N331) | 026, 027 |
+| Train (August 2018) | tops of shipping containers on a freight train along a cliff | falling, swept off | who stands at the front mostly wins (N331) | 026, 027 |
 | Aquarium (December 2020) | hall "Beef City Aquarium" with a round tank and benches | pulled into the tank | tentacles reach out and grab, more aggressive since June 2024 | 037 to 041 |
 | Trawler (December 2021) | fishing boat at sea | sharks, drowning | boat sinks; sharks jump aboard; two cranes with levers; shark cage that comes off its hook | 042 to 045 |
 | Crane (November 2024) | dock crane with machine house and arm | falling, birds | first machine to sit in and drive; birds dive and carry off | 046 to 049 |
 
-Two reviewers list "Vents" and "Fans" as two stages (P305, P455); the makers say it is one that was renamed (Steam post, 2015-09-23). Some stages lie in the same place: from the trawler one sees the lighthouse (P789, picture 043). Shown but never released: ball pit (N328), gymnasium, TV studio, playset (Steam posts, 2015).
+Two reviewers list "Vents" and "Fans" as two stages (P305, P455); the makers say it is one that was renamed (Steam post, 2015-09-23). Some stages lie in the same place: from the trawler one sees the lighthouse (P789, picture 043). Shown but never released: ball pit (N328), gymnasium, TV studio, playset (Steam posts, 2015). After Crane the makers wrote that they go on with "the next stage" (Steam post, 2024-11-20); none had come by October 2025.
 
 Sizes after a player (P455): small: Ring, Gondola, Trucks, Containers, Buoy, Elevators, Billboard, Blimp; small to middle: Chutes; middle: Grind, Girders; large: Incinerator, Wheel, Subway, Vents, Towers.
 
 ## Moves
 
-See the table in 01-gameplay.md: 17 moves, all available from the start.
+See the table in 01-gameplay.md: 20 moves, all available from the start.
 
 ## Enemies
 
@@ -156,9 +156,13 @@ None of them has to be done on the way, so the shares do not tell how far people
 | 2017-12-12 | 1.0 | full release |
 | 2018-02, 2018-08 | 1.0.4, 1.0.5 | Lighthouse, Train |
 | 2020-12-09 | 1.13 | Aquarium, Unity 2020 |
+| 2021-02-04 | 1.16 | endless loading screen mended, larger zones for "out", "damage reduction timer" 4 seconds instead of 10 |
 | 2021-06 | 1.17 | new matchmaker, pads limited |
 | 2021-12-09 | 1.18 | Trawler |
 | 2023-10-04 | 1.21 | four Asian languages, water, font |
+| 2024-02-14 | 1.21.1 | small patch; the crane stage is announced |
+| 2024-06-13 | 1.23 | Billboard, Aquarium and Waves repaired, tentacles more aggressive |
+| 2024-08-22 | 1.24 | new system for things one can touch: hands no longer reach for the air |
 | 2024-11-20 | 1.25 | Crane, birds |
 | 2025-02, 2025-08 | 1.26, 1.27 | repairs, new glass |
 | 2025-10-07 | 1.28 | security patch, easier backflips |
