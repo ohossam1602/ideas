@@ -129,7 +129,7 @@
 ### 16. Climbing was cut
 
 - **What exactly:** grip runs out in seconds, walls made smooth, walls blocked.
-- **How often:** 35 of 1,000, none since August 2025.
+- **How often:** 35 of 1,000, none since August 2025. 27 of them speak of climbing or clinging to walls, the other 8 only of grabbing (N129, N322, N338, N344, N361, N782, N787, N838).
 - **Why:** the makers wanted to stop hiding on walls online ("modified climbing scheme to limit scope for wall exploits", Steam post, 2018-08-09); sofa players lost their favourite toy.
 - **Quotes:** "Climbing removed: You lose your grip too fast to get anywhere." (N50). "Climbing makes you fall within 5 seconds." (N386).
 - **For a new game:** free climbing in own rooms, a visible grip in public ones.

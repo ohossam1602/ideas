@@ -62,3 +62,5 @@
 - Voice chat: gone, by N599 (2022), N770 (2023), P893 (2025).
 - Counts: second count of January 2027 (first repair): negative half read whole again beside the first marks (long uncited ones mostly 650 to 1,000 characters), positive half by a wider word list only; one reader's judgement (counts.md, 12-sources.md). 09-17 gives 27, not the checker's 24: his four are out, N368, N410, N756 came in.
 - Second repair (check round 2): all 8 gaps and the small things mended, no web search used. No kept picture shows closed eyes. The review N732 holds a telephone number: never quote it whole.
+
+Final state 2026-12-31: third check (checks/069-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.

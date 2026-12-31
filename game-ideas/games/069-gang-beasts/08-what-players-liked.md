@@ -105,7 +105,7 @@
 ### 13. Climbing and breaking things
 
 - **What exactly:** going where one should not, headbutting cables, glass, railings.
-- **How often:** 19 of 998; 35 of the 1,000 negative reviews complain that climbing was cut (09-16).
+- **How often:** 19 of 998; 35 of the 1,000 negative reviews complain about climbing or gripping, 27 of them about climbing itself (09-16).
 - **Why:** freedom: the stage is a toy, also without enemies.
 - **Quotes:** "My personal favorite thing in gang beasts is the climbing mechanics" (P993). "You'd be surprised at the stuff you can headbutt into pieces" (P157).
 - **For a new game:** leave a free play place where everything can be climbed and broken.

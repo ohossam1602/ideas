@@ -38,7 +38,7 @@ Basis: Steam facts, all 66 Steam posts of the makers (2014-09-17 to 2025-10-07),
 | Sales | not found. Only an older online test is numbered: about 60,000 players from 133 countries in the beta of 2016 | Steam post, 2016-07-29 |
 | Press scores | not found: Metacritic, OpenCritic, PC Gamer, bit-tech, Destructoid pages exist but could not be opened | 12-sources.md |
 
-Mood over time (share of positive reviews per period, Steam history read 2026-12-25): 57% in December 2016 and 60% in January 2017 (first online version for everybody), 50% in December 2017 (full release), 67% over the whole of 2018, 63 to 85% from January to October 2019, never under 80% from November 2019 on, 84 to 93% in 2021, 89 to 94% from 2022 to July 2025, 85 to 90% in 2026. So one valley of almost three years (December 2016 to October 2019, 66% together); it began with large updates that changed the fight and the online part.
+Mood over time (share of positive reviews per period, Steam history read 2026-12-25): 57% in December 2016 and 60% in January 2017 (first online version for everybody), 50% in December 2017 (full release), 67% over the whole of 2018, 63 to 85% from January to October 2019, never under 80% from November 2019 on, 84 to 93% in 2021, 89 to 94% from 2022 to July 2025, 86 to 90% in 2026. So one valley of almost three years (December 2016 to October 2019, 66% together); it began with large updates that changed the fight and the online part.
 
 ## The game in five sentences
 
