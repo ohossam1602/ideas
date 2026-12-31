@@ -31,7 +31,7 @@ Custom runs give no badges (news 2026-03-30). N632 and N1019 find that unfair: t
 | Moment | When | Source |
 |---|---|---|
 | End of the Shore | Reached at some time by 89 of 100 owners | badge Beachcomber |
-| First win | 8 to 20 hours, or about 10 to 15 tries | P552, P543, P680, P424 |
+| First win | Mostly 8 to 20 hours, or about 10 to 15 tries; 3.6 hours on the easiest step (P642), 40 hours for one group (N1053) | P552, P543, P680, P424 |
 | Time of a won climb | A report sheet of two players shows 2:14:22; the badge Speedrun asks for less than 1 hour | picture 022, P680 |
 | All badges and Ascents | 35 hours (P164, September 2025), about 40 (P478, March 2026) and 103 (P645, May 2026), all three before the last update with its 10 more badges; 70 (P913), 99.9 (P884), more than 100 (P907) | reviews |
 | Typical time when a good review was written | Half had under 20.3 hours | review data |

@@ -141,7 +141,7 @@ Clothes, hats and faces are the only lasting reward of the game besides badges a
 | Costumes after others | The boy scout of the film "Up" (P419) | review |
 | For one weekend only | A wig made for Ironmouse, a guest of the concert in December 2025; meant for her alone, but players found it. Nobody could keep it | news 2025-12-16 |
 
-Parts can be mixed: picture 023 shows the space suit with the steel helmet. Two costumes came with the airport badge (news 2025-09-23), more clothes with the Roots and with the last update (news 2025-11-05, 2026-08-11). Which badge gives which piece was not found, except Bing Bong.
+Parts can be mixed: picture 023 shows the space suit with the steel helmet. Two costumes came with one new badge of 23 September 2025; its name is not told, the makers only hint that it belongs to an Alpine day (news 2025-09-23), more clothes with the Roots and with the last update (news 2025-11-05, 2026-08-11). Which badge gives which piece was not found, except Bing Bong.
 
 **Not for ours:** the wizard hat (magic; instead a hat with stars for stargazers), and everything that copies a film or a living person.
 

@@ -21,7 +21,7 @@ Read this first. It says what the game is, what a round looks like, and what the
 | Camera | First person; the own hands and feet are seen | pictures 011, 012 |
 | Players | 1 to 4 online; offline alone | Steam |
 | Length of one climb | About 1 to 2 hours; beginners report 2.5 to 3 hours | P424, P868, P1012, P980 |
-| Time to the first win | From 8 hours with a skilled guide (P552) to about 20 hours (P543); others count tries: about 10 (P680), about 15 (P424) | reviews |
+| Time to the first win | From 3.6 hours on the easiest step (P642) and 8 hours with a skilled guide (P552) to about 20 (P543) and 40 hours (N1053); others count tries: about 10 (P680), about 15 (P424) | reviews |
 | Time to everything | Before the last update 35 hours (P164, September 2025), about 40 (P478, March 2026) and 103 (P645, May 2026); after it 70 (P913) and 99.9 (P884) | reviews |
 | Languages | 15 | Steam |
 | Achievements ("badges") | 64 | Steam |

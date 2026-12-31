@@ -97,3 +97,5 @@ Difficulty ranking P1010: Gloom > snow > Roots > Tropics = Mesa = Kiln > Shore >
 11. "PEAK game soundtrack composer...": https://www.gamespress.com/AGGRO-CRAB-LANDFALL-ANNOUNCE-PEAK---RELEASES-TODAY ; https://landfall.se/press-kits ; mod "PeakSoundtrackRemastered". No composer named.
 12. "PEAK final patch 2027 ...": gamesradar "Any update is a bonus, not a right": Landfall "not a live service studio"; https://automaton-media.com/articles/newsjp/peak-20260812-459854/ (translated: last big update, 120,000 at the same time, two new biomes, new items such as jetpack and warp mushroom); https://www.techtimes.com/articles/324007/20260811/peaks-final-update-brings-monster-that-hunts-scoutmaster-who-speaks.htm "Peak's Final Update Brings Monster That Hunts, Scoutmaster Who Speaks"; https://mein-mmo.de/en/... "mega hit with 20 million players"; gamingonlinux 2026/08; notebookcheck final major update.
 All twelve searches used up.
+
+Final state 2026-12-31: third check (checks/073-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.
