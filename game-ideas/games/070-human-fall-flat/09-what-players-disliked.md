@@ -36,7 +36,7 @@
 
 ### 5. Newer levels: longer, harder, broken
 
-- **What:** Tower, Red Rock, Laboratory, Port, Underwater, Museum, Hike, Candyland, Test Chamber and Viking are each named as the worst. Two kinds of anger: jumping courses that ask for exactness, and faults that make the end impossible.
+- **What:** Tower, Red Rock, Laboratory, Port, Underwater, Museum, Hike, Candyland, Test Chamber and Viking are each named as bad or broken. Two kinds of anger: jumping courses that ask for exactness, and faults that make the end impossible.
 - **How often:** own tally about 70 of 992, nearly all since 2021.
 - **Quotes:** "New level = new bug. The developers don't even try to make the game normal." (N674) "Levels are getting worse and worse, stop adding bad DLC and work on the second game pleaseeeee" (N862)
 - **Why:** many builders, new machines in every level, too little testing with groups; hidden places became rarer (N490). Port's end gate stayed broken from August 2023 for months (N703).

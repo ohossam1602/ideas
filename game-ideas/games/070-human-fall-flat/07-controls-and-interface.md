@@ -63,10 +63,10 @@ Plain white letters on a picture of the white platform in the clouds (`076-edit-
 
 | Point | Facts |
 |---|---|
-| Local | two on one screen, picture always split. With keyboard and pad the second player is often not recognised, or the keyboard goes dead when a pad joins (N441, N654, N681, N817, N826); two pads can fail too (N859, N868, N924) |
+| Local | two on one screen, picture always split. With keyboard and pad the second player is often not recognised, or the keyboard goes dead when a pad joins (N441, N654, N817, N826, N868); two pads can fail too (N681, N924) |
 | Host | the strongest line should host. Far players slide and jump late (N286, N770, P780) |
 | Room list | moving the mouse over a room may start to download its Workshop level, from 2019 to 2026 (N274, N395, P954): one disk went from 3 to 53 GB (N395) |
-| Kicking | by the host in the player list or by a chat command (N213, N218) |
+| Kicking | through the menu or by a chat command (N213); it failed against one intruder who had joined an invite-only room (N213) |
 | Strangers | open is the usual setting that people forget; "forget to change the settings to private" (P683) |
 | Crossing machines | see 02, section 8 |
 

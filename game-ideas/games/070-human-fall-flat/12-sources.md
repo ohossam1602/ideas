@@ -51,7 +51,7 @@ For file 10: 059 Goat Simulator, 061 Octodad, 064 I Am Bread, 073 PEAK, 078 Wobb
 | Missing | Where we looked |
 |---|---|
 | Makers' posts from 2016 to January 2021 | the saved news begin on 2021-02-11. Dates of that time come from players, chiefly P201 |
-| What happens in Steam, Thermal, Factory and Golf | news, all reviews, searches in nine languages with English, Chinese, Russian, German, French, Spanish, Portuguese, Japanese and Korean words |
+| What happens in Steam, Thermal, Factory and Golf | news, all reviews, searches with English, Chinese, Russian, German, French, Spanish, Portuguese, Italian, Turkish, Japanese and Korean words |
 | Complete ways through the levels, all secrets | guides couldn't be opened; the ways told here come from reviews and posts |
 | About 115 achievement names and all conditions | the saved page holds 26 |
 | Buttons on PlayStation; phone controls; full option lists | reviews, news, pictures: no option menu among the pictures |

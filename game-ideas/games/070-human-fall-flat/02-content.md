@@ -29,13 +29,13 @@ The menu calls choosing a level "Select Dream" (P833). It has **a main row** (le
 |---|---|---|---|---|---|
 | 13 | **Thermal** 2020-04-02 | winner of a players' contest (title only) | up to a summit (P875); else not described | not found | - |
 | 14 | **Factory** 2020-05-23 | winner of a players' contest (title only) | a factory that must be set going and makes parts (P811, P875) | not found | two players found the exact timing hard (P811) |
-| 15 | **Golf** 2020-09-17 | contest announced in April 2020 (title only) | a golf course (P875) | golf pieces later came to the level editor (news 2025-09-15) | - |
+| 15 | **Golf** 2020-09-17 | not found; a title of April 2020 names a Golf level together with a new 10,000-dollar contest (title only) | a golf course (P875) | golf pieces later came to the level editor (news 2025-09-15) | - |
 | 16 | **City** 2020-11-19 | not found | a near-future city by night with neon light, which you cross high above the streets (P417, P875; title only; `017-…`) | jumping boards, ball games, a drone that explores the whole map (P417) | small doll figures are hidden everywhere (N490) |
 | 17 | **Forest** 2021-05-27 | Jack, winner of "Great Outdoors" | autumn woods, ravines, cold heights | crashed planes, mine carts, heavy machines, windmill, campfire with sticks to roast on (`018-…`, `019-…`; news) | the blue plane needs good timing (N418) |
 | 18 | **Laboratory** 2021-08-26 | "Buler", winner of "Fantastic Machines" | secret laboratory inside a mountain with a nuclear reactor | magnets, electricity, fans, numbered test rooms, a cannon room (`020-…`, `021-…`) | door in the cannon room stuck until 2021-12-21; "almost zero" hidden things (N490) |
 | 19 | **Lumber** 2021-11-09 | David Nielsen | woods, rapids, tree tops | boats that tip over, white-water ride, forestry machines, power cables, catapult, ziplines (`022-…`, `023-…`) | benches with a view of the peaks (P549) |
 | 20 | **Red Rock** 2022-03-17 | a Workshop creator (N357) | red desert canyon with a diner, a radar dish, rails | gravity gun, magnets, off-road car, crane claw at a drain cover, cables (`024-…` to `026-…`) | put a hat on a cactus (N533); one slip = start again (N613) |
-| 21 | **Tower** 2022-09-22 | idea Fennecai (winner of the fifth-birthday contest), built by David | inside a tower up over lava | power cells to carry, chains, rope bridge, pipes to walk, air jets, a launcher to aim (N590, N598, `027-…`, `028-…`) | the most disliked older level: drop a cell at the end and you start the climb again (N300) |
+| 21 | **Tower** 2022-09-22 | idea Fennecai (winner of the fifth-birthday contest), built by David | inside a tower up over lava | power cells to carry, chains, rope bridge, pipes to walk, air jets, a launcher to aim; at the end a pipe sucks you in and shoots you out (N285, N590, N598, `027-…`, `028-…`) | the most disliked older level: drop a cell at the end and you start the climb again (N300) |
 | 22 | **Miniature** 2022-11-08 | not named | you are tiny in a garden and on a terrace | toy fire engine, model car, vacuum cleaner, balloon to blow up, toy boat (`029-…` to `031-…`) | one player couldn't finish it (N758) |
 | 23 | **Copper World** 2023-02-22 | not named | old industry with giant wheels | coal boilers, copper circuits, molten metal, lightning coil (`032-…`, `033-…`) | weak guidance and dark places (N613) |
 | 24 | **Port** 2023-08-25 | not named | small harbour town on islands, castle wall | boats, water wheel, hooks on a beam, street lamps, barrels (`034-…` to `036-…`) | hidden paths; giant statue with the date "JULY XVII MMXVI". The end gate was broken for months (N669, N703, N717) |
@@ -52,7 +52,7 @@ The menu calls choosing a level "Select Dream" (P833). It has **a main row** (le
 
 **Not for ours:** the monster in Dark is a horror joke and fine; nothing in the levels needs magic. The contest themes "Fairytales" and "Greek or Norse Myths" were only suggestions; the makers asked for a wonder of look, not of powers.
 
-**Thin places in this list:** Steam, Thermal, Factory and Golf are hardly mentioned in the 1,985 reviews, not at all in the saved posts, and there is no picture of them among our candidates.
+**Thin places in this list:** Steam, Thermal, Factory and Golf are hardly mentioned in the 1,985 reviews and in the saved posts (which begin only in 2021), and there is no picture of them among our candidates.
 
 ## 2. Lobbies
 
@@ -60,7 +60,7 @@ A lobby is a small world where a group waits, plays and picks a level.
 
 | Lobby | Since | What is in it |
 |---|---|---|
-| Standard garden | 2017 | the word LOBBY in big letters, scale with barrels, trap door with a lever, catapult, stones, water (`074-standard-lobby-with-trapdoor.jpg`) |
+| Standard garden | since online play in 2017 (guess) | the word LOBBY in big letters, scale with barrels, trap door with a lever, catapult, stones, water (`074-standard-lobby-with-trapdoor.jpg`) |
 | Christmas | end of 2017, fuller version 2019-12-13; every December | ski slope with snowboards and toboggans, steam train, candy canes, giant snowballs with a trebuchet, claw crane over a present, fireworks (`072-…`, `073-…`; news 2021-12-15). Achievement for landing with the snowboard in a stone circle, called almost impossible (N302, P407) |
 | Lunar | 2021-02-11, by Muyao Li, 10,000 USD prize | seven areas after Chinese tales; bring together 12 scattered animal signs; shake the Fortune Tree; carp roller coaster that turns into a dragon; pandas, bamboo, big wheel, fireworks (`075-…`). First only in February, then for good |
 | Players' lobbies | with the Workshop | for example a stair to ride down in a rubbish bin (P549) |
@@ -132,9 +132,9 @@ Every figure has a head, an upper and a lower part to choose, plus colours and f
 | Contest | Time | Prize | Result |
 |---|---|---|---|
 | Lobby contest | until 2021-02 | 10,000 USD | Lunar lobby |
-| Several level contests | 2020 (title only) | 10,000 USD | Thermal, Factory, Golf |
-| Great Outdoors | 2020/21 | not given | Forest |
-| Fantastic Machines | 2020/21 | 10,000 USD | Laboratory |
+| Level contests | January and April 2020 (title only) | 10,000 USD | Thermal, Factory |
+| Great Outdoors | before May 2021 | not given | Forest |
+| Fantastic Machines | before July 2021 | 10,000 USD | Laboratory |
 | Costume contest "Dress to Impress" | 2020-09 to 2021-02 | headset, mouse, keyboard | ten skins |
 | Fifth birthday: only a picture of an idea, even a cake | 2021-07-02 to 08-12 | headset | Tower |
 | Lost in Time, Heists, Fairytales | 2023-12-01 to 2024-07-16 | 10,000 USD | Museum |

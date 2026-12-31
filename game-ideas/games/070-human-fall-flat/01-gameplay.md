@@ -51,8 +51,8 @@ A hidden command, `climbcheat` (one player writes `climbingcheat`), brings back 
 
 ## 3. Falling and coming back
 
-- Every level floats in the sky. Whoever falls off the edge drops through the clouds and **lands from the sky at the last checkpoint** (P725, P104). It takes seconds.
-- Water: staying under for long means drowning; the achievements "Learn to swim" (drown 10 times) and "Breathing exercise" (get out of the water within the last tenth of a second) play with it. Lava, lasers and moving walls in later levels send you back too.
+- The levels float in the sky. Whoever falls off the edge drops through the clouds and **lands from the sky at the last checkpoint** (P725, P104). It takes seconds.
+- Water: staying under for long means drowning; the achievements "Learn to swim" (drown 10 times) and "Breathing exercise" (get out of the water within the last tenth of a second) play with it. Lava and lasers in later levels send you back too (N300, P811).
 - Things that fall off come back as well. A crate thrown out of the scene returns to the room it came from; one player built a solution on this (P41). A lost boat is back after about ten seconds (N233).
 - "Load checkpoint" in the menu puts the figure and all things of that part back. It is the cure when something is stuck (P158, P876).
 - When one player passes a checkpoint, it counts for all (P158, P750). Lazy players wait, then jump off the edge and land next to the hard-working friend (P725, P923).
@@ -111,7 +111,7 @@ There are no enemies until Jail (2026), where cameras throw an orange beam and a
 
 **Rules of a room.** The host's computer does the physics; others feel a delay and a slippery floor when the line is bad (N286, N545). The host picks the level and the lobby and can throw people out. One player finishing the level finishes it for all (N618). No points, no winner. Friends hold, drag and throw each other as they like; 'PvP' on the shop page means exactly this (guess).
 
-**What people do with it:** wrestle for the best place, throw friends into the void, hang on to their legs, block doors, shoot friends out of the catapult, race with trucks, play dead (P62, P549, P794). Many play for hours in the lobby and never start a level (P923).
+**What people do with it:** wrestle for the best place, throw friends into the void, hang on to their legs, block doors, shoot friends out of the catapult, race with trucks, play dead (P62, P549, P794). Some never try to solve anything and only make mischief, the whole evening (P923).
 
 **Voice:** the game has no voice chat (N286, P511). Text chat is on key T; one player found it switched off at first behind a parental control (N698).
 

@@ -147,3 +147,14 @@
 ### Word count over the 1,989 saved reviews (tmp/tally.py; rough)
 negative (996): online/connection 239 (24%), controls 220 (22%; my own reading ~255), friends 277, alone 98 (10%), sick 75 (8%; own reading ~89), camera 70, music 71, price 63, achievements 50, crash 39, linux 39, boxes 26, saves 22, kicked 18, split screen 14. Median 8.9 h.
 positive (993): friends 551 (55%), laugh 253 (25%), alone 202 (20%), controls 183 (18%), workshop 154 (16%), price 117 (12%), online 112, music 111 (11%), climb 105 (11%), achievements 101 (10%), free ways 81 (8%; own reading ~166), skins 72 (7%), updates 61 (6%), kids 45 (5%). Median 21.3 h.
+
+### FINISHING STATE (2027-01-01)
+- All 13 files written, 79 pictures kept, gm check: form complete, gm quotes: only a text read from a picture is left ("(Hold) Player 2 Join").
+## Problems and blockers (addition)
+- Levels Steam, Thermal, Factory, Golf: almost no facts in reviews/news, no pictures; stated openly in 02 and 12.
+- No options menu, no phone or PlayStation control list among the sources.
+- Places of players' pictures judged by eye (003 Carry, 009 Water, 015 Dark, 016 Ice least sure).
+- P940 essay may hold invented numbers; named each time.
+- Extra Dreams split: 12 + 22 by most sources, one player saw only 9 in the first row (N647).
+- Web: 12 of 12 searches used, titles only.
+- savepart.sh worked every time.
