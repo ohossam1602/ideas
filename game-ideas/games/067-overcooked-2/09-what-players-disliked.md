@@ -9,8 +9,8 @@ Signs (N12, P34, news, °) are explained in `00-overview.md`.
 **What:** the host plays smoothly; for everybody else cooks slide, jump back, drop what they held, cannot put a plate down. Games cannot be joined ("session is no longer available"), loading gets stuck, people are thrown out in the middle.
 **How often:** about 641 of 998 negative reviews (our running count) and about 87 of 997 positive ones. It never got better: words for online trouble stand in 64 of 86 negative reviews from 2018, 82 of 126 from 2020, 89 of 120 from 2022, 75 of 101 from 2024 and 99 of 135 from 2026 (word count; the words can also be neutral).
 **Quotes:** "Everyone but the host starts to lag and sometimes players completely lag out of the game." (N210) "It is NOT our internet connection." (N373) Only sending emotes and jumping into the river is free of lag (N99, translated in our words).
-**Why:** the makers have no servers of their own; the players' computers are joined directly, and the host's has the last word (the makers' answer to N90, News 2018-08-20, N194, P349). A game that lives on half seconds suffers from this more than others. In China people pay for "boosters"; words for them stand in 160 of 996 negative reviews, and even they help only at times (P349: they can even slow things down). Wind levels are the worst (N943).
-**For a new game:** own servers near the players; the cook in your hand answers at once and is corrected softly later; objects belong to the one who touches them. Test with 200 milliseconds from the first month on. Show the quality of the line before the round starts.
+**Why:** in the main version the players' computers are joined directly, and the host's has the last word (News 2018-08-20, N194, P349). The makers wrote in 2019 that the game has no servers of its own and that all goes through Steam (answers to N90 and N123); N714 (2024) and N867 (2026) still say so. **They did try servers, and it got worse:** P349 tells of an update after which everybody was connected to Team17's servers; the game got worse for all, and even guests who had been fine began to drift (translated in our words). In the side branch for crossplay the sessions run over GameLift, a service of Amazon, and Team17's own system T17OS (News 2022-01-19); N867 finds the play there hopeless. So a server alone was no cure here. N194 names what is missing: a guest's own actions are undone when the host saw something else; each player's own screen should count for the cook that this player steers, because friends who jump about disturb less than a cook who does not obey (translated in our words). A game that lives on half seconds suffers from this more than others. In China people pay for "boosters"; words for them stand in 160 of 996 negative reviews, and even they help only at times (P349: they can even slow things down). Wind levels are the worst (N943).
+**For a new game:** servers near the players, and more than servers: the cook in your hand answers at once and is corrected softly later; objects belong to the one who touches them. Test with 200 milliseconds from the first month on. Show the quality of the line before the round starts.
 
 **The years in order**
 
@@ -24,21 +24,21 @@ Signs (N12, P34, news, °) are explained in `00-overview.md`.
 | Aug 2018 to Aug 2019 | support answers 47 reviews: new graphics driver, open the router (NAT), no VPN | answers saved with the reviews |
 | 14 Dec 2018 | two and two players over the line | News; N231 and N254 say in 2020 that it does not work on PC |
 | 2020 | many new players in the lockdowns; "major connection issues" | N210, N228, N252 |
-| 17 June 2021 | crossplay with Epic comes, on the day Epic gives the game away; Steam players cannot play together any more, a 5.5 GB download | News, P192, N313 to N338 |
+| 17 June 2021 | crossplay with Epic comes, on the day Epic gives the game away; friends now join through a system of Team17 instead of Steam; Steam players cannot play together any more, a 5.5 GB download | News, P192, N313 to N338 |
 | 21 June 2021 | taken back | News |
 | 24 June 2021 | crossplay lives on in a side branch, with an account and friend list of Team17 | News |
 | 11 to 18 Oct 2021 | public test branch | News |
-| 19 Jan 2022 | error data are collected; the makers write that it has been difficult "to narrow down the specific causes" | News |
+| 19 Jan 2022 | side branch only: error data are collected; the makers write that it has been difficult "to narrow down the specific causes", and name what the branch runs on: GameLift by Amazon for the sessions, their own T17OS, and direct connections | News |
 | 24 Feb 2022 | repeated tries when joining fails (side branch) | News |
 | 26 May 2022 | players are matched by region, for all | News |
-| 27 May 2022 | taken back after one day; the makers name many reports of trouble, above all from China | News; reviews N449 to N457 |
+| 27 May 2022 | taken back after one day, kept in the side branch; the makers name many reports of trouble, above all from China | News; reviews N449 to N457 |
 | 28 June 2022 | error data are collected in the main version too, without personal data | News |
 | July to Oct 2022 | five test versions, two of them with a new "network topology" for difficult routers | News |
 | 30 and 31 May 2023 | pad update for Mac, taken back the next day because keys were broken | News, N569, N570 |
 | 3 Oct 2025 | safety patch for Unity | News |
-| 2025 and 2026 | same complaints; the Steam version stands behind the Epic one, so crossplay fails | N818, N928, N959 |
+| 2025 and 2026 | same complaints; the Steam version stands behind the Epic one, so crossplay fails; the main version still joins the players directly, the side branch over Team17's server is called hopeless | N818, N928, N959, N867 |
 
-P349, with over 2,000 hours, sums up: twice a half-finished system was forced on everybody (translated in our words).
+P349, with over 2,000 hours, sums up: once all players were moved to Team17's servers and all had a worse game; and twice a half-finished system was forced on everybody (translated in our words). These two times are most likely June 2021 and May 2022, the two updates that were taken back (guess).
 
 ### 2. Obstacles that only annoy
 
@@ -107,10 +107,10 @@ P349, with over 2,000 hours, sums up: twice a half-finished system was forced on
 ### 10. A weak final and a story one forgets
 
 **What:** the last level is long, not grand; the Unbread are missing.
-**How often:** eight negative reviews name the final (N23, N44, N49, N60, N76, N79, N80, N489), and P19, P141, P231; the story is called thin in about 20 more (estimate).
+**How often:** seven negative reviews call the final weak (N23, N44, N49, N60, N76, N79, N80), and P19, P141, P231; four others find it too hard or unfair (N444, N489, N779, N949), above all because a round without the last dish does not count and nobody says so; the story is called thin in about 20 more (estimate).
 **Quotes:** "Sadly, the game blew it off with the most underwhelming finisher. It went like "Oh. Wait? That's it?"" (N49)
 **Why:** the whole story promises: learn to feed the hungry army. Then the army doesn't come. P141 wants a boss as in the first game.
-**For a new game:** the final must pay the promise: feed the crowd itself, with every guest from earlier levels.
+**For a new game:** the final must pay the promise: feed the crowd itself, with every guest from earlier levels. Say at the start what must be done to pass, and save in the middle.
 
 ### 11. Pads, keys and Mac
 
@@ -151,7 +151,7 @@ P349, with over 2,000 hours, sums up: twice a half-finished system was forced on
 | Bug | Since | Reviews |
 |---|---|---|
 | Clock of 2-6 stands, the story cannot go on | at least March 2022, still in December 2026 | N430, N956 |
-| 3-6 does not open; levels in the middle lock again | 2023, 2026 | N574, N954 |
+| 3-6 does not open (perhaps only for want of stars, which P206 says must be collected; not proven); levels in the middle lock again | 2023, 2026 | N954, P206; N574 |
 | 6-6: one player does not get into the next scene; food will not go into the steamer | 2021, 2026 | N368, N949 |
 | Fall, countdown, thrown out of the game | 2020, 2021 | N339 |
 | Food or plates grow to giant size | 2018 to 2024 | N34, N125, `036` |
@@ -211,4 +211,4 @@ Half of the negative reviews were written before 6.2 hours of play.
 
 ## What the press criticised
 
-Not found: no press page could be opened, and the titles in the search results say nothing about faults.
+Almost nothing is known: no press page could be opened. One title speaks of the hardness: PC Gamer finds "a brutal co-op romp" beneath the charming wrapper (title only). It is an opinion on the difficulty, not clearly a fault.

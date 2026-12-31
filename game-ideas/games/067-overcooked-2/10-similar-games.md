@@ -10,7 +10,7 @@ Signs (N12, P34, news, °) are explained in `00-overview.md`. **Where the compar
 | Moving Out | 1 to 4 | same maker's shelf, removals | help options, heavy things for two |
 | It Takes Two | 2 | co-op for pairs | story, always new play |
 | Split Fiction | 2 | co-op for pairs | the same, newer |
-| Unrailed! | 1 to 4 (guess for the number) | work against a moving clock | endless, random land |
+| Unrailed! | 1 to 4 (our manual 033) | work against a moving clock | endless, random land |
 | Kebab Chefs! | 1 to 4 | restaurant with friends | a shop that grows |
 | Gang Beasts | up to 8 | sofa comedy | bodies as joke |
 | Pummel Party | up to 8 | sofa quarrels | 54 short games |

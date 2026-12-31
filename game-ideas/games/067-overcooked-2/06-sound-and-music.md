@@ -11,7 +11,7 @@ Signs (N12, P34, news, °) are explained in `00-overview.md`. We had no sound fi
 - **The menu music changes with each add-on** together with the scene (P902 for the scene; for the music: guess).
 - **Slower than in the first game**, says N94, and therefore less exciting. P19 also prefers the music of the first game; P75 finds both equally charming.
 - **It repeats.** P1 calls it "not varied" and at times annoying (translated); P69: after hours all pieces sound alike. For P926, who plays long, the sound became stressful, so the music was turned off.
-- An official album was not found in our sources.
+- An official album was not found in our sources. A podcast episode called "The Themes of Overcooked! 2" exists (title only).
 
 ## Key sounds
 
@@ -26,7 +26,7 @@ Signs (N12, P34, news, °) are explained in `00-overview.md`. We had no sound fi
 | Whoosh of a dash, bump | somebody is coming | P231 |
 | Fall and splash | a cook is gone for five seconds | P231 |
 | Countdown in the last seconds | hurry | N803, P900 |
-| King's babble | he speaks; heard in the first game, missing for N95 here | N95 |
+| King's babble | he speaks; heard in the first game, missing here for N95 in 2019. N434 writes in 2022 that the "story mode dialog is just noise", which may mean the babble; not settled | N95, N434 |
 | Emote | a short sound with the card | guess |
 
 ## Voices
@@ -45,7 +45,7 @@ No spoken language. All talk is text on paper strips. The real voices of this ga
 - **Several alarms sound the same.** With five pots beeping you know that something burns, but not what (our conclusion from P349 and P380).
 - **The start-up is loud** and does not obey the volume setting in the game (N12).
 - **Stress for sensitive people.** One player stayed away from the game for a long time because of the beeping in videos (P349), another plays without music (P926).
-- **After an update in early 2019** the menu sound was wrong for a while; it was mended (News 2019-02-05).
+- **The menu sound** did not always play as it should in the first months; the update of 5 February 2019 mended it (News 2019-02-05).
 - **Voice chat of Steam** may disturb the keys, says one player (N900).
 
 ## For a new game

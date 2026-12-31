@@ -11,10 +11,10 @@ All saved pages were read by the collector on 2026-12-25 and worked through by t
 | Steam achievements | https://steamcommunity.com/achievements/728880 | 2026-12-25 | 26 of 54 names with shares |
 | Steam community page | https://steamcommunity.com/app/728880 | 2026-12-25 | 1,486 players at 00:28 |
 | Steam reviews by Valve's interface | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | totals (77,859 good, 8,309 bad), reviews for each month, and our sample of 2,000: 998 negative and 997 positive ones had something to read; all of these were read whole, in about 20 languages, with their cut-off ends |
-| Answers of the makers to reviews | same interface | 2026-12-25 | 48 answers, 47 of them August 2018 to August 2019, one of March 2022: advice on drivers, routers and VPN; no servers of their own; who can play with whom |
+| Answers of the makers to reviews | same interface | 2026-12-25 | 48 answers, 47 of them August 2018 to August 2019, one of March 2022: advice on drivers, routers and VPN; no servers of their own (13 answers from February to July 2019), all through Steam (August 2019); who can play with whom |
 | Pictures of the shop and of players | one address each in `images/index.md` (39 addresses) | 2026-12-25 | 86 candidates seen on 15 sheets, 67 kept |
 
-**Pictures used for facts but not kept** (doubles or poor views): https://steamcommunity.com/sharedfiles/filedetails/?id=3716617762 (2-2 with two players), ?id=3736108925 (2-3), ?id=3781700952 (versus by a river), ?id=3469994154 (1-1 with 25 orders), ?id=3514756827 (5-6), ?id=3496040492 and ?id=3592893427 (throne rooms).
+**Pictures used for facts but not kept** (doubles or poor views): https://steamcommunity.com/sharedfiles/filedetails/?id=3716617762 (2-2 with two players), ?id=3736108925 (2-3), ?id=3781700952 (versus by a river), ?id=3469994154 (1-1 with 25 orders), ?id=3514756827 (5-6), ?id=3496040492 and ?id=3592893427 (throne rooms), ?id=3525613420 (the space whirlpool a second time, clock at 3:04), ?id=3724269676 (the tree house a second time), ?id=3451862263 (the first sushi yard with the clock at 1:49), ?id=3454208964 and ?id=3470730572 (the turntable in the mine). The clock lengths in `01` come from measuring the bar beside the clock in all kitchen pictures.
 
 **About the sample.** It holds the most helpful reviews of ten equal periods from August 2018 to December 2026, half good, half bad. It shows what is said and in which years, not how many buyers think so: over all reviews 90% are good. Two thirds of the negative ones are written in simplified Chinese (666 of 1,000), so trouble inside China weighs more than elsewhere.
 
@@ -26,7 +26,7 @@ Used only in `10` (and named there): 007 Fast Food Simulator, 009 Viscera Cleanu
 
 ## 3. Seen only as search result, page not opened
 
-Eleven searches on 2027-01-01. Only titles and addresses were visible.
+Fifteen searches on 2027-01-01 (eleven by the writer, four at the first repair). Only titles and addresses were visible. The first check of this manual made two more.
 
 | Address | What title or address says |
 |---|---|
@@ -62,11 +62,20 @@ Eleven searches on 2027-01-01. Only titles and addresses were visible.
 | https://www.thesixthaxis.com/2020/10/12/overcooked-all-you-can-eat-next-gen-comparison-ps5-xbox-series-x | picture comparison with AYCE |
 | https://www.svg.com/2077987/best-video-games-like-overcooked | five similar games |
 | https://gamerant.com/great-multitasking-games-like-overcooked/ | similar games |
+| https://pcgamer.com/beneath-overcooked-2s-charming-wrapper-is-a-brutal-co-op-romp | an opinion on the difficulty: a brutal co-op romp beneath a charming wrapper |
+| https://www.fandom.com/articles/overcooked-2-review | review; the title speaks of cooking up the perfect co-op dish |
+| https://videogamer.com/reviews/overcooked-2-review | review |
+| https://support.team17.com/en/articles/319386-overcooked-2-all-you-can-eat-stuck-on-level-6-6 | a help page of the maker for people who are stuck on level 6-6 (for this game and AYCE); an older copy stands at https://team17.helpshift.com/hc/en/4-overcooked-franchise/faq/629-overcooked-2-all-you-can-eat-stuck-on-level-6-6 |
+| https://support.team17.com/en/articles/319376-overcooked-2-multiplayer-with-local-and-online-players-ps4-xbox-switch | help page on mixing local and online players on consoles |
+| https://support.team17.com/en/articles/319397-overcooked-2-cross-play-steam-epic | help page on crossplay between Steam and Epic |
+| https://shapes.inc/fandom/overcooked-2/kitchens | a page on kitchens and hazards |
+| https://music.amazon.in/podcasts/1e84f7ad-b0c2-4bf9-ac53-b75ffb79f3c2/episodes/dae99290-7f9b-42be-9fdd-9b21c6b66440/8-minutes-of-music-history-the-themes-of-overcooked-2---episode-25 | a podcast episode, "The Themes of Overcooked! 2" |
 
 ## 4. What is missing because of this
 
 - No press review, interview or wiki could be read, so there are no press opinions in `08` and `09`.
-- Names of the kitchens, layouts of about half of the levels, star scores of most levels.
+- Names of the kitchens (only two for versus are known), layouts of about half of the levels, of five versus kitchens and of the kitchens in Surf 'n' Turf, Carnival of Chaos and Moon Harvest, star scores of most levels.
+- What opens the fourth star in the later add-ons, and whether Survival and Practice work there.
 - Full lists of chefs and emotes, 28 achievement names, names of the horde monsters.
 - Composer, team size, age rating, sales of this game alone.
 - The exact keys at the first start and after the change of 4 September 2018; pad signs for chop and dash.
@@ -83,5 +92,9 @@ Eleven searches on 2027-01-01. Only titles and addresses were visible.
 | Star scores | pictures of result pages and level cards; N51 and N64 agree on 1-1 with two players |
 | Tip up to four times, order from left to right | pictures; P132, P338, P349 |
 | Fifteen minutes for 6-6 | N489, N779, N949 |
+| 6-6 counts only with its last dish, and ends with it | N489, N779; N80 for the early end; a help page of the maker for people stuck there exists (title only) |
+| Alien swamp is world 6 | P919, P548, N503; N610 names the number |
+| Host joined directly in the main version | News 2018-08-20, the makers' answers of 2019, N714, N867 |
+| Servers tried, with worse play | P349 and N867; News 2022-01-19 names the services |
 | Throwing rules | P30, P543, P728 |
 | Add-on contents and prices | News; reviews P98, P132, P141 |

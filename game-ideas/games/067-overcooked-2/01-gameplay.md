@@ -19,7 +19,7 @@ Every rule and system. The signs (N12, P34, news, °) are explained in `00-overv
 
 A level is one kitchen and one clock. Usual length: two and a half to five minutes. Full clocks in our pictures show 2:30 (the first sushi yard, `018`), 3:30 (`031`, `046`) and 4:00 (`045`, `051`); from the bar beside the clock we reckon 3:30 to 4:00 for most of the others, a little over two minutes for the log rafts (`023`) and about 5:00 for the longest, the space whirlpool (`035`). P141 says three to five minutes, P151 three to four. The final level has fifteen (N489, N779, N949).
 
-**In an ordinary kitchen** the round always runs until the clock reaches zero. Then a big banner says that the time is up (`033`) and the points are counted. You cannot lose earlier: even the worst round ends with a score, only without stars.
+**In an ordinary kitchen** the round runs until the clock reaches zero. Then a big banner says that the time is up (`033`) and the points are counted. No source tells of a way to lose earlier: even the worst round ends with a score, only without stars.
 
 **Three kinds of kitchen follow other rules:**
 
@@ -96,7 +96,7 @@ Food that is done starts to beep, a red warning sign blinks, then the pot burns.
 
 - **The extinguisher** stands somewhere as a single object. When something catches fire, an arrow with the button shows where it is (`018`).
 - It must be carried and held; its jet reaches far, even across water or over stairs (`024`, `032`), and it pushes other cooks about (P227, P463).
-- Burnt food is waste and goes into the bin; the pot can be used again (guess, from general knowledge, not proven here).
+- Burnt food is waste and goes into the bin: P251 tells how a mother soon learned to throw the burnt pot out (translated in our words). That the pot itself stays and can be used again is a guess, from general knowledge, not proven here.
 - Some kitchens catch fire on their own: fire that falls from the sky (N180, P334), flames that shoot up at random (P30), fireworks (N219). With four players one should do nothing but put out fires (P30).
 - Classic trap: fire closes you in and the extinguisher stands outside (`019`, N404).
 
@@ -135,7 +135,7 @@ The dash is a short burst. It pushes others, and that is half of the comedy: a c
 | Moving stairs | the way up is open only for a while | `029`, `030`, P1 |
 | Turntable | swings a counter with the stoves | `026` |
 | Switches and buttons | turn a belt, open a gate, move a stair | P231, News 2018-12-14 |
-| Wind | pushes cooks and loose food | N403, N943, P543 |
+| Wind | pushes cooks and loose food | N403, N943, P543, P535 (frying chicken in a storm) |
 | Road | cars run you over, dish lost | N403, N492, N746, P404 |
 | Passers-by | walk through the room, block or push | N746, `015` |
 | Random fire | see above | P30, N180 |

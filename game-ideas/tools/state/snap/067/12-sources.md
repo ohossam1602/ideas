@@ -1,0 +1,87 @@
+# Overcooked! 2: sources
+
+All saved pages were read by the collector on 2026-12-25 and worked through by the writer on 2026-12-31 and 2027-01-01. The computer on which this manual was written refuses every outside website, so no further page could be opened. Everything in this manual stands on the material of section 1; titles from searches are marked "(title only)".
+
+## 1. Read in full
+
+| Source | Address | Read on | What came from it |
+|---|---|---|---|
+| Steam shop page | https://store.steampowered.com/app/728880/ | 2026-12-25 | title, makers, date, price, systems, languages, needs, store text, Metacritic 81, number of add-ons |
+| Steam news, 82 posts from 2018-06-12 to 2026-08-05 | https://store.steampowered.com/news/app/728880 | 2026-12-25 | add-ons, seasons, prices, modes, all updates of the online play with dates, award, numbers of chefs, kitchens and recipes, facts about AYCE |
+| Steam achievements | https://steamcommunity.com/achievements/728880 | 2026-12-25 | 26 of 54 names with shares |
+| Steam community page | https://steamcommunity.com/app/728880 | 2026-12-25 | 1,486 players at 00:28 |
+| Steam reviews by Valve's interface | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | totals (77,859 good, 8,309 bad), reviews for each month, and our sample of 2,000: 998 negative and 997 positive ones had something to read; all of these were read whole, in about 20 languages, with their cut-off ends |
+| Answers of the makers to reviews | same interface | 2026-12-25 | 48 answers, 47 of them August 2018 to August 2019, one of March 2022: advice on drivers, routers and VPN; no servers of their own; who can play with whom |
+| Pictures of the shop and of players | one address each in `images/index.md` (39 addresses) | 2026-12-25 | 86 candidates seen on 15 sheets, 67 kept |
+
+**Pictures used for facts but not kept** (doubles or poor views): https://steamcommunity.com/sharedfiles/filedetails/?id=3716617762 (2-2 with two players), ?id=3736108925 (2-3), ?id=3781700952 (versus by a river), ?id=3469994154 (1-1 with 25 orders), ?id=3514756827 (5-6), ?id=3496040492 and ?id=3592893427 (throne rooms).
+
+**About the sample.** It holds the most helpful reviews of ten equal periods from August 2018 to December 2026, half good, half bad. It shows what is said and in which years, not how many buyers think so: over all reviews 90% are good. Two thirds of the negative ones are written in simplified Chinese (666 of 1,000), so trouble inside China weighs more than elsewhere.
+
+**How we counted.** "Our running count" was kept by hand while reading, portion by portion; a review can count for several points. "Word count" comes from the program `gm reviews`, which looks for words in several languages in the 996 numbered reviews of each side. "Estimate" is said where neither was done.
+
+## 2. Our own manuals of the same study
+
+Used only in `10` (and named there): 007 Fast Food Simulator, 009 Viscera Cleanup Detail, 011 Good Pizza, Great Pizza, 012 Cooking Simulator, 013 Bakery Simulator, 032 Kebab Chefs!, 033 Coffee Caravan, 069 Gang Beasts, 070 Human: Fall Flat, 080 Pummel Party, 081 It Takes Two, 083 Split Fiction. Each has its own list of sources.
+
+## 3. Seen only as search result, page not opened
+
+Eleven searches on 2027-01-01. Only titles and addresses were visible.
+
+| Address | What title or address says |
+|---|---|
+| https://bloxodes.com/wiki/overcooked-2/story-kitchens | a list of story kitchens exists |
+| https://earlyguides.com/overcooked-2/maps | list of maps |
+| https://overcooked.fandom.com/wiki/Overcooked!_2 | wiki page |
+| https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/Overcooked2 | page on story patterns |
+| https://www.team17.com/the-a-z-of-overcooked-2/ | the maker's A to Z |
+| https://www.team17.com/overcooked-2-faq/ | the maker's questions and answers |
+| https://support.team17.com/en/articles/319403-overcooked-2-and-all-you-can-eat-how-to-unlock-all-the-chefs | how to unlock all chefs |
+| https://support.team17.com/en/articles/319400-overcooked-2-dlcs | list of add-ons |
+| https://www.thegamer.com/overcooked-2-kevin-levels-ranked/ | all Kevin levels in a ranking |
+| https://www.thegamer.com/overcooked-2-hardest-recipes-ranked-video-game/ | the ten hardest recipes |
+| https://www.thegamer.com/overlooked-2-cutest-dlc-chefs-ranked/ | the ten cutest add-on chefs |
+| https://www.destructoid.com/heres-how-to-unlock-all-of-overcooked-2s-secret-levels/ | how to open the secret levels |
+| https://gamerant.com/overcooked-2-how-to-unlock-all-the-kevin-levels/ | the same |
+| https://twinfinite.net/guides/overcooked-2-levels-long-many-how/ | how many levels, how long |
+| https://www.pcgamer.com/uk/overcooked-2-review | review by PC Gamer |
+| https://gamesradar.com/overcooked-2-review | review by GamesRadar; the title calls the game mad, manic and utterly hilarious |
+| https://destructoid.com/?p=239906 | review of Night of the Hangry Horde |
+| https://www.nintendolife.com/reviews/switch-eshop/overcooked_2_gourmet_edition | review of the Gourmet Edition |
+| https://opencritic.com/game/6225/overcooked-2/reviews | list of press reviews |
+| https://pcgamer.com/how-overcookeds-tiny-team-took-over-our-living-rooms | article on the "tiny team" |
+| https://www.thesixthaxis.com/2018/08/03/ghost-town-games-on-overcooked-2s-new-recipes-online-play-barmy-story/ | interview |
+| https://pushsquare.com/news/2018/08/interview_chewing_the_fat_with_overcooked_2_developer_ghost_town_games | interview |
+| https://blog.playstation.com/archive/2018/08/07/why-it-took-a-partnership-between-overcooked-2s-creator-and-team-17-to-create-the-ambitious-culinary-sequel | article by the makers |
+| https://www.mobygames.com/game/overcooked/credits | credits of the first game |
+| https://www.esrb.org/ratings/35568/overcooked-2/ | an age rating exists |
+| https://www.magicgameworld.com/overcooked-2-pc-keyboard-controls/ | list of keys |
+| https://www.gamepressure.com/download.asp?ID=84650 | a player-made repair program "Overcooked2Fix" exists |
+| https://www.gog.com/en/game/overcooked_2 | sold on GOG |
+| https://gamespot.com/articles/overcooked-bundle-remaster-is-getting-new-accessibility-features/1100-6482203/ | help options in AYCE |
+| https://www.thesixthaxis.com/2020/10/12/overcooked-all-you-can-eat-next-gen-comparison-ps5-xbox-series-x | picture comparison with AYCE |
+| https://www.svg.com/2077987/best-video-games-like-overcooked | five similar games |
+| https://gamerant.com/great-multitasking-games-like-overcooked/ | similar games |
+
+## 4. What is missing because of this
+
+- No press review, interview or wiki could be read, so there are no press opinions in `08` and `09`.
+- Names of the kitchens, layouts of about half of the levels, star scores of most levels.
+- Full lists of chefs and emotes, 28 achievement names, names of the horde monsters.
+- Composer, team size, age rating, sales of this game alone.
+- The exact keys at the first start and after the change of 4 September 2018; pad signs for chop and dash.
+- The last scene of the story in words.
+- Console versions: only single remarks.
+
+## 5. How sure the main facts are
+
+| Fact | Two sources that agree |
+|---|---|
+| Title, makers, date, systems | Store; News 2018-06-12 and 2018-08-07 |
+| 36 levels and 8 Kevin levels | P17, P24, P141, P231; "45 levels" in News 2018-08-13 |
+| Conditions of the Kevin levels | one list only (P24, August 2018), said to come from the makers |
+| Star scores | pictures of result pages and level cards; N51 and N64 agree on 1-1 with two players |
+| Tip up to four times, order from left to right | pictures; P132, P338, P349 |
+| Fifteen minutes for 6-6 | N489, N779, N949 |
+| Throwing rules | P30, P543, P728 |
+| Add-on contents and prices | News; reviews P98, P132, P141 |

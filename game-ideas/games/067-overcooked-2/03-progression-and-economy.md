@@ -16,8 +16,8 @@ The coins of a level are points and nothing else: "the game has no coins or econ
 | Worlds 2 to 6 | stars and the castle | new places, new dishes |
 | Ramps and bridges | switches on the map | the way to the next flag |
 | Kevin levels | a hidden task in a normal level (list in `02`) | 8 more kitchens |
-| Final level 6-6 | all of world 6 | credits, New Game+ |
-| Fourth star | story finished, then play every level again | a "couple of treats" (News 2018-08-24; what they are: not found) |
+| Final level 6-6 | the levels of world 6 before it | credits, New Game+ (only once its last dish is served, see `02`) |
+| Fourth star | in the story: all story levels finished (News 2018-08-24); in Surf 'n' Turf: three stars in all its kitchens (News 2018-10-03); in the later add-ons: not found. Then play every level again | a "couple of treats" (News 2018-08-24; what they are: not found) |
 | Chefs | stars and progress | looks only (P69, P98, P100) |
 | Add-ons and seasons | buy, or update; open from the first minute in the menu Extras | own maps, own saves |
 
@@ -39,13 +39,13 @@ All scores we could read from pictures and reviews. They move with the number of
 | 4-5 | 2 | 280 | 360 | 480 | |
 | 5-6 | 3 | 320 | 400 | 500 | |
 | 6-3 | 4 | 540 | 680 | 920 | |
-| Kevin 1 | not known | 480 | 600 | 820 | |
+| Kevin 1 | 2 (two names on the level card, `014`) | 480 | 600 | 820 | |
 | Christmas kitchen 1-3 (hot chocolate) | 2 | | | 760 | |
 | the same | 3 | | | 680 | |
 
 In August 2018 one player saw 140 as the third star for one player in 1-1 (N51); later pictures show 240. So the scores were changed at least once; N524 also says later updates changed them.
 
-**What the numbers show.** Three stars in 1-1 need fewer than ten dishes (alone, 14 dishes in order brought 560 points, `016`). The fourth star needs over forty in a row without one mistake, with the clock standing still at the start. Between "nice" and "perfect" there is no step. This hole is the most named fault of the whole ladder; see `09`, points 6 and 7.
+**What the numbers show.** Three stars in 1-1 need fewer than ten dishes (alone, 14 dishes in order brought 560 points, `016`). The fourth star for two players (2,650 in August 2018) needs more than fifty in a row without one mistake, with the clock standing still at the start. (Our reckoning: 44 in order brought only 2,216, `017`, and 43 brought 2,165, N64; at four times the tip every further dish adds about 52.) Between "nice" and "perfect" there is no step. This hole is the most named fault of the whole ladder; see `09`, points 6 and 7.
 
 ## Pace
 
@@ -77,7 +77,7 @@ New things come steadily: "every few levels" a new recipe or layout (P728). Each
 |---|---|---|
 | Base game | 24.99 dollars, 22.99 euros | since 2018 |
 | Pre-order gift: five chefs | 0 | July 2018 |
-| Surf 'n' Turf | not in our sources | Oct 2018 |
+| Surf 'n' Turf | not in our sources in dollars, pounds or euros; most likely 6.69 Canadian dollars, the smallest of three prices named by P353 beside 28.99 (game) and 22.79 (season pass; which is which is our guess) | Oct 2018; June 2021 |
 | Season Pass (three add-ons) | 14.99 pounds, 16.99 euros, 19.99 dollars | Apr 2019 |
 | Campfire Cook Off | 4.79 pounds, 4.99 euros, 5.99 dollars | Apr 2019 |
 | Night of the Hangry Horde | 7.99 pounds, 8.99 euros, 9.99 dollars | June 2019 |
@@ -86,7 +86,7 @@ New things come steadily: "every few levels" a new recipe or layout (P728). Each
 | Seasons | free | 2018 to 2020 |
 | Ads, paid boxes, paid coins | none | |
 
-**Sales** are the engine. First 20% off in October 2018, 40% in October 2019, 50% in May 2021, 75% since November 2021 and again and again (News). The good months for reviews are the sale months. Players advise each other to wait: "it comes on sales very often" (P728); "For 200 roubles in a sale you can buy it, but not at the original price" (P421, translated).
+**Sales** are the engine. First 20% off in October 2018, 40% in October 2019, 50% in May 2021, 75% since November 2021 and again and again (News). Months with unusually many reviews, such as November 2018, July 2019 and November 2023, are probably sale months (guess; the saved news name only some of the sales). A lower price brings people, not yet good will: October 2018, with 20% off, stayed at 78.5% positive (see `00`). Players advise each other to wait: "it comes on sales very often" (P728); "For 200 roubles in a sale you can buy it, but not at the original price" (P421, translated).
 
 **One copy feeds a table.** Up to four on one screen need one copy, friends over the internet can join by Remote Play without owning it (P223, P274, P655). Only one friend needs the add-ons (P109). This makes the price feel fair to groups and unfair to four people who each buy it to play online: "a lobby of 4 online buyers is spending 120 dollars collectively rather than an entire family" (N816).
 

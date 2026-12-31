@@ -20,7 +20,7 @@ That chopping and throwing share a button is the source of a thousand jokes and 
 ## Controller
 
 - **Best way to play**, by far the most common advice (P1, P30, P98, P433, P598, P874, P917). Reason: throwing in any direction.
-- Seen in the pictures (Xbox signs): A accept, take; B back; Y invite, or change the mode on the map; X most likely chop and throw (guess); RB switch cook (P574).
+- Seen in the pictures (Xbox signs): A accept, take; B back; Y invite, or change the mode on the map; X most likely chop and throw (guess). On the result page A goes on, X shows the players, Y is the emote and B plays again (`017`, `040`). RB switches the cook (P574).
 - **Cross pad or stick?** P151 and P353 prefer the cross pad for speed. With the stick you don't walk quite straight, which is deadly on narrow planks without a rail (P98, P349).
 - **Two on one controller:** each takes one half: one stick and the buttons of that side (P76, P98, P223: "would not recommend"; P693, P735).
 - **Shown signs are always Xbox signs**, also with a PlayStation pad (N836).
@@ -128,7 +128,7 @@ You cannot change from pad to keys and back in the middle; N859 and N971 name it
 | Chat | none; no list to block people (N227) |
 | When someone leaves the edge | see `09` |
 
-(N867 adds that the crossplay branch runs over Team17's server, while plain Steam connects the players directly.)
+(N867 adds, in January 2026, that the crossplay branch runs over Team17's server, and calls this play hopeless; plain Steam connects the players directly and runs without delay only when all have the Steam version and somebody with a good line is the host. The makers name GameLift, a service of Amazon, for the sessions on that branch, News 2022-01-19. More in `09`, point 1.)
 
 ## Accessibility
 
@@ -146,4 +146,4 @@ By itself, after every level. Several slots; add-ons and seasons each have their
 
 ## Comfort
 
-A round takes three to five minutes, trying again costs one press, joining costs one press. These three things make it a good guest at a party. What disturbs the comfort: the long scene before each new try in the tutorial and in 6-6 (N519, N983), credits you cannot skip (N76), and in online play the many minutes until everybody stands in the kitchen (N66, N574, N983).
+A round takes two and a half to five minutes, trying again costs one press, joining costs one press. These three things make it a good guest at a party. What disturbs the comfort: the long scene before each new try in the tutorial and in 6-6 (N519, N983), credits you cannot skip (N76), and in online play the many minutes until everybody stands in the kitchen (N66, N574, N983).

@@ -3,6 +3,8 @@
 - 2027-01-01 started: order, brief, lead notes, instructions read.
 ## Problems and blockers
 - The network of this computer refuses every website: only saved material used.
+- First repair (2027-01-01): searches show only titles, so what opens the fourth star in the later add-ons, whether Survival and Practice work there, and the names of the kitchens could not be settled. The button for chop and throw on the pad stands in no saved picture or review.
+- First repair: `gm view` and `images` work; one picture detail first read as a whirlwind (`020`, between the baskets) is the falling cook. Nothing about it stands in the manual.
 ## Sources read
 - store.md, achievements.md (53 shown), review-history.tsv, news.md whole (82 posts) = read. Reviews: full-length dump in tmp/full-neg-01..10, full-pos-01..16 (nothing cut off).
 ## Facts from steam/news.md (date = post)
@@ -258,3 +260,11 @@ Data read from pictures (numbers under stars; players):
 - gm check: form complete. gm quotes: only picture texts, titles and marked words left to look at.
 - Not found: kitchen names, about half of the level layouts and most star scores, full chef and emote lists, 28 achievement names, composer, team size, age rating, sales of this game alone, press opinions.
 - Problem met: one of my commands waited for input and was moved to the background; I stopped it myself, nothing was changed by it.
+
+## 2027-01-01, first repair (other teammate), report checks/067-1.md
+- All 5 gaps, the 19 rows and the small things mended after looking each one up. Saved once in between ("first repair, first half").
+- New finds: clocks measured from the bar in all kitchen pictures: full 2:30 (018), 3:30 (031, 046), 4:00 (045, 051); reckoned about 3:30 for 027, 032, 034, 036, 057; 4:00 for 019, 021, 022, 024, 026, 028, 029, 030, 052, 058; 4:30 for 060; about 2:20 for 023; about 5:00 for 035 and c032. Factor used: the visible bar ends at 94% because the hourglass covers the rest (checked with c069: 3:52 of 4:00).
+- 024 and 037: belts end in a bin. 036: four joysticks. 014: two names on the card of Kevin 1, so two players.
+- Later add-ons have fourth stars: P141, N460, P234. World 6 = alien swamp: P919, P548, N503, N610.
+- Servers: P349, N867, N714, N194; News 2022-01-19 (GameLift, T17OS).
+- WebSearch: 4 calls, titles only, new addresses in 12.

@@ -73,7 +73,7 @@ Wind bends flags and pushes cooks; snow falls and lies on straw (`053-winter-cir
 3. A **gap** (water, abyss, slime) in a strong colour, so that the edge of the walkable ground is always clear.
 4. One **joke** each: stones and tree trunks with faces in the wood (`046-campfire-smores-with-heat-dials.jpg`), portraits of beasts and vegetables as noble persons (`030-wizard-school-pancakes-moving-stairs.jpg`), a window with a fork as its frame (`029-wizard-school-burgers-portals-stairs.jpg`), a lifebelt on a balloon (`020-two-balloon-baskets-pasta-respawn.jpg`), a one-eyed plant watching the kitchen (`034-alien-swamp-honey-cakes.jpg`).
 
-The **food truck** joins it all: title screen, main menu and vehicle on the map are the same yellow truck (`001-title-screen-shutter.jpg`, `002-main-menu-food-truck.jpg`, `009-key-art-truck-chefs-unbread.jpg`; News 2018-10-24). The **throne room** is dressed anew for each add-on: beach, camp, ruin, circus (`010-castle-throne-room-with-trophies.jpg`, `043-beach-throne-with-king-in-shorts.jpg`, `044-camp-throne-in-the-forest.jpg`, `047-horde-ruined-castle-court.jpg`, `048-circus-court-carnival-of-chaos.jpg`).
+The **food truck** joins it all: title screen, main menu and vehicle on the map are the same food truck, "shiny yellow" in the menu (News 2018-10-24), orange and cream as a small toy on the map (`013-world-map-level-card-4-5.jpg`) (`001-title-screen-shutter.jpg`, `002-main-menu-food-truck.jpg`, `009-key-art-truck-chefs-unbread.jpg`; News 2018-10-24). The **throne room** is dressed anew for each add-on: beach, camp, ruin, circus (`010-castle-throne-room-with-trophies.jpg`, `043-beach-throne-with-king-in-shorts.jpg`, `044-camp-throne-in-the-forest.jpg`, `047-horde-ruined-castle-court.jpg`, `048-circus-court-carnival-of-chaos.jpg`).
 
 ## The world map
 
@@ -109,7 +109,7 @@ About 148 of 997 positive reviews praise the cute look (our running count), and 
 - Single food textures are plain: "the hamburger is just a red circle with no details" (N887), who finds the first game's food finer.
 - Guests are simple dolls and repeat often.
 - No wide screens, no option for shaking, no bigger interface. AYCE added interface size, colour-blind signs and a clear font for exactly these reasons (News 2021-03-23).
-- For the rest it has aged well: a style of big shapes does not grow old quickly. Players in 2026 still call it charming (P926, P939).
+- For the rest it has aged well: a style of big shapes does not grow old quickly. Players in 2026 still praise the look (P902, P926).
 
 ## Lessons for an artist
 
