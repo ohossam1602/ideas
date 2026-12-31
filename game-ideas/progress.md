@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 1 waiting, 2 researching, 7 checking, 15 repairing, 43 done, 0 stuck (2026-12-31 22:50)
+**Now:** 0 waiting, 3 researching, 7 checking, 15 repairing, 43 done, 0 stuck (2026-12-31 22:51)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -75,7 +75,7 @@
 | 063 | DEEEER Simulator | games/063-deeeer-simulator | removed | a4b70867606c123c4 | 2026-12-25 | Steam 1018800; finished 25.12. 09:59, 1,302 reviews read; check round 1; check 1: 9 gaps; check 1: 9 gaps, all mended, all how-often figures counted anew; next: check round 2; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 064 | I Am Bread | games/064-i-am-bread | removed | a100f179eabb79c9a | 2026-12-25 | Steam 327890; finished 25.12. 10:07, 1,913 reviews read; check round 1; check 1: 13 gaps; NO repairer yet (kept back for the 50 % pause); check 1: 13 gaps; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 065 | I Am Fish | games/065-i-am-fish | removed |  | 2026-12-25 | Steam 1472560; begun in the first run, has a handover; next free place; taken off the list by the owner 2026-12-26 |
-| 066 | Surgeon Simulator | games/066-surgeon-simulator | waiting |  | 2026-12-25 | Steam 233720 |
+| 066 | Surgeon Simulator | games/066-surgeon-simulator | researching | duet-066 | 2026-12-31 | Steam 233720; began: writing |
 | 067 | Overcooked! 2 | games/067-overcooked-2 | researching | duet-067-w | 2026-12-31 | Steam 728880; began: writing |
 | 068 | Among Us | games/068-among-us | removed |  | 2026-12-25 | Steam 945360; taken off the list by the owner 2026-12-26 |
 | 069 | Gang Beasts | games/069-gang-beasts | done | duet-069 | 2026-12-31 | Steam 285900; began: writing; written 31.12.: 1,998 reviews and 66 Steam posts read whole, 61 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, figures of 08 and 09 counted again; next: check round 2; check 2: 8 gaps (second repair); check 2: 8 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 61 pictures, web pages not reachable; open points in _work/notes.md; done |
