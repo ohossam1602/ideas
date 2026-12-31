@@ -1,0 +1,351 @@
+=== 00-overview.md
+line 19
+  - | Computer platforms | Windows, Mac; Steam Deck runs it well | store; P909, P950 |
+  + | Computer platforms | Windows, Mac (one report that no pad works there, N845); Steam Deck runs it well. On Linux computers Steam still installs the old, given-up Linux version, without later levels and without play with others; Steam's Proton layer brings the current game (N900, N920, N962) | store; P909, P950 |
+line 51
+  - ...xtra ones another 12 to 15 (P876). All achievements took 47 to 64 hours (P472, P738, P974). Half of the positive reviewers in our sample had played more than 21 hours, half of the negative ones more than 9 (own count).
+  + ...xtra ones another 12 to 15 (P876). All achievements took 47 to 64 hours (P472, P738, P974); in 2017, with nine levels, it was 10.5 hours (P98). Half of the positive reviewers in our sample had played more than 21 hours in all by December 2026, half of the negative ones more than 8.8; when they wrote, it was 11 and 5.7 hours (own count).
+line 93
+  - ...niature post before it. The next one, Port, is counted as 24. So Copper World was the 23rd.
+  + ...niature post before it. The next one, Port, is counted as 24. So Copper World was the 23rd; the page title of a walkthrough calls it level 23 too (title only).
+=== 01-gameplay.md
+line 55
+  - - Water: staying under for long means drowning; the achievements "Learn to swim" (drown 10 times) a...
+  + - Water: the figure can't swim (P64); it sinks, can even walk on the ground (N104), and staying under for long means drowning; the achievements "Learn to swim" (drown 10 times) a...
+line 96
+  - - Hard points named by players: the slide over the gap in Water (crossed once in about 50 tries, N97), barrels and five platforms in Castle (N63), drivin...
+  + - Hard points named by players: rowing alone in Water (N77, N251) and the slide over the gap there (crossed once in about 50 tries, N97), barrels and five platforms in Castle (N63), drivin...
+line 112
+  - ...obby and can throw people out. One player finishing the level finishes it for all (N618). No points, no winner. Friends hold, drag and throw each other as they like; 'PvP' on the s...
+  + ...obby and can throw people out. One player finishing the level finishes it for all (N618). **Achievements:** two sides. A Polish and a German player say that both get it when one does the deed (P391 in 2020, P811 in 2025); a third saw it come only when the host did it, and advises to let the host do all of them (P871, October 2025). So it is meant for all and fails for guests at times (our reading). No points, no winner. Friends hold, drag and throw each other as they like; 'PvP' on the s...
+line 136
+  - - **What it fails to teach:** looking down as the way to pull yourself up (N173); that a pad needs right stick and jump ...
+  + - **What it fails to teach:** where to go at all, in wide levels such as Castle (N761); looking down as the way to pull yourself up (N173); that a pad needs right stick and jump ...
+=== 02-content.md
+line 3
+  - ...ture names such as `001-…` mean the file with that number in `images/`. The level numbers 11 to 17 are confirmed by the page titles of a walkthrough (title only).
+  + ...ture names such as `001-…` mean the file with that number in `images/`. The level numbers 4, 8, 10 to 18, 20, 21 and 23 are confirmed by the page titles of a walkthrough (title only). Where a player speaks of a thing without naming the level, this is said.
+line 7
+  - ...ounted only 9 in the first row (N647), so the split may have changed or differ by version.
+  + ...ounted only 9 in the first row (N647), so the split may have changed or differ by version. In the game's own data the first two levels are called "Intro" and "Push" (N161).
+line 13
+  - ... door (`001-…`, `002-…`) | lifting arms, holding, buttons, doors, first crates; hint films | the achievement for finishing is "Leap of Fail" |
+  + ... door (`001-…`, `002-…`) | lifting arms, holding, buttons, doors, first crates; hint films. Called the prologue by a player (P795) | the achievement for finishing is "Leap of Fail"; the voice speaks here and in the next three levels (P147), then it is nearly silent (P22, P217) |
+line 14
+  - ...gons, an engine and a lift | get past the wagons to the exit | push wagons along the rails; press the lift button; pull up on a pole, which beginners don't understand (P314, N670) | three ways: move the dumpster at the right, climb over the engine's front, or take the engine's lamp into a hidden entrance under it (P147). A dark maze is hidden here (P23) |
+  + ...gons, an engine and a lift | get past the wagons to the exit | push wagons along the rails, for example a red one nearer to the exit so that you can jump across; press the lift button; pull up on a pole, which beginners don't understand (P314, N670). One player stayed stuck here for a week until a friend helped (N479); another found the pushing of wagons repeated too often (N3) | three ways: move the dumpster at the right and go through the doors one after the other, climb over the engine's front, or take the engine's lamp into a hidden entrance under it (P147). A dark maze is hidden here (P23). The lamp can be carried through the whole level (P243) |
+line 15
+  - ...form (`003-…`, place judged by us); crane with a magnet lifts a rock against a wall (P940) | achievement "Tower"°: bring the crates of all four rooms together and stack them. One trick: throw a crate out of the level and it returns to its own room (P41) |
+  + ...form (`003-…`, place judged by us); crane with a magnet lifts a rock against a wall (P940), a wall that looks like all others, without cracks as a hint (N3; level not named). Early crate puzzle: put a crate on a lift, raise it, and press the door button with it (P389; level not named) | achievement "Tower"°: bring the crates of all four rooms together and stack them; room 3 has a lift that helps with stacking. One trick: throw a crate out of the level and it returns to its own room, so one crate holds the plate, another the door, and you squeeze through (P41) |
+line 16
+  - | 4 | **Mountain** 2016-07-22 | brown cliffs, bare trees, small huts, clouds below | climb to the top and over an abyss | climbing lesson (N542); a hut door that must be **pulled**, not pushed (P59); rope swing over the abyss; cable car (P940) | dark cave with an achievement (P23, P609); rope instead of jumping over the rocks (P49); the whole cliff can be climbed from the start (P59) |
+  + | 4 | **Mountain** 2016-07-22 | sand-brown terraces and cliffs in square blocks, bare trees, clouds behind (`080-mountain-first-terraces.jpg`); a hut (P59) | climb to the top and over an abyss; the planned way goes up in steps by cable car and ropeways (P940) | climbing lesson: jump, grab, pull, climb (N542, P147); a hut door that must be **pulled**, not pushed (P59); swing over the gorge on a hanging plant (P609) | dark cave where you feel your way to an achievement (P23, P609); rope instead of jumping over the big rocks (P49; level not named); creep up in the cracks of the rock (P940); the high cliff right of the start can be climbed by hand, and one player went along the outside to the exit (P59). A fire extinguisher lies here or in a level nearby (P243, not sure which) |
+line 17
+  - ...with road, half-torn blocks, a furnished flat | break through walls and cross open gaps | digger, wrecking ball (also a swing), boulders behind a gate (`004-…`, `005-…`) | window at the left instead of the wrecking ball ("Wrong direction"); stack mattresses and climb through a broken window (P49); ride down in a rubbish bin (P67, P794); throw the neighbour's loudspeakers out of the window (P188) |
+  + ...with road, half-torn blocks, a furnished flat | break through walls and cross open gaps | crane or digger moved by levers, where the cheerful tune starts (P217); wrecking ball (also a swing, P188); more than one wall to break (P750); boulders behind a wooden flap that come down like hail (P794; `004-…`, `005-…`) | window at the left instead of the wrecking ball ("Wrong direction"); stack mattresses and climb through a broken window (P49); two friends try to break a concrete wall with an old mattress (P122; level not named); ride down in a rubbish bin (P67, P794); throw the neighbour's loudspeakers out of the window of the tall flat (P188). Under one stair a figure could get stuck (N173, 2018) |
+line 18
+  - ...ill, standing stones, river, bell | into the castle, through the town, out at the far side | catapult against the gate or for flying in; stones smash a lock; barrels rolled into place, then five platforms (N63, N830); drawbridge winch; lamps to swing on (`006-…` to `008-…`) | cane as a hanger down a zipline into a bell (P188); boxes at a corner of the wall and climb over (P940); knock over the standing stones with the catapult, 20 minutes of fun (P27) |
+  + ...ill, standing stones, river, bell | into the castle, through the town, out at the far side. One part step by step (P416): climb the castle wall, get to its other side, open the door in it from there, push a wagon through, climb on the wagon and jump on to a house roof. Later: jump over two stone carts, then swing across on a metal hook (N194, N198) | catapult against the gate, or to shoot yourself through the hole in it (N830); stones smash a lock (N728, N830); barrels rolled into place, then five platforms, and after one slip all again (N63); drawbridge winch (P940); lamps to swing on (`006-…` to `008-…`, `081-castle-windmill-and-bridge.jpg`) | cane as a hanger down a zipline into a bell (P188); boxes at a corner of the wall and climb over (P940); fly into a fortress with the catapult, and out again (P285); knock over the standing stones with the catapult, 20 minutes of fun (P27); view from the windmill (P280). Little guidance: one player needed half an hour for the moves and an hour and a half to find the way (N761). Who leaves parts out misses the checkpoints: one fall into the water led back to the start (N665) |
+line 19
+  - ...islands, dam, harbour | from a small boat to ever bigger ones, over the sea to a deep hole | rowing boat with oars, raft, white motorboat to be pushed into the sea with logs, bigger ships (N4, P64, P280, `009-…`); slide over a gap (N97); cable car pulls a wooden dam open (N436) | half the map can be left out (P70); drive a boat against a wall and jump from it (P53); a secret area behind the harbour |
+  + ...islands, dam, harbour | from a small boat to ever bigger ones, over the sea to a deep hole. Order of the parts (put together from N234, P280, N436): (1) small white boat on the beach, rowed; (2) raft; (3) motorboat pushed off the beach; (4) crane; (5) slippery platforms; (6) a last part in the water, where a cable car pulls a wooden dam open and you slide down on a chain; the exit is a deep pit | rowing boat with two oars; motorboat that friends or logs must push into the sea (N4, P149, P280, `009-…`); water wheel (P103); crane worked by a lever, with hooks to hang in (N954); big ship (P64, P414); slide over a gap, crossed once in about 50 tries (N97); cable car that also carries friends (P549), dam (N436). **Guess, because the level isn't named:** after the container ship is unloaded you throw a ring on to a peg and tie two boats to a bollard as a bridge (N688); four small hooks go on the four corners of a container (N66) | half the map can be left out (P70); drive a boat against a wall and jump from it; the intended landing place leads to a secret area (P53). Alone it can be done but is stuck at every turn and is "designed entirely for several" (translated, N761); the end is the hardest part (P103); every slip means drowning (P22). Eleven negative reviews name the boats or this level as their low point (own count: N4, N76, N77, N97, N104, N234, N251, N688, N728, N761, N952) |
+line 20
+  - | 8 | **Power Plant** 2016-07-22 | dark yard with pylons, cooling towers, statue, long road | bring power to the gates, then coal to the furnace | red and blue cables, generators, batteries, forklift, dump truck, conveyor belt, furnace (`010-…`, `011-…`; N4, N35) | carry the batteries with you to the end (P27); steal the block under the statue (N4); 3 to 5 minutes by climbing (P57). The achievement is called "The End?" |
+  + | 8 | **Power Plant** 2016-07-22 | yard with dark asphalt, pylons, cooling towers, a big statue, a long winding road (`082-power-plant-yard-with-statue.jpg`) | first half: wires into the right sockets for the gates; second half: up the winding road by truck, coal on a conveyor belt, back down, coal into the furnace (N4, N35). **Two views:** N4 and N35 tell the driving as the only way on; P147 says that small car and road have nothing to do with getting through, and N35 found a second, equal truck already waiting at the top | red and blue cables, generator with a starter rope (N66), batteries, forklift to move the things you need (P188), dump truck, conveyor belt, furnace (`010-…`, `011-…`); electric doors that close on heads (P169) | carry the batteries with you to the end (P27); climb out of the first room, hang on a wire, take the block of the statue (N4); 3 to 5 minutes by climbing (P57). Three batteries for one machine is an achievement; which machine is meant isn't clear (N279). The achievement for finishing is called "The End?". Called repetitive or a chore in 2016 (P22, N10) |
+line 21
+  - ...lling platforms, swinging hammers, a big rolling ball (P387, P169, N685, `012-…`, `013-…`) | gap under the last door (P88); fly with the hammers: worked until July 2018 only (N193). Achievement "The End" |
+  + ...lling platforms, swinging hammers, a big rolling ball (P387, P169, N685, `012-…`, `013-…`). Hardest named place: a platform on a lever on to which two boxes must go (P387); the puzzle before the last gives no hint where to begin (N634) | gap under the last door (P88); swing across along the pendulum hammers (P169, February 2018), to fly with them worked until July 2018 only (N193). Achievements: "The End"; stand on the rolling ball, for which one player died hundreds of times (P317, N685). In March 2023 many achievements of this level didn't unlock (P641) |
+line 22
+  - ... the clock tower, and wake the "Frankenstein-inspired monster" (news 2021-10-28) | torches, lamps, a door with a big key, clock tower (`014-…`, `015-…`) | very many hidden places (P288); climb the tower in 40 seconds for an achievement (P317, P875). First level at night |
+  + ... the clock tower, and wake the "Frankenstein-inspired monster" (news 2021-10-28) | torches in stone holders, a furnace, lanterns (`083-dark-torches-and-furnace.jpg`), a door with a big key, clock tower with a bell (`014-…`, `015-…`). Called too much of a brain-teaser by one (N771), stunning by another (P288) | climb the tower in 40 seconds for an achievement (P317, P875), though one short cut in 30 seconds didn't count (N357); another one for the bell (N798); from one platform a player fell twenty times (P811). To repeat the level for one missed achievement took 45 minutes (N272). First level at night |
+line 23
+  - ...| machine halls (hardly described in our sources) | connect the steam pipes (P875) | pipes, pressure (from the name and P875) | not found |
+  + ...| machine halls (hardly described in our sources) | connect the steam pipes (P875) | pipes (P875), pressure (guess from the name) | not found |
+line 24
+  - ... the ice and climb; end of the main row | fire, torch and beams to melt ice (`016-…`, P875, P387) | from the start over the cliff and across the river: done in 5 minutes (P631) |
+  + ... the ice and climb; end of the main row | fire, torch and beams to melt ice (`016-…`, P875); slippery ground on which friends hold hands and fall more than twenty times (P905, who says only "snow mountain", so it may be Hike) | from the start over the cliff and across the river: done in 5 minutes (P631). Called the epilogue (P795). In 2020 the game hung after this level and the achievement for the whole row was lost (P335) |
+line 30
+  - | 13 | **Thermal** 2020-04-02 | winner of a players' contest (title only) | up to a summit (P875); else not described | not found | - |
+  + | 13 | **Thermal** 2020-04-02 | first winner of the makers' "Worldwide Workshop" contest (title only) | up to a summit (P875); else not described | not found | - |
+line 31
+  - | 14 | **Factory** 2020-05-23 | winner of a players' contest (title only) | a factory that must be set going and makes parts (P811, P875) | not found | two players found the exact timing hard (P811) |
+  + | 14 | **Factory** 2020-05-23 | winner of a players' contest (title only) | a modern factory (P740) that makes parts (P875) | not found | a pair jokes that setting a factory going needs quick, exact, agreed work (P811; the level isn't named, it may be Power Plant) |
+line 32
+  - | 15 | **Golf** 2020-09-17 | not found; a title of April 2020 names a Golf level together with a new 10,000-dollar contest (title only) | a golf course (P875) | golf pieces later came to the level editor (news 2025-09-15) | - |
+  + | 15 | **Golf** 2020-09-17 | a player who won a contest: the heading of a page about it calls it another contest-winning community stage (title only); the name wasn't found | a golf course (P875) | golf pieces later came to the level editor (news 2025-09-15) | the update looks "very sweet" to one player (translated, P244) |
+line 33
+  - ...only; `017-…`) | jumping boards, ball games, a drone that explores the whole map (P417) | small doll figures are hidden everywhere (N490) |
+  + ...only; `017-…`) | jumping boards, ball games, a drone that explores the whole map (P417) | little character dolls to find as a wink, but no hidden corners or short cuts, as in all newer levels, says one player (N490; P725 finds small games in the corners); nice places to throw friends down (P417) |
+line 34
+  - ...mpfire with sticks to roast on (`018-…`, `019-…`; news) | the blue plane needs good timing (N418) |
+  + ...mpfire with sticks to roast on (`018-…`, `019-…`; news) | the blue plane needs good timing, both to get ready and to jump off; fewer puzzles and small games than before (N418); "almost zero" hidden things (N490). Friends sit at the fire together (P549); roasting marshmallows and gathering gems is named without a level (P767) |
+line 35
+  - ...ity, fans, numbered test rooms, a cannon room (`020-…`, `021-…`) | door in the cannon room stuck until 2021-12-21; "almost zero" hidden things (N490) |
+  + ...ity, fans, numbered test rooms, a cannon room (`020-…`, `021-…`) | door in the cannon room, late in the level, stuck until 2021-12-21 (news; P524); "almost zero" hidden things (N490); four jump pads in a row annoy (N510), another player dislikes jump pads and door noise and yet calls it "the most fantastic and brilliant map" (N492) |
+line 36
+  - | 19 | **Lumber** 2021-11-09 | David Nielsen | woods, rapids, tree tops | boats that tip over, white-water ride, forestry machines, power cables, catapult, zipli...
+  + | 19 | **Lumber** 2021-11-09 | David Nielsen | woods, rapids, a wide roof of tree tops to climb through (news) | boats that tip over, white-water ride, forestry machines, power cables, catapult, zipli...
+line 37
+  - ... cables (`024-…` to `026-…`) | put a hat on a cactus (N533); one slip = start again (N613) |
+  + ... cables (`024-…` to `026-…`) | put a hat on a cactus (N533); one slip = start again (N613); a wrongly coloured cable can't be pulled out again, yet the power flows all the same (N357); "so many hard things" for the badges (N637) |
+line 38
+  - ...h-birthday contest), built by David | inside a tower up over lava | power cells to carry, chains, rope bridge, pipes to walk, air jets, a launcher to aim; at the end a pipe sucks you in and shoots you out (N285, N590, N598, `027-…`, `028-…`) | the most disliked older level: drop a cell at the end and you start the climb again (N300) |
+  + ...h-birthday contest), built by David | inside a tower up over lava | power cells to carry, at least two of them at the end (N644), chains to swing on, rope bridge, a jump round a right angle with the cell in hand, pipes to walk, air jets that miss you if you still have speed, a launcher to aim without any mark; at the end a pipe sucks you in and shoots you out, sometimes past the landing place (N285, N590, N598, `027-…`, `028-…`) | named in nine negative reviews (own count: N285, N300, N590, N598, N602, N607, N613, N616, N644): almost no puzzles, only skill (N602); drop a cell at the end and you start the climb again (N300); two to two and a half hours for a pair (N602, N607) |
+line 39
+  - ...leaner, balloon to blow up, toy boat (`029-…` to `031-…`) | one player couldn't finish it (N758) |
+  + ...leaner, balloon to blow up, toy boat (`029-…` to `031-…`) | one player couldn't finish it in May 2024 (N758) |
+line 40
+  - ...wheels | coal boilers, copper circuits, molten metal, lightning coil (`032-…`, `033-…`) | weak guidance and dark places (N613) |
+  + ...wheels | coal boilers, copper circuits, molten metal, lightning coil (`032-…`, `033-…`) | "one of the most challenging levels", say the makers (news); weak guidance and dark places (N613, who names this level and Museum together) |
+line 41
+  - ...arrels (`034-…` to `036-…`) | hidden paths; giant statue with the date "JULY XVII MMXVI". The end gate was broken for months (N669, N703, N717) |
+  + ...arrels (`034-…` to `036-…`) | hidden paths; giant statue with the date "JULY XVII MMXVI". From August 2023 the end gate didn't open for months and barrels vanished (N703, N713); only climbing round it helped (N9); in May 2024 it still couldn't be finished (N758). A player gives the share of finishers as 0.9% (N717) |
+line 42
+  - ...| not named | sea floor with ruins, wreck and an abandoned laboratory; the pull downwards feels weak (N384) | giant jellyfish to bounce on, water slides, sea mines as swings (`037-…` to `039-…`) | last pillar must fall as a bridge, often failed (N752, N789) |
+  + ...| not named | sea floor with ruins, wreck and an abandoned laboratory; the pull downwards is so weak that climbing over a wall throws you off (N384) | giant jellyfish to bounce on, water slides, sea mines as swings (`037-…` to `039-…`) | a stone must break the last pillar so that it falls as a bridge; it often failed, once it worked only at the third try after loading the checkpoint (N752, N789) |
+line 43
+  - | 26 | **Dockyard** 2024-06-05 | not named | shipyard, very high | lifts, hooks, cranes, masts, containers (`040-…`, `041-…`) | praised for good guidance (N613) |
+  + | 26 | **Dockyard** 2024-06-05 | not named | shipyard, very high | lifts, hooks, tower cranes, masts of sailing boats, ships, containers (`040-…`, `041-…`; news) | praised for good guidance and puzzles (N613) |
+line 44
+  - ... break in at night and take one idol "that most definitely does not belong in a museum" | sewer wall, power for a ladder, cranes, fans, glass roof, exhibition puzzle, rides on fountain jets, lasers, wall and vault to blow open, hook on a helicopter (`042-…` to `044-…`) | three hidden eyes = "Eye Spy"; three turning platforms and the last hook are hated (N785, N806, N986) |
+  + ... break in at night and take one idol "that most definitely does not belong in a museum" | in this order (news 2024-09-12): smash the wall of the sewers; gather power to lift a ladder; cranes and fans up to the courtyard; climb on the glass roof and cut through it; an exhibition puzzle (vases on a scale); ride the jets of the fountain; dodge lasers, blow a hole in the wall, blow up a vault, switch off the alarm (a cannon belongs to the level, news 2024-09-26); hang the idol on a helicopter (`042-…` to `044-…`, `085-museum-idol-hall.jpg`) | three hidden eyes = "Eye Spy", which didn't unlock for some (N785, N798); three turning platforms at the end are hard to catch, and they throw you off once you are up (N785, N806); the last hook won't hang on, or falls in a wrong place (N789, N813, N986) |
+line 45
+  - ...oks, ziplines, tree climbing, broken bridges, rubber boat, torches (`045-…` to `047-…`) | details from N799: rope swing at the start, air pump behind boards, a **potato** that you carry all the way and plant on the summit, where it becomes a tree; backpack to hang on a snap hook |
+  + ...oks, ziplines, tree climbing, broken bridges, rubber boat, torches (`045-…` to `047-…`) | in detail from one angry review (N799): start on a floating island with a cellar of no clear use; two rope swings in a row; the leaves of the same kind of tree as steps, three times; bright white blocks to stand on; air pump for the boat behind two boards in a hole in the wall; boards to lay over a bridge, a tower stair with missing boards, a last hanging bridge whose boards break at random; an upturned pot under which you drag a **potato** all the way (signs tell you so) to plant it on the summit, where it becomes a tree; a backpack to fix on a snap hook and pull up a height, too hard for one. Torch and flashlight were of no use to that player; whoever is lost walks along the edge of the map |
+line 46
+  - ...t: steer the raft without touching a ring cake (title of a player's picture, translated). Gear stuck, raft flew away (N812, N835) |
+  + ...t: steer the raft without touching a ring cake (title of a player's picture, translated). A gear got stuck though it stood right (N812; N384 tells the same of three flat gears in June 2025 without naming the level); after a bump the raft flew away and no new one came (N835); runs less smoothly than others (P876) |
+line 47
+  - ...med; Chinese name means "back rooms"° | white test halls with a giant statue of the figure | power cuts, floor plates, **shrink ray**, coloured pyramids, violet and orange cubes that pull and push, light beams as keys and as bridges, a maker with four moulds of which two are enough (N852, N675, `051-…` to `054-…`) | jump over the second room with a violet cube (N852); light bridges were invisible for guests (N854) |
+  + ...med; Chinese name means "back rooms"° | white test halls with a giant statue of the figure; easy rooms first (news) | power cuts, floor plates, then a **shrink ray**, coloured pyramids, violet and orange cubes that pull and push, light beams as keys and as bridges, a maker with four moulds of which two are enough (N852, N675, `051-…` to `054-…`) | jump over the second room with a violet cube (N852); online only the host saw light paths, balls and key objects, the guests heard their own steps on a bridge that they couldn't see (N854, N860, N861); an enlarged thing could still look small (N854); too long, too much climbing, too many repeats (N520). Without music and achievements at the start (N675) |
+line 48
+  - ...5-…` to `057-…`) | guests Nemo and Otta from *Party Animals*; checkpoints far apart (N985) |
+  + ...5-…` to `057-…`) | guests Nemo and Otta from *Party Animals*; checkpoints far apart (N985); one player suspects a background made by a program (N796, a single voice) |
+line 49
+  - | 32 | **Viking** 2026-03-05 | not named | village, mountain, fjord | training dummies, catapult, battering ram, block of ice, barrel ride, long ship (`058-…` to `061-…`) | guest *Dave the Diver*; too easy for some, key lies a me...
+  + | 32 | **Viking** 2026-03-05 | not named | village at the foot, mountain with ruins on top, fjord, storm (`084-viking-storm-and-lightning.jpg`) | in this order (news): through the village past training dummies; ride a catapult up the mountain path; bring a battering ram into place; use the big block of ice cut from the slope; barrel ride through the icy fjord; sail away on the long ship (`058-…` to `061-…`) | guest *Dave the Diver*; too easy for some, key lies a me...
+line 51
+  - ...ange beams, buttons, loose walkways, "floor is lava", drone, explosion (`067-…` to `071-…`) | basketball court; two skins |
+  + ...ange beams, buttons, loose walkways, "floor is lava", drone, explosion (`067-…` to `071-…`, `086-jail-helicopter-pad.jpg`) | basketball court; two skins; one player rejects the link with Roblox because of children's safety (N526, a single voice) |
+line 55
+  - ...n this list:** Steam, Thermal, Factory and Golf are hardly mentioned in the 1,985 reviews and in the saved posts (which begin only in 2021), and there is no picture of them among our candidates.
+  + ...n this list:** Steam, Thermal, Factory and Golf are hardly mentioned in the 1,985 reviews (dates in P201, one word each in P875, half a sentence in P740 and P244) and in the saved posts (which begin only in 2021), and there is no picture of them among our candidates. We searched for their names in eleven languages.
+line 56
+  + **Which levels hurt most?** Own count of negative reviews that name a level as a low point: Water 11 (two of them, N688 and N952, speak only of boats), Tower 9, Test Chamber 8 (N300, N520, N604, N675, N852, N854, N860, N861; N872 describes the same faults without a name), Museum 7 (N613, N785, N789, N798, N806, N813, N986), Castle 6 (N63, N194, N198, N665, N761, N830), Port 5 (N9, N703, N713, N717, N758). Water hurts through steering, Tower and Museum through exact jumps, Test Chamber and Port through faults.
+line 66
+  - ...th a trebuchet, claw crane over a present, fireworks (`072-…`, `073-…`; news 2021-12-15). Achievement for landing with the snowboard in a stone circle, called almost impossible (N302, P407) |
+  + ...th a trebuchet, claw crane over a present, fireworks (`072-…`, `073-…`; news 2021-12-15). Friends drive the train, hand out presents and fire at each other (P549). Achievement "decorate the lobby"°: land with the snowboard in a stone circle; more than a hundred tries didn't unlock it (N302, P407) |
+line 137
+  - | Level contests | January and April 2020 (title only) | 10,000 USD | Thermal, Factory |
+  + | "Worldwide Workshop" contest or contests | before April 2020; by 22 February 2020 two contests with 10,000 USD had been held (P340) | 10,000 USD | Thermal (called the first prize-winning level), Factory and Golf are winners (titles only). Which contest gave which level isn't known |
+line 138
+  + | New level contest | announced 23 January 2020 (title only) | 10,000 USD | result not found |
+line 139
+  + | New level contest | announced 27 April 2020, together with Golf (title only) | 10,000 USD | result not found |
+line 180
+  - ...lated, P317); right an overturned bench, gather gems on a heap (P111); decorate the lobby°, zipline°, rolling° (P407); hat on the cactus (N533); "The Cove-r Up!" in Underwater; "Eye Spy" in Museum. The num...
+  + ...lated, P317); right an overturned bench, gather gems on a heap (P111); decorate the lobby° (the snowboard landing of the Christmas lobby, see section 2; N302), zipline° and rolling° (P407); ride so many metres in a rubbish bin, done by hopping while holding its rim (P67); hat on the cactus (N533); "The Cove-r Up!" in Underwater; "Eye Spy" in Museum. The num...
+line 191
+  - | 2018-10 | no more updates for Linux; Linux and Windows players can't meet online (N288) |
+  + | 2018-10 | no more updates for Linux; Linux and Windows players can't meet online (N288). What this means today: section 8 |
+line 193
+  - | 2021-04 | PS5, Xbox Series |
+  + | 2021-04-20 | PS5 and Xbox Series announced, free for owners of the older version |
+line 203
+  + - **Linux today:** on a Linux computer Steam still installs the old Linux version by itself (N894, N962). It lacks the later levels (N920), runs alone (N964), but can't meet other players (N894, N900, N945, N964). Forcing Steam's Proton layer loads the current Windows version and brings back playing together (N900, N962). Nothing in the game tells the buyer (N945).
+line 204
+  + - **Mac:** still served (store), but one player found that no Xbox or PS4 pad works there, and got no answer from the publisher for months, though the shop page promises full controller support (N845, July 2025).
+line 206
+  - ...t 6 euros (N914). Phones meet only phones (N914, N979). Touch control is called bad (P430).
+  + ...t 6 euros (N914). Phones meet only phones (N914, N979). Touch control is called bad (P430), yet two players finished all official levels of their time on a phone, one in nearly 100 hours (P732, P818).
+=== 03-progression-and-economy.md
+line 18
+  - ... the first year on (N43), and exploring a cave to the end can bring nothing at all (N233).
+  + ... the first year on (N43), and exploring a cave to the end can bring nothing at all (N233). Others say the opposite: hardly any side way is pointless (P98), and newer levels have small games in their corners (P725).
+line 39
+  - | All achievements | 47, 54 and 64 hours | P472, P738, P974 |
+  + | All achievements | 10.5 hours in 2017 with nine levels; later 47, 54 and 64 hours | P98; P472, P738, P974 |
+line 102
+  - ...lost their version (N288, the most helpful complaint after the Chinese boxes: 1,684 votes) |
+  + ...lost their version (N288, the most helpful complaint after the Chinese boxes: 1,684 votes), and Steam still hands them the old one (N894, N920) |
+line 103
+  + | | the way you play is recorded and nobody says so (N161, one long review with 588 votes; see 09-17) |
+=== 04-art-and-look.md
+line 27
+  - | Rocks | large slanted planes, two or three tones of one colour | `045-…`, `025-red-rock-radar-dish.jpg` |
+  + | Rocks | large slanted planes, two or three tones of one colour; in Mountain square blocks like stairs | `045-…`, `025-red-rock-radar-dish.jpg`, `080-mountain-first-terraces.jpg` |
+line 28
+  - | Water | a net of big triangles that move slowly, light blue, no foam except at falls | `009-water-motorboat-at-sea.jpg`, `022-lumber-raft...
+  + | Water | a net of big triangles, light blue, no foam except at falls | `009-water-motorboat-at-sea.jpg`, `022-lumber-raft...
+line 29
+  - | Trees | cones and lumps in few pieces; leaves are blocks, not leaves | `048-candyland-castle.jpg`, `056-steampunk-party-metal-walkway.jpg` |
+  + | Trees | cones and lumps in few pieces; leaves are blocks, not leaves; bare trees are forked angular tubes | `048-candyland-castle.jpg`, `056-steampunk-party-metal-walkway.jpg`, `086-jail-helicopter-pad.jpg`, `080-…` |
+line 32
+  - ...flat bright areas | `033-copper-world-molten-metal.jpg`, `027-tower-battery-over-lava.jpg` |
+  + ...flat bright areas | `033-copper-world-molten-metal.jpg`, `027-tower-battery-over-lava.jpg`, `083-dark-torches-and-furnace.jpg` |
+line 42
+  + | Mountain | sand brown | hardly any: grey-blue sky, one bare tree (`080-…`) |
+line 44
+  - | Power Plant | dark grey asphalt, white concrete | yellow, red, blue (`010-…`, `011-…`) |
+  + | Castle | grey stone, fresh green grass, yellow sand | brown wood of catapult and windmill (`006-…`, `081-castle-windmill-and-bridge.jpg`) |
+line 45
+  + | Power Plant | dark grey asphalt, white concrete | yellow, red, blue (`010-…`, `011-…`, `082-power-plant-yard-with-statue.jpg`) |
+line 51
+  - | Museum | cream yellow | green lasers, chequered banners (`043-…`, `044-…`) |
+  + | Museum | cream yellow, in the last hall dark brown | green lasers and lamps, chequered banners (`043-…`, `044-…`, `085-museum-idol-hall.jpg`) |
+line 75
+  - ...aze, noon, blue night. Weather is part of the place: snow in Ice and the Christmas lobby, storm light in Viking, freezing fog in Hike.
+  + ...aze, noon, blue night. Weather is part of the place: snow in Ice and the Christmas lobby, rain and lightning in Viking (`084-viking-storm-and-lightning.jpg`), freezing fog in Hike (news).
+line 76
+  - - Light as a tool: torches in Dark and Hike, the shining cell in Tower (`047-hike-cave-with-torches.jpg`, `027-…`).
+  + - Light as a tool: torches in Dark and Hike, the shining cell in Tower (`083-…`, `047-hike-cave-with-torches.jpg`, `027-…`).
+=== 05-story-and-characters.md
+line 32
+  - ... Bob | stone, grey, golden; often with a crate under the arm | - | landmark in Power Plant, Port, Test Chamber, birthday level | the ordinary worker as a hero |
+  + ... Bob | stone, grey, golden; often with a crate under the arm | - | landmark in Power Plant (`082-power-plant-yard-with-statue.jpg`), Port, Test Chamber, birthday level | the ordinary worker as a hero |
+=== 07-controls-and-interface.md
+line 8
+  - | Look, steer the arms | mouse | right stick | right stick (guess) | - |
+  + | Look, steer the arms | mouse | right stick (P258, N88) | right stick (guess) | - |
+line 9
+  - | Left arm | hold left mouse button | hold left trigger (N51); one player says shoulder button (P750) | ZL (P416) | - |
+  + | Left arm | hold left mouse button | hold left trigger (N51, P258); two players say shoulder button (P750, N830) | ZL (P416) | - |
+line 17
+  - PlayStation: not named in our sources.
+  + The column "Switch" rests on one Steam review (P416) that uses the button names ZR, ZL, A and X. Whether that player sat at a Switch or used such a pad on a computer isn't said.
+line 18
+  + PlayStation: no list of buttons in our sources. On computers a PS3 pad didn't work in 2018 (N215), a Switch Pro pad wasn't recognised in 2022 (P575), and on a Mac neither Xbox nor PS4 pads did anything in July 2025 (N845), although the shop page says "full controller support".
+line 23
+  - ...e or pad?** Players disagree: pad is better (P120, P141, P260), mouse is better (N88, N443). Climbing is easier with the mouse, driving and walking with the pad (our reading of the...
+  + ...e or pad?** Players disagree: pad is better (P120, P141, P260), mouse is better (N88, N443, P258). Climbing is easier with the mouse, driving and walking with the pad (our reading of the...
+line 73
+  + | Linux | Steam installs the old Linux version by itself; it can't join others (N894, N900, N945, N964). Set Steam's Proton layer for the game first, then the current version is loaded (N900, N962) |
+line 75
+  + | Achievements | meant for all in the room, but guests don't always get them; the host should do the deed (P391, P811 against P871; see 01, section 7) |
+line 100
+  + | Privacy | nothing named in our sources | one player found that play is recorded with time and level and that no page tells it (N161; see 09-17) |
+=== 08-what-players-liked.md
+line 32
+  - - **How often:** own tally about 77 of the 633 positive reviews since May 2020.
+  + - **How often:** about 60 of the 634 positive reviews since May 2020 (two searches with words about updates and new levels gave 65 and 78 hits; all were read, the rest mean something else).
+=== 09-what-players-disliked.md
+line 3
+  - ...m July 2016 to December 2026, all read; half of the writers had played less than 5.7 hours. Bad sides named in good reviews are used too. Own tallies are rough. Press reviews could...
+  + ...m July 2016 to December 2026, all read; half of the writers had played less than 5.7 hours when they wrote. Bad sides named in good reviews are used too. Own tallies are rough. Press reviews could...
+line 8
+  - - **How often:** own tally about 255 of 992, spread over all years.
+  + - **How often:** own tally about 255 of 992, spread over all years. The boats of the level Water alone are the low point in eleven of them (N4, N76, N77, N97, N104, N234, N251, N688, N728, N761, N952).
+line 42
+  - ...laces became rarer (N490). Port's end gate stayed broken from August 2023 for months (N703).
+  + ...laces became rarer (N490). Port's end gate stayed broken from August 2023 for months (N703, N713), and in May 2024 a player still couldn't finish it (N758).
+line 79
+  - ...n October 2018 without a word on the shop page; those players could no longer meet others.
+  + ...n October 2018 without a word on the shop page; those players could no longer meet others. Today Steam still puts the old version on Linux computers by itself: later levels are missing (N920) and friends can't be met (N894, N900, N945, N964), until the player forces the Proton layer (N900, N962).
+line 80
+  - - **How often:** own tally about 24 of the 139 negative ones of 2018/19, five later.
+  + - **How often:** own tally about 24 of the 139 negative ones from February 2018 to July 2019, and ten since 2022 (N552, N588, N589, N594, N783, N894, N900, N920, N945, N964).
+line 103
+  - - **What:** some don't unlock (bell, snowboard, three batteries, eyes, only for the host); new ones ruin a finished list.
+  + - **What:** some don't unlock (bell, snowboard, three batteries, eyes, many in Aztec in March 2023: P641); new ones ruin a finished list. In a group two players say that both get an achievement when one does the deed (P391, P811), one saw it come only for the host (P871).
+line 106
+  - - **Why:** collectors love an ending. Here there is none.
+  + - **Why:** collectors love an ending. Here there is none; and who plays as a guest can't be sure that the deed counts.
+line 107
+  - - **For a new game:** each later level brings its own separate list.
+  + - **For a new game:** each later level brings its own separate list, and a deed counts for everyone in the room, with a visible sign for each.
+line 133
+  + ### 17. How you play is recorded, and nobody says so
+line 134
+  + - **What:** one player watched what the game sends out (first in February 2018, looked at again in April 2019 and March 2022). It names two services: Unity Analytics, which belongs to the engine, and a second one of a firm called Terahard, hosted at Amazon. Sent are, by this review, facts about the computer (processor, memory, graphics card, screen, language, a device number), the level reached with the time, and even clicks in the main menu. In March 2022 nothing important had changed.
+line 135
+  + - **How often:** one long review (N161), but with 588 votes the fourth most helpful of all 992 negative ones, after N117, N288 and N312. We couldn't test what it says.
+line 136
+  + - **Quotes:** "Informiert werden Kunden natürlich wieder nicht über dieses Vorgehen." (N161; in English: customers are of course again not told about it)
+line 137
+  + - **Why:** less the counting than the silence: since 2016 no word about it stood on the shop page, says the writer. The writer adds that the game runs well without these services, also online.
+line 138
+  + - **For a new game:** ask before the first number is sent, say in two plain sentences what is counted and why, keep an off switch in the first menu, and count nothing at all about children (ages from 5 play this game, N631).
+line 149
+  - | the end gate didn't open | 25 and more | N717, N789 |
+  + | the end of a new level couldn't be reached | 25 and more | N717, N789 |
+=== 10-similar-games.md
+line 59
+  - - **Worth learning:** fill side ways with small rewards. Here a cave can be empty (N233).
+  + - **Worth learning:** fill side ways with small rewards. Here a cave can be empty (N233), though others found hardly any pointless corner (P98, P725).
+=== 11-how-ours-could-be-better.md
+line 76
+  - ...e album, a joke of the narrator, a machine that plays a tune. Answers 09-4 and N233, N490.
+  + ...e album, a joke of the narrator, a machine that plays a tune. Answers 09-4 and N233, N490. Two players do praise the corners of this game (P98, P725), so the aim is to make their experience the rule.
+line 94
+  - ... of achievements. Each yearly gift has a small separate one. All count for the whole group and can be done again from the nearest checkpoint. Answers 09-13.
+  + ... of achievements. Each yearly gift has a small separate one. All count for the whole group, guest or host, with a small sign over each head so that nobody doubts it, and can be done again from the nearest checkpoint. Answers 09-13.
+line 98
+  + ### 22. Ask before counting
+line 99
+  + At the first start one page in plain words asks whether we may count which level is reached, because it helps us to find the hard places. Yes and No are equally big, No costs nothing, the switch stays in the first menu, and a third button shows exactly what was sent. No device numbers, nothing at all in the children's setting. Answers 09-17.
+=== 12-sources.md
+line 13
+  - ...16 to December 2026, all read with their cut-off ends. Totals of all reviews and per month |
+  + ...16 to December 2026, all read with their cut-off ends. Totals of all reviews and per month. The makers answered one review of the sample (P185, in Chinese): they are glad about it, wish the writer friends to play with and will keep adding content |
+line 14
+  - ... pictures | one address for each in `images/index.md` | 137 candidates seen on 23 sheets, 79 kept |
+  + ... pictures | one address for each in `images/index.md` | 137 candidates seen on 23 sheets, 86 kept |
+line 20
+  - Twelve searches were made; only titles and addresses could be seen.
+  + Sixteen searches were made (twelve for the first version, four on 2027-01-01 for the repair); only titles and addresses could be seen.
+line 24
+  - | https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/13 to /19 | Level 11 Steam, 12 Ice, 13 Thermal, 14 Factory, 15 Golf, 16 City, 17 Forest |
+  + | https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/6, /10, /12 to /20, /22, /23 and /25 (the page number is the level number plus two) | Level 4 Mountain, 8 Power Plant, 10 Dark, 11 Steam, 12 Ice, 13 Thermal, 14 Factory, 15 Golf, 16 City, 17 Forest, 18 Laboratory, 20 Red Rock, 21 Tower, 23 Copper World |
+line 30
+  - ...2020/1/23/news/117766-human-fall-flat-all-kicks-off-competition-with-10000-grand-prize/ | first contest with 10,000 dollars |
+  + ...2020/1/23/news/117766-human-fall-flat-all-kicks-off-competition-with-10000-grand-prize/ | a contest with a 10,000-dollar prize begins |
+line 31
+  - .../4/27/news/119201-human-fall-flat-all-gets-new-golf-level-10000-ugc-contest/ | Golf and a second contest |
+  + .../4/27/news/119201-human-fall-flat-all-gets-new-golf-level-10000-ugc-contest/ | Golf and a new contest |
+line 32
+  + | https://www.destructoid.com/human-fall-flat-is-getting-a-wacky-golf-level/ | the heading calls Golf another contest-winning community stage |
+line 33
+  + | https://gamegrin.com/news/the-first-prize-winning-worldwide-workshop-level-added-to-human-fall-flat | the first prize-winning Worldwide Workshop level is added |
+line 34
+  + | https://destructoid.com/?p=249423 | the contest-winning Thermal level is added on PC |
+line 35
+  + | https://expansivedlc.com/human-fall-flat-receives-first-worldwide-workshop-competition-level-from-today/ | the first level of the Worldwide Workshop contest is out |
+line 58
+  - | What happens in Steam, Thermal, Factory and Golf | news, all reviews, searches with English, Chinese, Russian, German, French, Spanish, Portuguese, Italian, ...
+  + | What happens in Steam, Thermal, Factory and Golf; the names of the makers of these levels and of City | news, all reviews, titles of web pages, searches with English, Chinese, Russian, German, French, Spanish, Portuguese, Italian, ...
+line 61
+  - | Buttons on PlayStation; phone controls; full option lists | reviews, news, pictures: no option menu among the pictures |
+  + | Buttons on PlayStation; phone controls; full option lists; whether the Switch buttons in 07 are those of the console | reviews (all languages), news, pictures: no option menu among the pictures |
+line 71
+  + - **N161** tells of data that the game sends out. It is one player's measurement; we can't test it.
+=== images/index.md
+line 5
+  - ...he place is judged by eye from the things to be seen (least sure: 003, 009, 015 and 016). No picture of Train, Mountain, Steam, Thermal, Factory or Golf was among the candidates in a usable form. Pictures showing players' names, underwear or jokes were left out.
+  + ...he place is judged by eye from the things to be seen (least sure: 003, 009, 015 and 016). 080 was recognised as Mountain by the same terraces and bare trees that stand for Mountain in 062; 081 to 083 by the catapult, the statue with cooling towers, and the lanterns; the title of 085 names the museum level. No picture of Train, Steam, Thermal, Factory or Golf was among the candidates. Left out: a picture of a shovel in a rocky cave whose level can't be proved, and pictures showing players' names, underwear or jokes. In all 86 pictures.
+line 30
+  - ...mber-raft-over-the-waterfall.jpg | play | Lumber: a red boat tips over at a waterfall and six players fly out | Failing is the best picture of the game: the fall itself is the reward ...
+  + ...mber-raft-over-the-waterfall.jpg | play | Lumber: a red boat tips over at a waterfall and five players fly out | Failing is the best picture of the game: the fall itself is the reward ...
+line 51
+  - | 043-museum-green-lasers.jpg | effect | Museum: a figure stands by a slope covered with bright green laser beams | Danger is a pure colour that appears nowh...
+  + | 043-museum-green-lasers.jpg | effect | Museum: a figure holds on to a big hanging hook above a slope covered with bright green laser beams | Danger is a pure colour that appears nowh...
+line 65
+  - | 057-steampunk-party-claw-machine.jpg | play | Steampunk Party: four players at three levers of a claw crane with a big pipe | Three levers for one claw: each friend has a job, and nobody sees the whole | https://steamcomm...
+  + | 057-steampunk-party-claw-machine.jpg | play | Steampunk Party: four players at four levers of a claw crane with a big pipe | Four levers for one claw: each friend has a job, and nobody sees the whole | https://steamcomm...
+line 76
+  - | 068-jail-guard-and-cells.jpg | character | Jail: a figure in orange overalls carries a glowing saw-like tool; a guard figure with a moustache hangs in the bars | One round guard with a moustache is ...
+  + | 068-jail-guard-and-cells.jpg | character | Jail: a figure in orange overalls carries a white block with a red shining edge (what it is can't be seen); a guard figure with a moustache hangs in the bars | One round guard with a moustache is ...
+line 88
+  + | 080-mountain-first-terraces.jpg | start | The start of Mountain: sand-coloured terraces, a bare branching tree and the cliff in big square blocks, clouds behind; a player in a basketball shirt crawls up the first slab | Steps of growing height are the climbing lesson: the first is a ramp, the next one hip-high, the cliff behind shows the goal | https://steamcommunity.com/sharedfiles/filedetails/?id=3761660850 |
+line 89
+  + | 081-castle-windmill-and-bridge.jpg | place | Castle from the first meadow: catapult and stones at the left, the castle in the middle, at the right a windmill with a curved wooden bridge and stairs | The main way (catapult, gate) and the side way (bridge, windmill) lie in one picture, so the player chooses at once | https://steamcommunity.com/sharedfiles/filedetails/?id=3435848137 |
+line 90
+  + | 082-power-plant-yard-with-statue.jpg | place | Power Plant: a dark yard with cooling towers, a pylon and the big pale statue on its block; a player pulls a red-knobbed lever, a crate lies on a green floor plate before an open door with a green lamp | The statue is the landmark from which everybody in a group finds the way back; green lamp and green plate show together that the door is open | https://steamcommunity.com/sharedfiles/filedetails/?id=3701525717 |
+line 91
+  + | 083-dark-torches-and-furnace.jpg | light | Dark: a player before a big burning torch in a stone holder, another torch lies on the ground; behind them a furnace with a dial, twisted trees and small lanterns | Fire made of a few flat yellow blocks is the brightest spot, so the player walks from flame to flame | https://steamcommunity.com/sharedfiles/filedetails/?id=3747849794 |
+line 92
+  + | 084-viking-storm-and-lightning.jpg | light | Viking: lightning, rain and grey sky over a wrecked long ship and two giant swords in a rock | Weather tells that the voyage was dangerous before anything happens; the swords stand as a gate for the eye | https://store.steampowered.com/app/477160/ |
+line 93
+  + | 085-museum-idol-hall.jpg | place | Museum: the last hall with a pharaoh's head in a glass case, hooks on long poles, green glowing lamps and a round vault door behind | The prize stands alone in the middle on a star-shaped floor, all lines lead to it | https://steamcommunity.com/sharedfiles/filedetails/?id=3421592006 |
+line 94
+  + | 086-jail-helicopter-pad.jpg | late | Jail: a grey helicopter over a landing place with red flares, fir trees, the prison wall with barbed wire at the right, figures waving | The goal is loud, big and moving: nobody asks where to go | https://store.steampowered.com/app/477160/ |
+123 places changed since the copy of 31.12. 22:17
