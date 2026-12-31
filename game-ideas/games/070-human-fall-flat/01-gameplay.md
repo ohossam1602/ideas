@@ -52,7 +52,7 @@ A hidden command, `climbcheat` (one player writes `climbingcheat`), brings back 
 ## 3. Falling and coming back
 
 - The levels float in the sky. Whoever falls off the edge drops through the clouds and **lands from the sky at the last checkpoint** (P725, P104). It takes seconds.
-- Water: staying under for long means drowning; the achievements "Learn to swim" (drown 10 times) and "Breathing exercise" (get out of the water within the last tenth of a second) play with it. Lava and lasers in later levels send you back too (N300, P811).
+- Water: the figure can't swim (P64); it sinks, can even walk on the ground (N104), and staying under for long means drowning; the achievements "Learn to swim" (drown 10 times) and "Breathing exercise" (get out of the water within the last tenth of a second) play with it. Lava and lasers in later levels send you back too (N300, P811).
 - Things that fall off come back as well. A crate thrown out of the scene returns to the room it came from; one player built a solution on this (P41). A lost boat is back after about ten seconds (N233).
 - "Load checkpoint" in the menu puts the figure and all things of that part back. It is the cure when something is stuck (P158, P876).
 - When one player passes a checkpoint, it counts for all (P158, P750). Lazy players wait, then jump off the edge and land next to the hard-working friend (P725, P923).
@@ -93,7 +93,7 @@ The makers' own advice for level builders (news 2024-06-18): falling platforms t
 ## 6. Difficulty
 
 - Levels 1 to 4 teach, 5 to 8 open up (P147, P155). The Mountain is where climbing is taught (N542).
-- Hard points named by players: the slide over the gap in Water (crossed once in about 50 tries, N97), barrels and five platforms in Castle (N63), driving in Power Plant (N4, N35), Dark as a brain-teaser (N771), the whole of Tower (N590, N598).
+- Hard points named by players: rowing alone in Water (N77, N251) and the slide over the gap there (crossed once in about 50 tries, N97), barrels and five platforms in Castle (N63), driving in Power Plant (N4, N35), Dark as a brain-teaser (N771), the whole of Tower (N590, N598).
 - There is no difficulty choice. Helps: friends, hint films, the hidden commands, other people's films on the internet.
 - With two or more, many puzzles fall apart because they are made for one (P780, N136). With eight, everything is faster and nothing is orderly.
 
@@ -109,7 +109,7 @@ There are no enemies until Jail (2026), where cameras throw an orange beam and a
 | Online with strangers | 2 to 8 | list of rooms; join in the middle of a level (P307, P876) |
 | Remote Play Together | 2 | only the host owns the game (news 2021-03-24) |
 
-**Rules of a room.** The host's computer does the physics; others feel a delay and a slippery floor when the line is bad (N286, N545). The host picks the level and the lobby and can throw people out. One player finishing the level finishes it for all (N618). No points, no winner. Friends hold, drag and throw each other as they like; 'PvP' on the shop page means exactly this (guess).
+**Rules of a room.** The host's computer does the physics; others feel a delay and a slippery floor when the line is bad (N286, N545). The host picks the level and the lobby and can throw people out. One player finishing the level finishes it for all (N618). **Achievements:** two sides. A Polish and a German player say that both get it when one does the deed (P391 in 2020, P811 in 2025); a third saw it come only when the host did it, and advises to let the host do all of them (P871, October 2025). So it is meant for all and fails for guests at times (our reading). No points, no winner. Friends hold, drag and throw each other as they like; 'PvP' on the shop page means exactly this (guess).
 
 **What people do with it:** wrestle for the best place, throw friends into the void, hang on to their legs, block doors, shoot friends out of the catapult, race with trucks, play dead (P62, P549, P794). Some never try to solve anything and only make mischief, the whole evening (P923).
 
@@ -133,7 +133,7 @@ The minutes are our guess from the reviews; one player says that the body obeys 
 - **Hint devices.** In the levels lie yellow devices (P13), called video tapes (P188) or radios (P387) by players. Touching one plays a short, old-looking film in which Bob shows the trick, with the narrator's voice and texts in your language. You can skip them.
 - **Help on delay.** If you try too long, the game offers a hint (P690).
 - **Shape and colour.** See the table in section 4.
-- **What it fails to teach:** looking down as the way to pull yourself up (N173); that a pad needs right stick and jump at the same time (N51, N88); what the coloured systems in Test Chamber do (N852).
+- **What it fails to teach:** where to go at all, in wide levels such as Castle (N761); looking down as the way to pull yourself up (N173); that a pad needs right stick and jump at the same time (N51, N88); what the coloured systems in Test Chamber do (N852).
 
 ## 10. What makes tension, laughter and pride
 
