@@ -129,3 +129,110 @@ Facts:
 - N958 "compensated sprint" problem.
 ## NEGATIVE TOTAL: 998 read. online trouble about 640-660 of 998 (my running tallies: 48+98+160+170+165=641).
 ## Developer answers (48)
+- 48 answers by Team17 support, 47 of them 2018-08..2019-08, one 2022-03 (N426): driver update, network guide, NAT open, no VPN. "the game hasn't got its own servers" (N90, 2019-02 ff.; N123 "does not use our own servers, it all goes through Steam"). N86 answer 2018-12-29: 3 local + 1 online possible, each needs own controller when online. N76 answer: game saves after each level. N112: known bug food on plates (2019-06).
+- savepoint 1 ok.
+## Review notes: positive
+### pos-01, pos-02 (P1-P76, 2018-08..2018-12)
+Tally themes P1-76: friends/chaos fun ~45; friendship/couple jokes ~25; cute graphics ~16; online coop as new ~12; throwing ~8; easy to learn 3 buttons ~8; alone boring ~14; lag even so ~16; easy vs OC1 ~8; music good 7 / repetitive 2 (P1,P69).
+**KEVIN UNLOCKS (P24, list by a journalist from Ghost Town Games)**: combo N = N dishes delivered in order. solo/coop: K1: 1-1 combo 2/2; K2: 2-2 combo 3/5; K3: 2-4 score 600/1000; K4: 3-1 450/1100; K5: 4-3 combo 4/5; K6: 4-5 400/500; K7: 5-5 combo 5/8; K8: 6-4 combo 5/7. (2018-08)
+Facts:
+- P1 de: story 6 levels per world; press preview; Arcade: choose favourite environment, random playlist of levels; Versus: on time; 3 keys; story, arcade also single; public & private lobbies; every state of an ingredient has own texture; map bleak; music repetitive.
+- P17 (564h zh): 6 worlds × 6, 8 hidden; 4 stars; star scores scale with number of players; in some levels fewer people easier; up to 4 (tricks for 8); in some levels clock paused at start; DLC: Christmas, spring, beach, campfire, hungry night, circus; roles: separated blocks vs free; dishwasher role; can play DLC, get achievements & chefs with a host who owns it.
+- P19 tw: 3-4 h for six worlds all 3-star; Kevin 1,3,5,6; cucumber and nori colours too similar; no leaderboards; stars low; pancakes fried vs cakes baked; chef only in main menu; some dizzy after a while.
+- P21 ko: launch day lobbies fill in 30s; one lagging holds all at loading.
+- P22 ja: story online only by invitation; public coop = voting or random levels.
+- P25 order bonus. P26 plays solo as puzzler. P27 only 12 hard levels.
+- P29 ja: wrong/late -> minus points. 
+- **P30 zh tips**: plates (dirty too) and cookware can't be thrown; hold plate and use on raw items, items in pan; throw onto partner with empty hands/onto boards/into pots; only horizontal; potato cut combines with tomato, cheese..; tortilla with rice, meat (not nori); buns with anything; combined ingredients can't be thrown; cookware usable from 4 sides (oven from behind, sink); rice & pasta boil; burger meat chopped then fried; order bonus; mixer: egg, flour first, honey (chopped) later; washed plate used directly; dash has no cooldown (vs N64); random fire level: one on extinguisher; all levels with joystick are hard; 5-6 dizziness; emotes hello. 
+- P36 ko split keyboard: right Alt/Ctrl. P40 fr OC1.5; no level maker. P45 (2018-09) 2+2 not possible then.
+- P54: less readable; water pistol; items on vertical surface can't be told; Surf'n'Turf better balanced.
+- P56 30h 80% achievements; P57 4 stars.
+- P66 throw at friend to push into abyss. P68 th: 5-10 min wait for online; emotes only; 4 star counts for host only (2018-11; fixed?); DLC playable if host owns.
+- P69 br: **Necro-Nomnom-Icon** book, Onion King; panda, crocodile, cat; dash; 6×6; tip = points; music little variety; P2P.
+- P73: stars adjusted to number of players. P75 heights hard to tell; split keyboard: keyboard cook must be player 1. P76 tr: pad split into 2, keyboard split into 2; 3 people can't search for 1.
+### pos-03, pos-04 (P77-P197, 2018-12..2020-03)
+Tally (121): friends/chaos/laughter ~80; relationship test/jokes ~45; cute look ~22; alone boring/hard ~24; lag even so ~16; simple controls ~14; variety of kitchens ~14; DLC liked ~9; DLC dear ~5; challenge/4 stars good ~10; throw things fun ~8; music 7.
+Facts:
+- P98 zh long: DLC via main menu leftmost → extra content; DLC save separate from main; host with DLC → all can play, DLC skins gained; Surf'n'Turf + TMC not in season pass; online records best score/star even for levels ahead, but must clear those before; keyboard split, pads split, so 4 local need at least 1 pad; keyboard good on conveyor maps (straight lines), pad slides; advises key mapping: take = left mouse, throw/chop right mouse, dash Shift (solo: E), Shift switches chef; burgers, wraps, pizza need no plate to assemble; some levels (oven & grill) clock starts after first dish served - prepare; dash & throw push others off.
+- P95 joke. P97 & P38: UU accelerator same node.
+- P102: solo 4 stars with both hands controlling two chefs. P109 DLC only host.
+- P124: 3 cats, no dog at that time (2019-08) → dogs came 2020-07.
+- P132 ko (364h): serve left to right → combo; exceptions at end; water pistol and dash push; water pistol washes plates/cups; all press "continue" for next; host kick doesn't exist (2019-09); plate bug fixed; arcade online may give DLC maps you lack; private arcade with friends; versus 2v2, if not 4, single one plays two chefs; versus online nobody.
+- P133: raccoon in wheelchair chef liked by disabled player.
+- P139 dishes: salad, burger, steamed, fried, sushi, pizza, cake, pasta; "devs only two people" (claim).
+- P141 zh: tips; level 3-5 minutes; expired order deducts; 44 levels = 36 + 8 hidden; 6 DLC scenes; wants final boss like OC1. features: water gun, backpack & firewood, defence mode, cannons.
+- P149: 2021-06-18 crossplay; Chinese text shown as boxes bug.
+- P151: movement on D-pad, 3 buttons (pick up, chop, dash), one locked screen, 3-4 min. Story has no heart ("who are we helping"). 100h.
+- P154: too many moving platforms, wind; 4 players desync. "fish mash in blender" (mixer).
+- P166: Kevin = dog, stages with dog food claims; falling freezes everyone a couple seconds online; "Unbread". 
+- P171 raw food thrown lands... P173 two flours in mixer mistake. P175 ru no public servers: every game closed. P179 tornado; road; green shark; all achievements solo.
+- P187 can drive car on map. P192: Epic gave game free 17–24 June 2021.
+- P162 pl achievements exaggerated in DLC. P182 7 hours.
+### pos-05, pos-06 (P198-P278, 2020-03..2020-12)
+Tally (81): friends/chaos fun ~52; relationship ~34; cute look ~18; alone boring/hard ~20; lag even so ~9; easy to learn ~12; free updates/DLC praised ~9; variety kitchens ~14; music good ~8 (P236 menu BGM love); remote play praised P215 P223 P274; family/kids/parents P251 P260 P226.
+Facts:
+- P205: some levels stop the flow (watch clock 60 s).
+- P206: 43 levels base (claims), 15 per paid DLC, ~20 free; 12-15h; 3 buttons; world needs stars to unlock.
+- **P214 (31h en)**: Onion King read old book, summoned Unbread, hungry; feed them; king's dialogue after certain stages; start 1-1; before 2-1 visit castle & talk to Onion King; 6 worlds × 6; only host needs DLC; on map switch mode Story/Practice (timers disabled)/Survival (meals add time); Arcade random level from story or DLC; Versus 2v2, 1v1 with 2 chefs each; burnt → extinguisher before spreads; wrong → bin; kitchens: road through, conga line of dancing people through, rafts on river, moving parts, portals, buttons, cannons; music tenser in last 30 s; each theme own soundtrack; Linux crash on controller connect; cloud save broken on Linux; 7874 MB, 1.2 GB RAM.
+- P221: solo: hidden unlocks lower; wood needed for grill; water gun.
+- P223 en: PS4 pad; two people can share one controller or keyboard; remote play; emotes; horde: coins repair fort; world map switches useless; NG+: in levels that introduce a new recipe timer stops until first dish served; ~7h; DLC ~2h each.
+- P231: Metacritic 80 by 6 critics user 7.7 (2020-06); conveyor (moving walkways), controllable platforms, portals, gates, sky/river/twilight zone, winds; gone: rats, blackout level; DLC: cannons, squirt gun, backpacks, marshmallows, hot dogs, drinks, milkshakes(smoothies); sounds for each action.
+- P232 key rebinding; saves separate for DLC, seasonal; hitbox of tables next square.
+- P243 mooncakes with strawberry, watermelon?, chocolate; hates lily pads. (moon harvest)
+- P254 ru: chef duplicate in solo; Carnival 3-2 hard; Horde fresh; score before NG+ doesn't count; achievements farm logs in campfire.
+- P251 parents. P262. P264 two-player.. P265 pet Kevin in castle; run over by cars with plate.
+- P268 wants spectators/custom contest. P270 ja: 5-6 dishes = 3 stars; splitting kitchen halves; balloon swings; wizard workshop. P276 world 6 hard.
+- P242: learns why no chat.
+### pos-07, pos-08 (P279-P372, 2020-12..2021-08)
+Tally (94): friends/chaos fun ~58; relationship ~38 ; cute look ~20; alone bad ~16; lag even so ~9; easy to learn ~12; DLC praised ~10; Epic giveaway jokes (June 2021) P341-347; masteries/high-score community P286 P294 P302 P349; hope for OC3 P306 P328 P333 P334.
+Facts:
+- P294 "fly the plate", throw through portals, height-difference throws. P349 (2023h zh): "flying plate": dash inertia pushes held item forward; pots/plates placed anywhere incl. floor; keyboard 8 fixed angles; pad 360°, walking not straight → falls at narrow (Carnival 3-2); P2P: host 1 blue, client 2 red, 3 green, 4 yellow; host network decides; two connection updates were rolled out half-finished; level 2-2 = five pots simultaneously "buffet balloon"; swamp = alien food planet; seasons: spring festival etc.; tip ×4; pot beep beep noise scares; star 1-3 beginner; world record videos.
+- P285 plates same colour as some counters. P311 en: BBQ/firepit with blowers (bellows) intensify heat, add chopped wood; red exclamation + loud alarm before burning; more players more points; mixers burn too; Kevin dog.
+- P313 fr: chefs: Harry Potter-like, wheelchair, crowd; Zomb'Mie; Tokyo sushi stalls, mines, balloons, paradise island; VW van; music cabaret fanfare; Kevin hip-swings.
+- P317 joke. P314 difficulty should follow player number; P320: it auto-adjusts. P353: rice on tortilla and meat on tortilla can't be merged; "no single chef mode"; preparing takes longer solo; DLC achievements 100-500 of something and count more than said.
+- P334: recipes broken down at first encounter; balloon crash into new kitchen; portals: walk or fling; swamps, mines, fireballs; 
+- P338 zh tips: time stands still before serving in some levels; wrong order and late cut tips; two chefs can wash/cut together faster; double ingredients not accepted; machine electric shock.
+- P340 can't change start positions without changing host. P356 ja: OC2 stars needed for unlock lower; goals differ solo/multi and by number; Epic crossplay unstable; arcade = only public mode; AYCE recommended with assist.
+- P350 UI smaller than in OC1. P360 Epic friends via beta.
+### pos-09, pos-10 (P373-P539, 2021-08..2023-01)
+Tally (168): friends/chaos fun ~95; relationship/friend quarrel jokes ~70; cute look ~22; alone bad ~20; lag even so ~11; easy to learn ~14; DLC liked ~10; better than OC1 ~10; variety ~14.
+Facts:
+- P376 arcade newbies kicked. P393 ru keyboard: puts vs throws trouble. P398/P412/P406 graphics better than OC1; P406 wants more transition levels; P412 less steep curve.
+- P404 raccoon in wheelchair, shark man cuts fish. P403. P411: dishes pizza, sushi, fish and chips, burger, dumplings, salad; scores adapt to number; tutorial easy.
+- P421 ru: 10 h story; small objects tire eyes. P426 horde = tower defence breaks up flow; only one buys DLC.
+- P433 zh: 4p 9/10, 3p 7/10, 2p 8/10, solo refund; **versus**: throw waste into rival's pots, steal material, plates, finished dishes; onion king talks too much; wants free level choice for groups with different progress; pad far better. P434 steal from friends in PvP.
+- P461 zh: usually 4 plates, only 3 orders shown at first, make 3 at a time; tips are the key to pass; long boiling first; two level kinds: separated areas/same area. 
+- P493 free expansion = small summary of DLC. P514: **6 versus levels base; Surf'n'Turf adds two (best)**; 3 stars solo easy; AYCE doesn't solve crash. P520 auto-catch and throw-back joke: chop button = throw button. P523 half achievements need DLC. P534 crossplay branch in beta (2023-01). P535 floats (hot dogs on parade float), storm fried chicken, hot pot in fire, veg zombies ("vegetable zombies" in horde). P519 pads quick.
+### pos-11, pos-12 (P540-P691, 2023-02..2024-05)
+Tally (152): friends/chaos fun ~92; relationship/quarrel jokes ~62; cute look ~16; alone bad ~14 / alone fine ~5 (P570 P634 P642 P598 P649); lag even so ~7; easy to learn ~12; DLC liked ~7; variety ~12.
+Facts:
+- P543 zh: 6 regions; belts that change direction, two rafts, balloon with gusts; hidden levels need harsh conditions, higher pass scores, have devices not in normal levels; versus and coop online.
+- P548 balloon fire; last: swamp cakes. P545 pl ~10h. 
+- **P574 zh (47h)**: all achievements ~46 h; coal burning & glass washing achievements seem to count only one player; pad RB = switch chef; count needed dishes; some levels timer begins after first dish; Horde level 8, two players: serve only throws potatoes, tomatoes, cheese from left; kill the pepper monster first; biggest takes two meals.
+- P583 newcomers kicked. P598 pad easier. P604 1679 h, recommends full pack (Gourmet edition). P615. P616 AYCE makes it obsolete; Horde = zombie mode.
+- P619: versus couch only for four? claims local two not possible (vs P214/P311: 1v1 with two chefs).
+- P621 zh (2780h): OC1 no dash?; OC2: can throw pans/plates trick; festive DLC free; AYCE has all levels of 1+2 plus new incl. new versus; online there needs accelerator.
+- P634 solo 3-star scores low; practice mode first. P635: each region has music; no online achievements; 10 h main, 20 h with DLC, ~30h all achievements; "3 worlds a DLC".
+- P649 en: Steam Deck; keyboard hated; versus: throw food into rival area, steal ingredients, plates, even finished dish and deliver.
+- P661 tr: 2 chefs with vegetables on back (backpack). P669: 5-5, 6-2 hated. P672. P675: 4 stars message after last level. P676 en route: portals: friends bump back; many 3-star thresholds ~1500; solo world 5-6; "15 arcade games".
+### pos-13, pos-14 (P692-P836, 2024-05..2025-08)
+Tally (145): friends/chaos fun ~88; relationship/quarrel ~66; cute look ~16; alone bad ~13 / alone fine ~7 (P715 P783 P791 P798 P742); lag even so ~11; easy to learn ~12; DLC liked ~8; variety ~13; family/kids P695 P730 P770.
+Facts:
+- P693 ko remote play couch: split pad, keys set separately; friends can't use same keys. P695, P340: no switching of start spots in level; P728 tip: switch roles by changing player.
+- P697 ua AYCE "over 200 missions", 7 new.. ; P698 zh: AYCE can't play online with OC2; Gourmet and normal can; host needs DLC only.
+- **P699 ja (4358h)**: online etiquette: start position sets role: near hatch=serve in order, sink=wash, board/pots=cook, crates=supply; more people at the sink wash faster; plate throwing = grab + dash at same time; double serve trick: two plate-throws just before serve; some stages need it; practise solo first.
+- P709 Kevin fan. P742 zh keys: default hits Win key; suggests throw=F, dash=J. P749 ua: DualSense worked; NG+; story 8-9h; controls shown in pictures; board-game like map; platform steering in circle hardest; no Ukrainian.
+- P760: official discord; P2P host. P761 br no players for versus; bugs. P764 practice mode: you can jump about in balloon..
+- P766 wants voice chat. P789 crossplay branch for Epic (2025-04). P807 necronomnom. P803 dish-wash achievements tedious. P813. P808 too many moving elements. P821 fires/moving.
+- P735 4 local: two halves of keyboard + pads. P748 Linux works 2025-01.
+### pos-15, pos-16 (P837-P996, 2025-08..2026-12)
+Tally (160): friends/chaos fun ~98; relationship/quarrel ~72; cute look ~18; alone bad ~14 / alone fine ~6 (P924 P972 P978 P995 P933); lag even so ~8; easy to learn ~14; DLC liked ~10 / disliked 2; wants more content/DLC ~9; variety ~14; runs on weak PCs P929 P987 P990 P902 P939(Steam Deck).
+Facts:
+- P845 Kevin's little dances. P884 br: beach DLC old people walking in a row (conga). P895 brother & wife 18 h in two days. P900: last 30 seconds music, pip-pip.
+- P902 ru: 40+h incl. DLC; lobby (main menu) changes with each add-on; DLC adds >10h; new dishes and mechanics per DLC; wheelchair chef.
+- P919 zh: swamp levels last (world 6), cake; P873 ru: second half: 5 platforms, 6-ingredient dishes, random; first 4-5 worlds ok.
+- P924: AYCE more connection trouble by hearsay; crossplay branch → Epic via Team17. P917 soundtrack; keyboards hard. P925 one DLC star demands too high—prep only; likes beach DLC. P926 sound stressful for anxious; plays with music off.
+- P938: tomato-beef-mushroom pasta nobody orders (joke) => pasta kinds. P952 full achievements need DLC → AYCE cheaper. P954.
+- P965: no aim assist on keyboard ("without assist, aiming with keyboard"). P995 zh: solo = longer chopping and washing times; plan & swap chefs.
+- P968 expansions pricey but worth.
+## POSITIVE TOTAL: 997 read (all full length).
