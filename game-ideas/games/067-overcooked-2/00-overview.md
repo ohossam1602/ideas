@@ -1,6 +1,6 @@
 # Overcooked! 2: overview
 
-**How to read this manual.** **N12** is a negative Steam review from our saved sample, **P34** a positive one. "News" with a date is a post by the makers on Steam. "Store" is the Steam shop page, read on 2026-12-25. A file name such as `018-…jpg` is a picture in the folder `images`. "(title only)" means: seen only as a title in a search result, the page itself could not be opened. "(translated)" means we translated the words. The mark ° stands behind a name that we translated or made up ourselves because the sources give none in English. Everything marked "guess" is a guess.
+**How to read this manual.** **N12** is a negative Steam review from our saved sample, **P34** a positive one. "News" with a date is a post by the makers on Steam. "Store" is the Steam shop page, read on 2026-12-25. A number such as `018` is the picture whose file name begins with 018 in the folder `images` (list in `images/index.md`). "(title only)" means: seen only as a title in a search result, the page itself could not be opened. "(translated)" means we translated the words. The mark ° stands behind a name that we translated or made up ourselves because the sources give none in English. Everything marked "guess" is a guess.
 
 Three games have nearly the same name. This manual is about **Overcooked! 2** (2018). It says **the first game** for Overcooked! (2016 according to P231) and **AYCE** for Overcooked! All You Can Eat (Steam, March 2021), a later package with both games in a new coat.
 
