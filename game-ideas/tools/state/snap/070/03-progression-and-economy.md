@@ -15,7 +15,7 @@ Almost nothing, and that is on purpose.
 | Achievements | 155 on Steam, the only lasting reward |
 | Collecting | dolls in City (N490), eyes in Museum, video tapes in the birthday level, gems (P111, P767), dark caves. They count for an achievement or for nothing |
 
-So the pull forward comes from three things: seeing the next dream, laughing with friends, and mastering the body. Players who need rewards miss them: that there is nothing to unlock is a complaint from the first year on (N43), and exploring a cave to the end can bring nothing at all (N233).
+So the pull forward comes from three things: seeing the next dream, laughing with friends, and mastering the body. Players who need rewards miss them: that there is nothing to unlock is a complaint from the first year on (N43), and exploring a cave to the end can bring nothing at all (N233). Others say the opposite: hardly any side way is pointless (P98), and newer levels have small games in their corners (P725).
 
 ## 2. The learning curve is the progression
 
@@ -36,7 +36,7 @@ So the pull forward comes from three things: seeing the next dream, laughing wit
 | 19 extra levels (November 2025) | 12 to 15 hours | P876 |
 | One level | about 30 minutes for skilled players, over 90 minutes at the first try | P757, N631 |
 | Viking | 10 minutes for an expert | P918 |
-| All achievements | 47, 54 and 64 hours | P472, P738, P974 |
+| All achievements | 10.5 hours in 2017 with nine levels; later 47, 54 and 64 hours | P98; P472, P738, P974 |
 | Players' levels | without end | - |
 
 Levels grow longer with their number. From Power Plant on, the walks between two puzzles are called long and dull (N990).
@@ -99,5 +99,6 @@ Many of the levels cost little: players build them for the chance of 10,000 USD 
 | everything free after buying (P847, P857, P947) | full price too high for the first few hours (N66, N104, N146, P156), much louder in 2016 to 2019 |
 | price on sale is a gift (P820, P905) | price jump in Turkey (N626, N627, N636) |
 | only one of two needs the game with Remote Play Together (news 2021-03-24) | both Steam and Game Pass versions needed to play with some friends (N362); phone and PC can't meet (N914, N979) |
-| no pressure, no shop in the game | Linux buyers lost their version (N288, the most helpful complaint after the Chinese boxes: 1,684 votes) |
+| no pressure, no shop in the game | Linux buyers lost their version (N288, the most helpful complaint after the Chinese boxes: 1,684 votes), and Steam still hands them the old one (N894, N920) |
+| | the way you play is recorded and nobody says so (N161, one long review with 588 votes; see 09-17) |
 | | some waited days or weeks for their money back after a few minutes of play (N639, N712, N735); that is the shop's matter, but the anger lands on the game |

@@ -24,12 +24,12 @@ Low-poly without outlines: big simple bodies, flat single-colour faces, hardly a
 | Building rule | How it looks | See |
 |---|---|---|
 | Islands in the air | the level ends in a clean edge; below only haze and clouds | `023-lumber-zipline-chain.jpg`, `072-christmas-lobby-islands.jpg` |
-| Rocks | large slanted planes, two or three tones of one colour | `045-…`, `025-red-rock-radar-dish.jpg` |
-| Water | a net of big triangles that move slowly, light blue, no foam except at falls | `009-water-motorboat-at-sea.jpg`, `022-lumber-raft-over-the-waterfall.jpg` |
-| Trees | cones and lumps in few pieces; leaves are blocks, not leaves | `048-candyland-castle.jpg`, `056-steampunk-party-metal-walkway.jpg` |
+| Rocks | large slanted planes, two or three tones of one colour; in Mountain square blocks like stairs | `045-…`, `025-red-rock-radar-dish.jpg`, `080-mountain-first-terraces.jpg` |
+| Water | a net of big triangles, light blue, no foam except at falls | `009-water-motorboat-at-sea.jpg`, `022-lumber-raft-over-the-waterfall.jpg` |
+| Trees | cones and lumps in few pieces; leaves are blocks, not leaves; bare trees are forked angular tubes | `048-candyland-castle.jpg`, `056-steampunk-party-metal-walkway.jpg`, `086-jail-helicopter-pad.jpg`, `080-…` |
 | Houses | thick walls, a few loose bricks as a hint of brickwork | `034-port-town-and-water-wheel.jpg`, `041-dockyard-crane-lever.jpg` |
 | Machines | a little more detail than the world: tyres, pipes, dials with a red needle | `010-…`, `011-power-plant-red-and-blue-cables.jpg` |
-| Fire and lava | loose glowing squares and flat bright areas | `033-copper-world-molten-metal.jpg`, `027-tower-battery-over-lava.jpg` |
+| Fire and lava | loose glowing squares and flat bright areas | `033-copper-world-molten-metal.jpg`, `027-tower-battery-over-lava.jpg`, `083-dark-torches-and-furnace.jpg` |
 | Scale | things are as big as in a child's eyes: valves, gauges, burgers and bottles taller than the hero | `026-red-rock-diner-roof.jpg`, `030-miniature-plate-and-mustard-bottle.jpg` |
 
 ## 4. Colour
@@ -39,14 +39,16 @@ Low-poly without outlines: big simple bodies, flat single-colour faces, hardly a
 | Level | Ground | Strong colour |
 |---|---|---|
 | Mansion, Carry | beige and grey | red gates, green plate (`003-…`) |
+| Mountain | sand brown | hardly any: grey-blue sky, one bare tree (`080-…`) |
 | Demolition | sand and concrete | yellow machines, red cable (`004-…`, `005-…`) |
-| Power Plant | dark grey asphalt, white concrete | yellow, red, blue (`010-…`, `011-…`) |
+| Castle | grey stone, fresh green grass, yellow sand | brown wood of catapult and windmill (`006-…`, `081-castle-windmill-and-bridge.jpg`) |
+| Power Plant | dark grey asphalt, white concrete | yellow, red, blue (`010-…`, `011-…`, `082-power-plant-yard-with-statue.jpg`) |
 | Aztec | sand stone | deep green (`012-…`) |
 | Dark | blue-green black | moon white, small orange lamps (`014-…`) |
 | City | night blue | green, turquoise, violet neon (`017-…`) |
 | Red Rock | orange red | light blue sky, yellow-black stripes (`024-…`) |
 | Port | grey stone, dark sky | orange roofs, green-blue water (`034-…`) |
-| Museum | cream yellow | green lasers, chequered banners (`043-…`, `044-…`) |
+| Museum | cream yellow, in the last hall dark brown | green lasers and lamps, chequered banners (`043-…`, `044-…`, `085-museum-idol-hall.jpg`) |
 | Candyland | cream and light green | violet rock, pink roofs (`048-…`) |
 | Steampunk Party | pink stone | orange trees, dark red wagons (`055-…`) |
 | Viking | grey-green | red-white sail and shields (`058-…`, `060-…`) |
@@ -70,8 +72,8 @@ In Test Chamber this language breaks: violet, orange, green and yellow cubes eac
 - One sun, soft long shadows. Shadows of lamps have their own colour in some optional rooms (P27).
 - Corners darken gently, which gives the bare walls depth (`001-mansion-living-room-exit.jpg`).
 - Fog hides the end of the world and gives calm. A hidden key makes it thicker until the game looks like a ghost story (P62).
-- Daytime is fixed per level: morning haze, noon, blue night. Weather is part of the place: snow in Ice and the Christmas lobby, storm light in Viking, freezing fog in Hike.
-- Light as a tool: torches in Dark and Hike, the shining cell in Tower (`047-hike-cave-with-torches.jpg`, `027-…`).
+- Daytime is fixed per level: morning haze, noon, blue night. Weather is part of the place: snow in Ice and the Christmas lobby, rain and lightning in Viking (`084-viking-storm-and-lightning.jpg`), freezing fog in Hike (news).
+- Light as a tool: torches in Dark and Hike, the shining cell in Tower (`083-…`, `047-hike-cave-with-torches.jpg`, `027-…`).
 
 ## 6. Camera
 

@@ -29,7 +29,7 @@ The level of July 2026 tells a true story: how the game was made. Golden statue 
 | **The other players** | any costume | from gentle helper to pest | friend, tool, obstacle | every shared story is about them |
 | The monster in Dark | not in our pictures | sleeps until you give it life | goal of the level | "It's Alive!" is the achievement |
 | Doll figures in City | small copies of the figure | stand hidden | to be found | small wink (N490) |
-| Statues of Bob | stone, grey, golden; often with a crate under the arm | - | landmark in Power Plant, Port, Test Chamber, birthday level | the ordinary worker as a hero |
+| Statues of Bob | stone, grey, golden; often with a crate under the arm | - | landmark in Power Plant (`082-power-plant-yard-with-statue.jpg`), Port, Test Chamber, birthday level | the ordinary worker as a hero |
 | Guests | Nemo and Otta, Dave the Diver, Barry the guard | as costumes and in the scenery | since September 2025 | bring colour and new fans |
 
 There are no other people, no animals that act (fish and a turtle swim in Underwater) and no talks. One player: not one other being from start to end (P217, in own words). This emptiness is loved as calm and disliked as loneliness (see 08-9 and 09-4).

@@ -5,7 +5,7 @@
 ### 1. The body doesn't obey
 
 - **What:** late jump, hands behind the head, arms that hold the wrong thing, sliding on slopes, turning that pushes you off. Fine work such as plugging in a cable takes minutes.
-- **How often:** own tally about 255 of 992, spread over all years. The boats of the level Water alone are the low point in eleven of them (N4, N76, N77, N97, N104, N234, N251, N688, N728, N761, N952).
+- **How often:** own tally about 255 of 992, spread over all years. The level Water alone, mostly its boats, is a low point in thirteen of the 992 (N4, N76, N77, N97, N104, N234, N251, N436, N688, N728, N761, N952, N954; two of them, N436 and N954, because of a fault).
 - **Quotes:** "In a good puzzle game, finding the solution is the hard part, execution is easy. This game gets those reversed." (N35) "At that point, it's not based on skill, it's based on your luck" (N97)
 - **Why:** three jobs hang on one mouse movement (look, turn, arm height), and the grip gives no sign. Funny in a group; for a player who wants to solve something it is a wall.
 - **For a new game:** wobble in the body, exactness in the grip. Show where the hand will hold.

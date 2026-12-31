@@ -10,7 +10,7 @@ Low-poly without outlines: big simple bodies, flat single-colour faces, hardly a
 
 | Part | How it is built | See |
 |---|---|---|
-| Proportions | about four heads high (measured by eye); ball head, pear-shaped belly, short thick legs, thin arms that reach the knees, mitten hands | `002-mansion-doorway-two-players.jpg`, `059-viking-ice-block.jpg` |
+| Proportions | about four heads high (measured by eye); ball head, pear-shaped belly, short thick legs, thin arms that reach the knees, mitten hands | `002-living-room-doorway-two-players.jpg`, `059-viking-ice-block.jpg` |
 | Surface | matt white like plaster or dough, no seams, no face; only the peak of the cap shows where it looks | `006-castle-first-view-with-catapult.jpg` |
 | Outline | readable from far away because arms and legs stand off the body | `045-hike-hanging-on-cliff-path.jpg` |
 | Costumes | head, upper and lower part are extra bodies put over the figure; round, padded shapes with two to four colours; eyes only as part of a mask or painted on | `068-jail-guard-and-cells.jpg`, `048-candyland-castle.jpg` |
@@ -38,7 +38,8 @@ Low-poly without outlines: big simple bodies, flat single-colour faces, hardly a
 
 | Level | Ground | Strong colour |
 |---|---|---|
-| Mansion, Carry | beige and grey | red gates, green plate (`003-…`) |
+| Mansion | white, as a player tells it (N802); no picture of ours shows it | not known |
+| Carry | beige and grey | red gates, green plate (`003-…`) |
 | Mountain | sand brown | hardly any: grey-blue sky, one bare tree (`080-…`) |
 | Demolition | sand and concrete | yellow machines, red cable (`004-…`, `005-…`) |
 | Castle | grey stone, fresh green grass, yellow sand | brown wood of catapult and windmill (`006-…`, `081-castle-windmill-and-bridge.jpg`) |
@@ -70,7 +71,7 @@ In Test Chamber this language breaks: violet, orange, green and yellow cubes eac
 ## 5. Light, sky, weather
 
 - One sun, soft long shadows. Shadows of lamps have their own colour in some optional rooms (P27).
-- Corners darken gently, which gives the bare walls depth (`001-mansion-living-room-exit.jpg`).
+- Corners darken gently, which gives the bare walls depth (`001-living-room-with-exit-sign.jpg`).
 - Fog hides the end of the world and gives calm. A hidden key makes it thicker until the game looks like a ghost story (P62).
 - Daytime is fixed per level: morning haze, noon, blue night. Weather is part of the place: snow in Ice and the Christmas lobby, rain and lightning in Viking (`084-viking-storm-and-lightning.jpg`), freezing fog in Hike (news).
 - Light as a tool: torches in Dark and Hike, the shining cell in Tower (`083-…`, `047-hike-cave-with-torches.jpg`, `027-…`).
@@ -103,7 +104,7 @@ Almost none: no map, no bars, no arrows, no list of goals (P642, P318). The pict
 ## 10. What looks dated or cheap today
 
 1. Bare walls without any wear or edge detail in the first five levels.
-2. Clouds as soft flat pictures behind sharp low-poly rocks (`002-…`, `005-…`).
+2. Clouds as soft flat pictures behind sharp low-poly rocks and walls (`080-…`, `005-…`).
 3. A thin menu in plain letters that looks like a test version (`076-edit-character-menu.jpg`; N286 compares it to student work).
 4. Different builders, different hands: level styles vary from raw to rich; Test Chamber and the raw blocks of some contest levels were called careless (N852).
 5. Things push through each other: figures stuck in walls, a plank grown into a body (P960).

@@ -73,7 +73,7 @@ A page of rules for guest builders: one new thing per level, taught in a room wi
 A program walks each level a hundred times overnight, in groups of one, two and eight, and the exit always has a second way to open. Answers 09-5 (Port, Underwater, Museum).
 
 ### 14. A little prize in every corner
-A cave always holds something: a hat, a postcard for the album, a joke of the narrator, a machine that plays a tune. Answers 09-4 and N233, N490.
+A cave always holds something: a hat, a postcard for the album, a joke of the narrator, a machine that plays a tune. Answers 09-4 and N233, N490. Two players do praise the corners of this game (P98, P725), so the aim is to make their experience the rule.
 
 ### 15. Voice until the end
 The narrator comments the tenth try, the odd way, the betrayal; short, rare, never twice the same evening; can be switched off. Answers 09-4; keeps 05, section 5.
@@ -91,10 +91,13 @@ The room shows a picture, the size and the time; players' levels vanish from the
 A page in the menu: what is planned, what is sure, what was dropped and why. Languages are read by two native players before each issue. Answers 09-6, 09-10, 09-11.
 
 ### 20. Finished stays finished
-The main game has its own complete list of achievements. Each yearly gift has a small separate one. All count for the whole group and can be done again from the nearest checkpoint. Answers 09-13.
+The main game has its own complete list of achievements. Each yearly gift has a small separate one. All count for the whole group, guest or host, with a small sign over each head so that nobody doubts it, and can be done again from the nearest checkpoint. Answers 09-13.
 
 ### 21. A budget for moving things
 At most a fixed number of loose things per hall; what lies still for a minute turns to stone until touched. Same smoothness in level 1 and level 30. Answers 09-14.
+
+### 22. Ask before counting
+At the first start one page in plain words asks whether we may count which level is reached, because it helps us to find the hard places. Yes and No are equally big, No costs nothing, the switch stays in the first menu, and a third button shows exactly what was sent. No device numbers, nothing at all in the children's setting. Answers 09-17.
 
 ## On phones
 

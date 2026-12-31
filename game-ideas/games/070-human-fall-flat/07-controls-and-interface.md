@@ -84,7 +84,7 @@ Plain white letters on a picture of the white platform in the clouds (`076-edit-
 
 ## 6. Learning aids
 
-Hint films on yellow devices, a voice, signs of colour (see 01, section 9). There is no list of controls while playing and no practice room; the lobby serves as one.
+Hint films on yellow devices, a voice, signs of colour (see 01, section 9). We found no word of a list of controls while playing or of a practice room in our sources, so very likely there is none (guess); the lobby can serve as one.
 
 ## 7. Comfort and access
 

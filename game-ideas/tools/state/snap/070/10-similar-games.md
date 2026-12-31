@@ -56,7 +56,7 @@ Free nonsense in a small dense town (N557, P181, P188; our manual 059).
 
 - **Better:** every corner answers with a joke; nobody must do anything; points for mischief.
 - **Worse:** no goal to unite a group; no online play.
-- **Worth learning:** fill side ways with small rewards. Here a cave can be empty (N233).
+- **Worth learning:** fill side ways with small rewards. Here a cave can be empty (N233), though others found hardly any pointless corner (P98, P725).
 
 ### 8. Portal and Portal 2
 

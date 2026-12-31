@@ -174,3 +174,13 @@ positive (993): friends 551 (55%), laugh 253 (25%), alone 202 (20%), controls 18
 - Whether the "Switch" buttons (P416) are those of the console isn't known; no phone, no PlayStation button list.
 - Unnamed levels in N3, P389, P49, P122, N66, N688, P905, N384: the likely level is given and marked.
 - `gm quotes` still shows "(Hold) Player 2 Join": it stands in picture 076, so it is fine.
+
+## Second repair (2027-01-01), after checks/070-2.md
+- Every review named in the gaps and corrections read again (very long ones in the passages that matter); pictures 001, 002, 004, 005, 011, 017, 044, 063 looked at; all 51 candidates that were left out looked at in small (none can be recognised as Mansion).
+- Pictures 001 and 002 renamed (001-living-room-with-exit-sign, 002-living-room-doorway-two-players), because nothing proves Mansion. The door in 002 isn't the one under the exit sign: seen through it, the television stands left, the loudspeaker in the middle, the sofa right, so it is the way in at the opposite side of the railing.
+- Own count of the levels that hurt, all level names searched again in the negative reviews: Water 13, Tower 9, Test Chamber 8, Castle 8, Museum 7, Power Plant 5, Port 5, Red Rock 4, Aztec 4 (N182, N193, N634, N685), Dark 4 (N272, N357, N771, N798). Three each: Underwater (N703, N752, N789), Candyland (N809, N812, N835), Train (N3, N479, N670). N108, N669 and N384 say only "last" or "new level".
+- Reviews cited in the level tables that don't name the level themselves were listed by a small script; each is marked now or falls under the sentence at the top of 02.
+
+## Problems and blockers (second repair)
+- What the last room of Mansion looks like isn't in the sources; the flat of 001 and 002 is put into Demolition by judgement only (P188 calls the block of flats a level of its own).
+- Two page titles (walkthrough/7 = Demolition, achievement "Primal") were seen by the second checker only; no search was allowed in this repair. That Demolition is the fifth level also stands in P147.

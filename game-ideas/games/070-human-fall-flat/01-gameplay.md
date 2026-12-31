@@ -2,7 +2,7 @@
 
 ## 1. The goal
 
-Every level is one dream. You start in the air, fall, land on your face, and look for the way out: a door or gate with the word EXIT or a green running-man sign (`001-mansion-living-room-exit.jpg`; P111). Behind it is nothing. You jump into the void, and the figure falls into the next dream without a loading screen (P416; P111). Any road that ends at the exit counts, planned or not.
+Every level is one dream. You start in the air, fall, land on your face, and look for the way out: a door or gate with the word EXIT or a green running-man sign (`001-living-room-with-exit-sign.jpg`; P111). Behind it is nothing. You jump into the void, and the figure falls into the next dream without a loading screen (P416; P111). Any road that ends at the exit counts, planned or not.
 
 **Winning:** reach the exit. **Losing:** impossible. There is no game over, no life bar and no time limit (P158, P906; store: "Playable without Timed Input"). The only cost of a mistake is the way back to the last checkpoint.
 
@@ -123,7 +123,7 @@ There are no enemies until Jail (2026), where cameras throw an orange beam and a
 | 0 to 1 | A deep, dry voice speaks about people: they enter every door and press every button (P774, P172) | the tone |
 | 1 to 4 | Mansion: a white space with a temple front and trees, short films, buttons (N802) | look to lift the arms; hold; press a button |
 | 4 to 8 | rooms with doors, crates and floor plates; a yellow device on the floor starts a hint film (P13) | carry a crate, hold a door open |
-| 8 to 10 | living room with a television, EXIT sign, jump | the exit is a fall |
+| 8 to 10 | last room, EXIT door, jump (what the last room of Mansion looks like isn't in our sources) | the exit is a fall |
 | 10 to 15 | Train: push wagons, move a dumpster, call a lift | push heavy things together; there is more than one way |
 
 The minutes are our guess from the reviews; one player says that the body obeys after 10 to 15 minutes (P432), others never got there (N609, P862).
@@ -145,4 +145,4 @@ The minutes are our guess from the reviews; one player says that the body obeys 
 | Discovery | a side cave, a longer way over a roof | the dark maze in Train, the cave in Mountain (P23) |
 | Mischief | nothing punishes it | pulling a friend off the cliff just before the exit |
 | Calm | wide sky, piano, no hurry | playing alone in the evening (P892, P185) |
-| Anger | a long way back, or a thing that slips the twentieth time | Tower, Red Rock, Hike |
+| Anger | a long way back, or a thing that slips the twentieth time | Tower and Red Rock (N613), the barrels in Castle (N63), a bell tower (P811) |

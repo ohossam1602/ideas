@@ -72,7 +72,7 @@ A man in a pot with a hammer (N949, P300).
 
 - **Better:** one movement, endless mastery, a voice that comments your fall.
 - **Worse:** a slip costs everything; meant to hurt; alone.
-- **Worth learning:** Tower, Red Rock and Hike borrow this pain and are the least loved levels. Keep it optional.
+- **Worth learning:** Tower and Red Rock borrow this pain: one slip and you start again (N613). Tower alone is a low point of nine negative reviews. Keep it optional.
 
 ### 10. Overcooked! 2
 
