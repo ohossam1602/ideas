@@ -22,10 +22,10 @@ Ideas for an own game of friends who climb. Nothing here copies names, figures, 
 | Eating friends | Not for ours; and N403 dislikes the punishment that came with it |
 | Mushrooms that change the senses, drinks that knock you out | Too near to drugs |
 | Dangers that hunt the player by themselves (storms, rolling bushes) | 09-13 |
-| Fog that forbids looking around | 09-17 |
+| Fog that forbids looking around | 09-18 |
 | Loot that does not care how many players there are | 09-6 |
-| Jokes in patch notes about players who lose | 09-19 |
-| 15 GB of finished maps | 09-20 |
+| Jokes in patch notes about players who lose | 09-20 |
+| 15 GB of finished maps | 09-21 |
 
 ## Improvements
 
@@ -63,22 +63,22 @@ Answers 09-10. Wounds never take more than half of the strength. The rest can al
 Answers 09-12. Before the start each player draws two of five tasks, such as carrying the tent without ever putting it down, or speaking only by whistle. Each task gives a piece of clothing.
 
 ### 12. Strangers in small steps
-Answers 09-14. First climb with a stranger: only gestures and twenty fixed sentences in all languages. When both want, the voice opens. A bad climb ends with one press, and the two never meet again.
+Answers 09-15. First climb with a stranger: only gestures and twenty fixed sentences in all languages. When both want, the voice opens. A bad climb ends with one press, and the two never meet again.
 
 ### 13. A mountain guide for one
-Answers 09-15. Alone you get a slow, friendly pack animal. It can pull you up once per level and carries two more things. It needs food, so there is still somebody to care for.
+Answers 09-16. Alone you get a slow, friendly pack animal. It can pull you up once per level and carries two more things. It needs food, so there is still somebody to care for.
 
 ### 14. Beasts with manners
-Answers 09-16. Every animal warns for two seconds by sound and body, has a clear reach, can't hit through walls, and leaves the same player alone for a minute.
+Answers 09-17. Every animal warns for two seconds by sound and body, has a clear reach, can't hit through walls, and leaves the same player alone for a minute. A beast that carries you off sets you down only where a safe way leads back (the condors among the smaller points in 09).
 
 ### 15. Weather you can use
-Answers 09-17. Wind carries kites, snow builds steps, rain fills bottles, heat dries wet rope. No weather only says "stand still".
+Answers 09-18. Wind carries kites, snow builds steps, rain fills bottles, heat dries wet rope. No weather only says "stand still".
 
 ### 16. First use explains
-Answers 09-18. When a thing is used for the first time, one line appears in the player's own notebook, drawn like a child's sketch. It never comes back unasked.
+Answers 09-19. When a thing is used for the first time, one line appears in the player's own notebook, drawn like a child's sketch. It never comes back unasked.
 
 ### 17. Calm camera from the start
-Answers 09-21. Little shake, steady width of view. At the first start a ten-second walk asks: "Too much? Less?"
+Answers 09-22. Little shake, steady width of view. At the first start a ten-second walk asks: "Too much? Less?"
 
 ### 18. A pause by agreement
 Answers the smaller points in 09. Two of three players hold a key and the world stops for up to five minutes, once per level; at camps without limit.
@@ -88,6 +88,12 @@ Answers the smaller points in 09. If a player fears spiders, they become rolling
 
 ### 20. The last level gets the most tests
 Answers 09-2. A fixed frame-rate aim on a weak machine is checked every night in the last and heaviest place first.
+
+### 21. A shelter shelters
+Answers 09-14. Whoever stands behind rock, in a crack or under a roof gets a dry hood on the figure and feels nothing of the storm; the program tests it the same way everywhere. A storm is heard ten seconds before it comes and is followed by at least one and a half quiet minutes. The hard steps make storms longer, never the pause shorter.
+
+### 22. A chaser who does not kill
+Answers the smaller points in 09 (the Scoutmaster). Who runs far ahead is not thrown off the mountain. A tired old dog comes, lies down on the rope and will not move until the others are near.
 
 ## On phones
 
@@ -101,9 +107,9 @@ Answers 09-2. A fixed frame-rate aim on a weak machine is checked every night in
 
 ## On PC
 
-- Four players from the start; places built so that six also work, because players change such games anyway (P230 names a mod for 20).
+- Four players from the start; places built so that six also work, because players change such games anyway (P230 names a mod for 20) and some ask for it (the limit of four among the smaller points in 09).
 - Own keys, press-once climbing, brightness, colour patterns and voice choices on day one. Peak needed three months for the keys (09, period one).
-- Room code and friends list both; play with consoles planned from the start, since late porting broke saves (news 2026-10-02).
+- Room code and friends list both; play with consoles planned from the start, since late porting broke saves (news 2026-10-02). Badges and progress must go along to every device; in Peak they stay behind on Steam (news 2026-10-22). Every player gets a full save, not only the host.
 - A map kit for players with a "climb robot" test, so that shared mountains are fair.
 - Give streamers what they need: hidden code, own loudness for each friend, no music that can't be shown.
 

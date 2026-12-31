@@ -33,7 +33,7 @@ Custom runs give no badges (news 2026-03-30). N632 and N1019 find that unfair: t
 | End of the Shore | Reached at some time by 89 of 100 owners | badge Beachcomber |
 | First win | 8 to 20 hours, or about 10 to 15 tries | P552, P543, P680, P424 |
 | Time of a won climb | A report sheet of two players shows 2:14:22; the badge Speedrun asks for less than 1 hour | picture 022, P680 |
-| All badges and Ascents | About 40 hours (P478, before the last update), 70 (P913), 99.9 (P884), more than 100 (P907) | reviews |
+| All badges and Ascents | 35 hours (P164, September 2025) and about 40 (P478, March 2026), both before the last update with its 10 more badges; 70 (P913), 99.9 (P884), more than 100 (P907) | reviews |
 | Typical time when a good review was written | Half had under 20.3 hours | review data |
 | Typical time when a bad review was written | Half had under 9.2 hours | review data |
 
@@ -75,6 +75,7 @@ P437 sums it up: things make it easier but weight shortens the time on the wall,
 | Added content | All free: four biomes, a hidden end, about 32 badges | news |
 | Paid extras in the game | None found. No battle pass, says P628 | news, reviews |
 | Other income | Plush toys, shirts, pins, figures, posters, a boxed edition with a disc, a printed passport and a "buddy code" | news 2025-07-03, 2025-11-26, 2026-10-15 |
+| Moving to a console | Progress does not come along; badges must be earned again (news 2026-10-22) | news |
 | Partners | Fortnite outfits, Discord quest, concert with the rapper bbno$ | news 2026-03-30, 2025-08-11, 2025-12-12 |
 
 About 32 badges: 10 with the Mesa, 1 with the airport update, 11 with the Roots and 10 with the last update make 32 (news 2025-08-11, 2025-09-23, 2025-11-05, 2026-08-11), so half of the 64 came after release.
@@ -93,7 +94,7 @@ About 32 badges: 10 with the Mesa, 1 with the airport update, 11 with the Roots 
 
 - All unlocked: P478, N1022 and N785 stop when the pattern is known.
 - No lasting progress in skill or tools: P370 wants permanent improvements, for example better grip in wind (translated).
-- The same first level every time (P1087), since only one variant of the Shore exists.
+- The same first level every time (P1087). Many maps even had a similar-looking Shore, until new maps came on 18 December 2026 (news).
 - A whole evening lost by a lost connection (`09`, point 1).
 
 ## Points for a new game

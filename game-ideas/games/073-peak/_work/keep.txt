@@ -9,7 +9,7 @@ c010 | place | roots-giant-mushrooms | Scouts fly through the air over giant red
 c011 | place | caldera-lava-volcano | Two scouts on a black rock over an orange lava sea, the volcano behind, a third scout climbs up | Nearly one colour for a whole level; the players' small coloured heads still read
 c012 | start | crashed-plane-on-shore | Four scouts stand beside the smoking wreck of the plane on the beach | The story begins without a word: wreck, smoke, four children
 c002 | play | kiln-rope-and-bar | First-person view on hot rock: a friend holds a rope tied to a piton, lava falls behind; bar with weight, hunger, injury and curse | Every screen element at work: one bar, three pockets, backpack count, key hint in the world
-c009 | interface | campfire-morale-boost | Four players roast marshmallows; "Morale boost!! x4 scouts" stands above the second, yellow bar | Rest and reward happen in one warm place; text appears only when something changes
+c009 | interface | campfire-morale-boost | Four players roast marshmallows; "Morale boost!! x4 scouts" stands above the second, light green bar; "Development Build" at the lower right, so texts may differ in the finished game | Rest and reward happen in one warm place; text appears only when something changes
 c016 | character | capybara-pet-alpine | A pink hand pets a capybara on snow; most of the bar is red injury | A calm joke placed in the middle of great need
 c018 | play | bugle-for-capybaras | A player holds a bugle in the hot spring among capybaras with yellow fruit on their heads (Chinese language) | A toy, an animal and a badge meet without any instruction
 c019 | place | mesa-spring-capybara-hat | Two capybaras bathe in a desert pool, one wears a cowboy hat, big cacti behind | Same rest place dressed anew for another biome
@@ -34,7 +34,7 @@ c030 | interface | photobooth-sheet | A sheet of four photos with the airline's 
 c053 | interface | photobooth-lollipop | Photo sheet with a crab hat, bandages and a plague mask; the big lollipop is in a pocket, keys are in Russian | Key hints change with the thing in the hand (lick, drop, throw)
 c056 | interface | photobooth-machine | The photobooth machine beside the finished sheet, Bing Bong in the hand (Korean) | The menu is a machine in the world, not a window
 c037 | play | tropics-crew-of-five | Four scouts pose in front of a fifth on a jungle ledge, thin rain behind | Bare hand in view, bar and pockets small at the edges
-c043 | start | first-minutes-on-shore | A new scout on the beach with a guidebook in the hands; phone, first-aid kit and guide in the pockets, "Newling" top right | Early loot and book: the first lesson comes from things, not from windows
+c043 | start | first-minutes-on-shore | A new scout on the beach with a guidebook in the hands; lantern, first-aid kit and a box of "Thick Mints" biscuits in the pockets, "Neuling" (German, the easiest step) top right | Early loot and book: the first lesson comes from things, not from windows
 c044 | effect | concert-on-shore | A giant singer figure stands in the sea in front of the beach at dusk | A live event used the normal map and one very large figure
 c057 | effect | concert-two-singers | Two giant figures at the horizon in pink light, the plane wreck below | The event changes the light of the whole sky
 c046 | effect | ghost-over-body-lava | "You are a ghost, get resurrected at the statue!" over a body on hot rock; the bar runs far past its end with heat | Death screen says in one line what can be done

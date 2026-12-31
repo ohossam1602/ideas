@@ -13,7 +13,7 @@ No dialogue scenes, no names for the players' figures, almost no text you must r
 1. Myres is a scout leader and wrote the guidebook the players find (P174).
 2. He crashed on the island with his own troop. His pages, scattered over the mountain, give hints for climbing and tell what happened (P174, P168).
 3. The troop left him behind and saved itself; the first rule of the scouts, always stay together, was broken (P174). The makers, however, speak of a "lost troop" (news 2026-08-11), so what became of the children stays open. P168 tells it this way: his scouts went too far ahead, he kept up his hope at first, then he began to die and lose his mind; the last two pages show it (translated).
-4. He became a vengeful being that throws everyone off the mountain who leaves the others behind (P174, P903).
+4. He became a vengeful being that throws everyone off the mountain who leaves the others behind (P174, P903), by two players from a distance of about 300 metres (P1026, N300).
 
 ### The players' story
 
@@ -38,11 +38,11 @@ The makers called it "something SUPER SECRET, only for the most determined scout
 **The way.**
 1. Look for the statues in each biome; one amulet once lay out of reach because its statue stood inside rock (mended on 18 August 2026).
 2. Each amulet takes room and has a use of its own (`02-content.md`).
-3. Use them at the last tower. How exactly was not found in any review.
+3. Use them at the last tower. How exactly was not found in any review; N886 calls it the "bing bong ending" and lost Bing Bong together with the amulets, so the toy is probably needed, too (guess).
 4. Then a further, hidden climb opens: **Nadir** (P887, P1011). N965 describes it as "one more mountain".
 5. The soul of the Scoutmaster walks with you there (P1011, translated).
 6. At the end the players stand before Myres himself, on a dark copy of the green hill (picture 020; its maker named it "Golden Ending."). He speaks: P847 quotes him with "I like it in here…". A search title also says that he speaks in this update.
-7. He is set free (P849, P997). One more short scene follows, which "actually makes sense" (P1007). A badge named "Rule Zero" is the reward (search titles only).
+7. He is set free (P849, P997). One more short scene follows, which "actually makes sense" (P1007). A badge is the reward (P1026 has it); its name "Rule Zero" stands only in search titles.
 
 **What goes wrong.** An amulet vanished while it was put into a friend's backpack (N831); one fell through the ground when a friend caught fire (N1021); a save loaded at the last campfire brought all friends back as ghosts and the amulets were lost (N920); a lost connection cost Bing Bong and the amulets (N886). A rock once blocked the way in the hidden place (mended 13 August 2026).
 
@@ -60,7 +60,7 @@ The makers called it "something SUPER SECRET, only for the most determined scout
 | **The Looker** | A scout-like figure behind rocks | Watches and does nothing | Fright; can be switched off |
 | **Zombies** | Scouts overgrown by mushrooms | Hungry | What becomes of those who stay in the Roots |
 | **Capybaras** | Brown, calm, in the hot spring (014) | Peace | The one friendly place |
-| **The lost troop** | Only statues and amulets | Regret (guess) | Key to the hidden ending |
+| **The lost troop** | Statues with amulets. P864 names an island of ghosts in the last update, and what P849 loved there is "the souls of several explorers"; whether these are the lost scouts is a guess | Regret (guess) | Key to the hidden ending |
 
 **Bing Bong as a live joke:** in October 2025 the makers joined streamers' games and spoke through the toy; one line was "Don't leave me…" (P208, translated).
 

@@ -9,12 +9,37 @@
 ## Problems and blockers
 - The network refuses all websites (LOCAL.md), so no press page, wiki, PCGamingWiki, interview, video or sound could be opened. Missing for that reason: press opinions and scores, team size, composer, age rating, average length (HowLongToBeat).
 - All twelve allowed web searches are used up; they show only titles and addresses. What rests on a title is marked "(search title only)".
-- The saved badge page ends after 26 of 64. 17 more names or conditions came from news and reviews; 21 badges are not found.
+- The saved badge page ends after 26 of 64. 18 more names came from news, reviews and one web title, so 20 names are not found; six conditions without a name.
 - Some long news posts were cut by the collector (2026-08-11, 2026-03-30, 2025-12-16, 2025-11-05, 2025-07-21 and others), so lists in 02 may lack things.
 - Not found: rules of Ascents 1 and 8 (2 and 6 rest on one or two players each), the ending of Ascent 8, the name of the fourth amulet and the effect of "Ambition", how exactly the hidden climb is opened, keys for crouch, point, emote and talk.
 - Contradiction left open: N1084 missed a flare at the top after going down to the lowest step, though the flares are missing only from Ascent 4 on.
 - No sound was heard: 06 rests on words of players and makers.
 - Picture 045 was dropped because it probably shows a mod. New pictures could not be fetched.
+
+## First repair, 31 December 2026
+- All 12 gaps of `checks/073-1.md` looked up and mended; the 26 rows put in with fixes.py. New: 09 point 14 (Alpine storm), so the old points 14 to 21 are now 15 to 22, also in 11; 11 improvements 21 and 22; condors, limit of four, Scoutmaster among the smaller points.
+- All 100 news posts read again in full (as far as saved).
+- Still not found: names of the keys for crouch, point, emotes and talk; Ascent 1; sprint key by name; fourth amulet; effect of Ambition; how the hidden climb opens; whether the fog rises in the Gloom.
+
+- Three web searches (31 December 2026, only titles seen, no page opened): (1) "PEAK game four Scout amulets names Scout's Honour Scout's Generosity Scout's Ambition effects": allthings.how/peak-scout-amulets-all-four-gems-and-their-effects, dexerto all-scout-amulets, keengamer secret ending, gameshorizon free the scoutmasters soul; no names. (2) "PEAK game Ascent 1 effect difficulty list Ascent 1 2 3 what changes": destructoid all-peak-game-difficulties-explained, peak.wiki.gg/wiki/Ascents, deltiasgaming ?p=270831; no effects. (3) "PEAK climbing game keyboard controls crouch ping emote wheel key": destructoid all-peak-key-bindings, peak.wiki.gg/wiki/How_to_play, fdaytalk ping and emote; no keys.
+
+### Second hand count (wide lists in `_work/word-lists-repair.tsv`; N numbers that fit)
+- 5 choice of map (18): 176 280 288 321 345 432 439 487 491 510 518 530 548 586 751 977 1009 1057
+- 6 hunger, loot (44): 22 33 46 49 94 98 99 106 180 202 207 227 242 267 402 448 484 488 549 575 595 632 681 748 762 765 781 783 827 843 851 852 867 871 901 902 965 1002 1019 1062 1067 1076 1081 1087
+- 8 watching while dead (22): 86 106 140 167 208 261 274 279 345 428 458 461 508 511 563 608 631 726 915 924 1020 1039
+- 9 climbing, falls (57): 7 30 33 39 49 72 99 106 123 134 186 207 230 246 261 265 273 274 320 324 330 331 374 432 439 461 490 526 537 549 553 575 623 628 631 649 660 672 695 696 733 760 791 794 799 814 954 977 991 997 1013 1015 1023 1032 1047 1054 1079
+- 10 hurt and useless (24): 1 207 229 255 279 371 484 488 501 508 553 595 608 631 703 765 935 965 1019 1047 1062 1069 1076 1081
+- 14 Alpine (22): 33 99 106 202 207 223 257 291 484 490 659 720 733 779 809 814 852 895 905 907 934 1077 (733 is about footing, 207 and 659 name the storm only in passing)
+- 15 no strangers (22): 19 62 166 192 244 327 426 493 500 519 592 688 707 711 730 776 789 809 913 921 1017 1094
+- 16 alone (38): 7 94 115 122 180 195 214 251 310 341 345 365 401 421 426 428 452 493 508 510 519 537 587 596 702 711 744 767 785 809 996 1042 1065 1073 1088 1091 1094 1098
+- 17 Gloom (16): 287 498 771 829 830 833 834 841 843 851 852 862 905 907 938 991
+- 18 fog (18): 3 6 89 123 150 227 340 345 365 367 457 484 491 537 557 784 850 911; waiting for weather (10): 33 89 99 106 227 265 291 977 1067 1072
+- 19 unexplained (29): 35 40 107 115 167 371 448 511 533 537 541 583 595 608 619 647 715 733 742 752 770 794 795 931 949 951 954 1069 1079
+- 20 hat (19): 71 116 117 126 136 138 147 148 149 151 152 172 210 212 243 399 426 429 630; contract (14): 47 55 58 59 60 64 314 315 316 317 321 328 339 426
+- 21 size (13): 968 969 978 979 980 986 987 993 1010 1012 1060 1079 1093
+- 22 sick (6): 46 595 703 794 957 1090; good: P108 P230 P255 P287 P348 P515 P522 P985 P1031
+- pause (10): 89 186 227 276 414 463 521 588 606 1023; condors (6): 678 934 975 1021 1053 1067; four players (4): 384 432 449 658; Scoutmaster (5): 143 235 546 550 761
+- 08-17 ghosts of friends (16): P10 P22 P32 P47 P92 P144 P289 P298 P303 P380 P435 P459 P659 P1012 P1081 P1092
 
 ## Review notes neg 1-2 (N1-N241, Jun-Sep 2025)
 Points raised: crashes/disconnects (photon error, can't rejoin, spawn in air) ~100 of 241; no save/checkpoints ~40; EULA (Jul 2025) N47 N55 N58-60 N64 (removed again); pith helmet removed Aug 2025, replaced by fedora N71 N116 N117 N126 N136 N138 N147-149 N151 N152 N172 N210 N212; fog = time pressure N3 N6; bad generated maps N22 N23 N89 N98 N103 N160 N176 N207 N222; fall damage random N30 N33 N99 N106; motion sickness N46 N8?; no rebinding N50 N81 N88 N186 N241 (added Sep 23 2025); runs too long 1.5-2 h N69 N87 N141 N150 N186; dead = spectate 15-60 min N106 N167 N208; no matchmaking N19 N62 N166 N192 N233; Mesa too hard N118-119 N121 N128-130 N195; solo unfriendly N7 N122 N195 (cactus); hackers N29 (racial slurs by megaphone) N218; heat of GPU N16 N196 N177.
