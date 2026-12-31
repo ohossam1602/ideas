@@ -54,9 +54,10 @@
 ## State of the files (2027-01-01)
 00 to 12 written; images/ 61 pictures with index. Citation pass done: every sentence of 01 to 09 with a review number read beside the text of that review (tmp/cited.py); mended: N733 was no giant (01), clinger of P205 (01), N721 (01), P714 taken out (03), N935 (06), P57/N390/P389 do not speak of technique (08), N264 replaced by N389 (09-8), several lines on other games (10).
 ## Problems and blockers
-- Every outside website is refused on this computer: no press reviews, scores, sales, age rating, wiki, PCGamingWiki, guides, videos or sound. The search tool gave titles and addresses only (8 of 12 searches used).
+- Every outside website is refused on this computer: no press reviews, scores, sales, age rating, wiki, PCGamingWiki, guides, videos or sound. The search tool gave titles and addresses only (8 of 12 searches used; none in the first repair).
 - Long Steam posts are cut off at the end in the saved copy; some lists of fixes are therefore incomplete.
 - No picture of Subway and Girders among the saved ones; no picture of the option menu.
-- Not found: full key list with kick and camera keys sure, today's round time limit, number of costume parts today, whether voice chat still exists, exact team size, fourth Waves stage.
+- Not found: full key list with kick and camera keys sure, today's round time limit (one existed in 2019 and 2021), number of costume parts today, exact team size, which pad button is headbutt and which is kick (B or X), what "RingDing" sounds like, whether Roof is still the fourth Waves stage (named: Grind, Incinerator, Subway, Roof), input for wall jump and backflip, how long one may stand idle online.
 - Local play with more than 4 pads: players contradict each other (P988 against P757, P880); both told.
-- Counts rest on word lists plus one reader's judgement (counts.md, 12-sources.md).
+- Voice chat: gone, by N599 (2022), N770 (2023), P893 (2025).
+- Counts: second count of January 2027 (first repair): negative half read whole again beside the first marks (long uncited ones mostly 650 to 1,000 characters), positive half by a wider word list only; one reader's judgement (counts.md, 12-sources.md). 09-17 gives 27, not the checker's 24: his four are out, N368, N410, N756 came in.

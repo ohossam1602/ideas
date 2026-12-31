@@ -70,7 +70,7 @@ One camera frames everybody still in. Near, it gives strong comic pictures (048-
 ## Animation
 
 - There are no fixed attack films to see: poses are goals that muscles made of forces try to reach (makers call it procedural and physics-based animation; Steam posts, 2015-03-20, 2020-08-05).
-- Walking wobbles from the hip, arms trail behind, the head nods after each hit.
+- One player describes the walk as a drunken stagger (P882). How arms and head move could not be watched.
 - Idle beasts giggle and shake (Steam post, 2015-05-08; P134).
 - Joy is a pose the player makes with the arms: the winner may dance or stand on the hands (033-blimp-wins-text.jpg, P951).
 - "excellent bone animation" together with grabbing everything is what one player praises (P281, translated).
@@ -96,7 +96,7 @@ Not everybody liked the change: one early fan calls the new look glossy and chea
 
 ## Performance and technical quality
 
-- Small demands on paper: Core i3, 4 GB, GeForce 8800 GT (Steam, 2026-12-25). 15 positive reviews praise that it runs on weak machines; 53 of 1,000 negative ones complain of low frame rates, heat or bad optimising (N482: full load in the menu; N977: 200 frames falling to 6 in the lobby). Method in 12-sources.md.
+- Small demands on paper: Core i3, 4 GB, GeForce 8800 GT (Steam, 2026-12-25). 26 of 998 positive reviews praise that it runs on weak machines; 67 of 1,000 negative ones complain of low frame rates, heat or bad optimising (N482: full load in the menu; N977: 200 frames falling to 6 in the lobby). Method in 12-sources.md.
 - On an i7-12700K with RTX 3080 one reviewer had 75 and more frames at 1440p on Ultra (P782); on an office laptop of 2018 another had 15 (P968).
 - Faults to see: beasts outside the set (061-bug-outside-the-wall.jpg), stuck in doors (008-beast-stuck-in-red-door.jpg), stretching limbs (P125), invisible or grey players (N533, N697).
 

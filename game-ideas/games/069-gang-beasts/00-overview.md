@@ -38,7 +38,7 @@ Basis: Steam facts, all 66 Steam posts of the makers (2014-09-17 to 2025-10-07),
 | Sales | not found. Only an older online test is numbered: about 60,000 players from 133 countries in the beta of 2016 | Steam post, 2016-07-29 |
 | Press scores | not found: Metacritic, OpenCritic, PC Gamer, bit-tech, Destructoid pages exist but could not be opened | 12-sources.md |
 
-Mood over time (share of positive reviews per period, Steam history read 2026-12-25): 57% in December 2016 and 60% in January 2017 (first online version for everybody), 50% in December 2017 (full release), 88% in November 2018, 93% in November 2019, mostly 90 to 94% from 2021 to 2025, 85 to 90% in 2026. The two lows follow large updates that changed the fight or the online part.
+Mood over time (share of positive reviews per period, Steam history read 2026-12-25): 57% in December 2016 and 60% in January 2017 (first online version for everybody), 50% in December 2017 (full release), 67% over the whole of 2018, 63 to 85% from January to October 2019, never under 80% from November 2019 on, 84 to 93% in 2021, 89 to 94% from 2022 to July 2025, 85 to 90% in 2026. So one valley of almost three years (December 2016 to October 2019, 66% together); it began with large updates that changed the fight and the online part.
 
 ## The game in five sentences
 
@@ -46,10 +46,10 @@ Up to eight soft, boneless figures in silly costumes stand on a dangerous stage:
 
 ## What makes it special
 
-- **One hand per button.** Holding a hand button grabs whatever it touches: a railing, a wall, a friend's leg. Climbing, lifting, hanging and dragging all come from this one rule (P132, P281, P742).
+- **One hand per button.** Holding a hand button makes the arm look for something near and grab it: a railing, a wall, a friend's leg (see *The hands aim by themselves* in 01). Climbing, lifting, hanging and dragging all come from this one rule (P132, P281, P742).
 - **Nobody is out until they really leave the stage** (P250). A lost fight can still turn at the last finger, see 018-elevators-chain-of-hangers.jpg.
 - **Stages that act.** Doors open under the feet, burgers fall off a big wheel, sharks jump on deck, birds carry off those who hide (Steam posts 2020 to 2024; P652, P968).
-- **Clumsiness as the joke.** 320 of 998 positive reviews read call it funny or tell of laughing (word list and method in 12-sources.md).
+- **Clumsiness as the joke.** 340 of 998 positive reviews read call it funny or tell of laughing (word list and method in 12-sources.md).
 - **One room, many pads.** It became known as a game for a sofa and friends; online came later and never got as good a name.
 
 ## Loops

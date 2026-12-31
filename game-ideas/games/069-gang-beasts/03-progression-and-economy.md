@@ -26,10 +26,10 @@ This hidden ladder is the real progress. It has a dark side: whoever practised w
 
 ## Pace
 
-- A round: a few minutes; longer with knock-outs that are too short (N116 told of 10 minutes in 2016) or with hiders.
+- A round: a few minutes; longer with knock-outs that are too short (N116 told of 10 minutes in 2016) or with hiders. A timer ends it at last (see 01).
 - A match: until 3 stars online (P652).
 - An evening: 1 to 3 hours before it gets stale for many (N453, N641, P69). Then it lies for months and is taken up again (N731, P782).
-- New content: one stage in 2020, one in 2021, none in 2022 and 2023, one in 2024, none up to December 2026 in the saved posts.
+- New content: one stage in 2020, one in 2021, none in 2022 and 2023, one in 2024, none up to December 2026 in the saved posts, although "the next stage" is said to be in work (Steam post, 2024-11-20).
 
 ## Grind
 
@@ -40,7 +40,7 @@ None is asked for. Achievements take 1 to 12 hours (P932, P877).
 | Source | What is known | Source |
 |---|---|---|
 | Sale of the game | 19.99 USD; sales down to 7.99 USD | Steam, 2026-12-25 |
-| Consoles, boxed copies | PS4, Xbox One, Switch; boxes with Skybound since December 2019 | FAQ, 2020-08-10 |
+| Consoles, boxed copies | PS4 and Xbox One, boxes with Skybound since December 2019 (FAQ); Switch since September 2021, boxed in December 2021 (titles of search results only) | FAQ, 2020-08-10 |
 | Soundtrack | one add-on | Steam, 2026-12-25 |
 | Toys, clothes | figures, plush and clothing with Toikido, from September 2022 | Steam post, 2022-07-26 |
 | Free weekend | 21 to 24 September 2017, also a server test | Steam post, 2017-09-21 |
@@ -51,8 +51,8 @@ None is asked for. Achievements take 1 to 12 hours (P932, P877).
 
 | Fair, say players | Unfair, say players |
 |---|---|
-| no paid costumes or add-ons (P205, P750) | 20 dollars for little content: 100 of 1,000 negative reviews (09-6) |
-| one copy is enough for a room, or through Remote Play Together (P551, P979) | everybody online must own a copy, "Not worth 20 bucks" (N683) |
+| no paid costumes or add-ons (P205, P750) | 20 dollars for little content: 207 of 1,000 negative reviews call it too dear or not worth the money (09-6) |
+| one copy is enough for a room, or through Remote Play Together, there for four at most (P551, P979) | everybody online must own a copy, "Not worth 20 bucks" (N683) |
 | in a sale the price is right (P928, P435, P867) | years in Early Access with few updates (09-7) |
 | all stages of later years were free | costume parts that help in the fight (09-13) |
 
