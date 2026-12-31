@@ -17,7 +17,7 @@ Every rule and system. The signs (N12, P34, news, °) are explained in `00-overv
 
 ## The goal of a level
 
-A level is one kitchen and one clock. Usual length: three to five minutes (P141); the final level runs fifteen (N489, N779, N949). When the clock reaches zero, a big banner says "Time's up!" (`033`) and the points are counted. There is no other way to lose: even the worst round ends with a score, only without stars.
+A level is one kitchen and one clock. Usual length: three to five minutes (P141); the final level runs fifteen (N489, N779, N949). When the clock reaches zero, a big banner says that the time is up (`033`) and the points are counted. There is no other way to lose: even the worst round ends with a score, only without stars.
 
 | Marks | How to get them |
 |---|---|
@@ -40,7 +40,7 @@ Players say the number of stars needed for the next level is low (P19, P356).
 
 | Part | Rule | Source |
 |---|---|---|
-| Value of a dish | by number of steps: 20 for plain sushi in 1-1, 40 to 60 in worlds 1 and 2, 80 to 90 in the middle, 100 and more in world 6 | `016`, `017`, `040`, our reckoning from the result sheets |
+| Value of a dish | by number of steps: 20 for the simplest dish in 1-1, 40 to 60 in worlds 1 and 2, 80 to 90 in the middle, 100 and more in world 6 | `016`, `017`, `040`, our reckoning from the result sheets |
 | Tip | serve strictly from left to right and the tip factor grows from 1 to 4; at 4 the coin in the corner burns | `026`, P25, P98, P132, P338, P349 |
 | Chain broken | serving out of order or losing a ticket sets the factor back | P132, P338 |
 | Lost ticket | minus 30 | `038`, `039`, `041` |
@@ -87,7 +87,7 @@ Food that is done starts to beep, a red warning sign blinks, then the pot burns.
 - **The extinguisher** stands somewhere as a single object. When something catches fire, an arrow with the button shows where it is (`018`).
 - It must be carried and held; its jet reaches far, even across water or over stairs (`024`, `032`), and it pushes other cooks about (P227, P463).
 - Burnt food is waste and goes into the bin; the pot can be used again (guess, from general knowledge, not proven here).
-- Some kitchens catch fire on their own: fireballs from the sky, burning balloon ropes, volcano ground, fireworks (N180, N219, P30, P334). With four players one should do nothing but put out fires (P30).
+- Some kitchens catch fire on their own: fire that falls from the sky (N180, P334), flames that shoot up at random (P30), fireworks (N219). With four players one should do nothing but put out fires (P30).
 - Classic trap: fire closes you in and the extinguisher stands outside (`019`, N404).
 
 ## Throwing and catching
@@ -98,7 +98,7 @@ New in this part, and for many the best of it (59 of 996 positive reviews speak 
 |---|---|
 | Only single ingredients fly, raw or chopped. Things already joined cannot be thrown | P30 |
 | Plates, dirty plates and cookware cannot be thrown | P30, P728 |
-| A cook with empty hands catches by himself when the throw is on target | P30, P520 |
+| A cook with empty hands catches without a button when the throw is on target | P30, P520 |
 | Food lands in a pot, pan, mixer or on a board directly | P30, P543, P574 |
 | It flies flat: hardly up, a little down | P30 |
 | It can fly through portals, and from high ground to low | P294, P334 |
@@ -137,14 +137,14 @@ Two things from the first game are gone, and some miss them: the rats that steal
 
 ## Difficulty
 
-- **The numbers move with the team.** The star scores differ for one, two, three and four players (table in `03`). Several players notice it (P73, P311, P320, P356, P411). It does not always feel right: in one Christmas kitchen two players needed 760 for three stars but three players only 680 (N213), and two say the fourth star is the same for all team sizes (N95).
-- **Which team size is easiest?** No agreement. four is far better than three, three better than two, two far better than one (P30, as fun); four 9/10, three 7/10, two 8/10 (P433); one or four is best, two is hell (N168); two or three is right, four is chaos (P98).
+- **The numbers move with the team.** The star scores differ for one, two, three and four players (table in `03`). Several players notice it (P73, P311, P320, P356, P411). It does not always feel right: in one Christmas kitchen two players needed 760 for three stars but three players only 680 (N213), and one says the fourth star is the same for all team sizes (N95).
+- **Which team size is easiest?** No agreement. Four is far better than three, three better than two, two far better than one (P30, as fun); four 9/10, three 7/10, two 8/10 (P433); one or four is best, two is hell (N168); two or three is right, four is chaos (P98).
 - **The curve.** World 1 is gentle. From 3-4 or 3-6 on players speak of anger (N494, P391, P786); 4-6, 5-3, 5-5, 5-6 and 6-2 are named as walls (N134, N165, N179, N211, N243, N852, P669). In between come easy levels, so the curve jumps (N46, N180).
 - **For people who know the first game** three stars are too easy: "3 starring almost all levels first try" (N5). For new pairs the second half is too hard. Both groups complain; see `09`.
 
 ## Playing alone
 
-One player gets **two cooks** and switches between them (Shift, or RB on the pad; P98, P574). The other one stands still but goes on chopping or washing if he was doing so (guess from the longer times below). Chopping and washing take longer alone (N105, P353, P995); the star scores are lower. There is no mode with a single cook (P353). A few play it this way on purpose, "sort of as a puzzler" (P26), or steer both cooks with both hands (P102, a way to four stars).
+One player gets **two cooks**, the second a double of the first (P254), and switches between them (Shift, or RB on the pad; P98, P574). The other one stands still; whether a cook who was chopping goes on alone after the switch is not in our sources. Chopping and washing take longer alone (N105, P353, P995); the star scores are lower. There is no mode with a single cook (P353). A few play it this way on purpose, "sort of as a puzzler" (P26), or steer both cooks with both hands (P102, a way to four stars).
 
 ## Together
 
@@ -153,13 +153,13 @@ One player gets **two cooks** and switches between them (Shift, or RB on the pad
 | One sofa | up to 4; pads, keyboard, or a keyboard and pads split in two halves | P76, P98, P223 |
 | Online | up to 4; through an invitation on Steam or, in arcade and versus, with strangers | P22, P356 |
 | Mixed | two players here with two there since 14 December 2018; three here and one there also works according to the makers | News 2018-12-14; answer to N86 |
-| Who is the host | his computer holds the game; the others are connected to it directly (peer to peer), without a server of the makers | News 2018-08-20, the makers' answer to N90, P349 |
+| Who is the host | the host's computer holds the game; the others are connected to it directly (peer to peer), without a server of the makers | News 2018-08-20, the makers' answer to N90, P349 |
 | Player colours | 1 blue (host), 2 red, 3 green, 4 yellow | P349 |
 | Story online | only with friends you invite; stars and progress are saved for all since 17 September 2018 | P22, News 2018-09-17 |
 | Talking | emotes (number not found), no voice and no text chat | N4, P68, P766 |
 | Throwing somebody out | not possible at first (P132, 2019); later players report being thrown out for being slow (N312, N429), one names a mod as the tool (N860) | see left |
 
-If a player leaves, the others can go on (guess; a fix of February 2019 speaks of dishes after a disconnect).
+If a player drops out, the others can go on: a fix of February 2019 speaks of dishes after a disconnect, and N725 writes that a computer figure takes over the lost friend's cook (one voice only).
 
 **Unwritten rules online** (P699, over 4,300 hours): your starting place is your job. Near the hatch: serve, in order. Near the sink: wash. Near board and stove: cook. Near the crates: bring food. Don't have two people at one job, except at the sink.
 
@@ -172,7 +172,7 @@ If a player leaves, the others can go on (guess; a fix of February 2019 speaks o
 | **Versus** | two teams of two in one kitchen or in two mirrored ones; one player can steer both cooks of a team, so 1 against 1 works | start |
 | **New Game+** | a fourth star for every level | 24 August 2018 |
 | **Practice** | the clock and the orders never end | 14 December 2018 |
-| **Survival** | little time at the start; each dish adds seconds | 5 February 2019 |
+| **Survival** | each dish served adds seconds to the clock; you play until it runs out | 5 February 2019 |
 | **Horde** | feed waves of monsters at the hatches before they break the castle; only in Night of the Hangry Horde and its winter kitchens | 13 June 2019 |
 
 Practice and Survival are chosen **on the world map** with one button (Y on the pad; `056`). The arcade mode can draw levels from add-ons, even ones you don't own if someone in the group does (P132).

@@ -23,7 +23,7 @@ Signs (N12, P34, news, °) are explained in `00-overview.md`.
 | 17 Sep 2018 | progress saved for all online players | News |
 | Aug 2018 to Aug 2019 | support answers 47 reviews: new graphics driver, open the router (NAT), no VPN | answers saved with the reviews |
 | 14 Dec 2018 | two and two players over the line | News; N231 and N254 say in 2020 that it does not work on PC |
-| spring 2020 | many new players in the lockdown; "major connection issues" | N210, N228, N252 |
+| 2020 | many new players in the lockdowns; "major connection issues" | N210, N228, N252 |
 | 17 June 2021 | crossplay with Epic comes, on the day Epic gives the game away; Steam players cannot play together any more, a 5.5 GB download | News, P192, N313 to N338 |
 | 21 June 2021 | taken back | News |
 | 24 June 2021 | crossplay lives on in a side branch, with an account and friend list of Team17 | News |
@@ -171,14 +171,14 @@ P349, with over 2,000 hours, sums up: twice a half-finished system was forced on
 **What:** the map wants you to drive over plates that raise ramps, and to return to the castle after each world.
 **How often:** about 10 (N36, N44, N49, N60, N64, N76, N438, P27, P75, P223).
 **Quotes:** "The level selection shouldn't be practically a game of its own, the gimmick here is more annoying than immersive." (N438)
-**Why:** a search without a riddle is only a way. The achievement for it counts only for the host who drove himself (N224).
+**Why:** a search without a riddle is only a way. The achievement for it counts only for the host who pressed every switch alone (N224).
 **For a new game:** either real small finds on the map or a plain list. A free choice of levels for groups at different points (P433).
 
 ### 17. Hard to see
 
 **What:** small signs, dark picture, plates like tables, bending screen.
 **How often:** about 15 (N44, N94, N245, N383, N519, N638, N700, N962, N980; P19, P54, P75, P285, P350, P421).
-**Quotes:** "level 5-6 had screen distortion effects that induced nausea" (N383). "visibility of plates being the same color as some of the counters" (P285)
+**Quotes:** "level 5-6 had screen distortion effects that induced nausea" (N383); N638 adds that people had complained about the same thing in the first game for years. "visibility of plates being the same color as some of the counters" (P285)
 **Why:** the pretty frame and the many bubbles share one small screen.
 **For a new game:** see `04` and `07`; a switch for all moving-screen effects.
 

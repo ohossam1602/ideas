@@ -252,3 +252,9 @@ Data read from pictures (numbers under stars; players):
 - Achievements file holds 26 of 54 names with shares (page showed 53, file has 26).
 - Reread long reviews P214 P223 P334 P231 P1 P30 P69 P98 P132 P311 P349 P461 P543 P574 P649 P699 P728 P902 N44 N49 N64 N94 N95 N962 for writing.
 - Pictures stage done, files 00-02 being written.
+## 2027-01-01, end
+- All 13 files written; save points: negative, positive, pictures, 00-02, 03-07, 08-12 (all "saved on GitHub").
+- Afterwards: every citation compared with its review (script tmp/cite.py), small mends in 01, 02, 07, 09, 10.
+- gm check: form complete. gm quotes: only picture texts, titles and marked words left to look at.
+- Not found: kitchen names, about half of the level layouts and most star scores, full chef and emote lists, 28 achievement names, composer, team size, age rating, sales of this game alone, press opinions.
+- Problem met: one of my commands waited for input and was moved to the background; I stopped it myself, nothing was changed by it.

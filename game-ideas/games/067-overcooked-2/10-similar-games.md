@@ -39,7 +39,7 @@ Named by N871 and P595; described in our manuals 007, 011, 013.
 
 ### 4. Moving Out (2020)
 
-Same publisher; recommended by P232, named by P595; our manual 009.
+Same publisher; recommended by P232, named by P595, played by P965 and a younger brother, who found the kitchen the harder of the two because it has no help options (translated in our words); our manual 009.
 
 - **Better:** heavy things that two must carry, so talking is the control; an assist mode without shame.
 - **Worse:** no online play of its own, only Remote Play; 80% good on Steam against 90% here (our manual 083).

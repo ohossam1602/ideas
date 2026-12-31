@@ -35,15 +35,15 @@ After spring 2020 two more free seasons came (5 kitchens each), so the full game
 
 ## The six worlds
 
-The worlds are numbers on the map more than themes. Kitchens of the same kind come back in several worlds: "you jump from theme to theme and back again on a per level basis at random" (N44; also N31, N46, N49). Others find a colour of its own in each region (P231, P254, P635).
+The worlds are numbers on the map more than themes. Kitchens of the same kind come back in several worlds: "you jump from theme to theme and back again on a per level basis at random" (N44; also N31, N46, N49). Others find a colour of its own in each region (P231, P254, P635). The trophies in the throne room give each world one sign: the sushi roll and the balloon stand there first (`012`), so world 1 means sushi and world 2 the balloon; wizard hat, mine cart, rocket and raft follow (`010`), in an order that our sources don't show. P349 calls the alien swamp the last stop.
 
 What the sources say about single levels:
 
 | Level | Known facts | Star scores seen (players) | Source |
 |---|---|---|---|
 | Tutorial | first dishes; long scene before it each time you repeat it | not found | N519, P411, P675 |
-| 1-1 | still sushi kitchen; plain chopped fish and shrimp at 20 points; the clock waits for the first dish | 20/60/240 (1); 20/160/300 (2); 4th star 1,300 (1) and 2,650 (2) in August 2018 | `016`, `017`, N51, N64 |
-| 1-2 to 1-6 | no single facts; 1-2 and later bring rice, seaweed, sinks | not found | N58 |
+| 1-1 | still sushi kitchen; the simplest dish, worth 20 points, most likely plain chopped fish ("sashimi", P519; the match is a guess); the clock waits for the first dish | 20/60/240 (1); 20/160/300 (2); 4th star 1,300 (1) and 2,650 (2) in August 2018 | `016`, `017`, N51, N64 |
+| 1-2 to 1-6 | no single facts; rice, seaweed and sinks come in here (guess) | not found | N58 |
 | 2-2 | the "buffet balloon": five pots cook at once; for many the first wall; some online groups never got past it | 260/360/480 (2); 340/460/620 (4) | P349, N63, `039` |
 | 2-3 | a moving platform on which pots and pans could get stuck (mended in 2018); from here on dishes with 3 to 4 ingredients that need two steps each (N652 speaks of world 2 to the start of world 3) | 260/360/480 (3); another "2-3", probably from an add-on, has 360/780/1,220 | News 2018-12-14, `041` |
 | 2-4 | gives Kevin 3 | not found | P24, P584 |
@@ -94,8 +94,8 @@ Seen in the pictures and named by players. This is the best view of the variety,
 
 ## The final level, 6-6
 
-- One clock of **fifteen minutes** and several kitchens after each other; a scene of the whirlpool joins them (N489, N779, N949, News 2018-08-15).
-- Each part has a list of dishes; the last dish of all must be served. If it is not, there are **no stars at all**, even with 1,377 or 1,500 points (N489, N779).
+- One clock of **fifteen minutes** (N489, N779, N949) and several kitchens after each other (N44, N368). That the space whirlpool (`035`) belongs to it is a guess.
+- The very last dish must be served. If it is not, there are **no stars at all**, even with 1,377 or 1,500 points (N489, N779).
 - Repeating it starts with minutes of film each time (N519).
 - Dishes seen by players: steamed carrots that would not go into the steamer (N949).
 - The Unbread are not in it. Eight early reviews call it a let-down: "The final boss was an extreme letdown - we 3 starred it on our first try." (N44; also N23, N49, N60, N76, N79, N80, P19). P141 wishes for a real final boss like in the first game.
@@ -200,7 +200,7 @@ An emote shows a speech sign over the cook for a moment. Seen or named: "OK!" (`
 
 ## The six add-ons
 
-"Only the host needs the DLCs" (P214; also P98, P109, P132, P426): friends in the same game can play them, and even earn achievements and chefs (P17, P98). Every add-on has its own map, court of the king, main menu scene, music and save (P98, P232, P902). They are found in the menu under Extras.
+"Only the host needs the DLCs" (P214; also P98, P109, P132, P426): friends in the same game can play them, and even earn achievements and chefs (P17, P98). Every add-on has its own map, court of the king, main menu scene and save (P98, P232, P902; `043` to `048`). They are found in the menu under Extras.
 
 ### 1. Too Many Cooks (order bonus, August 2018)
 Five chefs, no kitchens. "Not much use" (P98, translated).

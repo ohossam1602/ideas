@@ -37,6 +37,7 @@ That chopping and throwing share a button is the source of a thousand jokes and 
 | E | emote (result page); invite friends (menu) | `039`, menu pictures that we looked at |
 | Ctrl | mode on the map; view players | `014`, `039` |
 | Left Alt | restart (result page) | `039` |
+| Space at the title | must be pressed to get in; a player with a broken space key could not start the game (N658) | N658 |
 | Shift | switch cook, or dash | P98 |
 
 - **At the start (August 2018) keys could not be changed** and the old layout with arrows, Ctrl and space was gone (N2, N11, N29). Since **4 September 2018** they can: Settings, Controls, choose player 1 or split keyboard (News). Some keys stay barred.
@@ -121,6 +122,8 @@ You cannot change from pad to keys and back in the middle; N859 and N971 name it
 | Invite | friend list of Steam through the blackboard; on the crossplay branch through friends of Team17's own system (News 2021-06-24, N314, N318) |
 | Play with Epic | only on the `crossplay_branch` in the properties of the game, tab Betas; both need to match (P534, P789, N867, N575) |
 | Play with GOG, consoles, AYCE | not possible (N765, N681, N565, P698) |
+| Friends beside you | more local players can be added only in the lobby, not later (N434) |
+| What the shop promises | "cross platform" misled some who wanted to play with Xbox or PlayStation (N576, N681, N696, N704) |
 | Strangers | arcade and versus only |
 | Chat | none; no list to block people (N227) |
 | When someone leaves the edge | see `09` |
