@@ -1,6 +1,6 @@
 # Human: Fall Flat: Content
 
-Dates before 2021 come from one Korean player who kept a list of every update (P201; the game's own posts from before February 2021 are not saved). Korean time can be one day ahead. Later dates are from the makers' posts. The level numbers 11 to 17 are confirmed by the page titles of a walkthrough (title only).
+Dates before 2021 come from one Korean player who kept a list of every update (P201; the game's own posts from before February 2021 are not saved). Korean time can be one day ahead. Later dates are from the makers' posts. Short picture names such as `001-…` mean the file with that number in `images/`. The level numbers 11 to 17 are confirmed by the page titles of a walkthrough (title only).
 
 ## 1. All 34 official levels
 
@@ -14,14 +14,14 @@ The menu calls choosing a level "Select Dream" (P833). It has **a main row** (le
 | 2 | **Train** 2016-07-22 | loading yard with red wagons, an engine and a lift | get past the wagons to the exit | push wagons along the rails; press the lift button; pull up on a pole, which beginners don't understand (P314, N670) | three ways: move the dumpster at the right, climb over the engine's front, or take the engine's lamp into a hidden entrance under it (P147). A dark maze is hidden here (P23) |
 | 3 | **Carry** 2016-07-22 | building halls with hanging platforms, red gates, crane | carry crates from room to room to hold doors open | crates on floor plates, levers, hanging platform (`003-…`, place judged by us); crane with a magnet lifts a rock against a wall (P940) | achievement "Tower"°: bring the crates of all four rooms together and stack them. One trick: throw a crate out of the level and it returns to its own room (P41) |
 | 4 | **Mountain** 2016-07-22 | brown cliffs, bare trees, small huts, clouds below | climb to the top and over an abyss | climbing lesson (N542); a hut door that must be **pulled**, not pushed (P59); rope swing over the abyss; cable car (P940) | dark cave with an achievement (P23, P609); rope instead of jumping over the rocks (P49); the whole cliff can be climbed from the start (P59) |
-| 5 | **Demolition** 2016-07-22 | building site with road, half-torn blocks, a furnished flat | break through walls and cross open gaps | digger, wrecking ball (also a swing), boulders behind a gate, catching a lift (`004-…`, `005-…`) | window at the left instead of the wrecking ball ("Wrong direction"); stack mattresses and climb through a broken window (P49); ride down in a rubbish bin (P67, P794); throw the neighbour's loudspeakers out of the window (P188) |
+| 5 | **Demolition** 2016-07-22 | building site with road, half-torn blocks, a furnished flat | break through walls and cross open gaps | digger, wrecking ball (also a swing), boulders behind a gate (`004-…`, `005-…`) | window at the left instead of the wrecking ball ("Wrong direction"); stack mattresses and climb through a broken window (P49); ride down in a rubbish bin (P67, P794); throw the neighbour's loudspeakers out of the window (P188) |
 | 6 | **Castle** 2016-07-22 | stone castle and town, windmill, standing stones, river, bell | into the castle, through the town, out at the far side | catapult against the gate or for flying in; stones smash a lock; barrels rolled into place, then five platforms (N63, N830); drawbridge winch; lamps to swing on (`006-…` to `008-…`) | cane as a hanger down a zipline into a bell (P188); boxes at a corner of the wall and climb over (P940); knock over the standing stones with the catapult, 20 minutes of fun (P27) |
 | 7 | **Water** 2016-07-22 | beach, sea, rocks, islands, dam, harbour | from a small boat to ever bigger ones, over the sea to a deep hole | rowing boat with oars, raft, white motorboat to be pushed into the sea with logs, bigger ships (N4, P64, P280, `009-…`); slide over a gap (N97); cable car pulls a wooden dam open (N436) | half the map can be left out (P70); drive a boat against a wall and jump from it (P53); a secret area behind the harbour |
 | 8 | **Power Plant** 2016-07-22 | dark yard with pylons, cooling towers, statue, long road | bring power to the gates, then coal to the furnace | red and blue cables, generators, batteries, forklift, dump truck, conveyor belt, furnace (`010-…`, `011-…`; N4, N35) | carry the batteries with you to the end (P27); steal the block under the statue (N4); 3 to 5 minutes by climbing (P57). The achievement is called "The End?" |
 | 9 | **Aztec** 2017-05 | jungle temple with traps | through courts and halls to the top | stone slabs on levers, weights, falling platforms, swinging hammers, a big rolling ball (P387, P169, N685, `012-…`, `013-…`) | gap under the last door (P88); fly with the hammers: worked until July 2018 only (N193). Achievement "The End" |
-| 10 | **Dark** 2018-12-10 | night, full moon, gothic town and castle, bell tower, laboratory | through the dark to the laboratory and wake the "Frankenstein-inspired monster" (news 2021-10-28) | torches, lamps, key door, electricity, clock tower (`014-…`, `015-…`) | very many hidden places (P288); climb the tower in 40 seconds for an achievement (P317, P875). First level at night |
+| 10 | **Dark** 2018-12-10 | night, full moon, gothic town and castle, bell tower | through the dark town, up the clock tower, and wake the "Frankenstein-inspired monster" (news 2021-10-28) | torches, lamps, a door with a big key, clock tower (`014-…`, `015-…`) | very many hidden places (P288); climb the tower in 40 seconds for an achievement (P317, P875). First level at night |
 | 11 | **Steam** 2019-08-23 | machine halls (hardly described in our sources) | connect the steam pipes (P875) | pipes, pressure (from the name and P875) | not found |
-| 12 | **Ice** 2019-11-07 | snow, trees, falling flakes, blue ice caves, wooden huts | melt and climb to the summit; end of the main row | fire, torch and beams to melt ice (`016-…`, P875, P387) | from the start over the cliff and across the river: done in 5 minutes (P631) |
+| 12 | **Ice** 2019-11-07 | snow, trees, falling flakes, blue ice caves, wooden huts | melt the ice and climb; end of the main row | fire, torch and beams to melt ice (`016-…`, P875, P387) | from the start over the cliff and across the river: done in 5 minutes (P631) |
 
 ### Extra Dreams
 
@@ -30,7 +30,7 @@ The menu calls choosing a level "Select Dream" (P833). It has **a main row** (le
 | 13 | **Thermal** 2020-04-02 | winner of a players' contest (title only) | up to a summit (P875); else not described | not found | - |
 | 14 | **Factory** 2020-05-23 | winner of a players' contest (title only) | a factory that must be set going and makes parts (P811, P875) | not found | two players found the exact timing hard (P811) |
 | 15 | **Golf** 2020-09-17 | contest announced in April 2020 (title only) | a golf course (P875) | golf pieces later came to the level editor (news 2025-09-15) | - |
-| 16 | **City** 2020-11-19 | not found | neon city by night, "flying through the metropolis"° (P417, P875, `017-…`) | jumping boards, ball games, a drone that explores the whole map (P417) | small doll figures are hidden everywhere (N490) |
+| 16 | **City** 2020-11-19 | not found | a near-future city by night with neon light, which you cross high above the streets (P417, P875; title only; `017-…`) | jumping boards, ball games, a drone that explores the whole map (P417) | small doll figures are hidden everywhere (N490) |
 | 17 | **Forest** 2021-05-27 | Jack, winner of "Great Outdoors" | autumn woods, ravines, cold heights | crashed planes, mine carts, heavy machines, windmill, campfire with sticks to roast on (`018-…`, `019-…`; news) | the blue plane needs good timing (N418) |
 | 18 | **Laboratory** 2021-08-26 | "Buler", winner of "Fantastic Machines" | secret laboratory inside a mountain with a nuclear reactor | magnets, electricity, fans, numbered test rooms, a cannon room (`020-…`, `021-…`) | door in the cannon room stuck until 2021-12-21; "almost zero" hidden things (N490) |
 | 19 | **Lumber** 2021-11-09 | David Nielsen | woods, rapids, tree tops | boats that tip over, white-water ride, forestry machines, power cables, catapult, ziplines (`022-…`, `023-…`) | benches with a view of the peaks (P549) |
@@ -39,7 +39,7 @@ The menu calls choosing a level "Select Dream" (P833). It has **a main row** (le
 | 22 | **Miniature** 2022-11-08 | not named | you are tiny in a garden and on a terrace | toy fire engine, model car, vacuum cleaner, balloon to blow up, toy boat (`029-…` to `031-…`) | one player couldn't finish it (N758) |
 | 23 | **Copper World** 2023-02-22 | not named | old industry with giant wheels | coal boilers, copper circuits, molten metal, lightning coil (`032-…`, `033-…`) | weak guidance and dark places (N613) |
 | 24 | **Port** 2023-08-25 | not named | small harbour town on islands, castle wall | boats, water wheel, hooks on a beam, street lamps, barrels (`034-…` to `036-…`) | hidden paths; giant statue with the date "JULY XVII MMXVI". The end gate was broken for months (N669, N703, N717) |
-| 25 | **Underwater** 2023-11-20 | not named | sea floor with ruins, wreck and an abandoned laboratory; you walk and jump slowly | giant jellyfish to bounce on, water slides, sea mines as swings (`037-…` to `039-…`) | last pillar must fall as a bridge, often failed (N752, N789) |
+| 25 | **Underwater** 2023-11-20 | not named | sea floor with ruins, wreck and an abandoned laboratory; the pull downwards feels weak (N384) | giant jellyfish to bounce on, water slides, sea mines as swings (`037-…` to `039-…`) | last pillar must fall as a bridge, often failed (N752, N789) |
 | 26 | **Dockyard** 2024-06-05 | not named | shipyard, very high | lifts, hooks, cranes, masts, containers (`040-…`, `041-…`) | praised for good guidance (N613) |
 | 27 | **Museum** 2024-09-12 | winner of the Workshop contest 2023/24 | break in at night and take one idol "that most definitely does not belong in a museum" | sewer wall, power for a ladder, cranes, fans, glass roof, exhibition puzzle, rides on fountain jets, lasers, wall and vault to blow open, hook on a helicopter (`042-…` to `044-…`) | three hidden eyes = "Eye Spy"; three turning platforms and the last hook are hated (N785, N806, N986) |
 | 28 | **Hike** 2024-11-27 | not named | from the hunting lodge through ice caves and fog to the summit | hooks, ziplines, tree climbing, broken bridges, rubber boat, torches (`045-…` to `047-…`) | details from N799: rope swing at the start, air pump behind boards, a **potato** that you carry all the way and plant on the summit, where it becomes a tree; backpack to hang on a snap hook |
@@ -91,7 +91,7 @@ Every figure has a head, an upper and a lower part to choose, plus colours and f
 | 2022-05-26 | judoka, referee, ring master, mime, baseball player, football player, wrestler, athlete, Japanese chef, diver | news |
 | 2024-10-31 | VR helmet | news |
 | 2025-01-28 | gummy bear, by a player | news |
-| 2025-09-15 | Nemo (corgi) and Otta (otter) | news, pictures |
+| 2025-09-15 | the guests Nemo and Otta: an orange dog and a brown otter in the pictures | news, pictures 055, 056 |
 | 2025-10-30 | skater, sheriff, cat, frog bucket hat, rockabilly hair | news |
 | 2026-01-15 | heads: dragon, lion, lobster, dumpling | news |
 | 2026-03-05 | Viking Dave, Dave in his diving suit | news |
@@ -99,7 +99,7 @@ Every figure has a head, an upper and a lower part to choose, plus colours and f
 | 2026-07-30 | party hat, racing suit with surfer hair, dessert dress (by a player) | news |
 | 2026-09-14 | two from *Barry's Prison Run* | news |
 | 2026-10-29 | Bigfoot, alien, wizard, snake head | news |
-| every December | penguin, snowman and other winter costumes | news 2026-12-01 |
+| every December | winter costumes; the post shows signs of Santa, penguin and snowman | news 2026-12-01 |
 
 **Not for ours:** fortune teller and wizard; players also upload scantily dressed skins. Clean replacements: weather reporter with a wooden sun on a stick; inventor with a smoking hat.
 
@@ -173,7 +173,7 @@ There are 155; 153 are shown openly and 123 count as rare. Only 26 names were sa
 | AH, EO, EO, EO, EO, OOOOO! | cross the abyss in Mountain on the rope | 19.9% |
 | Wrong direction | window instead of wall in Demolition | 18.5% |
 
-**Further ones from posts and reviews:** "Speedrun", in Chinese "full speed ahead"°: the whole main row from beginning to end in one go, called the hardest (P631, P335, P875); Tower° (P41); "Will it Fry?" (N229); "smooth moves" and ringing the bell (N571); three batteries for one machine in Power Plant (N279); tower in Dark in 40 seconds; standing on the rolling ball in Aztec (N685); "nothing left to fear"° (P317); right an overturned bench, gather gems on a heap (P111); decorate the lobby°, zipline°, rolling° (P407); hat on the cactus (N533); "The Cove-r Up!" in Underwater; "Eye Spy" in Museum. The number grew with the game: 51 in October 2018 (P215), 87 in February 2021 (P445), 111 to 115 in spring 2023 (P631, N631), 155 at the end of 2026: about four per new level (N961). Some were added to old levels too (N723).
+**Further ones from posts and reviews:** "Speedrun", in Chinese "full speed ahead"°: the whole main row from beginning to end in one go, called the hardest (P631, P335, P875); Tower° (P41); "Will it Fry?" (N229); "smooth moves" and ringing the bell (N571); three batteries for one machine in Power Plant (N279); tower in Dark in 40 seconds; standing on the rolling ball in Aztec (N685); "nothing left to be afraid of" (translated, P317); right an overturned bench, gather gems on a heap (P111); decorate the lobby°, zipline°, rolling° (P407); hat on the cactus (N533); "The Cove-r Up!" in Underwater; "Eye Spy" in Museum. The number grew with the game: 51 in October 2018 (P215), 87 in February 2021 (P445), 111 to 115 in spring 2023 (P631, N631), 155 at the end of 2026: about four per new level (N961). Some were added to old levels too (N723).
 
 Missing: names and conditions of about 115 achievements.
 
