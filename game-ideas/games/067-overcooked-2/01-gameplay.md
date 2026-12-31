@@ -17,19 +17,29 @@ Every rule and system. The signs (N12, P34, news, °) are explained in `00-overv
 
 ## The goal of a level
 
-A level is one kitchen and one clock. Usual length: three to five minutes (P141); the final level runs fifteen (N489, N779, N949). When the clock reaches zero, a big banner says that the time is up (`033`) and the points are counted. There is no other way to lose: even the worst round ends with a score, only without stars.
+A level is one kitchen and one clock. Usual length: two and a half to five minutes. Full clocks in our pictures show 2:30 (the first sushi yard, `018`), 3:30 (`031`, `046`) and 4:00 (`045`, `051`); from the bar beside the clock we reckon 3:30 to 4:00 for most of the others, a little over two minutes for the log rafts (`023`) and about 5:00 for the longest, the space whirlpool (`035`). P141 says three to five minutes, P151 three to four. The final level has fifteen (N489, N779, N949).
+
+**In an ordinary kitchen** the round always runs until the clock reaches zero. Then a big banner says that the time is up (`033`) and the points are counted. You cannot lose earlier: even the worst round ends with a score, only without stars.
+
+**Three kinds of kitchen follow other rules:**
+
+| Where | How it is won | How it is lost |
+|---|---|---|
+| The final level, 6-6 | the very last dish must be served; then the level is over, even with minutes left on the clock (N80). So it is a race through a row of dishes, not a hunt for points until zero (that the row is fixed is our conclusion) | the fifteen minutes run out before the last dish: the level does not count, whatever the points (N489 with over 1,500, N779 with 1,377) |
+| Horde | feed all waves; no stars to earn (P254) | the monsters break the castle (News 2019-06-13; that an empty castle bar ends the round is our reading of `049`) |
+| Survival | no end to reach, only a longer time: each dish adds seconds (News 2019-02-05) | the clock runs out |
 
 | Marks | How to get them |
 |---|---|
 | One to three stars | reach the three scores shown on the level card (`013`) |
-| Fourth star | New Game+: only after the whole story is finished, and only with a new round. A score that was high enough before does not count (N962, P254) |
+| Fourth star | New Game+: in the story it opens when all story levels are finished (News 2018-08-24), in Surf 'n' Turf when all its kitchens have three stars (News 2018-10-03). Only a new round counts, not a score that was high enough before (N962, P254) |
 | No star | the next levels may stay closed, because levels need a number of stars (P206, P223) |
 
 Players say the number of stars needed for the next level is low (P19, P356).
 
 ## The life of an order
 
-1. **A ticket comes in.** Up to five hang there at once (`026`, `027`; P461 says three at the start). Is the list always the same? P26 speaks of a "fixed order queue"; N962 says order and make-up of the dishes differ every time. Not settled. A ticket shows the dish, below it the ingredients, and signs for the tool: pot, pan, fryer, steamer, mixer or oven. "nice: the ticket shows whether to fry or boil" (N245, translated in our words).
+1. **A ticket comes in.** Up to five hang there at once (`026`, `027`; P461 says three at the start). Is the list always the same? P26 speaks of a "fixed order queue" (August 2018); N962 says order and make-up of the dishes differ every time (2026), and N147 calls some levels strongly dependent on foods handed out at random (2020, translated in our words). Not settled. A ticket shows the dish, below it the ingredients, and signs for the tool: pot, pan, fryer, steamer, mixer or oven. "nice: the ticket shows whether to fry or boil" (N245, translated in our words).
 2. **Time runs on the ticket.** A bar in three parts goes from green over yellow to orange (`026`, `027`).
 3. **The team cooks and serves.** The full plate goes to the hatch, marked by black arrows and two red heat lamps (`015`, `026`).
 4. **Points.** The value of the dish plus a tip.
@@ -40,11 +50,11 @@ Players say the number of stars needed for the next level is low (P19, P356).
 
 | Part | Rule | Source |
 |---|---|---|
-| Value of a dish | by number of steps: 20 for the simplest dish in 1-1, 40 to 60 in worlds 1 and 2, 80 to 90 in the middle, 100 and more in world 6 | `016`, `017`, `040`, our reckoning from the result sheets |
+| Value of a dish | by the dish, not by the world: 20 for the simplest one in 1-1; on average 70 in 2-2, 60 in 2-3, 90 in 3-3, 60 in 5-6, 100 in 6-3; in two versus kitchens 40 and 80; 116 in an add-on kitchen. More steps most likely bring more (guess) | our reckoning from the result sheets: `016`, `017`, `038` to `042` and five sheets that were not kept (addresses in `12`) |
 | Tip | serve strictly from left to right and the tip factor grows from 1 to 4; at 4 the coin in the corner burns | `026`, P25, P98, P132, P338, P349 |
 | Chain broken | serving out of order or losing a ticket sets the factor back | P132, P338 |
 | Lost ticket | minus 30 | `038`, `039`, `041` |
-| Wrong dish | not paid; a dish with a double ingredient is not accepted | P338 |
+| Wrong dish | not paid; a dish with a double ingredient is not accepted. P29 says that points are even taken off for a wrong, missing or extra ingredient; no picture shows such a line on the result sheet | P338, P29 |
 
 How much the order matters: in level 1-1 two players served 44 orders for 880 points and got **1,336 points of tips** on top (`017`). Another pair with 25 orders and 500 points got 448 in tips. So the tip can be worth more than the food. One guide calls the tip "the key" to passing (P461, translated).
 
@@ -52,7 +62,7 @@ An exception that good players use: in the last seconds the order no longer matt
 
 ### The clock that waits
 
-In levels that bring in a new recipe the clock **stands still until the first dish is served** (P98, P223, P338, P574, N51). It is meant as time to learn. In practice teams cover every table and the floor with half-made or finished food, then serve in one go. Pictures: `031` (pizzas on every counter, 0 coins, full clock) and `045` (over a dozen pizzas, clock still at 4:00). For the fourth star this is close to a duty, and many hate it: see `09`, point 7.
+In levels that bring in a new recipe the clock **stands still until the first dish is served** (P98, P223, P338, P574, N51). P98 met it mainly in levels with an oven or a grill; `018` shows it in the first sushi yard too. It is meant as time to learn. In practice teams cover every table and the floor with half-made or finished food, then serve in one go. Pictures: `031` (pizzas on every counter, 0 coins, full clock) and `045` (over a dozen pizzas, clock still at 4:00). For the fourth star this is close to a duty, and many hate it: see `09`, point 7.
 
 ## Steps of cooking
 
@@ -65,7 +75,7 @@ In levels that bring in a new recipe the clock **stands still until the first di
 | **Deep-fry** | Chicken pieces, potato pieces in the basket | same |
 | **Steam** | Dumpling dough, fish, carrot in the bamboo steamer | same |
 | **Mix** | Flour, egg and more in the mixer; order does not matter, so flour and egg go in first and the chopped honey later (P30) | It burns too (P311). Two bags of flour spoil it (P173) |
-| **Bake** | Cake mix or a finished raw pizza into the oven | same |
+| **Bake** | Cake mix or a finished raw pizza into the oven | same. The oven does not take a mix that is no recipe: in world 6 a cake without honey is refused (N610, written as a joke) |
 | **Assemble** | On a plate; or on a tortilla, bun or pizza base, which act as a plate themselves (P98, P338) | Rice on one tortilla and meat on another cannot be joined any more (P353) |
 | **Serve** | Carry it to the hatch | Somebody runs into you at the edge |
 | **Wash** | Stand at the sink; several can wash together and it goes faster (P338, P699) | Nobody does it, so there are no plates |
@@ -119,8 +129,8 @@ The dash is a short burst. It pushes others, and that is half of the comedy: a c
 | Hindrance | What it does | Seen in |
 |---|---|---|
 | Moving floor | rafts, balloon baskets, counters or half the kitchen drift apart and together | `020`, `022`, `023`, `035` |
-| Platform with a joystick | one cook steers, the others ride along and cook | `028`, `062`; 5-3 (N548), a burrito kitchen (N95), P2; "all levels with a joystick are hard" (P30, translated) |
-| Conveyor belts | carry food or people; some change direction | `013` (4-5, a ring of belts), `024`, `027`; 6-3, 4-3 (News 2018-12-14, N175) |
+| Platform with a joystick | one cook steers, the others ride along and cook; one kitchen has four joysticks (`036`) | `028`, `036`, `062`; 5-3 (N548), a burrito kitchen (N95), P2; "all levels with a joystick are hard" (P30, translated) |
+| Conveyor belts | carry food or people; some change direction; some end in a bin, so whatever lies on them too long is lost (`024`, `037`) | `013` (4-5, a ring of belts), `024`, `027`, `037`; 6-3, 4-3 (News 2018-12-14, N175) |
 | Portals | walk through or throw through | `029`, `051` |
 | Moving stairs | the way up is open only for a while | `029`, `030`, P1 |
 | Turntable | swings a counter with the stoves | `026` |
@@ -153,7 +163,8 @@ One player gets **two cooks**, the second a double of the first (P254), and swit
 | One sofa | up to 4; pads, keyboard, or a keyboard and pads split in two halves | P76, P98, P223 |
 | Online | up to 4; through an invitation on Steam or, in arcade and versus, with strangers | P22, P356 |
 | Mixed | two players here with two there since 14 December 2018; three here and one there also works according to the makers | News 2018-12-14; answer to N86 |
-| Who is the host | the host's computer holds the game; the others are connected to it directly (peer to peer), without a server of the makers | News 2018-08-20, the makers' answer to N90, P349 |
+| Who is the host | the host's computer holds the game; the others are connected to it directly (peer to peer). The makers wrote from February to July 2019 that "the game hasn't got its own servers", and in August 2019 that it all goes through Steam. It is still so in the main version (N714 in 2024, N867 in 2026) | News 2018-08-20, the makers' answers to N90, N99 to N120 and N123 |
+| The way over servers | tried by the makers, and worse for the players. One update let everybody connect to Team17's servers instead of the host: the game got worse for all players, and even guests with a good line began to drift (P349, translated in our words); most likely June 2021 or May 2022, both taken back after days (guess). In the side branch for crossplay the sessions are hosted by GameLift, a service of Amazon, next to Team17's own system T17OS and direct connections (News 2022-01-19). N867 (January 2026) finds the play over Team17's server hopeless | P349, News 2022-01-19, N867 |
 | Player colours | 1 blue (host), 2 red, 3 green, 4 yellow | P349 |
 | Story online | only with friends you invite; stars and progress are saved for all since 17 September 2018 | P22, News 2018-09-17 |
 | Talking | emotes (number not found), no voice and no text chat | N4, P68, P766 |
@@ -170,16 +181,16 @@ If a player drops out, the others can go on: a fix of February 2019 speaks of di
 | **Story** | the map with six worlds, castle, hidden levels | start |
 | **Arcade** | pick a theme, get random levels; alone, with friends (private) or strangers (public). Public groups vote or get a random level; the game waited for four players or a minute (N66, P22) | start |
 | **Versus** | two teams of two in one kitchen or in two mirrored ones; one player can steer both cooks of a team, so 1 against 1 works | start |
-| **New Game+** | a fourth star for every level | 24 August 2018 |
-| **Practice** | the clock and the orders never end | 14 December 2018 |
-| **Survival** | each dish served adds seconds to the clock; you play until it runs out | 5 February 2019 |
+| **New Game+** | a fourth star for every level; story, Surf 'n' Turf (News 2018-10-03) and, by players, all the other add-ons (P141, N460). What opens it in the later add-ons is not in our sources | 24 August 2018 |
+| **Practice** | the clock and the orders never end; chosen on the story map (News; for the add-ons no source says it in words) | 14 December 2018 |
+| **Survival** | each dish served adds seconds to the clock; you play until it runs out. For all kitchens of the main game, of Surf 'n' Turf and of the first two seasons (News); whether for the later add-ons too is not said | 5 February 2019 |
 | **Horde** | feed waves of monsters at the hatches before they break the castle; only in Night of the Hangry Horde and its winter kitchens | 13 June 2019 |
 
-Practice and Survival are chosen **on the world map** with one button (Y on the pad; `056`). The arcade mode can draw levels from add-ons, even ones you don't own if someone in the group does (P132).
+Practice and Survival are chosen **on the world map** with one button (Y on the pad, Ctrl on the keyboard; `014`, `056`). The map of the Spring Festival of 2020 still shows that button (`056`), so at least one more mode most likely exists there (guess). The arcade mode can draw levels from add-ons, even ones you don't own if someone in the group does (P132).
 
 ### Versus in detail
 
-Orders of the red team hang at the top left, of the blue team at the top right; one clock (`037`). Points and penalties work as in the story (`038`). What makes it fun is being mean: throw rubbish into the other team's pots, steal ingredients, plates and even a finished dish and serve it yourself (P433, P434, P649). Six kitchens in the main game, two more in Surf 'n' Turf, "two of the best levels" (P514). Online nearly nobody plays it (P132, P761).
+Orders of the red team hang at the top left, of the blue team at the top right; one clock (`037`). Points and penalties work as in the story (`038`). What makes it fun is being mean: throw rubbish into the other team's pots, steal ingredients, plates and even a finished dish and serve it yourself (P433, P434, P649). Six kitchens in the main game, two more in Surf 'n' Turf, "two of the best levels" (P514); N625 finds that few, even with every add-on. What we know of three of them stands in `02`. Online nearly nobody plays it (P132, P761).
 
 ### Horde in detail
 

@@ -26,7 +26,7 @@ Three games have nearly the same name. This manual is about **Overcooked! 2** (2
 | Prices at the start | 22.99 euros (P1), 47.49 Brazilian reais (P69), 90 yuan (P30), 378 Taiwan dollars (P19) | reviews 2018 |
 | Add-ons | 6 for sale; 6 free seasonal updates with kitchens and 1 free pack of chefs | Store, News |
 | Achievements | 54 | Store |
-| Awards | Best Family Game at The Game Awards 2018 | News 2018-12-07 |
+| Awards | Best Family Game at The Game Awards 2018; finalist for "Better with Friends" at The Steam Awards 2018 (whether it won is not in the saved news) | News 2018-12-07, 2018-12-20 |
 | Age rating | Not found (an ESRB page exists, title only) | see left |
 | Size | 3 GB by the shop; 7.9 GB measured on Linux in 2020 (P214) | see left |
 | Computer needed | Windows 7 64-bit, Intel i3-2100, 4 GB memory, GeForce GTX 630 | Store |
@@ -42,19 +42,21 @@ The owner's list names the right game: "Overcooked! 2", number 728880.
 | Recommendations | 63,371 | Store, 2026-12-25 |
 | Players at one moment | 1,486 | 2026-12-25, 00:28, Steam |
 | Metacritic | 81 (Store); a player noted 80 from 6 critics and 7.7 from users in June 2020 (P231) | see left |
-| Best months | November 2018, July 2019 and November 2019: 96% positive | review history |
-| Worst months | August 2018: 73%; September 2018: 74%; October 2018: 79%; December 2026 so far: 84% | review history |
+| Best months | September 2020: 96.4% positive (271 good, 10 bad); November 2018, July 2019, November 2019 and November 2020: 96% | review history |
+| Worst months | August 2018: 73%; September 2018: 74%; October 2018, December 2018 and February 2019: 78 to 79%; August 2019: 80%; December 2026 so far: 84% | review history |
 | Sudden drops | June 2021 (85%) and May 2022 (85%): both times a new online system was put in and taken out again | review history, News 2021-06-21, 2022-05-27 |
 | People who played the series | "over 100 million chefs" for all three games on all systems, Netflix Games included; more than 200 levels and 80 chefs together | News 2026-08-05 |
 | Sales of this game alone | Not found | |
 
-What the review history shows: the game started badly, because only the host kept progress, keys could not be changed and loading got stuck. It rose above 90% when these three things were mended and the sales began. It has stayed near 90% ever since, and nearly two thirds of all negative reviews we read name the online connection.
+**What the review history shows.** The game started badly (73%), because only the host kept progress, keys could not be changed and loading got stuck. The makers mended all three within six weeks: loading on 15 August, keys on 4 September, shared progress on 17 September 2018 (News). **The rating did not follow.** For about a year it stood near 80%: October 2018 78.5%, December 78.2%, January 2019 81.6%, February 78.4%, April 82.8%, August 79.6%. Between them lie single months above 90%: November 2018 (95.7%) and May to July 2019 (90.3, 94.8 and 95.7%). November 2018, June and July 2019 had three to eight times as many reviews as October and December 2018, May and August 2019, so most likely a sale or an add-on brought in many new buyers (guess; the saved news name no sale for these months, only the add-on of 13 June 2019). Only from September 2019 on is the rating steady: 87% or more in every month except June 2021 (85%), May 2022 (85%) and December 2026 so far (84%).
+
+What a designer can take from it (our conclusion): mending three faults quickly did not save the rating. The first weeks stuck to the game for a year, and the deeper fault stayed: nearly two thirds of all negative reviews we read name the online connection.
 
 ## How long it lasts
 
 | What | Time | Source |
 |---|---|---|
-| Main story, three stars everywhere | 5 to 8 hours for two practised players | N10, N23, N36, N40, N41, N55, N76, N345, P223 |
+| Main story, three stars everywhere | 5 to 8 hours for two practised players; one who knew the first game says three to four hours, on the second day after the start (P19) | N10, N23, N36, N40, N41, N55, N76, N345, P223 |
 | Main story, new or calm players | 8 to 14 hours | P545, P635, P649, P749, N242 |
 | One paid add-on | about 2 hours (P223); all add-ons together more than 10 hours (P902) | see left |
 | Everything with three stars | 29 hours (N962), 40 hours and more (P902) | see left |
@@ -84,9 +86,9 @@ Half of the people who wrote a negative review had played under 6.2 hours, half 
 
 **One minute.** Look at the ticket on the left. Take rice from the crate, throw it into the pot. Chop fish on the board, five cuts (N105). Carry a clean plate to the pot, take the rice, take the seaweed, take the fish, run to the hatch, serve. The coin counter rings, a tip comes on top, a dirty plate comes back. Somebody shouts for plates.
 
-**Ten minutes.** Load a kitchen, look at it for a few seconds, play three to five minutes (P141). The first try fails because nobody washed up. Talk for a moment: who stands where? Second try: better order, fewer collisions, three stars. Drive the bus to the next flag.
+**Ten minutes.** Load a kitchen, look at it for a few seconds, play two and a half to five minutes (clocks in the pictures; P141). The first try fails because nobody washed up. Talk for a moment: who stands where? Second try: better order, fewer collisions, three stars. Drive the bus to the next flag.
 
-**The whole game.** Six worlds of six kitchens, a visit to the castle after each, eight hidden kitchens, a final level of fifteen minutes. After that a fourth star for every kitchen, survival and practice for every map, arcade and versus with friends, the paid add-ons and six free seasons with their own maps.
+**The whole game.** Six worlds of six kitchens, a visit to the castle after each, eight hidden kitchens, a final level of up to fifteen minutes. After that a fourth star for every kitchen, practice without a clock on the story map, survival for the kitchens of the main game, of Surf 'n' Turf and of the first two seasons (News 2019-02-05; for later add-ons no source says so), arcade and versus with friends, the paid add-ons and six free seasons with their own maps.
 
 ## The parts of this manual
 
