@@ -10,7 +10,7 @@
 
 - **What exactly:** servers refuse, loading screens never end, people are thrown out. The narrower and worst part: four friends cannot get into one room; one is always missing.
 - **How often:** 322 of 1,000 complain about servers, connecting, loading or matchmaking; 132 of 1,000 say that playing with their own friends online failed or was not offered; together 342. Of the reviews since August 2025 the second kind makes up 46 of 125 (37%), before that 86 of 875 (10%). Before December 2016 another 37 simply missed any online play.
-- **Why:** first no private rooms (until September 2017), then the makers' servers only. In between, from 23 December 2016, players could run their own server and let friends in by its address. One player writing in Korean tells of four to five hours of laughing without a break that way (N297, translated), another found the online part "really fun" at last (N184, translated). Private rooms replaced the tool in September 2017, first only for four and more (Steam post, 2017-11-13). 17 of the 1,000 miss such own servers or fell for the leftover tool, up to January 2026: "You can make a dedicated server, but there is no way to join it" (N916). One player says in 2020 that people in Iran were shut out of online play altogether (N456); the makers themselves explained the loading bug of 2020 with the new engine (Steam post, 2021-02-04). For 2025 the cause is not known; players name an update (N883, N1000).
+- **Why:** first no private rooms (until September 2017), then the makers' servers only. In between, from 23 December 2016, players could run their own server and let friends in by its address. One player writing in Korean tells of four to five hours of laughing without a break that way (N297, translated), another found the online part "really fun" at last (N184, translated). Private rooms replaced the tool in September 2017, first only for four and more (Steam post, 2017-11-13). 17 of the 1,000 miss such own servers or fell for the leftover tool, up to January 2026: "You can make a dedicated server, but there is no way to join it" (N916). One player says in 2020 that people in Iran were shut out of online play altogether (N456); players in Russia had trouble getting online without a VPN until January 2019 (Steam post, 2019-01-24); the makers themselves explained the loading bug of 2020 with the new engine (Steam post, 2021-02-04). For 2025 the cause is not known; players name an update (N883, N1000).
 - **Quotes:** "half the time youll spend on the game will be spent trying to join your friends" (N943). "Gang Beasts has one job: let me throw my friends off a building. It can't even manage that" (N998).
 - **For a new game:** the invitation is the most important button. A room code, a rejoin after a drop, the same room for the whole evening. Test with four homes every week.
 
@@ -34,9 +34,9 @@
 
 - **What exactly:** ping of 100 to 300, one second between key and punch.
 - **How often:** 188 of 1,000; reviews in Chinese (37) and Russian (20) well above their share, and players from Japan, Korea, Turkey and South America, too.
-- **Why:** the fight is computed far away on a server; a physics fight needs quick answers. The server list with ping was removed at the full release (N273, N280), and with the tool for own servers went the way by which players in Japan, Korea and China had smooth fights: from a home in the same country (N239, N285, N297).
+- **Why:** the fight is computed far away on a server; a physics fight needs quick answers. The server list with ping was removed at the full release (N273, N280), and with the tool for own servers went the way that made fights within Japan smooth (N285), in Korea good for hours (N297) and in China at least playable (N239): a server run by one of the players.
 - **Quotes:** "I get near a full second delay between pressing a button and my character actually performing the action." (N280). "There is a constant delay when you control your character" (N872).
-- **For a new game:** own body answers at once on the own screen; show the ping before joining. Let one of the friends, or a small server program any of them can start, be the host: far from the makers' servers that was the only good way here.
+- **For a new game:** own body answers at once on the own screen; show the ping before joining. Let one of the friends, or a small server program any of them can start, be the host: far from the makers' servers that was the better way here (N239, N285, N297).
 
 ### 5. Updates that took the fun away
 
@@ -136,9 +136,9 @@
 
 ### 17. The others
 
-- **What exactly:** teams in a mode for single fighters, hiding, jumping off with somebody, insults, cheaters.
+- **What exactly:** teams in a mode for single fighters, hiding, jumping off with somebody, cheaters.
 - **How often:** 27 of 1,000. Another 14 complain that whoever has practised beats every beginner, strangers online (N292, N949) as well as friends at home (N74, N99).
-- **Why:** hiding wins; nobody is sent away except for doing nothing at all; friends enter together; nobody is matched by skill.
+- **Why:** hiding wins; nobody is sent away for hiding or standing still (N524: three minutes in a corner); friends enter together; nobody is matched by skill.
 - **Quotes:** "6 of them are teaming up on you then doing some stupid poses" (N587). "Online is really bad because people just hide and do sketchy stuff to win instead of having fun." (N689).
 - **For a new game:** the stage hunts hiders; friends who enter as a group are shown as a group or play as a team; beginners first meet beginners and bots.
 
@@ -162,7 +162,7 @@
 
 - **How often:** 26 of 1,000 miss their language (nearly all Chinese before October 2023, a few Russian, one Korean); 11 of 1,000 miss cross-play.
 - **What exactly:** no Chinese until 2023, no Russian today; PC and console apart.
-- **Why:** text is little, so players feel ignored rather than lost (N460 says the English is easy). Cross-play was "looked into" since 2020 was in work "between more platforms" in July 2022 (Steam post, 2022-07-26), and is still only planned (Steam post, 2025-08-12). N731 passes on an answer from the makers' chat rooms: they wait for the approval of the platform owners.
+- **Why:** text is little, so players feel ignored rather than lost (N460 says the English is easy). Cross-play was being looked into in 2020 (FAQ, 2020-08-10), was in work "between more platforms" in July 2022 (Steam post, 2022-07-26) and is still only planned (Steam post, 2025-08-12). N731 passes on an answer from the makers' chat rooms: they wait for the approval of the platform owners; the reviewer thinks that this was written about four years ago.
 - **Quotes:** "it's no fun because there is NO CROSSPLAY!!" (N651).
 - **For a new game:** signs instead of words, 15 languages at the start, one room for all devices.
 
@@ -178,12 +178,12 @@
 
 | When | What came | Share of positive reviews | Main anger |
 |---|---|---|---|
-| August 2016 | 0.4 for testers | falling | short knock-outs, Waves gone (N109, N114, N116) |
+| August 2016 | 0.4 for testers | 78%, after 81% in July | short knock-outs, Waves gone (N109, N114, N116) |
 | December 2016, January 2017 | 0.5, online for all | 57%, 60% | connection, score screens, changed physics |
 | June to October 2017 | 0.5.7, 0.6 | 58 to 74% | servers, no private rooms |
 | December 2017 | full release | 50% | console menus, PS signs, frame rate, lag |
 | 2018 to 2019 | 1.0.x | 57 to 88% until October 2019, then 91 to 93% | stages thin, long pauses between updates |
-| August 2025 to December 2026 | 1.27, 1.28 | 85 to 90% | friends cannot join |
+| August 2025 to December 2026 | 1.27, 1.28 | 85 to 91% | friends cannot join |
 
 (Monthly shares: Steam history, read 2026-12-25.)
 

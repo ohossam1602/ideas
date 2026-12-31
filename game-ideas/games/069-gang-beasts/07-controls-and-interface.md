@@ -57,6 +57,8 @@ Each hand its own button, tap and hold with different meaning, one button for ju
 | Not recognised pads | PS4, PS5, others | 09-9 |
 | Only through Steam's big picture view | N795 | |
 | Steam Deck | runs (P681, P782) | |
+| Linux | only 64-bit systems since the engine change of 2020 | Steam posts, 2020-08-05, 2020-12-09 |
+| Macs with M1 | trouble known in March 2021, support promised for later that year; whether it came was not found (posts and reviews searched); P747 (2023) praises that the game starts on Apple computers, N658 (2022) tells of many crashes there, neither names the chip | Steam post, 2021-03-18; reviews |
 | Remote Play Together | works for up to four (P551, P979), others had one second delay (N523) | |
 
 ## Menus
@@ -75,7 +77,7 @@ Private or public was mixed up by several groups: the switch did not do what it 
 
 ## On the screen during play
 
-Almost nothing. Ping at the upper left online (020-elevators-camera-far.jpg), names over figures if switched on (049-crane-birds-draw.jpg), a countdown at the start (027-train-round-start.jpg), winner's name or colour at the end (019, 033), score and clock only in Football (050, 051). No health, no grip, no time left. One player asks for a bar that shows the grip (N475); praise for the empty picture was not found.
+Almost nothing. Ping at the upper left online (020-elevators-camera-far.jpg), names over figures if switched on (049-crane-birds-draw.jpg), a countdown at the start (027-train-round-start.jpg), winner's name or colour at the end (019, 033), score and clock only in Football (050, 051). No health, no grip, no time left. A knock-out shows only on the body: limp, with closed eyes (Steam post, 2025-02-12). One player asks for a bar that shows the grip (N475); praise for the empty picture was not found.
 
 **Score screen (052):** balloons and stars, no numbers. Seen after every round; too slow for 10 negative reviewers (09-12).
 

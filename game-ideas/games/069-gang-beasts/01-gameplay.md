@@ -6,12 +6,14 @@ Rules changed often between 2014 and 2025. Where a rule changed, the date is giv
 
 | Mode | You win a round when | You win the match when |
 |---|---|---|
-| Melee | you are the last beast on the stage | you have the set number of stars. Online 3 wins (P652, P318; one player remembers 5, P968). In private and local games it can be set: 3 to 8, as one player thinks he remembers ("вроде", P968), earlier 1 to 4 (Steam post, 2017-09-19) |
+| Melee | you are the last beast on the stage | you have the set number of stars. Online 3 wins (P652, P318; one player remembers 5, P968). In private and local games it can be set: 3 to 8, as one player thinks he remembers ("вроде", P968), earlier 1 to 4 (Steam post, 2017-09-19). More than three can be proved: picture 052 shows a beast with six stars |
 | Gang | your colour team is the last one | the same with teams, red against blue (P318) |
 | Waves | all enemies of the last wave are out | about 4 waves are survived (N177, N579, P716; P968 says about 5). Then "victory!" stands on the screen (N177) |
 | Football | more goals than the other side when the clock ends | one match; if it is level, the next goal wins with a golden ball (Steam posts, 2018-02-14 and 2019-10-24). The ball loses air during play (its "deflation rates" were changed on 2023-10-04); it no longer pushes or pulls beasts since 2025-08-12 (Steam posts) |
 
 **Draw:** when the last beasts fall together nobody gets a star, the text "Draw" appears (P968, picture 049-crane-birds-draw.jpg) and the next stage of the row is loaded (Steam post, 2018-09-13).
+
+**When the stage changes:** after a won round, too, a new stage is loaded since the test build 0.6.0 (Steam post, 2017-09-19). Before that one stayed on a stage until somebody had won there three times (Steam post, 2016-08-05), once (2016-09-07) or, on the makers' servers, twice (2017-04-19).
 
 **What ends a round without a winner:** a time limit exists since September 2016 (5 minutes then, "temporarily"; Steam post, 2016-09-07); online a timer that forces the round to end came in February 2017, also "temporarily" (Steam post, 2017-02-15). A limit still existed in 2019 (N404) and 2021 (P548); how long it is today was not found. Newer stages end themselves because they fall apart or bring animals.
 
@@ -23,15 +25,15 @@ Rules changed often between 2014 and 2025. Where a rule changed, the date is giv
 - Why the times differ so much: since March 2017 the water of Buoy does harm that adds up while a beast touches it, first as a test (Steam post, 2017-03-02). So a beast already hurt probably goes sooner (guess).
 - Since February 2021 larger zones and an extra check put out everybody who lands outside (Steam post, 2021-02-04).
 - **What is lost:** nothing but the round. The player watches the rest and is back in the next round. Someone who joins an online match late watches until the next round or stage (Steam post, 2017-04-19).
-- **Thrown out for doing nothing:** online, whoever gives no input for some time is removed with the message "You were kicked due to inactivity" (Steam post, 2017-04-19; the values were changed on 2019-10-24). After how long was not found.
+- **Thrown out for doing nothing:** since April 2017 whoever gave no input for some time was removed online with the message "You were kicked due to inactivity" (Steam post, 2017-04-19). In October 2019 the values were changed "to not kick absent players" (Steam post, 2019-10-24); in May 2020 an idle player even won a match (N439). After how long it happened, and whether anybody is still removed today, was not found.
 
 ## The fight
 
-1. **Hit.** Left and right punch, headbutt, kick. There is no health bar (P652). Hits to the head knock out; the more often the head was hit, the longer the beast lies (P652).
+1. **Hit.** Left and right punch, headbutt, kick. There is no health bar (P652). Hits to the head knock out; the more often the head was hit, the longer the beast lies (P652). A knock-out shows only on the body: it goes limp (P742) and the eyes close; online they stayed open by mistake until February 2025 (Steam post, 2025-02-12).
 2. **Lift.** Grab the limp body with both hands, raise the arms.
 3. **Throw.** Carry it over a railing or to an edge and let go. Since build 0.6.0 (September 2017) throw strength is applied on release.
-4. **Resist.** An awake victim grabs the attacker with both hands and hits back (P652). Jumping again and again can break the grip, but since the updates to 2019 only seldom (N374). So throwing an awake beast is nearly impossible, and both often fall.
-5. **Let go against your will.** Since the full release a beast that holds somebody and jumps loses its hold (N287, February 2018), which ended an old way of taking others along.
+4. **Resist.** An awake victim grabs the attacker with both hands and hits back (P652). Jumping again and again can break the grip, but since the updates to 2019 only seldom (N374); the test build of August 2020 made a grip slightly harder still to break and throws slightly stronger (Steam post, 2020-08-05). So throwing an awake beast is nearly impossible, and both often fall.
+5. **Let go against your will.** One player wrote in February 2018 that a beast that holds somebody and jumps loses its hold (N287). It did not end the double fall: grabbing somebody and going over the edge together is told again and again in later years (N374, 2019; N479, 2020; N524, P545, 2021; N687, 2023).
 
 ### The hands aim by themselves
 
@@ -84,13 +86,14 @@ What it feels like: near a wall or railing the hand takes the wall instead of th
 |---|---|
 | free version, 2014 | felt like 5 to 10 seconds (N215, looking back) |
 | after January 2016 | shortened by the makers, no number (Steam post, 2016-01-20) |
-| 2016 to 2019, the complaints | under 1.5 to 2 seconds (N116, N186, N369) |
+| 2016 to 2019, the complaints | under 1.5 to 2 seconds (N116, N186, N369); in between, until the patch of 10 January 2017, more than 10 for one player (N184) |
 | January 2018 | from about 5 up to 30 (N281) |
 | 2019 | about 3 for the first one (N382); 30 to 45 in Waves, while enemies get up at once (N397) |
 | October 2019 | the longest possible time was changed, no number (Steam post, 2019-10-24) |
 | 2022 | "5 seconds" (N630) |
 | 2023 | from under one second to very long, by luck (N749) |
-- Grip: an unseen strength runs down while hanging. Pads shake when it is nearly gone (Steam post, 2018-02-14). There is no bar for it, which N475 misses.
+
+- Grip: an unseen strength runs down while hanging. Pads shake when it is nearly gone (Steam post, 2018-02-14). It runs down more slowly while the beast moves (Steam post, 2016-04-29). There is no bar for it, which N475 misses.
 
 ## Physics
 
@@ -116,7 +119,7 @@ The makers call this "escalation". Known cases: the pier and the burgers of Whee
 | Entrance | through red double doors | picture 036; Steam post, 2024-11-20 |
 | Behaviour | attack players only (since April 2015), punch, grab, lift, throw (since September 2015), hold on when they fall | Steam posts, 2015-04-02, 2015-09-23 |
 | Number | in January 2017: one enemy, then one more each wave, four waves | N177 |
-| Faults | get up after a blink (N397), small ones fly about after a touch (N675), walk through walls (N806), giants throw you sky-high (P723) | reviews |
+| Faults | get up after a blink (N397), small ones fly about after a touch (N675), throw the player through walls and get stuck in them (N806), giants throw you sky-high (P723) | reviews |
 | Difficulty levels | none (P250) | P250 |
 
 In Waves players who are out come back in some way: the makers fixed "removed players" not respawning in waves (Steam post, 2024-06-13). When exactly they return was not found.
@@ -141,7 +144,7 @@ Online matches run on the makers' servers, not on a player's PC; in December 201
 
 **Lobby.** Since August 2025 only the host's input counts while a session starts (Steam post, 2025-08-12).
 
-No play between different consoles and PC (FAQ, 2020-08-10; N880 in 2025). How gangs are chosen: "gang" and "colour" are set on the join screen (Steam post, 2019-10-24), but N641 never found it.
+No play between different consoles and PC (FAQ, 2020-08-10; N880 in 2025); only for Steam and Oculus, both on the PC, were the servers prepared in September 2016 (Steam post, 2016-09-22). How gangs are chosen: "gang" and "colour" are set on the join screen (Steam post, 2019-10-24), but N641 never found it.
 
 **Six kinds of online opponents**, as one Russian player sorted them (P205, in our words): the aggressor who only hits; the kamikaze who grabs somebody and jumps; the climber nobody can reach; the runner who waits for others to fall; the clinger who hangs on an opponent, kicks from there and drops off at the right moment, so that the carrier falls; the one with a hat used as a weapon.
 

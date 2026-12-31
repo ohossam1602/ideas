@@ -15,7 +15,7 @@ Every statement can be checked in the picture named beside it (folder images/). 
 | Point | Description | Picture |
 |---|---|---|
 | Proportion | egg-shaped trunk, round head about a quarter of the height, short legs, arms that reach the knees, mitten hands and stub feet | 054-early-ring-2014.jpg, 022-wheel-on-the-bun.jpg |
-| Face | two white ovals as eyes, no pupils, no mouth. Costumes add beards, glasses, masks | 022-wheel-on-the-bun.jpg, 003-costume-screen.jpg |
+| Face | two white ovals as eyes, no pupils, no mouth. The eyes close when a beast is knocked out or idle (Steam post, 2025-02-12); no kept picture shows it. Costumes add beards, glasses, masks | 022-wheel-on-the-bun.jpg, 003-costume-screen.jpg |
 | Surface | one colour, soft highlight, faint muscles in later versions; looks like gum or clay | 001-lobby-alley-ready-countdown.jpg |
 | Gloves | hands often in another colour, so one sees what holds what | 001-lobby-alley-ready-countdown.jpg, 003-costume-screen.jpg |
 | Costumes | chunky, few folds, readable from far: one hat, one cape, one pattern | 029-billboard-gangway.jpg, 028-towers-stairs.jpg |
@@ -71,7 +71,7 @@ One camera frames everybody still in. Near, it gives strong comic pictures (048-
 
 - There are no fixed attack films to see: poses are goals that muscles made of forces try to reach (makers call it procedural and physics-based animation; Steam posts, 2015-03-20, 2020-08-05).
 - One player describes the walk as a drunken stagger (P882). How arms and head move could not be watched.
-- Idle beasts giggle and shake (Steam post, 2015-05-08; P134).
+- Idle beasts giggle and shake (Steam post, 2015-05-08; P134) and close their eyes (Steam post, 2025-02-12).
 - Joy is a pose the player makes with the arms: the winner may dance or stand on the hands (033-blimp-wins-text.jpg, P951).
 - "excellent bone animation" together with grabbing everything is what one player praises (P281, translated).
 

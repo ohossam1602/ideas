@@ -13,7 +13,7 @@ Sources: the makers' posts (names and dates of stages, parts, modes), reviews, 6
 
 Setting of a match: stage chosen or random, number of wins (P968), local or online, public or private. A list of several stages in a row is missed (P583, N594).
 
-**Modes that are gone or never came:** Streets, a side-scrolling brawl against gangs (free version 2014; N328, P16); Race, an obstacle course (0.2.0, 2015); Break, smashing cars against a clock (0.2.0, 2015, picture 060); King of the Hill and Capture the Flag (announced 2015, not released; one slipped out once, N328); story mode with bosses (announced 2014 and 2015); endless and random play lists (2015). VR on Oculus Rift existed (FAQ, 2020-08-10).
+**Modes that are gone or never came:** Streets, a side-scrolling brawl against gangs (free version 2014; N328, P16); Race, an obstacle course (0.2.0, 2015); Break, smashing cars against a clock (0.2.0, 2015, picture 060); King of the Hill and Capture the Flag (announced 2015, not released; one slipped out once, N328); story mode with bosses (announced 2014 and 2015, still planned in August 2018: Steam post, 2018-08-09); endless and random play lists (2015). VR on Oculus Rift existed (FAQ, 2020-08-10).
 
 ## Stages
 
@@ -21,21 +21,21 @@ Setting of a match: stage chosen or random, number of wins (P968), local or onli
 
 | Stage | Place and layout | How one gets out | What moves or breaks, what's new | Pictures |
 |---|---|---|---|---|
-| Ring | small wrestling ring in an arena with red seats; in 2014 a brown gym | over or under the ropes | plain skill stage: "no luck here" (P318, translated). Ropes were lowered in 2020 to make it easier (Steam post, 2020-09-14) | 004, 054 |
+| Ring | small wrestling ring in an arena with red seats; in 2014 a brown gym | over or under the ropes | plain skill stage: "no luck here" (P318, translated). The height of the ropes was changed in 2020 to make putting out slightly easier (Steam post, 2020-09-14) | 004, 054 |
 | Grind | meat factory: grated walkways with railings, toothed rollers left and right and in the middle, pink paste below | squeezed into rollers | escape from the grinder is possible (achievement). Waves stage; hard (N732) | 005 |
 | Gondola | two window cleaners' cradles at a skyscraper, joined by one loose board | falling | ropes can be cut by headbutts (P121); some want the board gone, to jump (N94) | 016, 055 |
 | Trucks | two trucks side by side on a motorway, containers with doors that open | touching the road | road signs come at head height: jump or duck (P652, P318). Trucks shift against each other (Steam post, 2015-06-26). Colours change | 010, 011, 012 |
 | Incinerator | large factory hall, fire pit, conveyor with boxes and barrels, upper room with stairs | fire | conveyor carries bodies; glass breaks. Rounds can drag: with short knock-outs nobody gets a victim to the pit in time (N215). Waves stage since June 2017 (Steam post, 2017-06-29). The old one had vents to climb through and a shop-like back room (N177) | 006, 007, 008, 057, 061 |
-| Wheel | fairground wheel on a pier, cabins like burgers | drowning, falling | burgers and pier fall away with time. Some hate that (N515), others love to break it (P157). Online only since December 2020 | 021, 022 |
+| Wheel | fairground wheel on a pier, cabins like burgers | drowning, falling | burgers and pier fall away with time. Some hate that (N515), others love to break it (P157). Can be played online, too, since December 2020 (Steam post, 2020-12-09) | 021, 022 |
 | Subway | underground station with moving trains | hit by a train, going too far into the tunnel | trains pull bodies near them (since September 2015); a traffic cone lies about (N183); lamps on the stairs can be swung on (Steam post, 2017-04-19) | not found |
 | Vents (also called Fans) | round shaft, middle platform, bridges, huge blades | falling into one of the three holes | green light: air blows everybody up; red light: it sucks in (P5). Bridges can collapse (Steam post, 2018-08-09) | 009, 056, 059 |
 | Containers | two shipping containers hanging from cranes over a dock basin | falling; water since October 2023 | swing, doors open, cables break (achievement) | 013, 014, 015 |
-| Buoy | buoy between ice floes off the coast | drowning | ice breaks and melts, buoy tips; higher parts of the buoy are the refuge | 023, 024 |
+| Buoy | buoy between ice floes off the coast | drowning | ice breaks and melts, buoy tips; more ice and a much less stable buoy since December 2020 (Steam post, 2020-12-09); higher parts of the buoy are the refuge | 023, 024 |
 | Chutes | sausage factory: three pairs of floor doors, big sausages drop from above | through the doors | doors open under weight; sausages push you in (P189) | 035 |
 | Elevators | glass lifts outside a skyscraper, roof hatches | falling | cables cut, glass breaks, lifts move; the favourite of many (N248, P392) | 017, 018, 019, 020, 058 |
 | Towers | rim of cooling towers of a power station, narrow stairs and railings | falling | stairs break off (achievement); long matches for many players (P455) | 028 |
 | Billboard | gangway before a poster at a road | falling to the road | poster panels can be taken off, floor plates missing, panels differ from round to round (Steam posts, 2017-03-17, 2024-06-13). One calls it "by far the worst map" (N332) | 029, 030 |
-| Blimp | round back of an airship over the city; cabin below | falling | slippery (P318), leans when players move, wind (Steam post, 2020-12-09) | 031, 032, 033, 034 |
+| Blimp | round back of an airship over the city; cabin below | falling | slippery in July 2018 (P318); since December 2020 more grip, and the ribs no longer stop the players, but it moves more when they do; a wind effect makes that visible (Steam post, 2020-12-09) | 031, 032, 033, 034 |
 | Girders | top three floors of a building under construction | falling | loose bricks as weapon (P789); an orange chute one can pass through (achievement) | not found |
 | Roof (Rooftop) | flat roof with stairs hut, satellite dish, skylight, fan | falling | first Waves stage (2015); red door for enemies; glass breaks | 036 |
 | Alley | fenced back alley with two small goals | nobody gets out | football only | 050, 051 |

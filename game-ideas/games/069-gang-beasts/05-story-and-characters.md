@@ -12,7 +12,7 @@ There is none in the game (P652, P877, P968). No opening, no ending, no text bet
 | The violence is meant as "Saturday-morning-cartoon violence" | Steam post, 2022-07-26 |
 | The birds are now part of the city's "natural ecosystem" | Steam post, 2024-11-20 |
 
-**Planned and never made:** a story mode in the manner of Streets of Rage, Final Fight and Double Dragon, with street gangs and bosses (Steam posts, 2014-12-06, 2015-08-30). A first small piece, Streets, stood in the free version (N328). Players still ask for it (P89, N574, N147, P9).
+**Planned and never made:** a story mode in the manner of Streets of Rage, Final Fight and Double Dragon, with street gangs and bosses (Steam posts, 2014-12-06, 2015-08-30). In August 2018, after the full release, the makers still prepared the game for "the playset and story game modes" (Steam post, 2018-08-09). A first small piece, Streets, stood in the free version (N328). Players still ask for it (P89, N574, N147, P9).
 
 ## The world as the player sees it
 
@@ -48,7 +48,7 @@ The people in the room. Reviews tell of a "pumpkin-headed man tossing a bear wit
 
 ## Tone and age
 
-Children from about 3 to 11 years are named as happy players (P442, P39, P285, P63, P390). The makers show no blood. What parents may dislike: throwing people into grinders and fire, rough talk of strangers online (N929), sexual jokes by players.
+Children from about 3 to 11 years are named as happy players (P442, P39, P285, P63, P390). The makers show no blood. What parents may dislike: throwing people into grinders and fire, unpleasant strangers online ("mostly toxic or sweaty", N929), sexual jokes by players.
 
 ## Not for ours
 

@@ -31,7 +31,7 @@ c060 | play | billboard-chain | Under the gangway three beasts hang in a chain h
 c007 | place | blimp-top | Blimp stage: eight beasts on the round silver back of an airship over a city in pink fog | No railing at all: the curve of the floor is the hazard
 c021 | play | blimp-chain-below | Three beasts hang in a chain below the purple cabin of the airship | A dark shape against pale fog reads at any size
 c065 | interface | blimp-wins-text | The winner does a handstand on the airship, his name and "Wins" fade in | The winner may keep moving under the text: a short stage for showing off
-c045 | effect | falling-over-pink-city | Two beasts fall hand in hand past round dark birds, over a city drowned in pink fog | Fog hides the ground, so falling needs no impact and stays comic
+c045 | effect | falling-over-pink-city | Two beasts fall hand in hand past a row of four plain dark balls (what they are was not found), over a city drowned in pink fog | Fog hides the ground, so falling needs no impact and stays comic
 c074 | place | chutes-trapdoors | Chutes stage: three pairs of toothed grey floor doors open over black, a huge sausage lies at the right, stripes along the wall | The saw-tooth joint shows where the floor will open before it does
 c055 | place | roof-red-door | Roof stage: a flat roof with a satellite dish, a red double door, stairs, a glass skylight and a big fan, city in pink haze | One strong red thing in the scene: the door through which enemies come
 c004 | place | aquarium-overview | Aquarium stage: the sign "Beef City Aquarium", a round tank, four purple tentacles reaching over the rim, wall tanks with painted fish | The monster has the only strong violet, so one sees the threat first in a full room

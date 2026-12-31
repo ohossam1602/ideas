@@ -16,7 +16,7 @@ Basis: Steam facts, all 66 Steam posts of the makers (2014-09-17 to 2025-10-07),
 | Full release | 12 December 2017 | Steam, 2026-12-25 |
 | Team size | "small independent game studio"; a player puts it at about 10 people in 2019 (P389); one review calls the founders three brothers named Brown (P33). Exact number not found (looked in posts, store, reviews) | Steam; P389; P33 |
 | Engine | Unity: 4.5 at first, Unity 5 (April 2015), Unity 5.6 (April 2017), Unity 2017, Unity 2020 (December 2020), 2021.3 in 2025 | Steam posts |
-| Platforms | Windows, macOS, Linux on Steam; also Humble, PlayStation 4, Xbox One, Oculus Rift (makers' FAQ, 2020-08-10). Nintendo Switch from September 2021, boxed in December 2021 (only seen as titles of search results) | Steam; FAQ; 12-sources.md |
+| Platforms | Windows, macOS, Linux on Steam; also Humble, PlayStation 4, Xbox One, Oculus Rift (makers' FAQ, 2020-08-10). Nintendo Switch, too (the makers name it: "Switch only", Steam post, 2025-08-12), from September 2021, boxed in December 2021 (both dates only seen in titles of search results) | Steam; FAQ; 12-sources.md |
 | Price | 19.99 USD, 7.99 USD in the sale | Steam, 2026-12-25 |
 | Add-ons | 1 (app 1003800, the soundtrack according to search result titles) | Steam, 2026-12-25; 12-sources.md |
 | Genre | multiplayer party brawler with ragdoll physics. Steam: Action, Adventure, Casual, Indie, Simulation | Steam, 2026-12-25 |
