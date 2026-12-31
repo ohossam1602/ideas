@@ -158,3 +158,19 @@ positive (993): friends 551 (55%), laugh 253 (25%), alone 202 (20%), controls 18
 - Extra Dreams split: 12 + 22 by most sources, one player saw only 9 in the first row (N647).
 - Web: 12 of 12 searches used, titles only.
 - savepart.sh worked every time.
+
+## First repair (2027-01-01), after checks/070-1.md
+- All cited reviews read again in full; all 34 levels searched by name in the reviews (English, Chinese, Russian, German, French, Spanish, Portuguese, Korean, Turkish, Japanese, Italian words) and the level posts in news.md read whole again.
+- New facts put into 02: Train (red wagon, stuck beginners), Carry (lift in room 3, plate and door trick), Mountain (cable car, hanging plant, cracks), Demolition (mattress ram, boulder flap), Castle (wall, door from inside, wagon, roof; stone carts, hook), Water (order of parts), Power Plant (two views), Aztec (platform with two boxes, hard second-to-last puzzle, achievements broken in 2023), Dark (tower, bell, furnace), Tower (two cells, no puzzles), Port (climb round, May 2024), Museum and Viking in the order of the posts, Hike in detail, Test Chamber (host only), own count of the most hurting levels.
+- N161 = data tracking (point 09-17, improvement 11-22). Linux today = 02 section 8, 07 section 4, 09-10, 00.
+- Seven more pictures kept (080 to 086): c113 Mountain, c112 Castle, c087 Power Plant, c102 Dark, c019 Viking, c120 Museum, c005 Jail. Not kept: c127 (shovel in a cave, level can't be proved).
+- Four searches (titles only): Golf is a contest winner (destructoid), Thermal the first winner (gamegrin, expansivedlc), walkthrough titles confirm level numbers 4, 8, 10 to 18, 20, 21, 23.
+- Voting ranks counted by program: N117 4,086; N288 1,684; N312 758; N161 588.
+
+## Problems and blockers (first repair)
+- Steam, Thermal, Factory, Golf stay thin: beyond dates and single words nothing in any language, no picture, no post.
+- Makers of Factory, Golf and City not found (titles give no names).
+- N161 can't be tested here; it is told as one player's measurement.
+- Whether the "Switch" buttons (P416) are those of the console isn't known; no phone, no PlayStation button list.
+- Unnamed levels in N3, P389, P49, P122, N66, N688, P905, N384: the likely level is given and marked.
+- `gm quotes` still shows "(Hold) Player 2 Join": it stands in picture 076, so it is fine.

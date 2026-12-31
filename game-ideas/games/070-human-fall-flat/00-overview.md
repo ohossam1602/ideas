@@ -16,7 +16,7 @@ How to read this manual: **N12** is a negative Steam review from our saved sampl
 | Kind of game | physics puzzle and climbing game with a soft, clumsy figure | store |
 | Camera | from behind, third person, turned freely by the player; first person only by a hidden command | pictures; P671, P779 |
 | Players | 1; 2 on one screen; up to 8 online | store; P318, N257 |
-| Computer platforms | Windows, Mac; Steam Deck runs it well | store; P909, P950 |
+| Computer platforms | Windows, Mac (one report that no pad works there, N845); Steam Deck runs it well. On Linux computers Steam still installs the old, given-up Linux version, without later levels and without play with others; Steam's Proton layer brings the current game (N900, N920, N962) | store; P909, P950 |
 | Consoles | PS4, Xbox One, Switch; PS5 and Xbox Series since 2021 with a free upgrade; Switch 2 Edition 2026 | news 2021-04-20, 2026-05-04 |
 | Phones | iOS and Android, 26 June 2019 (title only); China 2020 for 12 yuan | Engadget; P725 |
 | VR | a game of its own, since 31 October 2024 | news |
@@ -48,7 +48,7 @@ How to read this manual: **N12** is a negative Steam review from our saved sampl
 
 "Sold" is the word of the makers. Early posts say "players" and "shipped copies", so gifts, bundles and phones are probably included (guess).
 
-**Playing time.** The first eight levels take a new player 2 to 7 hours (N6: 2 to 3; P57: 4; P62: 5; P147: 7). The twelve main levels take about 8 hours and the first 19 extra ones another 12 to 15 (P876). All achievements took 47 to 64 hours (P472, P738, P974). Half of the positive reviewers in our sample had played more than 21 hours, half of the negative ones more than 9 (own count).
+**Playing time.** The first eight levels take a new player 2 to 7 hours (N6: 2 to 3; P57: 4; P62: 5; P147: 7). The twelve main levels take about 8 hours and the first 19 extra ones another 12 to 15 (P876). All achievements took 47 to 64 hours (P472, P738, P974); in 2017, with nine levels, it was 10.5 hours (P98). Half of the positive reviewers in our sample had played more than 21 hours in all by December 2026, half of the negative ones more than 8.8; when they wrote, it was 11 and 5.7 hours (own count).
 
 ## The game in five sentences
 
@@ -90,4 +90,4 @@ You are a white, boneless human who falls out of the sky into one dream after an
 ## Two contradictions, settled
 
 - **Eight or nine levels at launch?** The founder says eight (news 2021-07-22), the publisher nine (news 2021-04-20). Early buyers counted eight (N6), and a player reports the new jungle level on 2017-05-10 (P78). So it was eight, and Aztec was the ninth.
-- **22 or 23 levels in February 2023?** The Copper World post says 22, the same number as the Miniature post before it. The next one, Port, is counted as 24. So Copper World was the 23rd.
+- **22 or 23 levels in February 2023?** The Copper World post says 22, the same number as the Miniature post before it. The next one, Port, is counted as 24. So Copper World was the 23rd; the page title of a walkthrough calls it level 23 too (title only).

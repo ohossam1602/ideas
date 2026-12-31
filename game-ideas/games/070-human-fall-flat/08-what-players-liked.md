@@ -29,7 +29,7 @@
 ### 4. Free new levels for ten years
 
 - **What:** from 8 to 34 levels, never a paid one.
-- **How often:** own tally about 77 of the 633 positive reviews since May 2020.
+- **How often:** about 60 of the 634 positive reviews since May 2020 (two searches with words about updates and new levels gave 65 and 78 hits; all were read, the rest mean something else).
 - **Quotes:** "9 years later and they're still giving out free updates with new levels. If this silly little game isn't a labor of love, I don't know what is." (P844)
 - **Why:** it is a present, and it is a reason to call old friends again.
 - **For a new game:** plan small yearly presents, and say from the start that they are free.

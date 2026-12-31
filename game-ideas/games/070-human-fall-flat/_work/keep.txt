@@ -19,7 +19,7 @@ c071 | place | forest-campfire | Forest: players hold sticks into a campfire; lo
 c072 | play | forest-crashed-plane-on-cables | Forest: a blue propeller plane hangs in cables over a ravine; players climb on it, one hangs in front of the camera | A known thing in the wrong place (a plane as a bridge) is a landmark and a path in one
 c069 | place | laboratory-test-hall | Laboratory: a tall white-grey hall with light strips, a lift shaft in the middle and a glowing number 1 on the wall | A big number tells the order of the rooms without a menu
 c070 | effect | laboratory-fans-and-wind | Laboratory: round fans blow players through the air; blue dashes show the wind | Invisible force made visible: small dashes show where the wind blows and how strong
-c067 | play | lumber-raft-over-the-waterfall | Lumber: a red boat tips over at a waterfall and six players fly out | Failing is the best picture of the game: the fall itself is the reward
+c067 | play | lumber-raft-over-the-waterfall | Lumber: a red boat tips over at a waterfall and five players fly out | Failing is the best picture of the game: the fall itself is the reward
 c068 | play | lumber-zipline-chain | Lumber: players hang from red ziplines over the clouds, one friend holding on to the next | A thick red line against blue sky is seen from far away; holding on to a friend needs no extra button
 c060 | play | red-rock-gravity-gun-on-rails | Red Rock: the player stands at a big gun on a striped rail wagon with a red and a blue cable; friends sit on a shelf | Yellow-black stripes mean "machine you can move" in every level
 c061 | place | red-rock-radar-dish | Red Rock: a huge round dish on a tower above a red canyon, players on the platform | One very large shape tells where the level leads
@@ -40,7 +40,7 @@ c047 | place | underwater-shipwreck | Underwater: the ribs of a sunken ship on s
 c040 | place | dockyard-container-deck | Dockyard: players on a red ship deck with blue, orange and yellow containers; one container hangs on a crane | Flat strong colours sort the stack: each container is a stair, a wall or a load
 c041 | play | dockyard-crane-lever | Dockyard: one player at a lever high up, others wave; a crane tower rises from the turquoise sea | One works, all watch: a machine needs a place for the audience
 c037 | place | museum-front-at-night | Museum: the front of the museum at night with four columns and chequered banners, players on the steps | Night outside and warm light inside set up the break-in story without words
-c038 | effect | museum-green-lasers | Museum: a figure stands by a slope covered with bright green laser beams | Danger is a pure colour that appears nowhere else in the level
+c038 | effect | museum-green-lasers | Museum: a figure holds on to a big hanging hook above a slope covered with bright green laser beams | Danger is a pure colour that appears nowhere else in the level
 c039 | place | museum-fountain-hall | Museum: a round hall with a chandelier, four chequered banners and a glowing fountain | The water jet is the ride to the next floor and the finest thing in the room
 c033 | play | hike-hanging-on-cliff-path | Hike: players in a row climb a dark cliff path above a river; one hangs on a hook far off | Light figures on dark rock stay readable even when they are small
 c034 | play | hike-rubber-boat-over-a-fall | Hike: an orange rubber boat with six players tips over the edge of a waterfall | Bright orange, nearly complementary to the blue water, keeps the boat in view
@@ -54,7 +54,7 @@ c029 | place | test-chamber-entrance-hall | Test Chamber: a three-storey white h
 c090 | effect | test-chamber-stretched-figure | Test Chamber: a player's neck is stretched to several times its length after a physics fault, others look on | A fault of soft bodies that makes people laugh; a limit on stretching keeps it from blocking the way
 c025 | character | steampunk-party-locomotive | Steampunk Party: an otter figure waves at an engine driver in a black steam locomotive | Guest figures from another game fit in because they follow the same soft rules
 c026 | play | steampunk-party-metal-walkway | Steampunk Party: three players hang on to each other at the edge of a metal walkway above orange trees | Orange leaves and pink stone give one mood; grey metal always means "path"
-c092 | play | steampunk-party-claw-machine | Steampunk Party: four players at three levers of a claw crane with a big pipe | Three levers for one claw: each friend has a job, and nobody sees the whole
+c092 | play | steampunk-party-claw-machine | Steampunk Party: four players at four levers of a claw crane with a big pipe | Four levers for one claw: each friend has a job, and nobody sees the whole
 c020 | place | viking-village-gate | Viking: players with swords and shields before the wooden gate of a village, statues left and right | The gate opening is the brightest place of the dark wall
 c022 | play | viking-ice-block | Viking: eight players on the snow before a huge block of ice with a hook in it | The next tool lies in full view before it is understood
 c024 | play | viking-longboat | Viking: the final trip, a long ship with a red and white striped sail and round shields | The level ends with a ride for everybody together instead of a door
@@ -65,7 +65,7 @@ c013 | interface | anniversary-interview-screen | The anniversary level: players
 c017 | play | anniversary-boat-with-tape | The anniversary level: players in a boat carry a giant video tape | The thing to collect must be carried by hand, so collecting is a puzzle again
 c018 | play | anniversary-wrecking-ball | The anniversary level: a digger swings a wrecking ball with a player on it while another rides a zipline | Machines stay fun ten years later because friends can hang on to them
 c001 | play | jail-explosive-finish | Jail: the prison gate blows up and seven costumed players fly through the air | The last picture of a level should be the loudest
-c002 | character | jail-guard-and-cells | Jail: a figure in orange overalls carries a glowing saw-like tool; a guard figure with a moustache hangs in the bars | One round guard with a moustache is a whole enemy without any fight
+c002 | character | jail-guard-and-cells | Jail: a figure in orange overalls carries a white block with a red shining edge (what it is can't be seen); a guard figure with a moustache hangs in the bars | One round guard with a moustache is a whole enemy without any fight
 c004 | effect | jail-camera-beam | Jail: a camera throws a flat orange beam; whoever stands in it is seen | The danger zone has a clear edge, so hiding is fair
 c008 | play | jail-drone-ride | Jail: a drone carries a chain of players over a gap between two rock islands | The weight of the friends changes the flight: help and trouble in one
 c009 | place | jail-basketball-yard | Jail: a basketball court with a spring board in the middle, eight players | A side place without any goal gives the group a rest and a contest

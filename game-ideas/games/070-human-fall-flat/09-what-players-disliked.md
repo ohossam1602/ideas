@@ -1,11 +1,11 @@
 # Human: Fall Flat: What players disliked
 
-**Basis:** 992 negative Steam reviews with text from July 2016 to December 2026, all read; half of the writers had played less than 5.7 hours. Bad sides named in good reviews are used too. Own tallies are rough. Press reviews could not be opened (Metacritic 70).
+**Basis:** 992 negative Steam reviews with text from July 2016 to December 2026, all read; half of the writers had played less than 5.7 hours when they wrote. Bad sides named in good reviews are used too. Own tallies are rough. Press reviews could not be opened (Metacritic 70).
 
 ### 1. The body doesn't obey
 
 - **What:** late jump, hands behind the head, arms that hold the wrong thing, sliding on slopes, turning that pushes you off. Fine work such as plugging in a cable takes minutes.
-- **How often:** own tally about 255 of 992, spread over all years.
+- **How often:** own tally about 255 of 992, spread over all years. The boats of the level Water alone are the low point in eleven of them (N4, N76, N77, N97, N104, N234, N251, N688, N728, N761, N952).
 - **Quotes:** "In a good puzzle game, finding the solution is the hard part, execution is easy. This game gets those reversed." (N35) "At that point, it's not based on skill, it's based on your luck" (N97)
 - **Why:** three jobs hang on one mouse movement (look, turn, arm height), and the grip gives no sign. Funny in a group; for a player who wants to solve something it is a wall.
 - **For a new game:** wobble in the body, exactness in the grip. Show where the hand will hold.
@@ -39,7 +39,7 @@
 - **What:** Tower, Red Rock, Laboratory, Port, Underwater, Museum, Hike, Candyland, Test Chamber and Viking are each named as bad or broken. Two kinds of anger: jumping courses that ask for exactness, and faults that make the end impossible.
 - **How often:** own tally about 70 of 992, nearly all since 2021.
 - **Quotes:** "New level = new bug. The developers don't even try to make the game normal." (N674) "Levels are getting worse and worse, stop adding bad DLC and work on the second game pleaseeeee" (N862)
-- **Why:** many builders, new machines in every level, too little testing with groups; hidden places became rarer (N490). Port's end gate stayed broken from August 2023 for months (N703).
+- **Why:** many builders, new machines in every level, too little testing with groups; hidden places became rarer (N490). Port's end gate stayed broken from August 2023 for months (N703, N713), and in May 2024 a player still couldn't finish it (N758).
 - **For a new game:** one style guide, one tester group, no new force without a small room that teaches it.
 
 ### 6. Too short for the price (early years)
@@ -76,8 +76,8 @@
 
 ### 10. Promises broken: Linux
 
-- **What:** Linux version sold, then dropped in October 2018 without a word on the shop page; those players could no longer meet others.
-- **How often:** own tally about 24 of the 139 negative ones of 2018/19, five later.
+- **What:** Linux version sold, then dropped in October 2018 without a word on the shop page; those players could no longer meet others. Today Steam still puts the old version on Linux computers by itself: later levels are missing (N920) and friends can't be met (N894, N900, N945, N964), until the player forces the Proton layer (N900, N962).
+- **How often:** own tally about 24 of the 139 negative ones from February 2018 to July 2019, and ten since 2022 (N552, N588, N589, N594, N783, N894, N900, N920, N945, N964).
 - **Quotes:** "Good game, but beware. Devs/Publisher pulled a really nasty move and silently removed Linux support." (N288, 1,684 votes)
 - **Why:** not the end itself, the silence.
 - **For a new game:** promise only what a small team can keep, and announce ends openly.
@@ -100,11 +100,11 @@
 
 ### 13. Achievements: late and broken
 
-- **What:** some don't unlock (bell, snowboard, three batteries, eyes, only for the host); new ones ruin a finished list.
+- **What:** some don't unlock (bell, snowboard, three batteries, eyes, many in Aztec in March 2023: P641); new ones ruin a finished list. In a group two players say that both get an achievement when one does the deed (P391, P811), one saw it come only for the host (P871).
 - **How often:** word count 50 of 992; own reading about 20 clear complaints.
 - **Quotes:** "I'm tired of going back to an old game I'm not particularly fond of just to get 1-4 achievements" (N553)
-- **Why:** collectors love an ending. Here there is none.
-- **For a new game:** each later level brings its own separate list.
+- **Why:** collectors love an ending. Here there is none; and who plays as a guest can't be sure that the deed counts.
+- **For a new game:** each later level brings its own separate list, and a deed counts for everyone in the room, with a visible sign for each.
 
 ### 14. Crashes and stutter
 
@@ -130,6 +130,14 @@
 - **Why:** the makers trust in trying. It works for crates and fails for invisible rules.
 - **For a new game:** show the most important move, looking down to pull up, in the first five minutes and with the player's own body.
 
+### 17. How you play is recorded, and nobody says so
+
+- **What:** one player watched what the game sends out (first in February 2018, looked at again in April 2019 and March 2022). It names two services: Unity Analytics, which belongs to the engine, and a second one of a firm called Terahard, hosted at Amazon. Sent are, by this review, facts about the computer (processor, memory, graphics card, screen, language, a device number), the level reached with the time, and even clicks in the main menu. In March 2022 nothing important had changed.
+- **How often:** one long review (N161), but with 588 votes the fourth most helpful of all 992 negative ones, after N117, N288 and N312. We couldn't test what it says.
+- **Quotes:** "Informiert werden Kunden natürlich wieder nicht über dieses Vorgehen." (N161; in English: customers are of course again not told about it)
+- **Why:** less the counting than the silence: since 2016 no word about it stood on the shop page, says the writer. The writer adds that the game runs well without these services, also online.
+- **For a new game:** ask before the first number is sent, say in two plain sentences what is counted and why, keep an off switch in the first menu, and count nothing at all about children (ages from 5 play this game, N631).
+
 ## Why people stopped playing
 
 | Reason | Typical hour | Examples |
@@ -138,5 +146,5 @@
 | friends couldn't connect | first | N358, N712 |
 | controls | 1 to 5, some much later | N609, N671, P862 |
 | friends gone | any | P775, P814 |
-| the end gate didn't open | 25 and more | N717, N789 |
+| the end of a new level couldn't be reached | 25 and more | N717, N789 |
 | all seen, waiting for part two | 40 and more | N862, N961 |
