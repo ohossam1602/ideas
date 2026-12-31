@@ -22,7 +22,7 @@ Read this first. It says what the game is, what a round looks like, and what the
 | Players | 1 to 4 online; offline alone | Steam |
 | Length of one climb | About 1 to 2 hours; beginners report 2.5 to 3 hours | P424, P868, P1012, P980 |
 | Time to the first win | From 8 hours with a skilled guide (P552) to about 20 hours (P543); others count tries: about 10 (P680), about 15 (P424) | reviews |
-| Time to everything | Before the last update 35 hours (P164, September 2025) and about 40 (P478, March 2026); after it 70 (P913) and 99.9 (P884) | reviews |
+| Time to everything | Before the last update 35 hours (P164, September 2025), about 40 (P478, March 2026) and 103 (P645, May 2026); after it 70 (P913) and 99.9 (P884) | reviews |
 | Languages | 15 | Steam |
 | Achievements ("badges") | 64 | Steam |
 | Age rating | Not found (not in the saved store data; P459 finds it fit for all ages, translated) | review |
@@ -52,7 +52,7 @@ Read this first. It says what the game is, what a round looks like, and what the
 1. A plane full of scouts crashes on the beach of an unknown island, and the only way home is up: at the top of the mountain in the middle you light a flare and a helicopter fetches you (P680).
 2. You climb almost any wall with your bare hands as long as your stamina bar lasts, and you must find ledges to stand on where it fills again (P230, P1063).
 3. The same bar is also your health: hunger, wounds, poison, cold, heat, sleepiness, thorns, weight and curse each take a piece of it away until you eat, heal or drop something (P394, P869).
-4. You pass five levels in a row, with a campfire after each; the island is new every 24 hours for all players in the world, and what lies in the suitcases is new on every try (P424, P680).
+4. You pass five levels in a row; a campfire stands after each of the first four, and lighting it together opens the way on; the island is new every 24 hours for all players in the world, and what lies in the suitcases is new on every try (P424, P680).
 5. Up to four friends pull each other up, share food, talk by a voice chat that fades with distance, and can go on as ghosts after death until someone revives them (Steam; P459, P1063).
 
 ## What makes it special

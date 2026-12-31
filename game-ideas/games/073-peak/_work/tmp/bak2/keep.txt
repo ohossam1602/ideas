@@ -1,0 +1,54 @@
+c001 | place | gloom-citadel-far-view | The Citadel, a round stone tower, stands over the pale purple Gloom swamp with a lone scout on a rock in front | One huge dark shape against flat fog says "this is the goal" without a marker
+c003 | place | shore-first-look-at-mountain | Three scouts run up the beach towards a hazy rock mountain | The whole goal of the game is seen in the first minute; haze separates near and far
+c004 | play | citadel-spike-planks | A scout crosses narrow planks set with rows of spikes inside the Citadel, chains and a round lamp above | Warm red wood against cold purple fog makes safe and deadly easy to tell apart
+c005 | place | tropics-thorn-vines | Three scouts hang from huge thorny vines between dark jungle cliffs | Danger is drawn as big thorn shapes that can be read from far away
+c006 | place | mesa-tornado-far | Two scouts on a red rock ledge in the Mesa while a tornado turns in the distance | A moving hazard can be seen long before it arrives, so players can plan
+c007 | place | roots-hanging-bridge | Four scouts cross a hanging bridge between giant red trees in the Roots | Level built from trunks and bridges instead of cliffs, with pink air behind
+c008 | place | alpine-ice-climb | A scout with a mushroom hat and backpack slides on blue ice below a red suitcase | The loot stands out by its warm red in a cold blue place
+c010 | place | roots-giant-mushrooms | Scouts fly through the air over giant red and white mushrooms | Bouncy ground has one clear colour and shape, so it teaches itself
+c011 | place | caldera-lava-volcano | Two scouts on a black rock over an orange lava sea, the volcano behind, a third scout climbs up | Nearly one colour for a whole level; the players' small coloured heads still read
+c012 | start | crashed-plane-on-shore | Four scouts stand beside the smoking wreck of the plane on the beach | The story begins without a word: wreck, smoke, four children
+c002 | play | kiln-rope-and-bar | First-person view on hot rock: a friend holds a rope tied to a piton, lava falls behind; bar with weight, hunger, injury and curse | Every screen element at work: one bar, three pockets, backpack count, key hint in the world
+c009 | interface | campfire-morale-boost | Four players roast marshmallows; "Morale boost!! x4 scouts" stands above the second, light green bar; "Development Build" at the lower right, so texts may differ in the finished game | Rest and reward happen in one warm place; text appears only when something changes
+c016 | character | capybara-pet-alpine | A pink hand pets a capybara on snow; most of the bar is red injury | A calm joke placed in the middle of great need
+c018 | play | bugle-for-capybaras | A player holds a bugle in the hot spring among capybaras with yellow fruit on their heads (Chinese language) | A toy, an animal and a badge meet without any instruction
+c019 | place | mesa-spring-capybara-hat | Two capybaras bathe in a desert pool, one wears a cowboy hat, big cacti behind | Same rest place dressed anew for another biome
+c017 | light | alpine-spring-night | Capybaras in a purple hot spring under a crescent moon | Night is shown by a purple wash, not by darkness
+c025 | place | mesa-spring-day | A red scout between two capybaras in the pale desert pool by day | The same place as at night, only the light changed
+c048 | place | alpine-spring-day | A scout stands among capybaras in the light blue spring | Soft water without foam detail, plain shapes, still cosy
+c020 | late | peak-with-helicopter | The green top of the mountain with a flag and a small orange helicopter above it | The reward is quiet: much empty sky, few things
+c021 | late | nadir-scoutmaster-scene | In a dark purple night the tall, green-skinned Scoutmaster stands before two scouts; players call it the golden ending | The monster becomes a person by standing still in a wide film frame
+c023 | late | flare-on-the-peak | A player holds a burning flare on the flowery top beside a crate full of flares | The last act is one simple act of the hand by the player
+c024 | interface | scout-report-end | The end sheet "You are at the peak" in Russian: time 2:14:22, heights 1915 m and 1904 m, a height line and six new badges | The run is told again as one line; falls and rescues can be read from it
+c028 | effect | ghost-held-by-scout | A dressed scout stands beside the purple ghost of a dead friend | Dead players stay in the scene and keep their face
+c029 | character | skeleton-scout-tenderfoot | A scout as a skeleton with a sash full of badges on the beach at sunset; the difficulty name stands top right in Polish | Badges are worn, so progress is seen by others
+c031 | late | helicopter-two-seats | Two saved scouts in the helicopter, two seats empty | The empty seats tell who was lost
+c032 | late | helicopter-climb-in | A scout pulls itself up into the open helicopter door | The last move is one more climb
+c034 | character | helicopter-costumes | Three scouts with earned clothes, hats and full sashes | Round head, few lines, strong colour: easy to tell apart
+c040 | character | helicopter-space-suits | Two scouts in space suits in the helicopter | Reward clothes change the outline of the figure
+c042 | character | helicopter-three-looks | Helmet, space suit and wolf ears side by side | One body, many heads; cheap to make and rich to see
+c054 | character | helicopter-straw-hats | A space suit and two straw hats, badges on the sashes | Faces stay readable below any hat
+c061 | late | helicopter-all-four-saved | All four seats are taken | The best end picture is the full row
+c033 | character | helicopter-three-moods | Three scouts with glasses, cap and helmet look tired or cross | Drawn faces give a mood without moving parts
+c030 | interface | photobooth-sheet | A sheet of four photos with the airline's name in the airport photobooth | A small keepsake maker in the lobby gives players a picture to share
+c053 | interface | photobooth-lollipop | Photo sheet with a crab hat, bandages and a plague mask; the big lollipop is in a pocket, keys are in Russian | Key hints change with the thing in the hand (lick, drop, throw)
+c056 | interface | photobooth-machine | The photobooth machine beside the finished sheet, Bing Bong in the hand (Korean) | The menu is a machine in the world, not a window
+c037 | play | tropics-crew-of-five | Four scouts pose in front of a fifth on a jungle ledge, thin rain behind | Bare hand in view, bar and pockets small at the edges
+c043 | start | first-minutes-on-shore | A new scout on the beach with a guidebook in the hands; lantern, first-aid kit and a box of "Thick Mints" biscuits in the pockets, "Neuling" (German, the easiest step) top right | Early loot and book: the first lesson comes from things, not from windows
+c044 | effect | concert-on-shore | A giant singer figure stands in the sea in front of the beach at dusk | A live event used the normal map and one very large figure
+c057 | effect | concert-two-singers | Two giant figures at the horizon in pink light, the plane wreck below | The event changes the light of the whole sky
+c046 | effect | ghost-over-body-lava | "You are a ghost, get resurrected at the statue!" over a body on hot rock; the bar runs far past its end with heat | Death screen says in one line what can be done
+c047 | effect | dying-in-the-fog | A skeleton bends over a fainted scout in white fog; death timer with "give up" key; cold, injury and sleepiness or poison in the bar | The timer, the way out and the cause are all on one screen
+c050 | character | skeleton-in-tropics-night | A skeleton scout waves in the dark jungle, a ghost floats above | Dark humour without gore
+c055 | play | shore-broken-bridge | A skeleton looks up at a friend on a broken wooden bridge on the beach | First level uses simple bridges and low height
+c058 | place | alpine-frozen-tree | A bare tree covered with white frost on teal rock against an orange sky | Two opposite colours give the cold biome a warm evening
+c063 | place | strange-tower-of-lumps | A very tall, lumpy orange and brown tower against the sky, seen in the lobby state with the passport in the pocket | Unclear place, still a strong skyline shape
+c064 | place | biome-border-spires | Tall grey-pink stone spires and a tower covered with thorns in the mist, green grass in front | Fog layers show the next biome before you enter it
+c065 | place | caldera-group-red | Five scouts on black rocks before the red volcano | A tall picture: people small, mountain huge
+c066 | start | airport-lobby-wall | A new scout in the airport lobby with the climbing wall behind | The lobby holds a practice wall, so waiting is learning
+c068 | start | airport-lobby-group | Five scouts in the hall with climbing wall, moving walkway and shop front, two hands in view | One open room gives the group space to play before the run
+c051 | play | hands-together | Five hands meet in the middle in the airport | Reaching out the hand is the main verb, also as a greeting
+c067 | play | cold-and-hungry-close-up | Three scouts close together; bar shows weight, hunger and much cold; "Ascent 5" top right in Korean | On hard levels the green part of the bar is tiny: need is seen, not read
+c062 | light | stuck-in-dark-crack | A dark, narrow gap in the rock with a small light opening; the bar is almost empty of stamina | Shows both mood and a fault: too dark to read where to go
+c069 | light | bodies-in-dark-ice | Skeletons drift in dark blue water or ice, "you are a ghost" in Russian | At night the picture is nearly unreadable
+c070 | late | title-over-peak | The word PEAK stands before a huge sun over the top of the mountain | Title shown at the end, as a reward

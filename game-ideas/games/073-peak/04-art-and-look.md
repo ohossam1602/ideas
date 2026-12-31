@@ -16,7 +16,7 @@ What the pictures in `images/` show, and what players say about the look. All pi
 |---|---|---|
 | Head | A smooth ball, one colour; eyes, brows, mouth and glasses are flat black drawings on it | 027, 032 |
 | Face choice | Eyes, mouth, hat, extra things and outfit are changed separately ("6-7 different things", P354) | 027, 029, 030 |
-| Clothes | Scout shirt, shorts, white ribbed socks, brown shoes; rewards change the whole outline: space suit, mummy bandages, doctor with a bird mask, crab hat, straw hat, antlers | 028, 034, 031 |
+| Clothes | Scout shirt, shorts, white ribbed socks, brown shoes; rewards change the whole outline: space suit, mummy bandages, doctor with a bird mask, crab hat, straw hat, wreath of flowers, curled horns. List in `02-content.md` | 006, 028, 030, 031, 034 |
 | Sash | A band over the chest with small stitched badges; its colour shows the finished difficulty | 024, 027 |
 | Backpack | A brown face with red lips and yellow bags below: a figure of its own, also used as the sign in the pocket row | 006, 011 |
 | Ghost | A drop in the player's colour with the same face, thin tail below | 023, 040 |

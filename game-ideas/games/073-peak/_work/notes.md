@@ -15,6 +15,7 @@
 - Contradiction left open: N1084 missed a flare at the top after going down to the lowest step, though the flares are missing only from Ascent 4 on.
 - No sound was heard: 06 rests on words of players and makers.
 - Picture 045 was dropped because it probably shows a mod. New pictures could not be fetched.
+- Not found either (second repair): which badge gives which piece of clothing (except Bing Bong), the full list of clothes and emotes, other contents of the Climber Luggage, what the compass points at, whether effigy, book, dagger, amulet or flag work after the last campfire.
 
 ## First repair, 31 December 2026
 - All 12 gaps of `checks/073-1.md` looked up and mended; the 26 rows put in with fixes.py. New: 09 point 14 (Alpine storm), so the old points 14 to 21 are now 15 to 22, also in 11; 11 improvements 21 and 22; condors, limit of four, Scoutmaster among the smaller points.
@@ -40,6 +41,9 @@
 - 22 sick (6): 46 595 703 794 957 1090; good: P108 P230 P255 P287 P348 P515 P522 P985 P1031
 - pause (10): 89 186 227 276 414 463 521 588 606 1023; condors (6): 678 934 975 1021 1053 1067; four players (4): 384 432 449 658; Scoutmaster (5): 143 235 546 550 761
 - 08-17 ghosts of friends (16): P10 P22 P32 P47 P92 P144 P289 P298 P303 P380 P435 P459 P659 P1012 P1081 P1092
+
+## Second repair, 31 December 2026
+- The 6 gaps, 16 rows and small things of `checks/073-2.md` looked up and mended; no web search. New in 02: "Suitcases", "Clothes and emotes", compass. New in 01: the fog wall as gate, the Checkpoint Flag as a way back, the Scoutmaster's behaviour. Clothes read from pictures 006, 007, 010, 023, 025, 027 to 032, 034, 036, 047, 050.
 
 ## Review notes neg 1-2 (N1-N241, Jun-Sep 2025)
 Points raised: crashes/disconnects (photon error, can't rejoin, spawn in air) ~100 of 241; no save/checkpoints ~40; EULA (Jul 2025) N47 N55 N58-60 N64 (removed again); pith helmet removed Aug 2025, replaced by fedora N71 N116 N117 N126 N136 N138 N147-149 N151 N152 N172 N210 N212; fog = time pressure N3 N6; bad generated maps N22 N23 N89 N98 N103 N160 N176 N207 N222; fall damage random N30 N33 N99 N106; motion sickness N46 N8?; no rebinding N50 N81 N88 N186 N241 (added Sep 23 2025); runs too long 1.5-2 h N69 N87 N141 N150 N186; dead = spectate 15-60 min N106 N167 N208; no matchmaking N19 N62 N166 N192 N233; Mesa too hard N118-119 N121 N128-130 N195; solo unfriendly N7 N122 N195 (cactus); hackers N29 (racial slurs by megaphone) N218; heat of GPU N16 N196 N177.

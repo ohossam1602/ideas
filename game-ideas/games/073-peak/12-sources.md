@@ -71,7 +71,8 @@ Twelve searches on 30 December 2026 and three on 31 December 2026 (the four amul
 3. Notes were made after each portion (`_work/notes.md`).
 4. After the first draft all biomes, things, foods, conditions, creatures, badges, steps, modes and keys were searched again with words in about twelve languages, and new facts were added.
 5. Counts come from the lists below: one review counts once per list. The program counts a word, not an opinion. For small lists every hit was read, a second time with wider lists on 31 December 2026. For large ones about 24 (bad) or 9 to 14 (good) random hits were read; the share that fits is given in `08` and `09`.
-6. The sample is not a fair picture of all buyers: it holds as many bad as good reviews, while on Steam 95 % are good.
+6. A review keeps its first date when its writer edits it later. So some speak of things that came after their date: P342 (December 2025) praises the secret ending and N287 (September 2025) blames the Gloom, both of August 2026.
+7. The sample is not a fair picture of all buyers: it holds as many bad as good reviews, while on Steam 95 % are good.
 
 ## Word lists used for counting
 

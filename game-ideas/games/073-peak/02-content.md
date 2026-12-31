@@ -19,7 +19,7 @@ Lists of everything that could be found. No wiki could be opened, so the lists r
 | Level | Biome | Look and dangers | Came | Badge for passing it (share of players) |
 |---|---|---|---|---|
 | 1 | **Shore** | Beach, palms, plane wreck, grey stone blocks, bridges; jellyfish, sea urchins, cliffs | 16 June 2025 | Beachcomber 88.9 % |
-| 2 | **Tropics** | Jungle; rain that makes walls slippery, thorn vines, poison and exploding plants, bees, ticks, a giant tree, banana plants, lava streams (N639) | 16 June 2025 | Trailblazer 62.1 % |
+| 2 | **Tropics** | Jungle; rain that makes walls slippery and climbing more tiring (P659), thorn vines, poison and exploding plants, bees, ticks, a giant tree, banana plants, lava streams (N639) | 16 June 2025 | Trailblazer 62.1 % |
 | 2 | **Roots** | Redwood forest with purple air; wind, spores, zombies, spiders, beetles, mandrakes, hidden mines, freezing red mist, rivers of poison, bouncing mushrooms | 5 November 2025 | Forestry 33.6 % |
 | 3 | **Alpine** | Snow and blue ice; storms, slippery ledges, geysers, hot spring with capybaras, tall ice spires | 16 June 2025 | Alpinist 43.9 % |
 | 3 | **Mesa** | Desert, then a high red rock; burning sun, tornado, tumbleweed, cactus, scorpions, antlion pits, dynamite, mirages that vanish, oasis with capybaras, a tomb with a maze, whose hidden entrance is open on half of the days since 27 August 2025 | 11 August 2025 | Nomad 36.5 % |
@@ -30,7 +30,7 @@ Lists of everything that could be found. No wiki could be opened, so the lists r
 | End | **The Peak** | Small green hill with flowers, flag and a crate of flares | 16 June 2025 | Peak 33.0 % |
 | Hidden | **Nadir** | One more climb in the dark, open only with the amulets | 11 August 2026 | Rule Zero (name in a search title only) |
 
-Sources: P680, P659, P1026, P585, N356, N344, N439, N1019, N360, N541, N938, N771, P889, N965, P887, news with the dates shown, 2025-06-18 (temple), 2025-08-27 (tomb), 2025-09-02 and 2025-09-08 (nest eggs), 2026-09-02; pictures 001 to 010, 046, 052.
+Sources: P680, P659, P1026, P585, N356, N344, N439, N1019, N360, N541, N938, N771, P889, N965, P887, news with the dates shown, 2025-06-18 (temple), 2025-08-27 (tomb), 2025-09-08 (nest eggs), 2026-09-02; pictures 001 to 010, 046, 052.
 
 **Which one comes when:** level 1 and the top are always the same. Levels 2, 3 and the pair 4 + 5 change by day (P960, P424). The map is never the same setup two days in a row, and no biome comes three days in a row (news 2025-11-17). Day change is at 2:00 at night in Japan (P108) and in the evening in Moscow (P796).
 
@@ -54,6 +54,7 @@ Sources: P680, P659, P1026, P585, N356, N344, N439, N1019, N360, N541, N938, N77
 | Warp Fungus | "Try throwing it to see what happens!" say the makers; Automaton's title calls it a mushroom for warping | August 2026 | news 2026-08-11; search title |
 | Rescue Claw | Pulls you to a wall, or a friend to you | November 2025 | news 2025-11-05, 2026-09-02 |
 | Checkpoint Flag | One player comes back there once after death; every campfire removes it | November 2025; can't be copied | N365, N1019 |
+| Compass | P22 lost it and could not find the way up any more; what it points at was not found | Lies in the wreck of the plane | P141, P22 |
 | Balloons, balloon bunch | Slower falling; three or more needed to fly with the wind mushroom | August 2025 | news 2025-08-11, 2025-11-13, N412 |
 | Scout cannon | Shoots a scout far away | Weight 6, later 4 | news 2025-11-13, P585 |
 | Parasol | Shade and slower fall | August 2025 | news 2025-08-11, 2025-11-07 |
@@ -75,7 +76,7 @@ Sources: P680, P659, P1026, P585, N356, N344, N439, N1019, N360, N541, N938, N77
 | Heat pack | Warms | P659 |
 | Portable stove | Cook anywhere, 60 seconds | news 2026-08-13 |
 | Sunscreen, aloe vera | Against sun and heat | news 2025-08-11 |
-| Fortified milk | Cannot be hurt for a while; rare since 17 November 2025 | news 2025-11-17, 2025-12-01 |
+| Fortified milk | Cannot be hurt for a while; rare since 17 November 2025. Whoever cannot be hurt can also walk through the lava of the Caldera | news 2025-11-13, 2025-11-17, 2025-12-01 |
 | Flare | Calls the helicopter; also light | P680 |
 
 ## Rare "mystical" things
@@ -115,6 +116,46 @@ They stand at statues all over the island (news 2026-08-11). They can't be cooke
 
 Bugle (annoys friends, pleases capybaras), flying disc and coconut (both knock friends over when thrown hard), binoculars, blowgun with darts (not in solo), basketball, chess pieces, snowballs in the Alpine that grow when rolled, dynamite, clown luggage. Bing Bong himself: a green plush toy with a voice box that answers yes-or-no questions since September 2025, which is fortune-telling as a joke and **not for ours** (clean replacement: a toy that only repeats what a friend said last) (news 2025-07-10, 2025-07-21, 2025-09-23, 2026-01-27, 2026-08-11; P222, P319, P604).
 
+## Suitcases
+
+| Kind | What is in it | Source |
+|---|---|---|
+| Normal suitcases | Food, tools, medicine; what lies in them is new on every try. Biomes have things of their own | P424, news 2025-08-11 |
+| Climber Luggage | Held lollipop, cannon and balloon bunch until 11 August 2026; its other contents were not found | news 2026-08-11 |
+| Clown Luggage | "a bunch of wacky items", among them lollipop, cannon and balloon bunch; new on 11 August 2026 | news 2026-08-11 |
+| Ancient Luggage | Rare "mystical" things; the only place for the Cursed Skull | news 2025-06-17, N1053 |
+
+Whether there are more kinds was not found (all news and reviews searched for "luggage").
+
+## Clothes and emotes
+
+Clothes, hats and faces are the only lasting reward of the game besides badges and steps. They are changed with the passport, in 6 to 7 separate places on the figure (P354), and mostly come from badges (`03-progression-and-economy.md`). No full list could be opened. This is what pictures, news and reviews show:
+
+| Part | Pieces found | Source |
+|---|---|---|
+| Hats | Small beret of the scouts, ranger hat, cap with a propeller, flying cap with goggles, fedora, straw hat with a cord, sun hat with a red band, cap worn backwards, blue headband, spotted headscarf, wreath of flowers, crab, red mushroom cap, wolf ears, curled horns, steel helmet with a red cross, wizard hat | pictures 006, 007, 010, 023, 025, 027, 029 to 032, 036, 047 |
+| Hats known only by name | Bing Bong hat for bringing Bing Bong to the top (P396, who wants it, translated); sun helmet, taken out and replaced by a fedora (N71, N152) | reviews |
+| Suits | Scout shirt with shorts in several colours, red shirt with black tie, flowered holiday shirt, space suit, mummy bandages, black coat with bird mask and top hat (P419: "a typical doctor of the 17th century", translated) | pictures 010, 025, 027, 028, 034 |
+| Eyes | Eye patch, round glasses, sunglasses, star eyes, glasses with nose and moustache; a "Third Eye" to wear | pictures 010, 027 to 029, 032; news 2025-11-13 |
+| Mouths and marks | Fangs, tongue out, kiss, drool; scar, plaster, freckles | pictures 025, 027 to 031, 036 |
+| Costumes after others | The boy scout of the film "Up" (P419) | review |
+| For one weekend only | A wig made for Ironmouse, a guest of the concert in December 2025; meant for her alone, but players found it. Nobody could keep it | news 2025-12-16 |
+
+Parts can be mixed: picture 023 shows the space suit with the steel helmet. Two costumes came with the airport badge (news 2025-09-23), more clothes with the Roots and with the last update (news 2025-11-05, 2026-08-11). Which badge gives which piece was not found, except Bing Bong.
+
+**Not for ours:** the wizard hat (magic; instead a hat with stars for stargazers), and everything that copies a film or a living person.
+
+**Emotes** (gestures of the figure) are chosen on a wheel, which ghosts can't open (news 2025-11-13). Eight new ones came in November 2025 (news 2025-11-05); the full number was not found.
+
+| Emote | What is known | Source |
+|---|---|---|
+| Salute | Also used to get the badge Bookworm back after an error | news 2026-09-14, picture 010 |
+| Play Dead | The figure goes loose; since 14 September 2026 you can't change things meanwhile, because players used that to fall without damage | news 2026-08-18, 2026-09-14 |
+| Backflip (counted here as an emote, a guess) | Killed a friend at the top about when the helicopter came (N564); P313 fell through a hole after showing one | N564, P313 |
+| Dances | "simple, but very funny" (translated) | P530 |
+
+Emotes move the figure for real: P360 took the wrong one at the top and fell into the volcano.
+
 ## Food
 
 | Food | What is known | Source |
@@ -123,7 +164,7 @@ Bugle (annoys friends, pleases capybaras), flying disc and coconut (both knock f
 | Trail mix, granola bar, airline food, scout cookies | Packaged food from luggage; more filling when cooked. Eating none earns "Naturalist" | news 2025-07-29, 2025-08-11, P521 |
 | Coconut | Must be broken open; gives extra stamina, little against hunger (N180) | N180, P1011 |
 | Berrynana | Banana-like berry; leaves a peel on which people slip | news 2025-09-08, P66 |
-| Berries of many colours | Some feed, some poison, burn or make sleepy. Colour-blind mode adds patterns | P585, news 2025-09-08 |
+| Berries of many colours | Some feed, some poison, burn or make sleepy. Fruit that hangs too high, and beehives, can be knocked down by throwing a thing at them (news 2025-07-10). Colour-blind mode adds patterns | P585, news 2025-09-08 |
 | Green berry | Poisonous ("apple" to many players) | P659, P120, P1080 |
 | Scorchberry | Named only; the word points to heat | news 2025-07-28 |
 | Napberry | Plant in the Alpine; the word points to sleep | news 2025-07-29, 2025-11-05 |
@@ -173,7 +214,7 @@ Sources as in `01-gameplay.md`; P680, P889, N356.
 
 ## Badges
 
-64 in all. The saved Steam page shows 26 with their share of players; 18 more names were found in news, reviews and one web title, so 20 names are missing here. Six conditions whose badge name is not known stand in the row "Without name".
+64 in all. The saved Steam page shows 26 with their share of players; 18 more names were found in news, reviews and one web title, so 20 names are missing here. Six conditions whose English badge name is not known, and a seventh that may be a joke, stand in the row "Without name".
 
 | Badge | How to get it | Share |
 |---|---|---|
@@ -219,7 +260,7 @@ Sources as in `01-gameplay.md`; P680, P889, N356.
 | Aeronautics, Daredevil | Rules not found | not seen (news 2026-09-14) |
 | Jester | Open 2 clown suitcases (first 3) | not seen (news 2026-08-18) |
 | Medieval History | Ring 5 bells (P1010); the bell towers stand in the Gloom and are hard to find (N287) | not seen (news 2026-09-28, 2026-10-06) |
-| Without name | 100 m of rope; heal 200 poison with things; heal your own zombie bite; look at the desert sun through binoculars; win alone; fly over the canyon of the Mesa (N180 got it wrongly after a cannon shot on the first level) | not seen (N518, P802, P765, N180) |
+| Without name | 100 m of rope; heal 200 poison with things; heal your own zombie bite; look at the desert sun through binoculars; win alone (P505 calls it the "lone wolf" badge, translated); carry "your grandmother's ashes to the peak" (N639, translated; perhaps only a joke); fly over the canyon of the Mesa (N180 got it wrongly after a cannon shot on the first level) | not seen (N518, P802, P765, N180) |
 | Rule Zero | Free the Scoutmaster (P1026 counts this among the badges earned); perhaps the same as the badge for "collecting all gems" of N920 (guess) | name in a search title only |
 
 **What the shares say:** 89 of 100 owners have left the beach, 33 have reached the top. The 62 of the Tropics are no step between them, because on many days the Roots take their place. That is a high share for a hard climbing game; P108 compared it in August 2025 with 9.7 % for Jump King and 9.2 % for Getting Over It.

@@ -53,7 +53,7 @@
 ### 3. No save, and a round takes hours
 **How often:** 174 (16 %). By period: 19, 44, 52, 36, 11, 12.
 **Why:** 1 to 3 hours in one go, for four people at once. N24 says it best: not the lost climb hurts, but that things outside the game force you to lose (translated).
-**What changed:** "Continue run" came on 30 March 2026 but could be used once, and was itself faulty: "the game in all its genius only allows you to continue run once" (N669). Since 11 August 2026 the save stays until the round is lost or won. Complaints fell, but the campfire of the last camp could fail to appear, so that friends stood before a closed way (N498, N528, N613, N654, N676; the makers wrote on 22 October 2026 that it is "hopefully" mended).
+**What changed:** "Continue run" came on 30 March 2026 but could be used once, and was itself faulty: "the game in all its genius only allows you to continue run once" (N669). Since 11 August 2026 the save stays until the round is lost or won. Complaints fell, but the campfire of the last camp could fail to appear. A lit fire is what makes the fog wall before the next level vanish, so friends without the fire stood before a closed way (N498, N528, N613, N654, N676; the makers wrote on 22 October 2026 that it is "hopefully" mended).
 **For a new game:** save at every camp from the first day. P884 calls the free reload "the greatest update" (translated).
 
 ### 4. Mountains that can't be climbed
@@ -84,7 +84,7 @@
 
 ### 8. Dead means watching
 **How often:** about 22 bad reviews.
-**Why:** revival only at the next campfire, "5 to 20 minutes" away (N458, translated). Those who are weak die first and so play least (P459).
+**Why:** without a rare thing, revival waits for the next campfire, "5 to 20 minutes" away (N458, translated). Those who are weak die first and so play least (P459).
 **Voices:** "you die and watch your team for the rest of the round" (N106). "you just feel like dead weight for the next two hours while you watch your friend who actually knows how to play the game climb up the damned mountain" (N1039).
 **For a new game:** give ghosts a job: light the way, scare a beast, find food; and a way back in under three minutes.
 
@@ -92,7 +92,7 @@
 **How often:** about 57 name slipping, a grip that fails, wrong fall damage or clumsy control.
 **Why:** you slide on flat ground, let go at the edge, and small drops can take half your health while deep ones do nothing. The makers explain that falls are timed, not measured by speed (news 2025-07-30). The helping hand could empty the bar in a moment (N660; mended July 2026).
 **Voices:** "Fall damage calculating incorrectly, drops of a few inches taking 75%+ of your max stamina" (N106). "you slide down or slip down ervery f edge" (N997, October 2026).
-**What changed:** patches on 29 and 30 July 2025, 1 August 2025 and 11 August 2026, each calling the matter mended. N997, N1032 and N1023 came later.
+**What changed:** on 29 July 2025 the makers gave what they called "a temporary solution", on 30 July a bigger change that should "hopefully" end it, on 1 August 2025 kinder falls while sliding; only on 11 August 2026 did they call the sudden damage at the wall fixed. N997, N1032 and N1023 came later.
 **For a new game:** in a climbing game the hold must be true. Spend the first months only on this.
 
 ### 10. Alive, but useless
@@ -138,7 +138,7 @@
 
 ### 16. Alone it is empty or unfair
 **How often:** about 38. 22 of them find it dull or not worth it without friends; the rest name unfair dangers, no second chance or badges that need others.
-**Why:** no hand, no second chance, some badges can't be won alone (N1042).
+**Why:** no hand, no second chance, some badges can't be won alone (N1042). The Checkpoint Flag gives one return, but every campfire removes it and the fog is there first (N365, N491).
 **Voices:** "Miserable alone" (N537). "This is NOT for solo players and it shouldn't be sold as such" is the view of N122.
 **For a new game:** say on the shop page who the game is for, and give lone players one free return.
 
@@ -165,7 +165,7 @@
 ### 20. Tone, a hat and a contract
 **How often:** 19 on the hat, 14 on the contract, a few on the tone.
 **Why:**
-- In August 2025 a colonial sun helmet ("pith helmet") was taken away and replaced; many felt it was done in silence (N116, N147, N172, N210).
+- In August 2025 a colonial sun helmet ("pith helmet") was taken away and replaced; many felt it was done in silence (N116, N147, N172, N210). N71 asks for the helmet already in a review dated 6 July 2025, so it went earlier or the text was edited later.
 - In July 2025 a contract (EULA) with hard terms was added after release, then removed as an error; a new one came on 29 October 2025 with a rule on private courts (N55, N58, N315).
 - Patch notes tease: "Part of me says…. good. suffer." (news 2025-08-13). N403 and N425 find that unprofessional.
 - The April joke of 2026 broke the helping hand for a day (N611).
