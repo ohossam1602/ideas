@@ -32,7 +32,7 @@ Key names come from the game's own setting pictures on PCGamingWiki (`041` to `0
 
 **Doors and drawers.** "Advanced": hold the button and move the mouse or stick as if pulling. "Simple": one press. In the settings picture drawers are simple, doors advanced. The direction of the pull changes between left-right and up-down depending on where you stand; one player got sick from it (N570), another had to push the mouse 30 to 40 cm for one door (P602). The setting seems easy to miss (guess): fans tell each other about it: "it makes opening doors and drawers infinitely easier" (P479; also P624, P806).
 
-**Two hands.** One button for each hand is a clear idea and gives the game its own feeling. It fails where one button has two jobs: touching the world and using the thing in the left hand share it ("(Hold) Use | Interact" in the key list, `044`), so people eat their pills when they want to open a drawer (N118, N351, N519, N604, TSA). Advice of the fans: keep pills in the right hand (Guide A).
+**Two hands.** One button for each hand is a clear idea and gives the game its own feeling. It fails where one button has two jobs: touching the world and using the thing in the left hand share it ("(Hold) Use | Interact" in the key list, `044`), so people eat their pills when they want to open a drawer (N118, N351, N519, TSA). Advice of the fans: keep pills in the right hand (Guide A).
 
 **Hold or tap.** Short press, long press, left, right, plus mouse movement: too many meanings (P591, N913).
 
@@ -54,7 +54,7 @@ Key names come from the game's own setting pictures on PCGamingWiki (`041` to `0
 
 **What is missing on the screen:** map, task list, hint about the current goal, fuel of the lighter, number of pills left, sign of pause.
 
-The two sanity signs are often misunderstood: red without brain, brain without red (N410).
+The two sanity signs can be misread: one player could not tell what red without brain or brain without red meant (N410).
 
 ## 4. Inventory screen
 
@@ -98,7 +98,7 @@ Text windows for sanity, candles and basic actions; a card that says the game is
 | Text languages | 21 listed (Steam). On PlayStation the Portuguese is European (PSX Brasil). On PC the sources disagree: player P301 reports Brazilian Portuguese, while the wiki calls it and Latin American Spanish "advertised but not available" (PCGW). Which Spanish appears instead: not found. Fans made Czech, Slovak, Thai and Indonesian texts (PCGW). A Ukrainian player speaks of machine translation (N751) |
 | Colour blindness | no setting found; only the red cloud depends on colour |
 | Flashing light | the Steam page warns; inside the game players missed a warning in 2018 and 2021 (N12, N365), in 2024 one mentions it (N699). No setting turns the flashes off (our reading of the settings pictures). The dark part with the camera flash is called a "serious epilepsy risk" (N834); it hurts the eyes or gives headaches (N234, N906), a flickering screen makes sick (P691) |
-| Motion sickness | reports both ways: nausea (N169, N208), "VERY gentle on the movements" (P87). No field of view setting in the game (changeable with a console tool or Engine.ini, PCGW), grain only removable by mod |
+| Motion sickness | reports both ways: nausea (N169, N208), "VERY gentle on the movements" (P87). No field of view setting in the game (changeable with a console tool or Engine.ini, PCGW), no switch for the grain in the settings we saw (a mod takes it off, PCGW) |
 | One hand, hold or toggle | no setting found |
 | Difficulty | one |
 | Calm mode | none; asked for (P591) |

@@ -61,7 +61,7 @@ The studio's words in 2016: "hyper-realistic look" and the mix of "banality and 
 | Beams with dust show the height of a room | `062-gallery-under-skylight.jpg` |
 | Light shows the way: a far lit door, a lit trunk, a lighthouse | `083-hospital-courtyard-night.jpg`, `089-lighthouse-and-boat.jpg` |
 | The lighter is yellow and swims with the hand; it makes the near things golden and the rest even blacker | `024-basement-rules-board.jpg`, `033-puzzle-drawing-and-clock.jpg` |
-| Camera flash: one frame of white, then blackness | Lucy's maze; hurts the eyes of some players (N906, N908, N960) |
+| Camera flash: one frame of white, then blackness | Lucy's maze; hurts the eyes (N906) or gives headaches (N234); one finds solving riddles by flash tiresome (N960) |
 
 **Mood by one switch:** the same room exists lit and dark. Lit, it is a cosy 1980s home; dark, it is the enemy. One player calls the mixture "like a comfy/paranoid" (P26).
 
@@ -98,7 +98,7 @@ The studio's words in 2016: "hyper-realistic look" and the mix of "banality and 
 
 | Effect | Where | Meaning |
 |---|---|---|
-| Film grain, slight colour fringes, lens shine, bloom | always; can only be removed with a mod (PCGW) | old film |
+| Film grain, slight colour fringes, lens shine, bloom | always on; no switch in the settings we saw, a mod takes them off (PCGW) | old film |
 | Burnt-out whites, heavy grain | opening scene (`004-intro-revolver.jpg`) | memory of the crime |
 | Black-and-white, grainy | Rakan's recordings (`075`) | somebody watches |
 | Texture that seems to breathe or flow | walls and floors in dreams (P623: "animated textures", translated) | the house is alive |

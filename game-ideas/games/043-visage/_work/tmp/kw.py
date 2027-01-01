@@ -1,0 +1,7 @@
+SOUND=r"\bsounds?\b|sound ?(design|track|scape|effect)\w*|\bmusic\w*|\baudio|\bost\b|\bnoises?\b|音效|声音|音乐|配乐|声效|звук\w*|музык\w*|саунд\w*|geräusch\w*|\bmusik|\bton\b|소리|사운드|음악|음향|サウンド|音楽|効果音|müzik|sesler\w*|sonid\w*|música|sonor\w*|\bsom\b|musique|bruit\w*|dźwięk\w*|muzyk\w*"
+PT=r"P\.T\.|\bPT\b|P\.T\b|Silent Hills|playable teaser"
+RANDOM=r"random\w*|unpredict\w*|随机|случайн\w*|рандом\w*|непредсказ\w*|zufäll\w*|unvorherseh\w*|랜덤|ランダム|rastgele|aléatoire\w*|aleat[oó]ri\w*|impr[eé]vis\w*|losow\w*"
+PERF=r"optimi[sz]\w*|performance|\bfps\b|frame ?rate\w*|优化|帧|оптимиз\w*|최적화|最適化|optimiza\w*|otimiza\w*"
+LIGHT=r"\blamps?\b|\bcandles?\b|\blighters?\b|灯泡|打火机|蜡烛|开灯|关灯|ламп\w*|свеч\w*|зажигалк\w*|kerze\w*|feuerzeug\w*|lampe\w*|전구|라이터|양초|電球|ライター|çakmak|encendedor|mechero|isqueiro|lâmpada\w*"
+JUMP=r"jump[- ]?scare\w*|cheap scare\w*|突脸|跳脸|跳吓|скример\w*|скрим\w*|점프 ?스케어|갑툭튀|ジャンプスケア|screamer\w*|高能"
+SANITY=r"sanity"

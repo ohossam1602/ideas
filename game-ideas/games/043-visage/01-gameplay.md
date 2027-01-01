@@ -6,7 +6,7 @@ Sources are short names (list in `12-sources.md`). N12 / P12 = player review 12 
 
 | Verb | How it works | Why it matters |
 |---|---|---|
-| Walk | Slow walk; "run" is only a little faster (PSU); it felt so slow that patch 2.0x made the cemetery run faster (Steam news July 2019) | Slowness keeps the fear alive, but is a complaint in about 95 of 995 negative reviews (our count) |
+| Walk | Slow walk; "run" is only a little faster (PSU); it felt so slow that patch 2.0x made the cemetery run faster (Steam news July 2019) | Slowness keeps the fear alive, but is a complaint in 143 of 995 negative reviews (our count, with long scenes and loading) |
 | Look and zoom | Mouse or right stick, zoom on V / stick click | You find the way by seeing what has changed |
 | Pick up, turn, examine | Almost any small object: toys, cans, photo frames, letters. Most cannot be stored, only turned and put back (Gameblog) | Feels like a real house; hides the useful things among the useless |
 | Open doors and drawers | "Advanced" = hold and pull with the mouse or stick; "Simple" = one click. Can be set separately for doors and drawers (`043-control-settings.jpg`) | Opening a door inch by inch is part of the fear (GamesRadar) |
@@ -39,7 +39,7 @@ The game explains it in one window (`028-sanity-tutorial-window.jpg`): staying i
 | Shown how? | Brain icon fades in; text says that now only pills help | AG, patch 1.1 |
 | Always active? | No. In story scenes sanity is switched off, and so is saving by hand | P49 |
 
-**The idea behind it** is strong: light is life, and darkness is not only hard to see in but costs you something. **The weakness:** the player cannot learn the exact rule. "Not every visual light source counts" (N337), whole sections ignore it (N276, N386), and some players were killed with full sanity (N973), others hardly saw it matter (one had low sanity for the first time after six hours, N846). Critics call the survival part "a little underdeveloped" (AG).
+**The idea behind it** is strong: light is life, and darkness is not only hard to see in but costs you something. **The weakness:** the player cannot learn the exact rule. "Not every visual light source counts" (N337), whole sections ignore it (N276, N386), one player complains that the ghosts still come with sanity full or nearly full (N973), another had low sanity for the first time after six hours (N846). Critics call the survival part "a little underdeveloped" (AG).
 
 ## 4. Light and other supplies
 
@@ -207,7 +207,7 @@ Steps 1 to 7 are guided because testers without guidance got lost: "there's a li
 
 ## 16. Playing together
 
-There is no multiplayer. Still, about 40 of 997 positive reviews tell of playing in groups: one plays, three watch and think along. This helps against the two weak points at once (fear and being stuck).
+There is no multiplayer. Still, 45 of 997 positive reviews tell of playing in groups: one plays, three watch and think along. This helps against the two weak points at once (fear and being stuck).
 
 ## 17. Where sources disagree
 

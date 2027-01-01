@@ -20,7 +20,7 @@ There are no levels, points, shops, skills or upgrades. The player never becomes
 |---|---|---|---|
 | Opening | 0 to 15 minutes | progress room, living room, hall, upper floor | straight line |
 | Free search | up to an hour, for some three | three start objects | almost nothing says that they start chapters (one review speaks of a yes/no window, N625; one player lost 3 hours here, N636) |
-| First chapter | 2 to 4 hours | basement, garage or hospital, chapter tool | one object after the other |
+| First chapter | about 3 hours for two players who do not say which chapter (N460, P761); longer if you begin with Dolores (next line) | basement, garage or hospital, chapter tool | one object after the other |
 | Second and third chapter | Dolores about 5 hours (N221), up to 9 without a guide (P412); Rakan 40 minutes (P397) to 1.5 or 2 hours (N227, N257) | other worlds; tapes begin to appear | same house, changed |
 | Tapes | 2 to 3 hours | cellar, secret places | needs all three tokens (Guide A) |
 | Ending | 15 minutes | painted wall | whole mask, or none for "Void" |
@@ -64,7 +64,7 @@ Supplies are the only "money". They come in and go out like this:
 - The hospital takes your bag away: supplies saved up are useless there (SR).
 - Not everybody saw the help: one found a fixed amount that does not come back after a chapter, and had used all pills before the fourth (P621). One had no light at all when the fuse was out and the lighters were used up (N806).
 - Things lie at random places without a reason; a player asks for places that fit the chapter (P397).
-- A story scene can take the last lighter which the next mask piece needs (N656).
+- A story scene can take the last lighter which the next mask piece needs; the player searched the whole house and found another only later, on a high shelf on the top floor (N656).
 - Many never needed candles and bulbs, because the next room has a lamp anyway (AG). A resource nobody needs is only work.
 
 **What players feel is fair:** short supplies as such (few complain; P130 praises that you feel "human, not Steve from Minecraft"). **Unfair:** losing them through a wrong button, having to walk back for a dropped tool, dying from an empty lighter without any warning before.

@@ -85,7 +85,7 @@ One hunter, no fixed path; it follows sounds, and new behaviours unlock as it me
 
 ### 9. Phasmophobia (Kinetic Games, early access September 2020)
 Up to four ghost hunters find out which kind of ghost lives in a house. It came out six weeks before the full Visage, made by one developer (GamesRadar; Insider Gaming).
-- **Better:** sanity with a clear result: when it is low, the hunt begins. 29 kinds of ghosts, each with its own signs and rules. A setting "Friendly Ghost" switches the hunts off. New house, new ghost each time, so people return for years.
+- **Better:** sanity with a clear result: when it is low, the hunt begins. 30 kinds of ghosts (Wikipedia, September 2026), each with its own signs and rules. A setting "Friendly Ghost" switches the hunts off. New house, new ghost each time, so people return for years.
 - **Worse:** no story, simpler pictures, fear turns into routine work.
 - **Worth learning:** make the ghost a riddle with rules: watch, note, conclude. That gives aimless walking a purpose.
 - **Players:** "It's like if Outlast and Phasmophobia had a baby." (N729)

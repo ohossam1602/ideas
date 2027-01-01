@@ -104,8 +104,8 @@ Serious, sad, slow. Humour is dry and stands alone: arguing kitchen machines, a 
 
 ## 9. What people say about the story
 
-- **Liked** by about 150 of 997 positive reviews: "As terrifying as it is heartbreaking" (P406); the tragedy of ordinary people; theories to discuss.
-- **Disliked** by about 70 of 995 negative reviews: too vague, no answers, ending too short, the four parts hardly touch each other (P445).
+- **Liked** by 182 of 997 positive reviews: "As terrifying as it is heartbreaking" (P406); the tragedy of ordinary people; theories to discuss.
+- **Disliked** by 123 of 995 negative reviews: too vague, no answers, ending too short, the four parts hardly touch each other (P445).
 - **Press:** "Story offers few solid answers" (Wccftech), the pay-off "isn't amazing but it works well with the game" (COGconnected), the opening gives Dwayne's deed away (SR). SR finds the chapters strongest where they show illness such as dementia, and Lucy's possession "weaker and less relatable".
 - One critic read all three chapters as members of Dwayne's family (Gameblog review): a sign that dates and names are too well hidden.
 - **The demon spoils the sorrow for some:** a player had pieced together a girl who falls ill because nobody looks after her, and was angry to learn that it was "a demon" after all (N518, Chinese). A human cause that can stand alone would have been stronger.

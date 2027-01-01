@@ -10,7 +10,7 @@ Short names used for sources in all files (full addresses in `12-sources.md`): S
 | Genre | First-person psychological horror: exploration, item puzzles, survival with light, no weapons |
 | Look | Near-photographic American suburban home, almost dark, one or two warm lamps in blue-black rooms; dream worlds behind doors and mirrors |
 | Best idea | The normal house is the monster: small everyday things (a lamp, a radio, a door) turn against you at random moments, tied to a hidden "sanity" value |
-| Biggest complaint | You often have no idea what to do next: about half of the 995 negative reviews we read say so, and about a quarter of the 997 positive ones (our hand count) |
+| Biggest complaint | You often have no idea what to do next: about half of the 995 negative reviews we read say so, and about a quarter of the 997 positive ones (490 and 243, our count) |
 
 ## Facts
 
@@ -59,7 +59,7 @@ Why the numbers differ: a large part of the time is searching. Somebody with a g
 | Crowdfunding: CAD 120,129 from more than 3,200 people, goal CAD 35,000 | Bloody Disgusting 2016-03-15; studio site |
 | Official total over all platforms | not found (looked at press kit, news, press) |
 
-Share of positive Steam reviews over time (Steam review history): 92% in the first month (October 2018), 66% in May 2019 when nothing new came, back up with chapter 2 in July 2019, 91% in November 2020 after the full release, then slowly down to 65% in October 2026. The game did not change after 2021; the buyers did: fewer horror fans, more people who bought it on sale and expect guidance (guess).
+Share of positive Steam reviews over time (Steam review history): 92% in the first month (October 2018), 66% in May 2019 when nothing new came, back up with chapter 2 in July 2019, 91% in November 2020 after the full release, then slowly down: 86% in 2021, 80% in 2023, 72% in 2026 (by year; single months go up and down: 65% in October 2026, 77% in November). The game did not change after 2021; the buyers did: fewer horror fans, more people who bought it on sale and expect guidance (guess).
 
 ## Scores
 
@@ -89,7 +89,7 @@ Pattern: the press agrees on the fear (all) and on clumsy handling (almost all).
 - **Fear without a trigger.** Things happen at random and most are harmless: a door closes, a bulb bursts, the radio starts. Players are afraid for hours although a ghost was there for minutes (P205: ghost present 5 minutes out of 3.6 hours).
 - **Light is your life bar.** You switch on lights not to see but to stay alive.
 - **Each chapter has its own kind of fear:** Lucy = being hunted by a ghost child; Dolores = puzzles in a sick mind; Rakan = pursuit in a hospital; tapes = strange short films you walk through.
-- **It finished what others gave up.** It grew out of the cancelled "P.T." of 2014. The better-known rival Allison Road was cancelled in 2016 (Wiki). A tiny team got through by staying inside one house.
+- **It finished what others gave up.** It grew out of the cancelled "P.T." of 2014. The better-known rival Allison Road was cancelled in June 2016; its creator wanted to go on alone, but the last look in the Wiki article (2019) found no news since (Wiki). A tiny team got through by staying inside one house.
 
 ## The loops
 
