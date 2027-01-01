@@ -123,6 +123,7 @@ The sample was fetched on purpose with as many negative as positive reviews. On 
 **For a new game:** give strong tools late, few and loud.
 
 ### 17. Smaller and sharper
+**Why:** none of these touches everyone, so each stayed low on the list; but for the person it touches it decides alone whether the game can be played **(guess)**.
 | Point | Who | How many |
 |---|---|---|
 | Sickness from the swinging view and narrow angle; the swing could not be switched off when P959 wrote | N307, N317, N339, N829, N896, P959 | 6 found |
@@ -136,6 +137,9 @@ The sample was fetched on purpose with as many negative as positive reviews. On 
 | Waking among six cannibals after death, hit before the bag is on | N195, N204, N404, N938, P576, P609 | 10 |
 
 (Numbers without "list" are what I noted while reading, so at least that many.)
+
+**Quotes:** "This game gives me motion sickness like no other game." (N307) "Turn the bat sound down" (N630, shortened)
+**For a new game:** most of this list is a day's work each: switches for view swing and single sounds, a figure to choose, translated notes, a way to keep strangers out of a world.
 
 ## What is missing, in the players' own list
 Automatic save. A full view of the map with own notes. A page of goals. Lists of animals and plants as in the first game's book. Farming worth the name and animals to keep (P781). Hunting dangers such as wolves or bears (P471). More furniture and decoration (P241, P647). Motor for rafts, larger floating houses (P714). Films without hard cuts. Bridges between tree houses (N800). A woman as player figure. Linux servers. Translation of the notes. Music (P714, N313).

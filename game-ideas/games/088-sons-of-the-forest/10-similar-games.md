@@ -23,6 +23,24 @@
 The first game of the same makers (2014 to 2018). Every third reviewer compares. Its own manual is 087.
 - **Better there:** fear, because you know less and have no guns (P725, N645); caves that are joined and in which you get lost (N243, N654, N714); a story with a son who has been taken (N27, N804); a tight land where little is wasted (N388, P302); hits that are felt (N912); a book with goals, animals and plants (N950, P255); crafting without films (N190); each stick and stone has its use (P304).
 - **Worse there:** look, comfort, bag, free building, no helpers, fewer kinds of enemies (P33, P292, P562, P734, P874).
+**Point by point, in the words of those who know both:**
+
+| Matter | Better in the first game | Better in this one |
+|---|---|---|
+| Fear | N555, P725, P302, N16 | P381 and P638 were frightened here all the same |
+| Story | N27, N43, N804, P790 | P488 liked the wild turn; N357 finds the way through more intriguing |
+| Caves | one net in which you get lost: N243, N654, N714, P77 | straight and quick: N491 prefers that |
+| Land | tight: N388, P302, P304 | more beautiful and varied: P292, P313 |
+| Finding the way | no GPS, own discovery: N602, N227, N676 | no more wandering: N491, P638 |
+| Building | easier plans: N153, N510, P138; bridges between trees: N800 | free and by hand: P33, P562, P320, N923; everything comes back when taken apart: P625 |
+| Bag and crafting | no films, open at once: N190 | look and order: P33, P734, N923 |
+| Hunting | hides and horns had uses of their own: N800, N445 | nothing named |
+| Fighting | heavy, felt blows: N912 | P69 |
+| Death | something to lose: N736, N800, P956 | nothing named |
+| Book | goals, lists of animals: N950, P255 | nothing named |
+| Company | nothing named | Kelvin and Virginia: P874, P305, P725 |
+| Seasons, travel | nothing named | P292, P578, P454 |
+
 - **Even:** both have a base that nobody needs (N664, N386), dark corridors and odd endings. Manual 087 finds the same point high on its own list of dislikes (087, 09-3).
 - **Quotes:** "TL;DR A solid sequel to The Forest that trades its mysterious aspects for better building mechanics, a bigger map, guns, helper NPCs, and a GPS." (P960) "The original Forest was a really tight game, that felt like the perfect length." (N388)
 - **Worth learning:** the sequel is the proof by experiment. The same makers added size, comfort, arms and light, and lost fear, riddle and heart. What they kept and bettered, watching enemies and logs in the hand, is praised in both games. So those two are the core, and the rest is dress.

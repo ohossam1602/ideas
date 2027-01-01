@@ -24,7 +24,7 @@ Rules an artist can take from this:
 - **Dark frame, light middle.** Nearly every picture is darker at the edges, so the eye goes in.
 - **The lightest thing is the most important thing:** the skull in the hand, the white water, the flesh in the beam.
 
-Players on light: sun through branches makes them stop to take pictures (P231, P914, N47). On the other side it is too dark for many: nights and caves (P174, P232, P866, N861). P866 (translated) says that near a lamp the surroundings become darker, not lighter. About 35 of 1,000 negative reviews name darkness.
+Players on light: sun through branches makes them stop to take pictures (P231, P914, N47). On the other side it is too dark for many: nights and caves (P174, P232, P866, N861). P866 (translated) says that near a lamp the surroundings become darker, not lighter. 20 of 1,000 negative and 26 of 998 positive reviews use words for too dark (word list, see 12).
 
 ## 3. Shapes and materials
 
@@ -61,7 +61,7 @@ Green summer, yellow and red autumn with leaves on the ground, snow about 30 cen
 - **Hands.** Every making, eating, finding has its own film: P327 counts "a separate animation for every single thing you can craft or discover". At first a joy, later a burden (P404, P419, N645), because it cannot be cut short and you can be hit meanwhile.
 - **Cannibals** run on all fours, jump between trees, limp, hold their wounds, lift the dead (P8, P255, P578).
 - **Trees** fall with weight, roll and crush.
-- **Film scenes** look worse than play: too fast, without weight, faces that do not fit the words, cut to black in the middle (P327, P362, P661, P790, N593, N691). About 45 negative and some good reviews name animations.
+- **Film scenes** look worse than play: too fast, without weight, faces that do not fit the words, cut to black in the middle (P327, P362, P661, P790, N593, N691). 52 of 1,000 negative and 33 of 998 positive reviews name animations (word list; films and hand movements together).
 - **Kelvin** speaks with gestures: nod, thumb up, shake of the head, confusion (News 2023-09-29).
 
 ## 7. Camera and effects
@@ -86,7 +86,7 @@ First person, moderate width (settings from 60 to 95 degrees in February 2023, P
 | Size | praised as small for what it shows (P353, P841) |
 | Faults seen | trees on screen turning up late, creatures passing through walls, moose through fences, floating pieces (P190, P232, P576, N162) |
 
-About 125 of 1,000 negative and 75 of 998 positive reviews complain of performance.
+12 of 113 negative and 6 of 100 positive reviews complain of performance in a hand count (09-12).
 
 ## 10. What looks dated or cheap already
 

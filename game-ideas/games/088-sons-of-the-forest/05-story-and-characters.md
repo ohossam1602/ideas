@@ -46,7 +46,7 @@ Sources disagree, and the disagreement is part of the problem. Most call him a s
 | Role | labour: wood, stone, fish, repairs |
 | Weakness | deaf, silent, never fights, forgets, sits in fires |
 | Why people remember him | he obeys with a full heart and the wrong tree. "I build a tree house, Kelvin gets wood and tears down my tree house. Very good." (P194) |
-| Love | about 230 of 998 positive reviews name him; "Kelvin is great, Kelvin is the best, we all love Kelvin" (P651) |
+| Love | 156 of 998 positive reviews name him, 72 of 1,000 negative ones; "Kelvin is great, Kelvin is the best, we all love Kelvin" (P651) |
 | Anger | gets stuck, comes back without result, loses days (P302, P866, N300) |
 
 The mix of use, innocence and damage is strong. Two warnings: many jokes call him a slave or mock his injury. For ours the helper should have a will, a wage or a reason of his own, so that the laugh is with him, not at him.
@@ -95,7 +95,7 @@ Without a word they are the best actors of the game: families, leaders, prayers,
 | Better than before since 1.0: P299, P314 | Notes only in English and as pictures: N584, P301, P464, P918 |
 | | The choice at the end is not understood: N350, P167 |
 
-My estimate from reading: about 430 of 1,000 negative and 170 of 998 positive reviews complain about story or ending. It is the largest single complaint. "was the story good? no. But honestly the open world survival aspect of this game is so good I don't even really care." (P693)
+In a hand count 44 of 113 negative reviews complain about story or ending, and 7 of 100 positive ones (see 09-1). It is the largest single complaint. "was the story good? no. But honestly the open world survival aspect of this game is so good I don't even really care." (P693)
 
 ## 7. Why it fails, and what to learn
 

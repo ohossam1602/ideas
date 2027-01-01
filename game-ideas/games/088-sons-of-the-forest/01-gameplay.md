@@ -37,7 +37,7 @@ You win by leaving the island with the helicopter. You can also stay and go on f
 - Building teaches by looking: when you hold a log, a dotted line or a ghost shows where it can go and the log jumps into place (P202, P233); the axe shows where it will cut.
 - New plants show a question mark until you eat them; then a green or a red sign stays for ever (P79).
 - **Not explained:** the free building rules (P573, N861), which place comes first (P870, P918), what the icons of the map mean (P573), what the three bars of a weapon mean (N332 has to explain it: speed, damage, block), gold plating and the last door (N444, N865). "Without the help of tutorials by the community, this game would be pretty much impossible to go through for the first time" (P870).
-- In my reading about 110 of 1,000 negative and about 40 of 998 positive reviews complain about missing guidance.
+- About one negative review in nine complains about missing guidance (13 of 113 in a hand count, see 09-10), and good ones say it too (59 of 998 name a guide, a wiki or the lack of hints).
 
 ## 4. The way of the story as a system
 
@@ -64,7 +64,7 @@ The story is a chain of keys. A short form (details of every place in 02-content
 - **Dirty and clean water** since 23 June 2023: standing water costs a little health unless boiled; rain collectors give clean water. Since 1.0 dirty water or bad food makes sick; clean water or medicine heals (News 2023-06-23, 2024-02-22).
 - **Comfort** since 26 May 2023: sleep outdoors gives less rest; clothes and soups raise comfort, comfort raises the gain. Better beds and couches help (News).
 - **Food that turns.** Fresh, then old, then rotten. Dry it on a rack to keep it. In EA rotten food could even be cooked well again (P69).
-- **How hard is it?** Not very. Players agree in both camps that the needs are soon a side matter, because tins, drinks and medicine lie everywhere and come back (N76, N85, P267, P346, P912). About 230 of 1,000 negative reviews name this (my estimate).
+- **How hard is it?** Not very. Players agree in both camps that the needs are soon a side matter, because tins, drinks and medicine lie everywhere and come back (N76, N85, P267, P346, P912). About one negative review in eleven complains of it (10 of 113 in a hand count, see 09-13).
 
 ### Sleep, time and seasons
 
@@ -136,7 +136,7 @@ Solar panels, wires, bulbs (6 April 2023), electric fences (20 July 2023), batte
 - **Electric:** stun gun and stun baton stop an enemy for a friend to finish (P313).
 - **Special cases:** demons burn when you hold up the cross, and shrink from the golden armour (P69, P447, P974).
 - **Armour** is the true life bar: without it common cannibals kill in two or three blows, mutants in one or two (P478, P571, P573).
-- **Stance of players:** in the good reviews the fight is "simple yet rewarding" (P320); in the bad ones it is clumsy and unfair: no answer when hit by several, blocked while knocked down (N102, N929, N938, P683, P625). About 190 of 1,000 negative reviews name it.
+- **Stance of players:** in the good reviews the fight is "simple yet rewarding" (P320); in the bad ones it is clumsy and unfair: no answer when hit by several, blocked while knocked down (N102, N929, N938, P683, P625). About one negative review in seven complains of the fighting (16 of 113 in a hand count, see 09-4).
 - **Hiding:** leaf armour hides you (P571), but another calls hiding useless (P69).
 
 ## 9. Death, capture, game over
@@ -243,7 +243,7 @@ They fill the silence without talking. "I never thought I would care so much abo
 - Enemies gain health with the number of players (News 2023-03-09).
 - Cutscenes play only for those near (N515, N521). Virginia's highest trust counts only for the host (P448, N86).
 - Faults: guests lost their characters or packs (P265, N349), connection trouble in October 2025 and January 2026 (about 35 reviews between N678 and N773), an easy trick to double things (P152, P869), strangers in public games who destroy or cheat (P316, P530, P958, N943).
-- **Mood.** That the game is a horror story when played alone and a comedy with friends is the most repeated thought of all positive reviews (P340, P574, P642, P679, P712, P804, P869, P887). About 380 of 998 positive reviews name playing together as a reason.
+- **Mood.** That the game is a horror story when played alone and a comedy with friends is the most repeated thought of all positive reviews (P340, P574, P642, P679, P712, P804, P869, P887). 381 of 998 positive reviews name friends or co-op (word list), 30 of 100 praise it in a hand count (08-2).
 
 ## 16. Modes and settings
 
@@ -258,7 +258,7 @@ They fill the silence without talking. "I never thought I would care so much abo
 
 Things that can be set in a custom game, as far as the sources name them: enemy health, damage and behaviour (P305, P403, P853); damage to buildings or none (P403); length of day (up to real time, P805) and of season (P405, P567); penalties for hunger, thirst and cold apart from the rest (P346); healing and stamina speed, two values (News 2024-06-20); animals, plants, cases refilling; reduced ammunition (20 July 2023); trees growing back; traps on players; stop of time in the bag; cheats for guests (31 August 2023). Most cannot be changed once the world is running (P573, P805). Many players call this one of the best sides of the game (P226, P305, P403, P593, N439).
 
-**Saving:** by hand at a bed, a tarp or a shelter; up to 30 names per player; copy kept when you write over (News 2023-03-23 to 2023-04-20). **No automatic saving**, which costs hours when it crashes (N233, N854; about 150 of 1,000 negative reviews speak of crashes or lost saves).
+**Saving:** by hand at a bed, a tarp or a shelter; up to 30 names per player; copy kept when you write over (News 2023-03-23 to 2023-04-20). **No automatic saving**, which costs hours when it crashes (N233, N854; faults, crashes and lost saves together stand in 26 of 113 negative reviews of a hand count, see 09-6).
 
 **Cheats:** typing `cheatstick` and pressing F1 opens a command line for everything, from endless logs to calling up animals (P98, P152, P447, P891). Many use it to have wood without work (P918), weaker players to get on (P730).
 

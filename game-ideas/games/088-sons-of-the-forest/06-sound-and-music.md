@@ -52,7 +52,7 @@ One slider rules all effects together, so a waterfall near the house cannot be m
 
 ## 6. What players say, counted
 
-About 70 of 998 positive reviews praise sound or radio, 10 to 15 negative ones complain of sound or missing music (my estimate). The word "music" or "radio" stands in 19 good and 10 bad reviews (keyword hits, English and some others).
+98 of 998 positive and 65 of 1,000 negative reviews name sound, music or radio (word list, see 12). In the good ones it is nearly always praise; in the bad ones I noted 10 to 15 complaints about a sound or about missing music (rough).
 
 ## 7. For a new game
 

@@ -76,7 +76,7 @@ Those who want need can have it: custom games with few finds, no refilling and r
 
 | Fair | Unfair |
 |---|---|
-| Much game for 30 dollars: P287, P593, P295 | Too little for the price: about 70 of 1,000 negative reviews name the price (my estimate), most of them in the first months |
+| Much game for 30 dollars: P287, P593, P295 | Too little for the price: 8 of 113 negative reviews in a hand count complain of the price (09-15) |
 | A year of steady patches, 15 numbered ones and then 1.0: P161, P255, P486 | Sold unfinished in February 2023: N28, N46, P633 "dumpster fire" |
 | No extra payments: P278, P898 | After 1.0 only few additions, then the next game: N406, N582, P867 |
 | Often on sale: P506, P730 | Bought one day before a sale and no money back: P963 |
