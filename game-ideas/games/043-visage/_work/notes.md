@@ -542,3 +542,5 @@ State 2027-01-02, after check 3 and its repair.
 - The "how often" figures are one reader's judgement of hits in their place, not of each whole review; they are lower limits. Not counted among the fans: boredom, slowness, sanity, story, deaths, price, darkness, repeated tricks. Not counted at all: 08-14.
 - 09-9 (price): counted by the checker of round 3, not again in the repair; that checker's word list is not kept.
 - Lucy's chapter: no review gives a length for it by name. N460 and P761 (about 3 hours for one chapter) do not say which chapter.
+
+Final state 2027-01-01: check 3 (checks/043-3.md) PASS, its rows and the small things are in, the figures of 08 and 09 counted again; check 4 (checks/043-4.md, only these changes) PASS, its six rows are in. Done.

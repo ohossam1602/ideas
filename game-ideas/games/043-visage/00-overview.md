@@ -89,7 +89,7 @@ Pattern: the press agrees on the fear (all) and on clumsy handling (almost all).
 - **Fear without a trigger.** Things happen at random and most are harmless: a door closes, a bulb bursts, the radio starts. Players are afraid for hours although a ghost was there for minutes (P205: ghost present 5 minutes out of 3.6 hours).
 - **Light is your life bar.** You switch on lights not to see but to stay alive.
 - **Each chapter has its own kind of fear:** Lucy = being hunted by a ghost child; Dolores = puzzles in a sick mind; Rakan = pursuit in a hospital; tapes = strange short films you walk through.
-- **It finished what others gave up.** It grew out of the cancelled "P.T." of 2014. The better-known rival Allison Road was cancelled in June 2016; its creator wanted to go on alone, but the last look in the Wiki article (2019) found no news since (Wiki). A tiny team got through by staying inside one house.
+- **It finished what others gave up.** It grew out of the cancelled "P.T." of 2014. The better-known rival Allison Road was cancelled in June 2016; its creator wanted to go on alone, but by July 2025 there was no news, and the project counts as dead (Wiki). A tiny team got through by staying inside one house.
 
 ## The loops
 

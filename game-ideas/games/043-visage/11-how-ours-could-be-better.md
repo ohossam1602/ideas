@@ -2,7 +2,7 @@
 
 How to read this: "08-3" means point 3 in `08-what-players-liked.md`, "09-1" point 1 in `09-what-players-disliked.md`. All numbers for our own game (minutes, metres, counts) are **our proposals**, to be tested. Nothing here takes over names, figures, rooms, texts or riddles of Visage.
 
-**The task in one sentence:** keep the house (praised by 26% of the happy players) and the dread (47%), and remove the lostness that 49% of the unhappy players complain about.
+**The task in one sentence:** keep the house (26% of the happy players praise house or graphics) and the dread (47%), and remove the lostness that 49% of the unhappy players complain about.
 
 ## Keep as an idea
 

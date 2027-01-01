@@ -3,7 +3,7 @@
 ## Basis
 
 - **Players:** 995 negative Steam reviews (English 510, Chinese 95, Russian 88, German 84, Korean 50, Japanese 31, Turkish 27, French 26 and others) from ten periods, October 2018 to December 2026 (the most helpful ones of each period, not a random sample). Every text was read to its end (how: see `08-what-players-liked.md`). Also counted: complaints inside the 997 positive reviews, because fans are the fairest critics.
-- **Counts** were made again on 2027-01-02 over the whole texts: a wide word list in up to twelve languages for each point, then every hit read in its place, doubtful ones in all their places; the 116 negative reviews that no list caught were looked at too (their first 300 characters). Only hits that really say it count. So the figures are one reader's judgement and lower limits. Word lists: `12-sources.md`, section 12; the review numbers behind each figure: `_work/notes.md`. One review can name several points.
+- **Counts** were made again on 2027-01-02 over the whole texts: a wide word list in up to twelve languages for each point, then every hit read in its place, doubtful ones in all their places; 116 negative reviews that still stood under no point were looked at too (their first 300 characters). Only hits that really say it count. So the figures are one reader's judgement and lower limits. Word lists: `12-sources.md`, section 12; the review numbers behind each figure: `_work/notes.md`. One review can name several points.
 - 197 of the negative reviews were written in Early Access; 90 were refunded, at 1.3 hours in the middle.
 - N numbers = negative, P numbers = positive reviews.
 
@@ -121,7 +121,7 @@
 
 ### 14. Promises and silence
 **What:** virtual reality for backers never came (a test mode in Early Access was taken out again, N368); first planned for January 2017, finished October 2020; long silences; no patch since January 2021.
-**How often:** 54 of 995 (5%): 20 of the first 110 negative reviews, 18 more up to October 2020, 16 later. 8 in all name the missing virtual reality (the last one N559). The missing repairs are named until today.
+**How often:** 54 of 995 (5%): 20 of the first 110 negative reviews, 18 more up to October 2020, 16 later. 8 of them name the missing virtual reality (the last one N559); one more regrets it in passing (N551). The missing repairs are named until today.
 **Why:** people paid ahead, as backers or in Early Access, for things that did not come (N368), and faults that block the start are still reported years later (N983).
 **Quotes:** "The game has not received any bug fixes for years now." (N983)
 **For a new game:** promise only what already runs. Keep one person for fixes a year after release.
