@@ -34,7 +34,7 @@ Players on light: sun through branches makes them stop to take pictures (P231, P
 - **Bodies** of cannibals are thin, painted white with red, bones as stripes; rank by mask and by size. Gold stands for the first rank: 006.
 - **Mutants** are human parts in the wrong place: a mouth of fingers (008), two bodies grown together, a long body with two heads, legs without a body (P747, P305). No horns, no claws needed.
 - **Bunkers** (not pictured): a supermarket, flats, a bar, a gym, a spa, a cinema, all in clean expensive taste with blood on it (P295, News). The clash of luxury and decay is their idea.
-- **The other world** (not pictured): inside the cube a golden city, storm light, a great shape (N546, N507, P932).
+- **The other world** (not pictured): inside the cube a golden city, storm light, a great shape (N546, N507, P932). In one cave lies a golden thing like a spaceship (N564; 02-content.md, section 4).
 
 ## 4. Level of detail
 

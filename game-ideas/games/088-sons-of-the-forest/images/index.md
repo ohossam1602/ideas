@@ -4,7 +4,7 @@ For study only: never use these in a game, a shop page or anything public.
 
 Fewer than 50 because only 11 candidates were collected: the pictures of the Steam store page. The network settings of this computer refuse every other site, so press shots, wikis and option menus could not be fetched. All 11 were looked at in light copies, small figures enlarged, and all 11 are kept. None shows nudity: the cannibals in 006, 007 and 011 are painted, armoured or wear a cloth round the hips; the bather in 001 wears a dark swimsuit and is only a speck in the picture. The store page itself warns of "occasional nudity" in the game (Steam store page, read 2026-12-25); no such picture is kept.
 
-Not pictured, and therefore only described in words from the sources elsewhere: Kelvin and Virginia close up, the snow and the autumn, the bunkers and laboratories, the 3D printer, the golf cart, the electric unicycle, the hang glider and the rafts, the golden armour, the survival book, the GPS map, free log building in progress, the golden city and the cube, the final boss, every menu and option page.
+Not pictured, and therefore only described in words from the sources elsewhere: Kelvin and Virginia close up, the snow and the autumn, the bunkers and laboratories, the 3D printer, the golf cart, the electric unicycle, the hang glider and the rafts, the golden armour, the survival book, the GPS map, free log building in progress, the golden city and the cube, the golden ship in a cave, the final boss, every menu and option page.
 
 All pictures are store pictures by the maker. None shows any on-screen element.
 
