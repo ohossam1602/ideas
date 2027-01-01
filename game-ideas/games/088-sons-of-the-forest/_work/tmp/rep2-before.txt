@@ -1,0 +1,13 @@
+ff8a287dae926c1ac8a82675567d1372  00-overview.md
+c7caf8fa1665f5a53b12c7c69bd15c47  01-gameplay.md
+83ba52ecb3b6b19f2f2eb03cd251d62b  02-content.md
+7d0302c7f20e38c12da65a6e6144d177  03-progression-and-economy.md
+a97befe1547be6d58811ce894493bb30  04-art-and-look.md
+11196beba5d79ff336da2f6b63699399  05-story-and-characters.md
+1332d92637a5d88d5054e880c59343e9  06-sound-and-music.md
+b2aebfc0c0f9637c73aecb51ef63519f  07-controls-and-interface.md
+9945c7f867f269c72475bafef8557d89  08-what-players-liked.md
+022ff3eb9faf4ecf4a60a9cebfb3c495  09-what-players-disliked.md
+5310e9922e503c6fbc6a75c4a8fae9be  10-similar-games.md
+9956e7869c184308bae03024940a88dc  11-how-ours-could-be-better.md
+7ee1600f0f491c4fe167396ff76d558a  12-sources.md

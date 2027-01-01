@@ -2,7 +2,7 @@
 
 ## State
 - Started 2027-01-01/02. Claim checked: claims/088.md names us. All sources in _work read whole; all 1,000 negative and 998 positive reviews read.
-- Written: files 00 to 12, images/index.md (11 pictures). First repair done 2027-01-02; next: second check.
+- Written: files 00 to 12, images/index.md (11 pictures). First repair, second check and second repair done 2027-01-02; next: third check.
 
 ## Problems and blockers
 - news.md keeps only the first ~3,500 characters of each long patch note: the texts of v1.0 (22 Feb 2024), all patches 01-15 and the raft patch (15 Jan 2025) are cut off. v1.0 breaks off at "Added 4 new findable bluepri". Balance, improvement and fix lists of v1.0 are therefore missing.
@@ -16,6 +16,9 @@
 - The checker was wrong in one point: the hero's name does fall once in the reviews ("Jack", P490, English).
 - Still open because no page can be opened here: order and places of the key cards; places of binoculars, night vision goggles, can opener, flares; whether places told only in Early Access (marked "EA" in 02) still hold; what the maintenance bunkers hold; number of films and blueprints; the lists of balance changes of version 1.0. Best pages for another computer stand in 12-sources.md, "Seen only as search result".
 - Three more searches were made for the repair (14 in all): titles only, no new fact except that guides exist.
+- Second repair (2027-01-02, after checks/088-2.md): all 5 gaps, 9 rows of corrections and the small things worked through (script _work/tmp/edr2*.py). No page opened, no search made.
+- Sources that disagree, both sides given in the manual: whether all goals stand on the GPS at once (N444, P334, N946) or most only near you (P573, N284, N321, P279); whether golf carts run empty (N836 yes; P277, N242, N801 no); when the first attack comes.
+- Still not found in the second repair: the exact list for the plating station, where the display of visibility stands, which key crouches (only a guess), which cave or bunker holds the recipe of the plating station.
 - Scripts of the repair: _work/tmp/rv.py (prints and searches full review texts: full, ctx, find, late), ed*.py (the replacements made).
 
 ## Facts from Steam (store.md, read 2026-12-25)

@@ -10,12 +10,14 @@ Notes and coins lie about as loot. Paper money only feeds the fire (News 2023-03
 |---|---|---|
 | Things you own | found at fixed places | everything: a rope gun or a shovel opens more than any skill |
 | Places you can enter | key cards, armour, tools | the spine of the story |
-| The body | strength up to 100 through work and fights | small; P866 says you forget it is there, because you still carry two logs |
+| The body | strength up to 100 (N435) through work and fights | small; P866 says you forget it is there, because you still carry two logs |
 | What you have built | wood, stone, blueprints | only as much as you care for it |
 
 P320 names this as a virtue: the game is "not a grind for materials, not a perk chase".
 
 ## 2. What comes when
+
+The order holds for all versions. What rests on P34, P100 and N27 alone is the Early Access state; the marks in 02-content.md show which finds were told again after 1.0.
 
 | Time of play (typical, normal mode) | What you have | Source |
 |---|---|---|
@@ -26,7 +28,7 @@ P320 names this as a virtue: the game is "not a grind for materials, not a perk 
 | 25 to 40 hours | last cave, final fight, choice | P292, P321 |
 | afterwards | gold on all weapons, artefact, hard creatures, blueprints, notes, building | P295, P448 |
 
-Since all finds have fixed places, a player who looks them up is through in 4 to 9 hours (P216, P723), and one who finds them in the wrong order walks for hours with nothing (N691, P414).
+Nearly all finds have fixed places (updates moved some: P216, P694; see the marks in 02), so a player who looks them up is through in 4 to 9 hours (P216, P723), and one who finds them in the wrong order walks for hours with nothing (N691, P414).
 
 ## 3. The curve of danger
 
@@ -50,7 +52,7 @@ What pushes back: more and better armed cannibals with the days, mutants above g
 | Rope, duct tape | the true bottleneck early | N170, P549, P694 |
 | Rounds | found only; too few for some (P214, P326), far too many for others (N300, N435) | |
 | Batteries, circuit boards | short in some phases | N170 |
-| Solafite | in late caves | P295 |
+| Solafite | in many caves, since 1.0 also in the open on the snow mountain | P295, News 2024-02-22 |
 
 Those who want need can have it: custom games with few finds, no refilling and reduced ammunition, or hard survival (P912, N783). Players who start on normal do not know this and judge the game by normal. That is a lesson of its own: the best version of this game hides behind a menu (N257, N372, N439).
 
@@ -68,7 +70,7 @@ Those who want need can have it: custom games with few finds, no refilling and r
 | Price | 29.99 USD; 8.09 USD in December 2026 (Steam store page, 2026-12-25); players paid 8.99 USD (N912), about 9 EUR (P625) in sales |
 | Early Access price | the same order: 25 GBP in October 2023 (P146); the price did not rise at 1.0 as far as the sources show (P295 pays 29 EUR in April 2024) |
 | Add-ons, passes, ads, paid skins | none found |
-| Sales | 2 million in 24 hours (title only, pcgamer.com and others, WebSearch 2027-01-02) |
+| Sales | over 2 million in 24 hours (Wikipedia, read 2026-12-29, second-hand text; also titles of pcgamer.com and others) |
 | Series | the next game, Forest 3, was announced in December 2025 (title only, gematsu.com) |
 | Reviews over time | 82 % good in the first month, 88 to 92 % since 2024 (Steam review history) |
 

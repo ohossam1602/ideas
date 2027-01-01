@@ -20,14 +20,14 @@ You win by leaving the island with the helicopter. You can also stay and go on f
 
 ## 2. The first fifteen minutes, step by step
 
-1. **In the helicopter.** You sit among armed comrades, the hero's arm shows a tattoo about fighting demons (P301, N507). A laptop shows the missing family: Edward, Barbara and Virginia Puffton (P366, P301). One comrade says the island is uninhabited (P366). The scene can be skipped; the skip sign was made clearer on 28 February 2023 (News).
+1. **In the helicopter.** You sit among armed comrades, the hero's arm shows a tattoo about fighting demons (P301, N507). A laptop shows the missing family: Edward, Barbara and Virginia Puffton (P366, P301). One comrade says the island is uninhabited (P366). The scene can be skipped (with S, says P29, February 2023); the skip sign was made clearer on 28 February 2023 (News).
 2. **Shot down.** The machine is hit and falls. You hang in the straps in a tree, the pilot climbs, falls and dies, you cut yourself loose, and somebody knocks you out with the butt of a gun (P128, P202 as a joke, N42, N58). Version 1.0 added more openings and new speech (P261, News 2024-02-22).
 3. **Waking up** in one of three places: forest, snowy mountain or beach (P301, P34). Beside you: your pack, the emergency kit with GPS, a tactical axe, a knife, a lighter (N42, P267, P301).
 4. **Kelvin** sits among the wreckage, blood at his ears. If you help him he stands up. He hears nothing and does not speak; the crash has also hurt his brain, which you learn only at the end (P302, see 05). You write orders on a pad; he nods (P295, P301, N58).
 5. **The book.** A survival guide with drawings shows what can be built. The first lessons are only: open the pack, open the book, look at the map, make a spear, lay out a tarp (P332).
-6. **The GPS** blinks: three purple marks for lost teammates, green marks for supplies or graves, cave signs when you come near (P34, N59, N710).
+6. **The GPS** blinks: three purple marks for lost teammates, green marks for supplies or graves, white arches for caves (P34, N59, N710). Caves are on it from the start, most other signs show only when you come near: the rule stands in section 4.
 7. **First shelter.** Tarp on the ground, a stick to hold up one corner: a place to sleep and save, two things needed, can be taken along again (P573, P668). First fire from broken sticks (Steam store page).
-8. **First visitor.** A single cannibal looks from behind a rock, comes nearer, goes away again (P133, P201, 005-watcher-on-a-boulder.jpg). On normal the first real attack comes after three or four days (N325, P780).
+8. **First visitor.** A single cannibal looks from behind a rock, comes nearer, goes away again (P133, P201, 005-watcher-on-a-boulder.jpg). When the first real attack comes differs from game to game: from the first minutes to several days (the reports stand in section 10, "Raids").
 
 **What good first hours look like according to players** (P34, P694): go to the boat off the west shore for the pistol, to the hanging body for the flashlight, make a bow from a stick, tape and rope, shoot gulls for feathers, hit heads with arrows, burn dead cannibals and take the bones for bone armour. Those who wake on the mountain find a small cave with supplies above (P34, February 2023) and a river leading down to good building ground, with more stores on the way (P694, October 2025).
 
@@ -46,9 +46,11 @@ The story is a chain of keys. A short form (details of every place in 02-content
 `rebreather + rope gun → shovel → dug-up hatches and graves → first key card → food bunker → two more key cards → golden armour → recipe of the plating station → back outside: build, plate, hold out → last cave`
 
 - **The three key cards** are called maintenance, guest and VIP (P87, P891). Only the first step is told: a card from a dug-up place near a green mark opens the underground supermarket (P100). Which name the first one bears, and whether guest or VIP comes next: not found.
-- **The walk back** is new since 1.0: the recipe lies at the end of a cave or bunker, the station can only be built after going all the way out (N906), and a horde comes while you use it (N318, P972).
-
-- At the start only caves and the first marks are on the GPS. Since 20 April 2023 bunkers are hidden until you read a laptop, a note or a dead man's locator (News).
+- **The walk back** is new since 1.0. The last door lies *inside* the last place: you reach it, must go out again, build the station outside and come in a second time (N284, March 2024). The recipe lies at the end of that cave or bunker (N906, August 2026). Timmy stands before the big door and thinks about the key for as many days as you stay away (N377, July 2024); of the horde that comes while you use the station he says nothing (N318, June 2024).
+- **What the plating costs:** bones, ore and other pieces of armour that you must craft first (N946, November 2026). N673 (October 2025), who doesn't name the station, speaks of a "monotonous item collection checklist" that takes longer still alone, because of the carrying limits. The exact list: not found.
+- **How the siege works:** you guard a thing, not yourself. The station can be destroyed when it is attacked (News 2023-10-19), and since 18 April 2024 the attackers go for it instead of for you (News). Traps can help (P972). Put the armour on outside: put on inside, it shows faults (N318).
+- **The rule of the map signs:** caves are on the GPS from the start (P573, April 2025; N836, June 2026, who remembers only them), and so are the three purple marks of the lost teammates (N710, November 2025). Nearly every other sign, also a locator you placed yourself, shows only while you are inside a certain circle round it (N284, March 2024; N321, June 2024; P573). So a mark seen once can be hard to find again (N321). **The other side:** some feel that every goal stands there at once (N444, December 2024; P334, June 2024; N946, November 2026); P279 (March 2024) says both, all places are marked and the small ones are drawn in when you come near.
+- Since 20 April 2023 bunkers are hidden until you read a laptop, a note or a dead man's locator (News).
 - Since 1.0 dead soldiers with a GPS locator, smoke over villages, red flares of dying soldiers and dug-up earth lead the eye to places (News 2024-02-22). Players like the smoke, but find the soldiers odd: they die in the moment you come, every time (P174, P273, N584).
 - Since 1.0 the last door also needs the armour strengthened with the mineral Solafite (N444, P295, News 2024-02-22 "will now require additional steps to open").
 
@@ -73,7 +75,7 @@ The story is a chain of keys. A short form (details of every place in 02-content
 - **Food that turns.** Fresh, then old, then rotten. Dry it on a rack to keep it. In EA rotten food could even be cooked well again (P69).
 - **How hard is it?** Disputed, and it hangs on mode and date.
   - **Easy** is what most say who speak of it, in both camps: tins, drinks and medicine lie everywhere and come back, so the needs are soon a side matter (N76, N85, P267, P346, P912). About one negative review in eleven complains of it (10 of 113 in a hand count, see 09-13).
-  - **Hard**, say others: "there's precious little food to find around" (N195, November 2023); "I constantly struggle to find food, clean water, and rest" (N693, October 2025, about 40 hours); food hard to find early (N143, August 2023); supplies short at the start (P132, September 2023); food scarce on normal (P118 and P434, two texts so alike that they count as one voice); "The game is low on resources" (N383, August 2024); the bars empty "extraordinarily quickly" (N299, April 2024).
+  - **Hard**, say others: "there's precious little food to find around" (N195, November 2023); "I constantly struggle to find food, clean water, and rest" (N693, October 2025, about 40 hours); food hard to find early (N143, August 2023); supplies short at the start (P132, September 2023); food scarce on normal (P118 and P434, two texts so alike that they count as one voice); "The game is low on resources" (N383, August 2024); the bars empty "extraordinarily quickly" (N299, April 2024, who still calls it "quite an easy game overall").
   - **Version 1.0 made it harder** for N247 (March 2024), who had played peaceful, custom and normal before: it "will make getting supplies very difficult, and weapons and tools hard to get", at least in normal mode. The makers had written of new values for food and drink on 6 December 2023 (News); the balance list of 1.0 itself is cut off in the saved news.
 
 ### Sleep, time and seasons
@@ -97,9 +99,9 @@ The ice is the best single idea of the seasons: "A river that used to be a safe 
 - **The quick bag.** Hold the key for the bag and the pack hangs before you with the things you tied to it; faster in a fight (P28, P844). Things are tied on by laying them on the mat together with the pack.
 - **Number keys** 0 to 9 for ten things since 28 February 2023 (News). Not on a controller (N540, N784).
 - **Limits are per kind**, not by weight: for example 20 sticks, 5 ropes, 6 medicines (5 in P661), 3 fish, 5 deer hides, 6 bottles, 3 C4, 10 grenades, 3 turtle shells, 16 bones, leaves nearly without end (P38, P174, P300, P362, P661, News 2023-09-29 and 2024-03-13). Players find it silly that a man with ten weapons and a glider carries three fish (P661, N67, P936).
-- **Does the world refill?** Yes: cases fill again when you load the save, unless you switch it off (N49, P492, P464). This makes the game safe for beginners and dull for others.
+- **Does the world refill?** Yes: cases fill again when you load the save, unless you switch it off (N49, P492, P464); goods on shelves and some chests come back even then (N170, November 2023; N445, December 2024). This makes the game safe for beginners and dull for others.
 - **3D printers** stand in some hatches and bunkers; filled with resin they make things no stick can (list in 02-content.md).
-- **Gold plating** since 29 September 2023: mine Solafite with the pick axe in caves, build a plating station from a found recipe (N906: it lies at the end of a cave or bunker, so you walk all the way out first), lay a weapon or armour in it, switch it on, and hold out while mutants come in waves (News; N815 and P972 praise this fight). The thing turns gold and stronger. Players like the strength, not the look (P742).
+- **Gold plating** since 29 September 2023: mine Solafite with the pick axe in caves, build a plating station from a found recipe (N906: it lies at the end of a cave or bunker, so you walk all the way out first), lay a weapon or armour in it, switch it on, and guard it while mutants come in waves, which go for the station and can destroy it (News 2023-09-29, 2023-10-19, 2024-04-18; costs and siege: section 4; N815 and P972 praise this fight). The thing turns gold and stronger. Players like the strength, not the look (P742).
 
 ## 7. Building
 
@@ -147,13 +149,14 @@ Solar panels, wires, bulbs (6 April 2023), electric fences (20 July 2023), batte
 - **Special cases:** demons burn when you hold up the cross, and shrink from the golden armour (P69, P447, P974).
 - **Armour** is the true life bar: without it common cannibals kill in two or three blows, mutants in one or two (P478, P571, P573).
 - **Stance of players:** in the good reviews the fight is "simple yet rewarding" (P320); in the bad ones it is clumsy and unfair: no answer when hit by several, blocked while knocked down (N102, N929, N938, P683, P625). About one negative review in seven complains of the fighting (16 of 113 in a hand count, see 09-4).
-- **Hiding:** leaf armour hides you (P571), but another calls hiding useless (P69).
+- **Charges and special moves:** N622 (July 2025) finds that enemies cannot be hurt during them; arrows and spears went right through. This may explain the spears without effect in 09-4 (guess).
+- **Hiding:** a display tells in per cent how visible you are (N775, January 2026). Only P571 (April 2025) praises the leaf armour for it. Three say that hiding does little or nothing: enemies spot you "even if youre crouched in a bush" (P69, February 2023); it "does nothing its just a visual thing" (N493, January 2025); and N775 crouched in a bush at night, read "0% Visibility", and the enemies came all the same.
 
 ## 9. Death, capture, game over
 
 | Case | What happens |
 |---|---|
-| Alone, first time down | Screen goes dark. You wake tied and hanging at a cannibal camp or lying in a cave, near where you fell. You cut the rope, take your pack, which lies close by, and run (P34, P300, P576) |
+| Alone, first time down | Screen goes dark. You wake tied and hanging at a cannibal camp or lying in a cave, near where you fell. You cut the rope (hold E for some seconds, N836), take your pack, which lies close by, and run (P34, P300, P576) |
 | Alone, down again too soon | final: load the last save (N233, N853, P300, P332). **How long the danger lasts is never shown, and players disagree:** a short time (P300, April 2024); "an unwritten cooldown on deaths that can be several real-life hours" (N853, 2026); N559 and N645 (2025) met it as any second death |
 | Alone, a way round it | P190 (from November 2023 on): open the solo game as a multiplayer game for friends only. Then you come back as often as you like; the price is that time no longer stops while the bag is open |
 | With friends, down | friends can lift you up for a while; otherwise you come back near your pack without loss (P292, P918, N559); since January 2025 also in water |
@@ -182,7 +185,7 @@ They sit, drink from troughs, eat dead deer, dance to a radio, wrestle each othe
 
 | Topic | What players measured or news says |
 |---|---|
-| First one | after three to four days on normal (N325, P780) |
+| First one | **differs from game to game: from the first minutes to several days.** Late: after three to four days on normal (N325, June 2024), after about three (P780, February 2026); N372 (July 2024, normal) had one or two hours of play. Early: within ten minutes (N303, April 2024), on days one and two (N367, July 2024), seven at the tent on day one (N99, July 2023), "almost immediately" (N504, January 2025), very soon on the first day (N460, January 2025), no peace from the first day (P661, September 2025). N162 (October 2023) says it outright: in some games you wait for weeks, in others the biggest enemies stand at the door after the first night |
 | Rhythm | about every three days (P214); once or twice a day about 14:00, four to eight men, and two or three times in a season about 23:00 mutants (P216); in June 2023 one saw groups of 20 every half to full hour (N93) |
 | Growth | with the days lived and the caves and bunkers opened they wear better armour: leaves, bones, creepy, gold (P661, P932) |
 | The rule since 20 July 2023 | the more you have killed, the fewer come; the number grows again with the days (News) |
@@ -209,8 +212,8 @@ Deer and moose flee, rest when hurt, and an angry moose kicks. It can throw you 
 
 | Way | Strength | Weakness |
 |---|---|---|
-| Walking | everywhere | the island is four times as large as the first one (makers' number repeated by P162, P255); P225 needed half an hour for some ways |
-| Golf cart (23 June 2023) | four seats, own radio and GPS screen since 1.0, sun panel, climbs nearly upright walls, runs down everything, no damage in falls (P513, P573, P640) | gets stuck between trees, must be pushed; some fall out by a fault (P152) |
+| Walking | everywhere | the island is four times as large as the first one (makers' number repeated by P162, P255); P225 needed half an hour for some ways at release, before there were vehicles |
+| Golf cart (23 June 2023) | four seats, own radio and GPS screen since 1.0, sun panel, climbs nearly upright walls, runs down everything, no damage in falls (P513, P573, P640) | gets stuck between trees, must be pushed; some fall out by a fault (P152). Does it run empty? N836 (June 2026) says yes, and the morning sun fills it again; P277, N242 and N801 never ran out |
 | Knight V, an electric unicycle° | fast, carries you over paths and beaches | every pebble throws you off (P300, P648); cannot be packed (P174, P512) |
 | Hang glider | best of all: from any slope to nearly everywhere; pitch down then up gives height again (P302, P454, P537, P623) | since 1.0 can be folded away; before, it lay where you left it |
 | Sled, or the printed sled | down snow slopes, fast and funny (P255, P957) | only down |
@@ -267,7 +270,7 @@ They fill the silence without talking. "I never thought I would care so much abo
 | Creative | everything at hand, no wait for building films; opens after the story is finished | 22 February 2024 |
 | Custom | see below | launch, widened since |
 
-Things that can be set in a custom game, as far as the sources name them: enemy health, damage and behaviour (P305, P403, P853); damage to buildings or none (P403); length of day (up to real time, P805) and of season (P405, P567); penalties for hunger, thirst and cold apart from the rest (P346); healing and stamina speed, two values (News 2024-06-20); animals, plants, cases refilling; reduced ammunition (20 July 2023); trees growing back; traps on players; stop of time in the bag; cheats for guests (31 August 2023). Most cannot be changed once the world is running (P573, P805). Many players call this one of the best sides of the game (P226, P305, P403, P593, N439).
+Things that can be set in a custom game, as far as the sources name them: enemy health, damage and behaviour (P305, P403, P853); damage to buildings or none (P403); length of day (up to real time, P805) and of season (P405, P567); penalties for hunger, thirst and cold apart from the rest (P346); healing and stamina speed, two values (News 2024-06-20); animals, plants, cases refilling (not goods on shelves and some chests, N170, N445); reduced ammunition (20 July 2023); trees growing back; traps on players; stop of time in the bag; cheats for guests (31 August 2023). Most cannot be changed once the world is running (P573, P805). Many players call this one of the best sides of the game (P226, P305, P403, P593, N439).
 
 **Saving:** by hand at a bed, a tarp or a shelter; up to 30 names per player; copy kept when you write over (News 2023-03-23 to 2023-04-20). **No automatic saving** in the normal game (on servers the word of players differs: N892 is thrown out whenever "the server autosaves", N918 found none at all), which costs hours when it crashes (N233, N854; faults, crashes and lost saves together stand in 26 of 113 negative reviews of a hand count, see 09-6).
 
@@ -289,4 +292,4 @@ Things that can be set in a custom game, as far as the sources name them: enemy 
 | Satisfaction | the shy one comes and sits down | P846 (translated) |
 | Calm | rain on the cabin, autumn light | P888, P914 |
 
-What breaks the tension: too many guns too early (N645, P305, P725), the map that shows all (P279, N63), and that after the first winter nothing new presses (P214).
+What breaks the tension: too many guns too early (N645, P305, P725), the map that gives the goals or draws them in as soon as one is near (P279, N63), and that after the first winter nothing new presses (P214).

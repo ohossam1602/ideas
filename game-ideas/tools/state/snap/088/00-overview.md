@@ -24,8 +24,8 @@ How to read this manual: N and a number means a negative Steam review, P and a n
 | Length | story alone 4 to 15 hours if you know or look up the way (P216, P723: 9 h, N27), 25 to 40 hours for most groups (P277: 25 h for six, P292: 35 h for two, P321: 40 h for three), 50 to 100 hours for all achievements (P448, P867, P882) | reviews |
 | Achievements | 32, of which the saved page shows three: all found-footage films 33.1 %, all blueprints 2.9 %, all notes 0.8 % | Steam achievements page, 2026-12-25 |
 | Size on disk | 20 GB asked for; a player measured about 14 GB (P353) | Steam store page, P353 |
-| Sales | 2 million copies in the first 24 hours (title only: pcgamer.com, videogameschronicle.com, gamedeveloper.com). No newer number found | WebSearch 2027-01-02 |
-| Players at once | about 400,000 in February 2023 and a little over 40,000 at version 1.0, both said by one player (P272) | review, not proven elsewhere |
+| Sales | over 2 million copies in the first 24 hours (Wikipedia, read 2026-12-29 as a second-hand text, see 12; also in the titles of pcgamer.com, videogameschronicle.com, gamedeveloper.com). No newer number found | as named |
+| Players at once | over 250,000 on the first day (Wikipedia, read 2026-12-29 as a second-hand text). One player remembers more: over 400,000 in the first time, then about 10,000, and again over 40,000 at version 1.0 (P272, March 2024) | as named; the two do not fit together, and no source settles it |
 
 ## Scores
 
@@ -37,7 +37,10 @@ How to read this manual: N and a number means a negative Steam review, P and a n
 | Steam, November 2023 (sale and award season) | 96 % of 16,639 | review history |
 | Steam, month of version 1.0 (February 2024) | 88 % | review history |
 | Steam, 2025 and 2026 | 88 to 92 % each month | review history |
-| Press | Scores could not be opened. Seen only as titles: gamesradar.com "A great horror game and survival experience that balances terror with player freedom"; shacknews.com "Maybe camp somewhere else"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest" (all title only) | WebSearch 2027-01-02 |
+| Press, Metacritic | 86 | Wikipedia, read 2026-12-29 (second-hand text, see 12) |
+| Press, OpenCritic | 78, "Strong", 86 % of 12 critics | OpenCritic, read 2026-12-29 (second-hand text) |
+| Single papers | Try Hard Guides 10; IGN 8, and 9 for version 1.0; GamingBolt 8; ZdobywcyGier 8; GameLuster 7; Shacknews 6; GamesRadar+ 4.5 of 5 | the same two pages. What each praised and blamed: 08 and 09, "Press" |
+| Titles only | gamesradar.com "A great horror game and survival experience that balances terror with player freedom"; shacknews.com "Maybe camp somewhere else"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest" | WebSearch 2027-01-02 |
 
 ## The game in five sentences
 

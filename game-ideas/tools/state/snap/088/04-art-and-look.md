@@ -91,7 +91,7 @@ First person, moderate width (settings from 60 to 95 degrees in February 2023, P
 ## 10. What looks dated or cheap already
 
 - Film scenes and faces (see 6).
-- Gun handling: weak kick, thin sound, sights that cover the view (P182, P283, P295, N299).
+- Gun handling: weak kick, thin sound, sights that cover the view (P182, P283, P295, N299). The press says it too: ZdobywcyGier blames "poor optimization and a poor ranged weapon model" (OpenCritic, read 2026-12-29, second-hand text).
 - Caves made of the same rock and the same corpses (N298, N658, P623).
 - Water struck with an axe splashes even when frozen (P255).
 - Gold as flat paint over every weapon (P742).

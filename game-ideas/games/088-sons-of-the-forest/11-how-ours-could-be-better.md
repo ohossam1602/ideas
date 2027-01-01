@@ -30,7 +30,7 @@ Nothing here is to be copied: no names, no island of a rich family, no deaf comr
 | Bottles of spirits as weapon and joke | not for ours | lamp oil, resin |
 | Statues of body parts to frighten | not for ours | wind harps, mirrors, drums, scarecrows |
 | Boxes that fill again at each load | kills need and wish to hunt (09-13) | what is taken is gone; the season brings new things to other places |
-| A GPS with every goal marked from the first minute | kills wonder (09-3, 09-16) | a map that grows with what you have seen |
+| A GPS that gives the caves from the first minute and shows the rest only inside a hidden circle | kills wonder (09-3, 09-16), and a mark seen once is hard to find again (09-10) | a map that grows with what you have seen and keeps it |
 | Story as pictures of letters in one language | half the world is shut out (09-1, 09-17) | rooms and things that tell; the little text there is translated |
 | Key items in a hidden fixed order | hours of vain walking (09-10) | two ways into every place |
 | Vehicles that mow down camps | ends the fear for good (08-10, 09-16) | a boat, a sledge, a rope way: quiet, earned, harmless |
@@ -60,7 +60,7 @@ Each important tool lies in two places, and each closed place can be entered in 
 An enemy who is hit answers each time: stumbles, drops something, limps, retreats. No enemy strikes while it is being struck. Nobody can hold the player in a chain of blows: after the first one he always has a way out. Groups of three at most. Answers 09-4.
 
 ### 8. Attack and peace by agreement
-Raids come from a place, go along a path, and can be seen from a tower an hour before. They never appear inside a fence. After a repelled or avoided raid there are three sure days of rest. Who pays heed to the strangers' limits (marks at trees) is left alone longer. Answers 09-4, 09-5, builds on 08-5.
+Raids come from a place, go along a path, and can be seen from a tower an hour before. They never appear inside a fence. The first one comes only when the first roof has stood for a night, in every game alike. After a repelled or avoided raid there are three sure days of rest. If the screen says that the player is hidden, then no stranger comes. Who pays heed to the strangers' limits (marks at trees) is left alone longer. Answers 09-4, 09-5, builds on 08-5.
 
 ### 9. The helper who asks before it gets dear
 Our helper obeys six orders, remembers them over night, and shows by a pointed finger what he is about to fell or take apart if it touches something built. One nod or shake of the head settles it. He can be hurt, never lost. His harmless fault is another one: he collects shiny things and hides them. Builds on 08-4, answers 09-5 and 09-17.

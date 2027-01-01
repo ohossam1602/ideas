@@ -41,10 +41,12 @@ Private island of the billionaire Edward Puffton. About four times as large as t
 |---|---|---|---|
 | Purple, three "!" | trackers of your three lost teammates: one on a boat at sea, one hanging at a cliff, one under the earth | 1.0+ 2026-09 | P34, P100, N59, N710, P918 |
 | Green points | hatches, bunkers, graves, supplies; the story places | EA 2023-07 | P34, P79, P100 |
-| White arch | cave | EA 2023-03 | P34, P79 |
+| White arch | cave; there from the start | 1.0+ 2026-06 | P34, P79, P573, N836 |
 | Question and digging marks | small places added with 1.0 | 1.0+ 2024-02 | P255, P174 |
 | Companion marks | Kelvin, Virginia, once they carry a locator | 1.0+ 2025-01 | P100, P490, News 2023-04-21 |
 | Own marks | by placing GPS locators, made by hand or printed | 1.0+ 2024-12 | News 2023-07-20, N445 |
+
+**The rule of the map signs:** caves are on the GPS from the start (P573, April 2025; N836, June 2026, who remembers only them), and so are the three purple marks of the lost teammates (N710, November 2025). Nearly every other sign, also a locator you placed yourself, shows only while you are inside a certain circle round it (N284, March 2024; N321, June 2024; P573). So a mark seen once can be hard to find again (N321). **The other side:** some feel that every goal stands there at once (N444, December 2024; P334, June 2024; N946, November 2026); P279 (March 2024) says both, all places are marked and the small ones are drawn in when you come near. Dead soldiers' locators, too, "appear when nearby" (News 2024-02-22).
 
 The screen shows less than a quarter of the island and only two zoom steps (N284, P69). Bunkers are not shown before you find a hint (News 2023-04-20). Below ground the GPS is no help: see 07-controls-and-interface.md, section 4.
 
@@ -66,14 +68,14 @@ The order that works, with what each step gives. Steps 1 to 5 can be done in oth
 | 10 | Entertainment, residential and luxury bunkers, hatches between them | further key cards; on the way the compound bow (middle), later guitar, gold mask in a morgue, revolver, chainsaw (P100) | each place leads to the next | EA 2023-07 |
 | 11 | Cave D, "the gold armor/rifle cave" (News 2023-10-19) | golden armour, rifle; in 2023 also katana and golf putter at the same place (P100, N86) | the last door | armour in a cave of its own: 1.0+ 2025-03 (P447, P536); rifle: EA 2023-10 (News); katana, putter: EA 2023-07 |
 | 12 | Gold room in a bunker | scene with the cube (see 05) | | 1.0+ 2024-02 (News) |
-| 13 | End of a cave or bunker (which one: not found), then **all the way out again** | the recipe of the plating station. Outside you build it, lay in the armour with Solafite and hold out against a swarm (N906; N318, N444, P295, P972) | the last door | 1.0+ 2026-11; needed since 1.0 |
-| 14 | Metal door with a hand print, bronze for P64 and N86, golden for N691; in the east (N393) | opens only for the wearer of the armour | hell cave | 1.0+ 2025-10 |
+| 13 | End of a cave or bunker (which one: not found), then **all the way out again** | the recipe of the plating station. Outside you gather what it takes (bones, ore, other pieces of armour, N946), build it, lay in the armour with Solafite and guard the station against a swarm (N906; N318, N444, P295, P972) | the last door | 1.0+ 2026-11; needed since 1.0 |
+| 14 | Metal door with a hand print, bronze for P64 and N86, golden for N691; in the east (N393), *inside* the last place, so that you pass the same way twice (N284) | opens only for the wearer of the armour | hell cave | 1.0+ 2025-10 |
 | 15 | Hell cave | long way with lava behind Timmy, who runs ahead (N403); big demon as boss (since 23 March 2023) | the cube | 1.0+ 2024-09 |
 | 16 | The cube | a look at a golden city in another world | | 1.0+ 2026-09 (P932) |
-| 17 | Landing place on the east coast | fight with the changed Jianyu (since 23 June 2023) | the choice | 1.0+ 2026-09 (P932) |
+| 17 | Landing place on the east coast | just before it a heap of goods, for N723 (November 2025) a clear sign that the end comes; fight with the changed Jianyu (since 23 June 2023) | the choice | 1.0+ 2026-09 (P932) |
 | 18 | Helicopter or backpack | endings, section 3 | | 1.0+ 2026-06 |
 
-**Step 13 is the knot of the story.** You get the recipe "at the end of the cave/bunker and then have to walk all the way out make the upgrade station and then fight a swarm"; that is the worst part of the game for N906 (August 2026). Nobody tells you beforehand: "zero indication that a horde of enemies would spawn" (N318).
+**Step 13 is the knot of the story.** You get the recipe "at the end of the cave/bunker and then have to walk all the way out make the upgrade station and then fight a swarm"; that is the worst part of the game for N906 (August 2026). Nobody tells you beforehand: "zero indication that a horde of enemies would spawn" (N318). N284 (March 2024) tells the same way: you reach the last place, must go out, make the things and come in again. The swarm goes for the station, not for you, and can destroy it (News 2023-10-19, 2024-04-18). Costs and siege: 01-gameplay.md, section 4.
 
 **Steps 4 to 6 are not told alike by all.**
 
@@ -260,7 +262,7 @@ Numbers for how much each kind takes: not found. What stands under "Effect" is w
 
 | Armour | Made from | Effect | As of | Source |
 |---|---|---|---|---|
-| Leaf | leaves | hides, hardly protects | 1.0+ 2025-04 | P571 |
+| Leaf | leaves | hardly protects; said to hide you (P571), but three players find that hiding does nothing (P69, N493, N775; see 01, section 8) | 1.0+ 2026-01 | as named |
 | Deer hide | hides, cloth | not described. Later players say that hides serve only as decoration (N384, N445, P634), so whether it is still made is open | EA 2023-07 | P34, P87, P98 |
 | Bone | bones, tape, rope | good first armour; the bones come from burnt cannibals | 1.0+ 2025-10 (P694) | P34 |
 | Creepy | skin of mutants; since 19 October 2023 no more from common Puffies (N190); five pieces from a big demon (P447); the swarms at the plating station bring some too (N815) | disputed. In Early Access weakened far too much: a light punch breaks a piece (N155, October 2023), a finger mutant takes two at a blow (N143, August 2023). Armour health was raised for all kinds on 6 December 2023 (News). Later "the only one you'll be using" (N442, December 2024), though N383 (August 2024) wishes for something "more workable" | 1.0+ 2026-04 | as named |
@@ -374,7 +376,7 @@ About nine named kinds and several tribes. Names in the table come from the news
 | Greg | builder of effigies | puts statues round your base | 14 September 2023 |
 | Henry | mask of skin | very aggressive | 19 October 2023 |
 | Igor | antlers | charges like a ram | 9 November 2023 |
-| Elise | claws of bone tied to her hands | not described; P255 compares her with a comic hero with claws | 30 November 2023 |
+| Elise | claws of bone tied to her hands | flies at you through the air and slashes; arrows and spears pass through her meanwhile ("the knife hand cannibal", N622, July 2025, most likely she); P255 compares her with a comic hero with claws | 30 November 2023 |
 | Man with a boat motor | uses it as a saw | one only (N327, N708, P561) | not found; met in June 2024 (N327) |
 | Golden armour tier | | late | 1.0 |
 

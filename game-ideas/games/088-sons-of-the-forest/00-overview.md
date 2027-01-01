@@ -10,7 +10,7 @@ How to read this manual: N and a number means a negative Steam review, P and a n
 | Year | Early Access 23 February 2023, version 1.0 on 22 February 2024 | News 2023-02-03 and 2024-02-22; the store gives 22 Feb 2024 |
 | Developer | Endnight Games Ltd | Steam store page |
 | Publisher | Newnight | Steam store page |
-| Team size | not proven. Players say about 30 people (P33) or only five (P730) | reviews, both claims |
+| Team size | not proven. Players say about 30 people (P33), 10 to 15 (N321) or only five (P730) | reviews, all three claims |
 | Engine | Unity | News 2023-12-06 "Updated unity version", News 2025-10-03 |
 | Platforms | Windows only on Steam. Players run it on the Steam Deck (N967 "on low settings", P898) and on Linux through a compatibility layer (P80, P384). No console version found; press titles of 2023 only speak of a chance "in the future" (title only, gamesradar.com) | Steam store page; WebSearch 2027-01-02 |
 | Crossplay | not found, and with one platform there is nothing to cross | as above |
@@ -64,7 +64,7 @@ How to read this manual: N and a number means a negative Steam review, P and a n
 |---|---|
 | One minute | Look round, listen, pick up sticks and stones, chop or place a log, check the GPS, deal with the figure behind the tree |
 | Ten minutes | Choose a mark on the GPS, walk or drive there, empty cases, tents and bodies, meet one group of cannibals, patch up, set up a tarp and a stick to save and sleep |
-| Whole game | Crash, first shelter, three lost teammates, caves for rebreather, rope gun and shovel, bunkers for three key cards, guns, golden armour, demon cave, cube, final fight, choice; afterwards gold plating, hard creatures above ground, and building for its own sake |
+| Whole game | Crash, first shelter, three lost teammates, caves for rebreather, rope gun and shovel, bunkers for three key cards, guns, golden armour, a plating station that must be built and guarded, demon cave, cube, final fight, choice; afterwards gold plating, hard creatures above ground, and building for its own sake |
 
 ## In one line for our studio
 

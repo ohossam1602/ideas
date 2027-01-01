@@ -39,7 +39,7 @@ The curve runs the wrong way round for a horror game. P846 (translated) puts it 
 - A bunker full of arms turns the balance over within seconds (N973).
 - After the first winter nothing new presses: "The game loses momentum after the first winter" (P214).
 
-What pushes back: more and better armed cannibals with the days, mutants above ground later, waves while you plate something with gold, hard creatures after the end. Since 20 July 2023 a good killer even gets fewer raids (News), which rewards the strong with peace.
+What pushes back: more and better armed cannibals with the days, mutants above ground later, waves that go for the station while you plate something with gold, hard creatures after the end. Since 20 July 2023 a good killer even gets fewer raids (News), which rewards the strong with peace.
 
 ## 4. Supply and need
 
@@ -51,10 +51,10 @@ What pushes back: more and better armed cannibals with the days, mutants above g
 | Building stone | slow, three at a time | N162 |
 | Rope, duct tape | the true bottleneck early | N170, P549, P694 |
 | Rounds | found only; too few for some (P214, P326), far too many for others (N300, N435) | |
-| Batteries, circuit boards | short in some phases | N170 |
+| Batteries | run short if you do not reload for loot; killed cannibals drop them and duct tape | N170; circuit boards pile up unused for N815 |
 | Solafite | in many caves, since 1.0 also in the open on the snow mountain | P295, News 2024-02-22 |
 
-Those who want need can have it: custom games with few finds, no refilling and reduced ammunition, or hard survival (P912, N783). Players who start on normal do not know this and judge the game by normal. That is a lesson of its own: the best version of this game hides behind a menu (N257, N372, N439).
+Those who want need can have it: custom games with few finds, no refilling (though goods on shelves and some chests come back even then: N170, N445) and reduced ammunition, or hard survival (P912, N783). Players who start on normal do not know this and judge the game by normal. That is a lesson of its own: the best version of this game hides behind a menu (N257, N372, N439).
 
 ## 5. Pace and grind
 
@@ -68,7 +68,7 @@ Those who want need can have it: custom games with few finds, no refilling and r
 | Point | Fact |
 |---|---|
 | Price | 29.99 USD; 8.09 USD in December 2026 (Steam store page, 2026-12-25); players paid 8.99 USD (N912), about 9 EUR (P625) in sales |
-| Early Access price | the same order: 25 GBP in October 2023 (P146); the price did not rise at 1.0 as far as the sources show (P295 pays 29 EUR in April 2024) |
+| Early Access price | the same order: 25 GBP in October 2023 (P146); the price did not rise at 1.0 as far as the sources show (P287 pays 25 GBP and P292 29 EUR in March 2024) |
 | Add-ons, passes, ads, paid skins | none found |
 | Sales | over 2 million in 24 hours (Wikipedia, read 2026-12-29, second-hand text; also titles of pcgamer.com and others) |
 | Series | the next game, Forest 3, was announced in December 2025 (title only, gematsu.com) |
@@ -78,7 +78,7 @@ Those who want need can have it: custom games with few finds, no refilling and r
 
 | Fair | Unfair |
 |---|---|
-| Much game for 30 dollars: P287, P593, P295 | Too little for the price: 8 of 113 negative reviews in a hand count complain of the price (09-15) |
+| Much game for 30 dollars: P287, P593, P292 | Too little for the price: 8 of 113 negative reviews in a hand count complain of the price (09-15) |
 | A year of steady patches, 15 numbered ones and then 1.0: P161, P255, P486 | Sold unfinished in February 2023: N28, N46, P633 "dumpster fire" |
 | No extra payments: P278, P898 | After 1.0 only few additions, then the next game: N406, N582, P867 |
 | Often on sale: P506, P730 | Bought one day before a sale and no money back: P963 |

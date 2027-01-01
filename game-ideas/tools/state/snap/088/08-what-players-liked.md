@@ -35,7 +35,7 @@ Order: by count, and by how much weight the point has in long reviews.
 **For a new game:** one material with few cuts that fit together in many ways beats a list of a hundred walls. Then give the house a task, which this game did not (09-5).
 
 ### 4. Kelvin, the helper who obeys
-**What exactly:** a comrade made deaf in the crash. You write on a pad what he shall do: fetch logs, fish, build what is drawn, clear the ground, follow, stay, rest. He fills stores, mends, finds lost arrows, carries a radio (P386, P844, P346). He can't fight.
+**What exactly:** a comrade made deaf, and hurt in the brain, by the crash (P490; see 05). You write on a pad what he shall do: fetch logs, fish, build what is drawn, clear the ground, follow, stay, rest. He fills stores, mends, finds lost arrows, carries a radio (P386, P844, P346). He can't fight.
 **How often:** list 156 of 998; hand 17 of 100 together with Virginia. Some of the most-voted reviews of all are jokes about him (P40 with 4,094 helpful votes, P60 with 1,742, P88 with 1,699).
 **Why:** he takes the dullest work away, he is never in the way of the story, and he makes mistakes one tells others about: he cuts down the tree with the tree house on it.
 **Quotes:** "For other friendless losers such as myself, having Kelvin around is good company." (P33) "Having companions like Kelvin is a game-changer; he makes the experience much less lonely and helps out a ton." (P874) "I build a tree house, Kelvin gets wood and tears down my tree house. Very good." (P194)
@@ -51,7 +51,7 @@ Order: by count, and by how much weight the point has in long reviews.
 ### 6. Better than the first game
 **What exactly:** look, building, bag, controls, companions, more kinds of enemies, more ways to travel, comfort.
 **How often:** hand 17 of 100. But 38 of 113 negative ones say the opposite (09-2): both sides speak of different things. The sequel wins in craft, the first in fear, caves and story.
-**Why:** the makers took the players' wish list for the first game and worked through it (P292, P734, P562).
+**Why:** it seems that the makers worked through what players had missed in the first game (guess); P292 and P562 say only that nearly every part got better.
 **Quotes:** "This chapter takes everything that made the first game a hit, and improves upon it in nearly every aspect." (P292) "The building system is way better than the first game." (P562)
 **For a new game:** when you follow up something loved, list first what people *felt*, then what they used.
 
@@ -137,4 +137,15 @@ Of the 113 negative reviews in my sample about two in five hold some praise. Wha
 (My impression from reading in order of time, not a count.)
 
 ## Press
-No page could be opened. Seen only as titles in search results on 2 January 2027: gamesradar.com "A great horror game and survival experience that balances terror with player freedom"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest"; pcgamer.com "Selling 2 million copies in 24 hours, Sons of the Forest is definitely a hit". What the papers praised in detail, and their scores: not found.
+No review itself could be opened. The marks and short words below come from two second-hand texts of the OpenCritic and the Wikipedia page (both read 2026-12-29 for another manual, see 12). Together: Metacritic 86, OpenCritic 78 ("Strong", 86 % of 12 critics).
+
+| Paper | Mark | What it praised | The players' point it fits |
+|---|---|---|---|
+| Try Hard Guides | 10 | not given in the saved text | |
+| IGN | 8; 9 for version 1.0 | "takes all the things The Forest did so well and does them a little bit better." | 08-6 |
+| GamesRadar+ | 4.5 of 5 | "A great horror game and survival experience that balances terror with player freedom" (title of the review) | 08-7, 08-13 |
+| GamingBolt | 8 | "survival crafting fundamentals and sandbox still warrant a look." | 08-3 |
+| ZdobywcyGier | 8 | "an impressive survival game" | |
+| Rock, Paper, Shotgun | not given | the setting | 08-1 |
+
+Seen only as titles in search results on 2 January 2027: bloody-disgusting.com "an evolved yet imperfect trip back into the forest"; pcgamer.com "Selling 2 million copies in 24 hours, Sons of the Forest is definitely a hit". Press and players agree on the same strong sides: it is the first game made better, and the wood itself carries it. What the papers blamed stands in 09.

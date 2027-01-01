@@ -15,9 +15,10 @@
 | Resident Evil | 5 | 3 | shooting and fear |
 | Rust, Conan Exiles | 3 and 1 | 2 | other people |
 | Raft, Stranded Deep | 1 each | | small worlds |
-| Grounded | 2 | 2 | fear in bright light |
+| Grounded | 3 | 3 | fear in bright light |
 | Enshrouded, Project Zomboid | 2 each | 3 of 4 | depth |
-| The Long Dark, Palworld, No Man's Sky | 1 each | 0 | |
+| Palworld | 2 | 0 | |
+| The Long Dark, No Man's Sky | 1 each | 0 | |
 
 ### 1. The Forest
 The first game of the same makers (2014 to 2018). Every third reviewer compares. Its own manual is 087.
@@ -79,7 +80,7 @@ Survival in a rain forest, story and survival as separate modes.
 - **Worth learning:** the childlike joy comes from "I decide where", not from the number of parts.
 
 ### 8. Grounded
-- **Better:** "Amusingly, Grounded, with it's cartoonish graphics is a much scarier game, with a vastly more interesting world and story." (N255); a wheel for quick choice of things (N190).
+- **Better:** "Amusingly, Grounded, with it's cartoonish graphics is a much scarier game, with a vastly more interesting world and story." (N255); a wheel for quick choice of things (N190); N836 finds that it understood better what made the first Forest game fun.
 - **Worse:** nothing named here. Its own players like the walls of this family of games better (manual 091, 10-1: there finer building, here less strictness).
 - **Worth learning:** fear does not need true-to-life pictures or blood, it needs a creature with a rule. That suits us.
 

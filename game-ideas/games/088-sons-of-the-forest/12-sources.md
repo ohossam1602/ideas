@@ -23,7 +23,7 @@ A single review can be found by its number in `_work/reviews/raw.jsonl` (field `
 
 ## Seen only as search result, page not opened
 
-Fourteen searches on 2 January 2027 (eleven for the first writing, three for the repair). They return titles and addresses only, and nothing but the title was used.
+Sixteen searches on 2 January 2027 (eleven for the first writing, three for the first repair, two by the second checker). They return titles and addresses only, and nothing but the title was used.
 
 | Subject | Addresses | What the title says, and its use |
 |---|---|---|
@@ -33,6 +33,7 @@ Fourteen searches on 2 January 2027 (eleven for the first writing, three for the
 | Consoles | gamesradar.com/sons-of-the-forest-ps5-ps4-xbox-console, mein-mmo.de, ginx.tv, charlieintel.com | a console version is called possible in the future (title only); none found as released |
 | The next game | gematsu.com/2025/12/forest-3-announced, gamingbolt.com, pcgamer.com, vgchartz.com | Forest 3, December 2025; used in 00, 03, 10 |
 | Key cards, endings, fights | pcgamer.com/sons-of-the-forest-keycard-locations ("Here are all three Sons of the Forest keycard locations"), gamesradar.com/sons-of-the-forest-keycards-maintenance-vip-guest, mein-mmo.de, gamepressure.com, gamespot.com, gamerguides.com, ginx.tv, pcgamesn.com | guides exist; the titles confirm that there are three cards, and the addresses their names; **the best places to settle which card comes first** |
+| Places of single things, all key cards, a map | gamesradar.com/sons-of-the-forest-item-locations, pcgamer.com/sons-of-the-forest-action-cam-location, pcgamer.com/sons-of-the-forest-rope-gun-zipline-location, pcgamer.com/sons-of-the-forest-winter-jacket-location, progameguides.com (all key cards), guides.gamepressure.com (interactive map for 1.0) | found by the second checker; guides exist, nothing of them is used. Worth opening from another computer |
 | Night vision goggles, binoculars, can opener | pcgamer.com/sons-of-the-forest-night-vision-goggles-location, pcgamer.com/sons-of-the-forest-binoculars-location, pcgamesn.com/sons-of-the-forest/binoculars-location, dotesports.com/indies/news/where-to-find-the-can-opener-in-sons-of-the-forest, gamerguides.com | guides with the places exist; no place stands in a title, so 02 says "not found" |
 | Found-footage films | gosunoob.com ("Sons of The Forest Found Footage Tape Location"), gamerguides.com/sons-of-the-forest/database/items/misc-random/found-footage, sonsoftheforest.wiki.gg/wiki/Story_Items | lists exist; no number in a title |
 | Cooking and crafting | ggrecon.com, sonsoftheforest.wiki.gg/wiki/Cooking, gamesradar.com | lists exist; not used |

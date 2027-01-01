@@ -12,11 +12,11 @@ The sample was fetched on purpose with as many negative as positive reviews. On 
 ## Players
 
 ### 1. The story is thin and the end a slap
-**What exactly:** notes and e-mails as pictures, in English only; a handful of short films that start without warning; a family nobody knows; a soldier without a name or a word; a cube that shows another world for a minute; then a beach, a monster, a helicopter and the names of the makers. The choice at the end is one line of text, and who takes the bag has chosen to stay without knowing it (N350, N27). In the first version (February 2023) there was not even a last fight.
+**What exactly:** notes and e-mails as pictures, in English only; a handful of short films that start without warning; a family nobody knows; a soldier who stays without a name and a word for the player (P366; outside the play he is called Jack Holt, see 05); a cube that shows another world for a minute; then a beach, a monster, a helicopter and the names of the makers. The choice at the end is one line of text, and who takes the bag has chosen to stay without knowing it (N350, N27). N403's group was led astray by the picture: the bag flew up, a glowing artefact hung in its place, the only eye-catching thing on the screen, they touched it and had to stay. The end pictures then "repair" the companions: Virginia lies on an operating table (P846, N318), Kelvin in a ward for brain injuries (P302). In the first version (February 2023) there was not even a last fight.
 **How often:** hand 44 of 113 (39 %), by far the first; list 445 of 1,000 for story and ending words. In EA 49 of 100 used such words, 2026 still 38.
 **Why:** the forest asks for a reason all the time, and the first game had the best one there is, a lost son. Here players look for strangers. Facts that would explain things lie in notes that one friend picks up and the others never see (N205, N515).
-**Quotes:** "good game, bad story, terrible ending." (N593) "the first game was engaging, the loss of your son held you to high stakes, and you were invested." (N27) "It feels like the developers ran out of time or ideas and just threw together a nonsensical cutscene that explains nothing and resolves nothing." (N697)
-**For a new game:** write the last hour first. One wish, one person, and every place answers one question.
+**Quotes:** "good game, bad story, terrible ending." (N593) "the first game was engaging, the loss of your son held you to high stakes, and you were invested." (N27) "You don't just cut the back off Quasimodo and throw him in plastic surgery!" (N318) "It feels like the developers ran out of time or ideas and just threw together a nonsensical cutscene that explains nothing and resolves nothing." (N697)
+**For a new game:** write the last hour first. One wish, one person, and every place answers one question. Whoever the players have come to love for being odd stays odd.
 
 ### 2. The first game did it better
 **What exactly:** more fear, one connected net of caves, a tight island, tasks in a book, traps and effigies that mattered, hits that were felt, a story with a child.
@@ -49,7 +49,7 @@ The sample was fetched on purpose with as many negative as positive reviews. On 
 ### 6. Faults, crashes, lost hours
 **What exactly:** crashes when loading, in caves, when looking at the bag (N95); things and bodies falling through the ground; a boss that doesn't come (N415); logs that vanish; achievements that count days late or after a restart (N496, N788). Saving works only at a bed or tent and only by hand; for groups each member must save separately (N854, P362).
 **How often:** hand 26 of 113 (23 %) for bugs, crashes and lost saves together; list 264 of 1,000 in EA 42 of 100, in 2024 20, 2025 24, 2026 18. It was halved, not ended.
-**Why:** a very large free world with physics, and no automatic save. From 23 March 2023 the game keeps a copy of old saves (News), but no player in the sample knew it.
+**Why:** a very large free world with physics, and no automatic save in the normal game (on servers players say both, see 07). From 23 March 2023 the game keeps a copy of old saves (News), but no player in the sample knew it.
 **Quotes:** "All progress on my base lost entirely because saving is only done at beds on command." (N233) "The first time this happened I hadn't saved in over 2 hours." (N645) "Weird that a game in 2026 doesnt have an autosave feature once the host saves..." (N854)
 **For a new game:** save by itself every few minutes, in three turning places, from the first public day.
 
@@ -63,22 +63,22 @@ The sample was fetched on purpose with as many negative as positive reviews. On 
 ### 8. Caves and bunkers: one way in, one way out
 **What exactly:** a hole, a corridor, a group of mutants, a thing, a hatch, out again. Bunkers repeat the same rooms; after an hour you know all. In some you dive for minutes.
 **How often:** hand 12 of 113 (11 %); list 278 of 1,000 mention them; 20 of 1,000 add that they are too dark to enjoy.
-**Why:** each cave was made as a container for one key item. No cross-ways, no reason to return, no way to get lost.
+**Why:** each cave was made as a container for one key item. No way across to the next cave and no reason to return; forks there are (P876), but they lead to nothing one could name (N842, translated). What getting lost there is comes from the dark and the missing map, not from the shape (P325; the GPS does not work below ground, P79).
 **Quotes:** "Caves are all separate linear paths to objectives rather than the sprawling, connected cave systems seen in the first game." (N654) "All the bunkers are copy and pasted content." (N456)
 **For a new game:** fewer, but joined. A second exit one finds later, far from the first, is the cheapest wonder there is.
 
 ### 9. Playing together breaks
 **What exactly:** friends can't join, are thrown out with "Host not responding" (N715), come back without their things or as another person (N349, N354, N497), see no cutscene because someone else started it, can't open or carry things. Only the host's game counts; no Linux server (N682, P386).
-**How often:** hand 7 of 113 (6 %); list 122 of 1,000. There are two clusters: July 2024 (lost characters) and October 2025, days after the security update of 3 October (N678 to N686, N702, N704, N715).
+**How often:** hand 7 of 113 (6 %); list 122 of 1,000. There are two clusters: July 2024 (lost characters) and October 2025, days after the security update of 3 October (N678 to N680, N682 to N686, N693, N702, N704, N706, N715).
 **Why:** the world of the host and the persons of the guests are saved apart. Whether the update caused the second cluster is **(guess)**: the dates fit, the makers said nothing in the saved news.
 **Quotes:** "after playing 14 hours in a multiplayer lobby, my friend can now no longer join my game, so all that effort is worthless......" (N678) "Trying to play with my friends online, get disconnected every 5-10 minutes with \"Host not responding\" error." (N715)
 **For a new game:** if the game is sold as "play with friends", this is the first system to build and the last one to touch.
 
 ### 10. Nobody says what to do, and the order is hidden
-**What exactly:** many marks on the map from the start (N444) and no hint which one can be entered. The shovel cave needs the rope gun and the rebreather, the grave needs the shovel, the bunker needs the card, the last door needs a plated armour. Whoever starts at the wrong end walks for hours. No page of goals, no explanation of the three lines under a weapon, of stews, clothes, plating.
+**What exactly:** many marks on the map from the start (N444) and no hint which one can be entered. The shovel cave needs the rope gun and the rebreather, the grave needs the shovel, the bunker needs the card, the last door needs a plated armour. That last step is the worst for N906: the recipe of the plating station lies at the end of a cave or bunker, so you walk all the way out, build, fight off a swarm, and only then may go on. Whoever starts at the wrong end walks for hours. No page of goals, no explanation of the three lines under a weapon, of stews, clothes, plating.
 **How often:** hand 13 of 113 (12 %); list 86 of 1,000 (guide, wiki, video, no hint); 59 of 998 good ones.
 **Why:** the makers wanted free order and built a fixed one. The GPS shows where, never why or when.
-**Quotes:** "Progressing in the game depends on a few key items and they're very difficult to find without a guide." (N769) "How are you supposed to know to upgrade the Ancient Armor with Solafite to open the Hell Cave door?" (N444)
+**Quotes:** "Progressing in the game depends on a few key items and they're very difficult to find without a guide." (N769) "How are you supposed to know to upgrade the Ancient Armor with Solafite to open the Hell Cave door?" (N444) "have to walk all the way out make the upgrade station and then fight a swarm" (N906)
 **For a new game:** a closed door must show what opens it, and a mark on the map must show whether it is for now or for later.
 
 ### 11. Bag, menus and slow hands
@@ -96,7 +96,8 @@ The sample was fetched on purpose with as many negative as positive reviews. On 
 **For a new game:** set one cheap machine as the measure and test on it every week.
 
 ### 13. Survival without worry
-**What exactly:** boxes fill again when you load; hunger, thirst and cold never kill below the hardest mode, they only shorten the breath; death sets you down at the next camp, your bag beside you (only alone does a second death soon after end the game). So nobody farms, hunts or smokes meat.
+**What exactly:** boxes fill again when you load; hunger, thirst and cold never kill below the hardest mode, they only shorten the breath; death sets you down at the next camp, your bag beside you (only alone does a second death soon after end the game). So hardly anyone needs to farm, hunt or smoke meat.
+**The other side:** not all find it easy. N195, N693, N143, P132 and P118 struggle for food and water, mostly early on or in normal mode; and N247 says that version 1.0 "will make getting supplies very difficult, and weapons and tools hard to get" (01-gameplay.md, section 5, has the list).
 **How often:** hand 10 of 113 (9 %); list 102 of 1,000; in good reviews 49 of 998.
 **Why:** the supplies were made for eight people and for those who hate waiting. Those who want need must build it in the settings, and few know them.
 **Quotes:** "Loot is so plentiful (and respawns regularly)" (N85, shortened) "You can run around being sleep deprived hungry and thirsty while freezing your ass off." (N275)
@@ -150,11 +151,11 @@ Automatic save. A full view of the map with own notes. A page of goals. Lists of
 | 9 March 2023, patch 01 | shotgun damage halved (News) | still named as a loss in December 2024 (P478) |
 | Summer 2023 | more and larger groups of enemies | N93, N97, N99, N103, N137: no more peace; patch 08 (20 July 2023) answered with fewer raids the more you kill |
 | 1st to 3rd patch | frame rate fell with each one on a laptop | N95 |
-| 19 October 2023, patch 13 | the strong armour from the skin of "creepy" mutants harder to get | N190 |
-| 22 February 2024, version 1.0 | normal mode harder, second death ends the game alone, one-wheel tamed, new crashes | "1.0 is a serious DOWNGRADE to the EA experience I had a year ago when the game came out." (N233); N229, N325, P541 |
+| 19 October 2023, patch 13 | the armour from the skin of "creepy" mutants harder to get; it had been weakened before, say N143 (August 2023) and N155 (6 October 2023) | N190, N143, N155 |
+| 22 February 2024, version 1.0 | normal mode harder to fight in; supplies, weapons and tools harder to get (N247, March 2024); one-wheel tamed (N229); new crashes (P541). The rule that a second death ends the solo game is listed as a fault by N233, but it is older: P190 tells a way round it in November 2023 | "1.0 is a serious DOWNGRADE to the EA experience I had a year ago when the game came out." (N233); N247, N229, N325, P541 |
 | After 1.0 | places of blueprints moved, old guides wrong | P694 |
-| 3 October 2025, security update | many failed connections in the weeks after (link not proven) | N678 to N686, N702, N715 |
-| By autumn 2026 | players who return find fights harder and sleep that no longer heals | "the balancing updates they have made have turned the normal game difficulty into a fight." (N929); N938 |
+| 3 October 2025, security update | many failed connections in the weeks after (link not proven) | N678 to N680, N682 to N686, N693, N702, N704, N706, N715 |
+| By autumn 2026 | players who return find fights harder, sleep that no longer heals, and six cannibals instead of one where they wake after a first death (N938) | "the balancing updates they have made have turned the normal game difficulty into a fight." (N929); N938 |
 
 ## Why people stopped, in short
 1. **After the end** (most): last film, disappointment, review. Nothing to return for.
@@ -167,4 +168,13 @@ Automatic save. A full view of the map with own notes. A page of goals. Lists of
 Yes, in the numbers: 82 % good in the first month, 88 to 92 % since 2024. Words for faults and crashes fell from 42 to 18 of 100 negative reviews. But the first complaint stayed the same from the first week to the last: story, end, emptiness. Patches mended what was broken, not what was missing in the plan.
 
 ## Press
-No page could be opened. Seen only as titles in search results on 2 January 2027: shacknews.com "Maybe camp somewhere else"; gamingbolt.com "The Hills Have Eyes"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest". What exactly they blamed: not found.
+No review itself could be opened. What follows stands in two second-hand texts of the OpenCritic and the Wikipedia page (both read 2026-12-29 for another manual, see 12); all marks are in 08, "Press".
+
+| Paper | Mark | What it blamed | The players' point it fits |
+|---|---|---|---|
+| Shacknews | 6 | story and play are like "completely separate ideas" | 09-5 (house and story never meet), 09-1 |
+| GameLuster | 7 | "Despite having less content" (the rest of the sentence is not in the saved text) | 09-14 |
+| ZdobywcyGier | 8 | "poor optimization and a poor ranged weapon model" | 09-12; gun handling in 04, section 10 |
+| Rock, Paper, Shotgun | not given | the fighting is lacking | 09-4 |
+
+Seen only as titles in search results on 2 January 2027: shacknews.com "Maybe camp somewhere else"; gamingbolt.com "The Hills Have Eyes"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest". So the few papers we have name four of the players' own complaints. None of the saved words speaks of the ending, which is the players' first point.

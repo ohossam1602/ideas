@@ -44,7 +44,7 @@ Order: by count, and by how much weight the point has in long reviews.
 ### 5. Cannibals and mutants that behave
 **What exactly:** they stand on a rock and look (005), come back with others, climb trees, mourn their dead, lift a fallen chief, bind a man of another tribe, steal logs, shrink back from a pointed gun, beg, run. Camps fight each other; mutants freed in a camp fight the cannibals (P287, P364). Masks calm some of them.
 **How often:** list 349 of 998 (enemies in any sense); hand 16 of 100.
-**Why:** you see a mind, not a spawn point. You can read them and act on it: hide, point a gun, hold your ground or leave.
+**Why:** you see a mind, not a spawn point. You can read them and act on it: point a gun, hold your ground or leave.
 **Quotes:** "Endnight Games really nailed the survival-horror aspect, and the AI is legitimately impressive, enemies feel smart and unpredictable ." (P874) "You will see them climb trees, mourn their dead, capture other cannibals, react to having a weapon pointed at them, stalk you, etc." (N62)
 **For a new game:** few kinds, many visible moods. Show the mood before the blow. What they wear, eat and do with the dead is **not for ours** in its present form; the watching and hesitating is.
 

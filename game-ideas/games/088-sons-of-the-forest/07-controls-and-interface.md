@@ -13,18 +13,22 @@ N = negative review, P = positive review, News = post by the makers on Steam wit
 | X | in the book: switch between hand building and ready plans | P100 |
 | R | change the kind of ammunition while you look down at your feet | P844 |
 | 0 to 9 | ten things, set by pressing the number while pointing at a thing in the bag | News 2023-02-28 |
+| M | the map (GPS) | P44 (February 2023) |
+| G | a waypoint (P44, February 2023); closes the film in which a new thing is looked at (N284, March 2024) | P44, N284 |
 | Middle mouse | zoom of the GPS | P69, P100 |
 | Left Shift while placing | keep the plan in hand and place several | News 2023-08-17 |
-| Ctrl | crouch | P201 |
+| Ctrl | P201 says only, in a half-joking list, that whoever jumps off a cliff and holds it takes no fall damage. That it means crouching is a **(guess, from general knowledge, not proven here)** | P201 |
 | Left Shift held | run; "souffrir du petit doigt sur la touche shift" (N41, in French: the little finger suffers); N86 complains of the same | N41, N86, P447 |
 | L | lighter | N190 |
 | E | use: save at the tent (P79), leave a cave (N661) | P79, N661 |
+| E held for some seconds | cuts you free after death, with the film of the escape | N836 |
+| S | skips the opening film (P29); Esc and space are named among the usual skip keys (News) | P29, News 2023-02-28 |
 | Esc | close book, bag; menu | News 2023-02-28 |
 | Enter | chat in co-op | P447 |
 | `cheatstick`, then F1 | command line | P447, P891 |
 | F2 | shows where you stand in numbers, when cheats are on | P447 |
 
-Keys can be changed (N190 advises it at once, because the standard keys follow the alphabet and not the hand: L for the lighter, I for the bag). The state is that of the review named: N41, N86, P79 early 2023, N190 November 2023, N661 September 2025. Further standard keys, such as jump, throw or the walkie-talkie: not found.
+Keys can be changed (N190 advises it at once, because the standard keys follow the alphabet and not the hand: L for the lighter, I for the bag). The state is that of the review named: P29, N41, P44, N86, P79 early 2023, N190 and P201 November 2023, N284 March 2024, N661 September 2025, N836 June 2026. Further standard keys, such as jump, throw or the walkie-talkie: not found.
 
 **Controller:** full support says Steam, with signs for DualShock and DualSense. Players say: no way to put things on quick places, no wheel for choice, the left bumper does nothing, running needs a held stick (N540, N784, N207, P332). Batch placing lies on the left stick (News). "Although Steam suggests the game has full controller support, you're unable to assign hotkeys for items." (N540)
 
@@ -37,7 +41,8 @@ Keys can be changed (N190 advises it at once, because the standard keys follow t
 | Element | Where and how |
 |---|---|
 | Needs | small signs at the lower left: hunger, thirst, tiredness, sickness (P332); strength beside them since 1.0 (P190) |
-| Health, stamina, armour | a red bar for health (N438, translated; N383, N736), a bar for stamina (N435, P69), armour in segments that break off one by one (N143, N155). Shown only when they change (guess) |
+| Health, stamina, armour | a red bar for health (N438, translated; N383, N736), a bar for stamina (N435, P69), armour in segments that break off one by one (N143, N155). The signs of life hang on the screen all the time, says N321 (June 2024) |
+| Visibility | how well you can be seen, in per cent: crouched in a bush at night N775 (January 2026) read "0% Visibility", and the enemies came all the same. Where on the screen: not found |
 | Aiming point, throw curve | can be hidden (News 2023-03-09) |
 | Names of friends | can be hidden |
 | Place names | appear when you find a place (News 2023-05-11) |
@@ -57,6 +62,8 @@ See 010-inventory-mat-in-party-light.jpg.
 ## 4. The map
 
 A hand-held device with a small screen. Good: it fits the world, needs no battery change, leaves one hand with a weapon. Bad: you see less than a quarter of the island, two zoom steps, no own notes, no sign for "done" (P213, P295, P714, P876, N284, N445). Friends cannot point at it together (P277).
+
+**The rule of the map signs:** caves are on the GPS from the start (P573, April 2025; N836, June 2026, who remembers only them), and so are the three purple marks of the lost teammates (N710, November 2025). Nearly every other sign, also a locator you placed yourself, shows only while you are inside a certain circle round it (N284, March 2024; N321, June 2024; P573). So a mark seen once can be hard to find again (N321). **The other side:** some feel that every goal stands there at once (N444, December 2024; P334, June 2024; N946, November 2026); P279 (March 2024) says both, all places are marked and the small ones are drawn in when you come near.
 
 **Below ground it is no help.** Place-finding does not work there (P79, March 2023), and there is no map of caves: P325 (May 2024) misses one because it is "extremely dark and very easy to get lost" (translated), N386 (August 2024) lists "the ability to map out caves" among the missing things, and N284 and P322 remember that the first game had cave maps. So above ground the GPS takes away the getting lost (09-16), and below ground nothing helps against it.
 

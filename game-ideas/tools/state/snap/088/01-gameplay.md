@@ -4,7 +4,7 @@ N = negative review, P = positive review, News = post by the makers on Steam wit
 
 ## 1. What you do, see and decide
 
-- **You see** the world through the eyes of a soldier without a name. Nearly nothing lies over the picture: in the lower left corner signs for hunger, thirst, tiredness and sickness (P332), since 1.0 also the strength level (P190). Names of players, the aiming point and all signs can be switched off (News 2023-03-09 and 2023-08-17).
+- **You see** the world through the eyes of a soldier whom the play leaves without a name (P301, P366; outside it he is called Jack Holt, see 05). Nearly nothing lies over the picture: in the lower left corner signs for hunger, thirst, tiredness and sickness (P332), since 1.0 also the strength level (P190). Names of players, the aiming point and all signs can be switched off (News 2023-03-09 and 2023-08-17).
 - **You do** six things in turn: walk and look, collect, build, fight, go underground, rest.
 - **You decide** where to go and when. There are "no NPC's barking orders at you" (Steam store page). In truth the order of the important caves is fixed by tools you need (see section 4), which many players only notice when they stand before a closed way (N7, N769, P536, P918).
 
@@ -16,20 +16,20 @@ N = negative review, P = positive review, News = post by the makers on Steam wit
 | Survival | food, water, sleep, warmth, weapons, a place to save |
 | Your own goal | a house, a castle, all achievements, all notes, all blueprints |
 
-You win by leaving the island with the helicopter. You can also stay and go on for ever. You lose only by dying twice within a short time when alone (section 9).
+You win by leaving the island with the helicopter. You can also stay and go on for ever. You lose only when you die again too soon while alone; how soon is disputed (section 9).
 
 ## 2. The first fifteen minutes, step by step
 
 1. **In the helicopter.** You sit among armed comrades, the hero's arm shows a tattoo about fighting demons (P301, N507). A laptop shows the missing family: Edward, Barbara and Virginia Puffton (P366, P301). One comrade says the island is uninhabited (P366). The scene can be skipped; the skip sign was made clearer on 28 February 2023 (News).
 2. **Shot down.** The machine is hit and falls. You hang in the straps in a tree, the pilot climbs, falls and dies, you cut yourself loose, and somebody knocks you out with the butt of a gun (P128, P202 as a joke, N42, N58). Version 1.0 added more openings and new speech (P261, News 2024-02-22).
 3. **Waking up** in one of three places: forest, snowy mountain or beach (P301, P34). Beside you: your pack, the emergency kit with GPS, a tactical axe, a knife, a lighter (N42, P267, P301).
-4. **Kelvin** sits among the wreckage, blood at his ears. If you help him he stands up. He hears nothing and does not speak. You write orders on a pad; he nods (P295, P301, N58).
+4. **Kelvin** sits among the wreckage, blood at his ears. If you help him he stands up. He hears nothing and does not speak; the crash has also hurt his brain, which you learn only at the end (P302, see 05). You write orders on a pad; he nods (P295, P301, N58).
 5. **The book.** A survival guide with drawings shows what can be built. The first lessons are only: open the pack, open the book, look at the map, make a spear, lay out a tarp (P332).
 6. **The GPS** blinks: three purple marks for lost teammates, green marks for supplies or graves, cave signs when you come near (P34, N59, N710).
 7. **First shelter.** Tarp on the ground, a stick to hold up one corner: a place to sleep and save, two things needed, can be taken along again (P573, P668). First fire from broken sticks (Steam store page).
 8. **First visitor.** A single cannibal looks from behind a rock, comes nearer, goes away again (P133, P201, 005-watcher-on-a-boulder.jpg). On normal the first real attack comes after three or four days (N325, P780).
 
-**What good first hours look like according to players** (P34, P694): go to the boat off the west shore for the pistol, to the hanging body for the flashlight, make a bow from a stick, tape and rope, shoot gulls for feathers, hit heads with arrows, burn dead cannibals and take the bones for bone armour. Those who choose the mountain start find a small cave with supplies above and a river leading down to good building ground.
+**What good first hours look like according to players** (P34, P694): go to the boat off the west shore for the pistol, to the hanging body for the flashlight, make a bow from a stick, tape and rope, shoot gulls for feathers, hit heads with arrows, burn dead cannibals and take the bones for bone armour. Those who wake on the mountain find a small cave with supplies above (P34, February 2023) and a river leading down to good building ground, with more stores on the way (P694, October 2025).
 
 ## 3. How it teaches itself, and where it fails
 
@@ -43,7 +43,10 @@ You win by leaving the island with the helicopter. You can also stay and go on f
 
 The story is a chain of keys. A short form (details of every place in 02-content.md):
 
-`rebreather + rope gun → shovel → dug-up hatches and graves → maintenance key card → food bunker → guest key card → VIP key card → golden armour → last cave`
+`rebreather + rope gun → shovel → dug-up hatches and graves → first key card → food bunker → two more key cards → golden armour → recipe of the plating station → back outside: build, plate, hold out → last cave`
+
+- **The three key cards** are called maintenance, guest and VIP (P87, P891). Only the first step is told: a card from a dug-up place near a green mark opens the underground supermarket (P100). Which name the first one bears, and whether guest or VIP comes next: not found.
+- **The walk back** is new since 1.0: the recipe lies at the end of a cave or bunker, the station can only be built after going all the way out (N906), and a horde comes while you use it (N318, P972).
 
 - At the start only caves and the first marks are on the GPS. Since 20 April 2023 bunkers are hidden until you read a laptop, a note or a dead man's locator (News).
 - Since 1.0 dead soldiers with a GPS locator, smoke over villages, red flares of dying soldiers and dug-up earth lead the eye to places (News 2024-02-22). Players like the smoke, but find the soldiers odd: they die in the moment you come, every time (P174, P273, N584).
@@ -53,18 +56,25 @@ The story is a chain of keys. A short form (details of every place in 02-content
 
 | Need | Falls through | Filled by | At zero |
 |---|---|---|---|
-| Food | time, work, cold | berries, mushrooms, fish, meat, tins, noodles, bars, soups | on normal: less stamina, no death (P325, N275, P292); on hard survival also health (P325, N929; the exact rule is not in the saved notes) |
-| Water | time, running, sleeping (N800) | streams, boiled water, rain collector, energy drinks | the same |
+| Food | time, work, cold | berries, mushrooms, fish, meat, tins, noodles, bars, soups | on normal: less stamina, no death (P325, N275, P292); in the hardest modes you can die of it (P325, P932; the exact rule is not in the saved notes) |
+| Water | time, running, sleeping (N800, N929) | streams and lakes, boiled water, rain collector, energy drinks; clean or dirty: see below | the same |
 | Rest | time awake, wood work | sleep; sitting on a chair or bench (five real minutes fill it, N435); energy mix | less stamina |
 | Warmth | winter, night, water, wet clothes | fire, a torch in the hand, warm clothes, hot soup, a roof | stamina falls by up to half (N920); with "hard survival" health and stamina also come back more slowly (News 2023-05-26) |
-| Health | blows, falls, fire, bad water, rotten food | medicine, health mix, food a little, rest; no quick healing by itself (P99) | see death |
-| Strength | felling, building, fighting raise it up to 100 (N435, P300) | work | you chop faster, hit harder (P300) and have more health (P447); it does not let you carry more logs (P866) |
+| Health | blows, falls, fire, bad water, rotten food | medicine, health mix, food a little; no quick healing by itself (P99). Sleep: disputed. It healed once, but now "sleep not healing you AT ALL anymore" (N938, October 2026); a "heal, eat, and sleep simulator", says another in the same month (N929) | see death |
+| Strength | felling, building, fighting raise it (P300), up to 100 (N435; the command list P447 calls 50 the full level) | work | you chop faster, hit harder (P300) and have more health (P447); it does not let you carry more logs (P866) |
 | Armour | each blow breaks pieces | put on new pieces made from leaves, bones, hides or parts from the printer | the blows go to health |
 
-- **Dirty and clean water** since 23 June 2023: standing water costs a little health unless boiled; rain collectors give clean water. Since 1.0 dirty water or bad food makes sick; clean water or medicine heals (News 2023-06-23, 2024-02-22).
+- **Dirty and clean water** since 23 June 2023: "Drinking dirty water will now cause a small amount of health damage, boil water or collect in rain collector for clean water" (News). Since 1.0 dirty water or bad food makes sick; clean water or medicine heals it (News 2024-02-22). **Which water counts as dirty: not found.** What players say does not agree:
+  - P34 (February 2023) and P100 (July 2023) drink from streams without any harm; the first before the rule, the second perhaps too.
+  - N408 (September 2024): unboiled water at a lake or small stream "gives a 10% hunger debuff".
+  - N438 (December 2024, on hard): dirty water can be drunk by the litre without harm (translated).
+  - P918 (September 2026): a friend made a sport of finding out how to drink dirty water without falling ill.
 - **Comfort** since 26 May 2023: sleep outdoors gives less rest; clothes and soups raise comfort, comfort raises the gain. Better beds and couches help (News).
 - **Food that turns.** Fresh, then old, then rotten. Dry it on a rack to keep it. In EA rotten food could even be cooked well again (P69).
-- **How hard is it?** Not very. Players agree in both camps that the needs are soon a side matter, because tins, drinks and medicine lie everywhere and come back (N76, N85, P267, P346, P912). About one negative review in eleven complains of it (10 of 113 in a hand count, see 09-13).
+- **How hard is it?** Disputed, and it hangs on mode and date.
+  - **Easy** is what most say who speak of it, in both camps: tins, drinks and medicine lie everywhere and come back, so the needs are soon a side matter (N76, N85, P267, P346, P912). About one negative review in eleven complains of it (10 of 113 in a hand count, see 09-13).
+  - **Hard**, say others: "there's precious little food to find around" (N195, November 2023); "I constantly struggle to find food, clean water, and rest" (N693, October 2025, about 40 hours); food hard to find early (N143, August 2023); supplies short at the start (P132, September 2023); food scarce on normal (P118 and P434, two texts so alike that they count as one voice); "The game is low on resources" (N383, August 2024); the bars empty "extraordinarily quickly" (N299, April 2024).
+  - **Version 1.0 made it harder** for N247 (March 2024), who had played peaceful, custom and normal before: it "will make getting supplies very difficult, and weapons and tools hard to get", at least in normal mode. The makers had written of new values for food and drink on 6 December 2023 (News); the balance list of 1.0 itself is cut off in the saved news.
 
 ### Sleep, time and seasons
 
@@ -77,7 +87,7 @@ The story is a chain of keys. A short form (details of every place in 02-content
 |---|---|
 | Spring, summer | berries, herbs, fish, many animals, open water |
 | Autumn | yellow woods, falling leaves, fewer plants; little else (N622 calls four seasons "mechanically two") |
-| Winter | lakes and streams freeze, rain collectors freeze, berries and herbs are gone, fewer animals, stones and sticks lie under snow (P57, P567, P255), cold cuts stamina; cannibals wear winter clothes (News 2023-06-23) and steal from racks (P330); fish traps stop (News 2023-03-09); ice lets enemies walk to your island house (P630, P651, P869, N42) |
+| Winter | lakes and streams freeze, rain collectors freeze, berries and herbs are gone, fewer animals, stones and sticks lie under snow (P57, P567, P255), cold cuts stamina; cannibals wear winter clothes (News 2023-06-23), and hungry, freezing islanders steal the player's goods (P330); fish traps stop (News 2023-03-09); ice lets enemies walk to your island house (P630, P651, P869, N42) |
 
 The ice is the best single idea of the seasons: "A river that used to be a safe barrier and a great fishing spot suddenly freezes solid, meaning cannibals can just walk right across ice to get to you" (P869).
 
@@ -89,7 +99,7 @@ The ice is the best single idea of the seasons: "A river that used to be a safe 
 - **Limits are per kind**, not by weight: for example 20 sticks, 5 ropes, 6 medicines (5 in P661), 3 fish, 5 deer hides, 6 bottles, 3 C4, 10 grenades, 3 turtle shells, 16 bones, leaves nearly without end (P38, P174, P300, P362, P661, News 2023-09-29 and 2024-03-13). Players find it silly that a man with ten weapons and a glider carries three fish (P661, N67, P936).
 - **Does the world refill?** Yes: cases fill again when you load the save, unless you switch it off (N49, P492, P464). This makes the game safe for beginners and dull for others.
 - **3D printers** stand in some hatches and bunkers; filled with resin they make things no stick can (list in 02-content.md).
-- **Gold plating** since 29 September 2023: mine Solafite with the pick axe in caves, build a plating device from a found blueprint, lay a weapon or armour in it, switch it on, and hold out while mutants come in waves (News; N815 and P972 praise this fight). The thing turns gold and stronger. Players like the strength, not the look (P742).
+- **Gold plating** since 29 September 2023: mine Solafite with the pick axe in caves, build a plating station from a found recipe (N906: it lies at the end of a cave or bunker, so you walk all the way out first), lay a weapon or armour in it, switch it on, and hold out while mutants come in waves (News; N815 and P972 praise this fight). The thing turns gold and stronger. Players like the strength, not the look (P742).
 
 ## 7. Building
 
@@ -144,10 +154,11 @@ Solar panels, wires, bulbs (6 April 2023), electric fences (20 July 2023), batte
 | Case | What happens |
 |---|---|
 | Alone, first time down | Screen goes dark. You wake tied and hanging at a cannibal camp or lying in a cave, near where you fell. You cut the rope, take your pack, which lies close by, and run (P34, P300, P576) |
-| Alone, down again too soon | final: load the last save (N233, N853, P300, P332). How long the danger lasts: not found |
+| Alone, down again too soon | final: load the last save (N233, N853, P300, P332). **How long the danger lasts is never shown, and players disagree:** a short time (P300, April 2024); "an unwritten cooldown on deaths that can be several real-life hours" (N853, 2026); N559 and N645 (2025) met it as any second death |
+| Alone, a way round it | P190 (from November 2023 on): open the solo game as a multiplayer game for friends only. Then you come back as often as you like; the price is that time no longer stops while the bag is open |
 | With friends, down | friends can lift you up for a while; otherwise you come back near your pack without loss (P292, P918, N559); since January 2025 also in water |
 | Peaceful mode | no enemies, no bosses (P152) |
-| Hard survival | no exact difference found beyond stronger penalties |
+| Hard survival | needs at zero can kill in the hardest mode, though P932 hardly notices a difference; what else is changed: section 16 |
 
 - **What players like:** it fits the world, and the way out is a small adventure (P576, P785 as a joke).
 - **What they hate:** to be killed again while the hands are still cutting rope or picking up the pack, because those films cannot be stopped (P576, P609, P936, P953, P973, N938). "there’s even a chance to get spawn-trapped by enemies if you are unlucky" (P609).
@@ -159,8 +170,8 @@ Solar panels, wires, bulbs (6 April 2023), electric fences (20 July 2023), batte
 
 1. **Watch.** One or a few stand far away, behind a stone or up a tree, and look. They come closer, then run off. "I saw one, looked away for a second, and then it was just gone" (P807, shortened).
 2. **Test.** They feign an attack and jump back (P327), circle, hide in heaps of leaves (P270), jump from tree to tree.
-3. **Judge.** Fear depends on the size of their group: one alone is timid, many are bold (News 2023-05-11). They fear a raised gun, fire, effigies, a head in your hand (007-severed-head-scares-two.jpg; P100), and the loss of comrades. Wounded ones beg or limp away (P8, P305).
-4. **Anger.** Killing raises anger; being left alone calms. If you put weapons away and stand still, some early ones go again (P133). Virginia with a shotgun makes peace impossible, because she shoots at every visitor (P146, P305).
+3. **Judge.** Fear depends on the size of their group: one alone is timid, many are bold (News 2023-05-11). They shrink from a raised or brandished weapon (N62, P346) and from the loss of comrades (P201). A head in the hand stops two of them in 007-severed-head-scares-two.jpg, but P100 tried it with a skull and found that it does not do much (translated). N792 (February 2026): "you can scare them off briefly but overall cannibals will come for you regardless". Wounded ones beg or limp away (P8, P305).
+4. **Anger, or fear? Both are said.** Some early ones walk round you and go again by themselves (P133), and players who keep weapons away see more of their behaviour (P146, P305). P201 (November 2023, 51 hours) advises the opposite: kill the first ones you see, so that they cannot warn the others; strike at once where a group wavers; destroy camps, because then fewer come back. The makers' rule since 20 July 2023 points the same way: the more you have killed, the fewer raids (see "Raids"). Virginia with a shotgun makes peace impossible, because she shoots at every visitor (P146, P305).
 5. **Call for help.** Leaders and guards call the others since 29 September 2023 (News). At night they shout over far distances (News 2023-08-31).
 
 ### Life in the village
@@ -176,12 +187,12 @@ They sit, drink from troughs, eat dead deer, dance to a radio, wrestle each othe
 | Growth | with the days lived and the caves and bunkers opened they wear better armour: leaves, bones, creepy, gold (P661, P932) |
 | The rule since 20 July 2023 | the more you have killed, the fewer come; the number grows again with the days (News) |
 | Late | after about day 50 to 60 nearly only mutants and demons come (P152, P295) |
-| Place | near villages more cannibals, near caves more mutants (P292), on the mountain hardly anyone but no water (P300, P428), sea and deep water are safe because they cannot swim (P201, P928), until ice comes |
+| Place | near villages more cannibals, near caves more mutants (P292), on the mountain no cannibals, but mutants come, and there is no water (P300, P428), sea and deep water are safe because they cannot swim (P201, P928), until ice comes |
 | Trouble | enemies appear inside the walls (N444, N911), pass fences (P132, P190) or wake you each night (N504). Fixes in many patches; still named in 2026 |
 
 ### Effigies
 
-Statues of sticks, bones and limbs that you build; cannibals keep away, the more parts the more fear (News 2023-05-26). Custom ones since 26 May 2023. Cannibals also build their own round your house since 14 September 2023 (the man named Greg). **Not for ours** as body parts; a clean version would be a scarecrow, bells, a coloured lantern or a carved totem.
+Statues of sticks, bones and limbs that you build. **Meant by the makers:** they "cause fear to cannibals based on number of body parts" (News 2023-05-26). **Felt by players:** "Effigies have little noticeable impact" (N884, July 2026, on the easiest settings); a search of all reviews for effigies and totems in about ten languages found nobody who praises their effect. So the principle is good, its effect here is not proven. Custom ones since 26 May 2023. Cannibals also build their own round your house since 14 September 2023 (the man named Greg). **Not for ours** as body parts; a clean version would be a scarecrow, bells, a coloured lantern or a carved totem.
 
 ## 11. How the mutants behave
 
@@ -223,7 +234,7 @@ Orders on the notepad have the form "verb, what, where": get sticks, stones, log
 | Forgets his order after sleep | N846, P866 |
 | Felled trees with houses in them; fixed from 10 March 2023 on, for new houses | News 2023-03-10, 2023-05-11; still told in 2026 (N911, P821) |
 | Stands in fire, gets stuck, cannot open some gates | P386, P774, N371 |
-| If killed he never returns. He can be knocked down and helped up; enemies and you can finish him | P22, P295, P490, N797 |
+| If killed he never returns. He can be knocked down and helped up. You can finish him; enemies can too, say P295 and N797, while P490 says that only you can | P22, P295, P490, N797 |
 
 ### Virginia
 
@@ -240,9 +251,9 @@ They fill the silence without talking. "I never thought I would care so much abo
 - Up to eight; each keeps their own pack and progress of things, the host keeps the world (P362, N253, N287). If the host is away nobody can play that world unless it runs on a dedicated server (N15, P448). Dedicated servers run on Windows; there is no Linux version (P386). Setting up is easy, the papers are thin (P742).
 - Since 1.0 voice by distance, muffled in caves and water, and radio sets for afar; the best way to keep the fear in a group (P912, News). One calls its sound quality poor (P651).
 - Things can be shared by hand or laid on shelves; only one shovel is needed, since everybody can take what one digs up (P869).
-- Enemies gain health with the number of players (News 2023-03-09).
+- Mutants (the makers say "creepies") gain health with the number of players (News 2023-03-09); for cannibals nothing is said.
 - Cutscenes play only for those near (N515, N521). Virginia's highest trust counts only for the host (P448, N86).
-- Faults: guests lost their characters or packs (P265, N349), connection trouble in October 2025 and January 2026 (about 35 reviews between N678 and N773), an easy trick to double things (P152, P869), strangers in public games who destroy or cheat (P316, P530, P958, N943).
+- Faults: guests lost their characters or packs (P265, N349), connection trouble in October 2025 and January 2026 (18 reviews between N678 and N773, counted by reading), an easy trick to double things (P152, P869), strangers in public games who destroy or cheat (P316, P530, P958, N943).
 - **Mood.** That the game is a horror story when played alone and a comedy with friends is the most repeated thought of all positive reviews (P340, P574, P642, P679, P712, P804, P869, P887). 381 of 998 positive reviews name friends or co-op (word list), 30 of 100 praise it in a hand count (08-2).
 
 ## 16. Modes and settings
@@ -258,7 +269,7 @@ They fill the silence without talking. "I never thought I would care so much abo
 
 Things that can be set in a custom game, as far as the sources name them: enemy health, damage and behaviour (P305, P403, P853); damage to buildings or none (P403); length of day (up to real time, P805) and of season (P405, P567); penalties for hunger, thirst and cold apart from the rest (P346); healing and stamina speed, two values (News 2024-06-20); animals, plants, cases refilling; reduced ammunition (20 July 2023); trees growing back; traps on players; stop of time in the bag; cheats for guests (31 August 2023). Most cannot be changed once the world is running (P573, P805). Many players call this one of the best sides of the game (P226, P305, P403, P593, N439).
 
-**Saving:** by hand at a bed, a tarp or a shelter; up to 30 names per player; copy kept when you write over (News 2023-03-23 to 2023-04-20). **No automatic saving**, which costs hours when it crashes (N233, N854; faults, crashes and lost saves together stand in 26 of 113 negative reviews of a hand count, see 09-6).
+**Saving:** by hand at a bed, a tarp or a shelter; up to 30 names per player; copy kept when you write over (News 2023-03-23 to 2023-04-20). **No automatic saving** in the normal game (on servers the word of players differs: N892 is thrown out whenever "the server autosaves", N918 found none at all), which costs hours when it crashes (N233, N854; faults, crashes and lost saves together stand in 26 of 113 negative reviews of a hand count, see 09-6).
 
 **Cheats:** typing `cheatstick` and pressing F1 opens a command line for everything, from endless logs to calling up animals (P98, P152, P447, P891). Many use it to have wood without work (P918), weaker players to get on (P730).
 
