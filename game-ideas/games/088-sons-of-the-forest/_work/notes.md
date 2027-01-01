@@ -248,3 +248,10 @@ TOTAL positive tally (estimate over 998): forest/graphics ~430; playing with fri
 
 ## Pictures
 Only 11 candidates were there to choose from (Steam store page); all 11 looked at, small figures enlarged, all 11 kept. No nudity in them. Everything else of the look is described in words from reviews, news and store text.
+
+## WebSearch (2027-01-02, 9 searches of at most 12; titles only, no page opened)
+- 2 million copies in 24 hours: pcgamer.com "Selling 2 million copies in 24 hours, Sons of the Forest is definitely a hit"; videogameschronicle; gamedeveloper; destructoid; 80.lv; neowin; gamepressure.
+- Reviews: gamesradar "A great horror game and survival experience that balances terror with player freedom"; shacknews "Maybe camp somewhere else"; gamingbolt "The Hills Have Eyes"; bloody-disgusting "an evolved yet imperfect trip back into the forest"; metacritic + opencritic pages exist, scores not shown.
+- Consoles: gamesradar "PS4, PS5 or Xbox release could happen \"in the future\""; others ask; no release shown.
+- Forest 3: gematsu.com/2025/12 "forest-3-announced"; gamingbolt "Apparently Set on An Alien World"; pcgamer "actually the sequel to Sons of the Forest"; vgchartz.
+- Endings/keycards/recipes: guide titles only ("All The Endings", "Here are all three ... keycard locations", "Puffton Mini Boss Guide", "Secret ending Virginia").
