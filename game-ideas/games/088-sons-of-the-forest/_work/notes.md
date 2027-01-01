@@ -2,7 +2,7 @@
 
 ## State
 - Started 2027-01-01/02. Claim checked: claims/088.md names us. All sources in _work read whole; all 1,000 negative and 998 positive reviews read.
-- Written: files 00 to 12, images/index.md (11 pictures). Last step: gm check, mending, report.
+- Written: files 00 to 12, images/index.md (11 pictures). First repair done 2027-01-02; next: second check.
 
 ## Problems and blockers
 - news.md keeps only the first ~3,500 characters of each long patch note: the texts of v1.0 (22 Feb 2024), all patches 01-15 and the raft patch (15 Jan 2025) are cut off. v1.0 breaks off at "Added 4 new findable bluepri". Balance, improvement and fix lists of v1.0 are therefore missing.
@@ -10,7 +10,13 @@
 - No outside website can be opened from this computer; WebSearch gives titles only.
 - Only 11 candidate pictures, all from the store: no menu, map, building in progress, bunker, winter scene or companion near by.
 - My rough tallies while reading were too high for some points; a hand count on a random sample was made before 08 and 09 (see "Honest counts").
-- Another game's work folder (games/089-green-hell/_work/pages/) holds saved copies of two web pages about this game: w2-opencritic-sons.txt and w2-wikipedia-sons.txt. I did NOT open them, because the lead's note limits me to this game's _work and forbids copies of pages. If the lead allows it, they can fill the press gap in 00, 08, 09 and 12. The finished manual 089 (10-similar-games.md) names OpenCritic 78 and Metacritic 86 for this game; not checked here and not used.
+- Another game's work folder (games/089-green-hell/_work/pages/) holds saved copies of two web pages about this game: w2-opencritic-sons.txt and w2-wikipedia-sons.txt. I did NOT open them, because the lead's note limits me to this game's _work and forbids copies of pages. (Done in the first repair.) The finished manual 089 (10-similar-games.md) names OpenCritic 78 and Metacritic 86 for this game; not checked here and not used.
+
+- First repair (2027-01-02, after checks/088-1.md): all 12 gaps, the 14 rows of corrections and the small things worked through. The two saved pages w2-opencritic-sons.txt and w2-wikipedia-sons.txt were allowed by the lead and are now used (second-hand texts, marked so).
+- The checker was wrong in one point: the hero's name does fall once in the reviews ("Jack", P490, English).
+- Still open because no page can be opened here: order and places of the key cards; places of binoculars, night vision goggles, can opener, flares; whether places told only in Early Access (marked "EA" in 02) still hold; what the maintenance bunkers hold; number of films and blueprints; the lists of balance changes of version 1.0. Best pages for another computer stand in 12-sources.md, "Seen only as search result".
+- Three more searches were made for the repair (14 in all): titles only, no new fact except that guides exist.
+- Scripts of the repair: _work/tmp/rv.py (prints and searches full review texts: full, ctx, find, late), ed*.py (the replacements made).
 
 ## Facts from Steam (store.md, read 2026-12-25)
 - Developer Endnight Games Ltd; publisher Newnight; Windows only; price 29.99 USD, on sale 8.09. 1.0 on 22 Feb 2024; Early Access 23 Feb 2023. Single, online co-op, full controller support, cloud, Family Sharing. 32 achievements. Languages 16, full audio only English. Content: intense violence, blood and gore, horror, occasional nudity.
@@ -26,7 +32,7 @@ READ N1-N139 (Feb-Aug 2023, Early Access).
 Themes N1-90 (Feb-May 2023; roughly): ending abrupt/no boss ~35; story missing/unclear ~45; map big and empty, much running ~45; caves small/empty/dull ~30; base building pointless ~35; survival too easy, too much food/loot respawn ~35; bugs/stability ~35; performance ~25; worse than The Forest ~35; no hotkeys (fixed 28 Feb 2023) ~18; price ~15; Kelvin AI buggy (cuts down house tree) ~15; enemies few types/not scary ~20; no dedicated server ~6.
 From N91 (May 2023 on): too many raids, no peace (N93,N97,N99,N103,N137), combat unfair: blocks still cost damage, hits don't register (N99,N102,N104), no quick transfer to shelves (N99), structures break in 2-3 hits (N99).
 Facts:
-- EA Feb 2023: story 3-15 h; order: GPS points -> caves -> rebreather, rope gun -> shovel -> bunkers (maintenance card, guest card, VIP card) -> golden armour -> door -> cube -> end cutscene; choice: helicopter or backpack (take bag on beach = helicopter leaves, you stay) N27, N43. No final boss in Feb 2023 (added 23 Mar demon boss; 23 Jun end boss).
+- EA Feb 2023: story 3-15 h; order: GPS points -> caves -> rebreather, rope gun -> shovel -> bunkers (three cards; the order maintenance, guest, VIP stands in NO source, corrected 2027-01-02) -> golden armour -> door -> cube -> end cutscene; choice: helicopter or backpack (take bag on beach = helicopter leaves, you stay) N27, N43. No final boss in Feb 2023 (added 23 Mar demon boss; 23 Jun end boss).
 - First released versions: lighter burns purple (N3,N18,N42 "retrowave"), retrowave radios in caves and camps (N42), retrowave main menu.
 - Start: two helicopters, shot at; player knocked out by an unknown person (N42,N58); player's gear: GPS, axe. Kelvin deaf after crash. Searching 3 people: Puffton father, mother, daughter (N42). Virginia 3 legs 3 arms. She mourns at Kelvin's body (N33,N75).
 - GPS marks: caves (cave icon when near), 3 green points (team graves/hatches), 3 purple ! (team trackers): one to climb, one to swim, one to dig (N59). Map zoom middle mouse (N20,N61).

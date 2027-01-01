@@ -29,7 +29,7 @@ You win by leaving the island with the helicopter. You can also stay and go on f
 7. **First shelter.** Tarp on the ground, a stick to hold up one corner: a place to sleep and save, two things needed, can be taken along again (P573, P668). First fire from broken sticks (Steam store page).
 8. **First visitor.** A single cannibal looks from behind a rock, comes nearer, goes away again (P133, P201, 005-watcher-on-a-boulder.jpg). On normal the first real attack comes after three or four days (N325, P780).
 
-**What good first hours look like according to players** (P34, P694): go to the boat off the west shore for the pistol, to the hanging body for the flashlight, make a bow from a stick, tape and rope, shoot gulls for feathers, hit heads with arrows, burn dead cannibals and take the bones for bone armour. Those who choose the mountain start find a small cave with supplies above and a river leading down to good building ground.
+**What good first hours look like according to players** (P34, P694): go to the boat off the west shore for the pistol, to the hanging body for the flashlight, make a bow from a stick, tape and rope, shoot gulls for feathers, hit heads with arrows, burn dead cannibals and take the bones for bone armour. Those who wake on the mountain find a small cave with supplies above (P34, February 2023) and a river leading down to good building ground, with more stores on the way (P694, October 2025).
 
 ## 3. How it teaches itself, and where it fails
 
@@ -60,7 +60,7 @@ The story is a chain of keys. A short form (details of every place in 02-content
 | Water | time, running, sleeping (N800, N929) | streams and lakes, boiled water, rain collector, energy drinks; clean or dirty: see below | the same |
 | Rest | time awake, wood work | sleep; sitting on a chair or bench (five real minutes fill it, N435); energy mix | less stamina |
 | Warmth | winter, night, water, wet clothes | fire, a torch in the hand, warm clothes, hot soup, a roof | stamina falls by up to half (N920); with "hard survival" health and stamina also come back more slowly (News 2023-05-26) |
-| Health | blows, falls, fire, bad water, rotten food | medicine, health mix, food a little; no quick healing by itself (P99). Sleep: disputed. N938 (October 2026) finds "sleep not healing you AT ALL anymore", so it did before; N929 in the same month still speaks of a "heal, eat, and sleep simulator" | see death |
+| Health | blows, falls, fire, bad water, rotten food | medicine, health mix, food a little; no quick healing by itself (P99). Sleep: disputed. It healed once, but now "sleep not healing you AT ALL anymore" (N938, October 2026); a "heal, eat, and sleep simulator", says another in the same month (N929) | see death |
 | Strength | felling, building, fighting raise it (P300), up to 100 (N435; the command list P447 calls 50 the full level) | work | you chop faster, hit harder (P300) and have more health (P447); it does not let you carry more logs (P866) |
 | Armour | each blow breaks pieces | put on new pieces made from leaves, bones, hides or parts from the printer | the blows go to health |
 
@@ -73,7 +73,7 @@ The story is a chain of keys. A short form (details of every place in 02-content
 - **Food that turns.** Fresh, then old, then rotten. Dry it on a rack to keep it. In EA rotten food could even be cooked well again (P69).
 - **How hard is it?** Disputed, and it hangs on mode and date.
   - **Easy** is what most say who speak of it, in both camps: tins, drinks and medicine lie everywhere and come back, so the needs are soon a side matter (N76, N85, P267, P346, P912). About one negative review in eleven complains of it (10 of 113 in a hand count, see 09-13).
-  - **Hard**, say others: "there's precious little food to find around" (N195, November 2023); "I constantly struggle to find food, clean water, and rest" (N693, October 2025, about 40 hours); food hard to find early (N143, August 2023); supplies short at the start (P132, September 2023); food scarce on normal (P118 and P434, two texts so alike that they count as one voice); the bars empty "extraordinarily quickly" (N299, April 2024).
+  - **Hard**, say others: "there's precious little food to find around" (N195, November 2023); "I constantly struggle to find food, clean water, and rest" (N693, October 2025, about 40 hours); food hard to find early (N143, August 2023); supplies short at the start (P132, September 2023); food scarce on normal (P118 and P434, two texts so alike that they count as one voice); "The game is low on resources" (N383, August 2024); the bars empty "extraordinarily quickly" (N299, April 2024).
   - **Version 1.0 made it harder** for N247 (March 2024), who had played peaceful, custom and normal before: it "will make getting supplies very difficult, and weapons and tools hard to get", at least in normal mode. The makers had written of new values for food and drink on 6 December 2023 (News); the balance list of 1.0 itself is cut off in the saved news.
 
 ### Sleep, time and seasons

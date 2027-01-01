@@ -24,6 +24,7 @@ Nothing here is to be copied: no names, no island of a rich family, no deaf comr
 | What | Why | Instead |
 |---|---|---|
 | Swimsuit, see-through cloth, a love ending for a stranger who cannot speak | not for ours | the shy one is an animal or an old person in a thick coat; the bond ends in friendship |
+| An ending that "repairs" the odd companion on an operating table, and a brain injury as a running joke | not for ours (09-1; 02, section 3; 05, section 4) | the odd one stays odd and ends in a place that needs just that; the helper's blunders come from a habit, not from a wound |
 | Bare bodies among the enemies | not for ours | furs, bark, masks, clay |
 | Eating and wearing people, lamps and chairs of limbs | not for ours | bones of whales or stags found on the shore, horn, shell |
 | Bottles of spirits as weapon and joke | not for ours | lamp oil, resin |
@@ -44,16 +45,16 @@ Each chapter asks for a *room*, not for an object: a drying loft so that the map
 No family one doesn't know. The player loses something he himself had in the first ten minutes (the lamp a friend gave him, the voice on the radio that taught him to build), and everything found later speaks of this one loss. At each third of the way one answer is given in full. Answers 09-1.
 
 ### 3. An end with weight, built first
-The last hour is made before the second one. It uses only what the player has practised all the time: building, watching, holding still. The choice is made by *doing* (which door one builds, whom one lets in), never by a line of text at the lower edge. Before the point of no return the game says so and saves. After it there is a quiet morning in which one may still walk about. Answers 09-1.
+The last hour is made before the second one. It uses only what the player has practised all the time: building, watching, holding still. The choice is made by *doing* (which door one builds, whom one lets in), never by a line of text at the lower edge, and nothing else on the screen may shine at that moment (N403 touched the glowing thing and had chosen). Before the point of no return the game says so and saves. After it there is a quiet morning in which one may still walk about. Answers 09-1.
 
 ### 4. A small land, folded
 An area one can cross in eight minutes, but with layers: floor, treetops, roots, water, and each season opens other paths. For every stretch of two minutes one thing that can be found nowhere else. If we can't fill it, we cut it. Answers 09-3.
 
 ### 5. Caves that know each other
-Six caves, one net. Each has its own rock, sound and light. In each there is a passage one sees but can't yet take, and later one comes out of it from the other side. Getting lost is allowed, because a thread of wool from the own house always shows one way back. Answers 09-8, 09-2.
+Six caves, one net. Each has its own rock, sound and light. In each there is a passage one sees but can't yet take, and later one comes out of it from the other side. Getting lost is allowed, because a thread of wool from the own house always shows one way back. (Here the GPS is no help below ground and no cave map exists, so getting lost is only a nuisance: 07, section 4.) Answers 09-8, 09-2.
 
 ### 6. The open order
-Each important tool lies in two places, and each closed place can be entered in two ways (rope or digging, diving or a dry winter). A closed door shows by its form what opens it. On the map closed places get a sign by themselves: for now, for later, done. Answers 09-10.
+Each important tool lies in two places, and each closed place can be entered in two ways (rope or digging, diving or a dry winter). A closed door shows by its form what opens it. On the map closed places get a sign by themselves: for now, for later, done. And what opens the last door is found before one stands at it, never at the far end of a cave with the whole way out still to walk. Answers 09-10.
 
 ### 7. Blows one can see
 An enemy who is hit answers each time: stumbles, drops something, limps, retreats. No enemy strikes while it is being struck. Nobody can hold the player in a chain of blows: after the first one he always has a way out. Groups of three at most. Answers 09-4.

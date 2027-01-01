@@ -2,7 +2,7 @@
 
 Nothing in this manual comes from memory. Each statement goes back to one of the sources below, or is marked as a guess, as a player's claim, or as a title seen in a search. Written on 1 and 2 January 2027.
 
-**Plainly said:** the computer this manual was written on could open no outside web page. The network refused all of them. So no press review, no wiki, no guide and no page of the makers other than Steam was read. The whole manual rests on what had been fetched from Steam on 25 December 2026.
+**Plainly said:** the computer this manual was written on could open no outside web page. The network refused all of them. So no press review, no wiki, no guide and no page of the makers other than Steam was read. The manual rests on what had been fetched from Steam on 25 December 2026, and for the press on two short second-hand texts that had been saved for another manual (see the table).
 
 ## Opened and used
 
@@ -14,6 +14,8 @@ Nothing in this manual comes from memory. Each statement goes back to one of the
 | Steam reviews | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | totals 291,396 positive and 37,667 negative; the sample of 1,998 cited as N1 to N1000 and P1 to P998 |
 | Steam review history (graph of the store page) | https://store.steampowered.com/app/1326470/ | 2026-12-25 | shares by month in 00 and 09 |
 | Store pictures, 11 | address of each picture in `images/index.md` | 2026-12-25 | 04 and `images/` |
+| OpenCritic, page of the game. **Second-hand text:** the page as given back by a fetching program, not the raw page; saved for our manual 089 as `games/089-green-hell/_work/pages/w2-opencritic-sons.txt` | https://opencritic.com/game/14371/sons-of-the-forest | 2026-12-29 | 78, "Strong", 86 % of 12 critics; marks and short words of IGN, Shacknews, GamingBolt, ZdobywcyGier, Try Hard Guides, GameLuster; used in 00, 04, 08, 09 |
+| Wikipedia, article on the game. **Second-hand text** of the same kind, saved as `w2-wikipedia-sons.txt` in the same folder | https://en.wikipedia.org/wiki/Sons_of_the_Forest | 2026-12-29 | Metacritic 86, GamesRadar+ 4.5 of 5, IGN 9 for 1.0, Shacknews 6, Rock, Paper, Shotgun; over 2 million copies in 24 hours, over 250,000 players at once on the first day; the hero's name Jack Holt; Kelvin deaf-mute; used in 00, 01, 03, 05, 08, 09 |
 | Our own finished manual 087, The Forest | `games/087-the-forest/` | 2027-01-02 | only for comparing in 10 and for its price in 09 |
 | Our own manuals 084, 085, 089, 090, 091 | `games/` | 2027-01-02 | one sentence each in 10, named there |
 
@@ -21,16 +23,18 @@ A single review can be found by its number in `_work/reviews/raw.jsonl` (field `
 
 ## Seen only as search result, page not opened
 
-Eleven searches on 2 January 2027. They return titles and addresses only, and nothing but the title was used.
+Fourteen searches on 2 January 2027 (eleven for the first writing, three for the repair). They return titles and addresses only, and nothing but the title was used.
 
 | Subject | Addresses | What the title says, and its use |
 |---|---|---|
 | Sales | pcgamer.com (selling-2-million-copies-in-24-hours), videogameschronicle.com, gamedeveloper.com, destructoid.com, 80.lv, neowin.net, gamepressure.com | 2 million copies in 24 hours; used in 00 and 03 (title only) |
 | Press reviews | gamesradar.com/sons-of-the-forest-review; shacknews.com/article/139048/sons-of-the-forest-review-score; gamingbolt.com/sons-of-the-forest-review-the-hills-have-eyes/amp; bloody-disgusting.com; gaming.net/reviews/sons-of-the-forest-1-0-review-pc/; gamereactor.eu/reviews/1249873/; game8.co; xxlgamer.sk | titles used in 00, 08, 09; no mark is in a title |
-| Totals of the press | opencritic.com/game/14371/sons-of-the-forest; legacy.prod.metacritic.com/game/pc/sons-of-the-forest | the pages exist, the figures are not shown |
+| Totals of the press | opencritic.com/game/14371/sons-of-the-forest; legacy.prod.metacritic.com/game/pc/sons-of-the-forest | the pages exist, the figures are not shown in the titles; they come from the two second-hand texts above |
 | Consoles | gamesradar.com/sons-of-the-forest-ps5-ps4-xbox-console, mein-mmo.de, ginx.tv, charlieintel.com | a console version is called possible in the future (title only); none found as released |
 | The next game | gematsu.com/2025/12/forest-3-announced, gamingbolt.com, pcgamer.com, vgchartz.com | Forest 3, December 2025; used in 00, 03, 10 |
-| Key cards, endings, fights | pcgamer.com/sons-of-the-forest-keycard-locations, gamespot.com, gamerguides.com, ginx.tv, pcgamesn.com | guides exist; not used as proof |
+| Key cards, endings, fights | pcgamer.com/sons-of-the-forest-keycard-locations ("Here are all three Sons of the Forest keycard locations"), gamesradar.com/sons-of-the-forest-keycards-maintenance-vip-guest, mein-mmo.de, gamepressure.com, gamespot.com, gamerguides.com, ginx.tv, pcgamesn.com | guides exist; the titles confirm that there are three cards, and the addresses their names; **the best places to settle which card comes first** |
+| Night vision goggles, binoculars, can opener | pcgamer.com/sons-of-the-forest-night-vision-goggles-location, pcgamer.com/sons-of-the-forest-binoculars-location, pcgamesn.com/sons-of-the-forest/binoculars-location, dotesports.com/indies/news/where-to-find-the-can-opener-in-sons-of-the-forest, gamerguides.com | guides with the places exist; no place stands in a title, so 02 says "not found" |
+| Found-footage films | gosunoob.com ("Sons of The Forest Found Footage Tape Location"), gamerguides.com/sons-of-the-forest/database/items/misc-random/found-footage, sonsoftheforest.wiki.gg/wiki/Story_Items | lists exist; no number in a title |
 | Cooking and crafting | ggrecon.com, sonsoftheforest.wiki.gg/wiki/Cooking, gamesradar.com | lists exist; not used |
 | Age rating | esrb.org, familygamingdatabase | no rating in the title |
 | Version 1.0 | pcgamer.com/sons-of-the-forest-10-launches-with-creative-mode-a-new-ending-and-an-answer-to-one-of-the-games-biggest-mysteries/; sg.news.yahoo.com; techradar.com; gamingbolt.com/sons-of-the-forest-exits-early-access-out-now-on-pc | confirms creative mode and a new ending at 1.0; advice to start a new save |
@@ -42,14 +46,14 @@ Addresses that players paste (a wiki at fandom.com, tvtropes.org, a comparison a
 
 ## What is therefore missing
 
-- Press: marks, praise and blame in detail, talks with the makers, size of the team, budget, engine version.
+- Press: the reviews themselves. Marks and a few words are known for eight papers, from second-hand texts only; talks with the makers, size of the team, budget and engine version are missing.
 - The ends of all long patch notes. Steam's news file keeps about the first 3,500 characters of each long post. For version 1.0 it breaks off in the middle of the list of new things; balance, improvements and repairs are lost.
 - 29 of 32 achievements, and how many players have them.
-- Exact recipes, values of weapons and armour, numbers of things in the world. What stands in 02 is from news and players, with gaps marked "not found".
+- Exact recipes, values of weapons and armour, numbers of things in the world; the order of the key cards; the places of binoculars, goggles, can opener and flares. Whether places told in Early Access still hold: marked row by row in 02. What stands in 02 is from news and players, with gaps marked "not found".
 - Names of most bunkers and caves as the game itself writes them. Names from players are marked so.
 - Who wrote the music and which songs run on the radio: players name bands, nothing proves it (06).
 - Pictures: only 11 could be had, all from the store, none of a menu, of the map, of building work, of a bunker, of winter or of the companions near by.
-- Age rating, player numbers after the first day.
+- Age rating, player numbers after the first day other than one player's memory (P272).
 
 ## How the reviews were read
 

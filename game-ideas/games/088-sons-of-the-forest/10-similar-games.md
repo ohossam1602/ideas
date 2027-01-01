@@ -22,7 +22,7 @@
 ### 1. The Forest
 The first game of the same makers (2014 to 2018). Every third reviewer compares. Its own manual is 087.
 - **Better there:** fear, because you know less and have no guns (P725, N645); caves that are joined and in which you get lost (N243, N654, N714); a story with a son who has been taken (N27, N804); a tight land where little is wasted (N388, P302); hits that are felt (N912); a book with goals, animals and plants (N950, P255); crafting without films (N190); each stick and stone has its use (P304).
-- **Worse there:** look, comfort, bag, free building, no helpers, fewer kinds of enemies (P33, P292, P562, P734, P874).
+- **Worse there:** look, comfort, bag, free building, no helpers, fewer kinds of enemies (P33, P292, P562, P874).
 **Point by point, in the words of those who know both:**
 
 | Matter | Better in the first game | Better in this one |
@@ -33,7 +33,7 @@ The first game of the same makers (2014 to 2018). Every third reviewer compares.
 | Land | tight: N388, P302, P304 | more beautiful and varied: P292, P313 |
 | Finding the way | no GPS, own discovery: N602, N227, N676 | no more wandering: N491, P638 |
 | Building | easier plans: N153, N510, P138; bridges between trees: N800 | free and by hand: P33, P562, P320, N923; everything comes back when taken apart: P625 |
-| Bag and crafting | no films, open at once: N190 | look and order: P33, P734, N923 |
+| Bag and crafting | no films, open at once: N190 | look and order: P33, N923 |
 | Hunting | hides and horns had uses of their own: N800, N445 | nothing named |
 | Fighting | heavy, felt blows: N912 | P69 |
 | Death | something to lose: N736, N800, P956 | nothing named |

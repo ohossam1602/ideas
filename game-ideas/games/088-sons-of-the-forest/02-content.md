@@ -1,8 +1,8 @@
 # Sons of the Forest: content
 
-Spoilers everywhere. N = negative review, P = positive review, News = post by the makers on Steam with date. No wiki could be opened, so this inventory is put together from the makers' patch notes, the store page, the pictures and about 2,000 reviews. Names in English are the game's own where the news or the command list give them; names that I translated from a foreign review carry °, because the English name may differ.
+Spoilers everywhere. N = negative review, P = positive review, News = post by the makers on Steam with date. No wiki could be opened, so this inventory is put together from the makers' patch notes, the store page, the pictures and about 2,000 reviews. Names in English are the game's own where the news or the command list give them; names that I translated from a foreign review are marked "(translated)", because the English name may differ.
 
-**How old is each statement? Two marks, learned once.** Most guides among the reviews were written in Early Access (EA, 23 February 2023 to 21 February 2024), and the makers moved things afterwards. P216 (December 2023): "They did spread the inventory items around the map a little better than they were for early release". P694 (October 2025) warns that updates change where clothes, blueprints and weapon parts lie, so that old guides are often wrong. So every table of places, items and story steps has a column **As of**:
+**How old is each statement? Two marks, learned once.** Most guides among the reviews were written in Early Access (EA, 23 February 2023 to 21 February 2024), and the makers moved things afterwards. "They did spread the inventory items around the map a little better than they were for early release" (P216, December 2023). Updates change where clothes, blueprints and weapon parts lie, warns P694 (October 2025), so that old guides are often wrong. So every table of places, items and story steps has a column **As of**:
 
 | Mark | What it means |
 |---|---|
@@ -73,9 +73,9 @@ The order that works, with what each step gives. Steps 1 to 5 can be done in oth
 | 17 | Landing place on the east coast | fight with the changed Jianyu (since 23 June 2023) | the choice | 1.0+ 2026-09 (P932) |
 | 18 | Helicopter or backpack | endings, section 3 | | 1.0+ 2026-06 |
 
-**Step 13 is the knot of the story.** N906 (August 2026) calls it the worst part: you get the recipe "at the end of the cave/bunker and then have to walk all the way out make the upgrade station and then fight a swarm". Nobody tells you beforehand; N318 had "zero indication that a horde of enemies would spawn".
+**Step 13 is the knot of the story.** You get the recipe "at the end of the cave/bunker and then have to walk all the way out make the upgrade station and then fight a swarm"; that is the worst part of the game for N906 (August 2026). Nobody tells you beforehand: "zero indication that a horde of enemies would spawn" (N318).
 
-**Steps 4 to 6 are told in two ways.**
+**Steps 4 to 6 are not told alike by all.**
 
 | Who | When | What they say |
 |---|---|---|
@@ -90,7 +90,7 @@ What is not certain: in which bunker each of the three key cards lies, which one
 
 ## 3. Endings
 
-All of it is the state of 1.0+ (sources of 2024 to 2026) unless a row says EA.
+All of it is the state of 1.0+ (each row rests on at least one source of 2024 to 2026) unless a row says EA.
 
 | Ending | How | What you see | Source |
 |---|---|---|---|
@@ -99,7 +99,7 @@ All of it is the state of 1.0+ (sources of 2024 to 2026) unless a row says EA.
 | Stay | pick up the backpack on the beach instead; the helicopters fly | you wake on the island, play on; the last piece of the artefact appears | N27, N43, N403, P688 |
 | Die in the last scene | run into the rotor blades | the game counts the days you lived | EA 2023-05 (News) |
 
-- **The ending "repairs" the odd one.** Virginia is loved because she is as she is, and the last picture of her is the table on which her third arm and leg are to go (P846, June 2026). N318 is angry: "You don't just cut the back off Quasimodo and throw him in plastic surgery!", and asks why she could not stay the same. **Not for ours.** Clean replacement: the strange friend stays exactly as they are and is seen in a place that needs just that, for example three hands at a boat-builder's bench.
+- **The ending "repairs" the odd one.** Virginia is loved because she is as she is, and one of the end pictures shows her on the table on which her third arm and leg are to go (P846, June 2026). N318 is angry: "You don't just cut the back off Quasimodo and throw him in plastic surgery!", and asks why she could not stay the same. **Not for ours.** Clean replacement: the strange friend stays exactly as they are and is seen in a place that needs just that, for example three hands at a boat-builder's bench.
 - **The choice is not understood, for two reasons.** On the screen only a small line says that you can take the backpack, so some gave up the flight without wanting it (N350, N351, P167, P508). And the eye is led to the wrong thing: N403's group of four (September 2024) saw the backpack fly up and the glowing artefact appear in its place, the only eye-catching thing in the tumult, touched it, and had chosen to stay. Once chosen it is final (P508).
 - In February 2023 there was no fight at the end at all, only a film (N1, N27).
 - "Different endings" are named as two (P292), three (P377) or five films (P145, P198).
@@ -263,7 +263,7 @@ Numbers for how much each kind takes: not found. What stands under "Effect" is w
 | Leaf | leaves | hides, hardly protects | 1.0+ 2025-04 | P571 |
 | Deer hide | hides, cloth | not described. Later players say that hides serve only as decoration (N384, N445, P634), so whether it is still made is open | EA 2023-07 | P34, P87, P98 |
 | Bone | bones, tape, rope | good first armour; the bones come from burnt cannibals | 1.0+ 2025-10 (P694) | P34 |
-| Creepy | skin of mutants; since 19 October 2023 no more from common Puffies (N190); five pieces from a big demon (P447); the swarms at the plating station bring some too (N815) | disputed. In Early Access weakened far too much: a light punch breaks a piece (N155, October 2023), a finger mutant takes two at a blow (N143, August 2023). Armour health was raised for all kinds on 6 December 2023 (News). Later "the only one you'll be using" (N442, December 2024) | 1.0+ 2026-04 | as named |
+| Creepy | skin of mutants; since 19 October 2023 no more from common Puffies (N190); five pieces from a big demon (P447); the swarms at the plating station bring some too (N815) | disputed. In Early Access weakened far too much: a light punch breaks a piece (N155, October 2023), a finger mutant takes two at a blow (N143, August 2023). Armour health was raised for all kinds on 6 December 2023 (News). Later "the only one you'll be using" (N442, December 2024), though N383 (August 2024) wishes for something "more workable" | 1.0+ 2026-04 | as named |
 | Tech | printed mesh, circuit boards, tape, battery (guess on the exact list) | how strong: not found; does not warm (P277) | 1.0+ 2024-03 | P68, P100, P277 |
 | Golden or "Ancient" | found as a whole in cave D | does not break (P312), works against demons (70 % since 23 March 2023, News), opens the last door. P100 says it did not stop common blows in July 2023 | 1.0+ 2024-05 | News, P312 |
 | A new kind, 13 March 2024 | not named in the news (guess: gilded) | | 1.0+ 2024-03 (News) | News |
@@ -403,6 +403,8 @@ Until late 2023 players complained of two or three kinds in all caves (P165, N59
 
 ## 17. Bosses
 
+**As of:** all three are told again after 1.0: Puffton (P634, July 2025), big demon (N792, February 2026), Jianyu (P932, September 2026).
+
 | Fight | Where | How it goes |
 |---|---|---|
 | Mr. and Mrs. Puffton, changed | dining hall of the food bunker | both at once, with Puffies; burst into the room after a short film |
@@ -412,6 +414,8 @@ Until late 2023 players complained of two or three kinds in all caves (P165, N59
 Players find all of them easy with the arms given just before. A few lost much ammunition alone on hard (N139, P743).
 
 ## 18. Animals
+
+**As of:** 1.0+ 2024-11 (P447 lists most of them); dates stand where the makers added one.
 
 | Animal | Gives or does |
 |---|---|

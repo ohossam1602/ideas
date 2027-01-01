@@ -34,7 +34,7 @@ Names of songs and bands are players' beliefs, not proven: a song called "Never 
 ## 3. Voices
 
 - The hero does not speak. Kelvin and Virginia make sounds only.
-- Before 1.0 the scenes had next to no speech: P69 heard one line. 1.0 brought new voices for five films, the dining hall, the gold room, the meeting with Timmy, Jianyu's entry, and for one found film (News 2024-02-22). Language: English with subtitles since 31 August 2023.
+- Before 1.0 the scenes had next to no speech: P69 heard one line. 1.0 brought five new film scenes, new or reworked voices for the dining hall, the gold room, the meeting with Timmy and Jianyu's entry, and a voice for one found film, "Sahara confidential" (News 2024-02-22). Language: English with subtitles since 31 August 2023.
 - Shawn Ashmore as Timmy: pleased some, seemed a waste to others for so few lines (P327, N507).
 - Bunkers have announcements from loudspeakers since 20 July 2023 (News).
 - Voice chat by distance with filters for cave and water, and two-way radios: P912 calls this the best way to play; P651 finds the sound too poor.
