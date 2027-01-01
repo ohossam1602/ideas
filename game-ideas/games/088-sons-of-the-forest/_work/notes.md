@@ -5,6 +5,7 @@
 - Written: files 00 to 12, images/index.md (11 pictures). First repair, second check and second repair done 2027-01-02; next: third check.
 
 ## Problems and blockers
+- **Check 3 (2027-01-02):** 1 gap, the golden spaceship in a cave, mended by the lead with the checker's own rows. Not found: which cave holds it. The small things of `checks/088-3.md` (first attacks in N411 and P646, a blocked exit in N86, no display of the rounds in a gun in N277, the log sled in N795, the small tree house in N717) are not in the manual yet.
 - news.md keeps only the first ~3,500 characters of each long patch note: the texts of v1.0 (22 Feb 2024), all patches 01-15 and the raft patch (15 Jan 2025) are cut off. v1.0 breaks off at "Added 4 new findable bluepri". Balance, improvement and fix lists of v1.0 are therefore missing.
 - achievements.md shows only 3 of 32 achievements (29 hidden).
 - No outside website can be opened from this computer; WebSearch gives titles only.

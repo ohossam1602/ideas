@@ -1,0 +1,169 @@
+=== 00-overview.md
+line 13
+  - | Team size | not proven. Players say about 30 people (P33) or only five (P730) | reviews, both claims |
+  + | Team size | not proven. Players say about 30 people (P33), 10 to 15 (N321) or only five (P730) | reviews, all three claims |
+line 67
+  - ...es for rebreather, rope gun and shovel, bunkers for three key cards, guns, golden armour, demon cave, cube, final fight, choice; afterwards gold plating, hard creatures above groun...
+  + ...es for rebreather, rope gun and shovel, bunkers for three key cards, guns, golden armour, a plating station that must be built and guarded, demon cave, cube, final fight, choice; afterwards gold plating, hard creatures above groun...
+=== 01-gameplay.md
+line 23
+  - ... (P366, P301). One comrade says the island is uninhabited (P366). The scene can be skipped; the skip sign was made clearer on 28 February 2023 (News).
+  + ... (P366, P301). One comrade says the island is uninhabited (P366). The scene can be skipped (with S, says P29, February 2023); the skip sign was made clearer on 28 February 2023 (News).
+line 28
+  - ... GPS** blinks: three purple marks for lost teammates, green marks for supplies or graves, cave signs when you come near (P34, N59, N710).
+  + ... GPS** blinks: three purple marks for lost teammates, green marks for supplies or graves, white arches for caves (P34, N59, N710). Caves are on it from the start, most other signs show only when you come near: the rule stands in section 4.
+line 30
+  - ... behind a rock, comes nearer, goes away again (P133, P201, 005-watcher-on-a-boulder.jpg). On normal the first real attack comes after three or four days (N325, P780).
+  + ... behind a rock, comes nearer, goes away again (P133, P201, 005-watcher-on-a-boulder.jpg). When the first real attack comes differs from game to game: from the first minutes to several days (the reports stand in section 10, "Raids").
+line 49
+  - - **The walk back** is new since 1.0: the recipe lies at the end of a cave or bunker, the station can only be built after going all the way out (N906), and a horde comes while you use it (N318, P972).
+  + - **The walk back** is new since 1.0. The last door lies *inside* the last place: you reach it, must go out again, build the station outside and come in a second time (N284, March 2024). The recipe lies at the end of that cave or bunker (N906, August 2026). Timmy stands before the big door and thinks about the key for as many days as you stay away (N377, July 2024); of the horde that comes while you use the station he says nothing (N318, June 2024).
+line 50
+  - - At the start only caves and the first marks are on the GPS. Since 20 April 2023 bunkers are hidden until you read a laptop, a note or a dead man's locator (News).
+  + - **What the plating costs:** bones, ore and other pieces of armour that you must craft first (N946, November 2026). N673 (October 2025), who doesn't name the station, speaks of a "monotonous item collection checklist" that takes longer still alone, because of the carrying limits. The exact list: not found.
+line 51
+  + - **How the siege works:** you guard a thing, not yourself. The station can be destroyed when it is attacked (News 2023-10-19), and since 18 April 2024 the attackers go for it instead of for you (News). Traps can help (P972). Put the armour on outside: put on inside, it shows faults (N318).
+line 52
+  + - **The rule of the map signs:** caves are on the GPS from the start (P573, April 2025; N836, June 2026, who remembers only them), and so are the three purple marks of the lost teammates (N710, November 2025). Nearly every other sign, also a locator you placed yourself, shows only while you are inside a certain circle round it (N284, March 2024; N321, June 2024; P573). So a mark seen once can be hard to find again (N321). **The other side:** some feel that every goal stands there at once (N444, December 2024; P334, June 2024; N946, November 2026); P279 (March 2024) says both, all places are marked and the small ones are drawn in when you come near.
+line 53
+  + - Since 20 April 2023 bunkers are hidden until you read a laptop, a note or a dead man's locator (News).
+line 78
+  - ...resources" (N383, August 2024); the bars empty "extraordinarily quickly" (N299, April 2024).
+  + ...resources" (N383, August 2024); the bars empty "extraordinarily quickly" (N299, April 2024, who still calls it "quite an easy game overall").
+line 102
+  - ...* Yes: cases fill again when you load the save, unless you switch it off (N49, P492, P464). This makes the game safe for beginners and dull for others.
+  + ...* Yes: cases fill again when you load the save, unless you switch it off (N49, P492, P464); goods on shelves and some chests come back even then (N170, November 2023; N445, December 2024). This makes the game safe for beginners and dull for others.
+line 104
+  - ...nker, so you walk all the way out first), lay a weapon or armour in it, switch it on, and hold out while mutants come in waves (News; N815 and P972 praise this fight). The thing turns gold and stronger. Players like the st...
+  + ...nker, so you walk all the way out first), lay a weapon or armour in it, switch it on, and guard it while mutants come in waves, which go for the station and can destroy it (News 2023-09-29, 2023-10-19, 2024-04-18; costs and siege: section 4; N815 and P972 praise this fight). The thing turns gold and stronger. Players like the st...
+line 152
+  - - **Hiding:** leaf armour hides you (P571), but another calls hiding useless (P69).
+  + - **Charges and special moves:** N622 (July 2025) finds that enemies cannot be hurt during them; arrows and spears went right through. This may explain the spears without effect in 09-4 (guess).
+line 153
+  + - **Hiding:** a display tells in per cent how visible you are (N775, January 2026). Only P571 (April 2025) praises the leaf armour for it. Three say that hiding does little or nothing: enemies spot you "even if youre crouched in a bush" (P69, February 2023); it "does nothing its just a visual thing" (N493, January 2025); and N775 crouched in a bush at night, read "0% Visibility", and the enemies came all the same.
+line 159
+  - ...d and hanging at a cannibal camp or lying in a cave, near where you fell. You cut the rope, take your pack, which lies close by, and run (P34, P300, P576) |
+  + ...d and hanging at a cannibal camp or lying in a cave, near where you fell. You cut the rope (hold E for some seconds, N836), take your pack, which lies close by, and run (P34, P300, P576) |
+line 188
+  - | First one | after three to four days on normal (N325, P780) |
+  + | First one | **differs from game to game: from the first minutes to several days.** Late: after three to four days on normal (N325, June 2024), after about three (P780, February 2026); N372 (July 2024, normal) had one or two hours of play. Early: within ten minutes (N303, April 2024), on days one and two (N367, July 2024), seven at the tent on day one (N99, July 2023), "almost immediately" (N504, January 2025), very soon on the first day (N460, January 2025), no peace from the first day (P661, September 2025). N162 (October 2023) says it outright: in some games you wait for weeks, in others the biggest enemies stand at the door after the first night |
+line 215
+  - ...first one (makers' number repeated by P162, P255); P225 needed half an hour for some ways |
+  + ...first one (makers' number repeated by P162, P255); P225 needed half an hour for some ways at release, before there were vehicles |
+line 216
+  - ...3, P573, P640) | gets stuck between trees, must be pushed; some fall out by a fault (P152) |
+  + ...3, P573, P640) | gets stuck between trees, must be pushed; some fall out by a fault (P152). Does it run empty? N836 (June 2026) says yes, and the morning sun fills it again; P277, N242 and N801 never ran out |
+line 273
+  - ... healing and stamina speed, two values (News 2024-06-20); animals, plants, cases refilling; reduced ammunition (20 July 2023); trees growing back; traps on players; stop of time in...
+  + ... healing and stamina speed, two values (News 2024-06-20); animals, plants, cases refilling (not goods on shelves and some chests, N170, N445); reduced ammunition (20 July 2023); trees growing back; traps on players; stop of time in...
+line 295
+  - What breaks the tension: too many guns too early (N645, P305, P725), the map that shows all (P279, N63), and that after the first winter nothing new presses (P214).
+  + What breaks the tension: too many guns too early (N645, P305, P725), the map that gives the goals or draws them in as soon as one is near (P279, N63), and that after the first winter nothing new presses (P214).
+=== 02-content.md
+line 44
+  - | White arch | cave | EA 2023-03 | P34, P79 |
+  + | White arch | cave; there from the start | 1.0+ 2026-06 | P34, P79, P573, N836 |
+line 48
+  + **The rule of the map signs:** caves are on the GPS from the start (P573, April 2025; N836, June 2026, who remembers only them), and so are the three purple marks of the lost teammates (N710, November 2025). Nearly every other sign, also a locator you placed yourself, shows only while you are inside a certain circle round it (N284, March 2024; N321, June 2024; P573). So a mark seen once can be hard to find again (N321). **The other side:** some feel that every goal stands there at once (N444, December 2024; P334, June 2024; N946, November 2026); P279 (March 2024) says both, all places are marked and the small ones are drawn in when you come near. Dead soldiers' locators, too, "appear when nearby" (News 2024-02-22).
+line 71
+  - ...t found), then **all the way out again** | the recipe of the plating station. Outside you build it, lay in the armour with Solafite and hold out against a swarm (N906; N318, N444, P295, P972) | the last door | 1.0+ 2026-11; needed sin...
+  + ...t found), then **all the way out again** | the recipe of the plating station. Outside you gather what it takes (bones, ore, other pieces of armour, N946), build it, lay in the armour with Solafite and guard the station against a swarm (N906; N318, N444, P295, P972) | the last door | 1.0+ 2026-11; needed sin...
+line 72
+  - ... Metal door with a hand print, bronze for P64 and N86, golden for N691; in the east (N393) | opens only for the wearer of the armour | hell cave | 1.0+ 2025-10 |
+  + ... Metal door with a hand print, bronze for P64 and N86, golden for N691; in the east (N393), *inside* the last place, so that you pass the same way twice (N284) | opens only for the wearer of the armour | hell cave | 1.0+ 2025-10 |
+line 75
+  - | 17 | Landing place on the east coast | fight with the changed Jianyu (since 23 June 2023) | the choice | 1.0+ 2026-09 (P932) |
+  + | 17 | Landing place on the east coast | just before it a heap of goods, for N723 (November 2025) a clear sign that the end comes; fight with the changed Jianyu (since 23 June 2023) | the choice | 1.0+ 2026-09 (P932) |
+line 78
+  - ...Nobody tells you beforehand: "zero indication that a horde of enemies would spawn" (N318).
+  + ...Nobody tells you beforehand: "zero indication that a horde of enemies would spawn" (N318). N284 (March 2024) tells the same way: you reach the last place, must go out, make the things and come in again. The swarm goes for the station, not for you, and can destroy it (News 2023-10-19, 2024-04-18). Costs and siege: 01-gameplay.md, section 4.
+line 265
+  - | Leaf | leaves | hides, hardly protects | 1.0+ 2025-04 | P571 |
+  + | Leaf | leaves | hardly protects; said to hide you (P571), but three players find that hiding does nothing (P69, N493, N775; see 01, section 8) | 1.0+ 2026-01 | as named |
+line 379
+  - | Elise | claws of bone tied to her hands | not described; P255 compares her with a comic hero with claws | 30 November 2023 |
+  + | Elise | claws of bone tied to her hands | flies at you through the air and slashes; arrows and spears pass through her meanwhile ("the knife hand cannibal", N622, July 2025, most likely she); P255 compares her with a comic hero with claws | 30 November 2023 |
+=== 03-progression-and-economy.md
+line 42
+  - ...es back: more and better armed cannibals with the days, mutants above ground later, waves while you plate something with gold, hard creatures after the end. Since 20 July 2023 a go...
+  + ...es back: more and better armed cannibals with the days, mutants above ground later, waves that go for the station while you plate something with gold, hard creatures after the end. Since 20 July 2023 a go...
+line 54
+  - | Batteries, circuit boards | short in some phases | N170 |
+  + | Batteries | run short if you do not reload for loot; killed cannibals drop them and duct tape | N170; circuit boards pile up unused for N815 |
+line 57
+  - Those who want need can have it: custom games with few finds, no refilling and reduced ammunition, or hard survival (P912, N783). Players who start on normal do not ...
+  + Those who want need can have it: custom games with few finds, no refilling (though goods on shelves and some chests come back even then: N170, N445) and reduced ammunition, or hard survival (P912, N783). Players who start on normal do not ...
+line 71
+  - ...5 GBP in October 2023 (P146); the price did not rise at 1.0 as far as the sources show (P295 pays 29 EUR in April 2024) |
+  + ...5 GBP in October 2023 (P146); the price did not rise at 1.0 as far as the sources show (P287 pays 25 GBP and P292 29 EUR in March 2024) |
+line 81
+  - | Much game for 30 dollars: P287, P593, P295 | Too little for the price: 8 of 113 negative reviews in a hand count complain of the pri...
+  + | Much game for 30 dollars: P287, P593, P292 | Too little for the price: 8 of 113 negative reviews in a hand count complain of the pri...
+=== 07-controls-and-interface.md
+line 16
+  + | M | the map (GPS) | P44 (February 2023) |
+line 17
+  + | G | a waypoint (P44, February 2023); closes the film in which a new thing is looked at (N284, March 2024) | P44, N284 |
+line 20
+  - | Ctrl | crouch | P201 |
+  + | Ctrl | P201 says only, in a half-joking list, that whoever jumps off a cliff and holds it takes no fall damage. That it means crouching is a **(guess, from general knowledge, not proven here)** | P201 |
+line 24
+  + | E held for some seconds | cuts you free after death, with the film of the escape | N836 |
+line 25
+  + | S | skips the opening film (P29); Esc and space are named among the usual skip keys (News) | P29, News 2023-02-28 |
+line 31
+  - ...d not the hand: L for the lighter, I for the bag). The state is that of the review named: N41, N86, P79 early 2023, N190 November 2023, N661 September 2025. Further standard keys, such as jump, throw or the walkie-talkie: not found.
+  + ...d not the hand: L for the lighter, I for the bag). The state is that of the review named: P29, N41, P44, N86, P79 early 2023, N190 and P201 November 2023, N284 March 2024, N661 September 2025, N836 June 2026. Further standard keys, such as jump, throw or the walkie-talkie: not found.
+line 44
+  - ...a bar for stamina (N435, P69), armour in segments that break off one by one (N143, N155). Shown only when they change (guess) |
+  + ...a bar for stamina (N435, P69), armour in segments that break off one by one (N143, N155). The signs of life hang on the screen all the time, says N321 (June 2024) |
+line 45
+  + | Visibility | how well you can be seen, in per cent: crouched in a bush at night N775 (January 2026) read "0% Visibility", and the enemies came all the same. Where on the screen: not found |
+line 65
+  + **The rule of the map signs:** caves are on the GPS from the start (P573, April 2025; N836, June 2026, who remembers only them), and so are the three purple marks of the lost teammates (N710, November 2025). Nearly every other sign, also a locator you placed yourself, shows only while you are inside a certain circle round it (N284, March 2024; N321, June 2024; P573). So a mark seen once can be hard to find again (N321). **The other side:** some feel that every goal stands there at once (N444, December 2024; P334, June 2024; N946, November 2026); P279 (March 2024) says both, all places are marked and the small ones are drawn in when you come near.
+=== 08-what-players-liked.md
+line 47
+  - **Why:** you see a mind, not a spawn point. You can read them and act on it: hide, point a gun, hold your ground or leave.
+  + **Why:** you see a mind, not a spawn point. You can read them and act on it: point a gun, hold your ground or leave.
+=== 09-what-players-disliked.md
+line 31
+  - **Why:** size was promised and delivered before the content. Because every goal is marked on the GPS, the ground between two marks is only distance.
+  + **Why:** size was promised and delivered before the content. Because the GPS gives the goals (caves from the start, most others as soon as you come near; 01, section 4), the ground between two marks is only distance.
+line 36
+  - ... are thrown about you can neither block nor roll. Spears go through a chest without effect. Enemies pass doors and walls or appear inside the fence; they come by the clock, not by what you did. Sleep is broken again and again.
+  + ... are thrown about you can neither block nor roll. Spears go through a chest without effect (N622 finds that enemies cannot be hurt during a charge or a special move). Three find hiding useless (P69, N493, N775): the display says "0% Visibility" and they come all the same (N775). Enemies pass doors and walls or appear inside the fence; they come by the clock, not by what you did. When the first attack comes differs from game to game, from the first minutes to several days (N303, N162; all reports: 01, section 10), so the quiet beginning is left to chance; N303 was attacked while still learning how the game works. Sleep is broken again and again.
+line 40
+  - ... on the one who takes it. And after a fight give a stretch of peace that can be counted on.
+  + ... on the one who takes it. And after a fight give a stretch of peace that can be counted on, a sure one at the very beginning too. A display must never promise what the enemies do not keep.
+line 78
+  - **What exactly:** many marks on the map from the start (N444) and no hint which one can be entered. The shovel cave needs the rope gun and the rebreather, the grave needs the shovel, the bunker needs the card, the last door needs a plated armour. That last step is the worst for N906: the recipe of the plating station lies at the end of a cave or bunker, so you walk all the way out, build, fight off a swarm, and only then may go on. Whoever starts at the wrong end walks for hours. No page of goals, no explanation of the...
+  + **What exactly:** the map gives marks, but no hint what they mean (P573) or which one can be entered. Caves are there from the start, nearly all others show only inside a circle round them, so that a mark seen once is hard to find again (N321); to N444, P334 and N946 it feels as if every goal stood there at once. The shovel cave needs the rope gun and the rebreather, the grave needs the shovel, the bunker needs the card, the last door needs a plated armour. That last step is the worst for N906: the recipe of the plating station lies at the end of a cave or bunker, so you walk all the way out, gather bones, ore and other pieces of armour (N946), build, guard the station against a swarm, and only then may go in again (N284 tells the same way). Timmy waits at the door for days and says nothing of the swarm (N377, N318). Whoever starts at the wrong end walks for hours. No page of goals, no explanation of the...
+line 99
+  - **What exactly:** boxes fill again when you load; hunger, thirst and cold never kill below the hardest mode, they only shorten the breath;...
+  + **What exactly:** boxes fill again when you load, those on shelves and some chests even when that is switched off (N170, N445); hunger, thirst and cold never kill below the hardest mode, they only shorten the breath;...
+=== 10-similar-games.md
+line 18
+  - | Grounded | 2 | 2 | fear in bright light |
+  + | Grounded | 3 | 3 | fear in bright light |
+line 20
+  - | The Long Dark, Palworld, No Man's Sky | 1 each | 0 | |
+  + | Palworld | 2 | 0 | |
+line 21
+  + | The Long Dark, No Man's Sky | 1 each | 0 | |
+line 83
+  - ...astly more interesting world and story." (N255); a wheel for quick choice of things (N190).
+  + ...astly more interesting world and story." (N255); a wheel for quick choice of things (N190); N836 finds that it understood better what made the first Forest game fun.
+=== 11-how-ours-could-be-better.md
+line 33
+  - | A GPS with every goal marked from the first minute | kills wonder (09-3, 09-16) | a map that grows with what you have seen |
+  + | A GPS that gives the caves from the first minute and shows the rest only inside a hidden circle | kills wonder (09-3, 09-16), and a mark seen once is hard to find again (09-10) | a map that grows with what you have seen and keeps it |
+line 63
+  - ...ng a path, and can be seen from a tower an hour before. They never appear inside a fence. After a repelled or avoided raid there are three sure days of rest. Who pays heed to the strangers' limits (marks at trees) is left alone longer. Answers 09...
+  + ...ng a path, and can be seen from a tower an hour before. They never appear inside a fence. The first one comes only when the first roof has stood for a night, in every game alike. After a repelled or avoided raid there are three sure days of rest. If the screen says that the player is hidden, then no stranger comes. Who pays heed to the strangers' limits (marks at trees) is left alone longer. Answers 09...
+=== 12-sources.md
+line 26
+  - Fourteen searches on 2 January 2027 (eleven for the first writing, three for the repair). They return titles and addresses only, and nothing but the title was used.
+  + Sixteen searches on 2 January 2027 (eleven for the first writing, three for the first repair, two by the second checker). They return titles and addresses only, and nothing but the title was used.
+line 36
+  + | Places of single things, all key cards, a map | gamesradar.com/sons-of-the-forest-item-locations, pcgamer.com/sons-of-the-forest-action-cam-location, pcgamer.com/sons-of-the-forest-rope-gun-zipline-location, pcgamer.com/sons-of-the-forest-winter-jacket-location, progameguides.com (all key cards), guides.gamepressure.com (interactive map for 1.0) | found by the second checker; guides exist, nothing of them is used. Worth opening from another computer |
+57 places changed since the copy of 01.01. 23:17

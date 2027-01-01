@@ -8,7 +8,7 @@ Nothing could be listened to; this is what players, the news and the store page 
 |---|---|---|
 | In play | almost none. Silence, wind, insects, water; short stings when something happens | P301, P304, P327, P714, P918 |
 | Main menu | dark, heavy with bass; some miss the piano of the first game. In February 2023 the menu had a look and sound of the 1980s with violet light | P327, P656; N42 |
-| Radios | the musical heart. Many real songs, from soft rock and funk of the 1970s to 1990s to techno and a Russian hard bass song | P313, P189, P192, P222, P511, N414 |
+| Radios | the musical heart. Many real songs, with a "70s-90s vibe" (P313), funky (P313, N272), techno (P528) and a Russian hard bass song (P222, P511, N414) | P313, P189, P192, P222, P511, N414 |
 | Carts | since 1.0 each golf cart has its own radio deck | News 2024-02-22 |
 | Gold room, big scenes | own music since 31 August 2023 | News |
 | Guitar | the player can strum it by the fire | News 2023-05-11, P366 |
