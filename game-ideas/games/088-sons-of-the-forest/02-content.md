@@ -109,7 +109,7 @@ About seven on the map in February 2023 of which three mattered (N59); N393 coun
 
 **What caves look like and do:** black, wet, with drips and echoes, corpses, flesh on the walls, light from hanging skull lamps. Walk, crawl, slide, climb by rope, swim under water with the rebreather (P598 counts many dives). Most have one way in and a way out near by (P77, P340, N654). They refill with enemies and supplies.
 
-**What players say:** dark and frightening at first (P381, P401, P733), then all alike: "In Sons of the Forest, you just keep walking until you see the light" (P305). About 150 of 1,000 negative reviews name caves and bunkers that look the same (my estimate).
+**What players say:** dark and frightening at first (P381, P401, P733), then all alike: "In Sons of the Forest, you just keep walking until you see the light" (P305). About one in nine negative reviews complains of caves and bunkers that look the same or are too many (12 of 113 in a hand count, see 09).
 
 ## 5. Bunkers and hatches
 

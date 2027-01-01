@@ -124,7 +124,7 @@ Solar panels, wires, bulbs (6 April 2023), electric fences (20 July 2023), batte
 
 - Against attacks: palisade, traps, height, water. Walls hold four times as much since 20 July 2023.
 - For storage, drying, sleeping well, plants and rabbits.
-- For the story: nothing but one plating device. "You don’t really have any reason to build a base; the whole game can be completed without it" (P960). About 215 of 1,000 negative reviews say the same (my estimate); P909 gives six of ten for just this.
+- For the story: nothing but one plating device. "You don’t really have any reason to build a base; the whole game can be completed without it" (P960). About one in seven negative reviews says the same (15 of 113 in a hand count, see 09); P909 gives six of ten for just this.
 - And still most good reviews are about building. The reason lies outside the rules: "It was about creating somewhere that felt like home" (P888).
 
 ## 8. Fighting

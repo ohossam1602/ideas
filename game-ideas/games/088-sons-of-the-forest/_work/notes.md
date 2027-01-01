@@ -1,14 +1,16 @@
 # Notes, game 088 Sons Of The Forest
 
 ## State
-- Started 2027-01-02. Claim checked: claims/088.md names us. Read: order, brief, instructions, lead notes, LESSONS, store.md, achievements.md, review-history.tsv, all of news.md.
-- NEXT: read negative-01..09 + long ends, then positive-01..08 + long ends, pictures, files 00-12.
+- Started 2027-01-01/02. Claim checked: claims/088.md names us. All sources in _work read whole; all 1,000 negative and 998 positive reviews read.
+- Written: files 00 to 12, images/index.md (11 pictures). Last step: gm check, mending, report.
 
 ## Problems and blockers
 - news.md keeps only the first ~3,500 characters of each long patch note: the texts of v1.0 (22 Feb 2024), all patches 01-15 and the raft patch (15 Jan 2025) are cut off. v1.0 breaks off at "Added 4 new findable bluepri". Balance, improvement and fix lists of v1.0 are therefore missing.
 - achievements.md shows only 3 of 32 achievements (29 hidden).
 - No outside website can be opened from this computer; WebSearch gives titles only.
-- Only 11 candidate pictures.
+- Only 11 candidate pictures, all from the store: no menu, map, building in progress, bunker, winter scene or companion near by.
+- My rough tallies while reading were too high for some points; a hand count on a random sample was made before 08 and 09 (see "Honest counts").
+- Another game's work folder (games/089-green-hell/_work/pages/) holds saved copies of two web pages about this game: w2-opencritic-sons.txt and w2-wikipedia-sons.txt. I did NOT open them, because the lead's note limits me to this game's _work and forbids copies of pages. If the lead allows it, they can fill the press gap in 00, 08, 09 and 12. The finished manual 089 (10-similar-games.md) names OpenCritic 78 and Metacritic 86 for this game; not checked here and not used.
 
 ## Facts from Steam (store.md, read 2026-12-25)
 - Developer Endnight Games Ltd; publisher Newnight; Windows only; price 29.99 USD, on sale 8.09. 1.0 on 22 Feb 2024; Early Access 23 Feb 2023. Single, online co-op, full controller support, cloud, Family Sharing. 32 achievements. Languages 16, full audio only English. Content: intense violence, blood and gore, horror, occasional nudity.
@@ -249,9 +251,19 @@ TOTAL positive tally (estimate over 998): forest/graphics ~430; playing with fri
 ## Pictures
 Only 11 candidates were there to choose from (Steam store page); all 11 looked at, small figures enlarged, all 11 kept. No nudity in them. Everything else of the look is described in words from reviews, news and store text.
 
-## WebSearch (2027-01-02, 9 searches of at most 12; titles only, no page opened)
+## WebSearch (2027-01-02, 11 searches of at most 12; titles only, no page opened)
 - 2 million copies in 24 hours: pcgamer.com "Selling 2 million copies in 24 hours, Sons of the Forest is definitely a hit"; videogameschronicle; gamedeveloper; destructoid; 80.lv; neowin; gamepressure.
 - Reviews: gamesradar "A great horror game and survival experience that balances terror with player freedom"; shacknews "Maybe camp somewhere else"; gamingbolt "The Hills Have Eyes"; bloody-disgusting "an evolved yet imperfect trip back into the forest"; metacritic + opencritic pages exist, scores not shown.
 - Consoles: gamesradar "PS4, PS5 or Xbox release could happen \"in the future\""; others ask; no release shown.
 - Forest 3: gematsu.com/2025/12 "forest-3-announced"; gamingbolt "Apparently Set on An Alien World"; pcgamer "actually the sequel to Sons of the Forest"; vgchartz.
+- Searches 10 and 11: press marks (no mark in any title; gaming.net, gamereactor.eu, game8.co, xxlgamer.sk, legacy.prod.metacritic.com) and the full 1.0 change list (primagames.com, progameguides.com, comicbook.com, charlieintel.com: good places to fill the gap from another computer).
 - Endings/keycards/recipes: guide titles only ("All The Endings", "Here are all three ... keycard locations", "Puffton Mini Boss Guide", "Secret ending Virginia").
+
+## Honest counts (2027-01-02), made before files 08 and 09
+Word lists in many languages over all texts (scripts tmp/stats2.py, tmp/stats3.py), negative of 1,000 / positive of 998:
+friends/co-op 300/381; building 410/349; graphics/beauty 242/337; enemies 318/349; fear 119/205; Kelvin 72/156; Virginia 49/86; seasons 59/98; vehicles, glider, zip line, raft 81/87; sound/music/radio 65/98; updates/makers 193/119; caves/bunkers 278/205; combat 211/144; performance 146/128; crash/save 104/52; empty or long ways 156/113; boring/tedious 154/46; inventory/UI 118/68; guidance/guide 86/59; animation 52/33; GPS 46/36; boss 79/39; too dark 20/26; worth the money 42/62; freedom/creative 36/53.
+Hand count on random samples (tmp/samp.py, seeds 88 and 1088): 113 negative texts (first 700 to 1,300 characters): story/ending 44 (39 %); first game better 38 (34 %); bugs, crashes, lost saves 26 (23 %); map too big/empty/long ways 18 (16 %); combat unfair/clumsy 16 (14 %); base without use 15 (13 %); building itself clumsy, limited, costly 14 (12 %); no guidance/order of items 13 (12 %); caves/bunkers alike or too many 12 (11 %); performance 12 (11 %); too easy, too much loot, no cost of death 10 (9 %); inventory/UI/map display 10 (9 %); too little new 9 (8 %); price 8 (7 %); not scary 7 (6 %); boring/repetitive 7 (6 %); multiplayer faults 7 (6 %); constant attacks/spawn inside 4 (4 %); long animations 3.
+100 positive texts (first 600 characters): graphics/nature 31; friends 30; building 19; Kelvin/companions 17; better than first 17; cannibals/mutants 16; fear/atmosphere 15; updates 7; story good 7; weapons 6; vehicles 3; seasons 3; sound 2; worth money 4; pure joke without argument ~20. Criticism inside: story/ending 7, alone boring 7, optimisation 6, map 3.
+=> My running tallies above were too high for: map (290 -> ~160), easy/loot (230 -> ~90-100), base (215 -> ~130-145), constant raids (100 -> ~40-50), caves (150 -> ~110), graphics positive (430 -> ~310-340), building positive (325 -> ~190-350). Files 08 and 09 use the sample and the word lists.
+Hours at the time of writing: negative <2 h 47, 2-10 h 214, 10-30 h 453, 30-100 h 259, >100 h 27 (median 19.1; 25 refunded); positive 54/151/277/398/118 (median 31.6).
+Themes by period (negative; EA to 21 Feb 2024 226 texts, rest of 2024 226, 2025 306, 2026 242): bugs/crash words 42 %, 20 %, 24 %, 18 %; story/ending words 49 %, 51 %, 40 %, 38 %; multiplayer words 11, 11, 13, 11 %.

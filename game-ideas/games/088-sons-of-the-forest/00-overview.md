@@ -53,7 +53,7 @@ How to read this manual: N and a number means a negative Steam review, P and a n
 - **Enemies with a life of their own.** Cannibals look at you from a distance, mourn their dead, drag wounded friends away, fight other tribes, steal logs, beg and flee (P38, P255, P305, News 2023-05-26). See 005-watcher-on-a-boulder.jpg.
 - **A helper you cannot talk to.** Kelvin reads orders on a notepad, smiles and works. He is the best-loved figure of the game and its best joke: he once felled the very tree that held the players' house (P40, P60, P88).
 - **The bag as a place.** Everything you own lies in front of you on cloth mats: 010-inventory-mat-in-party-light.jpg.
-- **A forest people stop to look at.** Wind, light, four seasons, snow that keeps tracks. Around 430 of the 998 good reviews praise the look (my estimate from reading).
+- **A forest people stop to look at.** Wind, light, four seasons, snow that keeps tracks. About a third of the good reviews praise the look (337 of 998 by word list, 31 of 100 in a hand count; see 08).
 
 ## The three loops
 
