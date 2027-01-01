@@ -3,7 +3,7 @@
 ## Basis
 
 - **Players:** 997 positive Steam reviews from ten periods between October 2018 and December 2026 (the most helpful ones of each period, not a random sample), all languages (English 436, Chinese 196, Russian 74, Spanish 72, Portuguese of Brazil 50 and others). We read all 1,992 collected texts (positive and negative) to the end: 1,066 in the first round, and in a second round the missing ends of the 926 long texts that the collector had cut. Overall Steam has 9,349 positive and 1,831 negative reviews: 84% (Steam, 2026-12-25).
-- **Counts** are our own hand counts from the first round, when long texts were still cut; read them as "about" and as lower limits. A word search by script over all complete English texts gives the same picture (table at the end of `09-what-players-disliked.md`). One review can name several points.
+- **Counts** are our own hand counts from the first round, when long texts were still cut; read them as "about", not as exact figures. A word search by script over all complete English texts gives the same picture (table at the end of `09-what-players-disliked.md`). One review can name several points.
 - Numbers such as P62 are review numbers in our portions. Quotes marked "translated" were not English.
 - Happy players had played 11.2 hours at the middle value when they wrote, unhappy ones 3.8.
 
@@ -11,7 +11,7 @@
 
 ### 1. A feeling of dread that never ends
 **What:** not single shocks but hours of tension: the house could do something at any moment, and mostly does not.
-**How often:** about 615 of 997 (62%), the most named strength by far.
+**How often:** about 615 of 997 (62%), the most named strength.
 **Why:** known everyday rooms, darkness, slow walking, small random signs, no safe rule. The player frightens himself.
 **Quotes:** "The *constant state of dread* that I feel when I play this game is unparalleled." (P606) "This game lets you scare yourself." (P638) "Is there something in the dark there with you? The answer is ... sometimes." (P253, translated)
 **For a new game:** plan the quiet time first. Ten minutes in which nothing happens are content, if a lamp hums and a door is ajar.
@@ -32,21 +32,21 @@
 
 ### 4. Sound that plays with the head
 **What:** creaks, rain, footsteps that do not quite fit your own, voices too quiet to understand.
-**How often:** about 297 of 997 (30%).
+**How often:** about 250 of 997 (25%) use a word for sound or music (word count, not all of it praise).
 **Why:** you hear more than you see; most sounds are harmless, so each one is a question.
 **Quotes:** "Every single noise will send shivers down your spine." (P380) "The definition of Nightmarish ASMR" (P480)
 **For a new game:** sound designer from day one; each room and ghost with its own sound (see `06-sound-and-music.md`).
 
 ### 5. The heir of a lost game
 **What:** players missed the cancelled Silent Hill of 2014 and found it here.
-**How often:** about 176 of 997 (18%) call it the heir of "P.T.".
+**How often:** about 150 of 997 (15%) name "P.T.", Silent Hills or the playable teaser (word count); how many of them call it the heir was not counted apart.
 **Why:** same corridor feeling, but a full game with a whole house.
 **Quotes:** "This developer took P.T. and turned it to P.T.S.D." (P202) "Where Amnesia felt like being inside of a great horror movie, Visage feels like being inside of a waking nightmare." (P201)
 **For a new game:** look for a wish that a big company left unfulfilled, and fulfil that one thing completely.
 
 ### 6. Waiting instead of cheap shocks
 **What:** few loud jump scares, often with a preparation; many frightening things happen silently at the edge of the view.
-**How often:** about 167 of 997 (17%).
+**How often:** roughly 120 of 997 (12%), an estimate: about 205 good reviews mention jump scares or cheap scares, and of 40 read, 23 praise the restraint.
 **Why:** a shock is over in a second; an expectation lasts. A figure that only stands there leaves the work to you.
 **Quotes:** "When you have to take a break after 20 minutes and haven't even dealt with any blatant jump scares, you know they nailed it." (P290) "Jump scares aren't frightening, the waiting is." (P58, translated)
 **Best example:** a baby monitor shows a room with a gramophone and a woman standing behind the corner. About 20 minutes later you stand in front of this very room. The player could not press "forward" and stopped until the next day (P59, Early Access 2018).

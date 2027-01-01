@@ -21,7 +21,7 @@ There are no levels, points, shops, skills or upgrades. The player never becomes
 | Opening | 0 to 15 minutes | progress room, living room, hall, upper floor | straight line |
 | Free search | up to an hour, for some three | three start objects | almost nothing says that they start chapters (one review speaks of a yes/no window, N625; one player lost 3 hours here, N636) |
 | First chapter | 2 to 4 hours | basement, garage or hospital, chapter tool | one object after the other |
-| Second and third chapter | 2 to 6 hours each | other worlds; tapes begin to appear | same house, changed |
+| Second and third chapter | Dolores about 5 hours (N221), up to 9 without a guide (P412); Rakan 40 minutes (P397) to 1.5 or 2 hours (N227, N257) | other worlds; tapes begin to appear | same house, changed |
 | Tapes | 2 to 3 hours | cellar, secret places | needs all three tokens (Guide A) |
 | Ending | 15 minutes | painted wall | whole mask, or none for "Void" |
 | After the end | 0 to 20 hours | flat 302, dolls, alien, achievements | nothing new to play |
@@ -113,7 +113,7 @@ There are no daily tasks, no grind, no timers, no online part.
 **What this teaches**
 - Selling chapter by chapter kept a five-person studio alive for two years.
 - Silence is punished: in spring 2019, when only small fixes came, the monthly share fell to between 66% and 73%. In 2020 players complained of silence from January to October (N146, N149, N153, N204, P214, N210): "Stop being mute" (N146).
-- A price jump of 40% on release was accepted by most: only about 30 of 995 negative reviews are mainly about price.
+- A price jump of 40% on release was accepted by most: about 60 of 784 negative reviews after it call the game too dear or advise to wait for a sale (8%), against 19 of 211 before it (9%).
 - Old bugs cost trust for years: "the game has not received any bug fixes for years now" (N983).
 
 **Revenue:** no official figure found. Owners are estimated at 500,000 to 1,000,000 on Steam (SteamSpy); console numbers not found.

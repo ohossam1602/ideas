@@ -215,7 +215,7 @@ There is no multiplayer. Still, about 40 of 997 positive reviews tell of playing
 |---|---|
 | Is the ghost harmless while sanity is normal? | yes (P472); no (N973). P245 explains both: random visits follow sanity, story attacks do not |
 | Can ghosts put out candles? | no (Wikipedia); yes, they go out in odd events (N303, Gameblog) |
-| Do candles and bulbs matter? | "useless" (N834, P741) or essential (N533 lists them as a chore); AG finished without needing them |
+| Do candles and bulbs matter? | "useless" (N834, P741); a janitor's chore (N533); AG finished without needing them |
 | Must the chapters be played in order? | free (most guides); one player found Dolores only after others (P652) |
 | Eye in the portrait | stare for seconds (SR) or poke it out (Guide A, B) |
 | Do doors stop a hunting ghost? | George in the study, yes (SR, Guide C) or no (comment under Guide C); Lucy, yes from a lit room (P569); never, they warp through (N912) |

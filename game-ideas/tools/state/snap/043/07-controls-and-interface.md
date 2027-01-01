@@ -104,7 +104,7 @@ Text windows for sanity, candles and basic actions; a card that says the game is
 | Calm mode | none; asked for (P591) |
 | Dark picture | gamma slider; still too dark for some (N719) |
 | Handhelds | Steam Deck: runs (N718), but one player could not drop the pills (N742); Asus ROG Ally: left stick did not work (N651); official rating not found |
-| Very wide screens | only with a helper program made by others (P548); cut scenes are cropped at 21:9 (PCGW) |
+| Very wide screens | 21:9 stands in the game's own video menu (picture 041), with cropped cut scenes (PCGW); still wider screens only with a helper program made by others (PCGW, P548) |
 | Virtual reality | promised, never delivered; works for some through a mod (P683, P707) |
 
 ## 10. What is clumsy, most important first

@@ -18,7 +18,7 @@
 | Story and ending | about 70 (7%) | some |
 | Too dark, flashes, headache | about 55 (6%) | few |
 | Light and sanity as a chore | about 40 (4%) | few |
-| Price | about 30 (3%) | few |
+| Price | about 80 (8%) | few |
 
 ## Players, most important first
 
@@ -113,7 +113,7 @@
 
 ### 13. Price against what you see of it
 **What:** 34.99 USD for a game that many leave after two hours.
-**How often:** about 30 of 995.
+**How often:** about 80 of 995 (8%) say the price is too high, name a lower one or advise to wait for a sale (word search over the whole texts, every hit read in its place); bare "waste of money" is not counted.
 **Why:** who gets stuck or stops early feels he paid the full price for very little (N29, after 1.3 hours; N40, in Early Access: two or three hours of play).
 **Quotes:** 30 euros too much, 15 fine (P833, translated).
 **For a new game:** 20 to 25 USD fits the market better (see table in `03-progression-and-economy.md`).
@@ -216,4 +216,4 @@ Our script looked for words in all 436 happy and 510 unhappy English reviews, to
 | sudden or unfair death | 4% | 13% |
 | P.T. or Silent Hill | 22% | 8% |
 
-What it tells a designer: even one happy player in four writes about being lost, and house and fear are named by both sides almost equally. The unhappy ones did not dislike the house. They lost patience in it.
+What it tells a designer: even one happy player in four writes about being lost, and the house is named by both sides almost equally (39% and 38%), while the happy ones name the fear much more often (55% against 40%). The unhappy ones did not dislike the house. They lost patience in it.

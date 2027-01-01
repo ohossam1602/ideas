@@ -131,7 +131,7 @@ A person who cannot leave his home; the theme is grief.
 - **How it plays (store page):** first person; you cannot leave your home, and every attempt to escape leads deeper in, along maze-like paths full of secrets; the store tags it walking simulator, exploration and puzzle. Whether anything can chase or be fought: not found.
 - **Worth learning:** the genre is still alive in 2025 and players accept quiet, sad stories at 20 USD.
 
-### 16. Allison Road (Lilith Ltd, cancelled June 2016)
+### 16. Allison Road (Lilith Ltd, cancelled June 2016; in August 2016 its creator said he would go on alone; never released)
 A townhouse, five nights, most objects can be inspected. It asked for 250,000 GBP on Kickstarter, stopped the campaign when a publisher (Team17) stepped in, and was never finished.
 - **Better:** the clear frame of five nights until three o'clock.
 - **Worse:** it does not exist.

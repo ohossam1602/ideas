@@ -1,6 +1,6 @@
 # Visage: sound and music
 
-Sound designer: Jonathan Wachoru. Composer: Peter Wicher (press kit). About 297 of the 997 positive reviews we read praise the sound (our hand count); only a few complain about it.
+Sound designer: Jonathan Wachoru. Composer: Peter Wicher (press kit). About 250 of the 997 positive reviews we read name the sound or the music (word count, not all of it praise); only a few complain about it.
 
 ## 1. The idea
 
@@ -75,7 +75,7 @@ Lucy's chapter is named as the best in music because tension rises slowly (Wikip
 
 ## 5. Silence
 
-The creepiest things happen almost without a sound, and often you understand only later that something was there all the time (P373, from Russian). "Jump scares aren't frightening, the waiting is" (P58, translated). About 167 of 997 positive reviews praise that the game does not rely on cheap loud shocks.
+The creepiest things happen almost without a sound, and often you understand only later that something was there all the time (P373, from Russian). "Jump scares aren't frightening, the waiting is" (P58, translated). Roughly 120 of 997 positive reviews (an estimate from a sample) praise that the game does not rely on cheap loud shocks.
 
 A rule we can take from this: a loud sound needs a long quiet time before it, and must mean something.
 

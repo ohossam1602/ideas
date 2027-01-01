@@ -21,7 +21,7 @@ The studio's words in 2016: "hyper-realistic look" and the mix of "banality and 
 | Height | open stairwell over two floors, balcony over the living room | `010-entrance-hall-from-above.jpg`, `011-sitting-room-from-stairs.jpg` |
 | Furniture | heavy, low, round: tufted sofas, turned legs, carved wardrobes | `005-living-room-night.jpg`, `017-girls-bedroom.jpg` |
 | Dream places | exaggerated size: vaulted hall, endless stairs, one object in a void | `062-gallery-under-skylight.jpg`, `067-maze-of-stairs.jpg`, `053-bath-of-blood.jpg` |
-| Ghosts | thin, dark uprights with one unmistakable part: hair, mask, blades, crutches | `046` to `050` |
+| Ghosts | thin, dark uprights with one unmistakable part: hair, mask, blades | `046` to `050` |
 
 **Rule to learn:** the house is only slightly wrong (too many corridors, too many doors), so the mind keeps believing it. The impossible is saved for story moments.
 
