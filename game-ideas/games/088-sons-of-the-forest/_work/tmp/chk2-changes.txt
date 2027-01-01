@@ -1,0 +1,857 @@
+=== 00-overview.md
+line 27
+  - | Sales | 2 million copies in the first 24 hours (title only: pcgamer.com, videogameschronicle.com, gamedeveloper.com). No newer number found | WebSearch 2027-01-02 |
+  + | Sales | over 2 million copies in the first 24 hours (Wikipedia, read 2026-12-29 as a second-hand text, see 12; also in the titles of pcgamer.com, videogameschronicle.com, gamedeveloper.com). No newer number found | as named |
+line 28
+  - | Players at once | about 400,000 in February 2023 and a little over 40,000 at version 1.0, both said by one player (P272) | review, not proven elsewhere |
+  + | Players at once | over 250,000 on the first day (Wikipedia, read 2026-12-29 as a second-hand text). One player remembers more: over 400,000 in the first time, then about 10,000, and again over 40,000 at version 1.0 (P272, March 2024) | as named; the two do not fit together, and no source settles it |
+line 40
+  - | Press | Scores could not be opened. Seen only as titles: gamesradar.com "A great horror game and survival experience that balances terror with player freedom"; shacknews.com "Maybe camp somewhere else"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest" (all title only) | WebSearch 2027-01-02 |
+  + | Press, Metacritic | 86 | Wikipedia, read 2026-12-29 (second-hand text, see 12) |
+line 41
+  + | Press, OpenCritic | 78, "Strong", 86 % of 12 critics | OpenCritic, read 2026-12-29 (second-hand text) |
+line 42
+  + | Single papers | Try Hard Guides 10; IGN 8, and 9 for version 1.0; GamingBolt 8; ZdobywcyGier 8; GameLuster 7; Shacknews 6; GamesRadar+ 4.5 of 5 | the same two pages. What each praised and blamed: 08 and 09, "Press" |
+line 43
+  + | Titles only | gamesradar.com "A great horror game and survival experience that balances terror with player freedom"; shacknews.com "Maybe camp somewhere else"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest" | WebSearch 2027-01-02 |
+=== 01-gameplay.md
+line 7
+  - - **You see** the world through the eyes of a soldier without a name. Nearly nothing lies over the picture: in the lower left corner signs for hunger, thirst,...
+  + - **You see** the world through the eyes of a soldier whom the play leaves without a name (P301, P366; outside it he is called Jack Holt, see 05). Nearly nothing lies over the picture: in the lower left corner signs for hunger, thirst,...
+line 19
+  - ...aving the island with the helicopter. You can also stay and go on for ever. You lose only by dying twice within a short time when alone (section 9).
+  + ...aving the island with the helicopter. You can also stay and go on for ever. You lose only when you die again too soon while alone; how soon is disputed (section 9).
+line 26
+  - ...kage, blood at his ears. If you help him he stands up. He hears nothing and does not speak. You write orders on a pad; he nods (P295, P301, N58).
+  + ...kage, blood at his ears. If you help him he stands up. He hears nothing and does not speak; the crash has also hurt his brain, which you learn only at the end (P302, see 05). You write orders on a pad; he nods (P295, P301, N58).
+line 32
+  - ... hit heads with arrows, burn dead cannibals and take the bones for bone armour. Those who choose the mountain start find a small cave with supplies above and a river leading down to good building ground.
+  + ... hit heads with arrows, burn dead cannibals and take the bones for bone armour. Those who wake on the mountain find a small cave with supplies above (P34, February 2023) and a river leading down to good building ground, with more stores on the way (P694, October 2025).
+line 46
+  - `rebreather + rope gun → shovel → dug-up hatches and graves → maintenance key card → food bunker → guest key card → VIP key card → golden armour → last cave`
+  + `rebreather + rope gun → shovel → dug-up hatches and graves → first key card → food bunker → two more key cards → golden armour → recipe of the plating station → back outside: build, plate, hold out → last cave`
+line 47
+  + - **The three key cards** are called maintenance, guest and VIP (P87, P891). Only the first step is told: a card from a dug-up place near a green mark opens the underground supermarket (P100). Which name the first one bears, and whether guest or VIP comes next: not found.
+line 48
+  + - **The walk back** is new since 1.0: the recipe lies at the end of a cave or bunker, the station can only be built after going all the way out (N906), and a horde comes while you use it (N318, P972).
+line 59
+  - ... meat, tins, noodles, bars, soups | on normal: less stamina, no death (P325, N275, P292); on hard survival also health (P325, N929; the exact rule is not in the saved notes) |
+  + ... meat, tins, noodles, bars, soups | on normal: less stamina, no death (P325, N275, P292); in the hardest modes you can die of it (P325, P932; the exact rule is not in the saved notes) |
+line 60
+  - | Water | time, running, sleeping (N800) | streams, boiled water, rain collector, energy drinks | the same |
+  + | Water | time, running, sleeping (N800, N929) | streams and lakes, boiled water, rain collector, energy drinks; clean or dirty: see below | the same |
+line 63
+  - ... Health | blows, falls, fire, bad water, rotten food | medicine, health mix, food a little, rest; no quick healing by itself (P99) | see death |
+  + ... Health | blows, falls, fire, bad water, rotten food | medicine, health mix, food a little; no quick healing by itself (P99). Sleep: disputed. It healed once, but now "sleep not healing you AT ALL anymore" (N938, October 2026); a "heal, eat, and sleep simulator", says another in the same month (N929) | see death |
+line 64
+  - | Strength | felling, building, fighting raise it up to 100 (N435, P300) | work | you chop faster, hit harder (P300) and have more health (P447); it does not let...
+  + | Strength | felling, building, fighting raise it (P300), up to 100 (N435; the command list P447 calls 50 the full level) | work | you chop faster, hit harder (P300) and have more health (P447); it does not let...
+line 67
+  - - **Dirty and clean water** since 23 June 2023: standing water costs a little health unless boiled; rain collectors give clean water. Since 1.0 dirty water or bad food makes sick; clean water or medicine heals (News 2023-06-23, 2024-02-22).
+  + - **Dirty and clean water** since 23 June 2023: "Drinking dirty water will now cause a small amount of health damage, boil water or collect in rain collector for clean water" (News). Since 1.0 dirty water or bad food makes sick; clean water or medicine heals it (News 2024-02-22). **Which water counts as dirty: not found.** What players say does not agree:
+line 68
+  +   - P34 (February 2023) and P100 (July 2023) drink from streams without any harm; the first before the rule, the second perhaps too.
+line 69
+  +   - N408 (September 2024): unboiled water at a lake or small stream "gives a 10% hunger debuff".
+line 70
+  +   - N438 (December 2024, on hard): dirty water can be drunk by the litre without harm (translated).
+line 71
+  +   - P918 (September 2026): a friend made a sport of finding out how to drink dirty water without falling ill.
+line 74
+  - - **How hard is it?** Not very. Players agree in both camps that the needs are soon a side matter, because tins, drinks and medicine lie everywhere and come back (N76, N85, P267, P346, P912). About one negative review in eleven complains of it (10 of 113 in a hand count, see 09-13).
+  + - **How hard is it?** Disputed, and it hangs on mode and date.
+line 75
+  +   - **Easy** is what most say who speak of it, in both camps: tins, drinks and medicine lie everywhere and come back, so the needs are soon a side matter (N76, N85, P267, P346, P912). About one negative review in eleven complains of it (10 of 113 in a hand count, see 09-13).
+line 76
+  +   - **Hard**, say others: "there's precious little food to find around" (N195, November 2023); "I constantly struggle to find food, clean water, and rest" (N693, October 2025, about 40 hours); food hard to find early (N143, August 2023); supplies short at the start (P132, September 2023); food scarce on normal (P118 and P434, two texts so alike that they count as one voice); "The game is low on resources" (N383, August 2024); the bars empty "extraordinarily quickly" (N299, April 2024).
+line 77
+  +   - **Version 1.0 made it harder** for N247 (March 2024), who had played peaceful, custom and normal before: it "will make getting supplies very difficult, and weapons and tools hard to get", at least in normal mode. The makers had written of new values for food and drink on 6 December 2023 (News); the balance list of 1.0 itself is cut off in the saved news.
+line 90
+  - ...snow (P57, P567, P255), cold cuts stamina; cannibals wear winter clothes (News 2023-06-23) and steal from racks (P330); fish traps stop (News 2023-03-09); ice lets enemies walk to your island house (P...
+  + ...snow (P57, P567, P255), cold cuts stamina; cannibals wear winter clothes (News 2023-06-23), and hungry, freezing islanders steal the player's goods (P330); fish traps stop (News 2023-03-09); ice lets enemies walk to your island house (P...
+line 102
+  - ...ting** since 29 September 2023: mine Solafite with the pick axe in caves, build a plating device from a found blueprint, lay a weapon or armour in it, switch it on, and hold out while mutants come in waves (Ne...
+  + ...ting** since 29 September 2023: mine Solafite with the pick axe in caves, build a plating station from a found recipe (N906: it lies at the end of a cave or bunker, so you walk all the way out first), lay a weapon or armour in it, switch it on, and hold out while mutants come in waves (Ne...
+line 157
+  - | Alone, down again too soon | final: load the last save (N233, N853, P300, P332). How long the danger lasts: not found |
+  + | Alone, down again too soon | final: load the last save (N233, N853, P300, P332). **How long the danger lasts is never shown, and players disagree:** a short time (P300, April 2024); "an unwritten cooldown on deaths that can be several real-life hours" (N853, 2026); N559 and N645 (2025) met it as any second death |
+line 158
+  + | Alone, a way round it | P190 (from November 2023 on): open the solo game as a multiplayer game for friends only. Then you come back as often as you like; the price is that time no longer stops while the bag is open |
+line 161
+  - | Hard survival | no exact difference found beyond stronger penalties |
+  + | Hard survival | needs at zero can kill in the hardest mode, though P932 hardly notices a difference; what else is changed: section 16 |
+line 173
+  - ...nds on the size of their group: one alone is timid, many are bold (News 2023-05-11). They fear a raised gun, fire, effigies, a head in your hand (007-severed-head-scares-two.jpg; P100), and the loss of comrades. Wounded ones beg or limp away (P8, P305).
+  + ...nds on the size of their group: one alone is timid, many are bold (News 2023-05-11). They shrink from a raised or brandished weapon (N62, P346) and from the loss of comrades (P201). A head in the hand stops two of them in 007-severed-head-scares-two.jpg, but P100 tried it with a skull and found that it does not do much (translated). N792 (February 2026): "you can scare them off briefly but overall cannibals will come for you regardless". Wounded ones beg or limp away (P8, P305).
+line 174
+  - 4. **Anger.** Killing raises anger; being left alone calms. If you put weapons away and stand still, some early ones go again (P133). Virginia with a shotgun makes peace impossible, because she shoots at every visitor (P1...
+  + 4. **Anger, or fear? Both are said.** Some early ones walk round you and go again by themselves (P133), and players who keep weapons away see more of their behaviour (P146, P305). P201 (November 2023, 51 hours) advises the opposite: kill the first ones you see, so that they cannot warn the others; strike at once where a group wavers; destroy camps, because then fewer come back. The makers' rule since 20 July 2023 points the same way: the more you have killed, the fewer raids (see "Raids"). Virginia with a shotgun makes peace impossible, because she shoots at every visitor (P1...
+line 190
+  - | Place | near villages more cannibals, near caves more mutants (P292), on the mountain hardly anyone but no water (P300, P428), sea and deep water are safe because they cannot swim (P201, P928),...
+  + | Place | near villages more cannibals, near caves more mutants (P292), on the mountain no cannibals, but mutants come, and there is no water (P300, P428), sea and deep water are safe because they cannot swim (P201, P928),...
+line 195
+  - Statues of sticks, bones and limbs that you build; cannibals keep away, the more parts the more fear (News 2023-05-26). Custom ones since 26 May 2023. Cannibals also build their own round your house since 14 ...
+  + Statues of sticks, bones and limbs that you build. **Meant by the makers:** they "cause fear to cannibals based on number of body parts" (News 2023-05-26). **Felt by players:** "Effigies have little noticeable impact" (N884, July 2026, on the easiest settings); a search of all reviews for effigies and totems in about ten languages found nobody who praises their effect. So the principle is good, its effect here is not proven. Custom ones since 26 May 2023. Cannibals also build their own round your house since 14 ...
+line 237
+  - | If killed he never returns. He can be knocked down and helped up; enemies and you can finish him | P22, P295, P490, N797 |
+  + | If killed he never returns. He can be knocked down and helped up. You can finish him; enemies can too, say P295 and N797, while P490 says that only you can | P22, P295, P490, N797 |
+line 254
+  - - Enemies gain health with the number of players (News 2023-03-09).
+  + - Mutants (the makers say "creepies") gain health with the number of players (News 2023-03-09); for cannibals nothing is said.
+line 256
+  - ...ir characters or packs (P265, N349), connection trouble in October 2025 and January 2026 (about 35 reviews between N678 and N773), an easy trick to double things (P152, P869), strangers in public games who destroy or c...
+  + ...ir characters or packs (P265, N349), connection trouble in October 2025 and January 2026 (18 reviews between N678 and N773, counted by reading), an easy trick to double things (P152, P869), strangers in public games who destroy or c...
+line 272
+  - ...er; copy kept when you write over (News 2023-03-23 to 2023-04-20). **No automatic saving**, which costs hours when it crashes (N233, N854; faults, crashes and lost saves together s...
+  + ...er; copy kept when you write over (News 2023-03-23 to 2023-04-20). **No automatic saving** in the normal game (on servers the word of players differs: N892 is thrown out whenever "the server autosaves", N918 found none at all), which costs hours when it crashes (N233, N854; faults, crashes and lost saves together s...
+=== 02-content.md
+line 3
+  - ...ere the news or the command list give them; names that I translated from a foreign review carry °, because the English name may differ.
+  + ...ere the news or the command list give them; names that I translated from a foreign review are marked "(translated)", because the English name may differ.
+line 4
+  + **How old is each statement? Two marks, learned once.** Most guides among the reviews were written in Early Access (EA, 23 February 2023 to 21 February 2024), and the makers moved things afterwards. "They did spread the inventory items around the map a little better than they were for early release" (P216, December 2023). Updates change where clothes, blueprints and weapon parts lie, warns P694 (October 2025), so that old guides are often wrong. So every table of places, items and story steps has a column **As of**:
+line 5
+  + | Mark | What it means |
+line 6
+  + |---|---|
+line 7
+  + | **EA 2023-07** | state of Early Access. The newest source that tells it is from that month; nothing later confirms it, so it may lie elsewhere today |
+line 8
+  + | **1.0+ 2025-10** | state of the finished game. A source of that month, written after version 1.0 came out on 22 February 2024, tells it or tells it again |
+line 9
+  + "(News)" behind a mark means that the makers said it themselves. A row with two marks says which part each belongs to. The column "Since" in later tables is another thing: the day something came into the game.
+line 16
+  - ...arge as the one of the first game (P162, P255, P267; P77 and P377 say five to six times). You reach it by helicopter and can leave it only the same way.
+  + ...arge as the one of the first game (P162, P255, P267; P77 and P377 say five to six times). The only figure is N28's, in a joking tone: "over 9 square kilometres". You reach it by helicopter and can leave it only the same way.
+line 18
+  - | Region | What it is like | What is there | Source |
+  + | Region | What it is like | What is there | As of | Source |
+line 19
+  - |---|---|---|---|
+  + |---|---|---|---|---|
+line 20
+  - ...hales, sharks in the water | one of the three starts; orange rubber boat with the pistol; body with pistol rail and radio; the cave with the rebreather | P34, P100, P694, 002-sea-turtles-on-the-shore.jpg, 003-dead-orcas-with-stun-gun.jpg |
+  + ...hales, sharks in the water | one of the three starts; orange rubber boat with the pistol; at the shore a body with a radio and pistol rounds, and one with the pistol rail; the cave with the rebreather | 1.0+ 2026-10; rail and place of the cave: EA 2023-07 | P34, P100, P301, P694, P955, 002-sea-turtles-on-the-shore.jpg, 003-dead-orcas-with-stun-gun.jpg |
+line 21
+  - ... one of the starts; about three quarters of the action lies in this quarter (N393, P79) | N393 |
+  + ... one of the starts; about three quarters of the action lies in this quarter (N393, P79) | 1.0+ 2024-08 | N393, P301 |
+line 22
+  - ...e that draws lightning, small radar dishes, carts with snow ploughs | one of the starts; a small cave with supplies, hang gliders; long sled runs | P34, P255, News 2023-06-23, 2024-02-22, P447 |
+  + ...e that draws lightning, small radar dishes, carts with snow ploughs | one of the starts; above it a small cave with supplies (P34); down the big river a small cave with tape and rope, and across the water a cave with a 3D printer and a sleeping bag (P694); hang gliders; long sled runs | 1.0+ 2025-10; cave above the start: EA 2023-02 | P34, P255, P694, News 2023-06-23, 2024-02-22, P447 |
+line 23
+  - | Golf courses | grass, ducks, a lake, several carts | round maintenance bunker C | P447, News 2023-04-20 |
+  + | Golf courses | grass, ducks, a lake | round maintenance bunker C; five of the nine golf carts that P447 lists | 1.0+ 2024-11 | P447, News 2023-04-20 |
+line 24
+  - | East side | emptier; reworked on 23 June 2023 with streams, waterfalls, lakes, villages and rope bridges | late bunkers, the door of the last cave, the landing place of the finale | News 2023-06-23, N393, P932 |
+  + | East side | emptier; reworked with streams, waterfalls, lakes, villages and rope bridges | late bunkers, the door of the last cave, the landing place of the finale | finale: 1.0+ 2026-09; the rework: EA 2023-06 (News) | News 2023-06-23, N393, P932 |
+line 25
+  - | Cove with beached sailing boats | wrecks with beds and clothes | added 11 May 2023 | News 2023-05-11 |
+  + | Cove with beached sailing boats | wrecks with beds and clothes | pyjamas lie on a sailing boat (News 2023-10-19) | EA 2023-10 (News) | News 2023-05-11 |
+line 26
+  - ...nds and lakes | 79 ponds and 34 lakes were added on 11 May 2023 | building ground, fish | News 2023-05-11 |
+  + ...nds and lakes | 79 ponds and 34 lakes were added on 11 May 2023 | building ground, fish | EA 2023-05 (News) | News 2023-05-11 |
+line 27
+  - ... landing places (P447), bases of the man Jianyu whose helicopters take off | golf carts | P447, News 2024-02-22 |
+  + ... landing places (P447), bases of the man Jianyu whose helicopters take off | golf carts | 1.0+ 2024-11 | P447, News 2024-02-22 |
+line 28
+  - | Sea | waves, whales, sharks | rafts since January 2025 | News 2025-01-15 |
+  + | Sea | waves, whales, sharks | rafts since January 2025 | 1.0+ 2025-01 (News) | News 2025-01-15 |
+line 29
+  + **How densely the vehicles lie:** P447 (November 2024) gives the places of 9 golf carts, 7 Knight V and 13 hang gliders; P528 (March 2025) came upon three carts in the first hours.
+line 34
+  - **Water:** streams and lakes are for drinking, the sea is not (P100). Dirty water since June 2023, see 01-gameplay.md.
+  + **Water:** streams and lakes are for drinking, the sea is not (P100, EA 2023-07). Since June 2023 there is dirty water, see 01-gameplay.md, section 5.
+line 36
+  - ...named by players:** the plain below the waterfall where the mountain start comes down (P34); an island in a lake, safe until winter (P630, P651); the shore, one step from water that cannibals cannot enter (P928); the mountain, safe but without water and wood (P300, P428); on water on posts (N504, P685).
+  + ...named by players:** the plain below the waterfall where the mountain start comes down (P34, EA 2023-02); an island in a lake, safe until winter (P630, P651); the shore, one step from water that cannibals cannot enter (P928); the mountain, free of cannibals but not of mutants, without water and with little wood (P300, P428); on water on posts (N504, P685). All but the first are from 2024 to 2026.
+line 40
+  - | Mark | Meaning | Source |
+  + | Mark | Meaning | As of | Source |
+line 41
+  - |---|---|---|
+  + |---|---|---|---|
+line 42
+  - ...three lost teammates: one on a boat at sea, one hanging at a cliff, one under the earth | P34, P100, N59, P918 |
+  + ...three lost teammates: one on a boat at sea, one hanging at a cliff, one under the earth | 1.0+ 2026-09 | P34, P100, N59, N710, P918 |
+line 43
+  - | Green points | hatches, bunkers, graves, supplies; the story places | P34, P100 |
+  + | Green points | hatches, bunkers, graves, supplies; the story places | EA 2023-07 | P34, P79, P100 |
+line 44
+  - | White arch | cave | P34 |
+  + | White arch | cave | EA 2023-03 | P34, P79 |
+line 45
+  - | Question and digging marks | small places added with 1.0 | P255, P174 |
+  + | Question and digging marks | small places added with 1.0 | 1.0+ 2024-02 | P255, P174 |
+line 46
+  - | Companion marks | Kelvin, Virginia, once they carry a locator | P100, News 2023-04-21 |
+  + | Companion marks | Kelvin, Virginia, once they carry a locator | 1.0+ 2025-01 | P100, P490, News 2023-04-21 |
+line 47
+  - | Own marks | by placing GPS locators, made by hand or printed | News 2023-07-20 |
+  + | Own marks | by placing GPS locators, made by hand or printed | 1.0+ 2024-12 | News 2023-07-20, N445 |
+line 49
+  - ...wo zoom steps (N284, P69). Bunkers are not shown before you find a hint (News 2023-04-20).
+  + ...wo zoom steps (N284, P69). Bunkers are not shown before you find a hint (News 2023-04-20). Below ground the GPS is no help: see 07-controls-and-interface.md, section 4.
+line 53
+  - ...s. Steps 1 to 5 can be done in other orders; from step 6 on each place opens the next one.
+  + ...s. Steps 1 to 5 can be done in other orders; from step 6 on each place opens the next one. **Mind the column "As of":** steps 2, 3, 4, 8, 9, 10 and 11 rest in part or wholly on P34 (February 2023) and P100 (July 2023).
+line 55
+  - | Step | Place | You find | It opens |
+  + | Step | Place | You find | It opens | As of |
+line 56
+  - |---|---|---|---|
+  + |---|---|---|---|---|
+line 57
+  - | 1 | Crash site | Kelvin, emergency pack, GPS, tactical axe, knife | |
+  + | 1 | Crash site | Kelvin, emergency pack, GPS, tactical axe, knife | | 1.0+ 2024-04 (P267, P301) |
+line 58
+  - | 2 | Purple mark at the cliff: hanging teammate | flashlight; modern axe in a camp at the crossing close by (P34, P100) | caves with light |
+  + | 2 | Purple mark at the cliff: hanging teammate | flashlight, once you cut the rope (N86); modern axe in a camp at the crossing close by (P34, P100) | caves with light | flashlight: 1.0+ 2025-10 (P694); axe: EA 2023-07 |
+line 59
+  - ... at sea: orange boat, sharks round it | pistol; its rail on a body at the shore (P100) | |
+  + ... at sea: orange boat, sharks round it | pistol; its rail on a body at the shore (P100) | | pistol: 1.0+ 2026-10 (P694, P955); rail: EA 2023-07 |
+line 60
+  - | 4 | Cave on the shore | rebreather, for diving (P100, P27, N27) | flooded caves |
+  + | 4 | Cave on the shore | rebreather, for diving (P100, N27) | flooded caves | place: EA 2023-07; see the note below |
+line 61
+  - ..., News 2023-10-19) | rope gun; the cross is in the same cave (P100) | ravines and shafts |
+  + ..., News 2023-10-19) | rope gun; the cross is in the same cave (P100) | ravines and shafts | rope gun: 1.0+ 2024-11 (P281, P447); cross: EA 2023-07 |
+line 62
+  - | 6 | Third cave, needs both (N79, P536) | the only shovel | everything that is buried |
+  + | 6 | Third cave, needs rope gun and rebreather (N79, P536, P918) | the only shovel | everything that is buried | 1.0+ 2026-09 |
+line 63
+  - | 7 | Third purple mark: a grave | shotgun (P100, P918) | |
+  + | 7 | Third purple mark: a grave | shotgun (P100) | | 1.0+ 2026-10 (P918, P955) |
+line 64
+  - | 8 | A dug-up hatch near a green point | a key card, first of three (P100) | the food bunker |
+  + | 8 | A dug-up hatch near a green point, not far from the cliff | a key card, first of three (P100) | the food bunker | EA 2023-07 |
+line 65
+  - ... hall with the changed Pufftons and a fight (since 9 March 2023) | next place on the GPS |
+  + ... hall with the changed Pufftons and a fight (since 9 March 2023) | next place on the GPS | crossbow: EA 2023-07; scene in the hall: 1.0+ 2024-02 (News) |
+line 66
+  - ... guitar, gold mask in a morgue, revolver, chainsaw (P100) | each place leads to the next |
+  + ... guitar, gold mask in a morgue, revolver, chainsaw (P100) | each place leads to the next | EA 2023-07 |
+line 67
+  - | 11 | Cave D, "the gold armor/rifle cave" (News 2023-10-19) | golden armour, rifle; in July 2023 also katana and golf putter at the same place (P100) | the last door |
+  + | 11 | Cave D, "the gold armor/rifle cave" (News 2023-10-19) | golden armour, rifle; in 2023 also katana and golf putter at the same place (P100, N86) | the last door | armour in a cave of its own: 1.0+ 2025-03 (P447, P536); rifle: EA 2023-10 (News); katana, putter: EA 2023-07 |
+line 68
+  - | 12 | Gold room in a bunker | scene with the cube (see 05) | |
+  + | 12 | Gold room in a bunker | scene with the cube (see 05) | | 1.0+ 2024-02 (News) |
+line 69
+  - | 13 | Since 1.0: plating device and Solafite | the armour must be strengthened with Solafite (N444, P295); a horde comes while you do it (N318, P972) | the last door |
+  + | 13 | End of a cave or bunker (which one: not found), then **all the way out again** | the recipe of the plating station. Outside you build it, lay in the armour with Solafite and hold out against a swarm (N906; N318, N444, P295, P972) | the last door | 1.0+ 2026-11; needed since 1.0 |
+line 70
+  - | 14 | Golden door with a hand print (P64), in the east (N393) | opens only for the wearer of the armour | hell cave |
+  + | 14 | Metal door with a hand print, bronze for P64 and N86, golden for N691; in the east (N393) | opens only for the wearer of the armour | hell cave | 1.0+ 2025-10 |
+line 71
+  - | 15 | Hell cave | long way with lava behind Timmy, big demon as boss (since 23 March 2023) | the cube |
+  + | 15 | Hell cave | long way with lava behind Timmy, who runs ahead (N403); big demon as boss (since 23 March 2023) | the cube | 1.0+ 2024-09 |
+line 72
+  - | 16 | The cube | a look at a golden city in another world | |
+  + | 16 | The cube | a look at a golden city in another world | | 1.0+ 2026-09 (P932) |
+line 73
+  - ...lace on the east coast | fight with the changed Jianyu (since 23 June 2023) | the choice |
+  + ...lace on the east coast | fight with the changed Jianyu (since 23 June 2023) | the choice | 1.0+ 2026-09 (P932) |
+line 74
+  - | 18 | Helicopter or backpack | endings, section 3 | |
+  + | 18 | Helicopter or backpack | endings, section 3 | | 1.0+ 2026-06 |
+line 76
+  - What is not certain: in which bunker each of the three key cards lies, since the sources contradict or skip it. Proven are their names: **Maintenance, Guest, VIP** (P87, P891), their colours yellow, red and purple (P100), and that one guest card was placed in the morgue of the residential bunker on 9 March 2023 (News). A player who finds a bunker before its card must come back (P295, N79).
+  + **Step 13 is the knot of the story.** You get the recipe "at the end of the cave/bunker and then have to walk all the way out make the upgrade station and then fight a swarm"; that is the worst part of the game for N906 (August 2026). Nobody tells you beforehand: "zero indication that a horde of enemies would spawn" (N318).
+line 77
+  + **Steps 4 to 6 are not told alike by all.**
+line 78
+  + | Who | When | What they say |
+line 79
+  + |---|---|---|
+line 80
+  + | N27, P100 | February and July 2023 | the rebreather lies free in a cave at the shore beside the start; you can have it in the first hours |
+line 81
+  + | N79 | March 2023 | rebreather and rope gun lie in two separate places, and the shovel needs both |
+line 82
+  + | P694 | October 2025 | the rebreather cave is the one most go into first |
+line 83
+  + | P918 | September 2026 | a chain: the shovel cave needs the rebreather, and the rebreather cave needs the rope gun |
+line 84
+  + P918 stands alone with the last link; whether something was changed or they came by another entrance is not known.
+line 85
+  + What is not certain: in which bunker each of the three key cards lies, which one comes first and in what order the others follow, since the sources contradict or skip it. Proven are their names: **Maintenance, Guest, VIP** (P87, P891), their colours yellow, red and purple (P100), that each opens another area (N28), and that one more guest card was placed in the morgue of the residential bunker on 9 March 2023 (News). Guides with the places exist (pcgamer.com, gamesradar.com and others, title only, see 12). A player who finds a bunker before its card must come back (P295, N79).
+line 93
+  + All of it is the state of 1.0+ (each row rests on at least one source of 2024 to 2026) unless a row says EA.
+line 97
+  - ...fter the last fight step into the helicopter | flight home with Timmy and his father. Then: Kelvin in a hospital, in pyjamas, building with blocks like a child; the hero with a printed book | N403, N875, P302, P846, N507 |
+  + ...fter the last fight step into the helicopter | flight home with Timmy and his father. Then a row of short pictures: Kelvin in a hospital ward for brain injuries, in pyjamas, building with blocks like a child; **Virginia on an operating table, about to have her extra limbs removed**; the hero with a printed book. **Not for ours**: see below the table | N318, N403, N875, P302, P846, N507 |
+line 100
+  - ... Die in the last scene | run into the rotor blades | the game counts the days you lived | News 2023-05-11 |
+  + ... Die in the last scene | run into the rotor blades | the game counts the days you lived | EA 2023-05 (News) |
+line 102
+  - - The choice is shown badly: on the screen only a small line says that you can take the backpack, so some gave up the flight without wanting it (N350, N351, P167, P508). Once chosen it is final (P508).
+  + - **The ending "repairs" the odd one.** Virginia is loved because she is as she is, and one of the end pictures shows her on the table on which her third arm and leg are to go (P846, June 2026). N318 is angry: "You don't just cut the back off Quasimodo and throw him in plastic surgery!", and asks why she could not stay the same. **Not for ours.** Clean replacement: the strange friend stays exactly as they are and is seen in a place that needs just that, for example three hands at a boat-builder's bench.
+line 103
+  + - **The choice is not understood, for two reasons.** On the screen only a small line says that you can take the backpack, so some gave up the flight without wanting it (N350, N351, P167, P508). And the eye is led to the wrong thing: N403's group of four (September 2024) saw the backpack fly up and the glowing artefact appear in its place, the only eye-catching thing in the tumult, touched it, and had chosen to stay. Once chosen it is final (P508).
+line 121
+  - About seven on the map in February 2023 of which three mattered (N59); N393 counts four caves and four bunkers for the story in 2024; 14 small caves and cella...
+  + About seven on the map in February 2023 of which three mattered: rebreather, rope gun, shovel (N59, N61); N393 counts four caves and four bunkers for the story in 2024; 14 small caves and cella...
+line 123
+  - | Cave | Place and look | Holds | Changes |
+  + | Cave | Place and look | Holds | Changes | As of |
+line 124
+  - |---|---|---|---|
+  + |---|---|---|---|---|
+line 125
+  - ... the first "?" object on 14 September 2023; hanging cross and roots on 29 September 2023 |
+  + ... the first "?" object on 14 September 2023; hanging cross and roots on 29 September 2023 | EA 2023-09 (News) |
+line 126
+  - | Cave B | rope gun cave | rope gun, cross | extension 19 October 2023; planks to break; a Sluggy blocks a way |
+  + | Cave B | rope gun cave; crowded with mutants (P281) | rope gun, cross | extension 19 October 2023; planks to break; a Sluggy blocks a way | 1.0+ 2024-11 (P447); cross: EA 2023-07 |
+line 127
+  - ...| shovel (guess, from P536 and the order) | Sluggy; entrances reworked 14 September 2023 |
+  + ...| shovel (guess, from P536 and the order) | Sluggy; entrances reworked 14 September 2023 | EA 2023-09 (News); a shovel cave as such: 1.0+ 2026-09 |
+line 128
+  - ...y reworked on 19 October 2023; P279 calls the armour cave the only one worth remembering |
+  + ...y reworked on 19 October 2023; P279 calls the armour cave the only one worth remembering | armour: 1.0+ 2025-03 (P536); rifle: EA 2023-10 (News) |
+line 129
+  - | Cave F | not described | not found | hanging cross 29 September 2023 |
+  + | Cave F | not described | not found | hanging cross 29 September 2023 | EA 2023-09 (News) |
+line 130
+  - | Pick axe cave | small | pick axe | 29 September 2023 |
+  + | Pick axe cave | small | pick axe | 29 September 2023 | EA 2023-09 (News) |
+line 131
+  - | Small cave | small | another "?" object | 9 November 2023 |
+  + | Small cave | small | another "?" object | 9 November 2023 | EA 2023-11 (News) |
+line 132
+  - ...ice caves | snow mountain, slides of ice | Solafite, supplies | extended 9 November 2023 |
+  + ...ice caves | snow mountain, slides of ice | Solafite, supplies | extended 9 November 2023 | EA 2023-11 (News) |
+line 133
+  - ...the cube | boss 23 March 2023, door needs more since 1.0, Timmy walks with you since 1.0 |
+  + ...the cube | boss 23 March 2023, door needs more since 1.0, Timmy walks with you since 1.0 | 1.0+ 2026-07 (N875) |
+line 134
+  - | Cave after the end | not described | last artefact piece (guess) | 22 February 2024 |
+  + | Cave after the end | not described | last artefact piece (guess) | 22 February 2024 | 1.0+ 2024-02 (News) |
+line 135
+  - ...nels half dug by excavators | all over the map | supplies, blueprints | 22 February 2024 |
+  + ...nels half dug by excavators | all over the map | supplies, blueprints | 22 February 2024 | 1.0+ 2024-02 (News) |
+line 136
+  + **One cave or two?** P100 and N86 (2023) found katana and golden armour in the same cave. P447 (November 2024) uses a "golden armour cave" and a "katana cave" (both translated) as landmarks. Whether these are two places today is not clear from the reviews.
+line 145
+  - | Place | Look and layout | Holds | Source |
+  + | Place | Look and layout | Holds | As of | Source |
+line 146
+  - |---|---|---|---|
+  + |---|---|---|---|---|
+line 147
+  - | Three small hatches | look exactly alike inside | one each: fire axe, compound bow, pistol (state of February 2023) | N59 |
+  + | Three small hatches | look exactly alike inside | one each: an axe, a bow, a pistol (by P100's list perhaps firefighter axe and compound bow, guess) | EA 2023-02 | N59 |
+line 148
+  - | Maintenance bunkers A, B, C | layout not described in the sources | printer goods | P447 |
+  + | Maintenance bunkers A, B, C | layout not described. Known only as landmarks: A has a hang glider on the slope to its east; B has a cannibal village beside it with a cart and a Knight V; C lies among the golf courses | what they hold: not found | 1.0+ 2024-11 | P447 |
+line 149
+  - ...k | crossbow; fight with Mr. and Mrs. Puffton and Puffies; film since 14 September 2023 | News 2023-03-09, 2023-05-11, 2023-05-26, 2023-09-14, P100 |
+  + ...k | crossbow; fight with Mr. and Mrs. Puffton and Puffies; film since 14 September 2023 | EA 2023-09 (News); hall reworked: 1.0+ 2024-02 (News) | News 2023-03-09, 2023-05-11, 2023-05-26, 2023-09-14, P100 |
+line 150
+  - ...ym, spa, cinema with the Holosprings welcome film (31 August 2023) | guitar on a bar table, action camera on a dead soldier | P295, P100, News 2023-07-20, 2023-08-31 |
+  + ...ym, spa, cinema with the Holosprings welcome film (31 August 2023) | guitar on a bar table (N430 fetched a guitar from a cave in November 2024), action camera on a dead soldier | rooms: 1.0+ 2026-02 (P295, N792); guitar, camera: EA 2023-07 | P295, P100, News 2023-07-20, 2023-08-31 |
+line 151
+  - ...with dead cultists | gold mask, guest card, pot; a helicopter flies over when you leave | News 2023-03-23, 2023-04-06, 2023-05-11, 2023-08-31 |
+  + ...with dead cultists | gold mask, guest card, pot; a helicopter flies over when you leave | EA 2023-08 (News) | News 2023-03-23, 2023-04-06, 2023-05-11, 2023-08-31 |
+line 152
+  - ...wn up, many dead | opened by another way since the number pad was removed on 23 March 2023 | News 2023-03-23, 2023-05-26 |
+  + ...wn up, many dead | opened by another way since the number pad was removed on 23 March 2023; the shotgun that lay there was taken out the same day | EA 2023-05 (News) | News 2023-03-23, 2023-05-26 |
+line 153
+  - | Security rooms | screens, files | notes | News 2023-04-20 |
+  + | Security rooms | screens, files | notes | EA 2023-04 (News) | News 2023-04-20 |
+line 154
+  - ...ed | second pistol; about twenty changed people that the cross can burn (February 2023) | P100, P69 |
+  + ...ed | second pistol; about twenty changed people that the cross can burn (February 2023) | EA 2023-07 | P100, P69 |
+line 155
+  + **Where 3D printers stand:** in a cave across the river from the small supply cave below the mountain start, with a sleeping bag and goods that come back without end (P694, 1.0+ 2025-10); in some bunkers (P656, 1.0+ 2025-09; N815, N237); in "the second cave I went into" (N27, EA 2023-02); in caves in the wilds (N88, EA 2023-04). The ink in the room comes back when you load (P34, EA 2023-02).
+line 156
+  + One bunker holds crossbow, shotgun, pistol, explosives and plenty of rounds together (N973, 1.0+ 2026-11); which one is not said.
+line 164
+  - | Place | What | Since |
+  + | Place | What | As of |
+line 166
+  - ...o-storey huts, lookout towers, troughs, statues, smoke | food, bones, armour, prisoners | towers 9 March, double huts 23 March 2023; smoke 1.0 |
+  + ...o-storey huts, lookout towers, troughs, statues, smoke | food, bones, armour, prisoners | 1.0+ 2024-11 (P447); towers came 9 March, double huts 23 March 2023, smoke with 1.0 |
+line 167
+  - ...rs, red and orange tents (P447) | food, tape, rope, clothes; tents serve as beds (P301) | launch |
+  + ...rs, red and orange tents (P447) | food, tape, rope, clothes; tents serve as beds (P301) | 1.0+ 2024-11; from the start on |
+line 168
+  - | Fishing huts | planks to break, hanging skeletons | 2023 |
+  + | Fishing huts | planks to break, hanging skeletons | EA 2023 (News) |
+line 169
+  - | Graves | one holds the shotgun; only with the shovel (P100) | launch |
+  + | Graves | one holds the shotgun; only with the shovel (P100) | 1.0+ 2026-10 (P955) |
+line 170
+  - | Boarded cave mouths | opening them raises the loot elsewhere, claims P201 | |
+  + | Boarded cave mouths | opening them raises the loot elsewhere, claims P201 | EA 2023-11 |
+line 171
+  - ... Overgrown old helicopters | story, cases: 004-overgrown-helicopter-with-skull-club.jpg | launch |
+  + ... Overgrown old helicopters | story, cases: 004-overgrown-helicopter-with-skull-club.jpg | store picture (store page read in December 2026) |
+line 172
+  - | Jianyu's camps | notes, his helicopters | 1.0 |
+  + | Jianyu's camps | notes, his helicopters | 1.0+ 2024-02 (News) |
+line 173
+  - | Dying soldiers with red flares | point to places; die as you come | 1.0 |
+  + | Dying soldiers with red flares | point to places; die as you come | 1.0+ 2025-05 (N584) |
+line 174
+  - | Dead soldiers and workers with a locator | point to places | 1.0 |
+  + | Dead soldiers and workers with a locator | point to places | 1.0+ 2024-02 (News) |
+line 175
+  - | Statue places of the mud cannibals | they pray there | 9 November 2023 |
+  + | Statue places of the mud cannibals | they pray there | EA 2023-11 (News) |
+line 179
+  - | Object | What for | Where | Source |
+  + Places from P100 are those of July 2023; the marks say what was told again later.
+line 180
+  - |---|---|---|---|
+  + | Object | What for | Where | As of | Source |
+line 181
+  - | GPS tracker | map, marks | start | |
+  + |---|---|---|---|---|
+line 182
+  - | Lighter, plasma lighter | weak light, fire | start; the plasma one is printed (P891) | |
+  + | GPS tracker | map, marks | start | 1.0+ 2024-02 | P267 |
+line 183
+  - | Flashlight | light, needs batteries | hanging teammate | P34, P694 |
+  + | Lighter, plasma lighter | weak light, fire | start; the plasma one is printed (P891) | 1.0+ 2026-09 | N920 |
+line 184
+  - | Rebreather | dive; air canisters | cave at the shore | P100 |
+  + | Flashlight | light, needs batteries | hanging teammate | 1.0+ 2025-10 | P34, P694 |
+line 185
+  - | Rope gun | zip lines for you, logs, stones; reading of distance since 1.0 | cave B | P100, News |
+  + | Flare | thrown to light a cave. P694 throws one before fighting with the bow, which needs both hands; P565 agrees. Little light for N882; "flares blind you more than they help you" (N920) | not found | 1.0+ 2026-09 | P694, P565, P270, N882, N920; News 2025-01-15 (sound when thrown); list P87, P891 |
+line 186
+  - | Shovel | dig graves and hatches | third cave | P100 |
+  + | Rebreather | dive; air canisters | cave at the shore | EA 2023-07; see section 2 | P100 |
+line 187
+  - | Key cards: maintenance, guest, VIP | doors | see section 2 | P87, P100 |
+  + | Rope gun | zip lines for you, logs, stones; reading of distance since 1.0 | cave B | 1.0+ 2024-11 | P100, P447, News |
+line 188
+  - | 3D printer, resin | see section 13 | hatches, bunkers, one cave across the river near the mountain start | P694 |
+  + | Shovel | dig graves and hatches; only one on the island | third cave | 1.0+ 2026-09 | P100, P536, P918 |
+line 189
+  - | Binoculars | 9 March 2023 | not found | News |
+  + | Key cards: maintenance, guest, VIP | doors | see section 2 | EA 2023-07 | P87, P100 |
+line 190
+  - | Night vision goggles | 6 April 2023, brighter since 20 April; make bow and crossbow useful in caves (P565); some call them weak (P742) | not found | News |
+  + | 3D printer, resin | see section 13 | caves and bunkers, see section 5 | 1.0+ 2026-04 | P694, P656, N815 |
+line 191
+  - | Action camera | plays found-footage films | on a dead soldier in the entertainment bunker | News 2023-04-20, 2023-07-20 |
+  + | Binoculars | see far; came 9 March 2023 | not found | EA 2023-03 (News) | News |
+line 192
+  - | Walkie-talkie | talk in co-op | start | News 2024-02-22 |
+  + | Night vision goggles | came 6 April 2023, brighter since 20 April; make bow and crossbow useful in caves (P565); some call them weak (P742) | not found | EA 2023-04 (News); use: 1.0+ 2025-12 | News |
+line 193
+  - | Radio | music, can be carried, placed, given to Kelvin | camps, beach | News 2023-07-20, 2023-08-17 |
+  + | Action camera | plays found-footage films | on a dead soldier in the entertainment bunker | EA 2023-07 (News) | News 2023-04-20, 2023-07-20 |
+line 194
+  - | Pick axe | mine Solafite | its own cave | News 2023-09-29 |
+  + | Walkie-talkie | talk in co-op | start | 1.0+ 2024-02 (News) | News 2024-02-22 |
+line 195
+  - | Repair tool, loot pouch, torch | repair walls; open for random goods; light and weapon | start, camps | P87, News |
+  + | Radio | music, can be carried, placed, given to Kelvin | camps, beach | 1.0+ 2025-10 (P694) | News 2023-07-20, 2023-08-17 |
+line 196
+  - | Can opener | open tins; players searched for hours (P414, P423, N674, P569) | not found | |
+  + | Pick axe | mine Solafite | its own cave | EA 2023-09 (News) | News 2023-09-29 |
+line 197
+  - | Cooking pot | soups | technical flat, camps | News 2023-05-11 |
+  + | Repair tool, loot pouch, torch | repair walls; open for random goods; light and weapon | start, camps | EA 2023-04 | P87, News |
+line 198
+  - | Flask | holds only two drinks (P661) | printed | P100 |
+  + | Can opener | open tins; players searched for hours (P414, P423, N674, P569) | not found | 1.0+ 2025-10 | as named |
+line 199
+  - | GPS locators | mark places, companions | made or printed | News 2023-07-20 |
+  + | Cooking pot | soups | technical flat, camps | EA 2023-05 (News) | News 2023-05-11 |
+line 200
+  - | Golf ball, putter | play on the course; also hits heads | with the katana | P100, News 2023-09-29 |
+  + | Flask | holds only two drinks (P661) | printed | 1.0+ 2025-09 (P656) | P100 |
+line 201
+  - | Guitar | play (since 11 May 2023), hit | bar | P100 |
+  + | GPS locators | mark places, companions | made or printed | EA 2023-07 (News) | News 2023-07-20 |
+line 202
+  + | Golf ball, putter | play on the course; also hits heads | with the katana | EA 2023-07 | P100, News 2023-09-29 |
+line 203
+  + | Guitar | play (since 11 May 2023), hit | bar (P100); a cave (N430) | bar: EA 2023-07; cave: 1.0+ 2024-11 | P100, N430 |
+line 204
+  + For binoculars, goggles and can opener guides with the place exist (title only, see 12). The red flares of dying soldiers (section 6) are another thing than the flare in the bag.
+line 210
+  - Three bars show speed, damage and block (N332). None wears out (P668).
+  + Three bars show speed, damage and block (N332). None wears out (P668). As in section 7, places that carry an EA mark are those of 2023.
+line 214
+  - | Weapon | Character | Where | Source |
+  + | Weapon | Character | Where | As of | Source |
+line 215
+  - |---|---|---|---|
+  + |---|---|---|---|---|
+line 216
+  - | Combat knife | weak, skins animals | start | |
+  + | Combat knife | weak, skins animals | start | 1.0+ 2024-04 | P301 |
+line 217
+  - | Tactical axe | first tool and weapon | start | |
+  + | Tactical axe | first tool and weapon | start | 1.0+ 2024-02 | P267 |
+line 218
+  - | Modern axe | fells much faster | camp at the crossing near the cliff | P34, P100 |
+  + | Modern axe | fells much faster | camp at the crossing near the cliff | EA 2023-07 | P34, P100 |
+line 219
+  - | Firefighter axe | strong, slow, good block | a green point of the story | P100, P955 |
+  + | Firefighter axe | strong, slow, good block | a green point of the story | place: EA 2023-07; character: 1.0+ 2026-10 | P100, P955 |
+line 220
+  - | Machete | fast, weak | easy to find early | P312, P955 |
+  + | Machete | fast; good damage at the start for P312, weak for P955 | easy to find early (P312); P955 met it only after the pistol | 1.0+ 2026-10 | P312, P955 |
+line 221
+  - ...rafted spear | throw or stab; stab damage cut from 15 to 10 on 29 September 2023 | made | News |
+  + ...rafted spear | throw or stab; stab damage cut from 15 to 10 on 29 September 2023 | made | EA 2023-09 (News) | News |
+line 222
+  - | Crafted club (skull on a stick) | good to block early | made | P955; 004-overgrown-helicopter-with-skull-club.jpg |
+  + | Crafted club (skull on a stick) | good to block early | made | 1.0+ 2026-10 | P955; 004-overgrown-helicopter-with-skull-club.jpg |
+line 223
+  - | Katana | best of all; with gold it ends all difficulty | late | P912, P955 |
+  + | Katana | best of all for P955; with gold it ends all difficulty (P912) | late; in 2023 beside the golden armour (P100, N86) | late: 1.0+ 2026-10; place: EA 2023-07 | P912, P955 |
+line 224
+  - | Chainsaw | trees and people | late | P100, P529 |
+  + | Chainsaw | trees and people | late | place: EA 2023-07; use: 1.0+ 2025-03 | P100, P529 |
+line 225
+  - | Guitar, putter | jokes that work | late | P100 |
+  + | Guitar, putter | jokes that work | late | EA 2023-07 | P100 |
+line 226
+  - | Stun baton | stops an enemy | body in the water | P100 |
+  + | Stun baton | stops an enemy | body in the water | place: EA 2023-07; use: 1.0+ 2024-05 (P313) | P100 |
+line 227
+  - | Torch | burns and staggers everybody early on; balanced on 13 March 2024 | made | P86, N258, News |
+  + | Torch | burns and staggers everybody early on; balanced on 13 March 2024 | made | 1.0+ 2024-03 (News) | P86, N258, News |
+line 228
+  - | Cross | burns demons; useless on others | cave B | P69, P100, P406 |
+  + | Cross | burns demons; useless on others | cave B | place: EA 2023-07; use: 1.0+ 2024-09 (P406) | P69, P100, P406 |
+line 229
+  - ...d, arm, leg, skull | scare or hit. **Not for ours**: use a mask or horn | from the dead | P100, 007-severed-head-scares-two.jpg |
+  + ...d, arm, leg, skull | scare or hit. **Not for ours**: use a mask or horn | from the dead | EA 2023-07 | P100, 007-severed-head-scares-two.jpg |
+line 233
+  - | Weapon | Character | Where | Source |
+  + | Weapon | Character | Where | As of | Source |
+line 234
+  - |---|---|---|---|
+  + |---|---|---|---|---|
+line 235
+  - | Crafted bow | quiet, kills common cannibals with a head hit | stick, tape, rope | P608, P694 |
+  + | Crafted bow | quiet, kills common cannibals with a head hit | stick, tape, rope | 1.0+ 2025-10 | P608, P694 |
+line 236
+  - ...w | stronger; weak with plain arrows but best with explosive ones | middle of the story | P100, P955 |
+  + ...w | stronger; weak with plain arrows but best with explosive ones | middle of the story | place: EA 2023-07; character: 1.0+ 2026-10 | P100, P955 |
+line 237
+  - | Crossbow | very strong, slow to load | food bunker | P100, P955, P648 |
+  + | Crossbow | very strong, slow to load | food bunker, early in the story (P100). N691 (2025) found it only an hour before the end | place: EA 2023-07; character: 1.0+ 2026-10 | P100, P955, P648 |
+line 238
+  - | Slingshot | small animals, jokes | one of three bodies outside a cave | P100 |
+  + | Slingshot | small animals, jokes | one of three bodies outside a cave | EA 2023-07 | P100 |
+line 239
+  - | Pistol | silencer, rail, light, laser | boat at sea, again in a late laboratory | P100 |
+  + | Pistol | silencer, rail, light, laser | boat at sea; again in a late laboratory | boat: 1.0+ 2026-10 (P694, P955); laboratory: EA 2023-07 | P100 |
+line 240
+  - | Revolver | stronger, no add-ons, cannot be given to Virginia | late | P100, P955 |
+  + | Revolver | stronger, no add-ons, cannot be given to Virginia | late | place: EA 2023-07; character: 1.0+ 2026-10 | P100, P955 |
+line 241
+  - ...ge halved on 9 March 2023; rail moved to the side on 11 May 2023 | grave, shovel needed | P100, News |
+  + ...ge halved on 9 March 2023; rail moved to the side on 11 May 2023 | grave, shovel needed | 1.0+ 2026-10 (P918, P955) | P100, News |
+line 242
+  - ...fle | scope; added 23 June 2023; praised by few, "trash" for P955 (translated) | cave D | News |
+  + ...fle | scope; added 23 June 2023; praised by few, "trash" for P955 (translated) | cave D | place: EA 2023-10 (News) | News |
+line 243
+  - | Stun gun | for friends to finish the stunned one (P313) | cave | P100; 003-dead-orcas-with-stun-gun.jpg |
+  + | Stun gun | for friends to finish the stunned one (P313) | cave | place: EA 2023-07; use: 1.0+ 2024-05 | P100; 003-dead-orcas-with-stun-gun.jpg |
+line 259
+  - | Armour | Made from | Effect | Source |
+  + Numbers for how much each kind takes: not found. What stands under "Effect" is what players felt.
+line 259
+  - |---|---|---|---|
+line 259
+  - | Leaf | leaves | hides, hardly protects | P571 |
+line 259
+  - | Deer hide | hides, cloth | not described | P34, P87 |
+line 259
+  - | Bone | bones, tape, rope | good first armour | P34 |
+line 259
+  - | Creepy | skin of mutants; since 19 October 2023 no more from common Puffies (N190); five pieces from a big demon (P447) | strong, breaks bit by bit | P447, N155 |
+line 259
+  - | Tech | printed mesh, circuit boards, tape, battery (guess on the exact list) | strongest that can be made; does not warm (P277) | P68, P100 |
+line 259
+  - | Golden or "Ancient" | found as a whole in cave D | does not break (P312), works against demons (70 % since 23 March 2023, News), opens the last door. P100 says it did not stop common blows in July 2023 | News, P312 |
+line 259
+  - | A new kind, 13 March 2024 | not named in the news (guess: gilded) | | News |
+line 261
+  - Armour health was raised for all kinds on 6 December 2023 (News). It can be hung on racks.
+  + | Armour | Made from | Effect | As of | Source |
+line 262
+  + |---|---|---|---|---|
+line 263
+  + | Leaf | leaves | hides, hardly protects | 1.0+ 2025-04 | P571 |
+line 264
+  + | Deer hide | hides, cloth | not described. Later players say that hides serve only as decoration (N384, N445, P634), so whether it is still made is open | EA 2023-07 | P34, P87, P98 |
+line 265
+  + | Bone | bones, tape, rope | good first armour; the bones come from burnt cannibals | 1.0+ 2025-10 (P694) | P34 |
+line 266
+  + | Creepy | skin of mutants; since 19 October 2023 no more from common Puffies (N190); five pieces from a big demon (P447); the swarms at the plating station bring some too (N815) | disputed. In Early Access weakened far too much: a light punch breaks a piece (N155, October 2023), a finger mutant takes two at a blow (N143, August 2023). Armour health was raised for all kinds on 6 December 2023 (News). Later "the only one you'll be using" (N442, December 2024), though N383 (August 2024) wishes for something "more workable" | 1.0+ 2026-04 | as named |
+line 267
+  + | Tech | printed mesh, circuit boards, tape, battery (guess on the exact list) | how strong: not found; does not warm (P277) | 1.0+ 2024-03 | P68, P100, P277 |
+line 268
+  + | Golden or "Ancient" | found as a whole in cave D | does not break (P312), works against demons (70 % since 23 March 2023, News), opens the last door. P100 says it did not stop common blows in July 2023 | 1.0+ 2024-05 | News, P312 |
+line 269
+  + | A new kind, 13 March 2024 | not named in the news (guess: gilded) | | 1.0+ 2024-03 (News) | News |
+line 270
+  + It can be hung on racks.
+line 275
+  - ...as warmth or comfort (P565). Kelvin and Virginia can wear their own sets (P21, P24, P490).
+  + ...as warmth or comfort (P565). Kelvin and Virginia can wear their own sets (P21, P24, P490). **As of:** the names stand in command lists of EA 2023-04 and 2023-07 (P87, P98); P891 pasted the same old list in July 2026. Where a piece lies is best taken as unknown: updates move clothes (P694).
+line 282
+  + **As of:** hunted meat, plants and mixes 1.0+ 2024-11 (P447); names of found food EA 2023-07 (P87, P98).
+line 312
+  + **As of:** names EA 2023-07 (P87, P98); that rope and tape run short 1.0+ 2025-10 (P694).
+line 318
+  + **As of:** flask, arrows, sled 1.0+ 2025-09 (P656); the rest EA 2023-07 (P98, P100, News).
+line 323
+  + **As of:** put together from the makers' posts up to January 2025 and from players; nobody says that a building was taken out again. Dates stand where the source gives one.
+line 362
+  - ...amed kinds and several tribes. Names in the table come from the news and the command list (P447).
+  + ...amed kinds and several tribes. Names in the table come from the news and the command list P447 (1.0+ 2024-11), so all named kinds are in the finished game; "Since" is the day they came.
+line 378
+  - | Man with a boat motor | uses it as a saw | one only (N327, N708, P561) | not found |
+  + | Man with a boat motor | uses it as a saw | one only (N327, N708, P561) | not found; met in June 2024 (N327) |
+line 384
+  + P447 (1.0+ 2024-11) lists all but Spotty, Holey and Legsy, which the makers name for 1.0; "Since" is the day they came.
+line 397
+  - | Demon | not described; the big one is red (N792) | afraid of cross and golden armour | launch |
+  + | Demon | human in shape and made of flesh (P974, translated); the big one is red (N792) | afraid of cross and golden armour | launch |
+line 405
+  + **As of:** all three are told again after 1.0: Puffton (P634, July 2025), big demon (N792, February 2026), Jianyu (P932, September 2026).
+line 417
+  + **As of:** 1.0+ 2024-11 (P447 lists most of them); dates stand where the makers added one.
+line 440
+  - | Found-footage films | first on 20 April 2023, two more on 11 May, one on 20 July 2023; total not found | News |
+  + | Found-footage films | at least four: the first on 20 April 2023, two more on 11 May, one on 20 July 2023; one is called "Sahara confidential" (News 2024-02-22); total not found | News |
+line 447
+  - ... 33.1 %), **Interior Designer** (all blueprints, 2.9 %), **Gumshoe** (all notes, 0.8 %). Named by the news: "I Dream of Sushi". Described by players: place 500 logs and drink 50 dr...
+  + ... 33.1 %), **Interior Designer** (all blueprints, 2.9 %), **Gumshoe** (all notes, 0.8 %). N693 got the first of them with the very first film and found several more later, so its share says little. Named by the news: "I Dream of Sushi". Described by players: place 500 logs and drink 50 dr...
+line 484
+  - Full recipe list; exact place of each key card; names of about six traps; number of blueprints and films; 29 achievements; numbers for ...
+  + Full recipe list; exact place and order of each key card; where binoculars, night vision goggles, can opener and flares lie; whether the places marked EA still hold; what the maintenance bunkers hold; names of about six traps; number of blueprints and films; 29 achievements; numbers for ...
+=== 03-progression-and-economy.md
+line 13
+  - | The body | strength up to 100 through work and fights | small; P866 says you forget it is there, because you still carry...
+  + | The body | strength up to 100 (N435) through work and fights | small; P866 says you forget it is there, because you still carry...
+line 19
+  + The order holds for all versions. What rests on P34, P100 and N27 alone is the Early Access state; the marks in 02-content.md show which finds were told again after 1.0.
+line 31
+  - Since all finds have fixed places, a player who looks them up is through in 4 to 9 hours (P216, P723), and one who finds the...
+  + Nearly all finds have fixed places (updates moved some: P216, P694; see the marks in 02), so a player who looks them up is through in 4 to 9 hours (P216, P723), and one who finds the...
+line 55
+  - | Solafite | in late caves | P295 |
+  + | Solafite | in many caves, since 1.0 also in the open on the snow mountain | P295, News 2024-02-22 |
+line 73
+  - | Sales | 2 million in 24 hours (title only, pcgamer.com and others, WebSearch 2027-01-02) |
+  + | Sales | over 2 million in 24 hours (Wikipedia, read 2026-12-29, second-hand text; also titles of pcgamer.com and others) |
+=== 04-art-and-look.md
+line 94
+  - ... Gun handling: weak kick, thin sound, sights that cover the view (P182, P283, P295, N299).
+  + ... Gun handling: weak kick, thin sound, sights that cover the view (P182, P283, P295, N299). The press says it too: ZdobywcyGier blames "poor optimization and a poor ranged weapon model" (OpenCritic, read 2026-12-29, second-hand text).
+=== 05-story-and-characters.md
+line 12
+  - ...reaths of flowers, who came by boat and lie dead everywhere (P198, N875, News 2023-03-23).
+  + ...reaths of flowers, who came by boat and lie dead everywhere (P198, N875, News 2023-03-23). Why they are dead is shown by films for the action camera: they killed themselves, and the villain killed some of them too (P198, translated). What they wanted stays unclear even to P198.
+line 28
+  - 12. End pictures: Kelvin in a hospital with toy blocks, Timmy still changed and with a new doctor, a printed book by the hero, and, if both companions live, a car on a coast road and Virginia pregnant (P846, N507, N691, P730).
+  + 12. End pictures: Kelvin in a hospital ward for brain injuries with toy blocks (P302, P846); Virginia on an operating table, about to lose her extra arm and leg (P846, N318); Timmy still changed and with a new doctor; a printed book by the hero; and, if both companions live, five months later a car on a coast road and Virginia pregnant (P846, N507, N691, P730).
+line 34
+  - ...s that he is a journalist and writer whom Puffton had asked for (N250, N507, N645, P960). He has no name, no voice, a tattoo "Fight Demons", good hands, and at the end a book. In co-op players get one of e...
+  + ...s that he is a journalist and writer whom Puffton had asked for (N250, N507, N645, P960). In play he has no name and no voice: P301 and P366 call him nameless, and P146 holds up the father of the first game, who "at least has a name". Outside the play he is called **Jack Holt** (Wikipedia, read 2026-12-29, second-hand text); of the 1,998 reviews a single one uses it, as "Jack" (P490). A name that players have to look up is no name. He has a tattoo "Fight Demons", good hands, and at the end a book. In co-op players get one of e...
+line 47
+  - | Weakness | deaf, silent, never fights, forgets, sits in fires |
+  + | Injury | deaf and mute since the crash, **and hurt in the brain** (P302, P490, P634, P846, N645; Wikipedia says deaf-mute). The play shows the deafness at once and the brain injury hardly at all: P302 (translated) thought that pen and paper were only for the deaf ear, and understood in the last film, in the hospital's ward for brain injuries, why Kelvin had been so odd. It explains his slowness, the wrong trees and the toy blocks |
+line 48
+  + | Weakness | never fights, forgets, sits in fires |
+line 53
+  - The mix of use, innocence and damage is strong. Two warnings: many jokes call him a slave or mock his injury. For ours the helper should have a will, a wage or a reason of his own, so that the laugh is with him, not at him.
+  + The mix of use, innocence and damage is strong. Two warnings. Many jokes call him a slave or mock his injury. And the game lets you laugh at a man with a brain injury all the way and shows it clearly only in the last film. For ours the helper should have a will, a wage or a reason of their own, and no wound that is the joke, so that the laugh is with them, not at them.
+line 63
+  - | Problem | wears a white swimsuit, is seen by many only as a body; ends as a wife without a word said |
+  + | Problem | wears a white swimsuit, is seen by many only as a body; in the end pictures she lies on an operating table to be made "normal" (P846; N318: "why couldn't Timmy have super human abilities or Virginia stay the same?"), then is a wife without a word said |
+line 65
+  - **Not for ours:** swimsuit, love ending. The silent slow taming itself is pure gold and can be told with an animal, a lost child'...
+  + **Not for ours:** swimsuit, love ending, and the operation: an ending that "repairs" the odd one tells every player that she was never good enough as she was. Clean replacement: she stays as she is, and the last picture shows a place where that is just right. The silent slow taming itself is pure gold and can be told with an animal, a lost child'...
+line 97
+  - | | The choice at the end is not understood: N350, P167 |
+  + | | The choice at the end is not understood: N350, P167; a glowing thing draws the hand: N403 |
+line 98
+  + | | The odd ones are "repaired" in the end pictures: N318 |
+line 108
+  - ... five minutes; let the companions carry the plot; put the answer into places, not papers; and let the last choice cost something you built.
+  + ... five minutes; let the companions carry the plot; put the answer into places, not papers; let the last choice cost something you built; and never end by making the loved odd one ordinary.
+=== 06-sound-and-music.md
+line 37
+  - - Before 1.0 the scenes had next to no speech: P69 heard one line. 1.0 brought new voices for five films, the dining hall, the gold room, the meeting with Timmy, Jianyu's entry, and for one found film (News 2024-02-22). Language: English with subtitles since 31 August 2023.
+  + - Before 1.0 the scenes had next to no speech: P69 heard one line. 1.0 brought five new film scenes, new or reworked voices for the dining hall, the gold room, the meeting with Timmy and Jianyu's entry, and a voice for one found film, "Sahara confidential" (News 2024-02-22). Language: English with subtitles since 31 August 2023.
+=== 07-controls-and-interface.md
+line 19
+  + | Left Shift held | run; "souffrir du petit doigt sur la touche shift" (N41, in French: the little finger suffers); N86 complains of the same | N41, N86, P447 |
+line 20
+  + | L | lighter | N190 |
+line 21
+  + | E | use: save at the tent (P79), leave a cave (N661) | P79, N661 |
+line 27
+  - Keys can be changed (a player advises it at once, N190). Other standard keys: not found.
+  + Keys can be changed (N190 advises it at once, because the standard keys follow the alphabet and not the hand: L for the lighter, I for the bag). The state is that of the review named: N41, N86, P79 early 2023, N190 November 2023, N661 September 2025. Further standard keys, such as jump, throw or the walkie-talkie: not found.
+line 40
+  - | Health, stamina | bars, shown when they change (guess); armour as segments (guess) |
+  + | Health, stamina, armour | a red bar for health (N438, translated; N383, N736), a bar for stamina (N435, P69), armour in segments that break off one by one (N143, N155). Shown only when they change (guess) |
+line 59
+  - ...r "done" (P213, P295, P714, P876, N284, N445). Friends cannot point at it together (P277). Almost every long review asks for a full view. The passenger in a cart could not open it at first (N119); carts have their own screen since 1.0.
+  + ...r "done" (P213, P295, P714, P876, N284, N445). Friends cannot point at it together (P277).
+line 60
+  + **Below ground it is no help.** Place-finding does not work there (P79, March 2023), and there is no map of caves: P325 (May 2024) misses one because it is "extremely dark and very easy to get lost" (translated), N386 (August 2024) lists "the ability to map out caves" among the missing things, and N284 and P322 remember that the first game had cave maps. So above ground the GPS takes away the getting lost (09-16), and below ground nothing helps against it.
+line 61
+  + **Full view.** It is asked for again and again (N386, N861, P277, P714). The passenger in a cart could not open it at first (N119); carts have their own screen since 1.0.
+line 67
+  - ... at the side, page numbers since 19 October 2023. At night it cannot be read without light (P573, N190). It lost the lists of animals, plants and goals of the first game's book (N950).
+  + ... at the side, page numbers since 19 October 2023. At night it cannot be read without light: the book's own lamp was taken away, says P573 (April 2025, translated), so that building at night is nearly impossible. It is small, wobbles at each click, and its ribbons are hard to hit (N190). It lost the lists of animals, plants and goals of the first game's book (N950).
+line 89
+  - - No automatic saving. "All progress on my base lost entirely because saving is only done at beds on command." ...
+  + - No automatic saving in the normal game. On servers the word of players differs: N892 (July 2026) is thrown out when "the server autosaves", N918 (September 2026) found none. "All progress on my base lost entirely because saving is only done at beds on command." ...
+=== 08-what-players-liked.md
+line 38
+  - **What exactly:** a comrade made deaf in the crash. You write on a pad what he shall do: fetch logs, fish, build what is drawn, clear the gr...
+  + **What exactly:** a comrade made deaf, and hurt in the brain, by the crash (P490; see 05). You write on a pad what he shall do: fetch logs, fish, build what is drawn, clear the gr...
+line 54
+  - **Why:** the makers took the players' wish list for the first game and worked through it (P292, P734, P562).
+  + **Why:** it seems that the makers worked through what players had missed in the first game (guess); P292 and P562 say only that nearly every part got better.
+line 140
+  - No page could be opened. Seen only as titles in search results on 2 January 2027: gamesradar.com "A great horror game and survival experience that balances terror with player freedom"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest"; pcgamer.com "Selling 2 million copies in 24 hours, Sons of the Forest is definitely a hit". What the papers praised in detail, and their scores: not found.
+  + No review itself could be opened. The marks and short words below come from two second-hand texts of the OpenCritic and the Wikipedia page (both read 2026-12-29 for another manual, see 12). Together: Metacritic 86, OpenCritic 78 ("Strong", 86 % of 12 critics).
+line 141
+  + | Paper | Mark | What it praised | The players' point it fits |
+line 142
+  + |---|---|---|---|
+line 143
+  + | Try Hard Guides | 10 | not given in the saved text | |
+line 144
+  + | IGN | 8; 9 for version 1.0 | "takes all the things The Forest did so well and does them a little bit better." | 08-6 |
+line 145
+  + | GamesRadar+ | 4.5 of 5 | "A great horror game and survival experience that balances terror with player freedom" (title of the review) | 08-7, 08-13 |
+line 146
+  + | GamingBolt | 8 | "survival crafting fundamentals and sandbox still warrant a look." | 08-3 |
+line 147
+  + | ZdobywcyGier | 8 | "an impressive survival game" | |
+line 148
+  + | Rock, Paper, Shotgun | not given | the setting | 08-1 |
+line 149
+  + Seen only as titles in search results on 2 January 2027: bloody-disgusting.com "an evolved yet imperfect trip back into the forest"; pcgamer.com "Selling 2 million copies in 24 hours, Sons of the Forest is definitely a hit". Press and players agree on the same strong sides: it is the first game made better, and the wood itself carries it. What the papers blamed stands in 09.
+=== 09-what-players-disliked.md
+line 15
+  - ...y; a handful of short films that start without warning; a family nobody knows; a soldier without a name or a word; a cube that shows another world for a minute; then a beach, a monster, a helicopter and the names of the makers. The choice at the end is one line of text, and who takes the bag has chosen to stay without knowing it (N350, N27). In the first version (February 2023) there was not even a last fight.
+  + ...y; a handful of short films that start without warning; a family nobody knows; a soldier who stays without a name and a word for the player (P366; outside the play he is called Jack Holt, see 05); a cube that shows another world for a minute; then a beach, a monster, a helicopter and the names of the makers. The choice at the end is one line of text, and who takes the bag has chosen to stay without knowing it (N350, N27). N403's group was led astray by the picture: the bag flew up, a glowing artefact hung in its place, the only eye-catching thing on the screen, they touched it and had to stay. The end pictures then "repair" the companions: Virginia lies on an operating table (P846, N318), Kelvin in a ward for brain injuries (P302). In the first version (February 2023) there was not even a last fight.
+line 18
+  - ...as engaging, the loss of your son held you to high stakes, and you were invested." (N27) "It feels like the developers ran out of time or ideas and just threw together a nonsensica...
+  + ...as engaging, the loss of your son held you to high stakes, and you were invested." (N27) "You don't just cut the back off Quasimodo and throw him in plastic surgery!" (N318) "It feels like the developers ran out of time or ideas and just threw together a nonsensica...
+line 19
+  - ...:** write the last hour first. One wish, one person, and every place answers one question.
+  + ...:** write the last hour first. One wish, one person, and every place answers one question. Whoever the players have come to love for being odd stays odd.
+line 52
+  - **Why:** a very large free world with physics, and no automatic save. From 23 March 2023 the game keeps a copy of old saves (News), but no player in the sampl...
+  + **Why:** a very large free world with physics, and no automatic save in the normal game (on servers players say both, see 07). From 23 March 2023 the game keeps a copy of old saves (News), but no player in the sampl...
+line 66
+  - **Why:** each cave was made as a container for one key item. No cross-ways, no reason to return, no way to get lost.
+  + **Why:** each cave was made as a container for one key item. No way across to the next cave and no reason to return; forks there are (P876), but they lead to nothing one could name (N842, translated). What getting lost there is comes from the dark and the missing map, not from the shape (P325; the GPS does not work below ground, P79).
+line 72
+  - ...ost characters) and October 2025, days after the security update of 3 October (N678 to N686, N702, N704, N715).
+  + ...ost characters) and October 2025, days after the security update of 3 October (N678 to N680, N682 to N686, N693, N702, N704, N706, N715).
+line 78
+  - ...e grave needs the shovel, the bunker needs the card, the last door needs a plated armour. Whoever starts at the wrong end walks for hours. No page of goals, no explanation of the t...
+  + ...e grave needs the shovel, the bunker needs the card, the last door needs a plated armour. That last step is the worst for N906: the recipe of the plating station lies at the end of a cave or bunker, so you walk all the way out, build, fight off a swarm, and only then may go on. Whoever starts at the wrong end walks for hours. No page of goals, no explanation of the t...
+line 81
+  - ...sed to know to upgrade the Ancient Armor with Solafite to open the Hell Cave door?" (N444)
+  + ...sed to know to upgrade the Ancient Armor with Solafite to open the Hell Cave door?" (N444) "have to walk all the way out make the upgrade station and then fight a swarm" (N906)
+line 99
+  - ...xt camp, your bag beside you (only alone does a second death soon after end the game). So nobody farms, hunts or smokes meat.
+  + ...xt camp, your bag beside you (only alone does a second death soon after end the game). So hardly anyone needs to farm, hunt or smoke meat.
+line 100
+  + **The other side:** not all find it easy. N195, N693, N143, P132 and P118 struggle for food and water, mostly early on or in normal mode; and N247 says that version 1.0 "will make getting supplies very difficult, and weapons and tools hard to get" (01-gameplay.md, section 5, has the list).
+line 154
+  - | 19 October 2023, patch 13 | the strong armour from the skin of "creepy" mutants harder to get | N190 |
+  + | 19 October 2023, patch 13 | the armour from the skin of "creepy" mutants harder to get; it had been weakened before, say N143 (August 2023) and N155 (6 October 2023) | N190, N143, N155 |
+line 155
+  - | 22 February 2024, version 1.0 | normal mode harder, second death ends the game alone, one-wheel tamed, new crashes | "1.0 is a serious DOWNGRADE to the EA experience I had a year ago when the game came out." (N233); N229, N325, P541 |
+  + | 22 February 2024, version 1.0 | normal mode harder to fight in; supplies, weapons and tools harder to get (N247, March 2024); one-wheel tamed (N229); new crashes (P541). The rule that a second death ends the solo game is listed as a fault by N233, but it is older: P190 tells a way round it in November 2023 | "1.0 is a serious DOWNGRADE to the EA experience I had a year ago when the game came out." (N233); N247, N229, N325, P541 |
+line 157
+  - ...curity update | many failed connections in the weeks after (link not proven) | N678 to N686, N702, N715 |
+  + ...curity update | many failed connections in the weeks after (link not proven) | N678 to N680, N682 to N686, N693, N702, N704, N706, N715 |
+line 158
+  - | By autumn 2026 | players who return find fights harder and sleep that no longer heals | "the balancing updates they have made have turned the normal game difficulty into a fig...
+  + | By autumn 2026 | players who return find fights harder, sleep that no longer heals, and six cannibals instead of one where they wake after a first death (N938) | "the balancing updates they have made have turned the normal game difficulty into a fig...
+line 171
+  - No page could be opened. Seen only as titles in search results on 2 January 2027: shacknews.com "Maybe camp somewhere else"; gamingbolt.com "The Hills Have Eyes"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest". What exactly they blamed: not found.
+  + No review itself could be opened. What follows stands in two second-hand texts of the OpenCritic and the Wikipedia page (both read 2026-12-29 for another manual, see 12); all marks are in 08, "Press".
+line 172
+  + | Paper | Mark | What it blamed | The players' point it fits |
+line 173
+  + |---|---|---|---|
+line 174
+  + | Shacknews | 6 | story and play are like "completely separate ideas" | 09-5 (house and story never meet), 09-1 |
+line 175
+  + | GameLuster | 7 | "Despite having less content" (the rest of the sentence is not in the saved text) | 09-14 |
+line 176
+  + | ZdobywcyGier | 8 | "poor optimization and a poor ranged weapon model" | 09-12; gun handling in 04, section 10 |
+line 177
+  + | Rock, Paper, Shotgun | not given | the fighting is lacking | 09-4 |
+line 178
+  + Seen only as titles in search results on 2 January 2027: shacknews.com "Maybe camp somewhere else"; gamingbolt.com "The Hills Have Eyes"; bloody-disgusting.com "an evolved yet imperfect trip back into the forest". So the few papers we have name four of the players' own complaints. None of the saved words speaks of the ending, which is the players' first point.
+=== 10-similar-games.md
+line 25
+  - ... look, comfort, bag, free building, no helpers, fewer kinds of enemies (P33, P292, P562, P734, P874).
+  + ... look, comfort, bag, free building, no helpers, fewer kinds of enemies (P33, P292, P562, P874).
+line 36
+  - | Bag and crafting | no films, open at once: N190 | look and order: P33, P734, N923 |
+  + | Bag and crafting | no films, open at once: N190 | look and order: P33, N923 |
+=== 11-how-ours-could-be-better.md
+line 27
+  + | An ending that "repairs" the odd companion on an operating table, and a brain injury as a running joke | not for ours (09-1; 02, section 3; 05, section 4) | the odd one stays odd and ends in a place that needs just that; the helper's blunders come from a habit, not from a wound |
+line 48
+  - ...oing* (which door one builds, whom one lets in), never by a line of text at the lower edge. Before the point of no return the game says so and saves. After it there is a quiet morn...
+  + ...oing* (which door one builds, whom one lets in), never by a line of text at the lower edge, and nothing else on the screen may shine at that moment (N403 touched the glowing thing and had chosen). Before the point of no return the game says so and saves. After it there is a quiet morn...
+line 54
+  - ...g lost is allowed, because a thread of wool from the own house always shows one way back. Answers 09-8, 09-2.
+  + ...g lost is allowed, because a thread of wool from the own house always shows one way back. (Here the GPS is no help below ground and no cave map exists, so getting lost is only a nuisance: 07, section 4.) Answers 09-8, 09-2.
+line 57
+  - ... opens it. On the map closed places get a sign by themselves: for now, for later, done. Answers 09-10.
+  + ... opens it. On the map closed places get a sign by themselves: for now, for later, done. And what opens the last door is found before one stands at it, never at the far end of a cave with the whole way out still to walk. Answers 09-10.
+=== 12-sources.md
+line 5
+  - ... press review, no wiki, no guide and no page of the makers other than Steam was read. The whole manual rests on what had been fetched from Steam on 25 December 2026.
+  + ... press review, no wiki, no guide and no page of the makers other than Steam was read. The manual rests on what had been fetched from Steam on 25 December 2026, and for the press on two short second-hand texts that had been saved for another manual (see the table).
+line 17
+  + | OpenCritic, page of the game. **Second-hand text:** the page as given back by a fetching program, not the raw page; saved for our manual 089 as `games/089-green-hell/_work/pages/w2-opencritic-sons.txt` | https://opencritic.com/game/14371/sons-of-the-forest | 2026-12-29 | 78, "Strong", 86 % of 12 critics; marks and short words of IGN, Shacknews, GamingBolt, ZdobywcyGier, Try Hard Guides, GameLuster; used in 00, 04, 08, 09 |
+line 18
+  + | Wikipedia, article on the game. **Second-hand text** of the same kind, saved as `w2-wikipedia-sons.txt` in the same folder | https://en.wikipedia.org/wiki/Sons_of_the_Forest | 2026-12-29 | Metacritic 86, GamesRadar+ 4.5 of 5, IGN 9 for 1.0, Shacknews 6, Rock, Paper, Shotgun; over 2 million copies in 24 hours, over 250,000 players at once on the first day; the hero's name Jack Holt; Kelvin deaf-mute; used in 00, 01, 03, 05, 08, 09 |
+line 26
+  - Eleven searches on 2 January 2027. They return titles and addresses only, and nothing but the title was used.
+  + Fourteen searches on 2 January 2027 (eleven for the first writing, three for the repair). They return titles and addresses only, and nothing but the title was used.
+line 32
+  - ...od.metacritic.com/game/pc/sons-of-the-forest | the pages exist, the figures are not shown |
+  + ...od.metacritic.com/game/pc/sons-of-the-forest | the pages exist, the figures are not shown in the titles; they come from the two second-hand texts above |
+line 35
+  - | Key cards, endings, fights | pcgamer.com/sons-of-the-forest-keycard-locations, gamespot.com, gamerguides.com, ginx.tv, pcgamesn.com | guides exist; not used as proof |
+  + | Key cards, endings, fights | pcgamer.com/sons-of-the-forest-keycard-locations ("Here are all three Sons of the Forest keycard locations"), gamesradar.com/sons-of-the-forest-keycards-maintenance-vip-guest, mein-mmo.de, gamepressure.com, gamespot.com, gamerguides.com, ginx.tv, pcgamesn.com | guides exist; the titles confirm that there are three cards, and the addresses their names; **the best places to settle which card comes first** |
+line 36
+  + | Night vision goggles, binoculars, can opener | pcgamer.com/sons-of-the-forest-night-vision-goggles-location, pcgamer.com/sons-of-the-forest-binoculars-location, pcgamesn.com/sons-of-the-forest/binoculars-location, dotesports.com/indies/news/where-to-find-the-can-opener-in-sons-of-the-forest, gamerguides.com | guides with the places exist; no place stands in a title, so 02 says "not found" |
+line 37
+  + | Found-footage films | gosunoob.com ("Sons of The Forest Found Footage Tape Location"), gamerguides.com/sons-of-the-forest/database/items/misc-random/found-footage, sonsoftheforest.wiki.gg/wiki/Story_Items | lists exist; no number in a title |
+line 49
+  - - Press: marks, praise and blame in detail, talks with the makers, size of the team, budget, engine version.
+  + - Press: the reviews themselves. Marks and a few words are known for eight papers, from second-hand texts only; talks with the makers, size of the team, budget and engine version are missing.
+line 52
+  - - Exact recipes, values of weapons and armour, numbers of things in the world. What stands in 02 is from news and players, with gaps marked "not found".
+  + - Exact recipes, values of weapons and armour, numbers of things in the world; the order of the key cards; the places of binoculars, goggles, can opener and flares. Whether places told in Early Access still hold: marked row by row in 02. What stands in 02 is from news and players, with gaps marked "not found".
+line 56
+  - - Age rating, player numbers after the first day.
+  + - Age rating, player numbers after the first day other than one player's memory (P272).
+=== images/index.md
+line 22
+  - ...el, torch, two-way radios, GPS, cross, bones, sticks, tape, batteries, berries, skull club; all in violet strip light | The bag is a place, not a table of boxes: each thing has its own fixed spot and shape. ...
+  + ...el, torch, two-way radios, GPS, cross, bones, sticks, tape, batteries, berries, skull club, circuit boards, bricks marked as high explosive, a bundle of orange sticks (guess: flares); at the right edge a cut-off limb and a head. All in violet strip light. Limb and head are not for ours | The bag is a place, not a table of boxes: each thing has its own fixed spot and shape. ...
+311 places changed since the copy of 01.01. 22:56
