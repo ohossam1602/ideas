@@ -73,7 +73,7 @@ Answers 09-2.
 - Each needed thing knows its room. If it falls through the floor or rolls behind a wall, it lies in its place again after three seconds, with a small sound.
 - *Set this room back* stands in the pause menu.
 - The last three saving points are kept, not one.
-- A machine plays every room through each night in many ways and reports what cannot be finished. Take the six known faults of this game (missing crank, missing chess top, burned toy without key, hanging lift, lost fuse, television that does not answer) as the first test cases.
+- A machine plays every room through each night in many ways and reports what cannot be finished. Take the seven known faults of this game (missing crank, missing chess top, burned toy without key, hanging lift, lost fuse, television that does not answer, door that stays shut) as the first test cases.
 
 ### 6. What is solved stays solved
 Answers 09-11 and 09-14.

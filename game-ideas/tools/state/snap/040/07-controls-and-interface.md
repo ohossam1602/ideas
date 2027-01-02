@@ -16,28 +16,28 @@
 
 Sources: the game's own pages (`099-gamepad-layout-page.jpg`, `100-keyboard-layout-page.jpg`), gamepressure, and the walkthrough of Cultured Vultures for PlayStation. The layout for Switch: not found in a readable source (looked in gamepressure, Nintendo's page, three Switch reviews); probably the same places on the pad (guess).
 
-**The hand at work.** A normal running jump on a pad needs X (run) + A (jump) + right trigger (grab) with the right hand alone. On the keyboard a slide needs Shift and Ctrl with the same small finger. Both are named again and again as the reason for missed chases. One Chinese player: the left hand does nothing but walk and crouch, the right hand has to do everything else.
+**The hand at work.** A normal running jump on a pad needs X (run) + A (jump) + right trigger (grab) with the right hand alone. On the keyboard a slide needs Shift and Ctrl with the same small finger. Both are named again and again as the reason for missed chases. One Chinese player: the left hand does nothing but walk and crouch, the right hand has to do everything else (N17).
 
 ## 2. Changing the controls
 
 | Point | State |
 |---|---|
-| Keyboard | can be changed, but at least three reviews say the change is lost after loading or restart; the torch and the look keys could not be split by one player |
-| Gamepad | cannot be changed (PCGamingWiki; seven reviews in my sample name it) |
+| Keyboard | can be changed, but four reviews say the change is lost after loading or a restart (N229, N257, N667, N861); one player could not put two actions that share a key on separate ones (N93) |
+| Gamepad | cannot be changed (PCGamingWiki; nine negative reviews in my sample name it: N84, N89, N192, N242, N331, N757, N889, N928, N970) |
 | Hold or toggle | only hold. Grab, run and crouch have no toggle |
 | Speed of the stick, inverted axes | not in the menu pictures |
 | Shake | cannot be switched off (PCGamingWiki) |
 | Mouse | negative acceleration when the view is moved (PCGamingWiki) |
-| Pads with trouble | Switch Pro pad on PC: both face buttons count as "back" in the menu for one player |
+| Pads with trouble | Switch Pro pad on PC: both face buttons count as "back" in the menu for one player (N95). DualSense: not recognised by Bluetooth, no shake over a long cable (N548); with others its shake is praised (P744). A cheap pad of another make got stuck in play, an Xbox pad did not (N817). The button hints show Xbox signs also with a PlayStation pad (question in the Steam forum, February 2021; no working answer there) |
 
-**Gamepad advised:** two reviews say that the game itself recommends a gamepad, and about 30 reviews repeat the advice. The shop description on Steam that I read does not give it, so keyboard players learn it after they have paid.
+**Gamepad advised:** eight reviews say that the game or its makers recommend a gamepad (N5, N159, N181, N336, N417, N715, P47, P799), one of them that it asks for one at the first start (N417). At least a dozen more give the same advice themselves (for example N282, P33, P222, P274, P880). The shop description on Steam that I read does not give it, so keyboard players learn it after they have paid.
 
 ## 3. What is on the screen
 
 Almost nothing: no health, no map, no goals, no counters, no button for "use". I found four kinds of sign:
 
-1. **Short button hints** when something new can be done: "Hold X to sprint" at the first run from a rolling log (`101-button-hint-hold-x-to-sprint.jpg`), a hint for switching the torch on and off (review N315), one for the call (review N615), one for holding hands (a Chinese review, translated: the hint to take Mono's and Six's hands melted something in the writer). They show the button, never the reason.
-2. **A vague tip after trouble.** When a player has died in one place again and again or takes very long, a short line may appear, for example "Use L toggle to push items" (review P173). A Chinese player learnt only after a first death that the torch beam can be moved (N207, translated).
+1. **Short button hints** when something new can be done: "Hold X to sprint" at the first run from a rolling log (`101-button-hint-hold-x-to-sprint.jpg`), a hint for switching the torch on and off (review N315), one for the call (review N615), one for holding hands (P546, translated from Chinese: when the hint came that Mono can take Six's hand, something in the writer melted). They show the button, never the reason.
+2. **A vague tip after trouble.** When a player has died in one place again and again or takes very long, a short line may appear, for example "Use L toggle to push items" (review P173). By one Chinese account the hint that the torch beam can be moved comes only after a first death (N207, translated).
 3. **A pale eye** at the edge for a second when the game saves (`026-rain-hat-found-and-eye-save-sign.jpg`).
 4. **One line of text** when something special is found, for example "Equip collected hats in the pause menu" (`095-message-hats-in-the-pause-menu.jpg`).
 
@@ -70,9 +70,9 @@ Things that can be used are shown by light, by Six standing beside them, or by a
 
 - Automatic, at the door of almost each room, sometimes twice in a room. No saving by hand.
 - **One checkpoint only.** If the state is broken there, the whole chapter must be started again. This is what turned small faults into lost evenings.
-- Loading after a death takes a few seconds even on Switch (AV Club). But the hero first lies, gets up and walks, and that costs 3 to 10 seconds each time (range guessed from reviews).
-- Several save slots; on PC the number can be raised in a file (PCGamingWiki). Steam Cloud works. Both PC versions share one save (Chinese review).
-- **Checkpoints:** praised as close by most, blamed in single places: before the trolley puzzle in the shop, before the tower's doors, where a weapon must be fetched again. "Checkpoints range from exactly where you died to multiple rooms over."
+- Loading after a death takes a few seconds even on Switch (AV Club). But the hero first lies, gets up and walks, and that costs time again and again: "several seconds" (N629, translated), and for one player 20 seconds until the deadly spot can be tried once more (N442). At least six negative reviews complain of it (N331, N344, N399, N442, N629, N704).
+- Several save slots; on PC the number can be raised in a file (PCGamingWiki). Steam Cloud works. Both PC versions share one save (P951).
+- **Checkpoints:** praised as close by most, blamed in single places: before the trolley puzzle in the shop, before the tower's doors, where a weapon must be fetched again. "Checkpoints range from exactly where you died to multiple rooms over." (N773)
 
 ## 7. Helps for different players
 
@@ -83,8 +83,8 @@ Things that can be used are shown by light, by Six standing beside them, or by a
 | Bad hearing | no signs for sounds; one puzzle needs ears |
 | Colour | no mode for colour-blind people; the game rarely needs colour, except that it is dark |
 | Slow or painful hands | three buttons held at once, no toggles, no longer time |
-| Motion sickness | hardly a topic: in 1,996 reviews only a few people speak of dizziness, a Japanese one says it is better than in the first game |
-| Fear | no switch, but no jump scares by design. The age board (ESRB) reads the roof scene as looking like suicide; a warning before it: not found |
+| Motion sickness | hardly a topic: in 1,996 reviews only four people speak of dizziness from 3D pictures: a Japanese one finds it better than in the first game (N547), a Chinese one blames only part one for it (P636), another never gets it with this view (P310), a Korean one warns (N581) |
+| Fear | no switch, but no jump scares by design. The age board (ESRB) reads the roof scene as looking like suicide; a warning before it: not found (looked in the guides and in the eight reviews that speak of suicide or of jumping off the roof); one Chinese review finds the scene startling because nobody hesitates (P45) |
 | Small screen | thin letters and dark corners; Nintendo Everything found traps and paths "near impossible to see in handheld mode" |
 | Ultra-wide screen | not supported as delivered; black bars or a wrong centre, repaired only by a fan fix (PCGamingWiki) |
 

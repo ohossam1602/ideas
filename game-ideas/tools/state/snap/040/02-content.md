@@ -64,8 +64,8 @@ Sources: two complete walkthroughs that I compared step by step (gamepressure, a
 | 2.3 | First television | Tune the picture twice; the corridor with the eye door; Six pulls him out | `032-mono-tunes-the-television.jpg`, `033-dream-corridor-door-opens.jpg` (this picture is from the third time) |
 | 2.4 | Alley and school yard | Pull a dumpster away together; swing, seesaw, goal (all free to play with); ball hat in the dumpster by the stairs; climb a rope of sheets | |
 | 2.5 | Dormitory corridor | A lever puts out the lamps, light rays show a hole behind a painting; throw something heavy at it; jump on creaking boards until the floor breaks; pull off a grate together | |
-| 2.6 | Trap corridor | Boards that shoot up, buckets, a falling locker that becomes a step; a toy as bait under a lamp that swings down and is then the step over the table | `034-school-locker-corridor.jpg`, `035-failure-swinging-lamp-trap.jpg` |
-| 2.7 | Lockers | A locker shuts Mono in, the Bullies carry Six away; take the hammer: one Bully is smashed with it, the next is lured into a trap | `036-hammer-against-a-bully.jpg` |
+| 2.6 | Trap corridor | Boards that shoot up, buckets, a falling locker that becomes a step; a toy as bait under a lamp that swings down and is then the step over the table | `035-failure-swinging-lamp-trap.jpg` |
+| 2.7 | Lockers | A locker shuts Mono in, the Bullies carry Six away; take the hammer: one Bully is smashed with it, the next is lured into a trap | `036-hammer-against-a-bully.jpg`, `034-school-locker-corridor.jpg` (Mono with the hammer, a smashed Bully girl at the locker) |
 | 2.8 | Class room and store | Creep from desk to desk while she writes; climb the book case with the key and jump off when it falls; hide in a box; she shuts the door, a small flap opens; the same way back; lift | `037-teacher-in-front-of-the-class.jpg`, `038-sneaking-behind-the-desks.jpg`, `040-neck-reaches-through-the-door.jpg` |
 | 2.9 | Room of the tied pupil | He draws eyes; wait until the rope pulls him back, take the pipe, break the closet door. He may be spared | `039-tethered-pupil-and-chalk-eyes.jpg` |
 | 2.10 | Store full of glass | Glass falls; hide in a corner with a jar in the arms; climb a rope of sheets, push a plank as a bridge | |
@@ -164,7 +164,7 @@ Fourteen chases in five to six hours: one about every 25 minutes, but five of th
 
 ## The add-on: The Nome's Attic
 
-Part of the Day 1, Deluxe and TV editions, later sold alone. It starts by itself in the attic of chapter 1 (scene 1.9). A Nome, a tiny shy creature with a pointed hat, runs away with small things. Mono follows it through a side attic: it moves on only when he keeps back or hides, lights a match, and shows the next step; a cart, a metal door and a lever are the only puzzles. At the end one climbs shelves and gets the Nome's hat. Length about 5 minutes; Six does not come along. Players call it charming and too short for its price (`011-add-on-nomes-attic-cover.jpg`).
+Part of the Day 1, Deluxe and TV editions. For owners of the plain game Steam sells it only inside the "Little Nightmares II Digital Content Bundle" (add-on, soundtrack, 56-page digital art book, wallpapers, avatars) for 9.99 USD; an offer of the add-on by itself was not found (looked on Steam, gamepressure and in the reviews). It starts by itself in the attic of chapter 1 (scene 1.9). A Nome, a tiny shy creature with a pointed hat, runs away with small things. Mono follows it through a side attic: it moves on only when he keeps back or hides, lights a match, and shows the next step; a cart, a metal door and a lever are the only puzzles. At the end one climbs shelves and gets the Nome's hat. Length about 5 minutes; Six does not come along. Players who name it mostly call it too short for its price (N148, N258, N343, N392, P347, P764). The cover: `011-add-on-nomes-attic-cover.jpg`. One fault: who pulls out the drawer before taking the key off the rope may never see the Nome (N321).
 
 ## Tools and weapons
 
@@ -202,35 +202,35 @@ All hats are only for looks, with four jokes tied to achievements and one sound 
 | Postman's hat | Ch. 4, post office, slide down the letters and go left | deliver the parcel: "Post Industrial" |
 | Flat cap | Ch. 4, shop, trolley to the left shelf upstairs | like the Hunter's cap |
 | Thin Man's hat | finish the game | |
-| Nome's hat | add-on | paid |
-| Mokujin mask (tree stump) | order before release | no longer to be had in the normal way (guess) |
+| Nome's hat | add-on | paid; not needed for the hats achievement (P598) |
+| Mokujin mask (tree stump) | order before release | only for those who bought before release (P487, P26) |
 
 ## The 18 Glitching Remains
 
-Flickering shadows of children who did not get through. The hero runs into them, they fall into his body and are counted. No map or list in the game shows where they are.
+Flickering shadows of children who did not get through. The hero runs into them, they fall into his body and are counted. No map or list in the game shows where they are. The last column gives the scene in the chapter tables above.
 
-| Chapter | Where |
-|---|---|
-| 1.1 | Under the first broken bridge, right through a dark burrow, beside a shovel |
-| 1.2 | Cave under a tree before the traps, beside a rat |
-| 1.3 | Outhouse behind the house (Six gives a leg up to the handle) |
-| 1.4 | Other shore, near the television at the end of the chapter |
-| 2.1 | Top of the stairs near the televisions, back left where Six stood |
-| 2.2 | School yard, right corner by the dumpster |
-| 2.3 | Third locker in the corridor with rats and a drawing |
-| 2.4 | Stairs behind the library, on the left under the railing |
-| 2.5 | Small room before the kitchen, on a table over the bodies |
-| 2.6 | Dark alley after the school, beside a paper boat |
-| 3.1 | End of the torch room, by a trolley with a wooden leg |
-| 3.2 | Locked door beside the shelves of limbs |
-| 3.3 | Door on the left in the barred corridor of the Patients |
-| 3.4 | Showers, air shaft behind a box |
-| 4.1 | Open manhole in the street, on planks |
-| 4.2 | After the first lift: air shaft on the left behind a box |
-| 4.3 | Hut on the roof with caged animals; climb crates, in through the window |
-| 4.4 | Small flat that is entered from the roof by a window; the statue of the Lady stands beside it |
+| Chapter | Remain | Where | Scene |
+|---|---|---|---|
+| 1 | first | Under the first broken bridge, right through a dark burrow, beside a shovel | 1.4 |
+| 1 | second | Cave under a tree before the traps, beside a rat | before 1.5 |
+| 1 | third | Outhouse behind the house (Six gives a leg up to the handle) | 1.10 |
+| 1 | fourth | Other shore, near the television at the end of the chapter | after 1.16 |
+| 2 | first | Top of the stairs near the televisions, back left where Six stood | 2.2 |
+| 2 | second | School yard, right corner by the dumpster | 2.4 |
+| 2 | third | School corridor, third locker: rats, a drawing and the remain | 2.7 (guess from the order in the guide and the video) |
+| 2 | fourth | Stairs behind the library, on the left under the railing | 2.12 |
+| 2 | fifth | Small room before the kitchen, on a table over the bodies | before 2.13 |
+| 2 | sixth | Dark alley after the school, beside a paper boat | 2.19 |
+| 3 | first | End of the torch room, by a trolley with a wooden leg | 3.3 |
+| 3 | second | Locked door beside the shelves of limbs | 3.6 |
+| 3 | third | Door on the left in the barred corridor of the Patients | 3.8 (guess, as above) |
+| 3 | fourth | Showers, air shaft behind a box | 3.9 |
+| 4 | first | Open manhole in the street, on planks | 4.1 |
+| 4 | second | After the first lift: air shaft on the left behind a box | 4.2 |
+| 4 | third | Hut on the roof with caged animals; climb crates, in through the window | 4.3 |
+| 4 | fourth | Small flat that is entered from the roof by a window; the statue of the Lady stands beside it | on the roofs soon after the postman's hat, so after 4.7 |
 
-(gamepressure; order inside chapter 4 by the time marks of the perfect-run video, because the guide lists the manhole last.)
+(gamepressure and Cultured Vultures; order inside chapter 4 and the place of its fourth remain by the time marks of the perfect-run video on gamepretty: manhole 1:33:56, lift 1:37:58, hut 1:38:38, postman's hat 1:47:27, last remain 1:48:45, statue smashed 1:49:08. The guide lists the manhole last.)
 
 ## Achievements (35)
 
@@ -276,4 +276,4 @@ Two rows hold four achievements each, so the table has 29 rows for 35 achievemen
 
 Drawings of the Thin Man, the tower and eyes on children's walls (from chapter 2 on); suits without bodies; a statue of the Lady from the first game; tally marks on the wall of the cellar; shoes on the wires; hanging washing; a chess portrait; the leaflet of the ship from the first game in the extra ending.
 
-**Left out of the final game:** one player writes that the unused underground station and flesh creatures in the art book look more interesting than the last chapter (Steam review, 2026). Another says that in the demo Six wept softly when Mono went away, and that this was taken out.
+**Left out of the final game:** one player writes that the unused underground station and flesh creatures in the art book look more interesting than the last chapter, and suspects a rushed end (P897, May 2026). Another says that in the demo Six wept softly when Mono went away, and that this was taken out (P27). A third misses scenes of the Doctor and counts only two appearances (P795).

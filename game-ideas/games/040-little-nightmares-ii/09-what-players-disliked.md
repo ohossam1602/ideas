@@ -21,15 +21,15 @@
 
 | Fault | Where | Reviews in my sample |
 |---|---|---|
-| Burned toy gives no key, or the toy is missing | hospital, X-ray room and furnace | at least 37, all negative |
-| Crank is not in the hand of the dead woman | attic, chapter 1 | at least 17 (14 negative, 3 positive) |
+| Burned toy gives no key, or the toy is missing | hospital, X-ray room and furnace | at least 41 (39 negative, 2 positive) |
+| Crank is not in the hand of the dead woman | attic, chapter 1 | at least 18 (15 negative, 3 positive) |
 | Top of a chess piece missing or invisible | school | at least 19 (18 negative, 1 positive) |
 | Lift does not come, leaves alone, or hangs | hospital | at least 13 (12 negative, 1 positive) |
-| Fuse is not there, is invisible or flies off | hospital | at least 16, all negative |
-| Television does not answer the remote control, or the hero takes the control out instead of going in | city | at least 10, all negative |
+| Fuse is not there, is invisible or flies off | hospital | at least 20 (16 negative, 4 positive) |
+| Television does not answer the remote control, or the hero takes the control out instead of going in | city | at least 12 (11 negative, 1 positive) |
 | Hammer, axe, stool or chair gone | school, city | at least 6, all negative |
 
-(Counted again in January 2027 by searching in several languages and reading the hits. Toy and key: N154, N192, N199, N207, N227, N259, N265, N299, N333, N378, N446, N448, N466, N477, N479, N513, N535, N565, N566, N584, N588, N595, N603, N645, N681, N696, N811, N854, N857, N864, N881, N883, N911, N913, N947, N968, N972. Crank: N121, N204, N227, N314, N371, N420, N523, N562, N616, N666, N712, N735, N954, N957, P178, P233, P917. Chess: N141, N199, N265, N354, N362, N393, N410, N455, N462, N523, N532, N590, N610, N614, N616, N666, N838, N972, P476. Lift: N27, N40, N44, N154, N259, N420, N527, N607, N618, N677, N693, N753, P141. Fuse: N33, N121, N199, N295, N360, N371, N374, N393, N420, N513, N562, N563, N735, N801, N874, N881. Television: N17, N141, N259, N409, N527, N529, N563, N746, N858, N947. Hammer, axe, seat: N248, N608, N730, N746, N806, N906. One review can name several. Sometimes going back to the checkpoint helps, sometimes only the whole chapter again, and for some not even that.)
+(Counted again in January 2027 by searching in several languages and reading the hits. Toy and key: N154, N186, N192, N199, N207, N227, N259, N265, N277, N299, N333, N378, N446, N448, N466, N477, N479, N513, N535, N565, N566, N584, N588, N595, N603, N645, N681, N696, N811, N854, N857, N864, N881, N883, N911, N913, N947, N968, N972, P488, P622. Crank: N121, N204, N227, N314, N371, N420, N523, N562, N616, N666, N712, N735, N759, N954, N957, P178, P233, P917. Chess: N141, N199, N265, N354, N362, N393, N410, N455, N462, N523, N532, N590, N610, N614, N616, N666, N838, N972, P476. Lift: N27, N40, N44, N154, N259, N420, N527, N607, N618, N677, N693, N753, P141. Fuse: N33, N121, N199, N295, N360, N371, N374, N393, N420, N513, N562, N563, N735, N801, N874, N881, P186, P336, P339, P622. Television: N17, N141, N157, N259, N409, N527, N529, N563, N746, N858, N947, P153. Hammer, axe, seat: N248, N608, N730, N746, N806, N906. **Not in the table:** a door that should open stays shut, at least 9, all negative (N13, N199, N255, N295, N462, N584, N616, N656, N768); a needed thing is missing and the review does not say which, 25 negative (N124, N129, N132, N153, N167, N177, N260, N271, N285, N358, N377, N451, N454, N464, N484, N488, N524, N537, N596, N599, N701, N832, N839, N940, N983) and P949; the doors in the tower lead in an endless circle (N947); crashes, or a game that no longer starts (N61, N62, N124, N257, N299, N373, N426; P618 on Switch). Together 133 different reviews, 121 of them negative (12 % of all negative ones), name a missing or stuck piece of a puzzle. One review can name several. Sometimes going back to the checkpoint helps, sometimes only the whole chapter again, and for some not even that.)
 
 - **Reason:** things are placed anew when one dies or loads a checkpoint, and this fails at times. The makers' own patch notes of 17 March 2021 say it: "Fixed a bug where some objects would disappear, especially when the player died and respawned"; they name the attic key, the burned toys and the hospital lift one by one (Steam news). Players report the same faults until autumn 2026 (N954, N968, N972), so that repair did not reach far enough. There is one checkpoint only, so the fault is saved too. The Enhanced Edition, made by another studio, comes up in 42 reviews of my sample (20 negative, 22 positive), and about 16 of them say or suspect that it is worse than the first version (faults, too dim, no HDR). One of its players writes that key items "were literally invisible" (N839).
 - **Quotes:** "if they can't fix a known bug after all this time, I'm not confident the same thing won't happen in LN3" (N479, 43 votes). A player who likes the game: "every time I hit a difficulty I hesitate: is it a bug, or did I not find the key point?" (P887, translated from Chinese)
@@ -42,9 +42,9 @@
 - **For a new game:** a near miss that costs breath, not life. The hunter gets a little slower after the third death. The second try must look different from the first.
 
 ### 4. Torch and dummies in the hospital (about 20 %; positive 8 %)
-- **What exactly:** walk with one hand, aim the light with the other, look at several figures at once. On the keyboard the light hangs on the arrow keys unless one finds out that the right mouse button helps. The corridor of arms feels like luck.
-- **Reason:** the aiming is hardly taught (the hint names only on and off, N315; by one account a hint on the direction comes after the first death, N207); the light jumps to fixed directions; the figures stand outside the picture; two of the scenes come back in a harder form.
-- **Quotes:** "running with the flashlight was downright unbearable", so that "the gameplay itself becomes the scariest challenge" (both N604). A short Chinese review with 179 votes (N301) says the designers of levels and menus should bow to the artists together, and curses whoever made the torch. At least eight players say one needs three hands for it (N13, N42, N264, N355, N397, N405, N827, P354); two friends shared the keys and the mouse (N919).
+- **What exactly:** walk with one hand, aim the light with the other, look at several figures at once. On the keyboard the light hangs on the arrow keys unless one finds out that the right mouse button helps. The votes show how little the game tells: a review of two lines that only advises to put the torch on the right mouse button got 323 (P316), another with the tip to hold that button 212 (P42). The corridor of arms feels like luck.
+- **Reason:** the aiming is hardly taught (the hint names only on and off, N315; by one account a hint on the direction comes after the first death, N207); the light jumps to fixed directions, and walking one way while lighting the other works in some hospital chases but not elsewhere (N20); the figures stand outside the picture; two of the scenes come back in a harder form.
+- **Quotes:** "running with the flashlight was downright unbearable", so that "the gameplay itself becomes the scariest challenge" (both N604). A short Chinese review with 179 votes (N301) says the designers of levels and menus should bow to the artists together, and curses whoever made the torch. At least nine players write that keys and mouse need a third hand, most of them because of the torch (N13, N42, N106, N264, N355, N397, N405, N827, P354); two friends shared the keys and the mouse (N919).
 - **For a new game:** teach the light in a safe room, make its cone wide, let it stay on the nearest danger while a button is held, and show with sound where the next figure stands.
 
 ### 5. It lost something that the first game had (about 17 %; positive about 3 %)
@@ -54,8 +54,8 @@
 - **For a new game:** one theme that joins all chapters, and at least one long quiet part in each.
 
 ### 6. Keyboard and mouse are guests (about 15 % name the keyboard; positive 6 %)
-- **What exactly:** Shift + Ctrl for a slide, eight directions, grab held for minutes, changed keys that jump back after a restart (N229, N257, N667, N861). On pads run, jump and grab lie on one hand and cannot be moved (nine reviews, `07-controls-and-interface.md`, part 2).
-- **Reason:** made for pads. The game recommends one (eight reviews say so), but the shop text does not.
+- **What exactly:** Shift + Ctrl for a slide, eight directions, grab held for minutes, changed keys that jump back after a restart (N229, N257, N667, N861). On pads run, jump and grab lie on one hand and cannot be moved (eleven reviews, `07-controls-and-interface.md`, part 2).
+- **Reason:** made for pads. The game recommends one (nine reviews say so), but the shop text does not.
 - **Quotes:** "keyboard gymnastics" (N155). "That's a challenge for my fingers, not my mind." (N543)
 - **For a new game:** switches instead of holding, every key free, a layout test before the first chase.
 
@@ -119,7 +119,7 @@
 - **For a new game:** make the last hour the shortest one, and give every sound clue a picture.
 
 ### 17. The friend in the way (about 1 %)
-- **What exactly:** Six stands in the vent, reaches for a hand when a leg up is wanted, comes too late, or runs ahead and lets the player die behind her. She does not get caught, only he does.
+- **What exactly:** Six stands in the vent, reaches for a hand when a leg up is wanted, comes too late, or runs ahead and lets the player die behind her. As a rule only he gets caught; in one report she died as well, stuck on a can in a chase (N432).
 - **Reason:** she answers the same button for several things and her own walking path stops in narrow places. The makers repaired two such cases in March 2021: she listened to a call in the middle of a long jump and did not catch, and she got stuck on a railing (Steam news).
 - **Quote:** "Six got me killed multiple times." (N117)
 - **For a new game:** the companion always has the second place at narrow points and makes herself thin.

@@ -87,7 +87,7 @@ They start early, from drawings and rough play tests, not from finished levels.
 
 | Point | Why it matters |
 |---|---|
-| **The door maze in the tower can be solved only by ear.** | Deaf and hard-of-hearing players, or anybody without sound on a train, must guess. A wrong door means starting again. Four negative reviews in my sample name exactly this: N523 (especially frustrating for the hard of hearing), N547 (people with hearing trouble had better not buy), N402 (the last level "impossible" without a guide if one cannot hear), N313 (a player whose computer has no sound). Two more were stuck there without naming the ear (N366, N860) |
+| **The door maze in the tower can be solved only by ear.** | Deaf and hard-of-hearing players, or anybody without sound on a train, must guess. A wrong door means starting again. Four negative reviews in my sample name exactly this: N523 (especially frustrating for the hard of hearing), N547 (people with hearing trouble had better not buy), N402 (the last level "impossible" without a guide if one cannot hear), N313 (a player whose computer has no sound). Four more were stuck or found no hint there (N60, N366, N430, N860); N860 then names the rule that helped: take the door where the music is louder. Two players praise the maze (N97, P453) |
 | Only one volume slider on PC | Heartbeat, screams and music cannot be set apart. The third game later got separate sliders for enemies and friends, and a night mode (Bandai Namco, 19 May 2026) |
 | No words or signs for sounds | No picture for "she stopped writing" |
 | The shake in the gamepad cannot be switched off | Reported by one player, who also failed to switch it off in Steam (N506), and by PCGamingWiki |

@@ -14,7 +14,7 @@ This file tells everything, also the end. The game has no spoken or written stor
 
 ## 2. The story from start to end
 
-**Before the game.** A boy dreams of a long corridor with a door at its end. On the door is an eye.
+**Before the game.** A boy dreams of a long corridor with a door at its end. On the door is an eye. How the girl got into the cellar is told only outside the game: in an official comic the Hunter catches her in the forest and locks her up (P27, P63), and Mono sees it from a tree (P63). The comic itself was not read.
 
 **The Wilderness.** Mono wakes in a night forest beside a television. Empty shoes and hanging bags lie on the way, bear traps wait under leaves. In a lonely house he finds sewn-up dead people sitting at a set table. In the cellar a girl sits in the dark and plays with a small music box. He breaks the door with an axe and holds out a hand; she pushes past him and runs. A little later she needs him to reach the ladder, he needs her to reach the key, and they stay together. The owner of the house, the Hunter, chases them with lamp and gun through forest and swamp. In a hut the children lift a shotgun together and shoot him. They sail to the city on the door of the hut.
 
@@ -28,18 +28,18 @@ This file tells everything, also the end. The game has no spoken or written stor
 
 She leaves through a screen. He lands between eyes and flesh, walks to a single chair and sits down. Years pass in a few pictures. The boy grows long and thin, until he sits there in suit and hat (`094-thin-man-on-the-chair.jpg`). The door shuts, and it is the door of the dream.
 
-**The extra scene** (only with all 18 Glitching Remains, after the last chapter): Six climbs out of a television. Her own dark shadow stands before her and points at a leaflet of a ship, the Maw. Her stomach growls. This is where the first game begins, so the second game plays before it.
+**The extra scene** (only with all 18 Glitching Remains, after the last chapter; who finds the last ones later must play the final chapter again, Cultured Vultures): Six climbs out of a television. Her own dark shadow stands before her and points at a leaflet of a ship, the Maw. Her stomach growls. This is where the first game begins, so the second game plays before it.
 
 ## 3. What it means
 
-**What is safe to say:** Mono becomes the Thin Man, and the story runs in a ring. Six was good to him many times and let him fall at the end. The game gives no reason.
+**What is safe to say:** Mono sits down in the tower and grows into a man who looks exactly like the Thin Man. Six was good to him many times and let him fall at the end. The game gives no reason. **Ring or successor? (theories)** About 40 reviews of my sample and Cultured Vultures read the story as a ring in time: Mono is the Thin Man's own past. The second most helpful review of the whole sample (P63, 703 votes) speaks against it: the Thin Man was destroyed in the duel, a ring would need a first time, so Mono is not his past but his successor, the next doorkeeper of the eyes in the tower. P532 rejects the ring too, P468 leaves both open, and Cultured Vultures names the second reading before it prefers the ring. Where this manual says "the ring", it means the more common reading.
 
 **Why did she let go? Theories of players and critics**
 
 | Theory | What speaks for it |
 |---|---|
 | She saw his face without the bag and knew the Thin Man in it | The long look before she lets go; he has no bag on for the first time |
-| Revenge for the music box, the one thing she loved | She screams at each blow; the box is with her from the first meeting |
+| Revenge for the music box, the one thing she loved | She screams at each blow; the box is with her from the first meeting, and as a giant she sets it down before him as if to share it (N976, P531). Against it: by the comic the box belongs to the Hunter's house, and she ran from the cellar without it (P63) |
 | She was always like that | She breaks the fingers of a wooden hand, smashes a Bully, warms herself at the burning Doctor (P178; Cultured Vultures); in chapter 1 she runs away from her rescuer |
 | The tower changed her | After the tower a dark shadow is parted from her and hunger begins |
 | She wants to break the ring | Without Mono no Thin Man, but exactly this makes him |
@@ -145,7 +145,7 @@ That this question is open is probably the main reason why people still write ab
 - **The Lady:** the ruler of the ship in the first game; here only a small statue in a flat that is entered from the roofs (`02-content.md`, table of the Glitching Remains, chapter 4, fourth remain).
 - **The Glitching Remains:** shadows of children who did not get through.
 
-**More of the story outside the game:** a podcast (2023), a comic, a novel and an earlier phone game tell of other children in the same world (Steam news). Some players say that comics and videos help to make sense of the end (P323, P702; N433 misses answers even at 100 %); one recommends the game just as much to players who know none of them (P67).
+**More of the story outside the game:** the comic series "Descent to Nowhere" (Titan Comics, from October 2025) has Mono himself in it, as a fellow prisoner of Hush, a mute girl in a dungeon. The novel "The Lonely Ones" (September 2025) follows another child, Ruse, and the podcast (2023) Noone, a girl treated for her nightmares (all three Steam news). Older are short animated comics for phones (P163), the phone game Very Little Nightmares, where Six seems to get her yellow raincoat at the end, and the last add-on of the first game, where the Thin Man is seen on a television (both Cultured Vultures). Some players say that comics and videos help to make sense of the end (P323, P702; N433 misses answers even at 100 %); one recommends the game just as much to players who know none of them (P67).
 
 ## 6. Humour and tone
 

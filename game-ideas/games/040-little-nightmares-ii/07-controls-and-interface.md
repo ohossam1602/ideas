@@ -9,7 +9,7 @@
 | Run | left Shift, hold | X, hold | Square, hold | running starts slowly |
 | Crouch, slide | Ctrl, hold | LB or LT, hold | L1 or L2, hold | while running it becomes a slide |
 | Jump, throw, strike | Space | A | Cross | one button for three things, depending on what is in the hands |
-| Grab, climb, hold hands, carry | left mouse button, hold | RB or RT, hold | R1 or R2, hold | letting go drops the thing |
+| Grab, climb, hold hands, carry | left mouse button, hold | RB or RT, hold | R1 or R2, hold | letting go drops the thing; with hammer and axe not reliably: five players write that he sometimes keeps hold of it (N58, N84, N522, N635, N956) |
 | Call Six | Q | Y | Triangle | near her: hold hands with grab |
 | Torch, remote control | E | B | Circle | only in chapters 3 and 4 |
 | Pause | Esc | menu button | Options | |
@@ -23,20 +23,20 @@ Sources: the game's own pages (`099-gamepad-layout-page.jpg`, `100-keyboard-layo
 | Point | State |
 |---|---|
 | Keyboard | can be changed, but four reviews say the change is lost after loading or a restart (N229, N257, N667, N861); one player could not put two actions that share a key on separate ones (N93) |
-| Gamepad | cannot be changed (PCGamingWiki; nine negative reviews in my sample name it: N84, N89, N192, N242, N331, N757, N889, N928, N970) |
+| Gamepad | cannot be changed (PCGamingWiki; ten negative reviews and a positive one in my sample name it: N84, N89, N192, N242, N331, N630, N757, N889, N928, N970, P702) |
 | Hold or toggle | only hold. Grab, run and crouch have no toggle |
 | Speed of the stick, inverted axes | not in the menu pictures |
 | Shake | cannot be switched off (PCGamingWiki) |
 | Mouse | negative acceleration when the view is moved (PCGamingWiki) |
 | Pads with trouble | Switch Pro pad on PC: both face buttons count as "back" in the menu for one player (N95). DualSense: not recognised by Bluetooth, no shake over a long cable (N548); with others its shake is praised (P744). A cheap pad of another make got stuck in play, an Xbox pad did not (N817). The button hints show Xbox signs also with a PlayStation pad (question in the Steam forum, February 2021; no working answer there) |
 
-**Gamepad advised:** eight reviews say that the game or its makers recommend a gamepad (N5, N159, N181, N336, N417, N715, P47, P799), one of them that it asks for one at the first start (N417). At least a dozen more give the same advice themselves (for example N282, P33, P222, P274, P880). The shop description on Steam that I read does not give it, so keyboard players learn it after they have paid.
+**Gamepad advised:** nine reviews say that the game or its makers recommend a gamepad (N5, N159, N181, N336, N417, N715, N957, P47, P799), one of them that it asks for one at the first start (N417). At least a dozen more give the same advice themselves (for example N282, P33, P222, P274, P880). The shop description on Steam that I read does not give it, so keyboard players learn it after they have paid.
 
 ## 3. What is on the screen
 
 Almost nothing: no health, no map, no goals, no counters, no button for "use". I found four kinds of sign:
 
-1. **Short button hints** when something new can be done: "Hold X to sprint" at the first run from a rolling log (`101-button-hint-hold-x-to-sprint.jpg`), a hint for switching the torch on and off (review N315), one for the call (review N615), one for holding hands (P546, translated from Chinese: when the hint came that Mono can take Six's hand, something in the writer melted). They show the button, never the reason.
+1. **Short button hints** when something new can be done: "Hold X to sprint" at the first run from a rolling log (`101-button-hint-hold-x-to-sprint.jpg`), a hint for switching the torch on and off (review N315), one for the call (review N615), one for holding hands (P546, translated from Chinese: when the hint came that Mono can take Six's hand, something in the writer melted). They show the button, never the reason. On the keyboard the run key is drawn as the Shift arrow (`100-keyboard-layout-page.jpg`); one player took it for the up-arrow key (N720).
 2. **A vague tip after trouble.** When a player has died in one place again and again or takes very long, a short line may appear, for example "Use L toggle to push items" (review P173). By one Chinese account the hint that the torch beam can be moved comes only after a first death (N207, translated).
 3. **A pale eye** at the edge for a second when the game saves (`026-rain-hat-found-and-eye-save-sign.jpg`).
 4. **One line of text** when something special is found, for example "Equip collected hats in the pause menu" (`095-message-hats-in-the-pause-menu.jpg`).
@@ -83,7 +83,7 @@ Things that can be used are shown by light, by Six standing beside them, or by a
 | Bad hearing | no signs for sounds; one puzzle needs ears |
 | Colour | no mode for colour-blind people; the game rarely needs colour, except that it is dark |
 | Slow or painful hands | three buttons held at once, no toggles, no longer time |
-| Motion sickness | hardly a topic: in 1,996 reviews only four people speak of dizziness from 3D pictures: a Japanese one finds it better than in the first game (N547), a Chinese one blames only part one for it (P636), another never gets it with this view (P310), a Korean one warns (N581) |
+| Motion sickness | hardly a topic: in 1,996 reviews only five people speak of dizziness from 3D pictures: a Japanese one finds it better than in the first game (N547), a Chinese one blames only part one for it (P636), another never gets it with this view (P310), a Korean one warns (N581), another Chinese one felt dizzy from this view all the time (P425) |
 | Fear | no switch, but no jump scares by design. The age board (ESRB) reads the roof scene as looking like suicide; a warning before it: not found (looked in the guides and in the eight reviews that speak of suicide or of jumping off the roof); one Chinese review finds the scene startling because nobody hesitates (P45) |
 | Small screen | thin letters and dark corners; Nintendo Everything found traps and paths "near impossible to see in handheld mode" |
 | Ultra-wide screen | not supported as delivered; black bars or a wrong centre, repaired only by a fan fix (PCGamingWiki) |
@@ -96,7 +96,7 @@ The third part (2025, by another studio) got what was missing here: three colour
 2. **Running into the edge** of a table or door stops the hero dead, and he needs a second to get going.
 3. **Grabbing** fails when he stands a hand's width beside the thing; a held tool must be dropped with one button and is thrown with another.
 4. **Keys:** eight directions, too coarse for planks, duel and torch.
-5. **Slide** needs run plus crouch at the right moment, or he only ducks.
+5. **Slide** needs run plus crouch at the right moment, or he only ducks. By one account crouch must be tapped while he is already running; both keys held down from the start do nothing (N720).
 6. **Strike** turns the hero to the last direction, not to the enemy.
 7. **Credits** cannot be skipped, but one has to see them for the last achievement and the extra scene.
 

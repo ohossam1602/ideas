@@ -27,7 +27,7 @@ Sources: two complete walkthroughs that I compared step by step (gamepressure, a
 | 2 The School | 36 | 25 % |
 | 3 The Hospital | 33 | 23 % |
 | 4 The Pale City | 35 | 25 % |
-| 5 Transmission | 13 | 10 % |
+| 5 Transmission | 13 | 9 % |
 | Together | 2 h 22 min | a normal first run takes 5 to 6 hours, so more than half of the time is looking, failing and trying again |
 
 ## Chapter 1: The Wilderness
@@ -68,7 +68,7 @@ Sources: two complete walkthroughs that I compared step by step (gamepressure, a
 | 2.7 | Lockers | A locker shuts Mono in, the Bullies carry Six away; take the hammer: one Bully is smashed with it, the next is lured into a trap | `036-hammer-against-a-bully.jpg`, `034-school-locker-corridor.jpg` (Mono with the hammer, a smashed Bully girl at the locker) |
 | 2.8 | Class room and store | Creep from desk to desk while she writes; climb the book case with the key and jump off when it falls; hide in a box; she shuts the door, a small flap opens; the same way back; lift | `037-teacher-in-front-of-the-class.jpg`, `038-sneaking-behind-the-desks.jpg`, `040-neck-reaches-through-the-door.jpg` |
 | 2.9 | Room of the tied pupil | He draws eyes; wait until the rope pulls him back, take the pipe, break the closet door. He may be spared | `039-tethered-pupil-and-chalk-eyes.jpg` |
-| 2.10 | Store full of glass | Glass falls; hide in a corner with a jar in the arms; climb a rope of sheets, push a plank as a bridge | |
+| 2.10 | Store full of glass | Glass falls and calls the Teacher, whose neck comes to search; hide in a corner with a jar in the arms until she is gone; climb a rope of sheets, push a plank as a bridge | |
 | 2.11 | Library | Ladder on rails to the far right, jump, run over the shelves, slide through a gap, two towers of books: go round the back; a crate as step to the door handle. Bucket hat if the ladder is stopped half way | `041-teacher-head-at-the-shelf.jpg`, `042-clinging-to-the-book-stack.jpg` |
 | 2.12 | Stairs and chess room | Rook top as a step to the handle. A plan is hidden behind a big drawing of an eye. Three loose tops (rook, queen, king in Cultured Vultures; gamepressure names one of them bishop) must go onto the right white pieces; the pupil with the small crown is the black king. A lamp lights up; pull it, a secret door opens, key | `043-chess-plan-on-the-wall.jpg`, `044-chess-board-with-pupil-as-king.jpg` |
 | 2.13 | Kitchen and canteen | Ladle against four Bullies; put on one of their heads and walk through the food fight unseen; the head is lost at the narrow hole | `045-kitchen-fight-with-the-ladle.jpg`, `046-walking-in-disguise-through-canteen.jpg` |
@@ -132,7 +132,7 @@ Sources: two complete walkthroughs that I compared step by step (gamepressure, a
 | Nr | Place and layout | What happens and how to pass | Picture |
 |---|---|---|---|
 | 5.1 | Yard and first stairs | One lit door shuts, another opens | `088-tower-stairs-in-violet-light.jpg` |
-| 5.2 | Three floors of doors | Follow the music box. Floor 1: twice right, twice left, middle (bent boards), last open door. Floor 2: left, back right, front right. Floor 3: lower a plank as bridge, first right, first left, second left. A wrong door leads back to the beginning | `089-tower-corridor-of-doors.jpg` |
+| 5.2 | Three floors of doors | Follow the music box: the right door is the one where it sounds loudest (Cultured Vultures; N860). Floor 1: twice right, twice left, middle (bent boards), last open door. Floor 2: left, back right, front right. Floor 3: lower a plank as bridge, first right, first left, second left. A wrong door leads back to the beginning | `089-tower-corridor-of-doors.jpg` |
 | 5.3 | Toy room | Giant Six sits with her box. Call her away, take the mallet, strike the box | `090-giant-six-guards-the-music-box.jpg` |
 | 5.4 | Chase, table, axe door | Run from the long arms, hide under the table, follow her through the door, pull the axe from the boards | |
 | 5.5 | Second and third blow | Now with the axe. Black room with one lit door; then two pairs of doors that lead into each other; call on one side, strike on the other | `091-giant-six-between-portal-doors.jpg` |
@@ -243,7 +243,7 @@ Points are those of the Xbox version. The last column is the share of all Steam 
 | True Colours | Six finds her raincoat | 15 | hidden |
 | Wild Kids / School Kids / Sick Kids / Pale Kids | all remains of a chapter | 30 each | hidden |
 | No More Remains | all 18 remains | 75 | 5.3 % |
-| Half Hat | about half of the hats (5 or 6) | 20 | 16.7 % |
+| Half Hat | find 5 hats (6 with the paper bag) | 20 | 16.7 % |
 | Far Ahead | the 8 hats to find + the story finished | 75 | 5.9 % |
 | How Do I Look? | wear the Thin Man's hat | 15 | hidden |
 | Evasive Prey | do not die in the trap forest | 30 | 16.6 % |
@@ -254,7 +254,7 @@ Points are those of the Xbox version. The last column is the share of all Steam 
 | Bully of Bullies | let the book case fall on the pupils | 30 | 9.6 % |
 | Merciful Feat | spare the tied pupil | 20 | 8.5 % |
 | Mono Tones | run over the piano keys | 15 | 24.3 % |
-| Hunger | pull the vending machine 5 or 6 times | 15 | 15.5 % |
+| Hunger | pull the vending machine 5 times, until it is empty | 15 | 15.5 % |
 | X Best Friends | X-ray of both, hand in hand | 15 | 15.0 % |
 | Toys Are For Kids | burn the teddy with the bear head on | 15 | 12.2 % |
 | ...And Stay Dead! | hit the dead Hand three more times | 15 | hidden |
