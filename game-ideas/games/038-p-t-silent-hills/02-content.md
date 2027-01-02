@@ -44,7 +44,7 @@ The house door (front door) never opens in the normal game. The balcony is never
 | **4 The bathroom door** | As before | Exit slams in your face; bathroom door open a crack, cockroaches run out; Lisa looks out and slams it | Zoom into the gap; exit swings open | 034, 030 |
 | **5 Lisa down the hall** | Lamps on, then all dark, then on again | Lisa stands under the lantern; light out; when it is back: more cockroaches | Walk through the dark | 073, 031 |
 | **6 The bathroom** | Light changes at the corner; bathroom dark | Bathroom wide open, cockroaches; flashlight; door shuts; creature in the sink; steps, rattling, silence; door opens a crack | Flashlight, sink, mirror, push out | 035, 036, 037, 039 |
-| **7 Lisa follows you** | Dark, only your flashlight | News again, with lines spoken to you; steps and breath behind you | Walk through. One guide warns that waiting too long gets you attacked (GamesRadar) | 019, 027 |
+| **7 Lisa follows you** | Dark, only your flashlight | News again, with lines spoken to you; steps and breath behind you | Walk through. Who turns round at the radio's order is caught (AV Club, 2024; TV Tropes); one guide warns of waiting too long (GamesRadar). The marked photo hangs here already and can be gouged now (port) | 019, 027 |
 | **8 The X-mark photo** | Dark, lamp by the radio | Exit shut; wedding photo with blue X and "Gouge it out!"; Lisa kills if you turn too fast | Press X at the photo; loop repeats until done | 042, 043 |
 | **9 The window breaks** | Dark, lamp by the radio | Window crashes into the foyer; writing on the wall; Lisa on the balcony; bare feet run | Walk through | 044, 045, 046, 077 |
 | **10 The bleeding fridge** | Corridor dark, foyer red | Fridge in ropes, dripping, baby cries inside; radio about the garden hose; a voice says "umbilical cord" | Walk under it | 047, 048, 049 |
@@ -54,9 +54,9 @@ The house door (front door) never opens in the normal game. The balcony is never
 | **14 204863** | Normal white light again | Picture slips in strips, colours and sound break, number is chanted, crash screen | Wait or walk about | 061, 062, 063, 064 |
 | **Start again** | As the first time | No cockroaches; a bag on a table (speaks only if Lisa has caught you, port) | Walk to the door | 008 |
 | **15 The final loop** | Dark; the flashlight changes colour: blue, red, green, yellow (Polygon, 2014-10-03) | Clock jumps to 0:00 and strikes; Lisa comes and goes; three baby laughs; phone rings; sentence over the link door | Ten steps, "Jack", stand still, phone; repeats until done | 016, 040, 065, 066 |
-| **Ending** | Orange street light, fog | Man steps out, child voice, face, title "Silent Hills" | Watch | 086, 087, 088 |
+| **Ending** | Orange street light, fog | Man steps out with the flashlight, child voice; the names Hideo Kojima and Guillermo del Toro fill the screen, the man turns his face, then Norman Reedus's name and the title "Silent Hills" to the old Silent Hill theme; at last two white screens with the staff and a note that the teaser does not show the final game | Watch | 086, 087, 088 |
 
-**Which guide counts how:** Prima has the photo at 7, the window at 8, the fridge at 9, HELLO at 10, red hallway 11, maze 12, glitch 13, start room 14, last loop 15. So its numbers are one lower than ours from the photo to the glitch.
+**Which guide counts how:** Prima has the photo at 7, the window at 8, the fridge at 9, HELLO at 10, red hallway 11, maze 12, glitch 13, start room 14, last loop 15. So its numbers are one lower than ours from the photo to the glitch: its writer gouged the photo in the first round after the bathroom (our loop 7) and so skipped our loop 8 (our reading of the port's rule).
 
 ## 4. Riddles and extras in one list
 
@@ -84,7 +84,7 @@ Exact rules are in `01-gameplay.md`, section 6.
 | 5 | last step of the stairs behind the exit | German: through mist of fading senses I thought I heard a phone |
 | 6 | inside the options screen, on the brightness picture | none |
 
-Sources: allthings.how (2026-10-09) for the pairs, silenthillmemories.net for the texts. When all six are found, the portrait of a smiling blonde woman is whole and speaks: "My voice, can you hear it? / This sign, can you read it?" Then she promises to wait forever if the player will come to her (picture 068). No other prize.
+Sources: allthings.how (2026-10-09) for the pairs, silenthillmemories.net for the texts. The port differs: there only the Italian and German lines flash with a piece (also with the sixth), the Portuguese, Japanese and English ones come by chance in the last loop. When all six are found, the portrait of a smiling blonde woman is whole and speaks: "My voice, can you hear it? / This sign, can you read it?" Then she promises to wait forever if the player will come to her (picture 068). No other prize.
 
 ## 5. Beings
 
@@ -151,14 +151,14 @@ Drinks, cigarettes and pills tell of the father's collapse. **Not for ours as de
 |---|---|---|
 | Opening voice | Watch the gap in the door, it is another reality; are you sure that you are the only you? | start |
 | News reader, first report | A father shot his pregnant wife, his son (10) and his daughter (6) at home on a Sunday after lunch; police found him in his car listening to the radio; neighbours had heard him chant numbers; the report adds another family shot in the same state last month and a man who killed his family with a rifle and a meat cleaver in December; in each case the father did it | 1 |
-| News reader, second report | Same start, then he speaks to you: tap water, do not touch the dial, look behind you | 7 |
+| News reader, second report | Same start, then he speaks to you: tap water, do not touch the dial, look behind you; heard again in loop 8 | 7 |
 | News reader, third report | The father hanged himself with a garden hose from the garage | 10 |
 | Creature | says "umbilical cord" over the word hose | 10 |
 | Swedish preacher | Close your eyes, listen; the radio play of 75 years ago was true; they are here; do not trust the police; the gates open soon; 204863 | 12 (the number again in 14) |
 | Angry radio voice | To all who lost work and help: now is the time, do it | 13, at the hole |
 | Creature | You were fired and drank; she took a job at a till because the boss liked her in a skirt; ten months ago | 13 |
 | Paper bag | I could only walk, then I saw me walking in front of me | start room |
-| Lost lines | "Your son", "Send him to heaven", "Murderer!" when you wait long near the radio (port) | 7 |
+| Lost lines | "Your son", "Send him to heaven", "Murderer!": lines apparently cut from the original and left in its data (GamesRadar quotes more: "You! What did you do? Right in front of everyone."); the port's own extra mode plays them by the radio of loops 7 and 8 from the third finish on | 7 |
 | Phone | "You've been chosen." | 15 |
 | Child voice | Father was a bore, killed us all in an old-fashioned way; I will be back with my new toys | ending |
 
@@ -182,7 +182,7 @@ Ten flash pictures: two lines each in Italian, German, Portuguese, Japanese and 
 Each screen shows its line in seven languages (pictures 063, 064).
 
 ## 9. Chance events
-- Lisa behind a window, on nine possible places (see `01-gameplay.md`), and which of three sounds she makes.
+- Where Lisa stands in loops 11 and 15: nine possible places, two of them behind windows (see `01-gameplay.md`), and which of three sounds she makes (port).
 - One of six crash screens.
 - In the last loop, about once in 30 minutes, a flash text or a strange sound (port).
 - Shadow of a head beside the window (picture 020): seen by some players only.
@@ -194,15 +194,15 @@ Each screen shows its line in seven languages (pictures 063, 064).
 | Lisa stands behind the first door while you wake up | camera hack, 2019 | TheGamer |
 | Lisa's model is tied behind you from the flashlight on (the port lets her follow, 3 m behind, only in loops 7 and 8 and after a rush) | camera hack, 2019 | Wikipedia; port |
 | A headless body in a white dress in the bathtub | data, 2019 | Digital Trends, September 2019; picture 041 |
-| The street is far bigger than shown, with bridge, car parks, barricade, water tower | data, 2019 | TechSpot; Kotaku; SVG |
+| The street is far bigger than shown, with bridge, car parks, barricade, water tower; who leaves the house by a trick is caught by Lisa | data, 2019 | TechSpot; Kotaku; SVG |
 | On the balcony Lisa's head jerks and her body sinks into the floor afterwards | camera hack | GamesRadar |
 | Two more monsters, one like a long snake of limbs, one big man | data | GamesRadar |
-| A seventh crash screen; two radio "riddles" that are never broadcast (the port's captions have a host's lines such as "So sit tight and bend an ear", which seem to belong to them, guess; what the riddles ask was not found in the port files read); three pieces of music | data | port |
+| A seventh crash screen; two radio "riddles" that are never broadcast: a host says "Okay, listen up, and don't you move", tells a listener who needs the toilet to hold it, and has sixty seconds left and a message for everybody in Radio Land (transcripts in the port). It sounds like a cut clue for standing still in the last riddle (guess); three pieces of music | data | port |
 | Player's whole body and face | data | picture 085 |
 
 ## 11. Outside the game
 - **Gamescom trailer** and **Tokyo Game Show 2014 film** (their sound lasts 0:44 and 1:45 in a fan rip; silenthillmemories.net): the second one shows a monster and a school-like hallway that are not in P.T. (megabearsfan, update of 2014-09-23).
-- **Metal Gear Solid V** (2015) holds small P.T. jokes: Lisa as a decoy, the news on a radio, the tape "204863" (silenthillmemories.net).
+- **Metal Gear Solid V** (2015) holds small P.T. jokes: the news report on a radio, the child's closing speech on another, the tape "204863", the creak of the lamp (GamesRadar; silenthillmemories.net). A Lisa-shaped decoy was shown at Tokyo Game Show 2014; silenthillmemories.net lists it, but GamesRadar writes that it is not in the finished game.
 - **Extras of the PC port (2026):** museum, loop browser, timer for speed runs, photo mode, walk on the street, a shooting mode "Survive the night", and a "coffee with Lisa" scene. The last one is a romance joke: **not for ours**; replace it with a quiet mode in which the player tidies the house and each repaired object tells one good day of the family.
 
 ## 12. What is not in the game

@@ -29,7 +29,7 @@ The rip gives lengths only by number: 1:05, 1:59, 3:56, 4:11, 2:33, 0:56, 5:24, 
 | Sound | When | What it tells the player |
 |---|---|---|
 | Own footsteps | always | your speed; needed for counting in the last riddle |
-| Second footsteps | loop 7 and after | somebody walks behind you and stops when you stop |
+| Second footsteps | loops 7 and 8; in 11 and 15 after one of her rushes (port) | somebody walks behind you and stops when you stop |
 | Breath close behind | after 2.5 seconds of standing (port) | do not stand here |
 | Creaking lantern | foyer | the place with the lamp is "alive" |
 | Lamp off / lamp on | loop 5 | she is gone, or here |
