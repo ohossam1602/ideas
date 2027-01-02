@@ -14,7 +14,7 @@ The game has no levels, experience, skill tree, currency or shop. Progress is ma
 | Act 3 power | Won in | Effect |
 |---|---|---|
 | Double jump | Darkness room | New ledges, the basement fence |
-| Invisible when crouching still | Supermarket room | Needed against The Thing in the basement |
+| Invisible when crouching still | Supermarket room | Needed against The Thing in the basement; security cameras notice you all the same (wiki) |
 | Shove | School room | Break free when he grabs you (once per break-in, or after about 30 seconds: the wiki says both) |
 
 A hard throw is available from the start; it was once meant to be won in a cut "Fear Factory" (wiki).
@@ -26,7 +26,7 @@ A hard throw is available from the start; it was once meant to be won in a cut "
 | New place or item | The main reward; opened doors and keys stay after a capture |
 | Short story scenes | Cutscenes between acts, nightmares after repeated captures (Acts 1 and 2) |
 | Achievements | 17, all hidden on Steam; one (the golden apple) needs about three hours |
-| Secrets | Golden apple seed, Error World, references to YouTubers, a family photo; the designer wanted secret hunters and speedrunners (Xbox Wire, 24 May 2017) |
+| Secrets | Golden apple seed, Error World, a town outside the map that gives several achievements (02), references to YouTubers, a family photo; the designer wanted secret hunters and speedrunners (Xbox Wire, 24 May 2017) |
 | Collectibles | None with a counter; no percentage of completion |
 | Daily or weekly tasks | None in this game (the phone title Nicky's Diaries has them) |
 
@@ -40,7 +40,8 @@ A hard throw is available from the start; it was once meant to be won in a cut "
 
 | Item | Price and terms (source) |
 |---|---|
-| Base game, PC | List price USD 29.99; USD 5.99 during a sale on 2026-12-25 (Steam) |
+| Base game, PC | List price USD 29.99, the same as at launch (Steam, 2026-12-25; "$30 asking price", Wccftech, 2017); USD 5.99 (80 % off) during a sale on 2026-12-25. How the sales grew: table below |
+| Given away | Free for a limited time on the Epic Games Store from 31 December 2019 (wiki, page Full Release; P384 remembers a single day, translated). Also part of Humble bundles, such as the Humble Choice of August 2020 (N283, P295) |
 | Phones | Free download with Act 1; "Full Hello Neighbor Game" USD 14.99 once, half the PC list price of USD 29.99, and "Energy Restore Full" USD 0.99 (App Store, 2026-12-25; what the energy is spent on was not found). Google Play lists ads and in-app purchases; one reviewer says the full purchase has no ads |
 | Consoles | Price not found (the Nintendo pages gave none for this title; the PlayStation page seen did not clearly match it) |
 | Add-on | "Hello Neighbor's Favorite Songs": 11 songs by Rockit Gaming, released 9 January 2018, US price USD 6.99 (1.39 in the sale of 2026-12-25), 63 % positive from 82 reviews (Steam) |
@@ -49,6 +50,25 @@ A hard throw is available from the start; it was once meant to be won in a cut "
 | Crowdfunding | A 2015 Kickstarter missed its goal; the game was later approved through Steam Greenlight (Wccftech; wiki) |
 | Loot boxes, paid gacha, cash shop | None found |
 | Ads on PC or console | None found |
+
+**How the price was used: the list price stood, the sales grew deeper.** No saved page, post or review tells of a lasting cut.
+
+| Date | Offer on Steam | Occasion |
+|---|---|---|
+| 15 February 2018 | 20 % off | Lunar New Year, two months after release |
+| 10 May 2018 | 34 % | tinyBuild's fifth birthday |
+| 29 October 2018 | 35 % | Halloween |
+| 14 October 2019 | 34 % | A week before Secret Neighbor |
+| 3 August 2020 | 70 %, for a week | Summer |
+| 24 November 2021 | 67 % | Autumn sale |
+| 22 December 2021, 27 January 2022 | 75 % | Winter sale, Lunar New Year |
+| 2 December 2022 | 80 % | Series sale, days before Hello Neighbor 2 |
+| March 2026 | "deep discount" (figure not given) | Spring sale: about 100,000 units in a week (tinyBuild, 24 March 2026) |
+| 25 December 2026 | 80 % (USD 5.99) | Christmas time |
+
+Source: the developers' Steam posts of these days; the last line from the shop page. There may have been more sales than were announced.
+
+How an unloved USD 30 game sells 100,000 copies in a week after eight years: by tinyBuild's own account the deep discount alone does not explain it. Mods that went viral on YouTube at the end of 2025, news of Hello Neighbor 3 and the animated series had filled the wish lists (over 60,000 new ones in the last quarter of 2025), and the discount then met them (24 March 2026). The childhood of the first viewers adds to it (my reading: 08-7).
 
 ## Does it feel fair?
 
@@ -79,10 +99,11 @@ Basis: Steam's review histogram for app 521890, read on 2026-12-25, added up by 
 - Single months swing more: the lowest were May 2018 (58 % of 78) and September 2018 (60 % of 45), both below the launch month; the highest were January 2020 (96 % of 160) and November 2019 (95 % of 173).
 - More than half of all reviews in the histogram (16,449 of 31,094) were written in 2025 and 2026.
 
-Read with care: patches, a large price cut and a later, younger audience that had watched it on video all arrived in the same years (the numbers show the change, not its cause).
+Read with care: patches, ever deeper sales (the list price itself never fell) and a later, younger audience that had watched it on video all arrived in the same years, so the numbers show the change, not its cause. The gift on the Epic store of 31 December 2019 falls on the eve of the best month, January 2020, but whoever took it there cannot review on Steam, so it explains little.
 
 ## For a new game
 
 - Give a visible next goal and a way to measure progress without spoiling the answer.
 - Let failure cost time, not items; do not make the house harsher for players who already struggle.
+- A fair first price saves the reputation; deep sales years later reach people who already know the game from videos and mods.
 - Charge for the polished hours; keep soundtracks and extras cheap and optional.

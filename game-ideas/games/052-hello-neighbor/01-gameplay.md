@@ -135,7 +135,7 @@ What is not known: how far a camera hears or sees, and how it sounds in the rele
 ## Physics and object rules
 
 - Almost every loose object can be lifted, stacked, thrown; boxes are the main building material (Act 3 alone holds at least 191 sealed boxes and 11 glue boxes, wiki).
-- Weight and collision are loose: crates, trash bags and armchairs can fling the player (the best known bug).
+- Weight and collision are loose: crates, trash bags and armchairs can fling the player (the best known bug). In Act 3 things that fall under the map are meant to turn up again in a box marked "Lost and Found", which stands near the box of the keycard terminal (wiki, Glitches and Bugs; Box). It does not always work (09-13).
 - Windows break under a hard throw; he can jump through them.
 - Magnets pull metal at a distance (keys, lockpick, crowbar, binoculars). The giant magnet also strips metal items out of your inventory until it is switched off.
 - A valve drains or fills a pool; a boiler switch turns water into ice you can walk on, and so does the frozen globe of Act 3 (freeze it in a fridge, carry it to its stand before the ice melts: all steps in 02, "The globe").

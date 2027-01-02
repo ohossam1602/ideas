@@ -15,7 +15,7 @@ Checked: the name in the owner's list and Steam number 521890 are right. This ma
 | Engine | Unreal Engine 4 (wiki.gg: 4.20.3; PCGamingWiki: 4.20.2 build) |
 | Platforms | Windows, Xbox One (8 Dec 2017); PS4, Switch, iOS, Android (27 July 2018); Stadia (20 Sep 2020, Game Informer); Switch in Japan, Hong Kong, Korea (13 Oct 2021, news post); later PS5 and Xbox Series (wiki.gg) |
 | Console update, 2026 | "2026 Console Next-Gen Update": 60 frames a second, 4K and HDR, better lighting, shadows and reflections, higher-resolution textures, denser environments, better post-processing. Source is the wiki's patch page alone, which gives no day and no console names; the Steam news do not mention it |
-| Price | PC list price USD 29.99; USD 5.99 on 2026-12-25 (Steam). Phones: free with Act 1; in-app "Full Hello Neighbor Game" USD 14.99 and an energy refill USD 0.99 (App Store, 2026-12-25; Google Play also lists ads). Console price: not found (the Nintendo pages showed none) |
+| Price | PC list price USD 29.99, unchanged since launch; USD 5.99 on 2026-12-25 (Steam); given away for a limited time on the Epic store from 31 December 2019 (wiki; all sales in 03). Phones: free with Act 1; in-app "Full Hello Neighbor Game" USD 14.99 and an energy refill USD 0.99 (App Store, 2026-12-25; Google Play also lists ads). Console price: not found (the Nintendo pages showed none) |
 | Genre | First-person stealth horror with physics puzzles (Steam: Adventure, Indie, Strategy) |
 | Camera | First person, from a child's low eye height |
 | Players | 1 |

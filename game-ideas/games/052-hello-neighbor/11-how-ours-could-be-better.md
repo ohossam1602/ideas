@@ -46,7 +46,7 @@ Answers 09-2. Each new law (magnet, water, ice) gets a safe first use with one v
 Answers 09-2 and 09-14. The hero draws what he has seen: locked door, a key on a hook, a pipe with a gauge. Pictures, no words, no solution. Holding a button shows the next open goal as a drawing.
 
 ### 4. Important things cannot be lost
-Answers 09-13. A key that falls out of reach comes back to where it was found, or to the hero's own bedside box, with a sound. Every act can be finished from any saved state.
+Answers 09-13. This game tried a "Lost and Found" box, but only in Act 3, only for things that fall under the map, and not reliably. In ours every key that falls out of reach, by whatever fault, comes back to where it was found, or to the hero's own bedside box, with a sound. Every act can be finished from any saved state.
 
 ### 5. Weighted, well-behaved physics
 Answers 09-1. Heavy objects never launch the player; boxes snap to a stack when placed; thrown things have a limit on speed; a "reset my things" button puts props back without losing progress.

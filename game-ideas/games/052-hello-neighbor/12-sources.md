@@ -144,7 +144,7 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | https://helloneighbor.wiki.gg/wiki/Final_Boss | 2026-12-25 | wiki: finale boss |
 | https://helloneighbor.wiki.gg/wiki/Giant_Neighbor | 2026-12-25 | wiki: finale boss, pictures |
 | https://helloneighbor.wiki.gg/wiki/Command_Console | 2026-12-25 | wiki: console |
-| https://helloneighbor.wiki.gg/wiki/Glitches_and_Bugs | 2026-12-25 | wiki: known bugs; the way out of the map in Act 3 and two achievements won there |
+| https://helloneighbor.wiki.gg/wiki/Glitches_and_Bugs | 2026-12-25 | wiki: known bugs; the way out of the map in Act 3 and two achievements won there; the "Lost and Found" box |
 | https://helloneighbor.wiki.gg/wiki/Hello_Neighbor/Patch_Notes | 2026-12-25 | wiki: patches 1.1 to 1.3; the 2026 console update (only source for it, no day given; see 00 and 04) |
 | https://helloneighbor.wiki.gg/wiki/Hello_Neighbor/Concept_Art | 2026-12-25 | wiki: concept drawings (pictures) |
 | https://helloneighbor.wiki.gg/wiki/Scrapped_Storylines | 2026-12-25 | wiki: dropped stories |
@@ -256,7 +256,7 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | Xbox One Metacritic score 42 (13 reviews) | taken from a search excerpt, page not opened |
 | Whether cutting the power stops cameras in the release, how they sound, how far they notice you | wiki pages Security Camera and Fuse Box (they contradict each other), bit-tech, 73 reviews with the word camera in many languages; a web search on 2 January 2027 gave only titles |
 | Why the neighbour's freezer does not freeze the globe for everyone | wiki pages Globe, Flooded Room, 909 Friendly Court, SK, 21 reviews; a web search on 2 January 2027 gave only titles |
-| The exact spots of the achievements outside the map (Act 3) | wiki pages Glitches and Bugs, Secrets, Achievements; GameSkinny; reviews; a web search on 2 January 2027 gave only titles |
+| Which building outside the map gives which achievement (Act 3; that school, market, petrol station, industry and police station are to be touched is known from P739) | wiki pages Glitches and Bugs, Secrets, Achievements; GameSkinny; reviews; a web search on 2 January 2027 gave only titles |
 | Achievement percentages | the Steam stats page shows none to an unsigned visitor (read after a pause) |
 | Console prices, Xbox and PlayStation pad layout | Nintendo, PlayStation and gamepressure pages: nothing usable |
 | Touch layout of the finished phone version, and a picture of the phone screen | saved Google Play and App Store pages (they hold text only), wiki, Steam news, reviews; three web searches on 2 January 2027 gave only titles, no text. Only the beta's layout of May 2018 is known (07) |

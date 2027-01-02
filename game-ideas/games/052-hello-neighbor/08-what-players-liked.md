@@ -1,13 +1,13 @@
 # Hello Neighbor: what players liked
 
-**Basis of the counts.** 1,090 positive Steam reviews with usable text were read (415 English, 300 Russian, the rest other languages), a sample of the most helpful ones from ten periods, December 2017 to December 2026. All-time the game has 30,479 positive and 4,769 negative reviews, 86 % positive (Steam, 2026-12-25). An "about" figure out of 1,090 is a rough hand tally made while reading; one review can count in several points. English keyword counts run over all 418 English positive entries (415 of them with usable text). Where something was not tallied it says so. P and N numbers are the review numbers in the sample (positive, negative). Press is kept apart. Order: how often, then weight for a designer. Point 7 alone was counted again review by review; its first tally had been about half again too high, so the other "about" figures may be too high as well.
+**Basis of the counts.** 1,090 positive Steam reviews with usable text were read (415 English, 300 Russian, the rest other languages), a sample of the most helpful ones from ten periods, December 2017 to December 2026. All-time the game has 30,479 positive and 4,769 negative reviews, 86 % positive (Steam, 2026-12-25). An "about" figure out of 1,090 is a rough hand tally made while reading; one review can count in several points. English keyword counts run over all 418 English positive entries (415 of them with usable text). Where something was not tallied it says so. P and N numbers are the review numbers in the sample (positive, negative). Press is kept apart. Order: by the first tallies, then weight for a designer, so not strictly by number. Points 1, 2 and 7 were counted again in January 2027 by reading every word hit; their first tallies had been about a fifth, a third and a half too high, so the other "about" figures are probably too high as well.
 
 **Read this with the caveats.** Many positive reviews also complain: about 381 of 1,090 name bugs, about 144 say buy it only on sale, about 127 say a guide is needed. The mood on Steam rose from 62 % positive in December 2017 to about 90 % in late 2026 (Steam, 2026-12-25); free alphas, mods (point 4), deep sales (03) and, since 2025, childhood memory (point 7) have a share in that.
 
 ### 1. A story told without words, with a sad turn
 
 - **What:** players piece together why the man locks his basement, from dream scenes, props and the last act. Many end up pitying him.
-- **How often:** about 312 of 1,090 positive reviews (29 %).
+- **How often:** about 265 of 1,090 positive reviews (24 %), counted again in January 2027: a word search in about twenty languages gave 374 reviews, every hit was read; some 35 more only mention the story.
 - **Why:** nothing is narrated, so every object is a clue, and the villain turns into a grieving father. Fan theories and the books and series that followed keep the questions alive.
 - **Players:** "if you go deeper into the story, you realize how sad the story is" (P604). A Russian reviewer writes (translated) that he hated the neighbour and then cried at the end (P1029).
 - **Press:** TheXboxHub finds that "the story within Hello Neighbor is found in the details" and calls the dream sequences the more interesting parts. Wccftech warns: "don't get your hopes up for a clear-cut or particularly satisfying narrative."
@@ -16,7 +16,7 @@
 ### 2. The crooked cartoon look
 
 - **What:** leaning houses, thick warped furniture, strong flat colours, an antagonist with a clear silhouette.
-- **How often:** about 222 of 1,090 (20 %).
+- **How often:** about 165 of 1,090 (15 %), counted again in January 2027: 249 word hits, every one read.
 - **Why:** it is friendly and wrong at the same time, so a child can bear the fear and an adult still reads unease.
 - **Players:** "the cartoonish style gives this game a personality" (P596). A helpful early review asks us to "picture Pixar remaking The Burbs" (P21).
 - **Press:** GameSkinny: "Style is easily the game's strong suit", like Wallace and Gromit meeting We Happy Few. Game Informer praised a "Dr. Seuss-like artistic vision". bit-tech calls the art "fantastically uncanny".
@@ -25,7 +25,7 @@
 ### 3. Puzzles that reward experiment, with more than one answer
 
 - **What:** stacking boxes, magnets through walls, freezing water, shrinking plants; many steps can be skipped or solved another way.
-- **How often:** about 210 of 1,090 (19 %).
+- **How often:** first tally about 210 of 1,090 (19 %), surely too high: 245 reviews have a word for puzzle or solving, and of 90 read by chance about half praise the puzzles, which points to 100 to 125 (estimate).
 - **Why:** physics lets a player invent a solution and feel clever; a bug that works feels like a trick of one's own.
 - **Players:** "making progress in this game is very satisfying, and it makes you want to keep going" (P249). "you need a playtester mindset to enjoy this game, because every objective can be achieved in every way you can think of" (P617).
 - **Press:** PC Gamer found the second act's puzzles inventive; Wccftech liked the wacky house but called the same act's pipe puzzle "finicky torture".

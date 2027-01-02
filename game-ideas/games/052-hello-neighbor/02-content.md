@@ -123,7 +123,7 @@ Goal: the red gramophone stands on a shelf across a flooded room without a shark
 | 9 | Flashlight, guitar, hat, pillow, skateboard | Put the five where the wall painting in the child's room shows them, then switch off the generator | Green key |
 | 10 | Green key | Cluttered hallway | Fear of school |
 | 11 | Nothing to carry: back to the room where the umbrella lay and the crowbar fell (step 5) | Red lever behind the blue couch | A wooden door: fear of the supermarket |
-| 12 | All fears done | Freezer in his kitchen. GS simply finds the card there (December 2017); in later versions it sits in a block of ice: fill a kettle, bucket or watering can with water, heat it on the stove, pour it over the ice, and again until it is free (SK, N273, P685). Switching off the fridge, by way of the moon and sun doors, melts it too (P685) | The basement keycard |
+| 12 | All fears done | Freezer in his kitchen. GS simply finds the card there and names no ice (December 2017). But it has sat in a block of ice since Alpha 4 (May 2017; wiki, TV Tropes), and SK and players of the release had to melt it: fill a kettle, bucket or watering can with water, heat it on the stove, pour it over the ice, and again until it is free (SK, N273, P685). Switching off the fridge, by way of the moon and sun doors, melts it too (P685) | The basement keycard |
 
 **Two ways to the supermarket.** Both end in the room where the crowbar falls. GS comes down into it from the top floor (steps 5 and 11) and needs no key. The wiki comes in from the second floor with the blue key:
 
@@ -199,7 +199,7 @@ What stands out there in Act 3:
 | Town sign | A crow that caws without a sound, and a mask in a shopping cart (wiki) |
 | Single finds | A lockpick behind the neighbour's house; a parcel in a mailbox, left over from the cut Fear Factory (wiki) |
 
-**What it is good for:** several achievements (the wiki names Neighbor MD and Change For Gas "and more"; N782 counts six that are won by "visiting places out of bounds"; see the table of achievements). Players like the walk: N365 found it more fun than the rest of the game, P528 liked it especially; N993 calls it ten minutes of running through emptiness to look at blurred buildings (translated). For a designer: a whole town behind a fake error is a strong secret, but a seam in the wood is all that points to it.
+**What it is good for:** several achievements, won by walking up to certain buildings and touching them: P739 names the school, the market, the petrol station, the industry building and the police station (the wiki names Neighbor MD and Change For Gas "and more"; N782 counts six that are won by "visiting places out of bounds"; see the table of achievements). Players like the walk: N365 found it more fun than the rest of the game, P528 liked it especially; N993 calls it ten minutes of running through emptiness to look at blurred buildings (translated). For a designer: a whole town behind a fake error is a strong secret, but a seam in the wood is all that points to it.
 
 ## Characters that act against you
 
@@ -211,7 +211,7 @@ What stands out there in Act 3:
 | Mannequin pupils and teacher | School | Hunt in breaks; the teacher is always watching |
 | The Thing (shadow man) | Fear rooms, basement, finale | Watches, patrols, attacks the child |
 | Giant neighbour | Finale, nightmare | Boss |
-| Train, cars | Act 3 | Knock you down or kill |
+| Train, cars | Act 3 | The train knocks you down or kills. Cars drive on the road and hit a mannequin left there (GS); what they do to the player is not said in the pages read |
 
 ## His tools against you
 
@@ -244,7 +244,7 @@ Boards on windows, bear traps, security cameras (each calls him when it notices 
 | Dollhouse key | 2 | The dollhouse (found in the coffin) |
 | Keycard | 3 | Electronic lock of the basement |
 
-**Tools and puzzle objects:** electromagnet, lockpick, wrench, crowbar, shovel, flashlight, binoculars, toy rifle ("Bang! Bang!" on its side, endless pellets), umbrella (slow fall, left click while holding), green and red gramophones, globe, watering can, bucket, kettle, dollhouse, toy figure, generator, fuse box, levers and valves, chair, boxes (cardboard, wooden, glue boxes), ladder, lift shaft, train, trampoline, golden-apple seed.
+**Tools and puzzle objects:** electromagnet, lockpick, wrench, crowbar, shovel, flashlight, binoculars, toy rifle ("Bang! Bang!" on its side, endless pellets), umbrella (slow fall, left click while holding), green and red gramophones, globe, watering can, bucket, kettle, dollhouse, toy figure, generator, fuse box, levers and valves, chair, boxes (cardboard, wooden, glue boxes; and the "Lost and Found" box of Act 3, which should give back what fell under the map: 01, "Physics and object rules"), ladder, lift shaft, train, trampoline, golden-apple seed.
 
 **Listed by act (wiki, names as given)**
 
@@ -288,4 +288,4 @@ Cut: a "Fear Factory" that taught the strong throw (tinyBuild: "just not fun eno
 | Space Jam | same (70) | Throw a basketball into the hoop on the side of his house |
 | Wrong Place To Bury | No Digging! (40) | GS's guess: dig up the grave in Act 2; it did not unlock for them. Perhaps the graveyard outside the map (guess) |
 
-GS could not get several to unlock in its version; patch 1.1.5 repaired achievements. Seven of the 17 have hints that fit places in the town outside the map, and N782 counts six that are won there, so most of the guesses above are probably right; which one is wrong is open. N782 also counts that only 5 of the 17 come by themselves in the story. Steam's stats page calls 9 of the 17 rare; the unlock percentages themselves were not shown to an unsigned visitor.
+GS could not get several to unlock in its version; patch 1.1.5 repaired achievements. Seven of the 17 have hints that fit places in the town outside the map, and N782 counts six that are won there, so most of the guesses above are probably right: P739 names school, market, petrol station and police station as places to touch, while lake, hospital and graveyard stay guesses. Which one is wrong is open. N782 also counts that only 5 of the 17 come by themselves in the story. Steam's stats page calls 9 of the 17 rare; the unlock percentages themselves were not shown to an unsigned visitor.

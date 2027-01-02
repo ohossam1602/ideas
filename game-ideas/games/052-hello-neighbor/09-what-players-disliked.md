@@ -114,7 +114,7 @@
 
 - **What:** a key or magnet falls out of the world or behind a wall and the act must be restarted; a player can reach the next act without a needed power.
 - **How often:** about 16 of 999 described it in two portions; more mention it in passing.
-- **Why:** items are physics objects with no way home.
+- **Why:** items are physics objects, and the way home that the game has for them is narrow and fails: in Act 3 a thing that falls under the map is meant to turn up again in a "Lost and Found" box, but "Sometimes, they do not come back" (wiki, Glitches and Bugs). It gave P63 a remote back at once; N216 says it only works for things that get outside the map; N726 looked there for a vanished red key in vain. No source names such a help for Acts 1 and 2.
 - **Players:** "One object that was an essential key just fell through the floor forever and hard-locked my save file." (N585). "The car key fell through the floor when I tried to grab it." (N34). Others saw needed items glitch away (N50) or fall through the map (N541), paraphrased.
 - **Press:** not found.
 - **For a new game:** quest items respawn; every soft-lock must be impossible by design.

@@ -25,7 +25,7 @@ A crooked storybook suburb in saturated colours, seen at a child's height, where
 | Furniture is exaggerated: tall chair backs, fat rounded sofas, splayed legs | `009-act1-living-room-basement-door.jpg`, `084-prop-sheet.jpg` |
 | Cars are 1950s shapes with one part blown up | `083-neighbours-car-front.jpg` |
 | Characters: big head, big chin, big gloves, thin legs | `015-neighbour-runs-at-golden-hour.jpg`, `076-neighbour-ready-to-grab.jpg` |
-| Tools are big, plain, toy-like: a red magnet, a blue toy rifle | `013-electromagnet-on-boxes.jpg`, `051-toy-rifle-in-hand.jpg` |
+| Tools are big, plain, toy-like: a red magnet (the picture shows the Alpha 2 model; the later one is rounder and partly blue), a blue toy rifle | `013-electromagnet-on-boxes.jpg`, `051-toy-rifle-in-hand.jpg` |
 
 ## Colour and light
 

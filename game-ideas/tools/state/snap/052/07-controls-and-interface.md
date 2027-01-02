@@ -48,7 +48,7 @@ Patch 1.3 (30 November 2018) mended a fault after using the binoculars: the deve
 | Settings, controls | The key list; submenus Controls, Language, The Neighbor, Mixer, Graphics | `074-key-list.jpg` |
 | Settings, graphics | Resolution, anti-aliasing, post process, shadows, textures, draw distance, effects, each a crooked slider | `075-graphics-settings.jpg` |
 
-Style: the chosen line gets a crooked black bar, hint keys are drawn like paper cut-outs, the lettering of the logo is hand drawn and the list font plain white. "Mixer" is one of the settings pages; what it controls was not found (it is not a volume page: reviewers say there are no sound settings, N154, N164).
+Style: the chosen line gets a crooked black bar, hint keys are drawn like paper cut-outs, the lettering of the logo is hand drawn and the list font plain white. "Mixer" is one of the settings pages; what it controls was not found (it is not a volume page: reviewers say there are no sound settings, N154, N164). Probably it linked the game to Mixer, a streaming service that has since closed (guess).
 
 ## On screen during play
 
