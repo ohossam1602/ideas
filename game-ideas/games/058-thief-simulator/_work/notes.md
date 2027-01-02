@@ -299,3 +299,5 @@ State found: files 00-08 written (00-05 with small open corrections), 91 picture
 - "Bumper" (N807) and the disguise (N926, P866, patch 1.9): price of the first, skill of both and origin not found; that the bumper is the "new tool" of patch 1.8 is a guess.
 - Vinny's car in 304: model and alarm not found (P945 only names it).
 - Still missing because the fan wiki refuses programs: the official list of story tasks and jobs; furniture list and prices of the own house.
+
+Final state 2027-01-02: third check (checks/058-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.

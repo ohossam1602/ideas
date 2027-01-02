@@ -88,7 +88,7 @@ The web pages are a good joke and at the same time clean shops: names on the lef
 - Stars for wanted things are shown in one list and not in the other; some lists put equal things together, some do not (Dec 2026).
 - Loot in the van must be taken out piece by piece at the pawn shop (Nov 2026).
 - The button that deletes a profile asks no question (two reviews, 2023).
-- Language is set to English at the first start; Chinese players did not find the setting (Apr and Oct 2023).
+- Language is set to English at the first start; the list stands under Options, Settings, Language once a profile is made, and Chinese is hidden there as "zh" (reviews, Apr and Oct 2023). One player found no language option (Oct 2023), another an empty list (Sep 2023, 108 votes).
 
 ## 4. Settings and access
 

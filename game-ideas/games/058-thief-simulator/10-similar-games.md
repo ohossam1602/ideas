@@ -24,7 +24,7 @@ Ten games compared. "Steam" gives the share of positive reviews in English and t
 
 ### 2. American Theft 80s
 
-**What it is.** The first team's own next game, the same idea in the mid-1980s, in third person, with VHS looks (store page).
+**What it is.** The first team's own next game, the same idea in the mid-1980s, in third person, with VHS looks (store page, TV Tropes).
 **Better.** Houses, shops, banks and museums in one seamless area; police can be bribed; houses can be bought and decorated; dressing as an electrician or in a suit fools residents (store page).
 **Worse.** Rated clearly lower than Thief Simulator. A player calls it an unrelated game in the same genre with another skill system (Oct 2024).
 **Learn.** Social tricks (disguise, bribe) give a second way besides hiding. A new period alone does not make a game feel new.
