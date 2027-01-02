@@ -1,19 +1,19 @@
 # Neighbours from Hell: Similar games
 
-The ten games below share at least one core idea with Neighbours from Hell: traps set in advance, a target with a routine, sneaking in a home, or a chain that plays itself out. Facts come from the sources named (Wikipedia pages, Metacritic, the Steam US store and the App Store, read 2026-12-25; Steam review ratings as the store pages showed them). Lines marked Our judgement are the writer's own comparison and are not from a source. Press in 2003 itself compared Neighbours from Hell to a mix of Spy vs. Spy, The Incredible Machine, Little Computer People and Lemmings (IGN, quoted by Russian Wikipedia), and players add Home Alone (P603) and Tom and Jerry.
+The ten games below share at least one core idea with Neighbours from Hell: traps set in advance, a target with a routine, sneaking in a home, or a chain that plays itself out. Facts come from the sources named (Wikipedia pages, Metacritic, the Steam US store and the App Store, read 2026-12-25). **Steam ratings:** the store page shows English reviews only for the games marked E and all reviews for those marked A, so the counts can't be set beside the all-language totals of our game in 00. For comparison in the same measure: the remaster of our game stands at 95 % of 841 English reviews. Lines marked Our judgement are the writer's own comparison and are not from a source. Press in 2003 itself compared Neighbours from Hell to a mix of Spy vs. Spy, The Incredible Machine, Little Computer People and Lemmings (IGN, quoted by Russian Wikipedia), and players add Home Alone (P603) and Tom and Jerry.
 
-| Game | Year, maker | Steam rating / price | Closest link to our subject |
+| Game | Year, maker | Steam rating (E = English reviews only, A = all reviews) / price | Closest link to our subject |
 |---|---|---|---|
-| Spy vs. Spy | 1984, First Star Software | not on this list | Two players set traps for each other |
-| Untitled Goose Game | 2019, House House | 95 % of 10,639; 19.99 USD | Provoking people by their habits |
-| Hello Neighbor | 2017, Dynamic Pixels / tinyBuild | 85 % of 11,636; 29.99 USD | Sneaking into a neighbour's house |
-| Party Hard | 2015, Pinokl / tinyBuild | 85 % of 3,250; 9.99 USD | Loud neighbours, accidents |
-| Ghost Master | 2003, Sick Puppies | 89 % of 1,732; 4.99 USD | Stacked scares, level by level |
-| Contraption Maker | 2014, Spotkin | 92 % of 928; 12.99 USD | Chain reactions built by the player |
-| Hitman World of Assassination | 2022 bundle, IO Interactive | 88 % of 33,061; 29.99 USD | Planning around routines |
-| Thief Simulator | 2018, Noble Muffins / PlayWay | 88 % of 11,530; 19.99 USD | Watching a house before acting |
-| Beholder | 2016, Warm Lamp / Alawar | 81 % of 3,168; 13.99 USD | Cut-away house, private lives |
-| Do Not Feed the Monkeys | 2018, Fictiorama / Alawar | 91 % of 2,366; 15.99 USD | Hidden cameras, ethical cost |
+| Spy vs. Spy | 1984, First Star Software | home computer game of 1984; no Steam page looked up | Two players set traps for each other |
+| Untitled Goose Game | 2019, House House | 95 % of 10,639 (E); 19.99 USD | Provoking people by their habits |
+| Hello Neighbor | 2017, Dynamic Pixels / tinyBuild | 85 % of 11,636 (E); 29.99 USD | Sneaking into a neighbour's house |
+| Party Hard | 2015, Pinokl / tinyBuild | 85 % of 3,250 (E); 9.99 USD | Loud neighbours, accidents |
+| Ghost Master | 2003, Sick Puppies | 89 % of 1,732 (A); 4.99 USD | Stacked scares, level by level |
+| Contraption Maker | 2014, Spotkin | 92 % of 928 (A); 12.99 USD | Chain reactions built by the player |
+| Hitman World of Assassination | 2022 bundle, IO Interactive | 88 % of 33,061 (E); 29.99 USD | Planning around routines |
+| Thief Simulator | 2018, Noble Muffins / PlayWay | 88 % of 11,530 (E); 19.99 USD | Watching a house before acting |
+| Beholder | 2016, Warm Lamp / Alawar | 81 % of 3,168 (E); 13.99 USD | Cut-away house, private lives |
+| Do Not Feed the Monkeys | 2018, Fictiorama / Alawar | 91 % of 2,366 (E); 15.99 USD | Hidden cameras, ethical cost |
 
 ### 1. Untitled Goose Game
 
@@ -46,7 +46,7 @@ The ten games below share at least one core idea with Neighbours from Hell: trap
 
 ### 5. Ghost Master
 
-- **What it is:** 15 levels; the player chooses ghosts and binds each to an object type ("fetters") to scare mortals out of a place. Metacritic PC 81 (PS2 75, Xbox 59). A remake, Ghost Master: Resurrection, came out on 20 March 2026 (Steam 83 % of 444; 19.99 USD).
+- **What it is:** 15 levels; the player chooses ghosts and binds each to an object type ("fetters") to scare mortals out of a place. Metacritic PC 81 (PS2 75, Xbox 59). A remake, Ghost Master: Resurrection, came out on 20 March 2026 (Steam 83 % of 444 reviews, all languages; 19.99 USD).
 - **Does better:** many ghost loadouts give several solutions; critics praise the mission variety (GameZone) and full 3D camera (Gamer's Hell); one says you will restart a mission "just because you want to try another ghost" (GameSpy).
 - **Does worse:** our judgement: the ghost selection and management layer delays the joke.
 - **Worth learning:** choose a small toolbox before a level and let it change the solutions. Ghosts in comedy are fine for us; spells are not.

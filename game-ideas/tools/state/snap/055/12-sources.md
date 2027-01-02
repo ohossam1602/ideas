@@ -14,7 +14,7 @@ All pages were read on 2026-12-25 through the shared fetch tool, one request a s
 | Address | What came from it |
 |---|---|
 | https://en.wikipedia.org/wiki/Neighbours_from_Hell | Release dates, credits, publishers, review scores, console and DS versions |
-| https://en.wikipedia.org/wiki/Neighbours_from_Hell_2:_On_Vacation | Part 2 dates and scores |
+| https://en.wikipedia.org/wiki/Neighbours_from_Hell_2:_On_Vacation | Part 2 dates, credits (composers too), press scores, macOS date |
 | https://ru.wikipedia.org/wiki/Как_достать_соседа | Development, reception, critics' remarks (IGN, others), engine name |
 | https://ru.wikipedia.org/wiki/Как_достать_соседа_2:_Адские_каникулы | Part 2 facts |
 | https://www.pcgamingwiki.com/wiki/Neighbours_from_Hell | Technical facts: resolution, settings files, controls, patches, engine, save files |
@@ -23,7 +23,7 @@ All pages were read on 2026-12-25 through the shared fetch tool, one request a s
 | https://www.gamepressure.com/games/neighbours-from-hell/z31b | Dates, platforms, user rating, similar games |
 | https://www.gamepressure.com/games/neighbours-back-from-hell/z55d57 | Dates, platforms, user rating, similar games |
 | https://gamesdb.launchbox-app.com/games/details/100344-neighbours-from-hell | DS version data |
-| https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/NeighboursFromHell | Story, characters, sounds, naming; community-written |
+| https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/NeighboursFromHell | Story, characters, sounds, naming, results of single pranks (02, section 5); community-written |
 | https://nextquest.dev/games/neighbours-from-hell--1 | Opened for player ratings and play time; not used |
 | https://rawg.io/games/neighbours-from-hell-compilation | Opened for player ratings and play time; not used |
 
@@ -57,7 +57,7 @@ All pages were read on 2026-12-25 through the shared fetch tool, one request a s
 | https://stopgame.ru/show/2732/neighbours_from_hell_prohozhdenie | Walkthrough of part 1 with English level names |
 | https://stopgame.ru/show/134590/kak_spidranit_kak_dostat_soseda | Speedrun page; only comments, nothing used |
 | https://www.gry-online.pl/newsroom/sasiad-sasiadowi-wilkiem/z21e39 | Announcement news of 2003 (early design with a popularity gauge) |
-| https://steamcommunity.com/sharedfiles/filedetails/?id=2256998944 | A player's Chinese guide of 16 October 2020: the remaster's seasons with their episodes, items and pranks |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=2256998944 | A player's Chinese guide of 16 October 2020: the remaster's seasons with their episodes, items and pranks; where the items of part 2 lie (02, section 4) |
 
 ## Store pages, patch notes, achievements, publisher
 
@@ -86,6 +86,7 @@ All pages were read on 2026-12-25 through the shared fetch tool, one request a s
 | https://www.nintendo.com/store/products/neighbours-back-from-hell-switch/ | Switch page: developer name MIG, ratings, size |
 | https://www.xbox.com/games/store/neighbours-back-from-hell/9nqbfk993v7c | Xbox page: developer and publisher names, PEGI rating |
 | https://press.handy-games.com/neighbours-back-from-hell-is-finally-coming-to-mobile-s7gx42 | Publisher pages and press kit: description, screenshots, key art, mobile release news |
+| https://store.steampowered.com/api/appdetails?appids=260750&l=english | Age ratings of the originals on Steam (PEGI 7, USK 6, ESRB T, Australia PG) and their nine languages |
 
 ## Press reviews and press news
 
@@ -149,7 +150,7 @@ All pages were read on 2026-12-25 through the shared fetch tool, one request a s
 | https://www.playground.ru/neighbours_from_hell/guide/kak_dostat_soseda_kak_sdelat_mod-1255513 | Fan mods, level editor, fan remaster, 20th anniversary news |
 | https://www.playground.ru/neighbours_from_hell/cheat/neighbours_from_hell_redaktor_urovnej_nfh_workshop_3_0_planirovka_doma_marshruty_soseda_nastrojka_pakostej-1901615 | Fan mods, level editor, fan remaster, 20th anniversary news |
 | https://www.playground.ru/neighbours_from_hell/file/neighbours_back_from_hell_hardkornyj_mod_s_novymi_rezhimami_i_sposobnostyami_76_9_0-1887434 | Fan mods, level editor, fan remaster, 20th anniversary news |
-| https://www.playground.ru/neighbours_from_hell/news/podrobnosti_fanatskogo_remastera_kak_dostat_soseda-1258148 | Fan mods, level editor, fan remaster, 20th anniversary news |
+| https://www.playground.ru/neighbours_from_hell/news/podrobnosti_fanatskogo_remastera_kak_dostat_soseda-1258148 | Fan remaster; comparison of the fail pictures and of the blood on Woody's face, console version and remaster |
 | https://www.playground.ru/neighbours_from_hell/news/v_fanatskom_remastere_kak_dostat_soseda_mozhno_budet_poigrat_za_soseda_i_otomstit_vudi-1240710 | Fan mods, level editor, fan remaster, 20th anniversary news |
 | https://www.playground.ru/neighbours_from_hell/news/legendarnoj_igre_kak_dostat_soseda_ispolnilos_20_let-1633134 | Fan mods, level editor, fan remaster, 20th anniversary news |
 | https://www.playground.ru/neighbours_from_hell/news/v_fanatskom_remastere_kak_dostat_soseda_mozhno_budet_vybrat_rubashku_dlya_vudi-1637630 | Fan mods, level editor, fan remaster, 20th anniversary news |
@@ -276,6 +277,10 @@ Never tried again and never worked around.
 | https://www.giantbomb.com/wd/3030-17919 | refused | Another database entry |
 | https://intelligent-artifice.com/2003/03/from_hell | refused | The producer's blog (only a search summary seen) |
 | https://cavac.at/cavacopedia/Neighbours%20from%20Hell | refused | A personal wiki page about the game; its robots.txt could not be read |
+
+## Repair of 2 January 2027
+
+No web page could be opened in this repair (the computer's network settings refuse them); everything rests on the pages saved on 2026-12-25, the reviews and the pictures. Two web searches were made, for the age rating of the 2003 box and for a further walkthrough of part 2. Their lists of results named no new source for a PEGI 3+ and no guide that was not known already; nothing in the manual rests on them alone.
 
 ## Other notes
 

@@ -81,6 +81,7 @@ Basis and codes as in file 08. The originals have 74 usable negative reviews aga
 
 - **What:** 4:3 and 800x600, no window or resolution choice, no achievements or overlay, no screenshots, cloud save that does not work (P423), and for some the look itself is ugly.
 - **How often:** about 8 of the first 118 positive reviews read and about 6 of the next 98 mention 800x600 or 4:3; in the negatives N2, N51 and N62 (fixed resolution), N53 and N60 (look).
+- **Why it hurts:** the player can't do anything about it. "There's no way around that limitation" (N51); without key settings the arrow keys don't work for one of them and the picture runs only in full screen (N62); another says that a second monitor gets thrown into disorder (P1073, translated). Those who never played it as children see only the age: for them it "feels way older than it actually is" (N53).
 - **Quotes:** "The game is very badly dated, displaying with fixed resolution and a 4:3 stretched aspect ratio." (N51) "Resolution not adjustable" (P576)
 - **For a new game:** wide screen, resolution and window options, achievements, cloud save and screenshots from day one.
 
@@ -96,6 +97,7 @@ Basis and codes as in file 08. The originals have 74 usable negative reviews aga
 
 - **What:** the two originals became a bundle with the remaster, so the old version can no longer be bought alone; price in some regions went up.
 - **How often:** a few (N36, N51, N52, P636, P638, P994, P1011, P954, P222).
+- **Why it hurts:** two things in the players' own words. They measure the price against age and length (P954: 959 roubles for 8 to 10 hours at most; N51), and they feel forced, because they must pay for a part they don't want: one can't see why originals and remaster are not sold apart (P994), another that you can no longer buy just one (P636).
 - **Quotes:** "Charging $14.50 for what's basically abandonware from 2004 is reprehensible, too." (N51) "price is too high, wait until its on sale for $2 like I did" (P222) "after the release of the 'gorgeous' remaster these rascals raised the price of the original two games" (P636, translated)
 - **Today:** 7.99 USD for the bundle, 2.63 USD on sale until 4 January (Steam, 2026-12-25).
 - **For a new game:** let people buy only what they want; never raise the price of an old version by bundling it.
@@ -124,6 +126,7 @@ The 2020 remaster "Neighbours back From Hell" is built on the 2005 console versi
 - **What:** you cannot queue the next action while one runs; the selected item is reset after use; the phone and dog whistle work only at one place; at launch Woody forgot commands when he changed rooms and there was no progress bar above his head.
 - **How often:** about 10 of 100 (R) name the lost queue; about 32 of 100 (RB) name forgotten clicks.
 - **Fixed or not:** patch 1.0.4 (30 October 2020) restored the progress bar and stopped commands being lost between rooms; the missing queue is still reported in 2022 to 2026 (R10, R76, R89).
+- **Why it hurts:** a lost click costs a beating or the chain. One tells of "frantic mouse clicking and often getting Woody beaten up" (RB87). In the old game you kept the next item in hand while the first trap was being set and lost no time; now you must go back to the bar each time (R76, RC9), and you can't prepare the next trap during a prank (R10).
 - **Quotes:** "Woody stops his actions completely, even if you 'tell' him what to do a few seconds before." (RB87)
 - **For a new game:** input must be queueable and visible; never drop a click silently.
 
@@ -132,6 +135,7 @@ The 2020 remaster "Neighbours back From Hell" is built on the 2005 console versi
 - **What:** at launch three part 1 levels (Laundry Day, One Little Piggy, Night of the Hunter) were missing, tutorials of part 1 too; levels sit in four seasons that mix both games, which breaks the story (pig fed, then steaks, then the head on the wall, RC5).
 - **How often:** about 17 of 100 (R) name missing tutorials and levels, about 12 the level order; about 33 of 100 (RB) name missing levels.
 - **Fixed or not:** patch 1.0.5 (8 December 2020) returned the three levels; the order and the tutorials are still complained about.
+- **Why it hurts:** the order was a story and a school. Without the pig's first episode the later jokes hang in the air, and a tutorial suddenly comes up in the middle of the game (RC5). The explaining first level of part 2 comes after the hardest of part 1 (RC18). Who is new never learns to tiptoe (R1). And an already short game gets shorter (RC18).
 - **Quotes:** "Laundry day, little pig, hunting season gone? What are you remaking?" (RC34, translated, helpful 329) "At the end you're confused. It's still good old Neighbours From Hell, but with missing features." (RC47)
 - **For a new game:** keep the old content available and the story order intact when you remake.
 
@@ -140,6 +144,7 @@ The 2020 remaster "Neighbours back From Hell" is built on the 2005 console versi
 - **What:** Woody freezes, scripts deadlock (a moved mother leaves the neighbour waiting for ever), two Woodys after one prank, minigame tied to frame rate.
 - **How often:** about 35 of 100 (R) and about 40 of 100 (RB).
 - **Fixed or not:** 1.0.3 to 1.0.5 fixed several (frame-rate minigame, loops, respawn outside), but reports continue (RP5, December 2026: Woody freezes and only restarting helps).
+- **Why it hurts:** the level is lost through no fault of the player: Woody refuses a command in the moment when he should run, and the level must be started again (R96), or only leaving the game helps (RP5). It also hurts because the old games ran without these faults (R93, RC43).
 - **Quote:** "the developers somehow managed to improve the visuals while additionally breaking elements that already worked perfectly." (R93)
 - **For a new game:** the patrol script needs automatic tests: every route with every trap in every order.
 
@@ -147,6 +152,7 @@ The 2020 remaster "Neighbours back From Hell" is built on the 2005 console versi
 
 - **What:** the old TV-magazine menu, film-studio openers, director, viewer ratings and Oscar-like awards are gone; portraits and map are plain; the heads-up display covers objects; the gauge can be hidden behind the whistle.
 - **How often:** about 24 of 100 (R) menu or UI; about 30 of 100 (RB) UI, portraits or map.
+- **Why it hurts:** the show frame was the character of the game. Without it the remaster "just robs the game out of a lot of its character" (R63); one is sad that the director and nearly all of the TV show around him were cut out (R96), another names the director, the pilot episodes and the Oscar-like ratings as the setting that was destroyed (RB12). And the big display stands in the way: it hinders watching the game (RC9).
 - **Quotes:** "Original menus are gone in favour of this really dogshit replacement." (R63) "Original UI is gone in favour of this simplified replacement." (R63)
 - **For a new game:** the frame (show, studio, awards) is content, not decoration; keep it.
 

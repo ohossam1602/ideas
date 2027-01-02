@@ -12,7 +12,7 @@ Everything you hear belongs to a comedy show: a signature tune, a swing band, in
 |---|---|---|---|
 | Style | bouncy big-band and show jazz, a signature tune everybody remembers | holiday mix, "cool soundtrack reflecting the countries" (Impulse Gamer) | the old themes, sold as "big band soundtrack" (Steam) |
 | Amount | very little: hardly one main motif (P634), "only a handful of pieces" (P280, translated) | more, one colour per country | as the originals, more variants since patch 1.0.5 |
-| Composers | Wolfgang Tockner, Robbie Ost (Wikipedia) | not found | not found |
+| Composers | Wolfgang Tockner, Robbie Ost (English Wikipedia) | the same two: Wolfgang Tockner, Robbie Ost (English Wikipedia, page of part 2) | not found |
 
 ### Music that reacts
 - **Tiptoeing:** the music gets softer and playful (P205; WorthPlaying).

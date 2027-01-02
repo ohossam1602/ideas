@@ -12,7 +12,7 @@ A doll's house made of old plaster, crumbling brick and worn wood, lit like a wa
 - **The brick band** is about 95 pixels of 1,080 high between two floors, the wall between two rooms only about 35 wide. It frames every room like a comic panel.
 - **Room depth is small but real:** people walk on two or three imaginary lines, never far in or out.
 - **Size of the figures.** A man is about 18 % of the picture height (108 of 600 pixels for Woody in `010-taking-honey-from-the-fridge.jpg`), a door about 22 %, one storey nearly half of the screen. So two storeys and two rooms are in view. On a phone that is small.
-- **Holiday stages:** no house, but the same idea: two walking levels, an earth bank or a ship's side between them, one big staircase in the middle: `049-india-terrace-remaster.jpg`, `035-cruise-ship-side.jpg`, `077-mexico-mechanical-bull.jpg`.
+- **Holiday stages:** no house, but the same idea: two walking levels, an earth bank or a ship's side between them, and two broad staircases, one at each side, so that the walk is a ring: `065-china-beach.jpg`, `113-china-beach-covert-advance.jpg`, `047-preparing-the-diving-board.jpg`; single stairs close up in `049-india-terrace-remaster.jpg`, `077-mexico-mechanical-bull.jpg`. Six of the fourteen levels add a fifth area (02, section 4).
 - **Fixed distance** in the originals. The remaster adds zooming out, the most praised change.
 
 ## 3. Shapes and proportions
@@ -38,8 +38,8 @@ A doll's house made of old plaster, crumbling brick and worn wood, lit like a wa
 |---|---|---|
 | **Woody** | brown quiff, blue eyes, royal blue ribbed pullover with a white, red and white stripe over a pale blue shirt, pale trousers, huge orange-brown shoes | red flowered shirt, white undershirt, cap with goggles, short trousers, the same shoes |
 | **Neighbour** | grey ribbed vest that does not cover his belly, olive trousers rolled up, pink striped slippers, three hairs on the head, brown sunglasses pushed up like a second pair of eyebrows, drawn black arm hair | leopard swimming trunks, gold chain, watch, white tan marks in the shape of his vest, the same slippers |
-| **Mother** | (portrait, statue, console levels) | grey curls in a bun, purple checked two-piece, hairy arms and legs, thick red lipstick |
-| **Olga** | not there | tall, broad arms, red bikini, gold bangles, red shoes, hair in a bun. For ours: a sports suit or a lifeguard's jacket |
+| **Mother** | (portrait, statue, console levels) | grey curls in a bun, purple checked two-piece (`048-sleeping-mother-timer.jpg`), hairy arms and legs, thick red lipstick. Revealing, not for ours: a flowered bathrobe and bathing cap |
+| **Olga** | not there | tall, broad arms, red bikini, gold bangles, red shoes, hair in a bun. Revealing, not for ours: a sports suit or a lifeguard's jacket |
 | **Boy** | not there | black hair, red T-shirt, bucket |
 | **Parrot, dog, pig** | red parrot with yellow beak and tired eyes; brown dog; pink pig in a tiny cage | blue parrot with a key; small yapping dog |
 
@@ -115,7 +115,7 @@ Every surface tells of age: flaking plaster, chipped tiles, water stains, rust r
 | Anger | red "?!" , bubble with skull, spiral and stars | `012-dog-barks-neighbour-runs.jpg` |
 | Success | gold coin flies from the spot to the counter | `071-broken-vase-and-coin.jpg` |
 
-There is no weather and nearly no blood; only the console version shows Woody's face more and more bloody as the lives go, and a skeleton at the end (`095-fail-screens-compared.jpg`).
+There is no weather and nearly no blood. The exception is Woody himself where he has lives: the console version shows his face more and more bloody as they go and his skeleton when the level is lost; the remaster has less blood on the face (black eye and swollen nose in `081-steady-hand-task-one-life-left.jpg`) and a friendlier skeleton in shirt and shoes (`095-fail-screens-compared.jpg`: console version left, remaster right; PlayGround.ru).
 
 ## 10. Interface look
 
@@ -138,7 +138,7 @@ Three handwritings: part 1 a chunky metal control desk with thermometer, stopwat
 | Interface | takes a quarter of the screen, but has character | cleaner, "like a browser mini-game" (RB83, translated), covers objects |
 | Portraits | alive, change with mood | at first stiff, animated again since patch 1.0.5 |
 
-Dated: the woman as eye-catcher, foreign countries as a list of clichés, one body type for all "ugly" people. Not dated: section view, silhouettes, warm light.
+Dated, and not for ours: the woman as eye-catcher and the revealing swimwear, foreign countries as a list of clichés, one body type for all "ugly" people. Not dated: section view, silhouettes, warm light.
 
 ## 13. A recipe for an artist who builds something new in this spirit
 
