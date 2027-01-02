@@ -190,7 +190,7 @@ These reviews belong to the shop page of the 2017 version. The names of reviewer
 | https://www.gamesradar.com/ahead-of-little-nightmares-2-tarsier-studios-reveals-the-stories-and-secrets-behind-its-most-monstrous-creations/ | 2026-12-25 | Makers on their monsters. |
 | https://www.spin.com/?p=367596 | 2026-12-25 | Makers on not calling it horror (2021). |
 | https://www.unrealengine.com/en-US/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst | 2026-12-25 | Composer and makers on sound and childhood (2021). |
-| https://www.pcgamer.com/games/fighting/bandai-namco-says-sorry-for-disqualifying-a-top-tekken-world-tour-contender-whose-country-wasnt-listed-among-the-189-eligible-options | 2026-12-25 | The Tekken case behind a wave of bad reviews in October 2024. |
+| https://www.pcgamer.com/games/fighting/bandai-namco-says-sorry-for-disqualifying-a-top-tekken-world-tour-contender-whose-country-wasnt-listed-among-the-189-eligible-options | 2026-12-25 | A Chinese player shut out of a Tekken tournament by the publisher. Background to October 2024 only: the page does not name this game. |
 | https://www.nme.com/news/little-nightmares-is-free-to-download-on-steam-for-a-limited-time-2951437 | 2026-12-25 | Free on Steam until May 2021; price in pounds. |
 | https://news.instant-gaming.com/en/articles/15519-those-who-own-a-free-copy-of-little-nightmares-on-steam-also-get-the-enhanced-edition | 2026-12-25 | Owners of the free copy also got the Enhanced Edition (17 October 2025); Game Pass date of 6 January 2026. |
 | https://www.letras.mus.br/tobias-lilja/discografia/ | 2026-12-25 | Composer's album list; nothing more used. |
@@ -241,6 +241,94 @@ These reviews belong to the shop page of the 2017 version. The names of reviewer
 | https://store.bandainamcoent.eu/little-nightmares-soundtrack | 2026-12-25 | MISSING | Soundtrack shop page, gone. Track list taken from Audiomack instead. |
 | https://store.sta.bandainamcoent.eu/little-nightmares-the-music-box-collection | 2026-12-25 | REFUSED | Music-box collector edition. Missing: its contents. |
 | https://vgmdb.net/album/103783 | 2026-12-25 | REFUSED | Soundtrack catalogue (discs, credits). |
+
+## How the "how often" figures were counted
+
+All counts use `_work/reviews/raw.jsonl` (the whole texts). "English" = 284 positive and 430 negative reviews; "all" = 999 positive and 1,000 negative ones in 24 languages. Upper and lower case count alike; `*` stands for any word ending. A figure such as about 226 of 1,000 without a word list here (for example points 1 to 9 of file 09) was counted by hand from the notes made while reading, so it is an estimate.
+
+**Bare word hits, not read one by one** (files 08 and 09, percentages). The exact lists of the first count were not kept whole; these repeat its figures to within about four points.
+
+| Subject | Words |
+|---|---|
+| Mood | atmosph*, mood, ambian*, ambien* |
+| Look | graphics, visual*, look(s), art, aesthetic*, beautiful |
+| Sound | sound(s), music, soundtrack, audio, ost |
+| Story, ending | story, ending, end, twist, final |
+| Steering | control(s), controller, clunky |
+| Depth | depth, camera, perspective |
+| Length and price | short, price(s), priced, sale |
+| Saving | checkpoint(s), check point(s), save(s), saving |
+| Crashes and bugs | crash*, bug(s), buggy, glitch*, freez* |
+| Thin play; learning by dying | boring, bored, tedious, repetiti*; trial and error |
+| Add-ons | dlc(s), expansion, Secrets of the Maw, depths, hideaway, residence |
+
+**Counted again on 2 January 2027, every hit read, only those kept that mean the subject**
+
+| Point | Words searched | Result |
+|---|---|---|
+| 08-1, "great atmosphere, but" (English) | atmosph* followed by "but" within 60 letters; "but" or "however" just before atmosph* | 56 hits, 47 kept |
+| 08-4, theories (English) | theory, theories, theorize, interpret*, lore, figure out the story, make up your | 30 positive, 12 negative |
+| 08-5, disgust (English) | grotesque*, disgust*, gross, revolt* | 31, 13 |
+| 08-5, Janitor as favourite (all positive) | janitor and his names in Chinese, Russian, Spanish, Portuguese, Turkish, German, Polish; favourite or best boss, monster, enemy, character; scariest | 4 |
+| 08-6, small (English) | tiny, small, little girl, vulnerab*, helpless, powerless, defenceless | 36 of 52 hits, 7 of 24 |
+| 08-7, hiding (English) | hide(s), hiding, hidden, stealth, sneak* | 48 of 54, 40 of 42 |
+| 08-7, chases (English) | chase(s), chased, chasing, pursu*, run or ran away or for, hunted, caught | 24 of 27, 34 of 43 |
+| 08-8, hunger (English) | hunger, hungry, eat*, ate | 12 of 20 positive |
+| 08-9, jump scares (English) | jump scare*, jumpscare*, screamer* | 16 |
+| 08-10, easy start (English) | easy to, simple controls, intuitive, smooth | 16 of 32; negative: 21 of 32 say the opposite |
+| 08-11, length is right (English) | short but, short and sweet, perfect or right length, just the right, "not a moment", "not too long", overstay | 20 of 26, 2 of 4 |
+| 08-12, Nomes and hugs (English) | nome(s), gnome(s), hug* | 11, 12 |
+| 08-13, details (English) | detail* | 29, about 4 |
+| 08-14, touching (English) | physics, interact* | 5 of 19 praise; 17 of 32 complain |
+| 08-15, shared (all positive) | friend, girlfriend, boyfriend, wife, husband, sister, brother, family, roommate and the same in other languages (list below) | 12: P95, P99, P195, P269, P348, P494, P499, P526, P875, P879, P889, P993 |
+| 08-15, first met years before (all positive) | YouTube, let's play, streamer, video, watched, childhood, "when I was", "as a child" and the same in other languages (list below) | 9: P347, P361, P695, P765, P832, P859, P863, P938, P981 |
+| 08-15, watching is enough (English negative) | YouTube, let's play, stream, twitch, walkthrough, playthrough, watch* | 25 |
+| 09-10, enemies against their rule (all negative) | blind, teleport, hitbox, detect*, spotted, script*, AI, cheat, arbitrary, random, through walls, out of reach and the same in other languages (list below) | 41: N55, N61, N89, N99, N116, N122, N165, N168, N187, N189, N190, N194, N276, N277, N374, N378, N393, N404, N451, N479, N502, N546, N553, N625, N633, N647, N680, N701, N704, N761, N810, N838, N875, N876, N878, N931, N936, N937, N953, N969, N975 |
+| 09-11, buttons (all negative) | button(s), hold, at the same time, at once, finger, cramp, RT and the same in other languages (list below) | 23: N17, N65, N186, N199, N211, N253, N269, N280, N366, N451, N455, N526, N527, N550, N563, N596, N704, N715, N736, N756, N768, N830, N983 |
+| 09-12, credits (all negative) | credits, unskippable, cutscene, the names of the credits in other languages (list below) | 35: N7, N42, N108, N218, N231, N243, N250, N252, N253, N265, N271, N314, N316, N348, N375, N390, N451, N452, N468, N491, N515, N530, N577, N586, N635, N673, N680, N785, N793, N844, N869, N875, N946, N956, N963 |
+| 09-15, order of the monsters (all) | janitor and his names, later or last chapter, level, boss, easier, weaker, second half, first boss, tails off and the same in other languages (list below) | 8 negative, 2 positive |
+| 09-17, add-ons (all negative) | dlc(s), expansion, hideaway, residence, season pass and the same in other languages (list below) | 29 on paying: N2, N44, N71, N85, N90, N93, N109, N124, N128, N132, N133, N175, N182, N223, N325, N332, N365, N392, N425, N452, N504, N522, N546, N583, N636, N681, N842, N892, N963. 49 on quality: N39, N92, N96, N99, N119, N121, N144, N165, N176, N180, N190, N212, N227, N239, N240, N246, N257, N279, N299, N318, N338, N400, N468, N499, N554, N569, N578, N587, N625, N627, N662, N678, N701, N705, N716, N754, N767, N805, N809, N815, N846, N854, N906, N916, N931, N970, N973, N979, N980 |
+| 09-18, prices, languages, upgrade (all negative) | the Chinese, Brazilian, Russian, Polish and Turkish words for price, region and currency; language, Chinese; enhanced, gift and their Chinese words (list below) | named in the point; the 33 that only call the price too high: N4, N8, N11, N17, N33, N34, N37, N71, N72, N75, N119, N216, N297, N301, N308, N367, N420, N425, N448, N461, N469, N472, N514, N518, N521, N618, N734, N769, N804, N873, N878, N931, N963 |
+| 09-19, playing again (all negative; English positive) | replay*, second time, run or playthrough, play again, twice and the same in other languages (list below) | 19: N28, N38, N75, N90, N103, N140, N168, N218, N337, N421, N435, N461, N481, N493, N673, N680, N876, N931, N992. Positive, happily: P97, P123, P165, P213, P215, P219, P286, P491, P734, P962; once is enough: P30, P34, P85, P146, P494, P600, P690, P718, P929, P992 |
+
+The longer lists, word for word (regular expressions, all languages in one):
+
+- 08-15, shared:
+  ```
+  girlfriend|boyfriend|\bwife\b|husband|sister|brother|\bson\b|daughter|my (friend|mom|kid|niece|nephew|cousin|family)|friends|with (a |my )?friend|сестр|\bбрат|друг|подруг|девушк|\bжен|муж|сын|дочк|мам|朋友|妹妹|姐姐|哥哥|弟弟|女友|男友|老婆|老公|儿子|女儿|一起玩|室友|amig[oa]s?|herman[oa]|irmã|irmão|namorad|novi[oa]|espos[oa]|hij[oa]|filh[oa]|cuñad|дочк|дочка|arkadaş|kardeş|sevgili|ami(e|s|es)?\b|copain|copine|sœur|frère|\bfreund|schwester|bruder|친구|동생|友達|彼女|siostr|kolega|dziewczyn
+  ```
+- 08-15, first met years before:
+  ```
+  youtube|ютуб|ютюб|летспле|let'?s ?play|childhood|as a (kid|child)|when i was|7 years later|gameplay desse jogo|в детстве|детств|小时候|小学|初中|童年|b站|主播|直播|视频|infancia|infância|criança|cuando tenía|çocukken|kindheit|enfance|дитинств|어릴|dzieciń|watched
+  ```
+- 09-10:
+  ```
+  \bblind\b|aveugle|слеп|瞎|盲|teleport|sucked|hitbox|hit box|判定|抓取范围|隔着|瞬移|hitbox|clip through|drag me|grabbing|hone in|хитбокс|arbitrar|detect|spotted|莫名|repér|through (the )?(wall|table|floor)|穿模|sees? (me|you)|noticed? (me|you)|cheat|hear(s|ing)? (me|you)|\bAI\b|\bA\.I\.|\bИИ\b|script|скрипт|スクリプト|脚本|out of reach|unfair|random|entdeckt|замет|видит|发现我|被发现
+  ```
+- 09-11:
+  ```
+  (two|three|3|four|4|multiple|several|many|2|so many) (buttons|keys|fingers)|same time|simultan|at once|hold(ing)? (down|the|shift|run|sprint|grab)|finger|cramp|gleichzeitig|en même temps|ao mesmo tempo|одновременно|удержив|同时|按住|长按|手指|trzyma|gedrückt|\bbuttons?\b|\btasten?\b|bot(ón|ones|ão|ões)|кнопк|раскладк|按键|键位|按鍵|摁|ボタン|組み合わせ|premuto|키보드
+  ```
+- 09-12:
+  ```
+  credits|abspann|générique|créditos|титр|制作人员|製作人員|名单|名單|片尾|字幕|크레딧|스탭롤|creadit|credito|スタッフロール|napisów|jenerik|unskip|can'?t skip|cutscene|überspring
+  ```
+- 09-15:
+  ```
+  janitor|long arms|first (boss|monster|enemy)|смотрител|сторож|уборщик|长手|長手|later (chapters|levels|monsters|bosses)|(second|other) half|(third|fourth|fifth|last|final) (chapter|level|boss)|first section|chapter 1-3|downhill|后期|最后一(章|关)|第五|letzte[ns]? (kapitel|level|boss)|derniers? (chapitres?|niveau|boss)|последн(яя|ий|ей) (глав|босс|уров)|easier|weaker|尻すぼみ|越来越|后面|變得|变得更加
+  ```
+- 09-17:
+  ```
+  dlc|dIc|expansion|hideaway|residence|season pass|charge you \$3|дополнени|длс|水鬼
+  ```
+- 09-18:
+  ```
+  国区|168|比国外|R\$|reais|brazil|regional|region|рублей|₽|\bруб\b|\bTL\b|zł|简体|简中|繁体|繁中|中文|enhanced|增强版|升级|gift|赠送
+  ```
+- 09-19:
+  ```
+  replay|second (time|run|playthrough)|play(ing)? (it |this game )?(again|twice)|rejou|rejugab|rejogab|fator replay|重玩|二周目|二刷|реиграб|перепро|リプレイ|周回|tekrar oyna
+  ```
 
 ## Seen only as search-result text (the page itself was not opened)
 

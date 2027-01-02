@@ -45,7 +45,7 @@ A boy with a paper bag on his head and Six as a helper.
 ### 4. Reanimal (Tarsier, 2026)
 The studio's own next step: brother and sister try to save three friends on a flooded island at war. Unreal Engine 5, published by THQ Nordic.
 - **Better:** a camera that moves freely and keeps both in view instead of the fixed side; a boat and a partly open world; two players on one sofa or online; a secret ending for finders. 82% of critics recommend it.
-- **Worse:** much dearer (39.99). Much harder: 18 as age on Steam. One critic finds the clever camera at times annoying. Angry reviews on the first day, because the pass for a free second player was missing on Steam; it came hours later.
+- **Worse:** much dearer (39.99). Much harsher content: age 18 on Steam. One critic finds the clever camera at times annoying. Angry reviews on the first day, because the pass for a free second player was missing on Steam; it came hours later.
 - **Learn:** even the inventors of the doll's-house view gave it up; their aim now was to "maximise claustrophobia and tension". Test every promise ("friends play free") in every shop before the first day.
 
 ### 5. Little Nightmares III (Supermassive, 2025)

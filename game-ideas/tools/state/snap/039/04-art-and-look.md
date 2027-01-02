@@ -44,14 +44,14 @@ The art director calls it "rich simplicity": static and moving lights, volumetri
 (Middle value of each group.) So the first two hours are nearly black, the kitchen brings air and disgust, the end returns to black, and the single bright view of the ship in yellow fog feels like waking up (`078-maw-from-outside.jpg`).
 
 **Rules one can see**
-- One main lamp per room, hanging, often in the picture. Light from above for monsters: it digs out folds and eye holes (`044-chef-chopping-top-light.jpg`).
+- One main lamp per room, hanging, often in the picture (`050-chefs-bedroom.jpg`, `071-lady-at-the-mirror.jpg`). Light from above for monsters: it digs out folds and eye holes (`044-chef-chopping-top-light.jpg`).
 - The useful thing stands in light, the way out is a bright gap or a bright door (`023-chair-on-floor-switch.jpg`, `022-moving-cart-as-cover.jpg`).
 - **Warm = safe and small, cold = wide and hostile.** The lighter and lamps are yellow, the world is blue (`018-warm-lamp-cold-beam.jpg`).
 - The Eye's beam is a hard cone. Its edge on the floor is the edge of death; shadows of furniture are drawn as sharp safe islands (`017-eye-beam-and-upturned-bed.jpg`, `089-eye-over-pedestal.jpg`).
 - Outlines: when she hides, Six is a black shape before light or a yellow one in the dark. She is never lost for long (`032-hiding-in-lift-box.jpg`, `056-outline-on-hook-line.jpg`).
 - The torch of the add-ons is a beam with dust in it: more drama, less overview (`080-torch-over-flooded-hall.jpg`, `091-statue-in-torch-beam.jpg`).
 
-**The weak side:** about 19 of 1,000 negative reviews and several magazines (bit-tech, God is a Geek) say it is too dark: ledges and exits vanish, on a phone or by daylight it is worse. Turning up the brightness makes the black grey.
+**The weak side:** about 19 of 1,000 negative reviews and several magazines (bit-tech, God is a Geek) say it is too dark: ledges and exits vanish (`042-hunger-and-rat-trap.jpg` shows how little is left), on a phone or by daylight it is worse (`097-touch-controls.jpg`). Turning up the brightness makes the black grey.
 
 ## 5. Colour
 
@@ -92,12 +92,12 @@ Measured on the official pictures 002 to 008. 100% = full height.
 
 ## 7. Materials and detail
 
-- Wood with grain, dents and dull varnish; painted iron with rust; glazed tiles with dirt in the joints; leather that is cracked. Highlights are soft and broad.
+- Wood with grain, dents and dull varnish (`016-lighter-close-up-on-boards.jpg`, `049-chef-beside-the-bed.jpg`); painted metal, dented and stained (`018-warm-lamp-cold-beam.jpg`, `054-foam-and-crawl-space.jpg`); glazed tiles with dark joints (`046-oven-with-an-eye.jpg`, `048-twin-toilets.jpg`); worn leather (`082-sofa-and-granny-hand.jpg`). Highlights are soft and broad.
 - Skin is like clay or old rubber: thick folds, few pores. It disgusts without blood (`045-chef-face-close-up.jpg`).
-- Wet and shiny is kept for danger and for food: leeches, fish, water, pots.
-- Cloth is heavy and simple. The coat has few folds, so its outline stays clear.
+- Wet and shiny is kept for danger and for food: leeches (`008-leech-cut-out.jpg`, `015-cages-above-leeches.jpg`), fish and pots (`046-oven-with-an-eye.jpg`), water on the hull (`057-long-ladder-on-the-hull.jpg`).
+- Cloth is heavy and simple. The coat has few folds, so its outline stays clear (`002-six-cut-out.jpg`).
 - Close to the lamp every object is finely made; two steps away it is only a shape. That saves work and guides the eye (`016-lighter-close-up-on-boards.jpg`).
-- Traces of life: photographs, tools in order, toilet rolls, unmade beds, plungers, a television. Magazine PC Gamer praises that every object is modelled with care.
+- Traces of life: photographs on the wall (`050-chefs-bedroom.jpg`), tools in order (`084-janitor-workshop-rug.jpg`), toilet rolls (`048-twin-toilets.jpg`), stained beds (`011-bed-and-drawn-eye.jpg`), a television (`083-tv-as-weapon.jpg`). Magazine PC Gamer praises that every object is modelled with care.
 
 ## 8. Signs that come back
 
@@ -112,20 +112,20 @@ Measured on the official pictures 002 to 008. 100% = full height.
 
 ## 9. Camera
 
-- Side view that looks like a long lens (guess), so depth is flat: beautiful, but it is one reason for the missed jumps.
-- It moves along, comes close in vents, goes far back in halls, and **changes distance to announce something**: a wide view says "run soon" or "look here".
+- Side view that looks like a long lens (guess), so depth is flat (`063-guest-dives-to-the-floor.jpg`): beautiful, but it is one reason for the missed jumps.
+- It moves along, comes close in vents (`054-foam-and-crawl-space.jpg`), goes far back in halls and outside (`059-guests-on-the-bridge.jpg`), looks down once from the roof beams (`047-kitchen-from-the-rafters.jpg`), and **changes distance to announce something**: a wide view says "run soon" or "look here".
 - In the great chase it swings in front of the hero; once in the Lady's part she walks toward the camera (`073-lighter-among-dummies.jpg`).
 - It sways a little all the time (Polygon: every room rocks faintly, like seasickness). That gives the ship life, but about 11 of 1,000 negative reviews report sickness, and it cannot be switched off.
 - Black bars on very wide screens (PCGamingWiki).
-- In the final walk the view is so low that Six looks tall for the first time (player). Power told by camera alone.
+- In the final walk the view is so low that Six looks tall for the first time (player; she walks in the middle of the picture in `077-walk-past-fallen-guests.jpg`). Power told by camera alone.
 
 ## 10. Movement
 
-- **Six:** leans into a run, hood bobbing, small slapping steps. She takes a key with both arms like a log, swings legs on a handle, shields the flame, crumples when hungry. Players love the small actions, some feel her start and stop as heavy, "like your character is constantly in molasses" (negative review).
+- **Six:** leans into a run (`062-sprint-across-the-table.jpg`), hood bobbing, small slapping steps. She takes a key with both arms like a log (`002-six-cut-out.jpg`), swings her legs on a handle or lantern (`068-wave-of-guests-lantern-swing.jpg`), shields the flame, crumples when hungry (`042-hunger-and-rat-trap.jpg`). Players love the small actions, some feel her start and stop as heavy, "like your character is constantly in molasses" (negative review).
 - **Janitor:** body slow, hands quick and nervous like two animals of their own (`028-janitor-feels-for-six.jpg`, `029-janitor-reaches-down.jpg`).
-- **Chefs:** waddle, bend with effort, then rush.
+- **Chefs:** waddle, bend with effort, then rush (guides and players); in the pictures one stands heavily at his work (`044-chef-chopping-top-light.jpg`) and one pulls his light cord (`049-chef-beside-the-bed.jpg`).
 - **Guests:** fall, crawl, roll over each other (`063-guest-dives-to-the-floor.jpg`, `068-wave-of-guests-lantern-swing.jpg`).
-- **Lady:** seems to glide, no steps are seen; in the last fight she flies at the child.
+- **Lady:** seems to glide, no feet and no steps are seen (`006-lady-cut-out.jpg`, `075-mirror-flash.jpg`); in the last fight she flies at the child.
 - Weak spots: hands pass through boards; the catching movement pulls the child in from too far away (players).
 
 ## 11. Effects
@@ -155,7 +155,7 @@ Ray-traced reflections, shadows and ambient occlusion, more particles, volumetri
 - The water of the first add-on (players).
 - Chests, cages, drawers and plates are repeated very often. Sometimes only one of several identical stacks can be climbed.
 - Flat, low-detail backgrounds when the picture is brightened.
-- Long loading after each death on old consoles: about 60 seconds on Xbox One (Wccftech 2017), up to 30 on Switch (player).
+- Long loading after each death on old consoles: about 60 seconds on Xbox One in the version for the press (Wccftech 2017); a patch on the first day "significantly lowered load times" there (GamesRadar 2017); up to 30 seconds on Switch (N704).
 
 ## 15. Rules our artists can take along (the ideas, not the pictures)
 

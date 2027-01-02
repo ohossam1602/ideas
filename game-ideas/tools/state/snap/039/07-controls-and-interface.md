@@ -23,7 +23,7 @@ There are only **seven actions**. The hero can do all of them from the first min
 2. **Standard:** a round stick at the left, buttons at the right (`097-touch-controls.jpg`).
 3. **Immersive:** no buttons; you swipe to move, jump and crouch. Pocket Gamer expected it to fail and was "incredibly surprised by how easy it ended up being".
 
-**Not possible in the 2017 version:** other buttons on the pad, one hand only, switching "hold" into "press once". The Enhanced Edition brings a page for changing the **keys** (menu); for the pad nothing was seen.
+**No setting for it in the 2017 version:** other buttons on the pad, a layout for one hand, switching "hold" into "press once". The Enhanced Edition brings a page for changing the **keys** (menu); for the pad nothing was seen.
 
 ## 2. The famous finger knot
 
@@ -33,7 +33,7 @@ The hardest common move is a running jump that ends on a ledge. It needs, at onc
 - one player blames about 80% of all deaths on mixing up the buttons (N736, translated)
 - grab, use and hang on one button; if you jump first and grab a moment too late you fall: "deeply counterintuitive" (P899)
 - hand or shoulder hurts from holding (N550, N563, N663)
-- one player with an injured hand played with one hand without trouble (N299): slow parts are friendly, chases are not
+- it can be done all the same: there is no one-handed setting, but one player with an injured hand finished the game with one hand "without problems" (N299)
 
 **Why did they do it?** Holding the grab button is meant to feel like *holding on*: you let go, she lets go (my reading; the makers speak of a "tactile core"). The idea is good. The mistake is that running is a held button too.
 
@@ -118,7 +118,7 @@ Checkpoints are named in about 139 of 1,000 negative reviews. The Enhanced Editi
 | Skip credits | No, 5 to 6 minutes, and an important last scene comes after them | N7, N468, N586 |
 | App Store list of accessibility functions | None stated | Read 25 December 2026 |
 
-**Sessions:** natural stops are the ends of chapters, on average some 40 minutes apart (3 to 4 hours, five chapters). Because leaving can cost progress, players do not dare to stop in between. On a phone that is a real fault.
+**Sessions:** natural stops are the ends of chapters, on average some 40 minutes apart (3 to 4 hours, five chapters). Because leaving can cost progress (section 7), a stop in between is a risk. On a phone that is a real fault (my judgement).
 
 ## 9. By platform
 
@@ -129,7 +129,7 @@ Checkpoints are named in about 139 of 1,000 negative reviews. The Enhanced Editi
 | Two screens | | A click can leave the window; Alt+Enter helps (N317) |
 | Very wide screens | | Black bars at the sides (PCGamingWiki) |
 | Steam Deck | Runs well, 3 to 4 hours per charge (P699) | Too dark for one player (N883); the odd view angle hurts more on a small screen (N533) |
-| Switch | Loved in bed and on trips (P717) | Long loading; no upgrade to the Enhanced Edition |
+| Switch | One PC player advises it, because it may be nicer and holding a computer in bed is tiring (P717). Another enjoyed it on the sofa while a relative played it on a Nintendo console (P879) | Long loading (N300, N704) and a more blurred picture (N704); no upgrade to the Enhanced Edition |
 | Switch 2 | Enhanced Edition (2025) | Switch owners must buy the game again (publisher Q&A) |
 | Phone | Close, dark, intimate (Pocket Gamer) | Camera too far away for a small screen; double taps not recognised; controls slip in chases (store reviews) |
 

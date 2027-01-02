@@ -37,10 +37,10 @@ Only what my sources really name. For the three add-ons nobody described the sou
 ## 4. The key sounds a designer should know
 
 1. **The board that creaks.** In the Lair wood is loud and carpet is silent. The sound teaches the rule once, then the picture (carpet or wood) is enough.
-2. **The clocks.** When they strike, the Janitor cannot hear you for some seconds. Noise as a hiding place: the cleverest use of sound in the game.
-3. **The Lady's humming.** You hear her before you see her. After you smash her vase you expect her to come. Nothing happens, but **the humming has stopped**. Several players call this the most frightening moment (P991). One had the tune in the head for days (P236).
+2. **The clocks.** When they strike, the Janitor is helpless for some seconds (Gamepressure: the striking "stuns" him). Noise as a hiding place, heard by him and by the player at once (my reading).
+3. **The Lady's humming.** You hear her before you see her. After you smash her vase you expect her to come. Nothing happens, but **the humming has stopped**. One player admires this scene most: nobody comes, one does not know why or where she is, and then one searches every corner for fear that she jumps out (P991). One had the tune in the head for days (P236).
 4. **The heartbeat.** Near danger you hear Six's heart, and the pad beats with it (P95, P297, P541). "Raising your heartbeat the closer you get to danger", writes a player whom 263 people found helpful (P423).
-5. **The small voice of the lamp.** Hugging a Nome or lighting a lamp gives a soft little sound. Some find it too quiet to notice (N55).
+5. **The small voice of the lamp.** Hugging a Nome or lighting a lamp gives a small "ding". It did not tell one player enough: he kept wondering whether he was meant to do something more (N55).
 6. **The stomach.** "From time to time, you will hear your character's stomach growl and you will keel over in pain" (P106). Six hardly makes another sound (P869). The same growl ends part two and links the games (Wikipedia).
 7. **The foghorn** after the credits: an instrument from the score becomes part of the world. Last note of the game.
 8. **Feet.** VideoGamer hears bare feet that slap on cold stone. They tell you the floor, the speed and how small she is.
@@ -78,7 +78,7 @@ The last column is my own judgement from the pictures and guides.
 | Is somebody in the next room? | Breath, work noise; enemies are often heard long before they are seen (P918) | Often not. You can only push the camera to the side (P204) |
 | Did he notice me? | The music gets faster and louder (P601) | His head and hands turn |
 | Is this floor safe? | It creaks | Yes: carpet or bare wood |
-| How long does the noise still cover me? | The clocks strike | Weak |
+| How long is he still helpless? | The clocks strike | Weak |
 | Did the game save? | Only a small ding for a lamp or a Nome (N55) | A small white eye in the corner |
 | Did the key fall? | Metal | Yes, but one player missed it for 10 to 15 minutes (P432) |
 
@@ -95,7 +95,7 @@ The gaps in the last column are a real problem for people who are deaf, who play
 | Exact everyday sounds: drawer, switch, chopping, chewing, a step in water (P95) | The world feels touched, not decorated |
 | Restraint | "Modern horror games should learn from this one, stupid screamers and loud sounds are so cheap comparing to this." (P723) |
 | Silence | "Not a word, only a hush." (P483) |
-| Music inside the world | Factory and tune cannot be told apart (P707, 12.8 hours) |
+| Music inside the world | It fits the sounds around it as if it were part of the world (P707) |
 | Headphones | Often recommended; "a world of creaks and squelches" (P675) |
 | Monster voices | GamesRadar: "guttural and disgusting" |
 

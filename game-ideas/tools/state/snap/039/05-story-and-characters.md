@@ -52,7 +52,7 @@ So the player learns only months later who was eaten. Many call this the best id
 | **The Granny** | Mostly under water; `082-sofa-and-granny-hand.jpg` shows only a pale clawed hand; hunter of the Depths | Makers: a "wrinkled, humanoid shark" | Prey | Knocks from below | Electricity | Killed |
 | **Shadow Children** | Dark children with white faces (`093-torch-against-shadow-children.jpg`); guards of the Residence | "shadow enemies summoned by The Lady" (Steam) | To stop the intruder (my reading) | White faces | Light | Dissolve |
 
-No name is spoken or shown during play. "Six" and "the Maw" reach the player from the shop text, "Nome" and the titles of the others from the publisher's character page and from guides, and some achievement titles use them ("Six's Song", "Ashes in the Maw"). Her age, nine, comes from Wikipedia and the press. At least three reviewers complain about it or wonder (for example N897); most players never mention it.
+No name is spoken or shown during play. "Six" and "the Maw" reach the player from the shop text, "Nome" and the titles of the others from the publisher's character page and from guides, and some achievement titles use them ("Six's Song", "Ashes in the Maw"). At least four reviewers complain that the game itself never tells the names (N503, N609, N755, N897). Her age, nine, comes from Wikipedia and the press.
 
 The Janitor was called "Roger" in the studio. The makers say there is a fixed history of the Lady which they do not tell.
 
