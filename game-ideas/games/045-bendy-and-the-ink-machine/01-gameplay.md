@@ -17,7 +17,7 @@ You are Henry, seen only through his eyes. You walk, look, press one "use" butto
 - The current task slides in as a yellow paper note at the lower left (picture `081-objective-note.jpg`) and can be read again in the pause menu (GameCritics, 2018; review P1051).
 - A chapter is won when its last scene plays. The game is won when Henry puts the film reel "The End" into a projector (chapter 5).
 - **You cannot lose for good.** At zero health the picture sinks into ink; Henry walks or swims through a black tunnel towards a light and climbs out at the nearest Bendy statue. Finished tasks stay finished; only the walk back is lost (GamingTrend 2018; TV Tropes; reviews N434, N800). Players name this as one of the reasons why the fear fades (N284, N534; see 09-3).
-- Real loss comes only from quitting: until version 1.4.1 (8 May 2018) leaving a chapter lost everything; later saves still broke (see 09-1).
+- Real loss comes only from quitting: in the first versions leaving a chapter threw you back to its start, even after saving (TV Tropes), and in November 2018 a critic on PS4 and a player on PC still met the same (GamingTrend; P159). Today you can go on from the middle of a chapter (Steam achievement guide), if the save does not break (see 09-1).
 
 ## Rules and numbers
 

@@ -68,7 +68,7 @@ Share of all Steam owners who have the achievement (Steam, 2026-12-25). It works
 |---|---|---|
 | Next piece of story | Strongest motor: a third of the positive reviews name the story | Many questions are never answered (09-5) |
 | Tapes (32) | Voice, humour, hints | None is counted on screen |
-| Soup cans (120) | Heal; six of the achievements | No counter, and progress is lost when you quit inside a chapter (N1074, N1085, P426) |
+| Soup cans (120) | Heal; six of the achievements | No counter, and progress is lost when you quit inside a chapter (N1074, N1077, N1093; P426, translated) |
 | Radio songs | Gift to fans: their own songs play inside the game | Unknown to newcomers |
 | Secret rooms | The maker sits there and greets | One wrong step and the moment is over until the next run |
 | Hidden writing in the second run | Real reason to play again; "instant replay value" (P604) | Only on the same save, and saves break |
@@ -78,7 +78,7 @@ Share of all Steam owners who have the achievement (Steam, 2026-12-25). It works
 
 ## Difficulty
 
-One fixed level, no choice. Health is always 6. Enemies hit harder later (Piper: 1, then 2, then 3 points of damage) but have less health (6, then 3, then 2), so the feeling stays the same (numbers: wiki). Dying costs only a short walk. Real difficulty comes from outside the design: hits that miss, no dodge, lost saves. A few players made their own hard mode by trying not to die in chapter 3; for one of them that was the only time the game frightened him (N302).
+One fixed level, no choice. Health is always 6. Enemies hit harder later (Piper: 1, then 2, then 3 points of damage) but have less health (6 at the first meeting, then 3; in chapter 4 only 2, in chapter 5 again 3), so the feeling stays about the same (numbers: wiki; the conclusion is a guess). Dying costs only a short walk. Real difficulty comes from outside the design: hits that miss, no dodge, lost saves. A few players made their own hard mode by trying not to die in chapter 3; for one of them that was the only time the game frightened him (N302).
 
 ## Grind
 
@@ -87,7 +87,7 @@ One fixed level, no choice. Health is always 6. Enemies hit harder later (Piper:
 | Chapter 3 tower | Lift down, order, lift up, 3 to 5 things, lift down, hand over; six times | A quarter of all negative reviews name it. "Get something, come back, get something, come back" (N534) |
 | First version of chapter 3 | Items spread over several floors | Put on one floor within a week (patch of 5 October 2017, five items) and made easier again in April 2018 (three) |
 | Coming back after death | Same black tunnel each time | Slow, breaks the tension (N220) |
-| Soup and tapes | Search every room again after a broken save | Hunters must start the chapter again (N1074); one played the game four times for it (N1085, translated) |
+| Soup and tapes | Search every room again after a broken save | Hunters must start the chapter again (N1074); one played the game four times, because achievements stopped counting until a new save was begun (N1085, translated) |
 
 There are no daily tasks, no login gifts, no season pass. The only calendar event is the October decoration (whole month since 2026, can be switched off).
 

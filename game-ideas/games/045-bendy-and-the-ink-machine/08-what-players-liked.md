@@ -123,7 +123,7 @@ The look holds its value for nine years without loss. Everything technical has a
 **For a new game:** Good for old games. It says nothing about the start price.
 
 ### 13. Small things with great effect
-**What exactly:** You may hit back, friends fight beside you, a museum opens after the end, some props can be played with, and fans may build on the game.
+**What exactly:** You may hit back, friends fight beside you, a museum opens after the end, some props can be played with, and fans build their own additions.
 **How often:** about 15 reviews, 1%.
 **Why:** Each of them gives something that other horror games withhold. After being hunted you are not helpless: "finally a game where somebody chases me, but at the same time I can defend myself" (P192, translated). The helpers are one of the "things that I have wished for other horror games to do better" (P348). The museum shows the makers' care: "You can tell there's a lot of work and heart put into it" (P352). And where the small thing leads to nothing, people are let down: 30 minutes of pool without any reward "made me sad" (P467).
 **Voices, one by one:**

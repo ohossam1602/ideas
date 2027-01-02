@@ -254,7 +254,7 @@ Doors, levers, valves, lift, projector, time clock (saves), Little Miracle Stati
 | Bottle Wallop | Fairground, 4 | Throw balls at stacked bottles | Throws fall short, luck (N743, P475, P604) |
 | Strength tester | Fairground, 4 | Hit when the pointer stands right; needed for the story | |
 
-Version 2.1.0 gave the fairground its own camera speed.
+Since version 2.1.0 (Aug 2026) the camera in the minigames follows the player's own sensitivity setting; before that it did not, and the complaints about a mouse that is far too fast (N315, N650) come from that time.
 
 ## Secrets
 

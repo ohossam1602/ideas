@@ -116,13 +116,13 @@ Health and damage are points; Henry has 6. The number of axe hits follows from d
 | Pipes | Fit pipe pieces to drain a passage (chapter 5) | |
 | Hidden writing | Look through the framed glass for arrows and codes (chapter 5) | |
 
-Players call nearly all of them easy (N116; N1095 and P203, translated). The one that gives trouble is the music puzzle: in our sample 15 reviews name it as hard, confusing, badly translated or annoying (N116, N214, N349, N506, N778, N823, N934, N941, N1014, P203, P268, P295, P489, P901, P990; own word search, every hit read). One never got past it (P901), one could not have done it without a guide (P990), for three more it did not react at all, a fault (N399, N527, N1039); in Chinese a wrong instrument name adds to it (see 06). Trouble with Wally's keys, which lie in a random waste bin, is hardly named, and then as a fault: they did not appear in any bin (N674).
+Players call nearly all of them easy (N116; N1095 and P203, translated). The one that gives trouble is the music puzzle: in our sample 15 reviews name it as hard, confusing, badly translated or annoying (N116, N214, N349, N506, N778, N823, N934, N941, N1014, P203, P268, P295, P489, P901, P990; own word search, every hit read). Three did not get past it (P901 and N941, translated; N349, who gave the game up there), one could not have done it without a guide (P990), for three more it did not react at all, a fault (N399, N527, N1039); in Chinese a wrong instrument name adds to it (see 06). Trouble with Wally's keys, which lie in a random waste bin, is hardly named, and then as a fault: they did not appear in any bin (N674).
 
 **What the achievements can and cannot show:** 64.8% of all Steam owners finished chapter 1 and 38.7% solved the music puzzle (Steam, 2026-12-25). The loss lies somewhere between these two points. It includes everybody who never opened chapter 2, so it does not prove that the puzzle stops people (the causes cannot be told apart; guess in 03).
 
 ## Chance
 
-Today only chapter 2 draws by chance: the bin with the keys and the notes of the music puzzle change from game to game (wiki; P264, translated). In the early versions the six objects of chapter 1 and the three switches at the start of chapter 2 also changed places; since the remaster of April 2018 they have fixed ones (wiki, "Remastered Edition 3"). In chapter 3 quest items lay on changing floors at first. After complaints a patch of 5 October 2017 put each errand on one floor with five items (Player.One; review P75, who likes it), and since the April 2018 remaster the floors are fixed and the tasks easier: three gears, three valve cores (wiki). Two later reviews still speak of random places in chapter 3 (N532 from 2022, N948 from December 2025, translated); the wiki says otherwise.
+By the wiki and TV Tropes only chapter 2 still draws by chance: the bin with the keys and the notes of the music puzzle change from game to game (wiki; P264, translated). In the early versions the six objects of chapter 1 and the three switches at the start of chapter 2 also changed places; since the remaster of April 2018 they have fixed ones (wiki, "Remastered Edition 3"). In chapter 3 quest items lay on changing floors at first. After complaints a patch of 5 October 2017 put each errand on one floor with five items (Player.One; review P75, who likes it), and since the April 2018 remaster the floors are fixed and the tasks easier: three gears, three valve cores (wiki). That the floors are fixed is also said by P193 (February 2019, translated). But four later reviews report that on these floors the places of the things are still drawn by chance: N434 (July 2021, 61 votes, translated), N532 (2022), N948 (December 2025, translated) and N1025 (March 2026: the five hearts lie "among a set of spawn points"). The wiki says otherwise, so the sources disagree: take the floor as fixed, the spot on the floor as open.
 
 ## Physics and small touches
 
@@ -164,7 +164,7 @@ Times are a guess from the walkthroughs; reviews say chapter 1 lasts 20 to 30 mi
 **Laughter**
 - Boris with a bone in his mouth, fed with soup; the plunger as a weapon; litter barrels with the mascot's face.
 - Wally ends every tape with "I'm outta here!"
-- The gun that turns up and is taken away again after minutes, meant as a joke. The players who write about it are rather annoyed (N720; P237, translated, who had played the chapter three times for it).
+- The gun that turns up and is taken away again after minutes, meant as a joke. Two players are annoyed that it is taken away (N720; P237, translated, who had played the chapter three times for it). Others simply enjoy the gun: "so much fun to use" (P718); P198 (63 votes) and P794, both translated, praise it too.
 
 **Satisfaction**
 - The machine that rises from the pit; the four notes that, played in the right order, open a hidden room.

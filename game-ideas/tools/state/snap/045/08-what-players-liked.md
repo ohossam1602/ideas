@@ -131,7 +131,7 @@ The look holds its value for nine years without loss. Everything technical has a
 - **Friends at your side:** "Actually collaborating/fighting with allies, even for short periods of time! Loved that" (P348, 22 votes).
 - **The museum after the end:** drafts and mistakes shown openly, "the game won me over" (P352, 36 votes).
 - **Things to play with:** half an hour at the billiard table (P467).
-- **Fan work that the makers allow:** a free VR version (P594, 24 votes), a smoother camera (P904), playing together (P761), better translations (P823, P862, P880).
+- **Fan-made additions:** a free VR version (P594, 24 votes), a smoother camera (P904), playing together (P761), better translations (P823, P862, P880).
 
 **For a new game:** Cheap extras, each of which must answer: let the friend stay longer, give the game of pool a small prize, open the museum piece by piece, and keep the door open for fan translations.
 

@@ -146,7 +146,7 @@ The wiki lists 67 bugs. **For a new game:** three rolling saves; a save only in 
 ### 13. Luck games and broken achievements
 **What exactly:** Target shooting and bottle throwing in chapter 4; collected things forgotten after quitting; achievements that do not count; one only in October; one that demands a walk past all enemies unseen.
 **How often:** about 25 negative, 2% (own word search, hits read: 9 on the booths, the rest on achievements and finds), and about ten positive reviews.
-**Why it hurts:** The booths stand in the way of the story, and losing is not one's own fault. "I cant even complete chapter four because of the ball throwing minigame" (N743). In the shooting booth the mouse turns far too fast (N650, translated), its setting resets itself (N586), and an old PC shows too few pictures a second to hit anything (N112, 13 votes). Collectors lose hours of search by one reload: "Enjoy collecting the soup again on your next run of that chapter" (N1093).
+**Why it hurts:** The booths stand in the way of the story, and losing is not one's own fault. "I cant even complete chapter four because of the ball throwing minigame" (N743). In the shooting booth the mouse turned far too fast (N650, translated; since version 2.1.0 of August 2026 it follows the player's own setting), its setting resets itself (N586), and an old PC shows too few pictures a second to hit anything (N112, 13 votes). Collectors lose hours of search by one reload: "Enjoy collecting the soup again on your next run of that chapter" (N1093).
 **Voices:** "Anything tied to collectibles have to be done in one sitting" (N1074, 15 votes). "I got stuck for almost an hour there" (N315, 14 votes, on the shooting booth).
 **For a new game:** Skill games with a practice round and a mild pass mark; finds are saved at once.
 
@@ -177,7 +177,7 @@ The wiki lists 67 bugs. **For a new game:** three rolling saves; a save only in 
 
 1. A lost or blocked save (by far the most named).
 2. The errands of chapter 3.
-3. The music puzzle of chapter 2: 15 reviews tell of trouble with it, one of them never got past it (P901, translated), one turned the game off there (N506); see 01, "Puzzles". The achievements show a great loss somewhere between the end of chapter 1 and the solved puzzle, but not why (03).
+3. The music puzzle of chapter 2: 15 reviews tell of trouble with it; three of them did not get past it (P901 and N941, translated; N349, who gave the game up there), and a fourth, whose PC hardly ran the game, turned it off there (N506); see 01, "Puzzles". The achievements show a great loss somewhere between the end of chapter 1 and the solved puzzle, but not why (03).
 4. Sickness and headache.
 5. "I recommend just watching a let's play" (N377; also N81, N439, N454, N1059): the story can be had without playing.
 
@@ -189,13 +189,13 @@ A map; a notebook; a faster run; a dodge; a lamp of one's own; more scenes with 
 
 | Update | Complaint |
 |---|---|
-| Oct 2017, Neighbor and Halloween event | "A terrible halloween "skin" ruined it for me" (N78), said by somebody who saw the game for the first time that week |
+| Oct 2017, Neighbor and Halloween event | "A terrible halloween "skin" ruined it for me" (N78), said by somebody who had bought the game on sale in time for Halloween |
 | Oct 2018, one game instead of chapters | Shut-out, missing exe, lost saves |
 | Autumn 2017, versions with chapter 3 | Made lighter for weak PCs and consoles: turning in steps of 30 a second, less ink (N80, Nov 2017) |
 | Apr 2018, rebuilt graphics | Runs much worse on some PCs (N240, on Linux). Chairs and barrels can no longer be pushed (wiki; no complaint about it found) |
 | All updates | "The updates changed too much" (N418) |
 | Oct 2024 | No more Mac and Linux (Steam news; no complaint about it in our sample) |
-| 2026 | New stutter on some PCs (P1050) |
+| 2026 | Stutter and odd turning of the view, which one player blames on the newest version (P1050, 7 July 2026, translated; that was still the version of October 2024) |
 
 ## What the press disliked (kept apart from the players)
 

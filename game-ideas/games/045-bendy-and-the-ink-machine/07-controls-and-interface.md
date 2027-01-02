@@ -76,8 +76,8 @@ The most hated part of the interface (see 09-1).
 | Time | How it was saved | Result |
 |---|---|---|
 | Feb to Sep 2017 | Only finished chapters; chapter 2 had no points in between at first | Up to 20 minutes lost (TV Tropes) |
-| 28 Sep 2017 | Statues for coming back after death | Quitting still lost the whole chapter |
-| 8 May 2018, version 1.4.1 | New system: automatic points, three slots, time clocks | Freed people from one long sitting, but brought broken saves |
+| 28 Sep 2017 | Statues for coming back after death, and the first time clocks, in chapter 3 (wiki, "Punch clock"; TV Tropes) | Quitting still threw you back to the start of the chapter, even after saving (TV Tropes) |
+| 30 Apr and 8 May 2018, versions 1.4.0 and 1.4.1 | Time clocks in the older chapters too (1.4.0; wiki, "Punch clock"), then a new save system (1.4.1), of which the patch list says no more (wiki). A review of 7 May already tells of saving by hand and of automatic saves between the tasks (N102, 59 votes). Since when there are three slots was not found | Did not yet free people from one long sitting: in November 2018 a critic on PS4 (GamingTrend) and a player on PC (P159) still lost the chapter when they left in the middle of it. Later going on from the middle works (Steam achievement guide, updated July 2025), if the save does not break (09-1) |
 | 24 Oct 2024, 1.5.1 | Repairs, among them the lift at the end of chapter 3 | Complaints fall but go on |
 | 30 Aug 2026, 2.1.0 | More repairs, saves in the Steam Cloud, save sign shown again | Better: of 40 negative reviews from September to December 2026 in our sample 14 speak of bugs, saves or being stuck (word search); from July 2023 to July 2024 it was 97 of 166 (own reading) |
 

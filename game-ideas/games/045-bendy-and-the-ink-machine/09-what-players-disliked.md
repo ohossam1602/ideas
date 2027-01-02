@@ -129,7 +129,7 @@ The wiki lists 67 bugs. **For a new game:** three rolling saves; a save only in 
 
 ### 11. Broken translations, tiny text
 **What exactly:** Missing letters, mixed fonts, wrong names; tape text too small.
-**How often:** about 30, 3%, mostly Chinese, Russian, Japanese, Spanish.
+**How often:** about 30 to 35 negative reviews, 3%, and about 40 positive ones (own word search, hits read as short extracts); more than half are Chinese, then come Russian, French, Japanese, Portuguese, Italian and Spanish ones.
 **Why it hurts:** Tasks and story are told in words. With a wrong word or missing letters an easy game becomes a closed door: from chapter 3 on key hints were missing (P203, translated), and one player did not understand the story at all, because about 70% of the subtitles had gaps (N974, translated).
 **Voices:** A Chinese player tried every instrument, because none was a "low violin" (N941, translated). The text of the tapes "cannot be read at all" (N876, translated).
 **State:** all languages reviewed and fonts unified in version 2.1.0.

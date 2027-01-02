@@ -342,7 +342,7 @@ Conditions of the challenge and hidden ones: Steam achievement guide by a player
 |---|---|---|
 | Prototype | 10 Feb 2017 | Chapter 1, five days of work, menu with Play and Exit only |
 | First rebuild | 18 Apr 2017 | With chapter 2; new visions, achievements |
-| 1.3.0 | 28 Sep 2017 | With chapter 3; statues for coming back, loose props |
+| 1.3.0 | 28 Sep 2017 | With chapter 3; statues for coming back, first time clocks, loose props |
 | "Hello Bendy" | 27 to 31 Oct 2017 | Joint event with Hello Neighbor: the Neighbor replaced the monsters |
 | 1.4.0 / 1.4.1 | 30 Apr / 8 May 2018 | With chapter 4; all old rooms rebuilt, new save system, very low quality setting |
 | 1.5.0 | Oct 2018 | Chapter 5, one complete game |
