@@ -4,7 +4,7 @@ Short source names stand in brackets; the full addresses are in 12-sources.md. "
 
 ## The game as a machine, in short
 
-You lead a small child along one path. The path is a row of small stages. Each stage asks for one simple thing: walk, climb, jump, hide, look, carry, turn a crank, throw. Between the stages the narrator speaks or a picture book opens. Every 30 to 60 minutes a big creature breaks the walk and asks for everything at once (time is a guess). There are no points, no money, no experience levels, no bag of things, no map, no health bar, no skill tree and no choice of difficulty. A mistake means death, and death costs seconds.
+You lead a small child along one path. The path is a row of small stages. Each stage asks for one simple thing: walk, climb, jump, hide, look, carry, turn a crank, throw. Between the stages the narrator speaks or a picture book opens. About every 25 to 50 minutes a big creature breaks the walk and asks for everything at once (guess, from the chapter lengths in 02 and 03). There are no points, no money, no experience levels, no bag of things, no map, no health bar, no skill tree and no choice of difficulty. A mistake means death, and death costs seconds.
 
 ## What the player can do
 
@@ -21,7 +21,16 @@ You lead a small child along one path. The path is a row of small stages. Each s
 | Aim and throw | Hold the aim button; a small cross appears; a white ring shows that the target is locked; then throw. The game helps a lot with aiming, some say too much (N393, P60) | Bosses, thorns, two games with the sister |
 | Follow key signs | Several keys pressed or held together, or one key hit fast (picture 081-three-keys-at-once.jpg) | Getting up, opening a dead hand, stabbing, rowing |
 
-There is no swimming: Olle wades through shallow water and mud, but deep water kills. Players cannot always tell which is which (N23, N282).
+**What water does to him.** There is no swimming as an action of its own; "Olle can't swim" (Adventure Game Hotspot). But the rule is not the same everywhere:
+
+| Where | What happens |
+|---|---|
+| Swamp, river under planks and bridges, open water in the plague village | A step into the water is death, even right beside the plank (N6, N172, N365) |
+| Mud at the Näcken, low water with traps in the troll forest, the pit of remains, the reeds and the shore by the boat in the plague village, the red river before the castle | He wades. In the pit something hunts him, so he must get onto a platform quickly (walkthrough; 049-stuck-in-the-mud.jpg, 035-pit-of-remains.jpg). The red river looks like wild water, and N365 first looked for a way round it |
+| Rapids after the Näcken | The current carries him; you only steer left and right round the rocks (walkthrough) |
+| On the hedgehog | The animal swims, he rides |
+
+Three reviews complain that the game does not say which water is which: two write that the boy "could swim" or "can swim" in some places (N23, N282), one that he sometimes wades and sometimes drowns (P617, translated).
 
 ## The one tool: the Spark of Courage
 

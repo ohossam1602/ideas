@@ -80,7 +80,7 @@ Both are estimates; Game Pass, PlayStation Plus and Switch are not in them.
 - **The monsters were people.** Painted storybooks tell how the violin player, the midwife and the king became what they are.
 - **A small team's trick:** a fixed camera means only the visible side has to be built well (see 04).
 
-**Its weak side in one line:** as something to look at and listen to it is outstanding, as something to play it is average; "S Tier Music. A Tier Visuals. B Tier Gameplay." (positive Steam review P822).
+**Its weak side in one line:** as something to look at and listen to it is outstanding, as something to play it is average; "A Tier Visuals. B Tier Gameplay." (positive Steam review P822, which ranks the music one step above both).
 
 ## The loops
 
@@ -88,7 +88,7 @@ Both are estimates; Game Pass, PlayStation Plus and Switch are not in them.
 |---|---|---|
 | One minute | Walk where the picture leads, jump a gap or climb vines, look for the small white dot, press one key, see the next view | A new picture every 20 to 60 seconds (guess, from the walkthrough texts), now and then a small scare |
 | Ten minutes | Enter a new place, learn its one rule (hide from light, hide from sound, stay on wood, hold up the lamp), pass three to five tests of it, reach a checkpoint and a short scene or storybook | A rule understood, a creature met, a piece of its story |
-| One chapter (20 to 60 minutes, guess) | Quiet arrival, growing danger, chase or boss with three rounds, a burst of music, silence | The boss's tale, a change in Olle (blood, tears, stronger light), a new colour world |
+| One chapter (guess: under 10 to about 45 minutes, a quarter of an hour on average; basis in 02) | Quiet arrival, growing danger, chase or boss with three rounds, a burst of music, silence | The boss's tale, a change in Olle (blood, tears, stronger light), a new colour world |
 | Whole game | Lose the sister, grow from hiding child to fighting child, learn who the Mountain King is, reach him, free him and the sister | A closed story with one ending; afterwards chapter choice for 11 figurines, 7 storybooks and 30 achievements |
 
 ## Short history
@@ -101,7 +101,7 @@ Both are estimates; Game Pass, PlayStation Plus and Switch are not in them.
 | 11 June 2022 | Merge Games named as publisher, new trailer |
 | 31 Oct 2022 | Demo "Näcken's Pond" on Steam, later also PlayStation 5 (8 Dec) |
 | 27 Apr 2023 | Release |
-| 10 May 2023 | First patch: lost saves, black film scene on Steam Deck, path in the swamp easier to see |
+| 10 May 2023 | First patch: lost saves; the film on the lighthouse that stays black on Steam Deck and some PCs is to be skipped (players still report it until December 2026, see 09); path in the swamp easier to see |
 | 21 June 2023 | Second and last patch announced on Steam: about 20 repairs |
 | 27 June 2023 | Xbox Game Pass |
 | 16 June 2024 | Leaves Xbox Game Pass |

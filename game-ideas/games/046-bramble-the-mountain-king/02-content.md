@@ -7,7 +7,7 @@ Main sources: the 18-part walkthrough by Into Indie Games (read in full), the co
 | Thing | Number |
 |---|---|
 | Modes | 1 (story). Afterwards: chapter choice |
-| Chapters | 17 |
+| Chapters | 17 (PowerPyx; see the note under the chapter table) |
 | Big fights | 6 (one of them, Näcken, is a flight) |
 | Tools | 1 (the glowing stone), plus things picked up for a moment |
 | Kinds of creature with their own behaviour | about 20 |
@@ -20,13 +20,23 @@ Main sources: the 18-part walkthrough by Into Indie Games (read in full), the co
 
 ## The 17 chapters
 
-"Size" is my guess from the length of the walkthrough texts (small: under 10 minutes; middle: 10 to 20; large: 20 to 45).
+"Size" is my guess (small: under 10 minutes; middle: 10 to 20; large: 20 to 45). No source measured the chapters one by one. The guess rests on the usual 4.5 hours for the whole game (HowLongToBeat, shown by Deku Deals), on the length of the walkthrough texts and on these five marks:
+
+| Mark | Time | Source |
+|---|---|---|
+| The troll takes Lillemor (end of chapter 3) | about 40 minutes | TheXboxHub |
+| Past the butcher, hunted by the troll's light (chapter 5) | under 0.9 hours | N418, who stopped there |
+| Näcken is behind the player (end of chapter 6) | 99 minutes | P172 |
+| Top of the tower (end of chapter 13) | 3 hours; "around 70% of the game" | N219; N386 |
+| Whole game | just under 4 hours to 7 hours | N374; SVG |
+
+With them the 17 chapters come to about 270 minutes; 03 gives the minutes part by part.
 
 | No. | Chapter | Place and light | Goal | What is new | Size |
 |---|---|---|---|---|---|
 | 1 | Children's Room | A dark wooden bedroom in moonlight | Look at everything, then out of the window | Looking, turning, storybook | small |
 | 2 | Nearby Forest | Normal-sized forest at night | Find Lillemor | Climbing, first puzzle, the light, throwing | small |
-| 3 | Gnome Forest | Giant forest in morning sun: mushrooms, gnome village, farm, pond, river, well | Play and help with the sister | Being small, animals to drive, balance | middle |
+| 3 | Gnome Forest | Giant forest in morning sun: mushrooms, gnome village, farm, pond, river, well | Play and help with the sister | Being small, animals to drive, balance | large |
 | 4 | The Summit, part 1 | White flowers under a grey sky | Climb | A look ahead at the end of the journey | small |
 | 5 | Troll Forest | Dusk, fog, a troll's kitchen and mine | Follow the troll, free gnomes, survive the butcher | Hiding, traps, first boss, monsters | large |
 | 6 | Näcken's Pond | Golden pond, then black caves, then blue evening water | Cross the pond, flee from the violin player | Riding, tilting floors, sound as a weapon | large |
@@ -42,7 +52,7 @@ Main sources: the 18-part walkthrough by Into Indie Games (read in full), the co
 | 16 | Halls of the Mountain King | Dusty castle, red forge, throne hall | Find the key, cross the forge, beat the king | Number clock, hammer waves, last boss | large |
 | 17 | Epilogue | The bedroom, played as Lillemor | Find Olle | Change of hero | small |
 
-The chapter numbers 7 to 9 are not certain: the trophy guide calls chapter 7 "Tuva Pt. 2" and jumps to chapter 10, the walkthrough has two Tuva parts and tells the summit scene at their start. All other numbers agree in both.
+The chapter numbers 7 to 9 are not certain: the trophy guide calls chapter 7 "Tuva Pt. 2" and jumps to chapter 10, the walkthrough has two Tuva parts and tells the summit scene at their start. One player counts one chapter fewer before the swamp: the swamp is number 9 there and Skogsrå's Grove number 11, with four more long chapters after it (P756, translated, Russian). If that count is right, only two chapters lie between the Näcken and the swamp, and the game has 16. The patch notes of 21 June 2023 speak of a "Dream 3" with flashbacks; the three summit scenes are probably these dreams (guess).
 
 ## The way through, chapter by chapter
 
@@ -166,7 +176,11 @@ You are Lillemor and Olle's bed is empty. Look at the picture, the bookshelf (al
 | King Nils | Mad giant | Boss 6 | 16 | See 01 |
 | Prince Ulrik | His dead son | Only in tales | 11, 16 | His room is a puzzle |
 
-**Announced in 2021, not seen in any source about the finished game:** Grey Dwarfs (wicked, live in crooked red huts), Bramble Mare, Bramble Fairy, Myling (spirit of an unbaptised child, perhaps the later shadow children: guess). The "Bramble Moose", whose hooves are hands, is mentioned by a player ("the moose with the hands", P477).
+**Announced in 2021, not seen in any source about the finished game:** Grey Dwarfs (wicked, live in crooked red huts), Bramble Mare, Bramble Fairy (Steam news, 31 August and 17 December 2021).
+
+**Announced then and named again by players:**
+- **Bramble Moose**, a moose whose hooves are different; it minds its own business (Steam news, 17 December 2021). Players saw "the moose with the hands" (P477); it stands near the lake where Tuva sits (P756, translated).
+- **Myling**, the spirit of an unbaptised child, usually drowned by its own mother (Steam news, 17 December 2021). One player counts them among the creatures of the finished game and adds the old belief: a myling finds rest when somebody finds its body and buries it (P756, translated). So the shadow children of the swamp are probably the mylings, and Olle's burial of the baby follows that belief (my reading).
 
 ## Things you use
 
@@ -262,7 +276,7 @@ Reward: an achievement each and a place on the shelf in the epilogue. Nothing in
 
 PlayStation: 1 platinum, 7 gold, 4 silver, 19 bronze. Time for all: 6 to 10 hours (PowerPyx).
 
-**What the shares tell a designer:** 58 to 66% are still there in the first half, 48% finish. For a story game of five hours that is a good value (guess, no comparison looked up). Figures that lie beside the main path fall from 58% to 8%: most players do not search.
+**What the shares tell a designer:** at least 66.5% reached the pit in chapter 5 (pushing the cage is a choice, so the true number is higher), 57.8% got past the mixing in chapter 10, 48% finish. For a story game of five hours that is a good value (guess, no comparison looked up). Figures that lie beside the main path fall from 58% to 8%: most players do not search.
 
 ## Extras for sale
 
@@ -279,7 +293,7 @@ PlayStation: 1 platinum, 7 gold, 4 silver, 19 bronze. Time for all: 6 to 10 hour
 
 - The certain order and names of chapters 7 to 9.
 - Which tale stands in storybooks 5 and 6, and the full text of all seven.
-- The five small secrets shown in a YouTube video ("Easter eggs"); I could not read them in text form.
+- Four of the five small secrets that the makers show in a video ("5 Easter Eggs You May Have Missed", Steam news, 6 July 2023); the video was not opened. One nod may be to The Witcher: one player reports it without saying where (P214, translated, Russian). Also hidden in plain sight: paintings by John Bauer hang in the game (N90, P314, P331), and found trinkets stand on the shelf in the last scene (P969, translated).
 - The share of players for the nine hidden achievements (Steam does not show it).
-- Minutes per chapter: no source measured them.
+- Minutes per chapter: no source measured them; five time marks stand under the heading "The 17 chapters".
 - A player wiki exists on Fandom but refuses programs (403); TrueAchievements and Try Hard Guides also refuse.

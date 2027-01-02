@@ -24,35 +24,39 @@ So the player learns all his moves in the first quarter of an hour and gets only
 
 ## How the pace runs
 
-| Part | Mood and load | Length (guess, measured on 4.5 to 6 hours) |
-|---|---|---|
-| Chapters 1 to 3 | Sweet, slow, almost without danger. TheXboxHub measured about 40 minutes to the kidnapping | 15% |
-| Chapter 5 | Shock, hiding, first boss, one long row of ideas | 20% |
-| Chapter 6 | Rest at the pond, then caves, then the violin player | 15% |
-| Chapters 7 to 9 | Sadness, thorns, roofs | 8% |
-| Chapter 10 | The darkest story part, puzzles, chase | 15% |
-| Chapters 11, 12 | Rest in the library, first long fight | 7% |
-| Chapters 13, 14 | The dead, dark houses, nightmare | 15% |
-| Chapters 15 to 17 | Castle, forge, king, goodbye | 5 to 10% |
+The lengths are guesses for a run of 4.5 hours (270 minutes, HowLongToBeat), fitted to the five time marks in 02, "The 17 chapters". Who plays 6 or 7 hours needs more everywhere.
+
+| Part | Mood and load | Minutes (guess) | Share |
+|---|---|---|---|
+| Chapters 1 to 3 | Sweet, slow, almost without danger. TheXboxHub needed about 40 minutes to the kidnapping | 40 | 15% |
+| Chapter 4 | A walk through white flowers, no danger, first look at the mountain | 5 | 2% |
+| Chapter 5 | Shock, hiding, first boss, one long row of ideas | 35 | 13% |
+| Chapter 6 | Rest at the pond, then caves, then the violin player | 25 | 9% |
+| Chapters 7 to 9 | Sadness, thorns, roofs | 15 | 6% |
+| Chapter 10 | The darkest story part, puzzles, chase | 30 | 11% |
+| Chapters 11, 12 | Rest in the library, first long fight | 15 | 6% |
+| Chapter 13 | The dead, dark houses, church, chase, tower | 30 | 11% |
+| Chapter 14 | Rowing and the nightmare in three rounds | 20 | 7% |
+| Chapters 15 to 17 | Summit, castle, clock, forge, king, goodbye | 55 | 20% |
 
 Quiet and loud parts change well in the first half. The makers planned it so: sweet music and sun are there to make the next blow hurt (TheXboxHub interview, 3 Aug 2022). Two complaints about the pace:
-- **The start is slow for some.** They call the first 30 to 45 minutes empty (P115, P386, P630, P1029, P1040; GamingBolt).
+- **The start is slow for some.** Two give a time: the first 30 to 45 minutes are "kind of boring" (P115), the first 30 minutes were an "absolute dislike" (P1040). Eight more only say that the start is slow, bland or drawn out (P243, P386, P438, P630, P756, P1029, N177, N370; also GamingBolt: "Pacing issues in the opening."). Six of these ten add that it then gets better (P115, P243, P386, P630, P1029, P1040). Two others like just this part best and say that the charm lasts about 40 minutes (N220, N225, translated, Russian).
 - **The second half thins out.** About 5% of the negative reviews say the game gets weaker after Näcken or Tuva: "The first one or two hours were amazing but after that it starts to drag." (N366).
 
 ## Where players stop
 
-The achievements that nobody can miss show how far people come (Steam, 2026-12-25):
+Three achievements come by themselves with the story, so nobody can pass these points without getting them (PowerPyx: "Unmissable"): the mixing in the swamp, the thorns on the summit, the end. "Bait" is different: pushing the cage is a choice (walkthrough), so its share only says that **at least** so many reached the place. All shares from Steam, 2026-12-25:
 
-| Point | Share of players who got there |
+| Point | Share of players |
 |---|---|
-| Caged gnome in chapter 5 (at least this many reached it, because pushing the cage is a choice) | 66.5% |
-| Mixing puzzle in chapter 10 | 57.8% |
-| Thorns on the summit, chapter 15 | 49.7% |
-| End | 48.0% |
+| Pushed the caged gnome in chapter 5 (lowest possible number of those who reached it) | 66.5% |
+| Solved the mixing puzzle in chapter 10 | 57.8% |
+| Cleared the thorns on the summit, chapter 15 | 49.7% |
+| Finished the game | 48.0% |
 
 Reading of these numbers (my own):
-- About a third of all owners never came past the first hour and a half. Part of them never started the game (guess).
-- Between chapter 5 and 10 about 9 of 100 give up, between 10 and 15 again 8.
+- **At most** 33.5% stopped before the cage in chapter 5; some of these may have reached it and left the gnome alone. No figure measures the first 90 minutes.
+- **At least** about 9 of 100 were lost between that cage and the swamp house in chapter 10, and 8 more between the swamp and the summit.
 - **At the last boss almost nobody gives up** (1.7 of 100), although it is the most cursed part of the game. Who came so far wants the end.
 
 ## Rewards
@@ -91,7 +95,7 @@ There is no grind at all. Nothing has to be repeated to become stronger. Players
 
 **Estimates of the result:** 93,000 sold on Steam and 1.5 million USD (steamdata.ai) or 200,000 to 500,000 owners (SteamSpy), both 2026-12-25, both only estimates and far apart. The owner wrote "well above our internal targets" (report of 16 Aug 2023).
 
-**After the release:** two announced patches (10 May and 21 June 2023), then only sales and prizes in the news. The black screen on Steam Deck near the end is still reported in 2026 (N386).
+**After the release:** two announced patches (10 May and 21 June 2023), then only sales and prizes in the news. The black screen on Steam Deck after the tower, which the first patch was meant to skip, is still reported from 2024 to December 2026 (N219, N386, N420; see 09, Bugs named).
 
 ## What players find fair
 
@@ -111,7 +115,7 @@ There is no grind at all. Nothing has to be repeated to become stronger. Players
 | No reward for searching | single voices | P81 |
 | Survivor counts reloading a checkpoint as a death | 19 positive reviews curse this achievement | "the bane of my existence" (P285) |
 
-Hours show the same: half of the negative reviews were written with less than 4.5 hours played, and 206 of 450 after 4 to 7 hours, so by people who had seen most or all of it. Many of them finished and still felt short-changed.
+Hours show the same: half of the negative reviews were written with less than 4.5 hours played, and 200 of 450 after 4 to 7 hours, so by people who had seen most or all of it. Many of them finished and still felt short-changed.
 
 ## What this means for a new game
 
