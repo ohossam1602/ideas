@@ -1,6 +1,6 @@
 # Octodad: Dadliest Catch: Gameplay
 
-How the game works, rule by rule. "Post-mortem" means the makers' own articles of February 2015; "walkthrough", "trophy guide" and so on are listed in `12-sources.md`. The game as it is today is described (version after the rework of 12 March 2014); older rules are named where they matter.
+How the game works, rule by rule. "Post-mortem" means the makers' own articles of February 2015; "walkthrough", "trophy guide" and so on are listed in `12-sources.md`. The game as it is today is described (version after the rework of 12 March 2014); older rules are named where they matter. Numbers such as N22 or P438 are single Steam reviews (N = not recommended, P = recommended).
 
 ## 1. What the player does, sees and decides
 
@@ -25,7 +25,7 @@ Octodad has eight tentacles: two are the arms, two sit in each trouser leg (one 
 
 Under the skin there are 75 bones and about 60 physics bodies tied together with joints (programmer on the Irrlicht forum, 6 Mar 2012). The body is made of ropes, not of a soft jelly mesh as in the first game (makers' blog, 17 Oct 2012).
 
-**Invisible help.** This is the craft secret of the game. Without telling the player, the game pushes him: forces lift the foot over stairs, make throws fly farther and pull him over gaps; designers could place "force volumes" anywhere in a level (post-mortem, part 3). In January 2015 more helper forces and flashing lights were added to the climbing hall because so many people got stuck there (patch 1.2.13414).
+**Invisible help.** This is the craft secret of the game. Without telling the player, the game pushes him: forces lift the foot over stairs, make throws fly farther and pull him over gaps; designers could place "force volumes" anywhere in a level (post-mortem, part 3). In January 2015 more helper forces and flashing lights were added to the climbing hall of the World of Kelp (patch 1.2.13414). The patch note gives no reason; that too many players got stuck there is our guess. One App Store review fits it: it blames "the kelp grow and the jungle gym" for a first run of six hours.
 
 ### Body states
 
@@ -33,7 +33,7 @@ Under the skin there are 75 bones and about 60 physics bodies tied together with
 |---|---|---|
 | Suit or tuxedo | most levels | normal rules |
 | Naked | start of Sea Legs, Shark Naked, Silent but Dadly, Hot Concessions | he is seen as an octopus at once; being seen by strangers costs suspicion |
-| Swimming | Shark Naked | simple: pressing one button again and again pushes him forward (Stevivor, players); steering with the stick is our guess |
+| Swimming | Shark Naked | simple on purpose: the makers wanted his controls in the water "as simple as possible" (post-mortem, part 3). Pressing one button again and again pushes him forward (Stevivor, players). One can lose here: a player who knew the level still "couldn't find the pattern to flee from it on my first try" (P781). Whether the stick steers him was not found (pages and reviews searched) |
 | Disguised as sailor, captain, scientist, shark | Sea Legs, Silent but Dadly | people leave him in peace as long as he behaves; the captain may even throw things about |
 | Hats, glasses, ties | everywhere | only looks; they stay on in the cut-scenes (`031-octodad-with-shopping-bags.jpg`) |
 
@@ -92,7 +92,17 @@ The line appears only when you ARE already seen. There is no sign that warns one
 
 ### Difficulty
 
-It is set in the options and decides how fast people become suspicious (Wikipedia). On **Easy** watchers hardly see you: two trophy guides say you can simply walk or run past everyone. One critic found that too much: "Removing all challenge feels like overkill." (Kotaku). There was nothing between the annoying parts and no challenge at all. The names of all steps were not found in the pages we could open.
+It is set in the options and decides how fast people become suspicious (Wikipedia). There are at least three steps. One player names Easy, Medium and Hard (P438, 46 hours played); the middle one is called "normal" by Kotaku and by another player (P674). How the menu itself words them was not found.
+
+| Step | What it does | Source |
+|---|---|---|
+| Easy | The bar does not fill at all, apart from the cases that end the try at once (the chef and his knives). A shop can be wrecked and a naked octopus can walk among sailors without anybody minding. Biologists can be passed at a walk or a run | TV Tropes ("lowest difficulty level"); two trophy guides; Cheat Code Central |
+| Medium, also called normal | The bar fills as described above; for one player "a good amount of challenge that won't get you ripping your hair out" | P438 |
+| Hard | People catch on faster, so that a mess can end the try. For the same player "tedious and boring"; an Italian player on the contrary advises the highest step, because it gives some challenge | Wikipedia; P438, N188 |
+
+How many seconds or points lie between the steps was not found. Our sources describe them only through suspicion; one Chinese player found even the climb in the World of Kelp really easy on Easy (P464), another still lost the last fight easily there (P389).
+
+**What players think of Easy:** it is a way out when patience ends, but it takes the game's tension away: "Removing all challenge feels like overkill." (Kotaku); P438 says much the same. A third player learned of it only afterwards and was glad, because the challenge made it "much more interesting" (P585).
 
 ## 5. How the characters behave
 
@@ -139,11 +149,11 @@ No clock runs in the story except in small games (30 seconds at the arcade machi
 
 ## 9. Playing together
 
-- 2 to 4 people on one machine work ONE Octodad. By default one player has the arm and the other the legs; any limb can be given to anybody (Kotaku). With four players each has one of the four limbs, the left arm included; other pairs share left side and right side (Steam reviews).
+- 2 to 4 people on one machine work ONE Octodad. By default one player has the arm and the other the legs; any limb can be given to anybody (Kotaku). With four players each has one of the four limbs, the left arm included (P299). Two players can also split the body down the middle: one works the left arm and left leg, the other the right arm and right leg (P471, P514).
 - **Roulette:** after each new order or save point the limbs are dealt out again at random. One player calls four people in this mode the best way to play (Steam review).
 - Any mix of pads, keyboard and (since Oct 2014) several mice works. On Vita two people hold the two halves of one device (PlayStation Blog).
 - There is no play over the internet, but players report that Steam's Remote Play Together works well with two to four (Steam reviews, 2020 to 2024).
-- Weak point: with two players one walks and the other has only the arm and waits; one player asked for more ways to share.
+- Weak point: in the usual split for two, one walks and the other has only the arm and waits. One player asks for a split into both arms and both legs (P674); three others report that one can choose who works which limb (P66, P622, P698), so that player may have missed the setting (our reading).
 - The makers dropped a mode with several Octodads against each other because of cost and speed. Side effect of co-op: it showed them whether a level has enough work for arms AND legs (post-mortem, part 3).
 
 ## 10. The first 15 minutes, step by step

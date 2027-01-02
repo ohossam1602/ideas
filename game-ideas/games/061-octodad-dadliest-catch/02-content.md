@@ -60,6 +60,7 @@ Main sources of this file: the full walkthrough on Gamer Walkthroughs, the lists
 ### Chapter 5: Amazon Arcade
 
 - **Place:** a jungle fair with ten machines and a big fish tank (`037-air-hockey-against-matt.jpg`, `040-strength-tester-and-scarlet.jpg`).
+- **Layout:** one open hall. Air hockey stands in the middle, Chop Blocker to its left, the two lanes of Dolphin Dunks and a corner marked "PRIZES" to its right; at the back Scarlet waits by a bench, with the lever machine (Mighty River-Serpent) beside her and glass walls behind (`037-air-hockey-against-matt.jpg`). Pump It Up! is next to Scarlet, and Reel the Eels stands beside the Fish Toss, so that one can climb from one onto the other (walkthrough). Where the claw machine, Fruit Blaster and Drip Dropper stand was not found.
 - **Orders:** win seven prizes and carry each to Scarlet; when she has them, the tank springs leaks: plug the holes with toys before the room fills (`041-plugging-the-leaking-tank.jpg`).
 - **New:** ten small rule sets, cheating as the clever way. Details in section 5.
 - **Mood:** make up with the wife, who is unhappy that he never tells her anything.
@@ -67,6 +68,7 @@ Main sources of this file: the full walkthrough on Gamer Walkthroughs, the lists
 ### Chapter 6: Deep Dark Sea
 
 - **Place:** a dark exhibition with one lamp, glowing animals and a maintenance room (`045-lantern-in-the-deep-sea.jpg`).
+- **Layout:** one way through (walkthrough; Steam guide): a lift down to the dark hall with the swivelling lamp and the poster; the dance floor; stairs down to corridors with a side passage of jellyfish and the biologist with the torch; an escalator up behind him; an unlit hall with the dark statue and the maintenance room; two escalators against one's direction to the exit.
 - **Orders:** stay near Stacy, who is afraid; swing a lamp onto a poster; step on the lit squares of a dance floor (the order is the same at each try); take a "shake light" that must be shaken to stay on; let Stacy distract a biologist with a torch; plug four coloured cables into matching sockets (red front left, green front right, orange back left, blue back right); aim three numbered lights at a dark statue, which turns out to be the pink "Snuggle Cuddlefish"; run up two escalators that go down and press the buttons at the top.
 - **New:** light as a tool, leading somebody who follows, matching shapes.
 - **Trouble:** the two escalators are named again and again in bad reviews. In May 2016 the rule was dropped that Stacy too had to come up (patch note).
@@ -74,6 +76,7 @@ Main sources of this file: the full walkthrough on Gamer Walkthroughs, the lists
 ### Chapter 7: World of Kelp
 
 - **Place:** a children's museum with big machines, then an otter room and a climbing hall with a giant octopus (`050-power-the-sun-wheel.jpg`, `052-otter-room.jpg`, `054-giant-octopus-playground.jpg`).
+- **Layout:** four parts one behind the other, each left by stairs for adults or a tunnel slide for children (walkthrough; TV Tropes): the entrance with the globe; a hall with Tilt-A-Quiz, Sun Wheel, growing kelp and spores; the otter room; the climbing hall, which leads up to Tommy and ends in a long slide out.
 - **Orders:** seven stations with Tommy, section 6.
 - **New:** whole-body machines: a wheel to run in, a tilting floor, a zip line, a trampoline.
 - **Joke:** adults may take the stairs; Octodad may also slide down the children's tunnel and makes an octopus "wheee".
@@ -91,14 +94,16 @@ Main sources of this file: the full walkthrough on Gamer Walkthroughs, the lists
 ### Chapter 9: Shark Naked
 
 - **Place:** the big shark tank, seen from behind Octodad and through the glass (`064-shark-tank-face-to-camera.jpg`, `065-swimming-around-the-tank.jpg`).
-- **Order:** swim away from the shark with one button until it is over.
+- **Layout:** no rooms and no side ways: he swims in the round tank, and the halls the player has just walked through are seen through its windows.
+- **Order:** swim away from the shark with one button until it is over. One can lose: a picture for the loss was added on 12 March 2014 (patch note).
 - **New:** swimming. The makers call it about five minutes that cost months of work.
 - **No ties.** First version had other music; since March 2014 the title song plays here (two tracks on the soundtrack).
-- **Players:** praised once as a moving picture of the family behind glass; others dislike the single button: one complains of "an entire level dedicated to slowly pushing" one button "repeatedly to escape a shark" (Steam, Feb 2014).
+- **Players:** praised once as a moving picture of the family behind glass; others dislike the single button: one complains of "an entire level dedicated to slowly pushing" one button "repeatedly to escape a shark" (Steam, Feb 2014). See `09`, point 13.
 
 ### Chapter 10: Silent but Dadly
 
 - **Place:** the closed aquarium at night with watchful biologists (`067-ticket-booth-at-night.jpg`, `070-cut-outs-as-cover.jpg`).
+- **Layout (walkthrough):** storeroom, corridor, gift shop with a locked gate; the front hall with trolley, ticket booth and crate; ladies' room; air vent; break room; air vent above the fridge; men's room; turnstile; the round hall about the shark tank with two ways up, on the left past the Amazon Arcade, on the right past the World of Kelp; at the top the cafeteria with its tray return.
 - **Orders (version since 12 March 2014):** find the gift shop key, which lies in another place each time; open the gate from outside through a hole; collect a biologist's disguise (coat from a trolley, glasses from the ticket booth, a "crate-opening tool" from its roof, a wig of "Mermaid's Hair" from a crate); ladies' room, air vent, break room; set off the alarm with microwave, stove, grill or by breaking the fish tank (`068-smoke-in-the-break-room.jpg`); air vent, men's room; hide behind cardboard figures; take Joe's shark costume (`071-shark-costume-and-biologists.jpg`); make such a mess that the guard at the cafeteria comes down; climb into the tray return chute.
 - **New:** a puzzle with several answers. One can also push folding screens slowly past the biologists or walk under a crate; they only remark that the crate moved.
 - **Touching a biologist** fills half of the bar.
@@ -106,6 +111,7 @@ Main sources of this file: the full walkthrough on Gamer Walkthroughs, the lists
 ### Chapter 11: Hot Concessions
 
 - **Place:** the cafeteria on fire (`073-running-over-burning-tables.jpg`, `074-scarlet-gives-a-boost.jpg`, `075-rafters-over-the-fire.jpg`).
+- **Layout (walkthrough and pictures):** one big burning hall on two levels: long tables as a path below, with a gap; rafters above, leading to Stacy and the fire alarm; then the far side with fish fountains, columns and a back table, where the chef stands.
 - **Orders:** run over the tables; grab a hanging fish lamp to cross a gap; Tommy pushes the chef into the water; Scarlet lifts Octodad onto the rafters; walk the beams to Stacy, some of them break; she pulls the fire alarm; the chef throws knives; catch the fish lanterns Scarlet throws and put them on the fish fountains, whose jets block the way; walk up to the chef.
 - **New:** each member of the family helps once. No fight: the last act is a hug.
 - **Change:** since 12 March 2014 a hit pushes him and adds suspicion instead of ending the try at once.
@@ -129,7 +135,7 @@ Announced as "over 40 new objectives" and "over 20 breakable plates". Two Steam 
 
 **Not for ours:** a first date and the grape stomping for wine. Clean replacement: preparing a surprise dinner for the whole family and stomping mud bricks, dough or laundry in a tub.
 
-The six ties, from a Steam guide (which calls the first Short "Date Night"): in Dad Romance Brick House (stuck to the side of the stove), Cheesey Checker (under the family's table, behind Scarlet) and Pizza Pie (in the pot, after the spoon has come out from stirring); in Medical Mess Lime Time (bottom drawer of the filing cabinet at the nurses' station), Boo Boo (at the back of a cupboard with drips and bandages in the prep room) and Bones (lie down under the switched-on X-ray machine). The exact order of tasks was not found in text form (looked at Gamer Walkthroughs, Cheat Code Central, PlayStation LifeStyle, PC Gamer news, makers' blog).
+The six ties, from a Steam guide (which calls the first Short "Date Night"): in Dad Romance Brick House (stuck to the side of the stove), Cheesey Checker (under the family's table, behind Scarlet) and Pizza Pie (in the pot, after the spoon has come out from stirring); in Medical Mess Lime Time (bottom drawer of the filing cabinet at the nurses' station), Boo Boo (at the back of a cupboard with drips and bandages in the prep room) and Bones (lie down under the switched-on X-ray machine). The exact order of tasks was not found in text form (looked at Gamer Walkthroughs, Cheat Code Central, PlayStation LifeStyle, PC Gamer news, makers' blog, and at all reviews that name the Shorts).
 
 ## 4. The secret level "Toilet and Trouble"
 
@@ -147,7 +153,7 @@ Already on the first visit to the aquarium one can slip past the gift shop into 
 | Chop Blocker | stop small saw blades with one arm for 30 seconds | swish left and right | needs several tries |
 | Amazon Air Hockey | beat Matt | – | played against a person |
 | Fruit Blaster | shoot 20 fruits in 30 seconds with a toy turtle | wave it wildly | `038-fruit-blaster-turtle-gun.jpg` |
-| Dolphin Dunks | score six | hold the ball, push it through the hoop and pull it out again (`039-hanging-in-the-basketball-hoop.jpg`) | – |
+| Dolphin Dunks | put the ball through the hoop again and again; how often was not found (the sign on the machine begins "BASKET THE", the rest is hidden in our picture) | hold the ball, push it through the hoop and pull it out again (`039-hanging-in-the-basketball-hoop.jpg`) | – |
 | Drip Dropper | drop balls until one falls through the middle | – | luck |
 
 Seven prizes are needed, all ten bring a tie. Bystanders comment on cheating and there is an achievement for it ("In the jungle, you survive by any means necessary. Even cheating."). **Not for ours:** the claw machine and the ball drop are games of chance in looks; no money is involved, but a clean replacement is a machine in which only skill counts.
@@ -178,8 +184,8 @@ Seven prizes are needed, all ten bring a tie. Bystanders comment on cheating and
 | | Hen Tie | on the air duct; from the deli onto the dairy case, swing from a bell |
 | | Banana Tie | banana stand |
 | Aquatic Fun Center | Rainbow Dream Tie | ledge above the ticket booth, reached by the ladder |
-| | Shark Attack Tie | in the sweets machine below the entrance |
-| | Coral Tie | staff locker room, third locker from the end on the left |
+| | Shark Attack Tie | in the sweets machine below the entrance; pressing "C" on it brings the tie forward (Steam guide) |
+| | Coral Tie | staff locker room, third locker from the end on the left. **Only in the story:** in Free Play the door stays shut (Steam guide) |
 | Amazon Arcade | Green Stripey Tie | under a toy in the claw machine |
 | | Fish Pattern Tie | over the Fish Toss sign; climb from Reel the Eels |
 | | Heart Pattern Tie | prize for all ten games |
@@ -193,13 +199,13 @@ Seven prizes are needed, all ten bring a tie. Bystanders comment on cheating and
 | | Anchors Away Tie | below the bridge |
 | | Rising Tide Tie | top of the crane; hardest of all |
 | Shark Naked | none | – |
-| Silent but Dadly | White Tie | middle toilet of the ladies' room, pull with the plunger |
+| Silent but Dadly | White Tie (walkthrough) or Pi Tie (Steam guide) | the sources differ: White Tie in the middle toilet of the ladies' room, pulled out with the plunger; or Pi Tie under a toy snake in the gift shop. Which one today's game has was not found |
 | | Winter Season Tie | on the urinal next to the door in the men's room (`069-mens-room-at-night.jpg`) |
 | | Tropical Night Tie | trolley near the biologist at the World of Kelp |
 | Hot Concessions | Sky High Tie | right end of the rafters |
 | | Inferno Tie | back table |
 | | Zen Tie | on a column |
-| Secret level | Zebra Stripes, El Tigre, Pie Tie | names from the game's tie list (`101-menu-ties-list.jpg`) |
+| Secret level | Zebra Stripes, El Tigre, Pie Tie | all three at the exit (Steam guide); names from the game's tie list (`101-menu-ties-list.jpg`). Only in the story |
 | Shorts | Brick House, Cheesey Checker, Pizza Pie; Lime Time, Boo Boo, Bones | first three in Dad Romance, last three in Medical Mess (Steam guide) |
 
 What makes a good hiding place here: it is visible long before it can be reached, or it lies behind a joke. Loved: cake, saw, plunger. Hated: shed roof (one player spent 40 minutes on it without getting the tie, another needed more than an hour) and crane.
@@ -230,10 +236,10 @@ Points are those of the Xbox version (29 achievements, 1,000 points together). S
 | Head Otter | put on the otter's head | 7 | 15 | 6.0% |
 | Band of Blubbers | throw five fish back into the sea | 8 | 25 | 12.5% |
 | Oh Captain, My Captain | greet the crew in the captain's uniform | 8 | 15 | 3.6% |
-| Au Naturel | story, after the shark | 9 | 15 | 40.7% |
+| Au Naturel | story, after the shark (PS4 guide; the Steam guide puts it already after the ship) | 9 | 15 | 40.7% |
 | Stay True to Yourself | reach the cafeteria without a disguise | 10 | 50 | 4.0% |
 | Silent But Dadly | pass the biologist in the men's room before the alarm | 10 | 25 | - |
-| Poor Workplace Etiquette | set off the alarm in all three ways | 10 | 25 | 3.6% |
+| Poor Workplace Etiquette | set off the alarm with all three kitchen things: stove, microwave, counter-top grill (trophy guides; breaking the fish tank also rings it, but does not count here) | 10 | 25 | 3.6% |
 | Everybody Loves Joe | visit every biologist as a shark | 10 | 15 | 5.2% |
 | Independent Woman | stand so that Scarlet's throws plug all fountains by themselves | 11 | 50 | 4.2% |
 | World's Best Dad | finish the story | – | 75 | 36.5% |
@@ -241,7 +247,7 @@ Points are those of the Xbox version (29 achievements, 1,000 points together). S
 | Dadliest Wardrobe | all ties | – | 100 | - |
 | Number 100 Dad | lose more than 100 times in one run | – | Steam only | - |
 | Be the Controller | play with a gamepad | – | Steam only | 49.3% |
-| Cod of Duty | "The fishslap is the ultimate insult." (hit somebody with a fish; a player names the chef and a cod) | 8 | Steam only | 6.3% |
+| Cod of Duty | "The fishslap is the ultimate insult." Hit the chef with one of the fish at the front of the ship before talking to him (Steam guide) | 8 | Steam only | 6.3% |
 
 A good idea in this list: most of them suggest another way to do a known task, and one even rewards 100 defeats.
 
@@ -253,7 +259,7 @@ A good idea in this list: most of them suggest another way to do a known task, a
 | Tuxedo jacket, bow tie, top hat | chapter 1 | orders of the chapter |
 | Blue suit with any tie found | normal | – |
 | Shopping bags | end of chapter 3, `031-octodad-with-shopping-bags.jpg` | picture only |
-| Nothing | chapters 8, 9, 11 | everybody recognises an octopus |
+| Nothing | start of chapter 8, all of 9 and 11, and chapter 10 whenever no disguise is worn (`070-cut-outs-as-cover.jpg`) | everybody recognises an octopus |
 | Workman's outfit | chapter 8 | crew gives orders |
 | Captain's coat and cap | chapter 8 | crew obeys, chef tests him |
 | Biologist: coat, glasses, wig | chapter 10 | biologists let him pass |
@@ -279,12 +285,12 @@ Lost objects that are needed for an order come back to their place by themselves
 
 | Mode | Content |
 |---|---|
-| Story | 11 chapters, difficulty can be chosen; on Easy one can walk past watchers almost unseen (trophy guides) |
+| Story | 11 chapters; at least three steps of difficulty (Easy, Medium or normal, Hard); on Easy the bar does not fill except in the cases that end the try at once (TV Tropes). See `01`, section 4 |
 | Co-op (2 to 4 on one device) | one Octodad, limbs shared out; "roulette" deals them again after each order |
-| Free Play | every chapter from every save point, best time against the makers' time |
+| Free Play | every chapter from every save point, best time against the makers' time. Not reachable here: the secret level and the staff locker room with the Coral Tie |
 | Story timer | clock over the whole story for speedrunners |
 | Workshop (PC, Mac, Linux) | levels by players; editor for Windows, still called beta |
-| Extras menu | holds the list of achievements (patch note of 25 Apr 2014); what else is in it was not found. Free Play appears in the main menu after the story (trophy guide). A tie list and a Stats screen are known from pictures (`101-menu-ties-list.jpg`, `102-menu-stats.jpg`); which menu opens them was not found |
+| Extras menu | holds the list of achievements (patch note of 25 Apr 2014); what else is in it was not found. Free Play stands in the main menu (trophy guide); for when it opens see `03`, section 2. A tie list and a Stats screen are known from pictures (`101-menu-ties-list.jpg`, `102-menu-stats.jpg`); which menu opens them was not found |
 | Not included | online play, second character, sandbox, photo mode |
 
 ## 12. Easter eggs

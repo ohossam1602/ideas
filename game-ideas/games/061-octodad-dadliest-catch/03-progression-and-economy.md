@@ -12,13 +12,15 @@ There is no money, no shop, no levelling and no daily task inside the game. The 
 | Aquarium hall | after the store | a hub: the player chooses between Amazon Arcade, Deep Dark Sea and World of Kelp in any order |
 | Staff door, tank | when all three halls are done | end of the first part |
 | Sea Legs, Shark Naked, Silent but Dadly, Hot Concessions | one after the other | the serious last third |
-| Free Play | after the end of the story (Cheat Code Central). Since Oct 2014 holding the right arrow for ten seconds in this menu unlocks all levels (given by the makers as a cure after a fault had wiped some players' unlocks) | every level and every save point can be picked; ties already found show as "ghost ties" |
+| Free Play | after the end of the story (Cheat Code Central; reviews P106, P506); a PS4 guide says that each level opens here as soon as it has been completed. Since Oct 2014 holding the right arrow for ten seconds in this menu unlocks all levels (given by the makers as a cure after a fault had wiped some players' unlocks) | every level and every save point can be picked; ties already found show as "ghost ties" |
 | Two Shorts | from the main menu, at once | restaurant and hospital, "over 40 new objectives" (makers' announcement, June 2014) |
 | Secret level "Toilet and Trouble" | in the story mode only: past the biologists by the gift shop to the men's room of the aquarium, centre stall on the left, sit down and flush (Cheat Code Central); a player's review of Dec 2015 shows that it works on the first visit, right after the ticket booth | a small level seen from the side in 2D with three more ties |
 | Workshop levels | PC, Mac and Linux only | levels by players and by the makers |
 | Level editor | Windows only | the tool the makers used themselves |
 
-Nothing can be missed for ever; all ties and achievements can be fetched later in Free Play (trophy guides).
+**What can only be had in the story.** Four of the 39 ties: the three of the secret level, which opens only in a story game (Cheat Code Central), and the Coral Tie in the staff locker room, whose door "will not open in free play" (Steam guide "All Octodad Achievements & Ties"). The achievement for all ties therefore needs a story game too. The three achievements for a whole run (finish it, finish it without losing, lose more than 100 times) belong to the story by their nature.
+
+**What can be fetched later.** The other ties, either in Free Play or in the Shorts, and the single tasks: both PS4 guides say that a missed trophy can be earned in Free Play. None of the 20 PS4 trophies is for ties, so those guides say nothing about the four. Whoever missed one of the four starts a new story; ties once found are remembered (since October 2014 they stand as "ghost ties" in a level that is played again).
 
 ## 3. What is there to collect
 
@@ -91,8 +93,8 @@ None in the story. For completists the hard part is precise work with an impreci
 |---|---|
 | no purchases, everything in one box; the add-on is free | 15 dollars for two hours (Steam: "2 hour game. 'nuff said.") |
 | the deep sale prices: many write "worth it at that price" | full price shortly before a deep sale: a player tells of a friend who paid 14 EUR, saw 2.09 EUR an hour later and asked for his money back (Steam, Mar 2023) |
-| ties are optional and always possible to fetch later | one achievement needs a gamepad and others need perfect runs; one player lost the no-death run to a bug that dropped him through the floor |
-| Easy mode for people who only want the story | Easy takes away everything, normal is too hard at the end |
+| ties are optional (only the very first hangs in the way), and 35 of the 39 can be fetched without a new story game | one achievement needs a gamepad and others need perfect runs; one player lost the no-death run to a bug that dropped him through the floor |
+| three steps of difficulty, with Easy for people who only want the story | Easy takes the challenge away (Kotaku, P438), Hard is "tedious and boring" (P438), and on the step between them the last third is a jump (section 4) |
 | save points are frequent in the first two thirds | too few of them in the chases (Expert Reviews) |
 | the makers repaired the last third for free after six weeks | who bought it in the first weeks had met the bad version (own remark) |
 
