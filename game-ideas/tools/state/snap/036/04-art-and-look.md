@@ -10,7 +10,7 @@ A realistic Gothic castle built from a small kit of parts, drawn mostly in black
 
 | Stretch | Colours and light | Picture |
 |---|---|---|
-| Opening halls | near black, two or three candles, pink petals as the only bright colour | `001-rainy-hall-armour-and-pink-trail.jpg`, `003-rainy-hall-red-curtains-overturned-cabinet.jpg` |
+| Opening halls | near black, two or three candles, drops of a pink trail as the only bright colour | `001-rainy-hall-armour-and-pink-trail.jpg`, `003-rainy-hall-red-curtains-overturned-cabinet.jpg` |
 | Entrance Hall | grey-blue stone, one slanting shaft of light from a broken dome | `007-entrance-hall-light-shaft.jpg`, `006-entrance-hall-with-run-hint.jpg` |
 | Archives and Study | brown wood panelling, wine-red curtains, green upholstery, gold frames, yellow lamps against blue-white windows | `009-archives-library-from-the-door.jpg`, `012-study-desk-at-the-window.jpg`, `024-study-corridor-curtains.jpg` |
 | Cellars | black with one torch or one small window; wood and clay orange | `016-cellar-blocked-by-barrels.jpg`, `017-cellar-barred-window.jpg`, `096-cellar-hall-stair-and-torches.jpg` |
@@ -72,7 +72,7 @@ Detail is spent where the eye rests: desks and tables tell stories (`025-study-d
 | ghost copies of earlier frames | looking at a monster | `045-servant-with-image-trail.jpg` |
 | red tint with blur to the edges | being hit | `044-attack-in-red-blur.jpg` |
 | brown tint, smeared edges, subtitle | a memory plays | `048-memory-in-the-passage.jpg`, `013-archives-floor-plans-memory.jpg` |
-| petals glowing red in blur | a memory of a talk | `049-memory-red-trail-to-the-refinery.jpg` |
+| glowing drops of the red trail in blur | a memory of a talk | `049-memory-red-trail-to-the-refinery.jpg` |
 | orange tint | the recipe spoken in a memory | `015-memory-of-the-recipe.jpg` |
 | black nothing, one path, one blue-white star | the dream of the orb | `050-dream-of-the-orb.jpg` |
 | white flash | start and end of every memory | many players complain |
@@ -83,7 +83,7 @@ Each blur effect has its own switch in the advanced graphics options (`060-optio
 ## 7. Weather and outdoors
 
 - A storm with rain and thunder opens the game; windows show cold light (`002-rainy-hall-window-and-petals.jpg`).
-- Once the player walks outside, on a ledge in the rain in the Study (walkthroughs; no picture found).
+- Once the player climbs out of a window and walks along a ledge outside, in the Study (walkthroughs; no picture found, and no page says what the weather is there).
 - Fog in the Chancel (`034-chancel-bridge-green-fog.jpg`); dust in light beams (`011-archives-shelves-and-green-chair.jpg`).
 - The castle from outside appears in paintings only (`069-painting-castle-in-fog.jpg`).
 
@@ -112,7 +112,8 @@ One monster took several months from idea to finish. The idea board planned thre
 
 - **Brute:** "metal-infested faceless" servant with a blade for a left forearm (fan pages; no picture found).
 - **Water monster:** has no model at all; only splashes and sounds (code).
-- **Agrippa:** a starved man in a loincloth, arms bound to a wooden frame, lit warm and even like an altar picture (`088-agrippa-in-chains.jpg`). Later red growth frames him (`089-nave-agrippa-with-growth.jpg`). Bound, nearly naked prisoner: **not for ours**.
+- **Agrippa:** a starved man in a loincloth, arms bound to a wooden frame, lit warm and even like an altar picture (`088-agrippa-in-chains.jpg`). Players saw off his head late in the game; it lives on. Later red growth frames him (`089-nave-agrippa-with-growth.jpg`). Bound, nearly naked prisoner: **not for ours**.
+- **Alexander:** the lord of the castle, seen in person only in the last room: a bald old man with a deeply lined face, white shining eyes, thin long hair at the back, grey-blue skin and ribs showing. He floats unclothed with arms spread wide before a carved niche, behind a ring of blue flames (`100-alexander-in-the-last-room.jpg`, upper part only). One player was let down by this sight after all the adventure (N705), another makes a joke of it (P218). **Not for ours.**
 - **Suitors (Justine):** shown small and far, under a light or behind bars (`051-justine-storage-room-with-suitor.jpg`, `052-justine-view-through-bars.jpg`).
 
 ## 9. How the rooms are built
@@ -142,7 +143,7 @@ Hand-cut white logo letters; a painted Transept in blue and green (`065-title-ar
 | Speed | game logic locked at 60 steps a second (PCGamingWiki) |
 | Smallest PC | 2.0 GHz, 2 GB memory, Radeon X1000 or GeForce 6 (Steam) |
 | Consoles | 1080p, 60 frames on PS4 (Frictional, 2016) |
-| Known faults | black screen on some Intel chips, broken resolutions, options that do not scale at 4K, gamma that resets or changes the desktop |
+| Known faults | black screen on some Intel chips (N199, PCGamingWiki); picture or menus wrong at some resolutions (N491, N811, N990); at 4K part of the picture lies off the screen (N616, N891) and the options menu does not grow (PCGamingWiki); gamma that resets or also changes the desktop (PCGamingWiki) |
 
 ## 12. What looks dated
 

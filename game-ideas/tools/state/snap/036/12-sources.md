@@ -49,6 +49,10 @@ Wiki (the studio's level-maker pages): https://wiki.frictionalgames.com/ and, un
 | https://medium.com/@jk-armstrong/psychoanalyzing-amnesia-justine-de02f2dace6d | a reader's essay (15 May 2020): Justine's people, first and last room (02, 05) |
 | https://vgtimes.ru/games/amnesia-the-dark-descent/achievements-and-trophies/ | all 18 achievements with descriptions (Russian games site, English texts for 15) (02) |
 | https://gamepretty.com/amnesia-the-dark-descent-all-notes-tinderboxes-guide/ | a text list (8 October 2021), said to be compiled from the wiki: all 21 notes and 9 Justine notes by area, all 151 tinderboxes, missable ones (02, 03) |
+| https://steamcommunity.com/app/57300/guides/ | list of the player guides, used to find the next two |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=829150730 | map guide: says which areas have a map and what is marked on it; players' corrections below it. Only the text is saved, not the map pictures (02, 03) |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=824000115 | step-by-step guide to Justine (Russian): four levels, the three rescues, the chases (02) |
+| https://mogelpower.de/cheats/loesung.php?id=40142 | the same guide text as GamesRadar, by the same author; used to check unclear lines (02) |
 | https://steamcommunity.com/app/57300/discussions/0/810919691058945136 | players on Justine's slide puzzle, 2013-2018 (02) |
 
 ## 5. Press reviews and articles
@@ -125,7 +129,7 @@ Some guessed addresses answered with unrelated pages or nothing useful; nothing 
 
 kotaku.com.au (legacy article), polygon.com (2012 sales), blog.playstation.com, xbox.com and microsoft.com shop pages, commonsensemedia.org, tuni.fi, hardcoregamer.com, gamespew.com, thesixthaxis.com, playstationlifestyle.net, vooks.net, switchaboo.com, relyonhorror.com, hookedgamers.com, gamingunion.net, gry-online.pl, adventurecorner.de, gameboomers.com, visualwalkthroughs.com, walkthroughking.com, gamenguides.com (Justine guide), some Frictional posts and wiki pages, three ModDB mods, the Bandcamp album page, two Wikipedia pages (series, soundtrack), two TV Tropes Characters pages and ShoutOut, the game.cfg file (it is not in the code release), a few achievement handler files that do not exist in the code.
 
-The Steam community guides list asked for a pause earlier and was not opened.
+The first repair (2 January 2027) used only pages already saved here: no web page could be opened on that computer, and no address was tried.
 
 ## 11. What is therefore missing
 
@@ -133,8 +137,11 @@ The Steam community guides list asked for a pause earlier and was not opened.
 |---|---|
 | Unlock rates of the 15 hidden achievements | Steam hides them; its open percentage address is closed to programs by robots.txt |
 | Full texts of notes, diaries and loading texts; number of diary pages | Fandom and StrategyWiki refuse; two walkthroughs and a note list do not give them |
-| Full steps of the second and third rescue in Justine | no open walkthrough gave the steps; a forum answer gives only the slide order |
-| Floor plans | none found |
+| Floor plans as pictures | they exist in two Steam guides (829150730 for both stories, 824000115 for Justine), but only their text is saved and the pages could not be opened again on 2 January 2027. The layouts in `02` are written from the walkthroughs |
+| Pictures of the main menu, the journal with its lists, a death screen, the Brute, the water monster in action, insects on the screen | not among the 186 pictures found (looked through twice) |
+| How long a full lantern burns | the speed is a setting without a published value; no guide or review gives a time |
+| Real damage per blow of each monster, and the sanity limits | the code reads them from files that were not released |
+| What the wooden crank from the Control Room is for | both walkthroughs pick it up, neither says where it is used |
 | Exact player-unit values in the shipped settings files | the settings files are not part of the code release; editor defaults are used and marked "(editor)" |
 | Figures for sales after 2012 and player counts per platform | only old figures found |
 | Full text of the official press-kit pictures | only offered through Google Drive, which was not allowed |

@@ -8,7 +8,7 @@
 
 - **What:** long walks, dark rooms that look alike, searching drawers, little happens between scenes.
 - **How often:** about 317 of 1,037.
-- **Why:** players who expect action or constant scares meet a slow adventure game.
+- **Why:** it is "just walking and finding some tinderbox" and notes (N592); rooms, doors and things are all the same grey-brown (N447); a monster comes "VERY RARELY" (N182). Players who wait for constant scares meet a slow adventure game (our reading, guess).
 - **Players:** "Got an achievement for \"Left when things were getting interesting\". It never gets interesting" (N527). "you do grating obtuse puzzles while a guy chases you and thats the entire game" (N822).
 - **Press:** MeriStation (6/10) found it suits only fans who accept its slow pace (Wikipedia summary); Engadget said the slow pacing "may not be for everyone".
 - **For a new game:** the first 15 minutes must give one real action and one real question; players who leave early never see the good part.
@@ -17,7 +17,7 @@
 
 - **What:** nothing frightens, or it frightens for the first hours only.
 - **How often:** about 227 of 1,037; some say it stops after one to three hours.
-- **Why:** the patterns become visible; Daniel is more afraid than the player.
+- **Why:** the patterns become visible (N683), the same noises come again and again until they wear off (N152), and Daniel is more afraid than the player (N332).
 - **Players:** "the POV character is waaaaay more scared of the wind blowing open a door than I am" (N332). "I was on edge for the first 2 hours, but then I began to notice the patterns of the game" (N683).
 - **Press and makers:** Shacknews found the fear lower on a second run. The studio itself: it is "pretty common for players to feel the game loses much of its impact halfway through" (Grip, 2015).
 - **For a new game:** change the rules in the second half; keep the player unsure how danger arrives.
@@ -26,7 +26,7 @@
 
 - **What:** players do not know what to do next; a needed item is small and dark; levers work only in one order.
 - **How often:** about 136 of 1,037; "needed a walkthrough" keeps coming back.
-- **Why:** no map, no marker; notes name goals only vaguely.
+- **Why:** no map (N1004), no goals and no clue what to do (N252), and when a player is stuck "absolutely ZERO information" on how to go on (N795).
 - **Players:** "you are presented with four doors, you must traverse three of them to find some items, which will open the fourth door" (N425). N950: a lever pulled before the player has seen the door "won't actually do what it's supposed to do". "No map is not cool. I am hopelessly stuck after 2 hours" (N1004).
 - **Press:** PC Gamer: "occasionally, you'll have no idea what the puzzle you're working on is meant to achieve". Gamereactor called some switch-and-cog puzzles unoriginal; Destructoid said they rarely challenge unless an item is overlooked in shadow.
 - **For a new game:** a hint ladder on request, no order-bound triggers, a readable "what I know" page.
@@ -35,7 +35,7 @@
 
 - **What:** black screen or no start (old Macs, Intel graphics), mouse jumping on Windows 10, broken resolutions, crashes, objects that block a door, soft locks.
 - **How often:** about 124 of 1,037.
-- **Why:** a game of 2010 on many later systems; physics objects can jam; no free saving to get out of it.
+- **Why:** loose things can jam a door for good (N819), and there is no older save to go back to (N152). A game of 2010 also meets later systems: it ran on one player's old laptop and not on the new Windows 10 computer (N251), and some Intel chips never show a picture (N199).
 - **Players:** "a rock or board fell the wrong way over a door preventing me from continuing" (N819). N860: stuck in a corner, and the game saved there.
 - **Makers:** the official site warns that built-in graphics chips will likely not work.
 - **For a new game:** physics that cannot block a required path; several save slots; a "I am stuck" button.
@@ -44,7 +44,7 @@
 
 - **What:** forced camera sway at the start, head bob, distortion at low sanity, image trails, sudden white screens at every memory.
 - **How often:** about 115 of 1,037 (keyword count: 111 negative and 47 positive mention blur or nausea; 25 and 22 white flashes).
-- **Why:** the view itself is the punishment; the switches are hidden or missing.
+- **Why:** the view itself is the punishment, and the switches are hidden or missing (our reading, guess).
 - **Players:** "Who in their right mind thought flashbanging the player every 5 minutes was a good idea???" (N975). "The blur from losing sanity is just not worth my poor eyesight" (N912). Some quit after five minutes (N297).
 - **Also:** readers' comments under a GameCritics review say that the demo made them sick; reviewers did not make it a main complaint.
 - **For a new game:** one comfort screen before play, soft fades in place of white flashes.
@@ -53,7 +53,7 @@
 
 - **What:** plain textures, stiff characters, ugly fonts, clumsy grabbing and doors.
 - **How often:** about 87 of 1,037.
-- **Why:** 2010 graphics and controls judged in the 2020s.
+- **Why:** it is measured against newer games: "is to old", and the same player wants to go on to one "from newer age" (N791).
 - **Players:** "Dont buy this game on 2023,is to old" (N791). N258: fonts ugly, the same paintings and books everywhere.
 - **Press:** TheXboxHub (2018) found it dated, above all in grabbing; GodisaGeek (2016): "may not hold up visually".
 - **For a new game:** readable type, clear hands-on controls, variety in the furniture.
@@ -62,15 +62,15 @@
 
 - **What:** "best horror game ever" was promised and not found.
 - **How often:** about 81 of 1,037.
-- **Why:** fame from reaction videos raises hopes that a slow game cannot meet.
+- **Why:** it is announced as one of the greatest horror games, and then hopes are too high (N332). One player thinks a few loud voices praised it and everybody followed (N795). That reaction videos raised these hopes is our guess.
 - **Players:** "I can't for the life of me fathom how this game grew such a cult like following!" (N795). Outlast is named in about 55 negative and 45 positive reviews (keyword count); the negative ones we sampled call it better or scarier.
 - **For a new game:** say honestly what the game is: quiet, slow, thinking horror.
 
 ### 8. Monsters are scripted and vanish; death costs nothing
 
 - **What:** a monster appears at a fixed moment, waits or walks, and disappears; after death the player wakes nearby and it is gone.
-- **How often:** about 58 of 1,037; a keyword count finds remarks that death has no cost in about 30 negative and 10 positive reviews.
-- **Why:** the designers removed punishment on purpose; players notice the trick.
+- **How often:** about 58 of 1,037; a machine search for words about death without cost finds about 30 negative and 10 positive reviews, but these were not all read and some mean something else, so the true number is lower.
+- **Why:** the designers removed punishment on purpose, because repeating a scene kills the fear (Grip, GDC Europe 2011); players notice the trick and use it (N162, N911).
 - **Players:** "No real consequence for death. Once the baddies get you a few times the horror dies" (N55). "the game actually REWARDS you for dying by spawning you in a better location" (N162). "I just run into them and let them kill me, so I can respawn and continue to the next part" (N911).
 - **Press:** no critic read made this a complaint. A player's rating on Metacritic (October 2026) does: no consequences for death.
 - **For a new game:** failure that changes something but does not repeat the scene.
@@ -79,7 +79,7 @@
 
 - **What:** told through long papers and flashes; the villain appears late; the last choice feels small.
 - **How often:** about 53 of 1,037.
-- **Why:** the player must read and join the pieces; many skip.
+- **Why:** the story stands in papers, and some do not want to read: "I want to play a game and not read a book" (N75). One calls it "an incredibly boring way to tell a story" (N252), one read the first papers and skipped the rest (N592).
 - **Players:** N460 says the last part turned from "holy crap that was spooky" to "eww, why?". N1013: the villain only shows up at the end.
 - **Press:** Adventure Gamers: a lukewarm climax and a backstory "more muddled than cleverly ambiguous"; XGN and Level7 said the ending could be better (Metacritic blurbs).
 - **For a new game:** a short story page that updates itself; the villain must act before the end.
@@ -88,6 +88,7 @@
 
 - **What:** the player can only hide or run.
 - **How often:** about 27 of 1,037 (and far more praise it, see `08-what-players-liked.md`).
+- **Why:** the player passes many things that could serve as a weapon, so fleeing seems "silly" (N71) and the monster loses its interest (N79, translated); hiding as the only answer wears out (N556).
 - **Players:** "The \"all you can do is hide\" shtick gets old after a while" (N556). Some ask why Daniel cannot use a pickaxe or a chair (N71, N79).
 - **For a new game:** more ways to act without weapons: block, lure, shut, put out lights.
 
@@ -137,7 +138,9 @@
 
 | Fault | Source |
 |---|---|
-| Black screen or no start on some Intel graphics; frame drops | N199-N304 (2014-2016) |
+| Black screen on Intel graphics | N199 (2014) |
+| Frame rate falls and the mouse jumps on Windows 10 | N251 (2015) |
+| Other mouse and resolution faults | N261, N266, N272, N284, N304 (2015-2016) |
 | Picture half cut at 1440p, moved into a corner after a resolution change | N491, N990 |
 | Crash and no autosave; soft lock | N593, N589, N629 |
 | Water does not drain in the sewer; crash on entering the Laboratory | N851, N857 |
@@ -164,7 +167,7 @@ Almost no complaint: about 4 of 1,037 mention price, among them one lack of regi
 - Sick from sway and blur (point 5).
 - Stuck in a puzzle or lost (point 3).
 - Crash, no start (point 4).
-- Too scared, liked or not: "Heard a monster / Quit game / Uninstalled" (P270, a positive review).
+- Too scared, liked or not: "Heard a monster / Quit game" (P270, a positive review whose writer then uninstalled it).
 - Keyword count: quit, uninstall or "stopped playing" in about 65 negative and 70 positive reviews.
 
 ## Months with a worse mood

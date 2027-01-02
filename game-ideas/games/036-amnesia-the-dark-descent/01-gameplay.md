@@ -39,14 +39,14 @@ The decisions that come back all the time:
 
 ## 4. Sanity
 
-**What lowers it:** darkness; looking at a monster (within about 35 metres, at least two of five sight lines free); insects within 3 metres; fixed scenes such as a door that flies open or a torture memory (code).
+**What lowers it:** darkness; looking at a monster (within about 35 metres, at least two of five sight lines free); insects within 3 metres; fixed scenes such as a door that flies open or a torture memory (code). **Some rooms drain it as long as one stays inside, even with every light on:** the torture rooms of the Choir and the Transept (W), the rooms full of bodies in the Morgue and the tunnels of Justine (TV Tropes). Lighting the fire under the brass bull in the Choir costs a large piece at once (TV Tropes). W advises not to stay in them for long.
 
 **What it does, step by step (code):**
 
 | State | What the player sees and hears |
 |---|---|
 | while sanity is being lost | a dry crackle: quiet above 75, louder from 75 down to 51, loudest at 50 and below (code); a heart beats, louder and more often the lower the sanity |
-| 65 and below | in certain places random events can start: insects crawl over the *screen*, footsteps behind the player come nearer, voices and whispering; the lower the sanity, the more often (editor wiki, code) |
+| 65 and below | in certain places random events can start: insects crawl over the *screen*, footsteps behind the player come nearer, voices and whispering; the lower the sanity, the more often (editor wiki, code). In the Choir entrance and in the cages of the Transept dead bodies hang that are not there at high sanity (TV Tropes) |
 | low (the limits are settings whose values are not published) | view drags behind the mouse, walls and edges bend in waves, ghost trails, heavy breathing (code) |
 | 0 | Daniel falls down, the picture tilts by 35 degrees, the lantern goes out, he can only crawl for a while; every active monster in the area is called. Then he wakes with some sanity |
 
@@ -114,7 +114,7 @@ Advice that follows: go round a corner, close a door and bar it, get into a ward
 | Name | First met | What it does | How to live |
 |---|---|---|---|
 | **Grunt** (servant, "gatherer") | Refinery; glimpses in the Archives | human shape, hanging jaw, claw on the left arm; patrols and hunts | wardrobe or dark corner, shut and barred doors, lantern off (`038-servant-close-in-lantern-light.jpg`) |
-| **Brute** | Sewer | faceless and "metal-infested", a huge blade for a left forearm, runs faster than Daniel, can kill in one hit (TV Tropes) | run back early and crouch in a dark corner of the room before; a thrown stone draws servants away from the path (W, Sewer); the guides name no wardrobe where it walks |
+| **Brute** | Sewer (after TV Tropes already in the Morgue) | faceless and "metal-infested", a huge blade for a left forearm, runs faster than Daniel, can kill in one hit (TV Tropes) | run back early and crouch in a dark corner of the room before; a thrown stone draws servants away from the path (W, Sewer); the guides name no wardrobe where it walks |
 | **Water monster** (fan name Kaernk, file name water lurker) | Cellar Archives | invisible: only splashes and sounds. Notices the player when his feet are in the water; walks to noises; stops to eat flesh that is thrown | stay on boxes and shelves, throw flesh or books as bait, close doors (`019-flooded-cellar-archives.jpg`). A heavy box thrown on it can kill it (TV Tropes, P499) |
 | **The Shadow** | everywhere | no figure: tremors, roars, red growth that closes doors and stings; hunts Daniel only in fixed scenes | dissolve with acid, go round, run |
 | **Hallucinations** | Archives | a servant that turns to smoke 3 m away | none needed |
@@ -133,7 +133,7 @@ A thrown thing hurts a monster only if the blow is strong enough to count. A pat
 - Things that must fit (cog on a pin, pipe in a wall) snap into place in one second when they come near (editor). This hides the clumsy last centimetre.
 - Bottles break, chairs can be stacked, books and boxes thrown. But books do not burn, curtains cannot be opened, candles are stuck to the table; players notice it (Bit-tech 2010, Worthplaying 2011).
 
-**Moving.** Daniel walks, runs while the key is held, and crouches with a key that toggles; water, wounds, heavy things in the hands and the collapse at zero sanity slow him down (code). A jump goes higher the longer the key is held, up to a limit (code, MaxJumpCount). He can lean left and right round a corner. During a remembered voice (white flash, brown tint) his walking and running get their own lower speed until the voices end, and every monster in the area is reset (code, FlashbackMoveSpeedMul; `049-memory-red-trail-to-the-refinery.jpg`). Two players complain about exactly this slowness (N169, P589).
+**Moving.** Daniel walks, runs while the key is held, and crouches with a key that toggles; water, wounds, heavy things in the hands and the collapse at zero sanity slow him down (code). A jump goes higher the longer the key is held, up to a limit (code, MaxJumpCount). He can lean left and right round a corner. During a remembered voice (white flash, brown tint) his walking and running get their own lower speed until the voices end, and every monster in the area is reset (code, FlashbackMoveSpeedMul; `049-memory-red-trail-to-the-refinery.jpg`). One player minds that this slowness is used so often (P589, translated).
 
 ## 9. Kinds of puzzles
 

@@ -7,7 +7,7 @@ Not for ours: the potion of forgetting, the orb and its rituals, torture as a wa
 ## 1. The world
 
 - **When and where:** 1839, Castle Brennenburg in the woods of Prussia, near the village Altstadt (TV). The hero comes from Mayfair in London.
-- **The orb:** an old stone-like sphere. Whoever wakes one without mastering it is hunted by its guardian.
+- **The orb:** an old stone-like sphere. Whoever wakes one without mastering it is hunted by its guardian. Its power opens ways between worlds. In the last part Daniel needs his own orb, which Alexander left behind broken in six pieces: only a whole orb breaks the barrier before the Inner Sanctum (WP, G, W).
 - **The Shadow:** that guardian. It has no body. It shows as red, fleshy, acid growth, tremors and roars, and it kills everyone the marked person has met (WP, TV).
 - **Vitae:** a substance drawn from people in extreme fear and pain. Alexander says that coating the orb with it can hold the Shadow back. His real goal is to use the filled orb to return to the world he was banished from (WP).
 - **The potion of forgetting:** given to prisoners so that they never get used to their pain. Daniel drinks it himself to forget his guilt. It is made with oil of roses, and rose petals appear when memories return (TV).
@@ -43,10 +43,10 @@ Not for ours: the potion of forgetting, the orb and its rituals, torture as a wa
 | Prison | everyone Daniel asked is dead; he feels guilty; first meeting; Alexander explains that the Shadow is slow but kills all who were near him |
 | Cistern | Daniel admires Alexander; a ritual goes wrong and red growth appears |
 | Morgue | a sickness from the sewer fungi and a vaccine |
-| Nave | Agrippa alive; a note that people had to die to save the writer; how to torture well; Alexander holds Agrippa hostage, is not of this world and does not dare trade him to Weyer |
+| Nave | Agrippa alive: Weyer stole Alexander's earlier orb, and Daniel must find and rebuild his own broken one, because nothing else breaks the barrier before the Inner Sanctum; he also asks for a tonic, which is a free extra task (W, G); a note that people had to die to save the writer; how to torture well; Alexander holds Agrippa hostage, is not of this world and does not dare trade him to Weyer |
 | Choir | notes on the torture tables; a memory in which the player must pick up the dagger |
 | Cells | a prisoner without hope; a guard lost a key in a pipe |
-| Nave and Chancel again | Daniel faints and walks in memory to the houses of the Zimmerman farmers; he killed many to save himself |
+| Nave and Chancel again | once the tonic is brewed, Agrippa says what it is for: to cut off his head alive and throw it into the portal; the orb is joined with tar and the barrier falls; Daniel faints and walks in memory to the houses of the Zimmerman farmers; he killed many to save himself |
 | Inner Sanctum | last diary page: rage at Alexander, who used him |
 
 The order comes from G and W; the exact wording of the papers was not found.
@@ -69,16 +69,16 @@ Three of them show a code after the credits; together they open a bonus file (se
 - **Looks:** never shown; the player sees only his hand with the lantern. **Voice:** Richard Topping.
 - **Personality:** curious and naive, easy to lead; once gentle, then cruel; finally sorry.
 - **Habits:** breathes hard, trembles and whimpers in the dark; mutters when his mind gives way; fears the dark since childhood (TV).
-- **Past (loading screens):** a violent father; a little sister, Hazel, chronically ill, to whom he read books. A fan page says that her fate depends on hidden marks of kind or selfish acts (TV).
+- **Past (loading screens):** a violent father; a little sister, Hazel, chronically ill, to whom he read books. The fan pages disagree about her end: one says that it depends on hidden marks for kind or selfish acts, another that this idea was cut from the game and only the text about her illness is left (TV). The marks are not in the open code we read.
 - **Role:** the player, and the villain of the past.
 - **Memorable because:** the hunted hero turns out to be a torturer, and the player learns it from his own handwriting.
 
 ### Alexander
 - **Who:** Baron of Brennenburg, an old man who is not from this world.
-- **Looks:** appears in person at the end; no picture found. His portraits turn monstrous when sanity is low (TV).
+- **Looks:** heard all through the game, seen only in the last room: an old, bald man with a deeply lined face, white shining eyes and grey-blue skin, unclothed, floating behind blue flames with his arms spread (`100-alexander-in-the-last-room.jpg`, upper part only; G names the blue flame around him). His portraits turn monstrous when sanity is low (TV). Two players write about it, one let down (N705), one joking (P218); so the sight is not frightening to all. **Not for ours.**
 - **Voice:** Sam Mowry, praised as a sinister Prussian baron (Destructoid).
 - **Personality:** calm, polite, patient; uses people as tools; yet in private he longs for home and someone there.
-- **Lines:** "I'm just like you, Daniel. A prisoner of circumstance. Trapped in a world I no longer recognise." Daniel asks whether the stored water is "for drinking", Alexander answers "Well, that too."
+- **Lines:** "I'm just like you, Daniel. A prisoner of circumstance." Daniel asks whether the stored water is "for drinking", Alexander answers "Well, that too."
 - **Role:** teacher, host and enemy; present almost only as voice and writing.
 
 ### Heinrich Cornelius Agrippa
@@ -86,7 +86,7 @@ Three of them show a code after the credits; together they open a bonus file (se
 - **Looks:** starved to the bone, almost hairless, dark stains round the mouth, arms bound to a wooden frame in the Nave, a loincloth (`088-agrippa-in-chains.jpg`).
 - **Voice:** Bill Corkey (DualShockers found him "bland and somewhat goofy").
 - **Personality:** friendly and calm after centuries of captivity.
-- **Role:** the only figure who talks to Daniel in the present; gives the last tasks (orb pieces, a tonic, and to carry his head through the portal).
+- **Role:** the only figure who talks to Daniel in the present; explains the orb and gives the last tasks: gather its six pieces; brew the tonic invented by Weyer and give it to him; then saw off his head, which the tonic keeps alive, and throw it into the portal. The first is needed to finish the game, the rest only for his ending.
 - **Memorable because:** a kind voice in the worst place, and a horrible request.
 
 ### Smaller figures
@@ -106,7 +106,7 @@ Three of them show a code after the credits; together they open a bonus file (se
 
 ## 5. Justine (side story)
 
-A woman wakes in a cell without memory. A record on a phonograph, spoken by Justine, says she is the subject of a test; in it the player hears that "they can all be saved, there is always a way". In three rooms she can save a bound man by taking the harder way or leave him to die. Three blinded "Suitors", Justine's former lovers, hunt her. At the end the walls close in and stop; she wakes and praises herself: she is Justine, and built the test to find out whether she still has any pity. The last words change with the number of men saved (Wikipedia; TV Tropes). **Not for ours:** lovers turned victims, hints of abuse, nudity, torture as pleasure.
+It plays in another place and, by the dates in its papers, after 19 March 1858 (GamePretty list). A woman wakes in a cell without memory. A record on a phonograph, spoken by Justine, says she is the subject of a test; in it the player hears that "they can all be saved, there is always a way". In three rooms she can save a bound man by taking the harder way or leave him to die. Three blinded "Suitors", Justine's former lovers, hunt her. At the end the walls close in and stop; she wakes and praises herself: she is Justine, and built the test to find out whether she still has any pity. The last words change with the number of men saved (Wikipedia; TV Tropes). **Not for ours:** lovers turned victims, hints of abuse, nudity, torture as pleasure.
 
 | Person | Who | Source |
 |---|---|---|

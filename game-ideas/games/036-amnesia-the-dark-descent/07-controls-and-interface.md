@@ -48,7 +48,7 @@ The PC code carries this gamepad layout (button names as on an Xbox pad):
 
 ## 3. Menus
 
-**Start window of the PC version** (`058-launcher.jpg`): the title art with a red rose, tabs "General", "Graphic options", "Sound options" (video device, quality with a "Detect" button, language), and four buttons: "Remember" (the extra short stories), "Launch game", "Cancel", "Justine" (the side story). Players say the side story is hard to find here (P625, P685).
+**Start window of the PC version** (`058-launcher.jpg`): the title art with a red rose, tabs "General", "Graphic options", "Sound options" (video device, quality with a "Detect" button, language), and four buttons: "Remember" (the extra short stories), "Launch game", "Cancel", "Justine" (the side story). Players say the side story is hard to find: Steam asks at the start whether to run the game or this window, and only this window has the button (P685, P834); another opened it from the game's folder (P625).
 
 **Main menu** (code): Continue (only if a save exists, asks yes or no), Start Game, Load Game (only if a save exists), Custom Story, Options, Change Profile, Exit. "Start Game" opens a window with two buttons, Normal Mode and Hard Mode, each with a short description.
 
@@ -63,7 +63,7 @@ The PC code carries this gamepad layout (button names as on an Xbox pad):
 While playing there is almost nothing:
 
 - a tiny dot in the middle (can be switched off);
-- a hand sign when something can be used; the editor knows the signs grab, push, ignite, pick up, level door and ladder;
+- a hand sign when something can be used; the editor knows the signs grab, push, ignite, pick up, level door and ladder; items also glow faintly when Daniel is near them (fan list, TV Tropes);
 - subtitles for voices, when switched on;
 - a hint now and then at the top edge: the word "HINT" in red and one or two white lines (`006-entrance-hall-with-run-hint.jpg`);
 - developers' commentary as turning yellow gear icons standing in the rooms, when switched on (`057-developers-commentary-icon.jpg`).

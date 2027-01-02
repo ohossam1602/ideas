@@ -14,18 +14,18 @@ The decisions that come back all the time:
 4. Which of the open side areas do I do first?
 5. Do I close the door behind me (safe, but slow) or leave it open (way out)?
 
-**Goal of the whole game:** reach the Inner Sanctum and stop Baron Alexander. **Goals in between** stand in the journal as "mementos", one sentence each, such as "Follow the liquid trail and find its source" (guide W).
+**Goal of the whole game:** reach the Inner Sanctum and stop Baron Alexander. From the Nave, the fourth hall, on it has a second half: a barrier closes the Inner Sanctum, and only an orb rebuilt from six pieces takes it down (Agrippa says so in the Nave; Wikipedia, guides W and G). **Goals in between** stand in the journal as "mementos", one sentence each, such as "Follow the liquid trail and find its source" (guide W).
 
 ## 2. The four supplies
 
 | Supply | Scale | What refills it | Rule |
 |---|---|---|---|
 | Health | 0-100 | laudanum +25 (**not for ours**: an opium drug); comes back slowly by itself up to a limit | shown only in the inventory as a heart that changes colour |
-| Sanity | 0-100 | standing in light (slowly, up to a limit), lighting a lamp (small gift), solving a puzzle (large gift) | shown only in the inventory as a brain, plus words such as "Crystal clear", a headache, shaking hands |
+| Sanity | 0-100 | standing in light (slowly, up to a limit), lighting a lamp (small gift), solving a puzzle (large gift), and a hidden safety net when it stays very low (section 4) | shown only in the inventory as a brain, plus words such as "Crystal clear", a headache, shaking hands |
 | Lantern oil | 0-100 | oil flask +25, oil barrels, some furnaces and chests | the lantern burns at a fixed speed and gets dimmer when the oil is low |
 | Tinderboxes | number, no upper limit | found in drawers, shelves, chests | one box lights one candle, torch or lamp for ever; cannot be used twice |
 
-(code and editor.) An oil barrel fills the lantern so that lantern and flasks together make 100; if the player already has more, it gives only 10 (editor). So the barrel helps the poor and not the hoarder.
+(code and editor.) **How long a full lantern burns: not found.** The speed is a setting whose value is not published, and no walkthrough gives a time. One player speaks of five to ten minutes of fuel left, without saying how much oil that was (N34). An oil barrel fills the lantern so that lantern and flasks together make 100; if the player already has more, it gives only 10 (editor). So the barrel helps the poor and not the hoarder.
 
 ## 3. Light and darkness
 
@@ -50,6 +50,8 @@ The decisions that come back all the time:
 | low (the limits are settings whose values are not published) | view drags behind the mouse, walls and edges bend in waves, ghost trails, heavy breathing (code) |
 | 0 | Daniel falls down, the picture tilts by 35 degrees, the lantern goes out, he can only crawl for a while; every active monster in the area is called. Then he wakes with some sanity |
 
+**The safety net.** If sanity stays below a low limit for a set time, the game quietly puts it back up to a set amount. The clock runs backwards while sanity is above the limit, so short dips do not count (code, `cLuxPlayerSanity::Update`; the settings are called SanityLowLimit, SanityLowLimitMaxTime and SanityLowNewSanityAmount, their values are not published). Grip names the reason: the studio wanted to cut down frustration "if the player had been insane for too long" (The Escapist, 2011). Nothing tells the player. So nobody who runs out of light is stuck with a broken view for ever. No review read mentions it.
+
 **What it does not do:** the hint that monsters find you more easily when you are mad (our wording) is not true. There is no such rule in the code apart from the collapse at zero, and Grip has said in an interview that the hint is there to make players nervous (TV Tropes, trivia page). He also says that the whole game can be finished with sanity at zero (Game Developer, 2014).
 
 **Reward sizes when a puzzle is solved (editor):**
@@ -67,6 +69,7 @@ A blue flash and a deep breath come with it. Fans name that breath the most welc
 
 ## 5. Health, death and saving
 
+- A monster's blow costs a random amount between a lowest and a highest value set for that monster (code). The editor's standard is 10 to 20 of the 100 health points; the values of the real monsters are not published. Wikipedia writes that he bears few attacks before he dies; players speak of one or two blows (P371, P464), two (N215) or several from a Grunt (P291). A Brute sometimes kills with one, sometimes not (TV Tropes).
 - Damage comes from monsters, falls (three steps), hot steam in the Cistern, and red growth: it stings at random moments every 2 to 5 seconds, so a quick run through can be free (editor).
 - Hurt means grain over the picture, panting and slower steps (code).
 - **Death, normal mode:** the picture tips over, a line of advice appears ("Tread carefully", "Stay out of the water"), and Daniel wakes at the last check point in the same area with everything done so far, health 50 and sanity at least 40 (code). Lamp oil is not topped up: the lines of code that would do this are switched off.
@@ -93,11 +96,16 @@ These are rules for the walking servants, called Grunt and Brute in the files (c
 2. **Investigate:** walks to a noise, looks round, gives up with a sound.
 3. **Alert:** it has seen something and walks faster towards the player, while a hidden "terror" value fills up. These are seconds of mercy. It begins to hunt at once when it is nearer than about 3.5 m; else only when the terror value is full and the player has got more than 10 m away, keeps moving towards it, or has shut a door between them.
 4. **Hunt:** runs at 3 m per second (walking is 1), calls others near it, breaks doors with 5 to 10 blows.
-5. **Hit:** two claw blows or one leap. After a hit it slows down for 2 to 4.5 seconds, so that the player can get away once.
+5. **Attack:** from within about 2 m it swings a claw (one of two movements, chosen by chance); from 2 to 4 m it lunges forward. Each of these is one blow with random damage (section 5), not a count of blows until death. After a hit it slows down for 2 to 4.5 seconds, so that the player can get away once.
 6. **Search:** about 45 seconds, 4 to 12 m round the last known place.
 7. **Leaving:** at the end of its route it disappears as soon as it is out of sight and more than 10 m away.
 
-Advice that follows: go round a corner, close a door, crouch in the dark, lantern off, do not move, face the wall.
+**Two things the player can build on** (both are real rules, not tricks):
+
+- **Shut and bar doors.** A closed door stops a servant until it is broken, standard 5 to 10 blows. Crates, chairs or barrels pushed against it hold the monster up longer: it has to break the door and knock the things over (Wikipedia). Players do it and praise it (P269, P442, P854, P881); nothing holds for ever. In the second water chase shutting every door is the main tool (W).
+- **Hide in a wardrobe or cupboard.** Get in, pull both doors shut, turn round, crouch and keep still until the steps or the door are heard leaving (W, Guest Room). The game gives its own hint about cupboards when it matters for the first time (TV Tropes). Guide G advises leaving one door of a wardrobe open in every room one searches, and the doors of possible hiding rooms too. The two guides name wardrobes as hiding places in the Archives, the Refinery and the Guest Room. For everything below they name none, only dark corners, the space behind crates or a stair railing, and hanging carcasses. About 52 reviews name closets or cupboards, most of them as the hiding place (keyword hits, 13 negative, 39 positive); one player needed a wardrobe only once in the whole game (N428).
+
+Advice that follows: go round a corner, close a door and bar it, get into a wardrobe or crouch in the dark, lantern off, do not move, face the wall.
 
 **Weak points players use:** a big box held before the face hides the player; monsters get stuck at furniture; they search only where the player vanished (reviews P355, P399, P530).
 
@@ -105,15 +113,15 @@ Advice that follows: go round a corner, close a door, crouch in the dark, lanter
 
 | Name | First met | What it does | How to live |
 |---|---|---|---|
-| **Grunt** (servant, "gatherer") | Refinery; glimpses in the Archives | human shape, hanging jaw, claw on the left arm; patrols and hunts | hide, doors, darkness (`038-servant-close-in-lantern-light.jpg`) |
-| **Brute** | Sewer | faceless and "metal-infested", a huge blade for a left forearm, runs faster than Daniel, can kill in one hit (TV Tropes) | avoid, run early |
-| **Water monster** (fan name Kaernk, file name water lurker) | Cellar Archives | invisible: only splashes and sounds. Notices the player when his feet are in the water; walks to noises; stops to eat flesh that is thrown | stay on boxes and shelves, throw flesh as bait, close doors (`019-flooded-cellar-archives.jpg`) |
+| **Grunt** (servant, "gatherer") | Refinery; glimpses in the Archives | human shape, hanging jaw, claw on the left arm; patrols and hunts | wardrobe or dark corner, shut and barred doors, lantern off (`038-servant-close-in-lantern-light.jpg`) |
+| **Brute** | Sewer | faceless and "metal-infested", a huge blade for a left forearm, runs faster than Daniel, can kill in one hit (TV Tropes) | run back early and crouch in a dark corner of the room before; a thrown stone draws servants away from the path (W, Sewer); the guides name no wardrobe where it walks |
+| **Water monster** (fan name Kaernk, file name water lurker) | Cellar Archives | invisible: only splashes and sounds. Notices the player when his feet are in the water; walks to noises; stops to eat flesh that is thrown | stay on boxes and shelves, throw flesh or books as bait, close doors (`019-flooded-cellar-archives.jpg`). A heavy box thrown on it can kill it (TV Tropes, P499) |
 | **The Shadow** | everywhere | no figure: tremors, roars, red growth that closes doors and stings; hunts Daniel only in fixed scenes | dissolve with acid, go round, run |
 | **Hallucinations** | Archives | a servant that turns to smoke 3 m away | none needed |
 | **Insects** | dark corners | harmless, cost sanity | walk on |
 | **Suitors** (only Justine) | Justine | three blinded, twisted men who hear: Alois, Basile, Malo | stand still, close doors, throw things |
 
-A thrown thing hurts a monster only if the blow is strong enough to count. A patrolling or idle one takes the full damage, one that has noticed or hunts the player takes a fifth (code). A few players killed one with many boxes; that was not planned (TV Tropes).
+A thrown thing hurts a monster only if the blow is strong enough to count. A patrolling or idle one takes the full damage, one that has noticed or hunts the player takes a fifth (code). With many quick hits by heavy things a servant can even be killed, because it heals between them; it has no death movement, so this was hardly planned (TV Tropes).
 
 **How often?** Rarely. The studio's rule was "just a few monsters and each encounter has a story to tell" (Den of Geek, 2018). No monster actually attacks until about a third of the way in (fan list on TV Tropes). Most of them are placed for one moment: the player takes the key object, the monster appears.
 
@@ -125,23 +133,26 @@ A thrown thing hurts a monster only if the blow is strong enough to count. A pat
 - Things that must fit (cog on a pin, pipe in a wall) snap into place in one second when they come near (editor). This hides the clumsy last centimetre.
 - Bottles break, chairs can be stacked, books and boxes thrown. But books do not burn, curtains cannot be opened, candles are stuck to the table; players notice it (Bit-tech 2010, Worthplaying 2011).
 
+**Moving.** Daniel walks, runs while the key is held, and crouches with a key that toggles; water, wounds, heavy things in the hands and the collapse at zero sanity slow him down (code). A jump goes higher the longer the key is held, up to a limit (code, MaxJumpCount). He can lean left and right round a corner. During a remembered voice (white flash, brown tint) his walking and running get their own lower speed until the voices end, and every monster in the area is reset (code, FlashbackMoveSpeedMul; `049-memory-red-trail-to-the-refinery.jpg`). Two players complain about exactly this slowness (N169, P589).
+
 ## 9. Kinds of puzzles
 
 | Kind | Example | What the player understands |
 |---|---|---|
 | Collect and mix | four chemicals for acid; two liquids for an explosive | read a note, find parts, use the machine |
 | Repair | elevator: three rods, coal, cogs, levers | one big goal made of small ones |
-| Set in balance | six levers above and below: each row must add up to 8 | a note gives the rule |
+| Set in balance | six levers with a number above and one below each: what is pushed up and what is pulled down must each add up to 8 | a note gives the rule |
+| Copy the twin | set three weights at the same unequal heights as in the room opposite | look first, then turn until it clicks |
 | Physical | jam a water wheel with a pipe, pull down a bridge with a stone | the world behaves like the real one |
-| Build your own tool | needle + copper tube + drill = syringe | combine things in the inventory |
+| Build your own tool | three parts make a hand drill; hammer + chipper; copper tube + hollow needle = syringe (the drill only makes the hole for it) | combine things in the inventory |
 | Way over water | jump from box to box, bait | think under pressure |
 | Fetch and assemble | six pieces of the orb in six torture rooms | courage as price |
 
-**Several answers are allowed.** The collapsed laboratory stair can be climbed with loose planks, barrels or a box. The key in the cell pipe comes out with water or with an iron bar. The bridge falls by a stone or a jump. The cell has two ways out (guides W and G). This is one reason why players praised the puzzles.
+**Several answers are allowed.** The collapsed laboratory stair can be climbed with loose planks, barrels or a box. The key in the cell pipe comes out with water or with an iron bar. The jammed bridge over the Cistern falls by a stone or a jump. The cell has two ways out, the key in its pipe too (guides W and G). All answers stand in `02-content.md`. This is one reason why players praised the puzzles.
 
 **Finished puzzles heal.** Solving gives sanity, so progress is the best medicine.
 
-## 10. Hard Mode (since 28 September 2018)
+## 10. Hard Mode (Xbox 28 September 2018, Windows 2 October, Linux and Mac 9 October)
 
 | Rule | Normal | Hard |
 |---|---|---|
@@ -153,11 +164,11 @@ A thrown thing hurts a monster only if the blow is strong enough to count. A pat
 | Warning music | yes | no |
 | Eyes in the dark | normal | weaker, half as far, slower |
 
-It can only be chosen at the start and not changed later (Frictional, 21 Sep 2018).
+It can only be chosen at the start and not changed later (Frictional, 21 Sep 2018). The achievement Illuminatus, every tinderbox, cannot be earned in it, because fewer boxes lie about (Steam news, 9 October 2018). A Machine for Pigs and Justine do not have the mode.
 
 ## 11. Winning, losing, endings
 
-There is no way to lose for good in normal mode. The end has four forms: Alexander escapes and Daniel dies; Daniel topples three pillars and walks out free; Daniel throws Agrippa's head into the portal; or he waits in his cell for minutes and is taken by the Shadow. Details in `05-story-and-characters.md`.
+There is no way to lose for good in normal mode. The end has four forms: Alexander escapes and Daniel dies; Daniel topples three pillars and walks out free; Daniel throws Agrippa's head, which he has cut off and kept alive with a tonic, into the portal; or he waits in his cell for minutes and is taken by the Shadow. Details in `05-story-and-characters.md`.
 
 ## 12. The first 15 minutes, step by step
 
@@ -169,7 +180,7 @@ Order from two walkthroughs (Cyberly, GamesRadar); the minutes are a guess.
 | 1-2 | Rainy Hall | he wakes; thunder, rose petals, a pink trail; first memento: follow the trail | journal, goal without an arrow |
 | 2-3 | room beside him | a door that must be pulled by hand; table with candle and first tinderbox; a chair | grabbing, turning things |
 | 3-4 | hall of armour | helmets come off, a gate stays shut; wind throws a door open | things are real, the house acts by itself |
-| 4-6 | lit room | bottles break; three more tinderboxes in cupboards | search everything |
+| 4-6 | lit room | bottles break; three more tinderboxes, in cupboards and on a table | search everything |
 | 6-7 | corridor upstairs | a roar, the ground shakes, Daniel falls | something big is here |
 | 7-8 | small black side room | one tinderbox at the far end, crackling, view gets worse | darkness costs sanity, greed costs too |
 | 8-9 | next room | the lights go out while the player is inside | light is not safe for ever |

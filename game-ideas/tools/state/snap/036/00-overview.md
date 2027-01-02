@@ -41,7 +41,14 @@ The lead's information (name, Steam number 57300) is right.
 | Steam players | 95% positive: 34,169 good, 1,966 bad | 2026-12-25 |
 | Metacritic PC | critics 85 (44 reviews), players 8.5 (1,903) | 2026-12-25 |
 | Metacritic Collection on PS4 | critics 78 (27), players 7.5 (135) | 2026-12-25 |
-| GameCritics 10/10, Game Informer 9.25, Destructoid 9, PC Gamer UK 88%, GameSpot 8.5, IGN 8.5, Eurogamer 8, Gamereactor 8, Joystiq 4/5, MeriStation 6 | | 2010-2011 |
+| GameCritics | 10/10 (its own page; 100 at Metacritic) | January 2011 |
+| Game Informer | 9.25/10 (its own page) | 8 September 2010 |
+| Destructoid, PALGN | 9/10 each (Wikipedia) | 2010 |
+| PC Gamer UK | 88% (Wikipedia) | 2010 |
+| GameSpot, IGN | 8.5/10 each (Wikipedia) | 2010 |
+| Eurogamer; Gamereactor | 8/10 each (Wikipedia; its own page) | 2010 |
+| Joystiq | 4/5 (Wikipedia) | 2010 |
+| MeriStation (Spain) | 6/10, the lowest found (Wikipedia) | 7 September 2010 |
 
 Prizes: Independent Games Festival 2011, Excellence in Audio, Technical Excellence and the Direct2Drive Vision Award of 10,000 USD (Wikipedia).
 
@@ -61,7 +68,7 @@ Prizes: Independent Games Festival 2011, Excellence in Audio, Technical Excellen
 - **A rule book that lies on purpose.** Hints say that looking at monsters or being half mad brings them nearer. The code has no such rule; players scare themselves (see `01-gameplay.md`).
 - **A guilty hero.** The monster hunt turns into the question what the player's own figure has done.
 - **An open box of tools.** The level editor came with the game; ModDB listed 1,092 player-made projects on 2026-12-25.
-- **It was made to be watched.** Reaction videos after 2010 made it famous without paid advertising (Frictional, Jan and Sep 2011).
+- **It became famous by being watched.** Players filmed their own fright and put it on YouTube. The studio had not planned this, but wrote that these videos gave it a great deal of free publicity (Frictional, Jan and Sep 2011).
 
 ## The three loops
 
@@ -69,7 +76,7 @@ Prizes: Independent Games Festival 2011, Excellence in Audio, Technical Excellen
 
 **Ten minutes:** a note in the journal names an obstacle; three to six rooms hold the missing parts, a diary page and a remembered voice; taking the important part often wakes a monster; hide or run; put the parts into the machine; a blue flash heals the mind, the game saves, the way is open.
 
-**Whole game:** four quiet halls (Entrance Hall, Back Hall, Cistern Entrance, Nave) one below the other. Each has one great blockade that needs two to four side areas. On every return the hall has changed: more red growth, less light. After the fourth hall comes the Inner Sanctum with one decision and four possible endings.
+**Whole game:** four quiet halls (Entrance Hall, Back Hall, Cistern Entrance, Nave) one below the other. Each has one great blockade that needs two to four side areas. On every return the hall has changed: more red growth, less light. In the fourth hall the goal changes: a barrier closes the Inner Sanctum, and only an orb takes it down, so its six pieces have to be found and joined with tar. Then comes the Inner Sanctum with one decision and four possible endings.
 
 ## Side story and later parts
 
@@ -77,7 +84,7 @@ Prizes: Independent Games Festival 2011, Excellence in Audio, Technical Excellen
 |---|---|
 | **Justine** (free; Steam 12 April 2011, everybody 17 May 2011) | another heroine and place, 30 minutes to 2 hours, three test rooms, three blind enemies, no saving: death closes the game. Hidden behind a button in the start window |
 | **Remember** (May 2011) | five short stories as a document in the game folder |
-| **Hard Mode** (28 September 2018, Xbox and PC) | no autosave, saving costs 4 tinderboxes, no sanity left means death, stronger monsters, fewer supplies, no warning music |
+| **Hard Mode** (Xbox 28 September 2018 with the Collection, Windows 2 October, Linux and Mac 9 October; Steam news) | no autosave, saving costs 4 tinderboxes, no sanity left means death, stronger monsters, fewer supplies, no warning music |
 | **A Machine for Pigs** (10 September 2013, by The Chinese Room) | London 1899; no inventory, no oil, no sanity; more story, less fear; Metacritic PC 72 |
 | **Rebirth** (20 October 2020) | Algeria 1937, matches, fear instead of sanity, no reload after being caught; Metacritic PC 80 |
 | **The Bunker** (6 June 2023) | First World War, one monster that is always there, a generator as a clock, a revolver, random places for things; Metacritic PC 77 |

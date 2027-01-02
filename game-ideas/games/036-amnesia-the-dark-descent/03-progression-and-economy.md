@@ -55,16 +55,16 @@ There are no levels, points, skills, upgrades or money. Progress is: new areas, 
 
 ## 3. The resource economy
 
-Supplies along one full route of guide W, counted by us and counted again on 2027-01-02 (116 tinderboxes, 23 oil flasks and 7 barrels, 14 laudanum), and all tinderboxes on the maps (151, from a full list, GamePretty, 2021):
+Supplies along one full route of guide W, counted by us and counted again on 2027-01-02 (118 tinderboxes, 23 oil flasks and 7 barrels, 14 laudanum), and all tinderboxes on the maps (151, from a full list, GamePretty, 2021):
 
 | Part | Tinderboxes on the route | Tinderboxes in all | Oil (flasks + barrels) | Laudanum |
 |---|---|---|---|---|
 | 1: halls, laboratory, cellar, refinery | 30 | 45 | 10 | 2 |
-| 2: water, Back Hall, Study, Storage, Machine Room | 33 | 40 | 5 | 3 |
+| 2: water, Back Hall, Study, Storage, Machine Room | 34 | 40 | 5 | 3 |
 | 3: prison, water works, morgue, sewer | 26 | 27 | 11 | 6 |
-| 4: Nave, Choir, Transept, Cells, Sanctum | 27 | 39 | 4 | 3 |
+| 4: Nave, Choir, Transept, Cells, Sanctum | 28 | 39 | 4 | 3 |
 
-The route misses 35 of the 151, the number a player also gives for the achievement (P723). The totals per part come from the list's running count. It does not say where two of its boxes lie; they are in the chest of the Back Hall (guide G, and a player's own count under the Steam map guide).
+The route misses 33 of the 151, the number a player also gives for the achievement (P723). The totals per part come from the list's running count. It does not say where two of its boxes lie; they are in the chest of the Back Hall (guide G, and a player's own count under the Steam map guide).
 
 **Rules that keep it fair**
 
