@@ -255,3 +255,5 @@ Facts: P904 did not see the "levels" button so played twice; P892 (zh) bug: afte
 - The network settings here refuse every outside website, so nothing new could be opened; checks and repairs rest on `_work`.
 - Not found in the saved material: how many eggs of the Chicken Barn are needed; which levels N242 and N577 mean; which setting N715 and P513 changed; the buttons on Xbox, Apple TV and Steam Deck; a picture of the options menu.
 - The other shares in `08` and `09` that are not named there as recounted are still hand tallies and may also be somewhat high.
+
+Final state 2027-01-02: third check (checks/062-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.

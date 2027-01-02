@@ -99,7 +99,7 @@ Only 8% of all Steam reviews are negative (967 of 12,445). The points below expl
 **What exactly:** after two calm hours a fight with beams, falling blocks and bombs, with a mouse that lags.
 **How often:** about 25 negative reviews, but among the angriest; it also returns in positive ones (P511, P775). For one player the fight was "not fun for my older arthritic hands" (P421).
 **The reason behind it:** the only place with a health bar breaks the promise of calm; only small bombs help, and sometimes only large ones fall (P173, P755, N347); four blocks can wall you in (N922).
-**In their words:** "it's relaxing and fun and cute and then suddenly at the end it's stressful and frustrating" (N455). "A fun game became a crap game because they decided to basically change it with a Boss" (N601).
+**In their words:** "it's relaxing and fun and cute and then suddenly at the end it's stressful and frustrating" (N455). "A fun game became a crap game because they decided to basically change it with a Boss Battle." (N601).
 **For a new game:** end with the biggest *puzzle* or the biggest thing to swallow. If there must be a fight, offer to skip it after two failed tries.
 
 ### 11. Bugs, stuck levels, saves
@@ -170,6 +170,7 @@ Two Chinese reviews complain that people, animals and boss are nearly all men; o
 |---|---|---|
 | Level does not end though everything is gone | several; after the boss, so that the ending never comes | N609, N899; after the boss: N210, N648, N822, P892 |
 | Hole stays too small for the last thing, nothing left to eat | Chicken Barn (missed eggs); others not named | N100; N242, N577 |
+| An achievement does not come when it should | "Dethroner" (the king's statue); "Quack Enthusiast" came only in the next level, not at the 100th duck | P639, Steam guide 3410208609 |
 | Tall blue bird cannot be swallowed at the end | Riverbed | N907 (could do it only after three new starts); AppUnwrapper, page 1: "Might be a bug?" |
 | Things stuck in the air or in each other | the last level (could not be finished), yards | N373 (Mac); N130, N540 |
 | Needed thing lost or used up | camera on the 405, thrown objects | P765, P684 |

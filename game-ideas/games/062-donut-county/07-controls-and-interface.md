@@ -79,7 +79,7 @@ Automatic, in one file (`AppData\LocalLow\Annapurna Interactive\Donut County\sav
 ## 8. What is clumsy: summary
 
 1. No skip for dialogue.
-2. Mouse delay in the one place where speed counts. Reports on a cure differ: one player found a sensitivity only for the controller (N777), and PCGamingWiki says that the mouse uses the setting of the system; two others changed the sensitivity, without saying where, and then found the fight much easier (N715) or won it (P513, who also thought that the game had become milder). "Control responsiveness" at maximum helped Emily Short in the normal levels (section 2); whether it is the setting these two mean is not known.
+2. Mouse delay in the one place where speed counts. Reports on a cure differ: one player found a sensitivity only for the controller (N777), and PCGamingWiki says that the mouse uses the setting of the system; two others changed the sensitivity, without saying where, and then found the fight much easier (N715) or won it (P513, who also thought that the game had become milder); a third set it to 13,200 and still found the fight unreasonable (N898). "Control responsiveness" at maximum helped Emily Short in the normal levels (section 2); whether it is the setting these two mean is not known.
 3. Pointer visible with a controller.
 4. The level menu is overlooked; no choice of a part within a level.
 5. The volume steps (`06-sound-and-music.md`, section 7).

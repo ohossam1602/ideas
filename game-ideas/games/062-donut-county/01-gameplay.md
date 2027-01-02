@@ -77,7 +77,7 @@ This table is the real rule book of the game. The game never prints any of it.
 | Voluntary challenges | the achievements: 36 eggs, secret soup, no hit in the fight, leave the radio alone |
 | Judgement | About 28% of negative reviews call it too easy or not a puzzle game (`09`, point 3) |
 
-**When it goes wrong in practice:** a thing can be flung out of the stage (P684) or something needed can be used up (P765: camera given back to a raccoon on the balloon), eggs that were needed for growing can be missed (N100), or everything is done and the next scene does not start (`09`, section 20). Then the only way out is to start the level again, including its opening talk (P17).
+**When it goes wrong in practice:** a thing can be flung out of the stage (P684) or something needed can be used up (P765: camera given back to a raccoon on the balloon), eggs that were needed for growing can be missed (N100), or everything is done and the next scene does not start (`09`, section 20). Then the level must be started again, including its opening talk (P17); where only the next scene does not start, closing the game and starting it again helped some (N40, N249, N573, N736).
 
 ## 6. How characters and animals behave
 
@@ -161,7 +161,7 @@ Times are estimates from review statements (levels of 2 to 5 minutes).
 3. **The thing explains itself through a known toy or habit:** the bird nods like a drinking bird, rabbits like carrots, corn over fire is popcorn.
 4. **A wrong try is a joke, not a loss:** unlit firework, soup spat out. Not always the eggs of the Chicken Barn: too many missed ones can close the level (N100).
 5. **The final building is the exam.** It repeats snake, frog, rabbits, fire, water, rocket and catapult in connected rooms; many players call this the best part and ask why it comes so late (N396, P127, P548).
-6. **Weak spots:** some steps are only found by trying (N907: that the bird must drink, that the firework must be lit first; in the Abandoned House N907 needed about ten tries: the fridge shows only as a faint outline after all the candles are eaten, and eating them looks like a mistake; the walkthrough too calls it "counterintuitive"), lab rooms are "obtuse" for some (P593), and nothing tells a stuck player that the level needs a restart.
+6. **Weak spots:** some steps are only found by trying (N907: that the bird must drink, that the lit firework must be swallowed before it can hit the gulls: N907 had lit dozens of them in vain; in the Abandoned House N907 needed about ten tries: the fridge shows only as a faint outline after all the candles are eaten, and eating them looks like a mistake; the walkthrough too calls it "counterintuitive"), lab rooms are "obtuse" for some (P593), and nothing tells a stuck player that the level needs a restart.
 
 ## 12. What creates tension, laughter and satisfaction
 
