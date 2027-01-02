@@ -139,7 +139,7 @@ The first repair (2 January 2027) used only pages already saved here: no web pag
 | Full texts of notes, diaries and loading texts; number of diary pages | Fandom and StrategyWiki refuse; two walkthroughs and a note list do not give them |
 | Floor plans as pictures | they exist in two Steam guides (829150730 for both stories, 824000115 for Justine), but only their text is saved and the pages could not be opened again on 2 January 2027. The layouts in `02` are written from the walkthroughs |
 | Pictures of the main menu, the journal with its lists, a death screen, the Brute, the water monster in action, insects on the screen | not among the 186 pictures found (looked through twice) |
-| How long a full lantern burns | the speed is a setting without a published value; no guide or review gives a time |
+| How long a full lantern burns | the speed is a setting without a published value; no guide gives a time, reviews only impressions (N418 a minute, N428 one or two minutes) |
 | Real damage per blow of each monster, and the sanity limits | the code reads them from files that were not released |
 | What the wooden crank from the Control Room is for | both walkthroughs pick it up, neither says where it is used |
 | Exact player-unit values in the shipped settings files | the settings files are not part of the code release; editor defaults are used and marked "(editor)" |

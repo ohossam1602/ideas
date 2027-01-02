@@ -421,6 +421,7 @@ NEW PICTURES c137-c155: c137 Justine? room with portrait of bearded man, green c
 - Saved half-way with savepart.sh: answered "saved on GitHub".
 
 ## Problems and blockers
+- **State at the end (2027-01-02): done.** Check 1: 18 gaps (16 mended, 2 can't be closed here), check 2: 5 gaps, all mended; check 3: PASS, 6 small rows put in. Checks and repairs worked from the saved pages, because no website opens from this computer. Open: the drawn floor plans of two Steam guides (only their text is saved) and pictures of the main menu, the journal and the death screen; both need a computer that opens web pages.
 - No web page can be opened on this computer, so nothing new was fetched. Wanted and not there: the map pictures of the Steam guides 829150730 (all areas) and 824000115 (Justine). Only their text is saved. Next one who can open pages: fetch the maps and put two or three into images/ (they come from the fan wiki: study only).
 - Not found in any saved picture (186 looked through again): main menu, journal with its lists, death screen, Brute, water monster in action, insects on the screen.
 - Not found in any saved text: use of the wooden crank from the Control Room, burn time of a full lantern, real damage and sanity limits (settings files are not in the code release), track list, full texts of the notes.

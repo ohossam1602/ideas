@@ -151,7 +151,7 @@
 
 ## Updates that made things worse
 
-No patch is widely blamed. Two reports concern Hard Mode (added in 2018): at the Inner Sanctum the sanity cost can kill the player so that the game cannot be finished (N578), and a stuck script made half the monsters fail to appear until the player changed the language (N927). Steam's news shows no fix for either.
+No patch is widely blamed. Three reports concern Hard Mode (added in 2018): in the last part the fixed sanity losses can kill the player (N578 calls it impossible to get past the Inner Sanctum; P910 kept dying in the last section too, but speaks of an odd way to avoid it; others did finish the mode, P131, P598), and a stuck script made half the monsters fail to appear until the player changed the language (N927). Steam's news shows no fix for either.
 
 ## Missing things players ask for
 

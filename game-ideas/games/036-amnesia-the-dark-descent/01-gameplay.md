@@ -25,7 +25,7 @@ The decisions that come back all the time:
 | Lantern oil | 0-100 | oil flask +25, oil barrels, some furnaces and chests | the lantern burns at a fixed speed and gets dimmer when the oil is low |
 | Tinderboxes | number, no upper limit | found in drawers, shelves, chests | one box lights one candle, torch or lamp for ever; cannot be used twice |
 
-(code and editor.) **How long a full lantern burns: not found.** The speed is a setting whose value is not published, and no walkthrough gives a time. One player speaks of five to ten minutes of fuel left, without saying how much oil that was (N34). An oil barrel fills the lantern so that lantern and flasks together make 100; if the player already has more, it gives only 10 (editor). So the barrel helps the poor and not the hoarder.
+(code and editor.) **How long a full lantern burns: no measured time found.** The speed is a setting whose value is not published, and no walkthrough gives a time. Players give only impressions: the oil is gone within a minute (N418) or within one or two (N428); others say merely that it runs out fast (N354, P362, P436). One speaks of five to ten minutes of fuel left, without saying how much oil that was (N34). An oil barrel fills the lantern so that lantern and flasks together make 100; if the player already has more, it gives only 10 (editor). So the barrel helps the poor and not the hoarder.
 
 ## 3. Light and darkness
 
@@ -46,7 +46,7 @@ The decisions that come back all the time:
 | State | What the player sees and hears |
 |---|---|
 | while sanity is being lost | a dry crackle: quiet above 75, louder from 75 down to 51, loudest at 50 and below (code); a heart beats, louder and more often the lower the sanity |
-| 65 and below | in certain places random events can start: insects crawl over the *screen*, footsteps behind the player come nearer, voices and whispering; the lower the sanity, the more often (editor wiki, code). In the Choir entrance and in the cages of the Transept dead bodies hang that are not there at high sanity (TV Tropes) |
+| 65 and below | in certain places random events can start: insects crawl over the *screen*, footsteps behind the player come nearer, voices and whispering; the lower the sanity, the more often (editor wiki, code). In the Choir entrance and in the cages of the Transept dead bodies hang that are not there at high sanity (TV Tropes; at which value they appear is not known) |
 | low (the limits are settings whose values are not published) | view drags behind the mouse, walls and edges bend in waves, ghost trails, heavy breathing (code) |
 | 0 | Daniel falls down, the picture tilts by 35 degrees, the lantern goes out, he can only crawl for a while; every active monster in the area is called. Then he wakes with some sanity |
 
@@ -159,8 +159,8 @@ A thrown thing hurts a monster only if the blow is strong enough to count. A pat
 | Saving | by itself | only by hand, 4 tinderboxes each time |
 | Sanity 0 | collapse | death |
 | Death | wake up near by | last own save or main menu |
-| Monsters | as above | sight x1.15, hearing much finer, search time x2.5, run x1.2, turning x1.35, double damage from blows (code) |
-| Supplies | plenty | fewer; a barrel always gives only 10 |
+| Monsters | as above | sight x1.15, hearing much finer, search time x2.5, run x1.2, turning x1.35, double damage from blows; the running player is twice as loud and is heard a quarter farther away (code). One blow then kills (TV Tropes, P877) |
+| Supplies | plenty | fewer: players say tinderboxes are cut massively (P315, P877), oil too (P315); a barrel always gives only 10 (code). One player writes that at most eight tinderboxes can be carried in this mode (P315); no other source says so |
 | Warning music | yes | no |
 | Eyes in the dark | normal | weaker, half as far, slower |
 
