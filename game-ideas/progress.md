@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 0 waiting, 0 researching, 3 checking, 13 repairing, 52 done, 0 stuck (2027-01-02 00:49)
+**Now:** 0 waiting, 0 researching, 2 checking, 14 repairing, 52 done, 0 stuck (2027-01-02 00:54)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -60,7 +60,7 @@
 | 048 | Pools | games/048-pools | done | af146d3024014819f | 2026-12-26 | Steam 2663530; finished 25.12. 09:53, 1,300 reviews read; check round 1; check 1: 19 gaps; check 1: 19 gaps, all mended; round 2 NOT started yet (kept back for the 50 % pause); check 1: 19 gaps, all mended; check round 2; check 2: 11 gaps (second repair); the advisor wasn't asked, owner's pause; KEPT BACK, nobody works on it yet; second repair done 2026-12-26, last check running; check 3: 5 small gaps, all mended 2026-12-26; taken off the list by the owner 2026-12-26, the finished manual is kept |
 | 049 | Gylt | games/049-gylt | removed | a75c2be56cc637147 | 2026-12-25 | Steam 2206210; finished 25.12. 10:23, 1,184 player reviews and 46 press reviews read; check round 1; check 1: 9 gaps; check 1: 9 gaps, all mended, how-often figures tested; next: check round 2; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 050 | White Shadows | games/050-white-shadows | removed | aa73651db5134c8f9 | 2026-12-25 | Steam 1158890; finished 25.12. 11:11, 1,971 reviews read; check round 1; check 1: 7 gaps; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
-| 051 | Among the Sleep | games/051-among-the-sleep | checking | a7ce5baa00eb025a8 | 2027-01-02 | Steam 250620; finished 25.12. 10:28, 1,899 reviews read; check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 11 gaps, all mended; check round 2 |
+| 051 | Among the Sleep | games/051-among-the-sleep | repairing | a7ce5baa00eb025a8 | 2027-01-02 | Steam 250620; finished 25.12. 10:28, 1,899 reviews read; check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 11 gaps, all mended; check round 2; check 2: 9 gaps; second repair |
 | 052 | Hello Neighbor | games/052-hello-neighbor | repairing | a0a840cff58cfde30 | 2026-12-25 | Steam 521890; finished 25.12. 10:49, 2,089 reviews read; check round 1; check 1: 9 gaps; KEPT BACK, nobody works on it yet |
 | 053 | Hello Neighbor 2 | games/053-hello-neighbor-2 | removed | aab450f22811308c6 | 2026-12-25 | Steam 1321680; finished 25.12. 10:41, 2,087 reviews read; check round 1; check 1: 11 gaps; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 054 | Granny | games/054-granny | removed | a3f38a7d254d77abc | 2026-12-25 | Steam 962400; finished 25.12. 10:02, 1,555 reviews read; check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
