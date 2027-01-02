@@ -111,7 +111,7 @@ What the makers wanted: humour that hides something true (Kotaku, 2012). "Octoda
 ## 6. How the story is told
 
 - Short 3D scenes with voices between levels; most of the text comes while the player is busy, from people nearby. No long text to read, no choices.
-- The game changes its **rules** for the story: before coffee he crawls; without clothes everybody is an enemy; in the tank the difficult body becomes light. The last one is the best idea and the most weakly used (one button).
+- The game changes its **rules** for the story: before coffee he crawls; without clothes everybody is an enemy; in the tank the difficult body becomes light. The last one is the best idea and the most weakly used (one button; our judgement). The makers say so themselves: it "was not the big impactful moment we hoped it would be" (post-mortem, part 3).
 - Two memories cut into the present. One player only understood after the level that the ship was a memory (Steam, 2026): a date or a change of colour would help.
 - Time alone with every member of the family, then all together. A very clean plan for a short game.
 
@@ -132,7 +132,7 @@ Because the story is so simple, people put themselves into it. That is a rare st
 
 ## 8. What critics and players miss
 
-1. The reveal is quick and calm; the family "barely react" (fan wiki). The moment the whole game waits for lasts seconds.
+1. The reveal is quick and calm; the family "barely react" (fan wiki). The moment the whole game waits for lasts seconds. Players feel it too: "a hasty conclusion" (Steam review P180); two French reviews call the end disappointing (translated, N110, P292). Others love it (see `08`, point 3).
 2. Red herrings: the aquarium's money and the biologists' secrets lead nowhere.
 3. We never see his work, the school, friends or neighbours. "How does he function at the office?" asks the most helpful negative review (707 votes).
 4. Half of the story takes place on one day in one building.

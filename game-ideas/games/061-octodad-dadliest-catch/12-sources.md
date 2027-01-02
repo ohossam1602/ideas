@@ -41,7 +41,7 @@ All pages were read on **2026-12-25** (night, US East Coast time) with the share
 | https://www.pcgamingwiki.com/wiki/Octodad:_Dadliest_Catch | settings, files, inputs, system needs |
 | https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/OctoDad , /Characters/Octodad , /Fridge/Octodad | jokes, characters, readings by fans (used with care) |
 | https://www.148apps.com/octodad-dadliest-catch/octodad-dadliest-catch-tips-and-tricks-to-keep-up-the-ruse/ | touch controls |
-| https://steamcommunity.com/sharedfiles/filedetails/?id=3391390233 (Steam guide "All Octodad Achievements & Ties", by a player) | the six ties of the two Shorts, how to get Domino Dynamo, wearing ties |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=3391390233 (Steam guide "All Octodad Achievements & Ties", by a player) | the six ties of the two Shorts, how to get Domino Dynamo and Cod of Duty, wearing ties, the Coral Tie that exists only in the story, the Pi Tie, the B button for lying down |
 
 ## 4. Press reviews
 
@@ -109,11 +109,26 @@ Steam pages `https://store.steampowered.com/app/` 233720, 327890, 265930, 477160
 | Picture rate | limited to 60 (PCGamingWiki), "uncapped" (one player) | both named |
 | Back pay after release | 550,000 dollars (article), 530,000 dollars (poster) | both named |
 | Players who finished the story | 37% (makers' poster, Jan 2015), 36.5% (Steam achievement page, Dec 2026) | both named with their date |
+| Third tie in Silent but Dadly | White Tie in the ladies' room (Gamer Walkthroughs), Pi Tie in the gift shop (Steam guide of Dec 2024) | both named |
+| When Free Play opens | after the story (Cheat Code Central, two reviews), each level after it is completed (PS4 Trophies Gaming) | both named |
+| Name of the middle step of difficulty | Medium (review P438), normal (Kotaku, review P674) | both named |
 | Players with a gamepad | 40% of PC players (poster), 49.3% with the gamepad achievement (Steam) | both named |
 | Student prize 2011 | "winner" of the student showcase, one of eight chosen from 283 (press kit); "we did enter, but we didn't win" (Steam page of the first game) | one of the eight winners of the showcase, not of the main prize |
 | Boxed version at Limited Run | "sixth release" (blog), catalogue numbers 10 and 11 | both named |
 
-## 9. How sure we are
+## 9. Repair of 2 January 2027
+
+The manual was mended after a check. No new page could be opened (the network of the computer used refuses all outside sites); everything added comes from the saved pages, the patch notes, the pictures and the 1,575 saved reviews. Numbers such as N22 or P438 in the text are the numbers of single reviews in our collection (N = not recommended, P = recommended).
+
+Seen only as search result, page not opened (nothing in the manual rests on them; they may settle what is still open):
+
+- a list of ties at https://strategywiki.org/wiki/Octodad:_Dadliest_Catch/Ties (title only): White Tie or Pi Tie
+- a walkthrough with general hints at https://www.trueachievements.com/game/Octodad-Dadliest-Catch/walkthrough/2 (title only): steps of difficulty
+- "Easy Number 1 Dad Achievement or Trophy Guide" at https://www.chaptercheats.com/cheat/pc/123689/octodad-dadliest-catch/hint/126080 (title only)
+- a review at https://www.gamezebo.com/reviews/octodad-dadliest-catch-review/ (title only)
+- a page on unused content at https://new.tcrf.net/Octodad:_Dadliest_Catch (title only)
+
+## 10. How sure we are
 
 - **Sure:** what the shop page, the patch notes, the press kit and the makers' articles say, and what can be seen in the 100 pictures.
 - **Good:** walkthroughs; they agree with the pictures.

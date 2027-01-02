@@ -171,5 +171,6 @@ About 20 reviews were read in full or in large parts. Scores: Metacritic 69 on P
 
 - **Who:** Limited Run Games (looking back in 2026) and Expert Reviews (5 of 5).
 - **What:** Limited Run Games praises the "generous amount of forgiveness and automation" in the controls and a slope of difficulty that is "gradual and forgiving"; Expert Reviews notes that save points are frequent, except in the chases and the long stealth walk.
+- **Reason:** the body slips all the time, so the game stays pleasant only if a slip costs little. That is what players themselves praise (numbers are single positive reviews): "its like a rage game but its pretty forgiving and casual so its fun" (P953); "frequent and fast loading checkpoints" for the times one gets stuck (P522); "a reasonable amount of lock on when picking up objects" (P180); a German player finds every task demanding but the game "always fair" (translated, P6, 88).
 - **Quote:** "You really have to screw up in order to earn a game over" (Limited Run Games, which sold the boxed version, so it is not neutral).
 - **For a new game:** hidden help is not cheating; it is what makes a clumsy hero playable.

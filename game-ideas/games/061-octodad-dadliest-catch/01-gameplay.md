@@ -102,7 +102,7 @@ It is set in the options and decides how fast people become suspicious (Wikipedi
 
 How many seconds or points lie between the steps was not found. Our sources describe them only through suspicion; one Chinese player found even the climb in the World of Kelp really easy on Easy (P464), another still lost the last fight easily there (P389).
 
-**What players think of Easy:** it is a way out when patience ends, but it takes the game's tension away: "Removing all challenge feels like overkill." (Kotaku); P438 says much the same. A third player learned of it only afterwards and was glad, because the challenge made it "much more interesting" (P585).
+**What players think of Easy:** it is a way out when patience ends, but it takes the game's tension away: "Removing all challenge feels like overkill." (Kotaku). The player who names the three steps says much the same (P438). A third one learned of it only afterwards and was glad, because the challenge made it "much more interesting" (P585).
 
 ## 5. How the characters behave
 

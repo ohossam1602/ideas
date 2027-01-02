@@ -388,3 +388,15 @@ STATE 01:32: all research read, 142 candidates seen, writing keep.txt next, then
 - Church level dates [time-travelling churches]: Jul 2011 blockout (1 month), Oct 2011 (4 months), Mar 2012 (9 months, art), Apr 2013 (22 months, people added). Playtest every other week; bouquet-tossing mini-game removed as too confusing; reception hall added for legs, window for throwing; button for partying.
 - steamcommunity.com guides list read 01:35; single guides paused until 02:36: ids 1277162078 (achievements + ties by chapter), 3391390233 (all achievements & ties), 223167164 (tie locations), 282068238 (33 ties), 1653103313 (Number 1/100 Dad).
 (Done since: 00-12 written.)
+
+## Repair after check 1 (2027-01-02)
+
+Done: gaps 1 to 5 of checks/061-1.md, the reason in 08 point 20, all small things. Every cited review was read again (raw.jsonl).
+New facts found while looking: three steps of difficulty (P438, N188, P674); four ties only in the story; B = lie down flat (Steam guide 3391390233); "Auto Mode Switch" setting (patch 25 Apr 2014); model preview in the options (P337); hand pain 4 N + 3 P (N217 was missed before); the one-button swim: N37, N152, P238, P289, neutral P862, Stevivor, makers' own verdict in post-mortem 3.
+Mistakes also mended elsewhere: a two-player split by sides or by choice exists (P471, P514, P66, P622, P698), although P674 asks for it; "many of them with a mouse" was unfounded (5 of 141 name mouse or track pad).
+
+## Problems and blockers
+
+- No outside page can be opened from this computer (network refuses). Left open because of that: exact menu names of the difficulty steps; White Tie or Pi Tie as third tie of Silent but Dadly; how many balls Dolphin Dunks needs; where the machines Cayman Jaw Claw, Fruit Blaster and Drip Dropper stand; whether the swimmer can be steered with the stick; which menu opens the tie list, the Stats and the limb choice; whether the Apple TV remote works; exact order of tasks in the two Shorts.
+- The web search gives titles only. StrategyWiki has a page "Ties" and TrueAchievements a walkthrough that may answer the first two, but both sites refused the tool on 2026-12-25.
+- The Steam guide and the walkthrough disagree on one tie; both are named in 02.

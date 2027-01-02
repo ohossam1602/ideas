@@ -18,11 +18,12 @@ Research date: 2026-12-25. Short source notes stand behind each number; full add
 | Players | 1, or 2 to 4 on one machine who share the arms and legs of ONE Octodad (Steam; Nintendo store) |
 | Age rating | ESRB Everyone 10+ (Fantasy Violence, Alcohol Reference); App Store 9+; a PEGI mark was not confirmed by any opened page |
 | Length | about 2.5 hours for the story, 4 hours with extras, 8 hours for everything (HowLongToBeat figures shown on Deku Deals, 2026-12-25). Many players report about 2 hours |
+| Difficulty | at least three steps: Easy, Medium (also called normal), Hard; see `01-gameplay.md`, section 4 |
 | Languages | English voices; texts in 12 languages on Steam, 8 on Switch and iOS |
 | Size | 3 GB asked for on PC (Steam), 715 MB on Switch (Nintendo store), 289.9 MB on iOS (App Store) |
 | Achievements | 32 on Steam, 29 on Xbox, 20 trophies on PS4 (Steam; Cheat Code Central; PlayStation LifeStyle) |
 | Add-ons | "Octodad Shorts", two extra levels, free since 14 Oct 2014; soundtrack with 36 tracks, 3.99 USD (Steam) |
-| Before it | "Octodad" (free, 31 Oct / 1 Nov 2010), made by 18 students of DePaul University in 4 to 5 months. Free on Steam since 25 Apr 2023 as "Octodad (Student Edition)" |
+| Before it | "Octodad" (free, 31 Oct / 1 Nov 2010), made by 18 students of DePaul University in 4 to 5 months. One of the eight winners of the student showcase at the Independent Games Festival 2011 (press kit). Free on Steam since 25 Apr 2023 as "Octodad (Student Edition)" |
 | After it | The same studio made "Bugsnax" (2020) |
 
 ### Where and when it came out

@@ -72,11 +72,11 @@ Everything here is our own proposal, built on `08-what-players-liked.md` and `09
 
 ### 6. The relax button
 
-**Answers 09-10.** Hold one second: all limbs go soft, slip out of every gap and the hero stands up with a sigh and a comic sound. No gap in any level is narrower than one limb.
+**Answers 09-10.** (For Octodad one guide names a button for lying down flat; see `07`, section 2.) Hold one second: all limbs go soft, slip out of every gap and the hero stands up with a sigh and a comic sound. No gap in any level is narrower than one limb.
 
 ### 7. A new body state in every place
 
-**Answers 09-3.** The hands stay the same, the feeling changes. A list to start from:
+**Answers 09-3, 09-13.** The hands stay the same, the feeling changes. No state takes the limbs away without giving something in return, as the one-button swim does. A list to start from:
 
 | Place | State | What it does |
 |---|---|---|
@@ -119,7 +119,7 @@ Everything here is our own proposal, built on `08-what-players-liked.md` and `09
 
 ### 15. The finale uses everything
 
-**Answers 09-13.** The last order needs each body state once, runs through the known places in fast order, and no part of it can be lost. The reveal is a playable minute without bar and without text (see `05-story-and-characters.md`, lessons).
+**Answers 09-4 (the finale is a chase with loss) and `05`, section 8, point 1 (the reveal is over in seconds).** The last order needs each body state once, runs through the known places in fast order, and no part of it can be lost. The reveal is a playable minute without bar and without text (see `05-story-and-characters.md`, lessons).
 
 ### 16. Sharing the body, near and far
 
@@ -192,7 +192,7 @@ In shared play each player secretly sees a small wish of his limb: *the left foo
 ### 3. The town learns his walk
 
 People imitate what they see. If he slides through the bakery every morning, by the third day the children slide as well, then the postman. In the finale the opponent looks for the one who walks strangely, and everybody does. They have known for a long time.
-**Why:** a reveal one can play, warm and funny at once (08-3, 09-13); it needs only a second set of movements for the crowd. **First test:** ten figures that take over the player's rhythm.
+**Why:** a reveal one can play, warm and funny at once (08-3; `05`, section 8, point 1); it needs only a second set of movements for the crowd. **First test:** ten figures that take over the player's rhythm.
 
 ### 4. Repaired with whatever was there
 

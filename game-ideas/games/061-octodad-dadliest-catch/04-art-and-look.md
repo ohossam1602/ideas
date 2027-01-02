@@ -23,7 +23,7 @@ A 3D cartoon that looks like a toy version of an American family series from the
 
 He changes clothes but never his head: white shirt and black trousers, tuxedo with top hat (`010-aisle-with-tutorial-card.jpg`), captain's coat and cap (`062-ships-bridge-and-map.jpg`), light blue hospital clothes with a stethoscope (`078-hospital-corridor.jpg`), shark costume (`071-shark-costume-and-biologists.jpg`), nothing at all (`058-naked-octopus-on-the-deck.jpg`). The head bag plus moustache is enough to know him in every version, even as a flat drawing (`080-shorts-title-card.jpg`).
 
-The model had at least three stages (`084-three-stages-of-the-3d-model.jpg`): small eyes on stalks and wrinkled skin first, big eyes and smooth skin at the end. In the 2010 game he was brown and wore black (`097-first-game-2010-living-room.jpg`); the step to orange and blue made him a mascot.
+The model had at least three stages (`084-three-stages-of-the-3d-model.jpg`): small eyes on stalks and wrinkled skin first, big eyes and smooth skin at the end (that the stages run from left to right is our guess from the title of the picture, "character progression"). In the 2010 game he was brown and wore black (`097-first-game-2010-living-room.jpg`); the step to orange and blue made him a mascot.
 
 ### The family and the others
 
@@ -77,7 +77,7 @@ Rule behind the table: every place has **two or three quiet colours plus one acc
 
 ## 6. Camera and picture building
 
-- Every room has its own fixed camera positions; the camera slides or cuts when Octodad crosses invisible borders (plan with coloured zones, `091-church-level-plan-march-2012.jpg`). Wide angle, usually a little above head height, looking down the long side of the room.
+- Every room has its own fixed camera positions; the camera slides or cuts when Octodad crosses invisible borders (plan with coloured zones, `091-church-level-plan-march-2012.jpg`; that the red and blue boxes are zones for camera and events is our guess). Wide angle, usually a little above head height, looking down the long side of the room.
 - One strong line leads the eye: carpet to altar, freezer row to deli, escalator to button.
 - For small games it moves to where the hand works: from above at air hockey (`037-air-hockey-against-matt.jpg`), straight on at the globe (`049-kelp-globe-game.jpg`).
 - The goal is kept in the picture for a long time: the soda under the plane (`026-soda-city-tower.jpg`), Tommy in the crown (`054-giant-octopus-playground.jpg`).
@@ -106,7 +106,7 @@ Rule behind the table: every place has **two or three quiet colours plus one acc
 | Fire | many overlapping flat flames, orange light on the walls | last level (`073-running-over-burning-tables.jpg`, `074-scarlet-gives-a-boost.jpg`) |
 | Feathers | a few dozen white flakes | burst pillow in the hospital (`079-pillow-feathers-in-the-hospital.jpg`) |
 | Rays | turning blue and white stripes with a star glint | a tie is found (`017-tie-found-pose.jpg`) |
-| White star glints | small four-pointed stars on some things in the store | not explained in our sources; guess: hint or cold shine (`025-inside-the-frozen-food-row.jpg`) |
+| White star glints | small four-pointed stars on some things in the store | not explained by the makers. In the frozen food row one stands near the pizza that is being looked for (`025-inside-the-frozen-food-row.jpg`), and a Steam guide says that the cereal to fetch has "a glowing effect on it"; so probably a hint at the thing wanted (guess) |
 
 ## 9. How places are built
 
