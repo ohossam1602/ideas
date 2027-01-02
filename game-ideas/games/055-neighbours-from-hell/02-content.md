@@ -397,7 +397,7 @@ Everything Woody can put into his bar. Where it lies in part 1 stands here; for 
 | Mousetrap | chest | 3 | in the letter box: snaps on his hand |
 | Shaving foam | medicine box | 4 | stands in for the whipped cream on the pie: food trick |
 | Hair restorer | medicine box | 4, 6 | in place of the deodorant (4): not told; in the bath water (6): hair grows all over him (`107`) |
-| White bowling ball | sports bag | 5 | swapped for the football that flies in, he kicks it; what follows is not told |
+| White bowling ball | sports bag | 5 | swapped for the football that flies in, he kicks it and breaks his foot (Critical Hit; P261 names the toes) |
 | Mobile phone | living room wall | 5 | rings the house phone at the moment you choose; what follows is not told |
 | Smelly cheese | fridge | 5 | in the pot of his favourite plant, which he then has to clean of it (RC21, on the remaster) |
 | Black shoe polish | chest | 6, 14 | on the towel (6): he rubs his own skin black (P324, P652; the stained towel is in `107`); in the metal polish (14): not told |
@@ -446,7 +446,7 @@ Everything Woody can put into his bar. Where it lies in part 1 stands here; for 
 | Balloon | bedside table | 14 | in the hunting horn; not told |
 | Dog whistle | study drawer | 14 | wakes the dog, and the neighbour runs to it |
 
-Pranks without any item: TV antenna tied in a bow (1, 2), wheels of the stool loosened (7), hose of the fire extinguisher twisted (10), hot iron left on the clothes (11), skipping rope knotted (12), cloth untied from the pipe, taps turned, grinder tampered with (13). Told is only the iron: it burns a black mark into the clothes (P324). Helper: parasol closed (8).
+Pranks without any item: TV antenna tied in a bow (1, 2), wheels of the stool loosened (7), hose of the fire extinguisher twisted (10), hot iron left on the clothes (11), skipping rope knotted (12), cloth untied from the pipe, taps turned, grinder tampered with (13). Told are only two: the bent antenna scrambles the TV picture, he gets angry and has to put it right (WorthPlaying, 28 August 2003), and the iron burns a black mark into the clothes (P324). Helper: parasol closed (8).
 
 Players complain by name about the return of marker and marbles (P169) and of soap, toilet roll, egg and marbles (P370).
 

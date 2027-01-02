@@ -47,7 +47,7 @@ One player puts the pleasure in a sentence: "the house slowly expands, giving mo
 
 **Idea worth keeping:** the new floor is the reward. It is seen before it is entered, because the house stands there cut open.
 
-**Weak spot:** the tools of the last season (whistle, phone) are used in one episode each. They would have carried many more.
+**Weak spot:** the two tools that call him from afar (the phone in episode 5, the whistle in episode 14) are used in one episode each. They would have carried many more.
 
 ## 4. Pace
 

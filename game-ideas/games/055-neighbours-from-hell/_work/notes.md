@@ -404,3 +404,4 @@ Cyberly file re-read completely (lines 100-1070).
 - A clean picture of the parrot without pupils (096 is a photo of a monitor): only the PlayGround.ru article was known as source.
 - Whether the compilation was on sale in November 2016: a price history of Steam app 260750.
 
+- Check 3 (fresh helper, 2 January 2027): PASS, exact corrections put in. The game is done. Not checked online, only against the saved material of December 2026. Still open for want of a page: what about 25 items of part 1 and 3 pranks of part 2 do to him ("not told" in 02), the price history of the compilation, a second source for PEGI 3+.

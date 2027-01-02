@@ -57,7 +57,7 @@ The points are listed with the most important first. Points 1 to 5 rest on large
 ### 7. Short, self-contained episodes
 
 - **What:** one level takes a few minutes, a season an evening; you can stop at any level.
-- **How often:** a handful name it as a plus (P24, P13, P178, P908, RH87). Far more call the whole game short as a complaint (file 09).
+- **How often:** a handful name it as a plus (P24, P13, P908, RH87). Far more call the whole game short as a complaint (file 09).
 - **Why:** low risk to try "one more", no story thread to remember.
 - **Quotes:** "You can play an episode in a few minutes, or the whole game in one go." (P24) "One episode is played in a few minutes, so a nice game for in between." (RH87)
 - **For a new game:** keep levels under ten minutes and give many more of them.
@@ -65,7 +65,7 @@ The points are listed with the most important first. Points 1 to 5 rest on large
 ### 8. Nervous moments: hiding and being caught
 
 - **What:** when the neighbour comes, the music tightens and you run for the wardrobe or the bed; a mistake ends the level.
-- **How often:** about 35 by tally; 45 mention nerves, fear or heartbeat (word search).
+- **How often:** about 35 by tally; a word search for nerves, fear, tension and heartbeat finds about 45, but fewer than half of them mean the player's own nerves; the rest speak of the neighbour's breakdown, of stress relief or of love for the game.
 - **Why:** the calm planning of a puzzle gets a threat attached, so each click has a price.
 - **Quotes:** "My heart beats like mad when the neighbour has caught sight of me and runs at me" (P414, translated; helpful 78) "The thrill of sneaking around, trying not to get caught by the neighbor, kept us on edge the entire time." (RH32)
 - **For a new game:** offer the threat as a dial (relaxed, normal, strict) rather than one fixed cruelty.
