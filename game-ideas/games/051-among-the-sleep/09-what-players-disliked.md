@@ -89,7 +89,7 @@ One thing first: many negative reviews begin with praise. "So why the negative r
 ### 11. Clumsy handling
 
 - **What:** valve and crank turn the wrong way, drawers stick, climbing works only from one spot, small edges stop the child.
-- **How often:** about 29 of 901, plus many of the 45 positive reviews with technical complaints.
+- **How often:** about 40 of 901 (word search in several languages, each hit looked at), plus many of the 45 positive reviews with technical complaints.
 - **Why it hurts:** slow handling is charming when nothing presses and maddening when it fails.
 - **Quotes:** "simply turning a wheel or dragging an object is made into a monumental task" (2017). One Russian player pulled at one drawer for 40 minutes (2015).
 - **For a new game:** big invisible helpers: generous grabbing range, things that snap into place, one-press variant.
@@ -121,7 +121,7 @@ One thing first: many negative reviews begin with praise. "So why the negative r
 ### 15. Pad and keys
 
 - **What:** "full controller support" is named, but the pad must be switched on in the options, prompts are mixed, vibration cannot be turned off; one player of 2015 could not change the movement keys, and throwing has no key until one is set (07, section 1).
-- **How often:** about 18 of 901.
+- **How often:** about 25 of 901 (word search in several languages, each hit looked at).
 - **Why it hurts:** people bought it for their pad on the shop's word ("I bought this game because it had controller support.", 2015); a left-handed player could not move the keys (2015), and a painful wrist cannot bear the vibration (2019).
 - **Quotes:** "Does not have the "full controller support," it claims to." (2017). "there's no way to turn off vibration on the controller" (2019)
 - **For a new game:** recognise the device by itself, show its own symbols, free all keys.

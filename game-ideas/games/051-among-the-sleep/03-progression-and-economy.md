@@ -105,7 +105,7 @@ Reading of the table:
 | no purchases in the game, free add-on, free new edition | 17 to 20 dollars for two to three hours without a reason to replay (about 167 of 901 negative reviews speak of the price, about 252 of the length) |
 | "At 2-3 hours, the length is perfect for this genre too" (player, 2022) | virtual reality support was named on the shop page, then cancelled in September 2015; 21 negative reviews are about this |
 | film comparison: "one movie ticket ... just as long as one movie" (player, 2019) | on phones the story stops at a pay wall; a 13-year-old calls it "pretty unfair" (App Store, July 2026) |
-| often on sale | full controller support is named; about 18 of 901 negative reviews complain about pad and keys |
+| often on sale | full controller support is named; about 25 of 901 negative reviews complain about pad and keys |
 
 ## 9. What this means for a new game
 

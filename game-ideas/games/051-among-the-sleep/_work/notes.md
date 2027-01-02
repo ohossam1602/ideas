@@ -401,3 +401,5 @@ TOTALS negative: 901 read (N1-N901).
 - Every outside website is refused on this computer, so nothing new could be opened; all corrections rest on the saved material.
 - Not found in it: what lights the dark rooms of the Prologue (no Teddy there), what the toys of the Prologue say, the console's commands apart from `fov` (one review speaks of a code for floating through walls and doesn't name it), the full list of stretch goals, where the player of 2014 read the 32.8 %.
 - The names of the Prologue dolls, the content of the museum chest and the number of pyjamas stay open (12, section 10).
+
+Final state 2027-01-02: third check (checks/051-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.
