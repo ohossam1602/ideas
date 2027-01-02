@@ -142,7 +142,7 @@ You lose your tools when you are caught (N76, N86). They drop into a box that th
 
 There is no easy, normal or hard. The host mixes it from: number of guards, number of paintings, clock, needed likeness, easy or hard cutting, outlines of friends, information about tools. "The game can be as easy or as difficult as you'd like with the different settings available." (P13)
 
-More reviews find the thief's side too hard than too easy: seven say so (N34, N52, N76, N82, N86, P8, P60), two complain of the opposite (N9, P77). A thief must know seven steps and a building without a map, the guard one thing. Steam's achievement shares don't settle the question, because friends share the steps and only the one who does a step is counted (`03-progression-and-economy.md`).
+More reviews find the thief's side too hard than too easy: seven say so (N34, N52, N76, N82, N86, P8, P60), three find the opposite (N9, P77, and P25, who asks for a "Security role buff"). A thief must know seven steps and a building without a map, the guard one thing. Steam's achievement shares don't settle the question, because friends share the steps and only the one who does a step is counted (`03-progression-and-economy.md`).
 
 ## The first 15 minutes, step by step (since 22 December)
 

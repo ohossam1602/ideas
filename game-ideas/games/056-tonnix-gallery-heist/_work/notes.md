@@ -248,3 +248,4 @@ Developer replies to reviews (7 read; names never copied): public lobbies live a
 - Does a jump into the van with the roll also give "Delivery Complete"? Not in the update notes; the achievements page or a newer guide could tell.
 - 17 of the 43 achievement shares of 25 December stand in no saved text (checker, round 2); steamcommunity.com/achievements/5644030 would show today's.
 - One WebSearch on 2 January 2027 about guards and found copies gave only links to other subjects.
+- Check 3 (fresh helper, 2 January 2027): PASS, exact corrections put in. The game is done. Not checked online, only against the saved material of December 2026: prices, review counts, later patches, and 17 of the 43 achievement shares, which stand in no saved text.

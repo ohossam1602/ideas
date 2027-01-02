@@ -179,7 +179,7 @@ Text from Steam. Share of players on 17 December 2026, one day after release (to
 | Fake Art | Paint the first forgery | 8.8% | 13.4% |
 | Collector | Find all three digits yourself | 8.8% | 9.6% |
 | Art Lover | Cut out the first painting | 7% | 12.2% |
-| The Great Swap | Tape your forgery into the frame | 5.8% | 10.3% |
+| The Great Swap | Tape your forgery into the frame of a painting you cut | 5.8% | 10.3% |
 | The Great Escape | Free all friends at once | 5.8% | 10.5% |
 | Parachute | Jump out of an upstairs door to escape | 5% | 11.5% |
 | Too Close | Stay within 2 metres of a guard for 20 seconds | 1.8% | 2.8% |

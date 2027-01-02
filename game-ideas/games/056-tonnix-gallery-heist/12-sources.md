@@ -110,7 +110,7 @@ The numbers (N = negative, P = positive) are those in `_work/reviews/`. All 182 
 | 29 laughing, funny, silly | 08-1 | P1 P3 P5 P9 P11 P12 P13 P14 P19 P21 P24 P35 P38 P40 P41 P42 P43 P45 P48 P50 P51 P55 P58 P59 P62 P69 P79 P81 P82 |
 | 40 friends or a fixed group | 08-2 | P3 P4 P5 P7 P8 P9 P11 P14 P15 P17 P18 P20 P26 P27 P28 P30 P31 P32 P34 P35 P36 P38 P42 P44 P45 P48 P50 P55 P56 P60 P62 P64 P66 P69 P70 P73 P74 P76 P80 P82 |
 | 12 and 12 the idea | 08-3 | P6 P10 P11 P13 P19 P22 P25 P46 P56 P63 P68 P73; N5 N10 N14 N16 N34 N50 N60 N68 N90 N93 N94 N95 |
-| 13 repairs | 08-6 | P2 P12 P15 P17 P19 P22 P27 P30 P33 P62 P69 P72 P76 |
+| 14 repairs | 08-6 | P2 P5 P12 P15 P17 P19 P22 P27 P30 P33 P62 P69 P72 P76 |
 | 9 strangers | 08-7 | P2 P15 P19 P27 P32 P41 P51 P56 P78 |
 
 ## Refused or missing, and what is lacking because of it
