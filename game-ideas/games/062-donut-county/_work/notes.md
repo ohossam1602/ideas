@@ -243,3 +243,7 @@ Facts: P904 did not see the "levels" button so played twice; P892 (zh) bug: afte
 - gm check ok; quotes: only texts seen on screen remain unmatched. Next: advisor, hand in.
 - 10:05: advisor's points mended (edit4.py): catapult shop wording, Mira's inkling, BK holds the tablet until the boss fight, Xbox/Apple TV rows, Nerd, Trash King quote, token colours, pictures 020/036/045/097, 08 counts, source addresses in full.
 - check then asked for US prices: Steam pages read again with ?cc=us, 10 and 03 corrected (edit5.py). check: form complete. quotes: 9 left, all screen texts or the Game Informer line. Manual finished.
+
+### Taken over (2027-01-02)
+- This game was one of those kept for the Claudes without GitHub. It was taken from them at the owner's word of 2027-01-02 ("another game"). On GitHub there was no sign that somebody had already handed in work on it: no result ZIP folder, no branch, no commit after check 1. If one still comes in, compare it with this state first.
+- Work goes on from check round 2, on a Linux computer whose network settings refuse every outside website. So checks and repairs rest on the pages, reviews, Steam texts and pictures saved in `_work`.
