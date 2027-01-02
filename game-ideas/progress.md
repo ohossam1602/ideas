@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 0 waiting, 0 researching, 5 checking, 16 repairing, 47 done, 0 stuck (2027-01-02 00:11)
+**Now:** 0 waiting, 0 researching, 6 checking, 15 repairing, 47 done, 0 stuck (2027-01-02 00:14)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -71,7 +71,7 @@
 | 059 | Goat Simulator | games/059-goat-simulator | repairing | a6629875108f8dbe6 | 2026-12-25 | Steam 265930; finished 25.12. 10:51, 2,079 reviews read; check round 1; check 1: 8 gaps; KEPT BACK, nobody works on it yet |
 | 060 | Squirrel with a Gun | games/060-squirrel-with-a-gun | removed | a7756d3051512af70 | 2026-12-25 | Steam 2067050; finished 25.12. 09:55, 1,544 reviews read; check round 1; check 1: 7 gaps; check 1: 7 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 061 | Octodad: Dadliest Catch | games/061-octodad-dadliest-catch | repairing | a1eaa21809c8133c9 | 2026-12-25 | Steam 224480; finished 25.12. 10:39, 1,575 reviews read; check round 1; check 1: 5 gaps; KEPT BACK, nobody works on it yet |
-| 062 | Donut County | games/062-donut-county | repairing | a27a69cd6cfefce90 | 2027-01-02 | Steam 702670; finished 25.12. 10:05, 1,926 reviews read; check round 1; check 1: 5 gaps; check 1: 5 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 5 gaps, all mended; check round 2; check 2: 5 gaps; second repair |
+| 062 | Donut County | games/062-donut-county | checking | a27a69cd6cfefce90 | 2027-01-02 | Steam 702670; finished 25.12. 10:05, 1,926 reviews read; check round 1; check 1: 5 gaps; check 1: 5 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 5 gaps, all mended; check round 2; check 2: 5 gaps; second repair; check 2: 5 gaps, all mended; check round 3 |
 | 063 | DEEEER Simulator | games/063-deeeer-simulator | removed | a4b70867606c123c4 | 2026-12-25 | Steam 1018800; finished 25.12. 09:59, 1,302 reviews read; check round 1; check 1: 9 gaps; check 1: 9 gaps, all mended, all how-often figures counted anew; next: check round 2; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 064 | I Am Bread | games/064-i-am-bread | removed | a100f179eabb79c9a | 2026-12-25 | Steam 327890; finished 25.12. 10:07, 1,913 reviews read; check round 1; check 1: 13 gaps; NO repairer yet (kept back for the 50 % pause); check 1: 13 gaps; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 065 | I Am Fish | games/065-i-am-fish | removed |  | 2026-12-25 | Steam 1472560; begun in the first run, has a handover; next free place; taken off the list by the owner 2026-12-26 |

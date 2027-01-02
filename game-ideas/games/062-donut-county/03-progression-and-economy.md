@@ -81,7 +81,7 @@ One price, once. No ads and no purchases inside (PCGamingWiki; App Store).
 | View | How often | Words |
 |---|---|---|
 | Too dear for the length | about 40% of 926 negative reviews (52% from August to December 2018, about 32% since December 2024) | "Spend twelve dollars on actual donuts instead." (N25) |
-| Good, but buy it on sale | about 315 of 1,000 positive reviews | the normal advice |
+| Good, but buy it on sale | about 215 of 1,000 positive reviews (word search in several languages, list in `12-sources.md`, section 8: 250 reviews, every hit read in its sentence; counted are those who advise it or say that only the lower price is fair) | the normal advice |
 | Same game, a third of the price on the phone | in at least 7 reviews of the first months, one with 191 helpful votes (N50) | feels like a penalty for owning a PC |
 | Fair, like a cinema ticket | a small group, about 115 positive reviews praise the shortness | "not everything has to be bloated" (P47) |
 | Refund | 123 of the 967 negative reviews carry the refund mark, against 6 of 1,000 positive ones | a two-hour game fits exactly into Steam's return window of two hours |

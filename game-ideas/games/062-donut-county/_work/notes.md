@@ -247,3 +247,11 @@ Facts: P904 did not see the "levels" button so played twice; P892 (zh) bug: afte
 ### Taken over (2027-01-02)
 - This game was one of those kept for the Claudes without GitHub. It was taken from them at the owner's word of 2027-01-02 ("another game"). On GitHub there was no sign that somebody had already handed in work on it: no result ZIP folder, no branch, no commit after check 1. If one still comes in, compare it with this state first.
 - Work goes on from check round 2, on a Linux computer whose network settings refuse every outside website. So checks and repairs rest on the pages, reviews, Steam texts and pictures saved in `_work`.
+
+### Second repair (2027-01-02)
+- All five gaps and the small things of check 2 mended; details in `checks/062-2.md`, section "Repaired". Word lists for the three recounted shares stand in `12-sources.md`, section 8. The tallies above for "short (complaint)" (~370), "buy on sale" (~315) and "music" (~235) are too high: use about 210, 215 and 200.
+
+## Problems and blockers
+- The network settings here refuse every outside website, so nothing new could be opened; checks and repairs rest on `_work`.
+- Not found in the saved material: how many eggs of the Chicken Barn are needed; which levels N242 and N577 mean; which setting N715 and P513 changed; the buttons on Xbox, Apple TV and Steam Deck; a picture of the options menu.
+- The other shares in `08` and `09` that are not named there as recounted are still hand tallies and may also be somewhat high.

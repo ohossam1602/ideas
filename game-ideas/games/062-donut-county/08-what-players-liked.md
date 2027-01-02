@@ -1,6 +1,6 @@
 # Donut County: What players liked
 
-**Basis:** 1,000 positive Steam reviews from 2018 to 2026 in all languages, all read; plus the App Store page and about 40 press reviews. Shares are hand tallies made per portion while reading (`_work/notes.md`), so read them as "about"; a word search on 25 December came within a few points for rows 1, 2, 4 and 6, and for most other rows it only counts mentions (keyword hits, not read). "P123" is the number of a review in our collection, "helpful" the votes it got on Steam. Quotes are players' own words, short; other languages are translated by us.
+**Basis:** 1,000 positive Steam reviews from 2018 to 2026 in all languages, all read; plus the App Store page and about 40 press reviews. Shares are hand tallies made per portion while reading (`_work/notes.md`), so read them as "about"; a word search on 25 December came within a few points for rows 1, 2 and 4, rows 6 and 7 (the share that names shortness as a fault) were counted again on 2 January 2027 by word search with the hits or a sample of them read, lists in `12-sources.md`, section 8, and for most other rows it only counts mentions (keyword hits, not read). "P123" is the number of a review in our collection, "helpful" the votes it got on Steam. Quotes are players' own words, short; other languages are translated by us.
 
 Order: how often a point is named and how much the game stands on it. **1 to 15 are players; section 16 is the press.**
 
@@ -11,8 +11,8 @@ Order: how often a point is named and how much the game stands on it. **1 to 15 
 | 3 | The hole feels good | about 32% (with 5: praise of the mechanic and its twists) |
 | 4 | Calm, nothing can go wrong | about 36% |
 | 5 | A new trick on every level | counted with 3; about 13 say it outright (word search, English and Chinese) |
-| 6 | Music and sounds | about 24% |
-| 7 | Short and complete | about 12% as praise (about 37% name it as a fault) |
+| 6 | Music and sounds | about 20% |
+| 7 | Short and complete | about 12% as praise (about 21% name it as a fault) |
 | 8 | Trashopedia | about 7% (word count) |
 | 9 | Raccoons, BK, the duck | about 14% |
 | 10 | The finale joins all tricks | rare, but by the most thorough writers: 6 English reviews name the last level or finale (word search, hits read), 5 of them to praise it |
@@ -34,7 +34,7 @@ Order: how often a point is named and how much the game stands on it. **1 to 15 
 **What exactly:** short lines in chat language, BK's shameless excuses, Mira's dry answers, jokes about games.
 **Why it works:** the figures talk like friends who tease each other, not like story machines. The opening gives permission to be silly within ten seconds.
 **In their words:** "This amount of comedic timing in a game is nearly unparalleled" (P999). A player recognised his own circle of online friends in it (P755, 18 helpful).
-**For a new game:** two people who like each other and disagree carry more than twenty who only appear. But slang ages: since about 2022 the same lines are called "dated" more and more (see `09`, point 8).
+**For a new game:** two people who like each other and disagree carry more than twenty who only appear. But slang may age (guess): two late reviews call the lines dated (N697, 2024; N882, 2026), and some disliked them from the first week (see `09`, point 8).
 
 ### 3. The hole itself feels good
 
@@ -47,7 +47,7 @@ Order: how often a point is named and how much the game stands on it. **1 to 15 
 
 **What exactly:** no clock, no lives, no score, one hand is enough, soft music.
 **Why it works:** it asks for attention, never for speed. People name it for evenings after work, sad days, sleepless nights (P499, P807, P195).
-**In their words:** "just a buttery soft, relaxing experience!" (P357, 23 helpful). "This game is like a warm bubble..." (P420).
+**In their words:** "just a buttery soft, relaxing experience!" (P357, 23 helpful). "This game is like a warm bubble bath, I love it!" (P420).
 **For a new game:** calm must hold to the end. The loudest complaints in this corner come from the one scene that breaks the promise (`09`, point 10).
 
 ### 5. A new trick on nearly every level

@@ -200,4 +200,13 @@ Refusals were accepted; no other way in was tried.
 - **Two or more sources agree:** title, maker, publisher, dates, prices, 24 levels and their order, 20 achievements, solutions, main story.
 - **One source only:** many jokes and secrets (TV Tropes), art rules (developer), engine version (PCGamingWiki), exact steps in the laboratories (AppUnwrapper).
 - **Our own counting or looking:** shares of opinions in `08` and `09`, colours and layouts in `02` and `04`, total length of the soundtrack.
+
+  Word lists for the counts made again on 2 January 2027 (all 1,000 positive reviews, whole texts, upper and lower case alike; most words are also found inside longer ones, so "short" finds "shorter"; a star stands for any ending):
+
+  | Count | Words searched | Reviews with a hit | Read | Result |
+  |---|---|---|---|---|
+  | Shortness as a fault (08 row 7, 09 point 1) | short, length, longer, last/lasts, hour(s) long, more levels, more content, more of, too quick, too fast, wish there, 短, 流程, 时长, 长度, 時間, ボリューム, коротк*, маловат*, curto/curta, corto/corta, duração, duraci*, kurz*, court*, 짧, 분량, krótk*, krátk*, kısa, kort, breve, lunghe* | 434 | 270 (200 by the checker, 70 by the repairer; 87 and about 33 mean it as a fault) | about 190, and about 20 without these words: about 21% |
+  | Buy it on sale (03 section 6) | sale, discount*, full price, cheap*, on offer, 打折, 折扣, 减价, 降价, 史低, 特价, скидк*, распродаж*, promo*, oferta, desconto, descuento, rebaja, angebot, solde*, sconto, saldi, 세일, 할인, セール, 割引, przecen*, promocj*, indirim | 250 | 250, each hit in its sentence | about 215 |
+  | Praise of music and sound (06 section 6, 08 row 6) | music, sound, soundtrack, OST, tune(s), song, 音乐, 音樂, 音楽, 音效, 配乐, bgm, музык*, саундтр*, звук*, trilha, música, musica, banda sonora, bande-son, BO, musik, musique, 음악, 사운드, サウンド, muzyk*, müzik | 209 | 209, each hit in its sentence | about 195, rounded to 200: 20% |
+
 - **Not found anywhere:** number of things that can be swallowed, number of catalogue entries, official sales, team size in full, a list of keyboard keys beyond those shown in the final flight.

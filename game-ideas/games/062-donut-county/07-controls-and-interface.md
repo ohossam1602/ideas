@@ -7,13 +7,13 @@ The whole game knows two actions: **move the hole** and, from level 10 on, **thr
 | Platform | Move | Throw, go on, choose | Good | Clumsy |
 |---|---|---|---|---|
 | Phone, tablet | drag anywhere on the screen; the finger never has to cover the hole | tap anywhere | "effortless" (Pocket Gamer); probably the best way to play (Multiplayer.it) | the final flight has eight small buttons; two virtual sticks would have been better (KickMyGeek) |
-| PC, Mac with mouse | the hole follows the pointer with a small delay | click | fine for about 98% of the game (N777) | at high speed the hole trails about half a second behind: in the boss fight players are hit while they thought they had dodged (N777, N892) |
+| PC, Mac with mouse | the hole follows the pointer with a small delay | click | fine for about 98% of the game (N777) | at high speed the hole trails about half a second behind: in the boss fight one player failed to attack and was hit because of it (N777); another calls the lag bad in general (N892) |
 | PC with controller | the stick moves the hole itself | one button | the boss falls at the first try (N777); easier than a mouse for a small child (P642) | a mouse pointer stays on the screen (N913); menus made for a mouse (P379); outside the boss fight it feels "worse and less responsive than with mouse controls" (N777) |
 | PlayStation 4 | left stick | cross button ("Press X Button to Deploy Hole", `071-deploy-hole-card-raccoon-lagoon.jpg`) | vibration (PlayStation Store) | |
 | Xbox One | not found (the Xbox store page and the XboxEra and TheXboxHub reviews say nothing about buttons) | not found | | |
 | Apple TV | not found (the App Store page lists Apple TV, tvOS 9.0 or later, and says nothing about remote or game pad) | not found | | |
 | Switch | stick, or touch in the hand (Nintendo UK) | button or tap | both ways in one device | |
-| Steam Deck | stick or touch | button | "absolutely made for this" (P807) | |
+| Steam Deck | not found (reviews and PCGamingWiki do not name the buttons) | not found | "absolutely made for this" (P807); runs well there (P457, P725, P741, P753, P760, P962) | |
 
 Final flight on PS4: left stick moves, right stick turns, extra buttons for up and down, square switches the drone off, cross honks (`084-aftermath-drone-flight-with-credits.jpg`). On PC the screen prints the keys on its buttons: W A S D on the pad for moving, the arrow keys on the pad for turning and for up and down, Ctrl for the horn (`105-airship-of-the-raccoons-drone-keys.jpg`).
 
@@ -26,7 +26,7 @@ Final flight on PS4: left stick moves, right stick turns, extra buttons for up a
 | Main menu, early in the game | Continue, New Game, Options over the live scene (`006-title-menu-on-a-phone.jpg`); whether Continue already shows at the very first start could not be checked |
 | Main menu, after progress | on the left Continue, New Game, Options; on the right Trashopedia, Levels, Credits; between them a scene that changes with the story (`005-main-menu-after-progress-french.jpg`) |
 | Levels | one picture per level, a tumbling BK, a chain of 24 dots, PLAY (`038-level-select-french.jpg`). Several players finished the game without noticing this entry (N800, P904) |
-| Options | separate volume for music and effects in six steps, language, "control responsiveness", sensitivity for controllers only, vibration on or off (Emily Short, PCGamingWiki, N777, N863, P728). No picture found |
+| Options | separate volume for music and effects in six steps, language, "control responsiveness", sensitivity (for controllers only, says N777; reports differ, see section 8), vibration on or off (Emily Short, PCGamingWiki, N777, N863, P728). No picture found |
 | Start settings on PC | hold Shift while the game starts for a window with picture settings (PCGamingWiki); nothing in the game says so |
 
 **Tip that belongs in the default settings:** Emily Short found the hole "a little sluggish" until she turned the responsiveness to maximum. Most players will never look.
@@ -79,7 +79,7 @@ Automatic, in one file (`AppData\LocalLow\Annapurna Interactive\Donut County\sav
 ## 8. What is clumsy: summary
 
 1. No skip for dialogue.
-2. Mouse delay in the one place where speed counts, and no setting for it.
+2. Mouse delay in the one place where speed counts. Reports on a cure differ: one player found a sensitivity only for the controller (N777), and PCGamingWiki says that the mouse uses the setting of the system; two others changed the sensitivity, without saying where, and then found the fight much easier (N715) or won it (P513, who also thought that the game had become milder). "Control responsiveness" at maximum helped Emily Short in the normal levels (section 2); whether it is the setting these two mean is not known.
 3. Pointer visible with a controller.
 4. The level menu is overlooked; no choice of a part within a level.
 5. The volume steps (`06-sound-and-music.md`, section 7).

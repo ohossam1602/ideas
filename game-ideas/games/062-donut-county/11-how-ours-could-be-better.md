@@ -66,7 +66,7 @@ Our hole is not a stolen toy but a shy burrowing animal, and it is asked for hel
 
 ### 8. Nothing can be lost
 
-*Answers 09-11.* A needed thing that leaves the area, burns, or hangs still for ten seconds returns to its place. One button takes back the last bite (the thing flies out again, which is also funny). A fresh start of the area is one press, without any talk. The game saves after every bite. **For the makers:** let a program play every area a thousand times with random movements and report each state that cannot be finished.
+*Answers 09-11.* A needed thing that leaves the area, burns, or hangs still for ten seconds returns to its place. The same goes for food: whatever a stage needs for growing comes again until the hole is wide enough (in Donut County missed eggs can close the Chicken Barn, N100). And the next scene starts because the area is empty, which the game checks every second, not because of one single signal that can be missed (`09`, section 20). One button takes back the last bite (the thing flies out again, which is also funny). A fresh start of the area is one press, without any talk. The game saves after every bite. **For the makers:** let a program play every area a thousand times with random movements and report each state that cannot be finished.
 
 ### 9. A calm, enormous ending
 
@@ -136,7 +136,7 @@ Our hole is not a stolen toy but a shy burrowing animal, and it is asked for hel
 
 ## On PC
 
-- **Mouse without delay.** The hole follows the hand exactly, with an own speed setting for the mouse. In Donut County a player found only one for the controller (N777).
+- **Mouse without delay.** The hole follows the hand exactly, with an own speed setting for the mouse. In Donut County one player found only one for the controller (N777); other reports differ (`07`, section 8).
 - **Mouse, keys, stick, touch screen** can be changed at any moment; all keys can be set; good on Steam Deck, wide screens, Windows, Mac and Linux.
 - **PC players bring puzzle hopes.** Show the cellar rooms and the flags on the first shop pictures and offer them from the first hour.
 - **The yard builder with sharing** (Steam Workshop was asked for by N143) is the cheapest way to more hours.

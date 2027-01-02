@@ -70,7 +70,7 @@ Nothing in the game can be solved *only* by ear: it got 10 of 10 from a deaf rev
 
 | View | Share or number | Words |
 |---|---|---|
-| Praise | about 235 of 1,000 positive reviews, about 24% | "inappropriately cozy music on top of wanton destruction" (P765); "I used to listen to the OST on loop" (P889) |
+| Praise | about 200 of 1,000 positive reviews, about 20% (word search in several languages, list in `12-sources.md`, section 8: 209 reviews, every hit read in its sentence; about 8 do not mean the sound of the game and about 5 do not like it) | "inappropriately cozy music on top of wanton destruction" (P765); "I used to listen to the OST on loop" (P889) |
 | Praise from people who did not like the game | several | "Boneless challenge-less Katamari. OST bangs though" (N641) |
 | Dislike | rare | the level tune is "downright horrible" (P516); some effects get shrill (P7); music in story scenes feels heavy (N518) |
 

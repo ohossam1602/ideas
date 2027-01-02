@@ -1,6 +1,6 @@
 # Donut County: What players disliked
 
-**Basis:** all 926 negative Steam reviews that contain usable text (of 967; the other 41 are a word or a sign), 2018 to 2026, every language, all read. The criticism inside the 1,000 positive reviews was used as a cross-check. Shares are the sums of the tallies made while reading each portion; points 4, 6, 11, 12 and 13 were recounted by word search with the hits read; the others, the period table in section 21 included, are hand tallies. Read them as "about". The numbering is kept because file 11 refers to it, so the order is not strictly by share. "N123" is the number of a review in our collection, "helpful" its votes on Steam. Quotes are short; other languages are translated by us.
+**Basis:** all 926 negative Steam reviews that contain usable text (of 967; the other 41 are a word or a sign), 2018 to 2026, every language, all read. The criticism inside the 1,000 positive reviews was used as a cross-check. Shares are the sums of the tallies made while reading each portion; points 4, 6, 11, 12 and 13, and the share of positive reviews in point 1, were recounted by word search with the hits or a sample of them read; the others, the period table in section 21 included, are hand tallies. Read them as "about". The numbering is kept because file 11 refers to it, so the order is not strictly by share. "N123" is the number of a review in our collection, "helpful" its votes on Steam. Quotes are short; other languages are translated by us.
 
 Only 8% of all Steam reviews are negative (967 of 12,445). The points below explain that small part, and many of them also appear as "but" in happy reviews.
 
@@ -25,7 +25,7 @@ Only 8% of all Steam reviews are negative (967 of 12,445). The points below expl
 ### 1. Too short
 
 **What exactly:** 90 minutes to two and a half hours; levels of two to five minutes.
-**How often:** the most frequent word of all. 62% of the negative reviews from August to December 2018, 38% of those since December 2024. Even among positive reviews about 37% mention it as a fault.
+**How often:** the most frequent word of all. 62% of the negative reviews from August to December 2018, 38% of those since December 2024. Even among positive reviews about 21% mention it as a fault (estimate: 434 of 1,000 have a word for length, 270 of them were read, and a little under half of these mean it as a fault; word list in `12-sources.md`, section 8).
 **The reason behind it:** not the hours alone. The game promises a big idea, starts slowly and stops at the moment people have warmed up.
 **In their words:** "I enjoyed every minute of Donut County. The problem is, there were only 85 of them." (N67). "I thought the end credit scene was the end of the introduction." (N131).
 **For a new game:** plan the length backwards from the last trick: after it is learned the player wants at least a third of the game with it.
@@ -82,9 +82,9 @@ Only 8% of all Steam reviews are negative (967 of 12,445). The points below expl
 
 **What exactly:** "lol", "bro", ironic voices that all sound alike, raccoon jokes, a message that is either too thin or too loud.
 **How often:** about 165 reviews.
-**The reason behind it:** internet slang from the years of the writing (2016 to 2018) grows old (guess, but the complaint does get more frequent with the years); and the game leans on its jokes more than on its play.
+**The reason behind it:** internet slang from the years of the writing (2016 to 2018) may grow old (guess: only N697 and N882 say so; what gets more frequent is dislike of story and humour as a whole, about 8% in 2018 and 25% since December 2024, hand tallies); and the game leans on its jokes more than on its play.
 **In their words:** "a bunch of animals saying 'lol' at each other in bippy-boop-boop text boxes" (N18). "The smugness made my brain melt." (N506).
-**For a new game:** humour from situations and objects lasts longer than humour from slang. Give each person an own way of speaking.
+**For a new game:** humour from situations and objects lasts longer than humour from slang (guess). Give each person an own way of speaking.
 
 ### 9. No reason to play again
 
@@ -98,7 +98,7 @@ Only 8% of all Steam reviews are negative (967 of 12,445). The points below expl
 
 **What exactly:** after two calm hours a fight with beams, falling blocks and bombs, with a mouse that lags.
 **How often:** about 25 negative reviews, but among the angriest; it also returns in positive ones (P511, P775). For one player the fight was "not fun for my older arthritic hands" (P421).
-**The reason behind it:** the only place with a health bar breaks the promise of calm; only small bombs help, and sometimes only large ones fall (P173); four blocks can wall you in (N922).
+**The reason behind it:** the only place with a health bar breaks the promise of calm; only small bombs help, and sometimes only large ones fall (P173, P755, N347); four blocks can wall you in (N922).
 **In their words:** "it's relaxing and fun and cute and then suddenly at the end it's stressful and frustrating" (N455). "A fun game became a crap game because they decided to basically change it with a Boss" (N601).
 **For a new game:** end with the biggest *puzzle* or the biggest thing to swallow. If there must be a fight, offer to skip it after two failed tries.
 
@@ -106,14 +106,15 @@ Only 8% of all Steam reviews are negative (967 of 12,445). The points below expl
 
 **What exactly:** see the table in section 20.
 **How often:** about 30 of the 926 negative reviews (word search with the hits read, plus cases noted while reading) and a few positive ones. Rare, but it costs the whole evening, because a level can only be started again from the title screen with all its talk.
-**The reason behind it:** free physics. A needed thing can be flung away, caught in the air or used up, and the game does not notice.
+**The reason behind it:** free physics, and changes of scene that do not fire. A needed thing can be flung away, caught in the air or used up, and the game does not notice. More often still (about a dozen reviews, section 20), everything is done and the next scene, stage or level does not start; then closing the game and starting it again helps (N40, N249, N573, N736), or the level has to be started again (N706, N711); for N711 it sometimes went on by itself after about five minutes. After the boss a new start did not help N648 and N210. Some never saw the ending because of it (N210, N648, N822, P892).
 **In their words:** "I had to restart the level due to a softlock three times!" (N101). "Last level glitches out and won't end, despite me having destroyed everything." (N210).
-**For a new game:** every needed thing returns if it leaves the stage or hangs still for ten seconds.
+**For a new game:** every needed thing, food for growing included, returns if it leaves the stage or hangs still for ten seconds; and the game checks again and again whether the stage is empty, instead of waiting for one single signal.
 
 ### 12. Fiddly fitting, depth hard to see
 
 **What exactly:** long thin things must be shaken in; after a growth step a thing falls only if you move away and return (N376); the flat colours hide where the rim is.
 **How often:** fewer than ten reviews: six negative ones (N376, N205, N804, N232, N5, N242) and a few positive (P885); also PlayStation LifeStyle.
+One player misses weight altogether: all things, whatever their size, feel as light as a feather (N684, translated), against the praise in `01-gameplay.md`, section 7.
 **The reason behind it:** one tone per face, no line around the hole, true physics at the rim.
 **In their words:** "they have a LOT of objects that just barely fit into the hole and it takes several tries" (N376).
 **For a new game:** a rim that lights up softly when a thing fits; a little suction in the last centimetre.
@@ -148,7 +149,7 @@ Only 8% of all Steam reviews are negative (967 of 12,445). The points below expl
 
 ### 17. The ending lets the raccoons off
 
-**What exactly:** after two hours of accusation BK is forgiven for half an apology; everybody stays as he was (N708). Others simply do not like the leads: "Characters are obnoxious" (N225). Some could not enjoy the swallowing itself: a Japanese player began to ask why he does such cruel things to the residents and found it painful (N667), one does not like to put cute animals into a hole (N680), one stopped at level 2 (N763). **How often:** about ten reviews in these forms.
+**What exactly:** after two hours of accusation BK is forgiven for half an apology; everybody stays as he was (N708). Others simply do not like the leads: "Characters are obnoxious" (N225). Some could not enjoy the swallowing itself: a Japanese player began to ask why he does such cruel things to the residents and found it painful (N667), one does not like to put cute animals into a hole (N680), one stopped at level 2 (N763), and one who recommends the game was uncomfortable with the achievement "Pyro", because a house is set on fire while its owners are inside (P909). **How often:** about ten reviews in these forms.
 **For a new game:** let the guilty one repair something with his own hands, in play, not in a sentence.
 
 ### 18. Pointer with a controller, drone on phones
@@ -167,12 +168,14 @@ Two Chinese reviews complain that people, animals and boss are nearly all men; o
 
 | Bug | Where | Reviews |
 |---|---|---|
-| Level does not end though everything is gone | several, most often the last | N210, N609, N648, N899 |
-| Things stuck in the air or in each other | headquarters, yards | N373 (Mac), N130, N540 |
+| Level does not end though everything is gone | several; after the boss, so that the ending never comes | N609, N899; after the boss: N210, N648, N822, P892 |
+| Hole stays too small for the last thing, nothing left to eat | Chicken Barn (missed eggs); others not named | N100; N242, N577 |
+| Tall blue bird cannot be swallowed at the end | Riverbed | N907 (could do it only after three new starts); AppUnwrapper, page 1: "Might be a bug?" |
+| Things stuck in the air or in each other | the last level (could not be finished), yards | N373 (Mac); N130, N540 |
 | Needed thing lost or used up | camera on the 405, thrown objects | P765, P684 |
 | A thing hidden behind fire must still be found | Joshua Tree (guess) | P8 |
 | Needed raccoon does not appear | The 405 | P740 |
-| Endless loading, next scene does not start | between levels | P740, N249, N573, P892 |
+| Endless loading, next scene, stage or level does not start | between stages and levels; The 405 (N40); Chicken Barn, the camera does not move on (N706); every second or third stage (N667, who gave the game back) | P740, N249, N573, N40, N667, N711, N736, N706 |
 | Walled in by blocks | boss | N922 |
 | Crash | boss | N297 |
 | Autosave or save file fails | | N663, N675 |
@@ -195,8 +198,8 @@ Only two Steam posts exist, both from 2018 (date and launch). No patch notes, so
 
 ## 23. Why people stopped
 
-- Most did not stop, they were finished: 73% of the players on Steam saw the end.
-- Of those who left early the reasons are: talk (N523, N875), boredom after a few levels, a stuck level (N577), the boss (P511, P775), roaches.
+- Most did not stop, they were finished: 73% of the players on Steam saw the end. A few wanted to and could not, because of a fault after the boss (point 11).
+- Of those who left early the reasons are: talk (N523, N875), boredom after a few levels, a stuck level (N577, N667), the boss (P511, P775), roaches.
 - 123 of 967 negative reviews are marked as refunded.
 
 ## 24. What the press disliked

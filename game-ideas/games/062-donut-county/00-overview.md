@@ -22,7 +22,7 @@ All numbers were read on 2026-12-25 unless another date stands beside them. Full
 | Languages | 12 on Steam. iPhone started with 5 and got the rest with version 1.1.0 | Steam; KickMyGeek; App Store |
 | Size | 297 MB at launch on PC, 352 MB on iPhone, 378 MB on Switch, 500 MB asked for on Steam | player review 2018; App Store; Nintendo UK; Steam |
 | Parts, remakes | None. Only add-on: the soundtrack (42 tracks). A boxed Switch edition was sold by iam8bit from early 2020 | Steam; whatoplay.com |
-| Shops on PC | Steam, GOG, Epic Games Store | publisher's page |
+| Shops on PC | Steam, GOG, Epic Games Store; also the Microsoft Store, marked "Xbox Play Anywhere" (bought once for console and PC) | publisher's page; PCGamingWiki |
 | Subscription | Xbox Game Pass: back on 17 Oct 2024, listed to leave on 15 Oct 2026 | Twisted Voxel; Kotaku, 3 Oct 2026 |
 
 ## The game in five sentences

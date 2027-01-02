@@ -4,7 +4,7 @@ Sources stand in short form in brackets; "N..." and "P..." are the numbers of ne
 
 ## 1. The idea in one paragraph
 
-The player moves a round hole over flat ground. A thing that is smaller than the hole tips over the edge and falls in; a thing that is bigger stays where it is. Swallowed things make the hole wider. So every place is an order puzzle: grass before chairs, chairs before trucks, trucks before the house. On top of that the hole remembers what is inside: fire burns, water fills it up, a long thing sticks out, and later a catapult can throw one thing back up. There is no clock, no score that matters and, until one fight at the very end, no way to lose.
+The player moves a round hole over flat ground. A thing that is smaller than the hole tips over the edge and falls in; a thing that is bigger stays where it is. Swallowed things make the hole wider. So every place is an order puzzle: grass before chairs, chairs before trucks, trucks before the house. On top of that the hole remembers what is inside: fire burns, water fills it up, a long thing sticks out, and later a catapult can throw one thing back up. There is no clock, no score that matters and, until one fight at the very end, nobody who could beat the player.
 
 ## 2. What the player sees, does and decides
 
@@ -27,7 +27,7 @@ Esposito named the three decisions a hole can make: position, timing and how muc
 | Too small | Nothing happens to a thing that is clearly too big; it does not shake or slide. As soon as the hole is wide enough, the thing leans over: this is the only sign of "now it fits" | P505 |
 | Nearly fitting | Things that almost fit rest in the rim (`030-potters-rock-big-pot-stuck-in-hole.jpg`). Shaking the hole lets them slide in or frees the hole again | iMore; P508; N376 |
 | Shape counts | Thin things fall early: a plastic flamingo or a plank goes in long before a pot of the same length | own look (`054-gecko-park-flamingo-falls-in.jpg`) |
-| Growing | Every swallowed thing makes the hole wider, but inside limits set by the designer: you cannot get wide by grazing on small things only, growth comes at fixed points of each stage | walkthrough; P379 |
+| Growing | Every swallowed thing makes the hole wider, but inside limits set by the designer: you cannot get wide by grazing on small things only, growth comes at fixed points of each stage. So a missed piece of food can leave the hole too small for the last thing (section 5) | walkthrough; P379; N100 |
 | After growing | If the hole grew while standing below something, that thing sometimes falls only after you move away and come back | N376 |
 | Contents | The hole keeps a state or one special thing on top (list in section 4). Ordinary rubbish is simply gone | walkthrough |
 | Full of water | A hole filled with water swallows nothing; things float on it until somebody drinks the water | walkthrough; Wikipedia |
@@ -70,14 +70,14 @@ This table is the real rule book of the game. The game never prints any of it.
 |---|---|
 | Goal of a level | Swallow everything, last of all the home of the resident who tells the story |
 | Winning | The stage is empty, a jingle, "Great Delivery!" with points |
-| Losing | Not possible in levels 1 to 21. Wrong soup, wasted firework or broken egg: a new one comes |
+| Losing | No defeat in levels 1 to 21: after wrong soup or a wasted firework a new one comes. But a level can become a dead end: whoever misses some of the eggs that decide the size in the Chicken Barn has a hole that can push the house and never swallow it, and must start the level again (N100). N242 (several levels: nothing left to drop, the last thing too big) and N577 (one level, not enough to grow) tell the same kind of thing without naming the level. On the other side 36 eggs may break for the achievement "Egg Breaker"; how many are needed: not found (walkthrough, guides, reviews) |
 | The only fight | Mira and Possum have a health bar. It looks as if two or three hits would end them; in truth they must be hit five or six times to lose (TV Tropes): the first hit takes about half of the bar, then about 30%, 10% and 5%, and a last sliver holds on (P611) |
 | Losing the fight | A scene of its own: BK and Mira sit on the floor before a screen that says "Defeated, GAME OVER", BK: "Wow... we stink at this game." (`102-lost-boss-fight-on-the-shop-floor.jpg`); they talk about how to beat the fight (the game's one built-in help, GamesBeat), an achievement ("Game Over") pops up, then another try. A player had the feeling that the second try is easier (P513, not proved) |
 | Difficulty settings | none. Only "control responsiveness" in the options (Emily Short) |
 | Voluntary challenges | the achievements: 36 eggs, secret soup, no hit in the fight, leave the radio alone |
 | Judgement | About 28% of negative reviews call it too easy or not a puzzle game (`09`, point 3) |
 
-**When it goes wrong in practice:** a thing can be flung out of the stage (P684) or something needed can be used up (P765: camera given back to a raccoon on the balloon). Then the only way out is to start the level again, including its opening talk (P17).
+**When it goes wrong in practice:** a thing can be flung out of the stage (P684) or something needed can be used up (P765: camera given back to a raccoon on the balloon), eggs that were needed for growing can be missed (N100), or everything is done and the next scene does not start (`09`, section 20). Then the only way out is to start the level again, including its opening talk (P17).
 
 ## 6. How characters and animals behave
 
@@ -129,14 +129,14 @@ The clock and the battery on the app card before a level (`071-deploy-hole-card-
 Place: the forecourt of the headquarters at sunset. The hole is Mira's; she and Possum hang above in the balloon. Two bars: Mira's face with a blue bar in the corner, "King Quadcopter" with a red bar at the bottom (`081-boss-fight-with-two-health-bars.jpg`).
 
 1. **Dodge.** Rings on the ground show where something will land. The machine sweeps the yard with a beam of wet cement and drops concrete blocks. A hit costs health, and if the cement catches you the machine drops no small bomb that turn: the chance to strike is lost (walkthrough, level 22).
-2. **Fetch.** It drops bombs. Only the small ones fit into the hole and only they can hurt it. Rounds with big ones only, which players report (P173, N347), may be the penalty of step 1 (guess). Small ones can also bounce away (N347).
+2. **Fetch.** It drops bombs. Only the small ones fit into the hole and only they can hurt it. Rounds with big ones only, which players report (P173, P755, N347), may be the penalty of step 1 (guess). Small ones can also bounce away (N347).
 3. **Throw.** Catch a small bomb before it explodes (once it is in the hole its fuse seems to stop, says a Steam guide), move below the machine and tap. Three hits are needed. The machine also turns to attack the balloon with Mira and Possum; while it does, it stays in one place, which is the best moment to throw. For a fight without damage (the "Flawless" achievement) the small bombs have to be thrown before that attack lands (Steam guide).
 4. **Second part.** BK jumps out to help: swallow him and throw him at the machine as quickly as possible so that he can hack it, then throw more bombs until it blows up (achievement guides; P173).
 5. **Reward.** You scoop up the broken machine, its propellers turn the hole into a tornado that lifts instead of swallowing, and you tear down the headquarters and, if you like, the king's statue (`083-headquarters-destroyed-by-tornado.jpg`; Steam guides).
 
 **The one built-in help:** after a first defeat BK and Mira talk about how to beat the fight. As a critic puts it, "after you fail the first time, the characters tell you how to beat it the next time" (GamesBeat).
 
-**Known trouble:** the pointer of a mouse runs ahead and the hole follows about half a second later in fast moves, so mouse players get hit while thinking they dodged (N777, N892, N898); one player was walled in by four blocks and had to restart (N922). With a controller the fight was won at the first try by the same player (N777).
+**Known trouble:** the pointer of a mouse runs ahead and the hole follows about half a second later in fast moves, so a mouse player fails the attack, waits 30 to 40 seconds for the next chance and gets hit; the area that is hit also feels larger than the ring on the ground (N777). Two more complain of the lag (N892, in general) or of low sensitivity in this fight (N898); one player was walled in by four blocks and had to restart (N922). With a controller the fight was won at the first try by the same player (N777).
 
 ## 10. The first 15 minutes, step by step
 
@@ -159,9 +159,9 @@ Times are estimates from review statements (levels of 2 to 5 minutes).
 1. **No text help.** "Nothing is ever conveyed to you via a prompt" (Goomba Stomp). The place shows goal, obstacle and tool in one view. The one exception is the talk after a lost boss fight (section 9).
 2. **One new thing per level,** first in a harmless form, then once in earnest, then it is gone. A Chinese player describes it as careful teaching with relief levels in between (P150).
 3. **The thing explains itself through a known toy or habit:** the bird nods like a drinking bird, rabbits like carrots, corn over fire is popcorn.
-4. **A wrong try is a joke, not a loss:** unlit firework, soup spat out, egg on the floor.
+4. **A wrong try is a joke, not a loss:** unlit firework, soup spat out. Not always the eggs of the Chicken Barn: too many missed ones can close the level (N100).
 5. **The final building is the exam.** It repeats snake, frog, rabbits, fire, water, rocket and catapult in connected rooms; many players call this the best part and ask why it comes so late (N396, P127, P548).
-6. **Weak spots:** some steps are only found by trying (N907: that the bird must drink, that the firework must be lit first), lab rooms are "obtuse" for some (P593), and nothing tells a stuck player that the level needs a restart.
+6. **Weak spots:** some steps are only found by trying (N907: that the bird must drink, that the firework must be lit first; in the Abandoned House N907 needed about ten tries: the fridge shows only as a faint outline after all the candles are eaten, and eating them looks like a mistake; the walkthrough too calls it "counterintuitive"), lab rooms are "obtuse" for some (P593), and nothing tells a stuck player that the level needs a restart.
 
 ## 12. What creates tension, laughter and satisfaction
 
@@ -172,7 +172,7 @@ Times are estimates from review statements (levels of 2 to 5 minutes).
 | Laughter | Coco sleeps while fan, crate and books vanish around him, then goes down with the sun lounger (`055-gecko-park-fan-falls-coco-sleeps.jpg`) | calm face against catastrophe |
 | Laughter | Two rabbits in, a hundred out (`047-hopper-springs-rabbits-erupt.jpg`) | surprise out of sight: the player guesses what goes on below |
 | Laughter | Sending ducks while Mira tries to be serious (P764) | a useless button that answers back |
-| Tension | One rattlesnake more in the light of Helen's lamp; a cockroach next to the soup | small worries, never a loss |
+| Tension | One rattlesnake more in the light of Helen's lamp; a cockroach next to the soup | small worries, never a defeat |
 | Guilt | Music and light turn the second level "from funny to slightly melancholy" (Polygon, E3 2017) | Esposito wanted a "bittersweet feeling" |
 | Relief | At the campfire everybody is well and cross | licence to go on |
 | Spectacle | Barn, castle and observatory fall (`061-chicken-barn-is-swallowed.jpg`) | the biggest thing of the level is always the last |

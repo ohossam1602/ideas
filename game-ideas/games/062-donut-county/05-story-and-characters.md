@@ -81,7 +81,7 @@ Displacement by people who mean no harm and play a game while doing it. BK stand
 | Mocked game rewards | ranks, prizes, "Have a Garbage Day!" |
 | Known trap | donut trail into a cage |
 
-**Reception:** about 48% of 1,000 positive reviews praise writing, humour or story; about 18% of 926 negative ones find them weak, childish or smug. "un-cringeworthy use of modern abbreviations" (P188) stands against "The smugness made my brain melt." (N506). The later the review, the more often the internet slang is felt to be dated (N557 and after).
+**Reception:** about 48% of 1,000 positive reviews praise writing, humour or story; about 18% of 926 negative ones find them weak, childish or smug. "un-cringeworthy use of modern abbreviations" (P188) stands against "The smugness made my brain melt." (N506). Dislike of the lol language is there from the first week (N18); only two reviews call the humour dated, N697 (2024) and N882 (2026).
 
 ## 8. Weak points
 
