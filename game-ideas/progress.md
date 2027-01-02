@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 0 waiting, 0 researching, 5 checking, 13 repairing, 50 done, 0 stuck (2027-01-02 00:35)
+**Now:** 0 waiting, 0 researching, 4 checking, 14 repairing, 50 done, 0 stuck (2027-01-02 00:41)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -65,7 +65,7 @@
 | 053 | Hello Neighbor 2 | games/053-hello-neighbor-2 | removed | aab450f22811308c6 | 2026-12-25 | Steam 1321680; finished 25.12. 10:41, 2,087 reviews read; check round 1; check 1: 11 gaps; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 054 | Granny | games/054-granny | removed | a3f38a7d254d77abc | 2026-12-25 | Steam 962400; finished 25.12. 10:02, 1,555 reviews read; check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 055 | Neighbours from Hell | games/055-neighbours-from-hell | repairing | ae3496a4aa501c3c3 | 2026-12-25 | Steam 260750; finished 25.12. 10:54, 1,610 reviews read; check round 1; check 1: 12 gaps; KEPT BACK, nobody works on it yet |
-| 056 | Tonnix Gallery Heist | games/056-tonnix-gallery-heist | checking | a09d37c3839913359 | 2026-12-25 | Steam 5644030; finished 25.12. 10:16, all 182 written reviews read; check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended, picture 054 removed; next: check round 2; KEPT BACK, nobody works on it yet |
+| 056 | Tonnix Gallery Heist | games/056-tonnix-gallery-heist | repairing | a09d37c3839913359 | 2027-01-02 | Steam 5644030; finished 25.12. 10:16, all 182 written reviews read; check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended, picture 054 removed; next: check round 2; check 2 began 2.1.2027; check 2: 4 gaps |
 | 057 | Untitled Goose Game | games/057-untitled-goose-game | done | a8609708b389eecbf | 2027-01-02 | Steam 837470; finished 25.12. 10:15, 1,919 reviews read; check round 1; check 1: 6 gaps; check 1: 6 gaps, all mended; check 2: 7 gaps (2.1.2027); all 7 mended; next: check 3; check 3: PASS, 2 exact corrections made (2.1.2027, from the saved pages, no web page could be opened) |
 | 058 | Thief Simulator | games/058-thief-simulator | checking | a9b448d10fe6fe4dd | 2027-01-02 | Steam 704850; finished 25.12. 10:40, 1,992 reviews read; check round 1; check 1: 9 gaps; NO repairer yet (kept back for the 50 % pause); check 1: 9 gaps; check 1: 9 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 9 gaps, all mended; check round 2 |
 | 059 | Goat Simulator | games/059-goat-simulator | done | a6629875108f8dbe6 | 2027-01-02 | Steam 265930; finished 25.12. 10:51, 2,079 reviews read; check round 1; check 1: 8 gaps; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 8 gaps; first repair; check 1: 8 gaps, all mended; check round 2; check 2: 4 gaps; second repair; check 2: 4 gaps, all mended; check round 3; check 3: PASS, small corrections put in; 100 pictures; open points in _work/notes.md; done |
