@@ -34,7 +34,7 @@
 ### 4. Mods, the Workshop and the old playable builds
 
 - **What:** Steam Workshop levels and story mods; the free alphas 1 to 4.
-- **How often:** about 169 of 1,090 (16 %). English keyword count: mods in 77 of 418 positive reviews (18 %).
+- **How often:** about 169 of 1,090 (16 %). Counted again in January 2027 (268 word hits in many languages, each read in its context), this figure holds: about 110 speak of the mods, the rest praise the old builds, often as better than the release. English keyword count: mods in 77 of 418 positive reviews (18 %).
 - **Why:** endless new houses and neighbours on a base people already know. tinyBuild counted more than 2,200 Workshop mods (tinyBuild, 24 Mar 2026).
 - **Players:** one reviewer credits a fan mod with having "revived the game" (P960). Another, with 489 hours, says modding is what kept him (P241, paraphrase).
 - **Press:** none of the launch reviews could judge this; tinyBuild's own post credits the mods for the 2025 to 2026 rise.

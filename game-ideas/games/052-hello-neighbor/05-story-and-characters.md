@@ -65,4 +65,4 @@ Aaron's voice is credited to Alexander Dorokhin (wiki). Nobody speaks a line of 
 
 ## Why the story worked for some and not others
 
-The wordless form made a community: the team watched theory videos, and says the golden apple secret grew out of fan theories (Game Developer). About three in ten positive reviews praise the mystery (08-1). The complaint is that the house never says what was in the basement or why (09-7).
+The wordless form made a community: the team watched theory videos, and says the golden apple secret grew out of fan theories (Game Developer). About one in four positive reviews praises the story or its mystery (08-1). The complaint is that the house never says what was in the basement or why (09-7).
