@@ -15,7 +15,7 @@ There are four kinds of goals, all of them optional.
 | Secrets | Places and actions nobody mentions: tower, UFO, ritual, server room, moon | A scene, a new form, an achievement |
 | Score | Total score of the session and best combos on world lists (Steam leaderboards) | Only fame |
 
-The graded tasks work as a school for the moves. All numbers from GamesBeat (June 2014), GamesRadar (Jan 2020) and the pictures.
+The graded tasks work as a school for the moves. All numbers from GamesBeat (June 2014), GamesRadar (Jan 2020), the quest table on the official wiki's GoatVille page (the wall run times of 2 and 4 seconds stand only there) and the pictures.
 
 | Task | Easy | Normal | Hard |
 |---|---|---|---|
@@ -102,7 +102,7 @@ It deserves a section of its own because it carries half of the game. It sticks 
 | Police (PAYDAY) | Attack when you hit somebody in their sight and put you in the pit; they also arrest bystanders |
 | Guards (MMO "Isenguards") | Come when you free the man in the stocks by force; licking him loose is the quiet way |
 
-Patch 1.1 jokingly says the humans were "given a brain with the cognitive abilities of a 4 year old". The lead designer explains the coldness as part of the theme: you can never really meet anyone, "always the onlooker" (IBTimes and The Mary Sue, May 2014). Several players feel this as sad; see `09-what-players-disliked.md`, point 8.
+Patch 1.1 jokingly says the humans were "given a brain with the cognitive abilities of a 4 year old". The lead designer explains the coldness as part of the theme: you can never really meet anyone, "always the onlooker" (IBTimes and The Mary Sue, May 2014). A few players feel this as sad; see `09-what-players-disliked.md`, point 8.
 
 **Those who fight back**
 
@@ -111,7 +111,7 @@ Patch 1.1 jokingly says the humans were "given a brain with the cognitive abilit
 | GoatVille | Four goats, one after the other, in the ring in the field; the robot G-2 in the container on the crane, who punches you out |
 | Goat City Bay | Four turtle fighters in the sewer; dancing homeless people in the alley; a woman who defends her barbecue on the beach |
 | MMO | Sheep, bears, fish people, demons, a giant ant, cows that fire laser beams, the Old Goat (a T-Rex) |
-| GoatZ | Normal, spitting, large bodyguard, goat, ostrich, penguin and elephant zombies, naked men who steal your weapon, and later red "ghost" versions that take many hits |
+| GoatZ | Normal, spitting, large bodyguard, goat, ostrich, penguin and elephant zombies, and later red "ghost" versions that take many hits. Also half-naked men who steal your weapon (**not for ours**: a scarecrow in patched rags who grabs it and hops away) |
 | PAYDAY | Police and police captain. A man who follows you and moos is only eerie, not dangerous |
 | Waste of Space | Pirate ships, police ships if you shoot freighters, robots, officers when you take their doughnuts, prisoners |
 | GoatVille High | Buck the Beast, the live mascot, once you let him out |
@@ -120,7 +120,7 @@ Patch 1.1 jokingly says the humans were "given a brain with the cognitive abilit
 
 ## 9. Goat forms ("mutators")
 
-A mutator is a form or a power: giraffe, ostrich, whale, penguin, shopping trolley, jetpack, tornado, black hole. The wiki lists 119 names over all maps and versions; the tables are in `02-content.md`.
+A mutator is a form or a power: giraffe, ostrich, whale, penguin, shopping trolley, jetpack, tornado, black hole. There are 120 over all maps and versions: 119 on the wiki's list page and one more, "Swindler", in its menu; the tables are in `02-content.md`.
 
 - **Getting them:** some from the start, some for trophies, most for one hidden deed each.
 - **Choosing:** on the original PC version in the start screen, before the map loads. On consoles, phones and in Remastered at any time in play (`images/090-goat-form-menu-during-play.jpg`). This one difference is among the most repeated wishes of PC players.
@@ -130,7 +130,7 @@ A mutator is a form or a power: giraffe, ostrich, whale, penguin, shopping troll
 ## 10. Rules of the add-on maps
 
 ### Goat MMO Simulator (free on PC)
-Parody of online role-playing games. You "log in", choose one of five classes (Tank, Rouge, Magician, Hunter, Microwave) or none, and see a level bar, a round map, health bars with names above everybody, a skill row and a chat window in which invented players argue. **Nobody is really online.** Everything gives experience; the level goes up to 101 and does nothing except open three forms (at 5, 10 and 15) and one achievement. 27 quests are collected from people with a yellow "!" and nearly always ask you to bring one thing to one person. You lick a thing and bleat to put it into the inventory. The jokes lie in the answers: Greta wants the soda that stands right beside her.
+Parody of online role-playing games. You "log in", choose one of five classes (Tank, Rouge, Magician, Hunter, Microwave) or none, and see a level bar, a round map, health bars with names above everybody, a skill row and a chat window in which invented players argue. **Nobody is really online.** Everything gives experience; the level goes up to 101 and does nothing except open three forms (at 5, 10 and 15) and one achievement. The magician with cards and fire ball and the wizards who hand out quests are **not for ours**; a cook who throws hot pancakes and an inventor do the same work. 27 quests are collected from people with a yellow "!" and nearly always ask you to bring one thing to one person. You lick a thing and bleat to put it into the inventory. The jokes lie in the answers: Greta wants the soda that stands right beside her.
 
 ### GoatZ
 Parody of zombie survival games, the only map with real danger. You may play "before the outbreak" (free roaming, start the plague by bleating at five people) or "after the outbreak".
@@ -152,10 +152,10 @@ A separate tutorial (a morgue with four rooms) teaches one rule per room and onl
 Parody of crime films, made with the makers of PAYDAY 2. You steer **four animals** and change between them at any time with TAB: ibex (no power), flamingo (flies, takes over people it licks), dolphin in a wheelchair (drives up walls, raises its seat), camel (drinks water, sprays it, jumps higher). Blue machines called BAAA offer 13 pranks, told in one sentence each. People drop money; money buys masks (from 25 dollars). Cars can be driven for the first time, cannons are quick travel. The casino with blackjack and slot machines is **not for ours**; a clean idea in its place is a fairground stall where you win masks by skill, such as throwing rings.
 
 ### Waste of Space
-Parody of space films and of crowdfunding. Every headbutt makes people lose coins. The coins fall into one common pot; at fixed sums the next part of the colony opens by itself. Proven steps: test chambers at 40,000 (Steam guide), the command bridge at 50,000 and "Dinner with the CEO" at 100,000 (screen counter), then "Become a millionaire!"; the prices of earlier steps were not found. There is low gravity outside the domes, a ship with cockpit view for shooting 11 freighters, 20 pirates, 30 police ships and 100 asteroids, eight puzzle rooms with buttons, cows, lasers and lifts, and people who talk in dialogue boxes. The four romance quests are **not for ours**; quests of friendship or rivalry would do the same job.
+Parody of space films and of crowdfunding. Every headbutt makes people lose coins. The coins fall into one common pot; at fixed sums the next part of the colony opens by itself. Proven steps: "Personal Spacecraft" at 12,000 (phone version: the counter in `images/084-alien-form-in-the-infested-cave.jpg` shows 11,623 raised and 377 left), a step beginning "Space..." at about 16,000 (`images/083-place-paid-for-message-on-phone.jpg`), test chambers at 40,000 (Steam guide), the command bridge at 50,000 and "Dinner with the CEO" at 100,000 (screen counter), then "Become a millionaire!". The prices of the museum, the domes and the Carrier were not found (looked in the guides, the wiki, the kept pictures and the notes on the others). There is low gravity outside the domes, a ship with cockpit view for shooting 11 freighters, 20 pirates, 30 police ships and 100 asteroids, eight puzzle rooms with buttons, cows, lasers and lifts, and people who talk in dialogue boxes. The four romance quests are **not for ours**; quests of friendship or rivalry would do the same job.
 
 ### GoatVille High ("Buck to School", phones and Remastered)
-A school with sports ground. 15 quests about school life: spray paint on walls, free a boy from a locker, find stolen books, hurdle run, prom night. The magic club and "Stoned Goat" are **not for ours**.
+A school with sports ground. 15 quests about school life: spray paint on walls, free a boy from a locker, find stolen books, hurdle run, prom night. The magic club and "Stoned Goat" are **not for ours**; an inventors' club with a foam machine and a sleepy goat that nods off in mid-run would do.
 
 ## 11. Rides, tools and small games
 
@@ -197,7 +197,7 @@ There is no difficulty setting. Easy things (wrecking) are very easy. Exact thin
 | 0 to 1 | The goat stands on a small rock in a meadow. In front a trampoline, right the first house, left the stone tower, far away a yellow crane. Task: "Jump over an obstacle" (the start spot as the Remastered version draws it: `images/001-goatville-start-remastered.jpg`) | Move, look, jump |
 | 1 to 2 | Bar on two blue boxes: jump, stamp COMPLETED. Next task: bleat three times | Tasks come one by one and are tiny |
 | 2 to 4 | Fence, bucket, melon, first person. Headbutt: he flies, others run. Points and joke names appear | Attack, reactions, chain |
-| 4 to 6 | House with garage: treadmill, bacon on a table, statue upstairs. Lick something and drag it out (`images/002-starter-house-melon-on-tongue.jpg`) | Tongue |
+| 4 to 6 | House with garage: treadmill, a glowing blue "B(e)acon" on a table (pork pun, **not for ours**: a lamp), statue upstairs. Lick something and drag it out (`images/002-starter-house-melon-on-tongue.jpg`) | Tongue |
 | 6 to 8 | Road: a car hits the goat, "Car accident" done. Further on the pumps of the gas station explode at one butt | Accidents pay; the world blows up |
 | 8 to 10 | A golden statue shines on the first ledge of the stone tower. Up the spiral ramp, through the top door: a throne hall full of kneeling goats | Curiosity is paid; first form (Goat Queen) |
 | 10 to 13 | Water slide, diving tower, garden party, protest. Each has a named bonus | Every place has a joke |

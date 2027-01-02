@@ -354,9 +354,18 @@ All addresses were read through the shared `gm` tool on 2026-12-25. Wiki and gui
 
 | Address | Read on | What came from it |
 |---|---|---|
-| https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ (app 265930) | 2026-12-25 | Totals 64,177 good and 6,382 bad; 2,099 reviews sampled (1,099 bad, 1,000 good) for files 08 and 09 |
+| https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ (app 265930) | 2026-12-25 | Totals 64,177 good and 6,382 bad; 2,099 reviews sampled (1,099 bad, 1,000 good) for files 08 and 09; 2,092 of them are saved, 1,097 bad (1,085 with usable text) and 995 good (994 usable) |
 | https://store.steampowered.com/news/app/265930/ | 2026-12-25 | Patch notes and announcements (19 posts) |
 | https://steamcommunity.com/achievements/265930 | 2026-12-25 | Share of players with each achievement |
+
+### Word lists of the counts made in January 2027
+
+Searched in all 2,092 saved reviews; every hit was read and only those that mean it were counted.
+
+| Point | Word list (parts of words, capitals ignored) | Hits | Counted |
+|---|---|---|---|
+| 09-8, lonely | lonel, alone, 孤独, 孤单, 寂寞, одиноч, одинок, einsam, solitar, solitári, yalnız, samotn, solitud; plus two reviews found by reading (P244, P431) | 23 | 5: P418, P391, P244, P431 (good), N266 (bad) |
+| 09-15, look | graphic, grafik, gráfic, grafic, graphis, 画质, 画面, 建模, 贴图, график, textur, текстур, グラフィック, 그래픽, visual, ugly, görsel, looks bad / ugly / old / outdated / dated; bad reviews only | 72 | 37: N26, 72, 149, 157, 199, 216, 240, 241, 286, 323, 433, 485, 525, 555, 558, 567, 589, 625, 636, 648, 660, 661, 674, 686, 703, 801, 805, 852, 923, 930, 1003, 1009, 1015, 1018, 1061, 1063, 1077 |
 
 ## Pages that refused, paused or are missing
 
@@ -437,6 +446,6 @@ A refusal is final: these were not tried again by another route.
 
 - No page with prices for the Switch version was found (the Nintendo page shows none for the game itself).
 - Release date of the Pocket Edition on phones: not found.
-- The full list of the 42 Remastered achievements and the prices of the early Waste of Space funding steps: not found.
+- The full list of the 42 Remastered achievements: not found. Of the early Waste of Space funding steps only "Personal Spacecraft" (12,000) and the one after it (about 16,000) could be read from pictures; the prices of the museum, the domes and the Carrier: not found.
 - The reviews were read in part: the sample is 2,099 reviews, not all 70,559.
 - Search for new sites was not possible after the first research round (search budget used up), so later facts come from pages already known and pages they link to.

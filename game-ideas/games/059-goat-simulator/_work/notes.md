@@ -295,3 +295,13 @@ Base/High extras: I Am Toaster (PC; quest The Eucharist = piece of bread on the 
 ### Taken over (2027-01-02)
 - This game was one of those kept for the Claudes without GitHub. It was taken from them at the owner's word of 2027-01-02. On GitHub there was no sign that somebody had already handed in work on it. If a result still comes in, compare it with this state first.
 - Work goes on from the first repair, on a Linux computer whose network settings refuse every outside website. So repairs and checks rest on the pages, reviews, Steam texts and pictures saved in `_work`.
+
+### First repair after check 1 (2027-01-02)
+- All 8 gaps of `checks/059-1.md` and its small things mended; each was looked up in the saved pages first. Nothing was searched on the web (no WebSearch call was needed).
+- Also found and mended: a goat form was missing ("Swindler", won from the boss of Waste of Space; 120 forms, not 119); the street band in PAYDAY costs 10 dollars, it doesn't pay (02, 03, 06); "bacon on a table" is the "B(e)acon" that calls the UFO; the rows Dynamite, Helicopterkin, Artsy and I Am Toaster said more than, or something else than, their wiki pages.
+- New in 09: point 15 (the look), with word list and review numbers in 12. Achievements: all 127 by name in 02, section 9.
+
+## Problems and blockers
+- The network settings of this computer refuse every outside website, so no new page or picture can be fetched. Everything rests on what was saved on 2026-12-25.
+- Not found in the saved material: prices of the museum, the domes and the Carrier in Waste of Space; what four of the PAYDAY pranks and most Waste of Space missions ask for (empty wiki pages); powers of Stoned Goat, Chad and McGoat; names of three household recipes of GoatZ; percentages of 101 of the 127 achievements; size of the team in 2014; a new way to get Doctor Goat since goat bucks are no longer sold.
+- The name "Swindler" for the form that calls up crates of money is a guess from the wiki's menu and the boss's name.

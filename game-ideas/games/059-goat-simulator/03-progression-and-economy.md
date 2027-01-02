@@ -40,7 +40,7 @@ The game has little forced grind, but a few targets are pure repetition.
 | Total score, hard | 2,000,000 points | Very long chains; one bug-like chain can do it |
 | MMO quest "Things Aren't Gonna Lick Themselves" | Lick 10,000 things | About 3 hours |
 | MMO level 101 | Experience from everything | Comes with the licking quest |
-| Waste of Space | 1,000,000 dollars raised | Long; "Accountant" form helps |
+| Waste of Space | 1,000,000 dollars raised | Long; the form won from the boss at 100,000 calls up crates of money and makes it easy (Steam guide) |
 | GoatZ achievements | 25 timed tasks, 50 meals, 10 days | 10 days take about 30 minutes (Steam guide) |
 | City Bay builder task | Place 1,000 blocks | Minutes of pressing one key |
 
@@ -51,8 +51,8 @@ Some players farmed score with the tongue in the harvester while away from the k
 | Map | Money | Spent on |
 |---|---|---|
 | Goat City Bay | Stacks of money found and carried on the tongue | Six hats in the shop "Weathers" |
-| PAYDAY | Cash from people and pranks; street music pays a little | Masks, first from 25 dollars; blackjack (20 stake, 40 win) and slot machines (**not for ours**) |
-| Waste of Space | One common pot fed by butting people and crates | Buildings open by themselves: "Personal Spacecraft" (the message appears when about 13,000 are raised, phone picture), test chambers at 40,000, command bridge at 50,000, "Dinner with the CEO" at 100,000, "Become a millionaire" at 1,000,000 |
+| PAYDAY | Cash from people and pranks | Masks, first from 25 dollars; a song from the street band for 10 dollars (an achievement); blackjack (20 stake, 40 win) and slot machines (**not for ours**) |
+| Waste of Space | One common pot fed by butting people and crates | Buildings open by themselves: "Personal Spacecraft" at 12,000 and a step beginning "Space..." at about 16,000 (both phone version, `images/084-alien-form-in-the-infested-cave.jpg` and `images/083-place-paid-for-message-on-phone.jpg`), test chambers at 40,000, command bridge at 50,000, "Dinner with the CEO" at 100,000, "Become a millionaire" at 1,000,000 |
 
 The Waste of Space counter is the best progress tool in the whole game: "Raised $48,546. Next goal: Commando bridge. $1,454 left" (`images/103-test-chamber-one-button-and-cow.jpg`). It turns vandalism into a building project.
 
