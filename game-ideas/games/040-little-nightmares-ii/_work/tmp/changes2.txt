@@ -1,0 +1,691 @@
+=== 00-overview.md
+line 21
+  - | Players | One. No co-op, although a second child is always there. Steam carries the tags "Multiplayer" and "Co-op", which misleads buyers | Steam; player reviews |
+  + | Players | One. No co-op, although a second child is always there. Steam's own list of features says "Single-player", but the tags that users gave include "Multiplayer" and "Co-op", which misled at least two buyers (N493, N980) | Steam; player reviews |
+line 22
+  - ....99 USD, on sale for 9.89 USD (minus 67 %) on the day of reading; Deluxe Edition 39.99 USD. The deepest sale named by players was 90 % off in June and July 2025 | Steam; player reviews |
+  + ....99 USD, on sale for 9.89 USD (minus 67 %) on the day of reading; Deluxe Edition 39.99 USD; the add-on only inside the "Digital Content Bundle", 9.99 USD (4.99 on that day). The deepest sale named by players was 90 % off in June and July 2025 (P732) | Steam; player reviews |
+line 40
+  - | Players on Steam now | 228 on average over the last 30 days, best day 598 | steamcharts.com |
+  + | Players on Steam now | 228 on average over the last 30 days; the most at one time in those 30 days was 598 | steamcharts.com |
+line 61
+  - (Collected on Wikipedia and on the pages of the magazines, all first published in February and March 2021.)
+  + (Collected on Wikipedia, on Metacritic's own page for the Xbox One version and on the pages of the magazines, all first published in February and March 2021.)
+=== 01-gameplay.md
+line 14
+  - ...ch: slides under low gaps | As far as I found, not explained on screen; one player writes that he was never taught it |
+  + ...ch: slides under low gaps | As far as I found, not explained on screen; one player writes of never having been taught it (N580) |
+line 21
+  - | Light | Torch from chapter 3, aimed with the second stick; breaks in chapter 4 | |
+  + | Light | Torch from chapter 3, aimed with the second stick; breaks in chapter 4 | Takes the hand that could hold Six: torch and hand-holding do not go together (P593) |
+line 24
+  - ...one right solution. Some players count it as a weakness that there is only one way through.
+  + ...one right solution. Some players count it as a weakness that there is only one way through (for example N280, N386, N989).
+line 47
+  - ...ause the designers want another route; the depth of a deadly fall is not always the same (two reviews of 2023).
+  + ...ause the designers want another route; the depth of a deadly fall is not always the same (longer jumps: P303, N470, N499; invisible wall: P303, N499; falls: N336, N470).
+line 62
+  - **Rules.** She cannot be killed by the Hunter and does not give the player away. Calling brings her to the hero. Holding the grab button near her makes both walk hand in...
+  + **Rules.** She cannot be killed by the Hunter and does not give the player away; enemies act as if they did not see her (P917). Calling brings her to the hero. Holding the grab button near her makes both walk hand in...
+line 64
+  - ...game conditions you to trust Six to catch you every time you jump a large gap. It's vile."
+  + ...game conditions you to trust Six to catch you every time you jump a large gap. It's vile." (P571)
+line 66
+  - **Weak points.** She sometimes stands in a narrow way during a chase, answered the call at the wrong moment and failed to catch before the patch of March 2021, and the grab button can take her hand when the player wanted the leg up. Some buyers expected that a second person could play her, because the shop tags say "Co-op" (two reviews in my sample).
+  + **Weak points.** She sometimes stands in a narrow way during a chase (N117, N492), answered the call at the wrong moment and failed to catch before the patch of March 2021 (Steam news), and the grab button can take her hand when the player wanted the leg up (N527). Two buyers expected that a second person could play her, because the shop tags say "Co-op" (N493, N980).
+line 88
+  - ...they are used up. One review says so of the remote control ("basically a worse portal gun").
+  + ...they are used up. One review says so of the remote control ("basically a worse portal gun", N747).
+line 100
+  - | **Patients** (ch. 3) | They are always "on" | Stand, sit in wheelchairs, wait behind doors | Walk jerkily towards the hero **only in ...
+  + | **Patients** (ch. 3) | Nothing that the child does: only light and dark count. While light lies on one it is frozen; as soon as it leaves, it comes straight at him | Stand, sit in wheelchairs, wait behind doors | Walk jerkily towards the hero **only in ...
+line 102
+  - | **Viewers** (ch. 4) | Only one thing: whether a screen is on | Stand in front of televisions, also in the bath; walk off roofs | If their screen goes ...
+  + | **Viewers** (ch. 4) | Above all whether their screen is on; while it runs one can creep past behind them (Cultured Vultures), but who walks up to one is attacked at once (gamepressure) | Stand in front of televisions, also in the bath; walk off roofs | If their screen goes ...
+line 103
+  - | **Thin Man** (ch. 4) | Everything | Walks slowly, disappears and appears; the picture trembles near him | Reaches out; time...
+  + | **Thin Man** (ch. 4) | Sight: he looks through the gaps in the floor (Cultured Vultures). In each scene he already knows roughly where the child is and comes for it (my reading of the two guides). Whether he hears steps or the call: not found (looked in both guides and the reviews) | Walks slowly, disappears and appears; the picture trembles near him | Reaches out; time...
+line 129
+  - ... screen and puts his hands on it. The player leans the stick slowly in all directions; when the picture turns whiter and the controller shakes more, the direction is right. After two pictures he is inside, walks down a long corridor towards a door with an eye, ...
+  + ... screen and puts his hands on it. The player leans the stick slowly in all directions; where the picture turns whiter, the direction is right (Cultured Vultures, chapters 2 and 4; for the one in the hospital the same guide says only: the direction "that you get the most feedback from", without saying what kind). Whether the pad shakes with it: not found (none of the ten reviews that name the shake of the pad ties it to the televisions). After two pictures he is inside, walks down a long corridor towards a door with an eye, ...
+line 131
+  - ... Thin Man is brightest, hold until he is thrown back, and do it again until he falls apart. No button is shown. It is the clearest example in the game of teaching early and using late, and at the same time a place where players who missed the lesson stand without a hint. One long Chinese review finds it too simple for a final meeting.
+  + ... Thin Man is brightest, hold until he is thrown back, and do it again until he falls apart; his outstretched hand also points the way (Cultured Vultures). No button is shown, and at least three negative reviews stood there without an idea what to press (N17, N264, N975). It is the clearest example in the game of teaching early and using late, and at the same time a place where players who missed the lesson stand without a hint. One long Chinese review finds it too simple for a final meeting (P347); another player found it thrilling that the hero can at last stand up to him, and names this part as the reason why the game was worth its price (P454).
+line 142
+  - ... different numbers. One content player needed one or two tries for most chases and puzzles; many who vote no write of ten, twenty or fifty and more.
+  + ... different numbers. One content player needed one or two tries for most chases and puzzles (P908); about 40 of the 998 negative reviews write of ten, twenty, fifty and more tries at one place (for example N16, N41, N355, N434).
+line 152
+  - ...y gives a sign before it leaps. The player must strike *before* the leap ends. One player measured the window at "~.4 seconds" (his estimate).
+  + ...y gives a sign before it leaps. The player must strike *before* the leap ends. One player puts the window at "~.4 seconds" (N95, an estimate). Hitting from behind, before the foe has seen the child, is the safe way (gamepressure).
+line 183
+  - ...see (Unreal Engine interview). One player writes that where light does not help, sounds do.
+  + ...see (Unreal Engine interview). One player writes that where light does not help, sounds do (P149).
+line 184
+  - - **White eyes** drawn with chalk point to places that matter.
+  + - **White eyes** drawn with chalk point to places that matter; one Chinese review names them, together with Six's body language, as the quiet guide through the whole game (P705).
+line 189
+  - ...ng fails:** sliding, aiming the torch (on PC the arrow keys or the held right mouse button), the duel with the Thin Man, the melody doors. In dark rooms players miss that a board o...
+  + ...ng fails:** sliding, aiming the torch (on PC the arrow keys or the held right mouse button; the hint names only on and off, N315, and by one account a hint on the direction comes after the first death, N207), the duel with the Thin Man, the melody doors. In dark rooms players miss that a board o...
+line 228
+  - ...game is easy and slow. Players who like it call the tasks "challenging but never unfair" (62 votes); players who leave name the hospital most often as the place where they stopped.
+  + ...game is easy and slow. Players who like it call the tasks "challenging but never unfair" (P35, 62 votes); players who leave name the hospital most often as the place where they stopped.
+line 232
+  - ...d, or, in one report, two friends sharing keyboard and mouse to get through the torch part.
+  + ...d, or, in one report, two friends sharing keyboard and mouse to get through the torch part (N919).
+=== 02-content.md
+line 67
+  - ...tep; a toy as bait under a lamp that swings down and is then the step over the table | `034-school-locker-corridor.jpg`, `035-failure-swinging-lamp-trap.jpg` |
+  + ...tep; a toy as bait under a lamp that swings down and is then the step over the table | `035-failure-swinging-lamp-trap.jpg` |
+line 68
+  - ...Bully is smashed with it, the next is lured into a trap | `036-hammer-against-a-bully.jpg` |
+  + ...Bully is smashed with it, the next is lured into a trap | `036-hammer-against-a-bully.jpg`, `034-school-locker-corridor.jpg` (Mono with the hammer, a smashed Bully girl at the locker) |
+line 167
+  - Part of the Day 1, Deluxe and TV editions, later sold alone. It starts by itself in the attic of chapter 1 (scene 1.9). A Nome, a tiny shy creature with a pointed hat, runs away with small things. Mono follows it through a side attic: it moves on only when he keeps back or hides, lights a match, and shows the next step; a cart, a metal door and a lever are the only puzzles. At the end one climbs shelves and gets the Nome's hat. Length about 5 minutes; Six does not come along. Players call it charming and too short for its price (`011-add-on-nomes-attic-cover.jpg`).
+  + Part of the Day 1, Deluxe and TV editions. For owners of the plain game Steam sells it only inside the "Little Nightmares II Digital Content Bundle" (add-on, soundtrack, 56-page digital art book, wallpapers, avatars) for 9.99 USD; an offer of the add-on by itself was not found (looked on Steam, gamepressure and in the reviews). It starts by itself in the attic of chapter 1 (scene 1.9). A Nome, a tiny shy creature with a pointed hat, runs away with small things. Mono follows it through a side attic: it moves on only when he keeps back or hides, lights a match, and shows the next step; a cart, a metal door and a lever are the only puzzles. At the end one climbs shelves and gets the Nome's hat. Length about 5 minutes; Six does not come along. Players who name it mostly call it too short for its price (N148, N258, N343, N392, P347, P764). The cover: `011-add-on-nomes-attic-cover.jpg`. One fault: who pulls out the drawer before taking the key off the rope may never see the Nome (N321).
+line 205
+  - | Nome's hat | add-on | paid |
+  + | Nome's hat | add-on | paid; not needed for the hats achievement (P598) |
+line 206
+  - | Mokujin mask (tree stump) | order before release | no longer to be had in the normal way (guess) |
+  + | Mokujin mask (tree stump) | order before release | only for those who bought before release (P487, P26) |
+line 210
+  - ... they fall into his body and are counted. No map or list in the game shows where they are.
+  + ... they fall into his body and are counted. No map or list in the game shows where they are. The last column gives the scene in the chapter tables above.
+line 212
+  - | Chapter | Where |
+  + | Chapter | Remain | Where | Scene |
+line 213
+  - |---|---|
+  + |---|---|---|---|
+line 214
+  - | 1.1 | Under the first broken bridge, right through a dark burrow, beside a shovel |
+  + | 1 | first | Under the first broken bridge, right through a dark burrow, beside a shovel | 1.4 |
+line 215
+  - | 1.2 | Cave under a tree before the traps, beside a rat |
+  + | 1 | second | Cave under a tree before the traps, beside a rat | before 1.5 |
+line 216
+  - | 1.3 | Outhouse behind the house (Six gives a leg up to the handle) |
+  + | 1 | third | Outhouse behind the house (Six gives a leg up to the handle) | 1.10 |
+line 217
+  - | 1.4 | Other shore, near the television at the end of the chapter |
+  + | 1 | fourth | Other shore, near the television at the end of the chapter | after 1.16 |
+line 218
+  - | 2.1 | Top of the stairs near the televisions, back left where Six stood |
+  + | 2 | first | Top of the stairs near the televisions, back left where Six stood | 2.2 |
+line 219
+  - | 2.2 | School yard, right corner by the dumpster |
+  + | 2 | second | School yard, right corner by the dumpster | 2.4 |
+line 220
+  - | 2.3 | Third locker in the corridor with rats and a drawing |
+  + | 2 | third | School corridor, third locker: rats, a drawing and the remain | 2.7 (guess from the order in the guide and the video) |
+line 221
+  - | 2.4 | Stairs behind the library, on the left under the railing |
+  + | 2 | fourth | Stairs behind the library, on the left under the railing | 2.12 |
+line 222
+  - | 2.5 | Small room before the kitchen, on a table over the bodies |
+  + | 2 | fifth | Small room before the kitchen, on a table over the bodies | before 2.13 |
+line 223
+  - | 2.6 | Dark alley after the school, beside a paper boat |
+  + | 2 | sixth | Dark alley after the school, beside a paper boat | 2.19 |
+line 224
+  - | 3.1 | End of the torch room, by a trolley with a wooden leg |
+  + | 3 | first | End of the torch room, by a trolley with a wooden leg | 3.3 |
+line 225
+  - | 3.2 | Locked door beside the shelves of limbs |
+  + | 3 | second | Locked door beside the shelves of limbs | 3.6 |
+line 226
+  - | 3.3 | Door on the left in the barred corridor of the Patients |
+  + | 3 | third | Door on the left in the barred corridor of the Patients | 3.8 (guess, as above) |
+line 227
+  - | 3.4 | Showers, air shaft behind a box |
+  + | 3 | fourth | Showers, air shaft behind a box | 3.9 |
+line 228
+  - | 4.1 | Open manhole in the street, on planks |
+  + | 4 | first | Open manhole in the street, on planks | 4.1 |
+line 229
+  - | 4.2 | After the first lift: air shaft on the left behind a box |
+  + | 4 | second | After the first lift: air shaft on the left behind a box | 4.2 |
+line 230
+  - | 4.3 | Hut on the roof with caged animals; climb crates, in through the window |
+  + | 4 | third | Hut on the roof with caged animals; climb crates, in through the window | 4.3 |
+line 231
+  - | 4.4 | Small flat that is entered from the roof by a window; the statue of the Lady stands beside it |
+  + | 4 | fourth | Small flat that is entered from the roof by a window; the statue of the Lady stands beside it | on the roofs soon after the postman's hat, so after 4.7 |
+line 233
+  - (gamepressure; order inside chapter 4 by the time marks of the perfect-run video, because the guide lists the manhole last.)
+  + (gamepressure and Cultured Vultures; order inside chapter 4 and the place of its fourth remain by the time marks of the perfect-run video on gamepretty: manhole 1:33:56, lift 1:37:58, hut 1:38:38, postman's hat 1:47:27, last remain 1:48:45, statue smashed 1:49:08. The guide lists the manhole last.)
+line 279
+  - ...nd station and flesh creatures in the art book look more interesting than the last chapter (Steam review, 2026). Another says that in the demo Six wept softly when Mono went away, and that this was taken out.
+  + ...nd station and flesh creatures in the art book look more interesting than the last chapter, and suspects a rushed end (P897, May 2026). Another says that in the demo Six wept softly when Mono went away, and that this was taken out (P27). A third misses scenes of the Doctor and counts only two appearances (P795).
+=== 03-progression-and-economy.md
+line 29
+  - ...iding, separation, chase, short quiet end. Chapter 2 and 3 each have two long middle parts, which is probably where players feel repetition (guess).
+  + ...iding, separation, chase, short quiet end. Chapter 2 and 3 each have two long middle parts. There players feel repetition first: one stopped in the wards because the same run with the torch, done again and again, had used up the fear (P850); another writes "Same situations again and again" (N621).
+line 31
+  - ..., a maze and four rounds with the giant Six. Some players call exactly this part drawn out.
+  + ..., a maze and four rounds with the giant Six. Some players call exactly this part drawn out (P754, P823, N860).
+line 37
+  - ...rd: "this morbid curiosity to see what's in the next room or what the new killer can do" (player review) |
+  + ...rd: "this morbid curiosity to see what's in the next room or what the new killer can do" (P149) |
+line 43
+  - ...stop searching. One player asks for hats with small effects, like the porcelain head that disguises him among the Bullies.
+  + ...stop searching. One player asks for hats with small effects, like the porcelain head that serves as a disguise among the Bullies (P208).
+line 48
+  - ...ther eyes. One sums it up: first run "Six, hands, hold hands, through the levels together", second run a curse and "don't come near me" (translated from Chinese).
+  + ...ther eyes. One sums it up: first run "Six, hands, hold hands, through the levels together" (translated), second run a curse and "don't come near me" (P353, translated from Chinese).
+line 50
+  - ...ltured Vultures), but at least eight negative reviews report a counter that stayed too low, an achievement that did not come, or a saved game that jumped back after choosing an old chapter.
+  + ...ltured Vultures), but at least eight negative reviews report a counter that stayed too low or an achievement that did not come (N612, N655, N795, N816), or a saved game that jumped back or was gone after choosing an old chapter (N180, N439, N473, N924).
+line 80
+  + | Digital Content Bundle (the add-on for owners of the plain game, Steam) | 9.99 USD; 4.99 USD on sale on the day of reading | add-on with the Nome's hat, soundtrack, 56-page digital art book, wallpapers, avatars; 69 % of its 357 Steam reviews are good |
+line 86
+  - (gamepressure; Bandai Namco; Twisted Voxel.)
+  + (gamepressure; Bandai Namco; Twisted Voxel; Steam page of the bundle, 2026-12-25. No offer of the add-on by itself was found. Prices that players name for it: about 10 dollars, N34, 2021; 9.99 euros, N148, 2021; 78 yuan, N392, 2023.)
+line 88
+  - ...ood for the reach, but some earlier buyers were angry: one had paid 38 yuan a month before.
+  + ...ood for the reach, but some earlier buyers were angry: one had paid 38 yuan a month before (P732, 316 votes).
+line 96
+  - ...read review sums the game up as short and best played once, for everybody and for weak PCs.
+  + ...read review sums the game up as short and best played once, for everybody and for weak PCs (P537, 125 votes).
+line 101
+  - - The add-on: about five minutes, its hat costs more than the whole game during a sale, and buyers expected a real side story as in the first game.
+  + - The add-on: about five minutes for 9.99 USD. In the deep sale of July 2025 it cost more than the whole game (P764), and buyers expected a real side story as in the first game (N343, N392).
+line 104
+  - - Steam's label "Co-op", which makes pairs buy a game for one.
+  + - The users' tag "Co-op" on Steam, which made at least two people buy a game for one to play it as a pair (N493, N980).
+=== 04-art-and-look.md
+line 29
+  - ...3-rooftops-in-the-rain-hand-in-hand.jpg` 9 %, `054-hospital-corridor-fuse-box.jpg` 17 %). Only in the air shaft does he grow to 27 % (`057-crawling-in-a-vent-with-torch.jpg`). Everything above and beside him is room for the danger.
+  + ...3-rooftops-in-the-rain-hand-in-hand.jpg` 9 %, `054-hospital-corridor-fuse-box.jpg` 17 %). He grows only in narrow or quiet scenes: 27 % in the air shaft (`057-crawling-in-a-vent-with-torch.jpg`), 28 % on his knees before the girl (`018-first-meeting-hand-to-six.jpg`). Everything above and beside him is room for the danger.
+line 37
+  + Brightness was measured once more in January 2027, so that it can be repeated: each picture made 320 x 180 grey points, pure black borders left out, then averaged over the pictures of a place. "Almost black" = below 12 % of full brightness (grey value under 31 of 255). Pictures used: forest 013 to 015, 023, 024, 027, 028; house 016, 017, 019 to 022, 029; school 034 to 046, 048 to 050; hospital 052 to 057, 059 to 070; city 072 to 083, 086, 087; tower 088 to 091. Some press pictures have lifted blacks, so the true shares are rather a little higher.
+line 41
+  - | Forest, swamp | `#010613` `#011931` `#06364a` `#295667` `#43829a` | 17 % | 45 % | yellowed grass `#677469`, lamp, warm hut light `#60554a` | `013-forest-mono-on-televi...
+  + | Forest, swamp | `#010613` `#011931` `#06364a` `#295667` `#43829a` | 20 % | 30 % | yellowed grass `#677469`, lamp, warm hut light `#60554a` | `013-forest-mono-on-televi...
+line 42
+  - | Hunter's house | `#060c14` `#162a3f` `#2b4159` `#5c7389` | 17 % | 44 % | lamp over table and sewing machine | `019-stuffed-family-at-dinner.jpg` |
+  + | Hunter's house | `#060c14` `#162a3f` `#2b4159` `#5c7389` | 16 % | 45 % | lamp over table and sewing machine | `019-stuffed-family-at-dinner.jpg` |
+line 43
+  - | School | `#070c13` `#0f1f31` `#24303d` `#5b6168` | 14 % | 61 % | brown wood, cream tiles, a red toy | `034-school-locker-corridor.jpg` |
+  + | School | `#070c13` `#0f1f31` `#24303d` `#5b6168` | 16 % | 48 % | brown wood, cream tiles, a red toy | `034-school-locker-corridor.jpg` |
+line 44
+  - | Hospital | `#040c1a` `#0b2033` `#203243` `#4e5c69` | 13 % | 62 % | red control lamps `#864a42`, torch | `054-hospital-corridor-fuse-box.jpg` |
+  + | Hospital | `#040c1a` `#0b2033` `#203243` `#4e5c69` | 13 % | 60 % | red control lamps `#864a42`, torch | `054-hospital-corridor-fuse-box.jpg` |
+line 45
+  - | Pale City | `#0b1018` `#182431` `#46627d` `#7b9baf` | 23 % | 36 % | white screens, yellow coat | `072-pale-city-and-signal-tower.jpg` |
+  + | Pale City | `#0b1018` `#182431` `#46627d` `#7b9baf` | 22 % | 38 % | white screens, yellow coat | `072-pale-city-and-signal-tower.jpg` |
+line 46
+  - | Tower | `#0e153a` `#1c2665` `#443488` `#8860ad` | 19 % | 32 % | violet light `#9232ca`, skin pink | `088-tower-stairs-in-violet-light.jpg` |
+  + | Tower | `#0e153a` `#1c2665` `#443488` `#8860ad` | 21 % | 21 % | violet light `#9232ca`, skin pink | `088-tower-stairs-in-violet-light.jpg` |
+line 49
+  - ...**Mono is dull on purpose:** grey-brown bag, olive coat. Six in yellow draws the eye first (guess); one player of the first game often got confused which of the two he was steering, now that its heroine walks beside him (translated from Portuguese).
+  + ...**Mono is dull on purpose:** grey-brown bag, olive coat. Six in yellow draws the eye first, and that has a price. In dark rooms one player saw the yellow coat, steered it in thought and noticed too late that the shadow behind was the hero (N331). Another, used to Six from the first game, often mixed up which of the two was being steered (P962, translated from Portuguese).
+line 68
+  - ... brighter than the wall; the exit is lit, but less than the thing one needs; bright areas together cover only 2 to 4 % of the picture inside and about 9 % in the city (measured average).
+  + ... brighter than the wall; the exit is lit, but less than the thing one needs; bright areas (more than half of full brightness) together cover only 2 to 4 % of the picture in the forest, the house, the school, the hospital and the tower, and about 8 % in the city (same measurement as in part 3).
+line 73
+  - ...of a camera. One player: "I can't think of many video game worlds that feel this tactile."
+  + ...of a camera. One player: "I can't think of many video game worlds that feel this tactile." (P386)
+line 82
+  - ...yer minds the pools of water that are cut open for the viewer "in an aquarium sort of way".
+  + ...yer minds the pools of water that are cut open for the viewer "in an aquarium sort of way" (P82).
+line 136
+  - - **Hunted:** long vertical shape behind the hero, diagonals, lamp swings (`040-neck-reaches-through-the-door.jpg`).
+  + - **Hunted:** one pale shape pushes across the empty half of the picture towards the hero (`041-teacher-head-at-the-shelf.jpg`; without him in `040-neck-reaches-through-the-door.jpg`), or hands from both sides point at him (`063-corridor-of-grabbing-arms.jpg`); he himself is the one bright small thing in the middle.
+line 148
+  - ...1080p at 60 frames with a GTX 570 on low, GTX 760 on high (Steam). Runs well on Steam Deck, about four hours of battery (player) |
+  + ...1080p at 60 frames with a GTX 570 on low, GTX 760 on high (Steam). Runs well on Steam Deck (P476, P502, P699, P709), about four hours of battery (P502) |
+line 149
+  - ... RX 6800. Single players report: stops of 2 to 3 seconds when a new area loads (Steam Deck), a picture that is too dim and cannot be changed, about 30 frames with a GTX 1080. Stutter with ray tracing on RX 6800 cards is known |
+  + ... RX 6800. Single players report: stops of 2 to 3 seconds when a new area loads (Steam Deck, P736), a picture that is too dim and cannot be changed (N755), about 30 frames with a GTX 1080 and little more than 10 in the rain (P425). Stutter with ray tracing on RX 6800 cards is known |
+line 162
+  - 4. The view is sometimes blocked by something in front, for example a table cloth (one player, Steam review).
+  + 4. The view is sometimes blocked by something in front, for example a table cloth (P836).
+=== 05-story-and-characters.md
+line 43
+  - | She was always like that | She breaks the fingers of a wooden hand, smashes a Bully, enjoys the fire; in chapter 1 she runs away from her rescuer |
+  + | She was always like that | She breaks the fingers of a wooden hand, smashes a Bully, warms herself at the burning Doctor (P178; Cultured Vultures); in chapter 1 she runs away from her rescuer |
+line 46
+  - | It is about trust and loneliness, not about reasons | A long Chinese review (67 votes) reads them as two withdrawn children, one hooked on television and one on her toy, who pull each other out for a while |
+  + | She felt the hunger coming and dropped him so as not to eat him | The hunger begins right after the fall, in the extra scene; Tom's Guide and a Chinese review (P354) report this theory, the latter without believing it |
+line 47
+  + | It is about trust and loneliness, not about reasons | A long Chinese review (P354, 67 votes) reads them as two withdrawn children, one hooked on television and one on her toy, who pull each other out for a while |
+line 49
+  - ...res I, i felt like a monster. By the end of Little Nightmares II, i felt like the victim."
+  + ...res I, i felt like a monster. By the end of Little Nightmares II, i felt like the victim." (P563)
+line 51
+  - **What players read into the places:** one Russian review (37 helpful votes) sees in the forest reckless hunting, in the school empty-headed children, in the hospital victims of plastic surgery and in the city people glued to the television. Others connect the city with the phones and the internet of today.
+  + **What players read into the places:** one Russian review (P97, 37 helpful votes) sees in the forest reckless hunting, in the school empty-headed children, in the hospital victims of plastic surgery and in the city people glued to the television. Others connect the city with the phones and the internet of today (P53, P174).
+line 53
+  - ... find the giant eye behind it all an easy way out, "a Lovecraftian horror story all along". Others say that the last act needs a stronger enemy, or that Six's step is not prepared well enough. See `09-what-players-disliked.md`, point 9.
+  + ... find the giant eye behind it all an easy way out, "a Lovecraftian horror story all along" (P270). GamesRadar+ misses a real enemy in the last act; others say that Six's step is not prepared (N438). See `09-what-players-disliked.md`, point 9.
+line 62
+  - 6. **Silence.** No music under the fall, only the sounds of the tower (guess from descriptions; I could not listen to the scene).
+  + 6. **Time in the sound.** In the corridor with the door one hears a steady ticking; Cultured Vultures takes it as a hint at the ring. Whether music plays under the fall: not found (looked in the walkthroughs, the explanation of the ending, the music review and the player reviews).
+line 80
+  + - **As the giant in the tower (chapter 5):** black hair, yellow coat, arms too long and bent too often; she sits round a tiny music box, peaceful until somebody strikes it (`090-giant-six-guards-the-music-box.jpg`). One player feared nothing in the game so much as this huge body that only wants to hide around a little box (P215, translated).
+line 85
+  - ...*Personality:** a lonely collector. He stuffs animals and people and sits them at a table.
+  + ...*Personality:** a lonely collector. He stuffs animals and people and sits them at a table. The publisher: he goes through the wild "with cold ambition" and collects "new trophies for the groaning walls of his shack".
+line 86
+  - - **Habits:** works at his table, searches with the lamp, shoots at what he sees. No swift movement, only patience.
+  + - **Habits:** cuts meat and skins at his bench, sweeps the lamp over the grass, looks round when birds fly up, shoots at what he sees and sticks the barrel into the tunnel after the children (gamepressure).
+line 87
+  + - **Role:** jailer of Six and first owner of a place. He is the one who teaches all stealth and chase rules of the game: cover that holds one shot, grass, diving, a pit, a friend who runs ahead. He is also the first guilt the two children share, because they lift the gun together.
+line 88
+  + - **Memorable:** the set table with the stuffed family. A Chinese review with 97 votes reads it as a hangman's wish for a home (P414), another as a flight from loneliness, for which he also keeps the girl (P891); a third sees stuffing at his own arm and takes him for one of his dolls (P174, a player's reading). **Against it:** for some he is the weakest of the five, "very anti-climatic", dead before one knows him (N7), almost faceless and typical (N55, translated).
+line 94
+  - - **Habits:** writes, collects jars, turns her head before her body.
+  + - **Habits:** writes, collects jars, turns her head before her body, practises the piano alone. A piano player among the reviewers hears temper in it: the left hand hammers every triplet (P593).
+line 95
+  + - **Role:** the warden of the whole school. She comes back in five scenes of one chapter (class room, glass store, library, laboratory, music room with air shaft; `02-content.md`, 2.8 to 2.18), each time with a new rule for the player, and a child she sees has the pupils after it as well (Cultured Vultures). PC Gamer finds her used too often.
+line 97
+  - - **Memorable:** the monster that positive reviews name most: about 80 of 998 (word count, so rough).
+  + - **Memorable:** the monster that positive reviews name most: about 90 of 998 (word count, so rough).
+line 104
+  + - **Role:** the small fry of the school and the first enemies that can be beaten. They set the traps, carry Six away and so start the rescue; later one of their heads is the ticket through the canteen. Under the Teacher they show what her school makes of children: two reviews point to the empty skulls, pupils who learn on without a brain (P52, 271 votes; P152).
+line 105
+  + - **Memorable:** heads that crack "open like eggshells" (GamesRadar+) and are hollow; they "screech and swarm" like a horde at play. And the moment when Six, just freed, kills one with her bare hands: two Chinese players name it as the moment in which they saw that she had changed, or how she bears a grudge (P593, P178).
+line 111
+  - - **Habits:** move only in the dark, with a rattle; reach out.
+  + - **Habits:** Patients sit or lie like dummies while light is on them and come with a rattle when it leaves them; they reach out through doors. Hands drum and run on their fingers, climb, draw back before they jump.
+line 112
+  + - **Role:** the Patients are the exam for the torch: one alone, then two, then a corridor of arms, then a hall. One of them is a lock too, since he sits in the wheelchair that is needed. The Hands are the herald: first a single living hand as a warning, then whole bodies (P106). Hands can be beaten, Patients only held off.
+line 113
+  + - **Memorable:** the sound. "The rattle of the mannequins lurching through the dark is also going to take some time to fade" (GamesRadar+). A player who votes no says they "live rent free in my head now" (N386), another stopped for weeks: "I'm terrified" (P429). One reads them as the shadows inside oneself, which stretch out a hand only when one does not look (P174, translated).
+line 118
+  + - **Habits:** lives on the ceiling ("ceiling bound", GamesRadar+). Crawls over it and over shelves, now and then lets himself down to look after a patient (GamesRadar+), lifts beds and shelves to see who is under them, grunts when a breathing machine stops and is there at once.
+line 119
+  + - **Role:** owner of the hospital, but seen only in its second half. He turns the rule of the chapter round: until then the danger stood on the floor and a bed was shelter, now it comes from above and the bed is picked up. He is also the one enemy whose end the player decides.
+line 120
+  + - **Memorable:** he does evil and cares at the same time. "When something goes wrong with a patient, the Doctor comes to his side without a moment of doubt" (P414, 97 votes, translated); another player begs: "spare the Doctor, he is good" (P60, 61 votes, translated). **Against it:** only two appearances (P795), one single way to attack (P347), and he looked more frightening in the concept pictures (P189).
+line 126
+  + - **Habits:** stand before the glass, sway, watch even in the bath; rush to the next lit screen when theirs goes dark and run down whoever switched it off; stand in rows on a roof and step off.
+line 127
+  + - **Role:** the people of the city and at the same time the movable parts of its puzzles: one sends them from room to room with the remote control. One player calls them less an enemy than a puzzle scene (P347, translated). They carry the theme of the whole game, looking away. Two reviews that vote no find this too plain, one calls it "on-the-nose" (N272, N278).
+line 133
+  - - **Role:** the one who is feared most is the one who once was the hero. Theory: he takes Six to break the ring.
+  + - **Habits:** climbs out of a lit television, walks and never runs, is gone and stands nearer, bends down to look through the gaps in a floor (Cultured Vultures), stretches out one hand. Near him the picture trembles, the signal hisses, a heavy heartbeat sets in (P618) and the hero moves as in slow motion (N492, N608).
+line 134
+  + - **Role:** the one who is feared most is the one who once was the hero. He parts the two children, drives Mono to the tower and is the last one in his way. Theory: he takes Six to break the ring. Players find hints that he spares Mono: he goes easy in the chase (P287), and when he catches him one sees no killing as with the others (P178); both are readings of players.
+line 135
+  + - **Memorable:** the two hands on the inside of the glass before he comes out (`080-hands-inside-the-television.jpg`); the figure far back in a corridor that grows step by step (P618); his own music, which "really makes you panic" (P189); and the discovery in the last minute that one has been running from oneself. **Against it:** he is "barely in the game" (P969), and the duel is too simple for so much build-up (P347).
+line 138
+  - - A mass of flesh and eyes, the heart of the building. No face, no motive. Players are divided: a good last shock or an easy answer.
+  + - **Looks:** walls of wet flesh with eyes of all sizes (`092-flesh-with-eyes-chase.jpg`). No face.
+line 139
+  + - **Personality, habits:** none that can be seen. It fills the corridor and follows; it looks.
+line 140
+  + - **Role:** the heart of the building and perhaps the master of all others. A Chinese review with 97 votes takes the eyes that are drawn everywhere for the true culprit and the bosses for its puppets (P414, a player's reading).
+line 141
+  + - **Memorable:** the eye that stood on doors, blackboards and the music box since the first hour is suddenly alive. Players are divided: a good last shock or an easy answer (P270).
+line 145
+  - - **The Lady:** the ruler of the ship in the first game; here only a small statue (`02-content.md`, 4.4).
+  + - **The Lady:** the ruler of the ship in the first game; here only a small statue in a flat that is entered from the roofs (`02-content.md`, table of the Glitching Remains, chapter 4, fourth remain).
+line 148
+  - ... world (Steam news). Some players say that comics and videos help to make sense of the end; one recommends the game just as much to players who know none of them.
+  + ... world (Steam news). Some players say that comics and videos help to make sense of the end (P323, P702; N433 misses answers even at 100 %); one recommends the game just as much to players who know none of them (P67).
+line 155
+  - ...ets Mono walk in front onto the traps; when fleeing you cannot even see her tail lights" (translated from Chinese).
+  + ...ets Mono walk in front onto the traps; when fleeing you cannot even see her tail lights" (P881, translated from Chinese).
+=== 06-sound-and-music.md
+line 3
+  - ...itive reviews (31 %) and in many negative ones too. I found almost no complaint about them.
+  + ...itive reviews (31 %) and in many negative ones too. I found almost no complaint about them; one Chinese review misses catchy new tunes, since the good ones are mostly variations on the first game (P810).
+line 64
+  - | **His own theme** | Thin Man | he is coming; one player: it "really makes you panic" |
+  + | **A steady ticking** | the dream corridor with the eye door (Cultured Vultures, explanation of the ending) | time; a quiet hint that the story runs in a ring |
+line 65
+  - | **Rain** | whole Pale City | outside or inside; under a roof it feels like shelter (guess) |
+  + | **His own theme** | Thin Man | he is coming; one player: it "really makes you panic" (P189). In his corridor chase there is only the hiss of a broken signal and one heavy heartbeat (P618) |
+line 66
+  + | **Rain** | whole Pale City | outside or inside; one player praises the sound of this rain by itself (P307). Nintendo Everything names rain on the windows among the noises that fill the rooms |
+line 76
+  - 6. **Being under water** makes the voice dull and hurried (player).
+  + 6. **Being under water** makes the voice dull and more and more hurried until the hero comes up for air (P736).
+line 80
+  - - "Atmosphere and sound design hit harder than any jump scare ever could." (355 people found this review helpful)
+  + - "Atmosphere and sound design hit harder than any jump scare ever could." (P778; 355 people found this review helpful)
+line 81
+  - - "In this game even silence sounds scary." (translated from Russian)
+  + - "In this game even silence sounds scary." (P907, translated from Russian)
+line 82
+  - ...rboard, and the rasping breaths": one review with 62 helpful votes advises good headphones.
+  + ...rboard, and the rasping breaths": one review with 62 helpful votes advises good headphones (P35).
+line 84
+  - - Fans hear the album outside the game. One names a track, *Lost in Transmission*, which rang in his head for a whole afternoon (translated from Chinese).
+  + - Fans hear the album outside the game. One names a track, *Lost in Transmission*, that kept ringing for a whole afternoon after the headphones were off (P287, translated from Chinese).
+line 90
+  - ...yers, or anybody without sound on a train, must guess. A wrong door means starting again. Two negative reviews in my sample name it; one says it must be especially frustrating for the hard of hearing |
+  + ...yers, or anybody without sound on a train, must guess. A wrong door means starting again. Four negative reviews in my sample name exactly this: N523 (especially frustrating for the hard of hearing), N547 (people with hearing trouble had better not buy), N402 (the last level "impossible" without a guide if one cannot hear), N313 (a player whose computer has no sound). Two more were stuck there without naming the ear (N366, N860) |
+line 93
+  - | The shake in the gamepad cannot be switched off | Reported by one player and by PCGamingWiki |
+  + | The shake in the gamepad cannot be switched off | Reported by one player, who also failed to switch it off in Steam (N506), and by PCGamingWiki |
+=== 07-controls-and-interface.md
+line 19
+  - ...: the left hand does nothing but walk and crouch, the right hand has to do everything else.
+  + ...: the left hand does nothing but walk and crouch, the right hand has to do everything else (N17).
+line 25
+  - | Keyboard | can be changed, but at least three reviews say the change is lost after loading or restart; the torch and the look keys could not be split by one player |
+  + | Keyboard | can be changed, but four reviews say the change is lost after loading or a restart (N229, N257, N667, N861); one player could not put two actions that share a key on separate ones (N93) |
+line 26
+  - | Gamepad | cannot be changed (PCGamingWiki; seven reviews in my sample name it) |
+  + | Gamepad | cannot be changed (PCGamingWiki; nine negative reviews in my sample name it: N84, N89, N192, N242, N331, N757, N889, N928, N970) |
+line 31
+  - ...uble | Switch Pro pad on PC: both face buttons count as "back" in the menu for one player |
+  + ...uble | Switch Pro pad on PC: both face buttons count as "back" in the menu for one player (N95). DualSense: not recognised by Bluetooth, no shake over a long cable (N548); with others its shake is praised (P744). A cheap pad of another make got stuck in play, an Xbox pad did not (N817). The button hints show Xbox signs also with a PlayStation pad (question in the Steam forum, February 2021; no working answer there) |
+line 33
+  - **Gamepad advised:** two reviews say that the game itself recommends a gamepad, and about 30 reviews repeat the advice. The shop description on Steam that I read does not give it, so keyboard players learn it...
+  + **Gamepad advised:** eight reviews say that the game or its makers recommend a gamepad (N5, N159, N181, N336, N417, N715, P47, P799), one of them that it asks for one at the first start (N417). At least a dozen more give the same advice themselves (for example N282, P33, P222, P274, P880). The shop description on Steam that I read does not give it, so keyboard players learn it...
+line 39
+  - ...he torch on and off (review N315), one for the call (review N615), one for holding hands (a Chinese review, translated: the hint to take Mono's and Six's hands melted something in the writer). They show the button, never the reason.
+  + ...he torch on and off (review N315), one for the call (review N615), one for holding hands (P546, translated from Chinese: when the hint came that Mono can take Six's hand, something in the writer melted). They show the button, never the reason.
+line 40
+  - ...ry long, a short line may appear, for example "Use L toggle to push items" (review P173). A Chinese player learnt only after a first death that the torch beam can be moved (N207, translated).
+  + ...ry long, a short line may appear, for example "Use L toggle to push items" (review P173). By one Chinese account the hint that the torch beam can be moved comes only after a first death (N207, translated).
+line 73
+  - ...onds even on Switch (AV Club). But the hero first lies, gets up and walks, and that costs 3 to 10 seconds each time (range guessed from reviews).
+  + ...onds even on Switch (AV Club). But the hero first lies, gets up and walks, and that costs time again and again: "several seconds" (N629, translated), and for one player 20 seconds until the deadly spot can be tried once more (N442). At least six negative reviews complain of it (N331, N344, N399, N442, N629, N704).
+line 74
+  - ...n be raised in a file (PCGamingWiki). Steam Cloud works. Both PC versions share one save (Chinese review).
+  + ...n be raised in a file (PCGamingWiki). Steam Cloud works. Both PC versions share one save (P951).
+line 75
+  - ... be fetched again. "Checkpoints range from exactly where you died to multiple rooms over."
+  + ... be fetched again. "Checkpoints range from exactly where you died to multiple rooms over." (N773)
+line 86
+  - | Motion sickness | hardly a topic: in 1,996 reviews only a few people speak of dizziness, a Japanese one says it is better than in the first game |
+  + | Motion sickness | hardly a topic: in 1,996 reviews only four people speak of dizziness from 3D pictures: a Japanese one finds it better than in the first game (N547), a Chinese one blames only part one for it (P636), another never gets it with this view (P310), a Korean one warns (N581) |
+line 87
+  - ...board (ESRB) reads the roof scene as looking like suicide; a warning before it: not found |
+  + ...board (ESRB) reads the roof scene as looking like suicide; a warning before it: not found (looked in the guides and in the eight reviews that speak of suicide or of jumping off the roof); one Chinese review finds the scene startling because nobody hesitates (P45) |
+=== 08-what-players-liked.md
+line 8
+  - - Quotes are short and without names. Translations are mine.
+  + - Quotes are short and without names. Translations are mine. The numbers such as P571 or N53 are the numbers of the reviews in our own collection (P = positive, N = negative); "votes" = how many people marked the review as helpful.
+line 14
+  - ...s from one idea, in one player's words "a child moving through a world that feels too big". Nothing looks bought or borrowed. Detail tells who lives there.
+  + ...s from one idea, in one player's words "a child moving through a world that feels too big" (P129). Nothing looks bought or borrowed. Detail tells who lives there.
+line 15
+  - - **Quotes:** "I can't think of many video game worlds that feel this tactile." "Tim Burton movie in a MC Escher painting."
+  + - **Quotes:** "I can't think of many video game worlds that feel this tactile." (P386) "Tim Burton movie in a MC Escher painting." (P420)
+line 21
+  - ...ame conditions you to trust Six to catch you every time you jump a large gap. It's vile." "By the end of Little Nightmares I, i felt like a monster. By the end of Little Nightmares II, i felt like the victim." (175 helpful votes)
+  + ...ame conditions you to trust Six to catch you every time you jump a large gap. It's vile." (P571) "By the end of Little Nightmares I, i felt like a monster. By the end of Little Nightmares II, i felt like the victim." (P563, 175 helpful votes)
+line 27
+  - - **Quotes:** "Atmosphere and sound design hit harder than any jump scare ever could." (355 helpful votes) "In this game even silence sounds scary." (translated from Russian) "I think I had goosebumps throughout the whole game."
+  + - **Quotes:** "Atmosphere and sound design hit harder than any jump scare ever could." (P778, 355 helpful votes) "In this game even silence sounds scary." (P907, translated from Russian) "I think I had goosebumps throughout the whole game." (P91)
+line 33
+  - ...te:** it managed to "keep and multiply both the merits and the faults of the first part" (translated from Russian, 53 helpful votes).
+  + ...te:** it managed to "keep and multiply both the merits and the faults of the first part" (P702, translated from Russian, 53 helpful votes).
+line 40
+  - ...ten makes you curse her but also makes you miss her at the same time when you are apart." "This is the social contact I need in times of lockdown." (679 helpful votes)
+  + ...ten makes you curse her but also makes you miss her at the same time when you are apart." (P720, 74 votes) "This is the social contact I need in times of lockdown." (P3, 679 helpful votes)
+line 46
+  - ...* "It's a puzzle game with just the right touch of suspense to keep things interesting." (64 helpful votes)
+  + ...* "It's a puzzle game with just the right touch of suspense to keep things interesting." (P731, 64 helpful votes)
+line 50
+  - - **What exactly:** the Teacher first of all (named in about 80 of the 998 positive texts), then the Hunter and the Patients (about 50 each), the Doctor and the Thin Man (about 40 each). These are word counts, so rough.
+  + - **What exactly:** the Teacher first of all (named in about 90 of the 998 positive texts), then the mannequin Patients (about 70), the Hunter (about 50), the Doctor and the Thin Man (about 45 each). These are word counts in up to 14 languages (made again in January 2027), praise or not, so rough.
+line 51
+  - - **Why it works:** each is an adult from childhood with one rule of nature broken. Several players say she looks like their own teacher.
+  + - **Why it works:** each is an adult from childhood with one rule of nature broken. A Russian player recognises a teacher from 20 years ago in her (P40, 87 votes), a Chinese one the class teacher who stood at the back window (P52, 271 votes), another the long-necked ghost of a horror film seen as a child (P106).
+line 52
+  - ...r keeps "something human": the family table, the piano, the doctor who runs to a patient (from Chinese, 97 votes). Twisted figures that "deserve to be mentioned in the same breath as H.R. Giger and Masahiro Ito".
+  + ...r keeps "something human": the family table, the piano, the doctor who runs to a patient (P414, from Chinese, 97 votes). Twisted figures that "deserve to be mentioned in the same breath as H.R. Giger and Masahiro Ito" (P153, 91 votes). **Another view:** only the Teacher is great, the other big ones are ordinary (P347, 41 votes).
+line 58
+  - ... until I got to the hospital level. I haven't touched the game in weeks, I'm terrified." (42 votes) Even a negative review says the figures "live rent free in my head now".
+  + ... until I got to the hospital level. I haven't touched the game in weeks, I'm terrified." (P429, 42 votes) Even a negative review says the figures "live rent free in my head now" (N386).
+line 65
+  - - **Quote:** "can 100% this game in a single playthrough" with a guide (said even by a player who votes no).
+  + - **Quote:** "can 100% this game in a single playthrough" with a guide (N253, said even by a player who votes no).
+line 70
+  - - **Why it works:** people who avoid horror dare to play it, also families and children. One family with children of 6 and 4 finished it eight times.
+  + - **Why it works:** people who avoid horror dare to play it, also families and children. A Spanish parent writes that the children, 6 and 4 years old, have finished it about eight times (P114).
+line 71
+  - ... and I still love these games. There's no jumpscares, just creepy gorgeous environments." "a horror game without horror".
+  + ... and I still love these games. There's no jumpscares, just creepy gorgeous environments." (P481) "a horror game without horror" (P405).
+line 77
+  - - **Quote:** "Fear works best when it never lets me feel completely safe."
+  + - **Quote:** "Fear works best when it never lets me feel completely safe." (P920)
+line 78
+  - ... One content player needed "maybe 1 or 2 tries" for most and never more than three or four.
+  + ... One content player needed "maybe 1 or 2 tries" for most and never more than three or four (P908).
+line 83
+  - - **Quote:** "Brilliant Pacing" (heading of a review with 29 votes).
+  + - **Quote:** "Brilliant Pacing" (P974, heading of a review with 29 votes).
+line 87
+  - ...screens, a hospital that one Russian review reads as a place of victims of plastic surgery.
+  + ...screens, a hospital that one Russian review reads as a place of victims of plastic surgery (P97).
+line 89
+  - - **Quotes:** "The transmission offers escapism, but never an escape." "an allegory for childhood trauma, escape, media addiction, and the fragile nature of trust."
+  + - **Quotes:** "The transmission offers escapism, but never an escape." (P502) "an allegory for childhood trauma, escape, media addiction, and the fragile nature of trust." (P974)
+line 95
+  - - **Quote:** the checkpoints are "enormously better than the first game".
+  + - **Quote:** the checkpoints are "enormously better than the first game" (N253, from a no vote).
+line 99
+  - - **What exactly:** the pad beats like a heart when danger is near; every step can be felt on a PS5 pad.
+  + - **What exactly:** the pad beats like a heart when danger is near (P12, P90, P561); every step can be felt on a PS5 pad (P744). Seven positive reviews praise the shake (also P106, P307, P347).
+line 100
+  - - **Why it works:** the body gets the warning before the eyes have found the danger (guess).
+  + - **Why it works:** the shake comes exactly in the critical moments and makes them tenser, writes a player who otherwise often switches it off (P12, translated from Turkish).
+line 101
+  - ...each step of Mono "vibrated in such a nice way that it felt like a massage in the hands" (translated from Portuguese, PS5 pad on PC).
+  + ...each step of Mono "vibrated in such a nice way that it felt like a massage in the hands" (P744, translated from Portuguese, PS5 pad on PC).
+line 104
+  - ### 16. Good for watching together and on the go (about ten reviews wish for two, eight name the Steam Deck)
+  + ### 16. Good for watching together and on the go (nine reviews wish for two, eight name the Steam Deck)
+line 105
+  - ...ends and families pass the pad from death to death ("two people together can take turns", translated from Chinese). About ten reviews wish for real play with two, one of them (232 votes, translated from Chinese) "to go on an adventure with a friend, and then throw him down". Eight positive reviews name the Steam Deck, all content (one reports stops while new areas load); one of them measured about four hours of battery.
+  + ...ends and families pass the pad from death to death ("two people together can take turns", P737, translated from Chinese; P717 dares to play only with a friend beside). Nine reviews wish for real play with two (P72, P79, P92, P136, P249, P280, P821, P836, N305), one of them (P92, 232 votes, translated from Chinese) "to go on an adventure with a friend, and then throw him down". Eight positive reviews name the Steam Deck (P476, P502, P679, P699, P709, P736, P838, P981), all content; one reports stops while new areas load (P736), one gives about four hours for a full battery (P502).
+line 106
+  - - **Why it works:** short scenes and sudden deaths make natural points to hand the pad on (guess).
+  + - **Why it works:** alone one loses patience, with two the other takes over where one is stuck (P737).
+=== 09-what-players-disliked.md
+line 7
+  + - **Numbers** such as N53 or P571 are the numbers of the reviews in our own collection (N = negative, P = positive); "votes" = how many people marked the review as helpful.
+line 16
+  - ...** "too many times I had to do a section over because my character clipped a door frame" (100 votes). "a camera angle from a 2d mario game in a 3d environment" (26 votes). One player who votes yes: "demands too much precision to be this clunky".
+  + ...** "too many times I had to do a section over because my character clipped a door frame" (N53, 100 votes). "a camera angle from a 2d mario game in a 3d environment" (N281, 26 votes). One player who votes yes: "demands too much precision to be this clunky" (P750, 35 votes).
+line 19
+  - ### 2. Faults that end the game, known since 2021 and never repaired (about 26 %; positive 7 %)
+  + ### 2. Faults that end the game, known since 2021 and never fully repaired (about 26 %; positive 7 %)
+line 24
+  - | Burned toy gives no key, or the toy is missing | hospital furnace | at least 25 |
+  + | Burned toy gives no key, or the toy is missing | hospital, X-ray room and furnace | at least 37, all negative |
+line 25
+  - | Crank is not in the hand of the dead woman | attic, chapter 1 | at least 9 |
+  + | Crank is not in the hand of the dead woman | attic, chapter 1 | at least 17 (14 negative, 3 positive) |
+line 26
+  - | Top of a chess piece missing or invisible | school | at least 8 |
+  + | Top of a chess piece missing or invisible | school | at least 19 (18 negative, 1 positive) |
+line 27
+  - | Lift does not come, leaves alone, or hangs | hospital | at least 7 |
+  + | Lift does not come, leaves alone, or hangs | hospital | at least 13 (12 negative, 1 positive) |
+line 28
+  - | Fuse, hammer, remote control, stool, piano door | hospital, school, city | single ones each |
+  + | Fuse is not there, is invisible or flies off | hospital | at least 16, all negative |
+line 29
+  + | Television does not answer the remote control, or the hero takes the control out instead of going in | city | at least 10, all negative |
+line 30
+  + | Hammer, axe, stool or chair gone | school, city | at least 6, all negative |
+line 32
+  - - **Reason:** things are probably placed anew at a checkpoint and sometimes fall out of the world (guess). There is one checkpoint only, so the fault is saved too. The last big repair came in March 2021. The Enhanced Edition, made by another studio, comes up in 36 reviews of my sample (20 negative, 16 positive), and about 16 of them say or suspect that it is worse than the first version (faults, too dim, no HDR). One of its players writes that key items "were literally invisible".
+  + (Counted again in January 2027 by searching in several languages and reading the hits. Toy and key: N154, N192, N199, N207, N227, N259, N265, N299, N333, N378, N446, N448, N466, N477, N479, N513, N535, N565, N566, N584, N588, N595, N603, N645, N681, N696, N811, N854, N857, N864, N881, N883, N911, N913, N947, N968, N972. Crank: N121, N204, N227, N314, N371, N420, N523, N562, N616, N666, N712, N735, N954, N957, P178, P233, P917. Chess: N141, N199, N265, N354, N362, N393, N410, N455, N462, N523, N532, N590, N610, N614, N616, N666, N838, N972, P476. Lift: N27, N40, N44, N154, N259, N420, N527, N607, N618, N677, N693, N753, P141. Fuse: N33, N121, N199, N295, N360, N371, N374, N393, N420, N513, N562, N563, N735, N801, N874, N881. Television: N17, N141, N259, N409, N527, N529, N563, N746, N858, N947. Hammer, axe, seat: N248, N608, N730, N746, N806, N906. One review can name several. Sometimes going back to the checkpoint helps, sometimes only the whole chapter again, and for some not even that.)
+line 33
+  - - **Quotes:** "if they can't fix a known bug after all this time, I'm not confident the same thing won't happen in LN3" (43 votes). A player who likes the game: "every time I hit a difficulty I hesitate: is it a bug, or did I not find the key point?" (translated from Chinese)
+  + - **Reason:** things are placed anew when one dies or loads a checkpoint, and this fails at times. The makers' own patch notes of 17 March 2021 say it: "Fixed a bug where some objects would disappear, especially when the player died and respawned"; they name the attic key, the burned toys and the hospital lift one by one (Steam news). Players report the same faults until autumn 2026 (N954, N968, N972), so that repair did not reach far enough. There is one checkpoint only, so the fault is saved too. The Enhanced Edition, made by another studio, comes up in 42 reviews of my sample (20 negative, 22 positive), and about 16 of them say or suspect that it is worse than the first version (faults, too dim, no HDR). One of its players writes that key items "were literally invisible" (N839).
+line 34
+  + - **Quotes:** "if they can't fix a known bug after all this time, I'm not confident the same thing won't happen in LN3" (N479, 43 votes). A player who likes the game: "every time I hit a difficulty I hesitate: is it a bug, or did I not find the key point?" (P887, translated from Chinese)
+line 41
+  - ...yer dies repeatedly, and rapidly, in certain areas of a game, ALL of the horror is gone." In the first game, "When things went wrong, you had room to panic, spot a solution, and fix it before you died" (101 votes). "The first time you see it, it's creepy. The fifteenth? Refund please."
+  + ...yer dies repeatedly, and rapidly, in certain areas of a game, ALL of the horror is gone." (N41) In the first game, "When things went wrong, you had room to panic, spot a solution, and fix it before you died" (N369, 101 votes). A repeated fright: "The fifteenth? Refund please." (N665)
+line 46
+  - - **Reason:** nothing teaches the aiming; the light jumps to fixed directions; the figures stand outside the picture; two of the s...
+  + - **Reason:** the aiming is hardly taught (the hint names only on and off, N315; by one account a hint on the direction comes after the first death, N207); the light jumps to fixed directions; the figures stand outside the picture; two of the s...
+line 47
+  - ...ht was downright unbearable", so that "the gameplay itself becomes the scariest challenge". A short Chinese review with 179 votes says the designers of levels and menus should bow to the artists together, and curses whoever made the torch. At least five Chinese players say one needs "three hands"; two friends shared the keys and the mouse.
+  + ...ht was downright unbearable", so that "the gameplay itself becomes the scariest challenge" (both N604). A short Chinese review with 179 votes (N301) says the designers of levels and menus should bow to the artists together, and curses whoever made the torch. At least eight players say one needs three hands for it (N13, N42, N264, N355, N397, N405, N827, P354); two friends shared the keys and the mouse (N919).
+line 52
+  - ... other order; a Chinese player calls it a disordered dream whose levels need not connect (translated).
+  + ... other order; a Chinese player calls it a disordered dream whose levels need not connect (P347, translated).
+line 53
+  - ...that slow, creeping dread, it keeps throwing in loud set-pieces and timing-based chases" (22 votes). "I miss Inside and Limbo snappy controls". "not being alone the whole game heavily changes the general vibes".
+  + ...that slow, creeping dread, it keeps throwing in loud set-pieces and timing-based chases" (N796, 22 votes). "I miss Inside and Limbo snappy controls" (N738). "not being alone the whole game heavily changes the general vibes" (N940).
+line 56
+  - ### 6. Fighting (about 12 %; positive about 2 to 4 %)
+  + ### 6. Keyboard and mouse are guests (about 15 % name the keyboard; positive 6 %)
+line 57
+  + - **What exactly:** Shift + Ctrl for a slide, eight directions, grab held for minutes, changed keys that jump back after a restart (N229, N257, N667, N861). On pads run, jump and grab lie on one hand and cannot be moved (nine reviews, `07-controls-and-interface.md`, part 2).
+line 58
+  + - **Reason:** made for pads. The game recommends one (eight reviews say so), but the shop text does not.
+line 59
+  + - **Quotes:** "keyboard gymnastics" (N155). "That's a challenge for my fingers, not my mind." (N543)
+line 60
+  + - **For a new game:** switches instead of holding, every key free, a layout test before the first chase.
+line 61
+  + ### 7. Fighting (about 12 %; positive about 2 to 4 %)
+line 65
+  - ...uotes:** "Every time I'd stumble across a combat-oriented section, I would audibly sigh" (from a yes vote). "Why chose combat sequences when precision and perfect timing is impossible with this movement scheme?"
+  + ...uotes:** "Every time I'd stumble across a combat-oriented section, I would audibly sigh" (P944, from a yes vote). "Why chose combat sequences when precision and perfect timing is impossible with this movement scheme?" (N739)
+line 67
+  - ### 7. Keyboard and mouse are guests (about 15 % name the keyboard; positive 6 %)
+line 67
+  - - **What exactly:** Shift + Ctrl for a slide, eight directions, grab held for minutes, changed keys that jump back after a restart. On pads run, jump and grab lie on one hand and cannot be moved.
+line 67
+  - - **Reason:** made for pads. The game recommends one, but the shop text does not.
+line 67
+  - - **Quotes:** "keyboard gymnastics". "That's a challenge for my fingers, not my mind."
+line 67
+  - - **For a new game:** switches instead of holding, every key free, a layout test before the first chase.
+line 71
+  - - **Quotes:** "I would strongly suggest waiting for a sale" (107 votes). From Chinese, 316 votes: bought for 38 yuan a month before, now for a tenth.
+  + - **Quotes:** "I would strongly suggest waiting for a sale" (N29, 107 votes). From Chinese (P732, 316 votes, a yes vote): bought for 38 yuan a month before, now for a tenth.
+line 75
+  - ...s little to do with the city. Others hated breaking her music box and were given no choice.
+  + ...s little to do with the city. Others hated breaking her music box and were given no choice (N976 stopped there, N988; P454 did it with regret).
+line 77
+  - - **Quotes:** a Chinese review compares it to a hero of legend who kills his master after 81 trials, and the players must invent the reason. "most unnecessary betrayel i have ever seen".
+  + - **Quotes:** a Chinese review (N438) compares it to a hero of legend who kills his master after 81 trials, and the players must invent the reason. "most unnecessary betrayel i have ever seen" (N523).
+line 83
+  - - **Quotes:** "devs change rules on the fly". "sometimes Mono can jump further because the game needs him to".
+  + - **Quotes:** "devs change rules on the fly" (N485). "sometimes Mono can jump further because the game needs him to" (N470).
+line 87
+  - ...p the trolley must be pushed anew after each death; one player was stuck there for an hour.
+  + ...p the trolley must be pushed anew after each death; one player was stuck there for an hour (N640).
+line 88
+  - ...**Reason:** the same trick fills several rooms, and each death plays the whole chain again (guess).
+  + ...**Reason:** the same trick fills several rooms, and each death plays the whole chain again: after every death the trolley has to be pushed anew and the next try allows no slip (N640).
+line 89
+  - - **Quote:** "lazy game design decisions to extend the gameplay" (18 votes).
+  + - **Quote:** "lazy game design decisions to extend the gameplay" (N611, 18 votes).
+line 93
+  - - **What exactly:** after the end the names run for a long time; players say from 5 to 30 minutes. Closing the game may cost the last achievement or the extra scene.
+  + - **What exactly:** after the end the names run for a long time; players say from 5 minutes (N872) to half an hour (N396, N899). Closing the game may cost the last achievement or the extra scene.
+line 95
+  - - **Quote:** no skip button "in 20xx": "I would like to know whose arty fit this was" (translated from Chinese).
+  + - **Quote:** no skip button "in 20xx": "I would like to know whose arty fit this was" (N882, translated from Chinese).
+line 101
+  - ...th pain in the hands ("My fingers were getting sore from holding down the buttons so long"), with special pads, with bad ears.
+  + ...th pain in the hands ("My fingers were getting sore from holding down the buttons so long", N336; N253 has chronic pain in the hands), with special pads (N435), with bad ears (N402, N523, N547).
+line 105
+  - ...:** loading, the hero wakes, rises, trots back. Some checkpoints lie "multiple rooms over", some before the walk to fetch the weapon.
+  + ...:** loading, the hero wakes, rises, trots back. Some checkpoints lie "multiple rooms over" (N773), some before the walk to fetch the weapon.
+line 107
+  - - **Quote:** "Stand up animation is too slow when level reloads."
+  + - **Quote:** "Stand up animation is too slow when level reloads." (N331)
+line 111
+  - ...again. A counter stands at 8 of 18. A visit to an old chapter threw the real progress back.
+  + ...again. A counter stands at 8 of 18. A visit to an old chapter threw the real progress back (N180, N439, N473, N924).
+line 112
+  - ...son:** only chapters can be chosen, not scenes; achievements hang on a counter that Steam sometimes misses.
+  + ...son:** only chapters can be chosen, not scenes; achievements hang on a counter that Steam misses when the line is down or slow at that moment (N655, N795).
+line 113
+  - - **Quote:** "I collected all the pieces, and the counter stays at 8/18" (translated from Chinese).
+  + - **Quote:** "I collected all the pieces, and the counter stays at 8/18" (N612, translated from Chinese).
+line 117
+  - - **What exactly:** only the ear shows the way; slow walking; four blows with the same trick. "Ending segment timings are so brutal they've felt more like cyberpsort than atmospheric storytelling."
+  + - **What exactly:** only the ear shows the way (N313, N402, N523 and N547 name what that means for people who cannot hear); slow walking; four blows with the same trick. "Ending segment timings are so brutal they've felt more like cyberpsort than atmospheric storytelling." (P754)
+line 123
+  - - **Reason:** she moves by a script that sometimes lags or stops in a narrow place (guess).
+  + - **Reason:** she answers the same button for several things and her own walking path stops in narrow places. The makers repaired two such cases in March 2021: she listened to a call in the middle of a long jump and did not catch, and she got stuck on a railing (Steam news).
+line 124
+  - - **Quote:** "Six got me killed multiple times."
+  + - **Quote:** "Six got me killed multiple times." (N117)
+line 128
+  - - **What exactly:** about five minutes, one hat; needed for a full hat menu. In a sale it costs more than the game.
+  + - **What exactly:** about five minutes, one hat, 9.99 USD together with soundtrack and art book; needed for a full hat menu (N258), not for the achievement (P598).
+line 130
+  - - **Quote:** one hat of the add-on "costs more than the whole game after the discount" (translated from Chinese).
+  + - **Quote:** one hat of the add-on "costs more than the whole game after the discount" (P764, July 2025, translated from Chinese). On the day of reading it was the other way round: 4.99 USD against 9.89 USD.
+line 134
+  - - **What exactly:** "only blue and black", brown and grey, too dark to see a hole.
+  + - **What exactly:** "only blue and black" (N773), "flat, grey-looking" (N209), too dark and tiring (N828), so dark that one does not see the hero (N331).
+line 139
+  - ..."Multiplayer", but only one can play. Two reviews in my sample bought it to play as a pair.
+  + ..."Multiplayer", but only one can play. Two reviews in my sample bought it to play as a pair (N493, N980); a third expected it because of the adverts for part three (P917).
+line 140
+  - - **Reason:** a second child is always on the screen. The tags come from users and not from the publisher (guess).
+  + - **Reason:** a second child is always on the screen. The tags come from users, not from the publisher: the page itself calls them "Popular user-defined tags", while its list of features says "Single-player".
+line 168
+  - One player changed his vote: all his faults had come from the new version. "Do NOT play the enhanced edition!"
+  + One player changed the vote from no to yes, because all faults had come from the new version only: "Do NOT play the enhanced edition!" (P949)
+=== 11-how-ours-could-be-better.md
+line 32
+  - | Fights with a hammer | 09-6 | winning with the room (improvement 10) |
+  + | Fights with a hammer | 09-7 | winning with the room (improvement 10) |
+line 35
+  - | Three buttons held at once | 09-7 | switches and automatic grip |
+  + | Three buttons held at once | 09-6 | switches and automatic grip |
+line 62
+  - - So the player has "room to panic", which the first part gave and the second took away (review with 101 votes).
+  + - So the player has "room to panic", which the first part gave and the second took away (N369, 101 votes).
+line 76
+  - ... every room through each night in many ways and reports what cannot be finished. Take the five known faults of this game (missing crank, missing chess top, burned toy without key, hanging lift, lost fuse) as the first test cases.
+  + ... every room through each night in many ways and reports what cannot be finished. Take the six known faults of this game (missing crank, missing chess top, burned toy without key, hanging lift, lost fuse, television that does not answer) as the first test cases.
+line 97
+  - Answers 09-7, 09-13.
+  + Answers 09-6, 09-13.
+line 106
+  - Answers 09-6.
+  + Answers 09-7.
+line 209
+  - ...yer writes that this game ran fine even on a "worse than average potato laptop", as praise.
+  + ...yer writes that this game ran fine even on a "worse than average potato laptop", as praise (P156).
+=== 12-sources.md
+line 3
+  - ...ign-in, no paid page, no way round a block. Texts and pictures are for our own study only.
+  + ...ign-in, no paid page, no way round a block. Texts and pictures are for our own study only. The repair of January 2027 worked only from these saved pages, pictures and reviews; no new page could be opened then, and no search was made.
+line 13
+  + | https://steamcommunity.com/stats/860510/achievements/ | 2026-12-25 | the 18 open achievements with their share; the 17 hidden ones stand there only as a number, without share (asked for a pause at the first try, opened later) |
+line 14
+  + | https://store.steampowered.com/app/1282531/ | 2026-12-25 | the "Digital Content Bundle": what is in it, 9.99 USD, 4.99 on sale, 69 % good of 357 reviews |
+line 15
+  + | https://steamcommunity.com/app/860510/discussions/0/3105765614228494692 | 2026-12-25 | question of February 2021 about button signs for a PlayStation pad; no working answer |
+line 96
+  + | https://gameskeys.net/little-nightmares-ii-controls-guide | 2026-12-25 | keys on the keyboard; the same as on the game's own page |
+line 97
+  + | https://www.magicgameworld.com/?p=48106 | 2026-12-25 | buttons of the pad; the same as on the game's own page |
+line 123
+  + | https://www.metacritic.com/game/little-nightmares-ii/critic-reviews/?platform=xbox-one | 2026-12-25 | 79 on Xbox One from 26 tests: 17 good, 8 mixed, none bad (the page counts 25) |
+line 224
+  - | https://steamcommunity.com/stats/860510/achievements/ | 2026-12-25 | asked for a pause | rates of the 17 secret achievements, and with them the share of players who finish each chapter |
+line 236
+  - | Price of the add-on alone | Steam, gamepressure, press (one player review names 9.99) |
+  + | An offer of the add-on entirely by itself | Steam sells it only in the "Digital Content Bundle" for 9.99 USD (page 1282531); gamepressure and the player reviews name no other way (prices there: N34, N148, N392) |
+line 237
+  + | Whether the pad shakes while one tunes a television | both walkthroughs, PCGamingWiki, the ten player reviews that name the shake |
+line 238
+  + | Whether the Thin Man reacts to steps or to the call | both walkthroughs, player reviews |
+line 239
+  + | Whether music plays while the hero falls at the end | walkthroughs, explanation of the ending, music review, player reviews |
+=== images/index.md
+line 41
+  - | 034-school-locker-corridor.jpg | place | School corridor of crooked lockers, Mono and Six (still without raincoat) on uneven boards | Straight things are bent: every locker leans a little, so nothing feels safe | https://www.techradar.com/reviews/little-nightmares-2 |
+  + | 034-school-locker-corridor.jpg | place | School corridor of crooked lockers on uneven boards, just after the first fight: Mono drags the hammer towards us, a porcelain Bully girl (school dress, white sock, strap shoe) sits slumped against a locker on the right; Six is not there, the Bullies have carried her off | Straight things are bent: every locker leans a little, so nothing feels safe; a beaten enemy lies there like a dropped doll, without blood | https://www.techradar.com/reviews/little-nightmares-2 |
+line 42
+  - ... the bait; Six crouches on the left | Bait, trap and later stepping stone are one object; many players die once to learn it | https://www.gamepressure.com/little-nightmares-ii/school/zfe25c |
+  + ... the bait; Six crouches on the left | Bait, trap and later stepping stone are one object; the guide shows it as "Seconds before death", so one learns it by dying | https://www.gamepressure.com/little-nightmares-ii/school/zfe25c |
+line 71
+  - | 065-fuse-through-the-chute-to-six.jpg | play | Mono carries the heavy fuse to a chute in the bars, Six waits on the other side | Two sides of one puzzle in one frame; the companion's yellow shows where help is | https://culturedvultures.com/little-nightmares-2-chapter-3-hospital-walkthrough/ |
+  + | 065-fuse-through-the-chute-to-six.jpg | play | Mono alone with the heavy fuse in front of a metal chute that sticks out of the bars; behind the bars only a round stool and a flat mat (Six, who takes the fuse on the other side, is not in this picture) | The chute is the one shape that leans out into the room and has a light edge, so the eye finds the way through the bars; the prop is as wide as the hero, so he looks busy and slow | https://culturedvultures.com/little-nightmares-2-chapter-3-hospital-walkthrough/ |
+241 places changed since the copy of 02.01. 05:05
