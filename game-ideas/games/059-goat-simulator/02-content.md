@@ -23,7 +23,7 @@ There is also a four-room GoatZ tutorial map and four phone-only event maps: Tri
 | Mode | What it is |
 |---|---|
 | Custom game | Choose a map, any number of forms, 1 to 4 players (`images/104-custom-game-screen-and-main-menu.jpg`) |
-| GoatZ before / after the outbreak | Free roaming, or survival with hunger |
+| GoatZ before / after the outbreak | Free roaming, or survival with hunger; phones have only the survival game |
 | GoatZ easy | "No Hunger" and "Casual" forms |
 | Time trial | 60 seconds for the best score in GoatVille |
 | Leaderboards | Best scores of all players |
@@ -62,8 +62,8 @@ There is also a four-room GoatZ tutorial map and four phone-only event maps: Tri
 |---|---|
 | Put-In Hotel, skyscraper | Lift, lobby, pool on a lower roof, concert with a mouse-headed DJ on top (`images/106-rooftop-concert-with-dj.jpg`) |
 | Cabrito Park (fairground) | Ferris wheel, spinning rides, mechanical bull, roller coaster that needs six batteries (`images/030-fairground-ride-city-bay.jpg`) |
-| Weathers | Hat shop with six hats, paid with stacks of money you carry in on the tongue (`images/033-hat-shop.jpg`) |
-| Sewer | Drain pipe at the harbour; four turtle fighters (`images/026-turtle-fighters-in-the-sewer.jpg`) |
+| Weathers | Hat shop with six hats; a seventh, a crown, lies in the Capra Restaurant & Bar or in the gallery (wiki). Paid with stacks of money you carry in on the tongue (`images/033-hat-shop.jpg`) |
+| Sewer | Drain pipe in the river beside the fairground, under the bridge; four turtle fighters (`images/026-turtle-fighters-in-the-sewer.jpg`), on consoles people in green tracksuits |
 | Dam with catapult | Ten gas bottles explode together; shoots the goat across town |
 | Whale in the bay | Stand on it, be thrown to the hotel roof (`images/034-standing-on-the-whale.jpg`) |
 | Parkour course, skate ramp | Practice for wall runs and boards |
@@ -150,6 +150,78 @@ There is also a four-room GoatZ tutorial map and four phone-only event maps: Tri
 
 ### GoatVille High
 **Place:** American school with clock tower, gym, football field and student house. **Goal:** 15 quests. **New:** school life (`images/086-school-football-field.jpg`, `images/087-prom-night-in-the-gym.jpg`).
+
+## Versions and how they differ
+
+Everything in this file describes the full PC game of 2014 unless a line says otherwise. The other versions are the same game with parts cut, changed or added. (Official wiki, pages "Mobile Version", "Console Version", "Old-Gen Console Version", "PC Version", "Goat Simulator: Remastered", "Low Gravity Testing Facility" and "Enemies", and the phone guide on player.one of December 2016; all saved on 2026-12-25.)
+
+### Which version has what
+
+| Subject | PC (2014) | Consoles | Phones | Remastered (2024) |
+|---|---|---|---|---|
+| Maps | Two base maps and four theme maps | The same | The same, cut down; also GoatVille High and three event maps | All PC maps and GoatVille High |
+| GoatZ | Free roaming before the outbreak, or survival | No difference named | Survival only | No difference named |
+| PAYDAY crew | Change between four animals at any time | No difference named | One animal at a time | No difference named |
+| Choosing forms | Before the map loads | During play (D-pad down); Xbox 360 and PS3 in the pause menu | During play | During play, from a menu that mixes forms |
+| Pause | The world goes on | The world stops | Not found | Not found |
+| Keys | Free to change | Fixed | A second touch layout can be chosen (free version 2.13) | Not found |
+| Player-made content | Workshop and the makers' editor | None | None | None (Steam review P487 complains of it) |
+| Adult jokes | Can be switched on or off | Always off | Always off | Not found |
+| Graphics settings | Yes | Not listed by the wiki | Not listed by the wiki | Not found |
+| Players on one screen | Up to 4 | 4, or 2 (see `00-overview.md`) | No shared screen named; the Apple Arcade version has daily score challenges against friends | See `00-overview.md` |
+
+### Phones: what is different on the maps
+
+| Map | Difference |
+|---|---|
+| GoatVille | A train runs on a track between two tunnels. A lever sends it onto an unfinished track, where it crashes. No other version has it, though it can be seen on the map choice of Remastered |
+| GoatVille | The Low Gravity hall stands elsewhere. Lick the black hole on the second floor of the building site, drag it to the green tube beside the track and drop it there: it becomes an opening, and you slide down a long bend into the hall |
+| GoatVille | The building site has three floors instead of six, the start house one instead of two; the roof of the gas station cannot be destroyed. A school bus leads to GoatVille High |
+| GoatVille, Goat City Bay | Fewer trophies (number not found), all cars blue, one model for all goats, other models for the people, who have fewer lines and only make sounds when they are hurt |
+| Goat City Bay | A hostile "Slender Goat" in the cemetery; "You can't enter a house", says the wiki, without naming which |
+| MMO | You cannot type in the chat; the giant mermaid outside the map is gone |
+| GoatZ | No time before the outbreak, no elephant form (Fireman Goat) |
+| PAYDAY | One animal at a time, a large part of the desert cut, no cows, no "Goatball", no prank "Space Cow", white instead of teal wheelchair parts |
+| Waste of Space | No small map, other test chambers, a loading screen before the domes and the museum, which cannot be looked into from outside |
+
+**Look:** textures, shading, dynamic shadows, bloom, motion blur, edge smoothing, particles and plants were all reduced so that the game runs fast enough.
+
+**Only on phones:** Goat Bucks, daily challenges, mystery boxes (**not for ours**, see `03-progression-and-economy.md`), adventure zones, and the event maps Trick or Bleat, Winter or Whatever and Lover Fair. The wiki adds that in the free version a form won on an add-on map works on that map only.
+
+**Forms phones lack:** Goast, Fireman, Censored, Half a Goat and Juvenile (wiki page of each), and those that only the PC has (see below).
+
+**Other ways to forms on phones** (player.one, an iPhone version of December 2016; later versions may differ):
+
+| Form | Way on the phone |
+|---|---|
+| Classy, Egg, Jet Pack, Spider | Open from the start |
+| Ripped | 3 trophies of GoatVille |
+| Tall | 5 trophies of GoatVille |
+| Pitching Machine (on PC "Power Pitcher") | 6 trophies of GoatVille |
+| Feather | 10 trophies of GoatVille |
+| Anti-Gravity | Go through the Low Gravity hall by way of the black hole and come out at the far end |
+| Rocket-Skate | 1 trophy of Goat City Bay |
+| Giant (there "Whale Goat") | 3 trophies of Goat City Bay |
+| Robot | 6 trophies of Goat City Bay |
+| Hitchhiker | Lick the towel "42" beside a pool at the foot of the mountain |
+| Space | Carry a part from the crashed UFO to the alien resurrection device in a garage |
+
+### Consoles
+
+- The pause menu really stops the game. The buttons cannot be changed. Score and tasks stand nearer to the centre, because some televisions cut off the edge.
+- The main menu shows one map that joins all maps and the trophy progress of each; you can zoom into one (`images/088-map-choice-as-an-island-switch.jpg`). Locked forms can be looked at before you have them. The view through the goat's eyes is gone.
+- **Forms that cannot be had:** Builder, Spider (the wiki calls it "Uncle Goat" here), I Am Bread, I Am Toaster, I Am Baguette; by two other wiki pages also Fake Goat and Balloon Goat. Inventory works only in the MMO map, Goat Zero only in GoatZ.
+- In the sewer of Goat City Bay people in green tracksuits with coloured headbands stand in for the four turtles, with the same voices and behaviour. Flowers replace the mushrooms. "Boulder of Death" is only "Boulder", "Michael Bay" is "Bayhem". The weapon thief of GoatZ has a censored head.
+- **17 achievements cannot be had:** Cardio kills your gains, Columbian Sugar Lord, Don't Panic, FINALLY, Flip-Kick, GoatBuilt, Goatta catch 'em all!, Here's Johnny!, I can't believe that worked, Maximum MLG Big Plays, Neckbeard, Powerhoof SMASH, Stand by for Goatfall, SteamWorld Goat, The mage's favourite, The Savage, and Involuntary QA, because the console game cannot be crashed on purpose.
+- Adult jokes are always off, for the sake of the ESRB rating T.
+- Xbox One has its own light: sunrise in GoatVille, a greenish tone in Goat City Bay. Until June 2020 viewers of a stream could drop objects into the game through the service Mixer.
+
+### Only on PC, and Remastered
+
+- **Only on PC:** the Workshop and the makers' editor, free keys, graphics settings, the switch for adult jokes, and the forms Builder, Spider by the blue crystal ("Uncle Goat"), I Am Bread, I Am Toaster and I Am Baguette. The wiki's PC page also lists Burger Goat; its console page does not say that it is missing there.
+- **Remastered:** new textures, new light and new plants, every add-on and the school map in one purchase, forms mixed and changed during play, general repairs ("they mainly fixed the boring ones", says the wiki). It has 42 achievements instead of 127 (Steam). Differences in place and light: `04-art-and-look.md`.
+
+**For a new game:** phones got smaller maps, fewer floors and loading screens, yet also the train, which no other version has. So plan each place so that it still works with half its floors and fewer things. Keep choosing forms during play, a real pause and looking at locked forms in every version from the start (our own conclusion).
 
 ## 3. Tasks and quests
 
@@ -251,9 +323,11 @@ The wiki has pages for them but nearly all are empty, so only names and what oth
 | Romance (four) | **Not for ours**: quests of friendship or rivalry |
 
 ### GoatVille High (15)
-Graffiti (spray on stencils), Head of School (throw the head teacher out), The Camper (ring at the van), Library Card (return books), Book Thieves (beat them), Statue (make your own), Free the Pupils (end detention), Lockers (jump into one), Release Buck (free the live mascot), Hurdle Run (come first), Prom Queen (take her place), Art Class (paint), She-Who-Shall-Not-Be-Goat (magic club, **not for ours**: an inventors' club whose foam machine runs wild), Score with a Cheerleader (jump through the goal while holding her; the wording is a crude pun, **not for ours**: score with the mascot costume), Rolling Stoned (enter the camper van; drug pun, **not for ours**: a mattress seller's van that makes you drowsy).
+Graffiti (spray on stencils), Head of School (throw the head teacher out), The Camper (ring at the van), Library Card (return books), Book Thieves (beat them), Statue (make your own), Free the Pupils (end detention), Lockers (jump into one), Release Buck (free the live mascot), Hurdle Run (come first), Prom Queen (take her place), Art Class (paint), She-Who-Shall-Not-Be-Goat (magic club, **not for ours**: an inventors' club whose foam machine runs wild), Score with a Cheerleader (jump through the goal while holding her; the wording is a crude pun, **not for ours**: score with the mascot costume), Rolling Stoned (ring the school bell and enter the camper van that arrives, where a history lesson waits; drug pun, **not for ours**: a mattress seller's van that makes you drowsy).
 
-## 4. Goat forms: all 120
+## 4. Goat forms: 120 described, two more known by name
+The two known only by name are "French Goat" (Valentine update of 2017) and the secret "Pumpkin Goat", both on phones. What they do and how to get them: not found (the wiki's pages on the phone versions and on Waste of Space only list the names).
+
 A form (the game says "mutator") changes looks, body or power. On PC you tick any number of them before the start; all their powers then fire with the one key R. "Start" = open from the first minute. "Trophies" = the small gold goat statues of that map. Pictures: `095-group-picture-of-goat-forms.jpg`, menu `090-goat-form-menu-during-play.jpg`. (Source: wiki page of each form; Steam guide for the numbers of trophies.)
 
 ### GoatVille (21)
@@ -287,13 +361,13 @@ A form (the game says "mutator") changes looks, body or power. On PC you tick an
 | Form | What it is and does | How to get it |
 |---|---|---|
 | Tornado | Small whirlwind that throws things away | Carry the wind statue from the middle wind wheel to its altar |
-| Repulsive | A stink cloud pushes everybody back | Lick the drain pipe in the sewer |
+| Repulsive | A stink cloud pushes everybody back | Go into the drain pipe in the river beside the fairground; it leads to the sewer |
 | Classy Goat | Penguin; slowest walk, fastest run, slides on its belly | 10 trophies (sources differ: 5, 10 or 30) |
 | Shopping Goat | A goat stuck in a shopping trolley; fast, rolls up walls, no headbutt | 20 trophies |
 | Rocket-Skate | Skates with rockets, legs flail; flies when limp | 30 trophies |
-| Spider Goat | The tongue shoots where you look and pulls you there | Lick the blue crystal in the workshop |
+| Spider Goat | The tongue shoots where you look and pulls you there | Lick the blue crystal in the workshop (the wiki's form list says "Spider Goat", its menu and console page "Uncle Goat"; not on consoles; on phones open from the start) |
 | Deadgoa7 | Mouse mask with blue light; music starts and all people dance (`026-turtle-fighters-in-the-sewer.jpg`) | Stand on the DJ's desk on the roof |
-| Builder Goat | Goat of cubes; places blocks of grass, stone or wood | Find three blocks (skate ramp, cemetery, fairground) |
+| Builder Goat | Goat of cubes; places blocks of grass, stone or wood | Find three blocks (skate ramp, cemetery, fairground); PC only |
 | Hitchhiker | A whale falls from the sky | Bring towel "42" to the crashed UFO |
 | I Am Baguette | French bread with cap and scarf; an anthem plays, people dance | Two quests in a row (PC) |
 | Goat Rider | A man sits on your back | Mechanical bull; lasts only for the session |
@@ -307,7 +381,7 @@ A form (the game says "mutator") changes looks, body or power. On PC you tick an
 | Magician | Fire ball and explosion of cards | Start (class). **Not for ours** (magic, cards); a cook who throws hot pancakes would play alike |
 | Hunter | Fishing rod with a fish as whip | Start (class) |
 | Microwave | An oven on goat legs; shoots pizza, explodes | Start (class) |
-| Goast | A cartoon ghost that licks with an eyeball | Start |
+| Goast | A cartoon ghost that licks with an eyeball | Start (not on phones) |
 | Inventory | Bleating puts the licked thing "into the bag" | Start |
 | Zeus | Sparks jump from person to person, then they explode | Start |
 | Burger Goat | Shoots burgers; people who are hit grow fat | Level 5 |
@@ -315,7 +389,7 @@ A form (the game says "mutator") changes looks, body or power. On PC you tick an
 | Snail Goat | Walks on walls and ceilings without limit | Level 15 |
 | ExcaliGoat | A beam of light throws things and you back | Pull the sword out of the stone |
 | Wheel Goat | Stops time for everybody but you | Golden wheel in the cave |
-| Jouster | Horse and lance | Headbutt the galloping horse in the lists |
+| Jouster | Horse and lance | Headbutt the horse that now and then runs along the road at Goatwind Wall towards Mermaid's Tail |
 | Old Goat | A dinosaur; every step does damage | End of the obstacle course behind the mountain portal |
 | Jörgen | Goat in a bear costume; slow, growls | Quest "I Hate Bears" |
 | Mermaid Goat | Fish with four legs, only looks | Quest "The Mermaid" |
@@ -325,7 +399,7 @@ A form (the game says "mutator") changes looks, body or power. On PC you tick an
 | Scandinavian | Straw goat that sets things on fire | Burning hut in the winter version; Remastered all year |
 
 ### GoatZ (15)
-Most have two ways: one while strolling before the outbreak, one in the survival game.
+Most have two ways: one while strolling before the outbreak, one in the survival game. Phones have only the survival game, so the ways of the four phone-only forms in the middle column must work there (our conclusion).
 
 | Form | What it is and does | Before the outbreak | Survival |
 |---|---|---|---|
@@ -376,12 +450,12 @@ The first four are the crew you change between; the others are ordinary forms.
 |---|---|---|
 | Alien Queen | Shoots eggs; hit yourself and the steering is turned round | Be sucked into the flying saucer while limp |
 | Accountant | Piggy bank; collected money sometimes brings extra money; breaks after a high fall | Jump into the money bin |
-| Swindler | Calls up golden crates of money, the easiest way to the million (both guides) | Butt the boss in his lair after 100,000 dollars. The name stands in the wiki's menu, which has no page for it; that it belongs to this form is a guess from the boss's name, S. Windler |
+| Swindler | Calls up golden crates of money, the easiest way to the million (both guides) | Butt the boss in his lair after 100,000 dollars. The form is proven by both guides, its name is not: "Swindler" stands in the wiki's menu without a page, and the wiki's page on the phone versions lists it among the forms that only phones have. That it is this form is a guess from the boss's name, S. Windler |
 | Censored | Blurred rear end, everybody laughs | Find the four blue toilets one after the other, then enter the bath house (Badehaus) they lead to (not on phones) |
-| Half a Goat | Only the front half | By chance when using the transporter |
+| Half a Goat | Only the front half | By chance when using the transporter (not on phones) |
 | Pirated Goat | Makes plastic copies of things | Scan yourself in the 3D printer |
 | Professor | Electric wheelchair, computer voice, growing black holes | Five things into the particle accelerator |
-| Juvenile | Sprays paint on walls | Drop a guard into the empty cell |
+| Juvenile | Sprays paint on walls | Drop a guard into the empty cell of the slammer (wiki; "cannot be unlocked" on phones). The Russian guide names another way: bring an escaped prisoner back from the beach to his cell |
 | Tether | Ties two things together with a blue beam (`080-tether-of-blue-lightning.jpg`) | Tether gun in the test chambers |
 | Father Goat | Pulls things towards you, red glow | Throw one certain figure, the "Poor Helpless Sacrifice", into the volcano. **Not for ours** as a "sacrifice": throw a bag of laundry |
 | Good Goat | Pushes things away, blue glow | Throw the same figure into the ball pit instead |
@@ -397,8 +471,8 @@ The first four are the crew you change between; the others are ordinary forms.
 | Artsy Goat | White with paint splashes and a tyre round the waist; bounces three times when it lands | Butt the three easels of a crying painter |
 | Cheer Goat | With pompoms; people dance for ever | See quests; **scene not for ours** |
 | Prom Goat | Gold dust gives people crowns | Knock over the prom queen |
-| Hex Goat | Turns people into animals | **Not for ours** (magic); a costume cannon would do |
-| Stoned Goat | Powers not found | Quest "Rolling Stoned" with the camper van (guess from the names and one App Store comment). **Not for ours** (drugs); a sleepy goat that nods off in mid-run would do |
+| Hex Goat | Turns people at random into goats, sheep or mermaids, who then stay limp | Butt or run into the two magicians behind the school. **Not for ours** (magic); a costume cannon would do |
+| Stoned Goat | Powers not found | Quest "Rolling Stoned": ring the school bell, then sit through a history lesson in the "homeschooling" camper bus that arrives. **Not for ours** (drugs); a sleepy goat that nods off in mid-run would do |
 | Car Goat? | A goat as a car, headbutts, no wall run | 100 tokens from three races in Goat City Bay, 30 April to 26 May 2026 |
 | Chocolate Goat | Turns people into chocolate you can lick away | 12 hidden eggs = 100 tokens, 13 to 18 April |
 | Cool Goat | Skates on ice; snowmen freeze people | 100 tokens on the winter map |
@@ -435,7 +509,7 @@ Two parts, always the same result, no materials used up in quantity. (Steam guid
 | Survival | Longboard | Plank + "SKATE" sign |
 | Survival | Camp fire | Twig man + torch |
 | Survival | Food | Sugar + any other thing, even one that no other recipe uses |
-| Survival | Three household items (names not found) | Barrel + bin; bin + garden wheel; door sign + plank |
+| Survival | Three household items (names not found) | Barrel + bin; bin + pinwheel on a spike; door sign + plank |
 | Clothes | Clown/moon mask, box, fan, toilet-paper dress | One part + T-shirt each |
 
 Sum: 5 weapons, 8 survival recipes (bumper car 2, longboard, camp fire, food, household 3) and 4 clothes = 17. The sheet shows only the parts, never the result; the names come from the quest guide of 2015.
@@ -451,11 +525,12 @@ People are about 15 models named after staff members, dressed for each map (wiki
 | Who | Where | What they do |
 |---|---|---|
 | Goats | Fight ring | Push you out |
-| Four turtles with cloths | Sewer | Beat you |
+| Four turtles with cloths (consoles: people in green tracksuits with coloured headbands) | Sewer | Beat you |
+| "Slender Goat" (phones only) | Cemetery of Goat City Bay | Attacks whoever enters |
 | Police | PAYDAY, Waste of Space | Attack when they catch you; in PAYDAY they put you in a cell |
 | Bodyguards | GoatZ | Attack when you enter their area |
 | Elves, bears, dwarves | MMO | Have a health bar, fight weakly |
-| Eight kinds of zombies | GoatZ | Ordinary ones, spitting ones, zombie goats that charge, animal zombies, bodyguard zombies, later ghost versions, and half-naked men in boots and hat who steal your weapon and can only be stopped with the Heartbreaker, by drowning or by swallowing them (official wiki). The half-naked thief is **not for ours**: a scarecrow in patched rags who grabs the weapon and hops away |
+| Eight kinds of zombies | GoatZ | Ordinary ones, spitting ones, zombie goats that charge, animal zombies, bodyguard zombies, later ghost versions, and half-naked men in boots and hat who steal your weapon and can only be stopped with the Heartbreaker, by drowning or by swallowing them (official wiki). On consoles the thief has a censored head instead. The half-naked thief is **not for ours**: a scarecrow in patched rags who grabs the weapon and hops away |
 | Pirates, police ships | Waste of Space | Shoot at your ship |
 | Robot dogs | Test chambers | Shoot light beams |
 
@@ -645,5 +720,6 @@ All 127 by name. Percentages = share of all Steam players who have it. Steam's l
 - What exactly four of the 13 pranks and most space missions ask for: the wiki pages hold a title and one motto line, and the Russian and English guides only list achievements.
 - The full number of timed tasks in GoatZ (a guide lists 46; the game shows no list).
 - Trophies on GoatVille High and the phone event maps.
+- What the phone forms "French Goat" and "Pumpkin Goat" do and how to get them; how many trophies the phone maps have.
 - The names of the masks (30 or more) and hats: only a wizard's hat, a "fedora" and a crown are proven.
 - Which player-made content is most used; the Workshop is only described in `01` and `08`.

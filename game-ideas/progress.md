@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 0 waiting, 0 researching, 6 checking, 14 repairing, 48 done, 0 stuck (2027-01-02 00:29)
+**Now:** 0 waiting, 0 researching, 7 checking, 13 repairing, 48 done, 0 stuck (2027-01-02 00:31)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -68,7 +68,7 @@
 | 056 | Tonnix Gallery Heist | games/056-tonnix-gallery-heist | checking | a09d37c3839913359 | 2026-12-25 | Steam 5644030; finished 25.12. 10:16, all 182 written reviews read; check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended, picture 054 removed; next: check round 2; KEPT BACK, nobody works on it yet |
 | 057 | Untitled Goose Game | games/057-untitled-goose-game | checking | a8609708b389eecbf | 2027-01-02 | Steam 837470; finished 25.12. 10:15, 1,919 reviews read; check round 1; check 1: 6 gaps; check 1: 6 gaps, all mended; check 2: 7 gaps (2.1.2027); all 7 mended; next: check 3 |
 | 058 | Thief Simulator | games/058-thief-simulator | checking | a9b448d10fe6fe4dd | 2026-12-25 | Steam 704850; finished 25.12. 10:40, 1,992 reviews read; check round 1; check 1: 9 gaps; NO repairer yet (kept back for the 50 % pause); check 1: 9 gaps; check 1: 9 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
-| 059 | Goat Simulator | games/059-goat-simulator | repairing | a6629875108f8dbe6 | 2027-01-02 | Steam 265930; finished 25.12. 10:51, 2,079 reviews read; check round 1; check 1: 8 gaps; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 8 gaps; first repair; check 1: 8 gaps, all mended; check round 2; check 2: 4 gaps; second repair |
+| 059 | Goat Simulator | games/059-goat-simulator | checking | a6629875108f8dbe6 | 2027-01-02 | Steam 265930; finished 25.12. 10:51, 2,079 reviews read; check round 1; check 1: 8 gaps; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 8 gaps; first repair; check 1: 8 gaps, all mended; check round 2; check 2: 4 gaps; second repair; check 2: 4 gaps, all mended; check round 3 |
 | 060 | Squirrel with a Gun | games/060-squirrel-with-a-gun | removed | a7756d3051512af70 | 2026-12-25 | Steam 2067050; finished 25.12. 09:55, 1,544 reviews read; check round 1; check 1: 7 gaps; check 1: 7 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 061 | Octodad: Dadliest Catch | games/061-octodad-dadliest-catch | checking | duet-061-r1 | 2027-01-02 | Steam 224480; finished 25.12. 10:39, 1,575 reviews read; check round 1; check 1: 5 gaps; KEPT BACK, nobody works on it yet; taken by Duet 2.1.; check 1: 5 gaps, all mended; next: check round 2 |
 | 062 | Donut County | games/062-donut-county | done | a27a69cd6cfefce90 | 2027-01-02 | Steam 702670; finished 25.12. 10:05, 1,926 reviews read; check round 1; check 1: 5 gaps; check 1: 5 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 5 gaps, all mended; check round 2; check 2: 5 gaps; second repair; check 2: 5 gaps, all mended; check round 3; check 3: PASS, small corrections put in; 100 pictures; open points in _work/notes.md; done |

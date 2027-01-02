@@ -92,8 +92,10 @@ Basis: Steam reviews in all languages, ten equal periods from 2014 to 2026. A te
 
 ### 12. Player-made content in the Workshop
 
+(More frequent than points 10 and 11; it keeps its place so that the numbers used in the other files stay the same.)
+
 - **What:** maps, forms and modes made by other players (PC).
-- **How often:** about 42 of 994 (4 %).
+- **How often:** 63 of 994 (6 %) name the Workshop or player-made content as something good (77 good reviews with workshop, mod or the same words in other languages, every hit read; word list in `12-sources.md`).
 - **Why:** new jokes for free.
 - **Quote:** "Steam Workshop is also integrated into this title allowing you to download new maps, powers and even game-modes such as pinball." (2015)
 - **For a new game:** a simple level editor or a way to share layouts.

@@ -365,7 +365,8 @@ Searched in all 2,092 saved reviews; every hit was read and only those that mean
 | Point | Word list (parts of words, capitals ignored) | Hits | Counted |
 |---|---|---|---|
 | 09-8, lonely | lonel, alone, 孤独, 孤单, 寂寞, одиноч, одинок, einsam, solitar, solitári, yalnız, samotn, solitud; plus two reviews found by reading (P244, P431) | 23 | 5: P418, P391, P244, P431 (good), N266 (bad) |
-| 09-15, look | graphic, grafik, gráfic, grafic, graphis, 画质, 画面, 建模, 贴图, график, textur, текстур, グラフィック, 그래픽, visual, ugly, görsel, looks bad / ugly / old / outdated / dated; bad reviews only | 72 | 37: N26, 72, 149, 157, 199, 216, 240, 241, 286, 323, 433, 485, 525, 555, 558, 567, 589, 625, 636, 648, 660, 661, 674, 686, 703, 801, 805, 852, 923, 930, 1003, 1009, 1015, 1018, 1061, 1063, 1077 |
+| 08-12, Workshop | workshop, work shop, mod / mods / modded / modding / mody / modlar and the like as whole words, modificable, мод with its endings, мастерск, воркшоп, 工坊, 模组, 模組, モッド, ワークショップ, 모드, 창작마당, warsztat, atölye, community map / content, player made, custom map; good reviews only | 77 | 63: P13, 24, 29, 37, 39, 42, 57, 62, 66, 85, 92, 99, 101, 105, 106, 107, 108, 111, 123, 135, 142, 150, 169, 183, 189, 190, 229, 234, 236, 276, 290, 325, 346, 389, 392, 397, 401, 403, 419, 438, 440, 446, 473, 478, 481, 487, 534, 555, 656, 723, 731, 739, 743, 756, 778, 784, 786, 820, 826, 930, 955, 964, 986. Left out: Garry's Mod, "mode" in Turkish and Italian, doubts or neutral remarks (P30, 268, 626, 798) |
+| 09-15, look | graphic, grafik, gráfic, grafic, graphis, 画质, 画面, 建模, 贴图, график, textur, текстур, グラフィック, 그래픽, visual, ugly, görsel, looks bad / ugly / old / outdated / dated; bad reviews only | 72 | 38: N26, 72, 149, 157, 199, 216, 240, 241, 286, 323, 433, 485, 525, 555, 558, 567, 589, 625, 636, 648, 660, 661, 674, 686, 703, 801, 805, 852, 923, 930, 978, 1003, 1009, 1015, 1018, 1061, 1063, 1077 |
 
 ## Pages that refused, paused or are missing
 

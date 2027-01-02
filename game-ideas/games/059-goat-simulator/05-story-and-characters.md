@@ -55,7 +55,7 @@ Store text calls the goat the latest "simulation technology"; in Waste of Space 
 | Four ring goats | Field | A push-out contest; the winner's prize is a muscle goat |
 | G-2 | Container on the crane | A robot from the studio's game Sanctum; punches you out |
 | Deadgoa7 / the DJ | Skyscraper roof | A parody of the musician deadmau5 with a mouse head (`images/106-rooftop-concert-with-dj.jpg`) |
-| Four turtle fighters | Sewer | Parody of a cartoon team (`images/026-turtle-fighters-in-the-sewer.jpg`; do not copy) |
+| Four turtle fighters | Sewer | Parody of a cartoon team; on consoles people in green tracksuits take their place (`images/026-turtle-fighters-in-the-sewer.jpg`; do not copy) |
 | Dancers, barbecue woman, hat seller | City Bay | Small scenes |
 | The developers | Their own office, and an island | Makers as targets (`images/008-coffee-stain-office.jpg`). Their beach party island holds a stripper cage and a paddle pool of wine (**not for ours**: a paddling pool of lemonade and a dance floor) |
 
@@ -84,7 +84,7 @@ Store text calls the goat the latest "simulation technology"; in Waste of Space 
 | Dolph Spaghetti, dolphin in a wheelchair | The sharp one; background secret | Wheels climb walls; seat rises | `images/071-dolphin-drives-a-pickup.jpg` |
 | Humphrey Ciabatta, camel | Resilient, shrugs off heat | Drinks and sprays water; jumps higher | `images/069-bank-robbery-with-water-camel.jpg` |
 
-**GoatZ:** zombies of several kinds (walkers, spitters, large bodyguards, zombie goats, ostriches, penguins and elephants, later red "ghost" versions), half-naked men in boots and hat who steal weapons (**not for ours**: a scarecrow in patched rags), a governor who, once infected, turns into a red zombie bodyguard (official wiki), and a developer who cries in front of bad reviews.
+**GoatZ:** zombies of several kinds (walkers, spitters, large bodyguards, zombie goats, ostriches, penguins and elephants, later red "ghost" versions), half-naked men in boots and hat who steal weapons (on consoles a man with a censored head; **not for ours**: a scarecrow in patched rags), a governor who, once infected, turns into a red zombie bodyguard (official wiki), and a developer who cries in front of bad reviews.
 
 **Waste of Space:** colonists, miners and CrowdKicker staff with names and speech boxes, a food seller with a parasol (Shalo Urban), police and pirates in ships, convicts in orange, robot turret dogs and test cows; four romance partners (**not for ours**: four rivals who become friends).
 

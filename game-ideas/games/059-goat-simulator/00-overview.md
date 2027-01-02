@@ -1,6 +1,6 @@
 # Goat Simulator: overview
 
-This manual treats the first game (2014) with all its add-ons in full. The phone versions, the console versions and the 2024 "Remastered" version are described by their differences. The sequel (Goat Simulator 3, 2022) is a different game and only appears in `10-similar-games.md`. The owner's list was right: Steam number 265930 is this game.
+This manual treats the first game (2014) with all its add-ons in full. The phone versions, the console versions and the 2024 "Remastered" version are described by their differences (`02-content.md`, section "Versions and how they differ"). The sequel (Goat Simulator 3, 2022) is a different game and only appears in `10-similar-games.md`. The owner's list was right: Steam number 265930 is this game.
 
 ## Facts at a glance
 

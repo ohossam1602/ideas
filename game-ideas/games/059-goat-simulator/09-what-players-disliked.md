@@ -119,7 +119,7 @@ Basis: Steam reviews in all languages, ten equal periods from 2014 to 2026. A te
 (About as frequent as point 9; it stands last so that the numbers used in the other files stay the same.)
 
 - **What:** plain, blurry or ugly picture, stiff people with the same few movements.
-- **How often:** 37 of 1,085 (3 %) call the look bad, old or unpleasant (all 72 bad reviews with a word for graphics or looks were read).
+- **How often:** 38 of 1,085 (4 %) call the look bad, old or unpleasant (all 72 bad reviews with a word for graphics or looks were read).
 - **Why:** reviewers write that it was weak even for 2014, and by now it also loses against newer games and the makers' own Remastered version.
 - **Quotes:** "For a game made in 2014, the graphics aren't even that good." (2016) / "the graphics already look wooden" (2026)
 - **For a new game:** a clear drawn style of our own ages better than half-realistic models.

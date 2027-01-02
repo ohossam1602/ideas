@@ -304,4 +304,6 @@ Base/High extras: I Am Toaster (PC; quest The Eucharist = piece of bread on the 
 ## Problems and blockers
 - The network settings of this computer refuse every outside website, so no new page or picture can be fetched. Everything rests on what was saved on 2026-12-25.
 - Not found in the saved material: prices of the museum, the domes and the Carrier in Waste of Space; what four of the PAYDAY pranks and most Waste of Space missions ask for (empty wiki pages); powers of Stoned Goat, Chad and McGoat; names of three household recipes of GoatZ; percentages of 101 of the 127 achievements; size of the team in 2014; a new way to get Doctor Goat since goat bucks are no longer sold.
-- The name "Swindler" for the form that calls up crates of money is a guess from the wiki's menu and the boss's name.
+- The name "Swindler" for the form that calls up crates of money is a guess from the wiki's menu and the boss's name; the wiki's phone page even lists "Swindler Goat" among the forms only phones have, so the name may belong to another form.
+- Second repair (2027-01-02, no web search): not found in the saved material are what the phone forms "French Goat" and "Pumpkin Goat" do and how to get them, how many trophies the phone maps have, and whether Remastered pauses, lets keys be changed or has the switch for adult jokes. The phone ways to forms in 02 come from a guide of December 2016 and may have changed.
+- The wiki says the Switch version has no split screen; the Nintendo page and pictures show it. 00 follows Nintendo.
