@@ -41,7 +41,7 @@ One thing makes it hard: steps 1, 2 and 3 take away your view of the room at the
 
 ### The likeness bar
 - The host sets how close the copy must be. In the makers' pictures the line stands at 22% and at 43% of the bar (measured by us in the pictures).
-- Examples from the pictures: a simple neon portrait at 43%, van Eyck's Arnolfini couple (Italian merchants in Bruges) at 55%, a brown study at 61%. A 43% copy looks like a child's drawing and passes.
+- Examples from the pictures: a simple neon portrait at 43%, van Eyck's Arnolfini couple (an Italian merchant in Bruges and his wife) at 55%, a brown study at 61%. A 43% copy looks like a child's drawing and passes.
 - Players' screenshots show copies of the Girl with a Pearl Earring at 34%, 40% and 82%, all past a line at 22% (`051`, `053`, `056`). The one at 40% paints only the face, close up, as its reference photo does.
 - What counts seems to be colour in the right place. Large areas move the bar, fine lines hardly (guide site; it fits the pictures).
 - The fan wiki advises four passes: thick background, thick masses, normal brush for face and clothes, thin lines last, together about half a minute. Treat this time as its claim, not as measured.
@@ -63,6 +63,8 @@ One thing makes it hard: steps 1, 2 and 3 take away your view of the room at the
 5. **Guard the cell.** Whoever comes to free a friend is a sure catch ("The Trap Closed").
 
 Guards share a radio across the whole gallery. They carry the keycard and must not let anybody come too close from behind.
+
+**What a found fake gives the guard: nothing that we could find.** Close up he sees rough brushwork and tape, but no source names anything he can do at the frame, neither take the copy down nor give an alarm. Guide sites only advise calling it out on the radio (tontics.org) and searching the visitors near by (fan wiki). "when you spot a fake painting hung up it's already late", writes a player on 23 December, who wishes for a lockdown of all doors for about 45 seconds to find the one with the roll (forum). In a game about forgeries this is the central hole on the guard's side (our judgement).
 
 ### What gives a thief away
 | Sign | Why it works | Source |
@@ -119,7 +121,7 @@ You lose your tools when you are caught (N76, N86). They drop into a box that th
 
 | Thing | Time | Source |
 |---|---|---|
-| Round clock | chosen by the host; 30 and 60 minutes appear in the pictures | pictures |
+| Round clock | chosen by the host; 30 and 60 minutes appear in the pictures. Two players find the time too short for the thieves' work, without saying how long their clock ran (N76, N82) | pictures, reviews |
 | Real length of a round | not found; rounds can end early: by 17 December 9.7% of players had at least once caught *all* thieves within five minutes (a share of players, not of rounds) | Steam statistics |
 | Easy cut | 6.8 seconds without an interruption | measured in the makers' animation |
 | Hard cut | from seconds to "over 10 minutes" (P29, a player with a tremor) | review |
@@ -140,7 +142,7 @@ You lose your tools when you are caught (N76, N86). They drop into a box that th
 
 There is no easy, normal or hard. The host mixes it from: number of guards, number of paintings, clock, needed likeness, easy or hard cutting, outlines of friends, information about tools. "The game can be as easy or as difficult as you'd like with the different settings available." (P13)
 
-For newcomers the thief's side is clearly harder: he must know seven steps and a building without a map, the guard one thing. In the first two days only 5.8% of players hung a copy and 0.4% threw a roll into the van; nine days in it was still only 10.3% and 5.3% (whole funnel in `03-progression-and-economy.md`).
+More reviews find the thief's side too hard than too easy: seven say so (N34, N52, N76, N82, N86, P8, P60), two complain of the opposite (N9, P77). A thief must know seven steps and a building without a map, the guard one thing. Steam's achievement shares don't settle the question, because friends share the steps and only the one who does a step is counted (`03-progression-and-economy.md`).
 
 ## The first 15 minutes, step by step (since 22 December)
 
@@ -200,4 +202,4 @@ Times are our guess; the steps are from the update pictures and notes.
 6. Lock a thief in the security room without a card, instead of the cell; he can do nothing there (P18, forum of 24 December).
 
 ## What was not found
-Length of the chaos, range of the voice, walking speeds, number of floors with a plan, where the lost-items box stands, how the likeness is calculated, whether you choose your look or get one, which key lifts a person, which key takes a tool out of a drawer or a keycard from a guard (only a weak guide site says E), which key tapes the copy into the frame, what a dismissed guard does afterwards, the host's default settings, the average length of a round.
+Length of the chaos, range of the voice, walking speeds, number of floors with a plan, where the lost-items box stands, how the likeness is calculated, whether you choose your look or get one, which key lifts a person, which key takes a tool out of a drawer or a keycard from a guard (only a weak guide site says E), which key tapes the copy into the frame, whether a guard can take a copy down, what a dismissed guard does afterwards, the host's default settings, the average length of a round.

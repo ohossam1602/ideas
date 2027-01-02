@@ -63,7 +63,7 @@ Around 160 paintings and photographs hang on the walls (developer's answer on St
 | Bad art as evidence | A scrawl with 43% likeness hangs taped in a golden frame, and nobody notices | The fake is proof of how little anybody looks |
 | Slapstick | People are thrown, dropped through a trapdoor, fall out of a hole in the cell's ceiling | Fast, silent, no pain shown |
 | Rescue gone wrong | "I locked myself into jail while trying to get my friends out" (P11) | A good deed punished at once |
-| Toilet humour | Fart sounds, heists planned in toilet cabins | Named by the makers themselves in the content description |
+| Toilet humour | Fart sounds; forgeries painted in toilet cabins | The makers themselves name the fart sounds in the content description (Steam); the cabin as a place to paint is the fan wiki's advice |
 
 The makers call it "a cartoon heist comedy" with "mild slapstick violence with no blood or death". They also state plainly that "successful thieves are rewarded" (Steam, 2026-12-25). Age: 13 and up in the user agreement, 12 in Germany, 14 in Brazil (tontics.wiki), where Steam's rating names "Nudez" (nudity) among its reasons (store interface, 25 December 2026).
 

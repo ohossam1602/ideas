@@ -44,8 +44,9 @@
 ### 6. Makers who answer and repair fast
 - **What:** public rooms came some hours after release, a big update after six days, answers to angry reviews.
 - **How often:** 13 of 83 name the repairs or trust in the next ones.
-- **Why:** people forgive a poor start if they see somebody working on their complaint. The figures show it: of the reviews written until 21 December 44% were positive, on 22 December 57%, on 23 and 24 December 68% (our count).
-- **Quote:** "They're addressing a lot of the core issues people have had so far, so the dev is listening to the community." (P76)
+- **Why:** people forgive a poor start if they see somebody working on their complaint (guess). Two positive reviews show it, because their writers added a line after a repair: P2 after the public rooms came, P22 after the update of 22 December ("more playable", with thanks for reacting to criticism, translated).
+- **The figures point the same way but prove nothing** (our count): positive were 68 of the 154 reviews written until 21 December (44%), 12 of 21 on 22 December (57%) and 13 of 19 on 23 and 24 December (68%). The update came out only at 21:24 UTC on 22 December, so nearly all of that day lay before it. And 17 December, five days earlier, already had 24 of 42 (57%); the four days that followed had 38%, 30%, 47% and 45%.
+- **Quotes:** "They updated it! Public lobbies - it's fun" (P2) "They're addressing a lot of the core issues people have had so far, so the dev is listening to the community." (P76)
 - **For a new game:** keep the first two weeks after release free for repairs, and name the three most frequent complaints in the first post, as these makers did.
 
 ### 7. Fun even with strangers

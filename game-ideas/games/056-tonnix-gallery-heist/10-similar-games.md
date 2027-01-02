@@ -56,7 +56,7 @@ Outlaws live among the townsfolk of a western town and do missions. Sheriffs may
 - **Not for ours:** "Bribe the barman" is set in a saloon. Clean replacement: a tea house or a bakery.
 
 ### 5. Airport Security Sucks! (JakeHub and Metater, June 2026)
-Smugglers mix with travellers and carry forbidden things to the plane. Security agents steer the crowd with real voice commands, scanners, a dog and a parrot.
+Smugglers mix with travellers and carry forbidden things to the plane. Security agents steer the crowd with real voice commands, a dog and a parrot.
 
 - **Better:** the guards' job is active: they can make the whole crowd do something ("bark voice control commands", Steam) and then see who reacts wrongly. Lobbies as large as the host's PC allows, public lobbies, four maps, many modes, cosmetics, 2 GB of memory.
 - **Worse:** noise and shock count more than craft; the look is generic (guess from the store pictures).
@@ -73,7 +73,7 @@ Copy a famous painting with the mouse in about three minutes, with four to six c
 ### 7. Deceive Inc. (Sweet Bandits and Tripwire, March 2023)
 Spies wear holograms of guests, staff and guards, open a vault and flee with a briefcase.
 
-- **Better:** disguise can be changed at any time and opens doors according to rank. Gadgets, eight agents at the start, four large maps with secret ways (PC Gamer). Press score 82 of 100 at PC Gamer.
+- **Better:** disguise can be changed at any time and opens doors according to rank. Gadgets, three agents at the start and eight in all after about eight hours of play, four large maps with secret ways (PC Gamer). Press score 82 of 100 at PC Gamer.
 - **Worse:** PC Gamer's biggest quibble is that you can't see on your own screen how your disguise moves for others, so you can't judge your acting. No voice near you. Playing as a pair is "a miserable experience". NME names punishing progression (web search summary). The price fell to 1.99 in the sale of December 2026.
 - **Worth learning:** show players how they look to the others. Plan every group size from the start.
 
@@ -88,7 +88,7 @@ Four to fifteen players do small tasks on a ship; up to three secret impostors k
 Three to eight players: Heisters gather gems in a mansion that is built anew each round, Tricksters sabotage and attack them with disguises, invisibility, voice swapping and muting (Steam).
 
 - **Better:** a new layout every round, strong and funny abilities with waiting times, Windows and Mac, 14 languages, cloud saves. 95% of 174 reviews are positive.
-- **Worse:** weapons and jump scares instead of acting and craft; no computer crowd.
+- **Worse:** weapons and ambushes instead of acting and craft; no computer crowd.
 - **Worth learning:** voice tricks. Copying or changing a rival's voice turns the microphone into a tool. Rooms that change place cure "one map only".
 
 ### 10. The Marvellous Miss Take (Wonderstruck, November 2014)
@@ -127,7 +127,7 @@ Four chickens steal eggs back from one farmer, who sets traps and barricades the
 | **It's An "Honest" Work** (Black Coffee Panda, 2024, free, made for a contest, one player) | Forge 16 paintings and statues by hand, then swap them in a stealthy heist; score for likeness; gadgets (itch.io) | The closest relative of all. A player praises "watching the museum slowly fill up with forgeries of one's own design". Another mixed up two forgeries in his hands: show clearly which copy is held |
 | **Caught on Paper** (five makers, 2026, contest winner among 201 games) | Draw a suspect from a description, make the wanted poster, find him in a line-up (itch.io) | Drawing badly is funny for the hunter's side too |
 | **Relooted** (Nyamakop, February 2026, one player, 87% of 272) | A heist that brings 70 real African works of art back from Western museums (Steam) | A theft can be a good deed and teach something true |
-| **Passpartout: The Starving Artist** (Flamebait Games, 2017, 87% of 2,619 English) | Computer customers judge pictures painted by the player (Steam) | Reactions of people are a livelier score than a number. Not for ours: the hero's "wine addiction" joke |
+| **Passpartout: The Starving Artist** (Flamebait Games, 2017, 87% of 2,619 English) | Computer customers judge pictures painted by the player (Steam) | Reactions of people are a livelier score than a number. Not for ours: the joke about the hero's "expensive wine and baguette addiction" |
 
 **Not studied:** the art gallery map in the Roblox game Notoriety (a crew against computer guards, paintings carried off in bags; tontics.org). Snapped In The Act!, Loss Prevention, A WILD HEIST, Sneak & Snitch, Thieves Next Door, Red-Handed, Coppers & Thieves, Who Stole It! and Monaco are listed as "more like Tontics" (gorillasguild.com, 2026-12-25). Their pages were not read.
 

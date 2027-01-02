@@ -2,7 +2,7 @@
 
 **About the name:** no game called "Tonnix Gallery Heist" was found (Steam and web search, 2026-12-25). What exists is **"Tontics: Gallery Heist"**, Steam number 5644030, released nine days ago. Name and subject fit so well that this manual describes that game. "Tontics" probably plays on the Turkish word *tontik*, chubby and cute (guess: the makers have not explained the name).
 
-**How this manual was made:** nobody played or watched the game for it. It rests on the shop page, the makers' update notes, 49 official pictures, eight players' screenshots (five of them kept as pictures), all 182 Steam reviews with real text (83 positive, 99 negative; of 195 reviews on 25 December, 194 could be fetched), 22 forum threads and four guide sites. Video sites do not allow programs, so sound and movement are known only from descriptions and three short animations. Guesses are marked.
+**How this manual was made:** nobody played or watched the game for it. It rests on the shop page, the makers' update notes, 49 official pictures, eight players' screenshots (five of them kept as pictures), all 182 Steam reviews with real text (83 positive, 99 negative; of 195 reviews on 25 December, 194 could be fetched), 22 forum threads and five guide sites (one of them unreliable). Video sites do not allow programs, so sound and movement are known only from descriptions and three short animations. Guesses are marked.
 
 ## Facts
 
@@ -33,7 +33,7 @@
 | Steam rating (buyers) | **45% of 170, "Mixed"** | 2026-12-25, Steam |
 | All reviews | 93 positive, 102 negative = 48% | 2026-12-25, Steam interface |
 | Course of the rating | 38% on 17 December, 42% on the 18th, 39% on the 20th, 45% on the 25th (the store's score from 170 buyers; all 195 reviews give 48%) | tontics.org; Steam |
-| Share of positive reviews per day | until 21 December 44%, 22 December 57%, 23 and 24 December 68% | our count |
+| Share of positive reviews by date | until 21 December 44% (68 of 154), 22 December 57% (12 of 21), 23 and 24 December 68% (13 of 19). 17 December alone: 57% (24 of 42). The update came on 22 December at 21:24 UTC | our count; Steam news |
 | Press | no review; Metacritic has no score | 2026-12-25 |
 | Most players at once | 925 | 20 December, steamranker |
 | Players at once now | 566 (one count; the 24-hour peak was 855, steamranker, 24 December) | 2026-12-25, Steam |
@@ -59,7 +59,7 @@ Up to eight friends enter a gallery full of computer visitors, and chance makes 
 | **Whole game** | Round after round with new roles, new targets and new places for the tools. Points lead to 100 levels and ten badges, 43 achievements set tasks for experts. There is no story and no end; you play for the evening with friends |
 
 ## Where it stands today
-A strong idea with a rough start. The first days were lost through a long forced tutorial, a cutting task that did not forgive, stutter, missing rooms for strangers, and anger about machine-made pictures. Six days after release a large update repaired much of it, and the mood of new reviews turned. What still limits the game is that there is only one gallery and that few people are online (565 at one count, 855 at the peak of the 24 hours before; steamranker, 24 December).
+A strong idea with a rough start. The first days were lost through a long forced tutorial, a cutting task that did not forgive, stutter, missing rooms for strangers, and anger about machine-made pictures. Six days after release a large update repaired much of it. Of the 19 reviews of the two days after it 13 are positive (68%), of the 175 before 80 (46%). That points to a better mood (guess), but 19 reviews are few, and 17 December, five days before the update, had 57% too. What still limits the game is that there is only one gallery and that few people are online (565 at one count, 855 at the peak of the 24 hours before; steamranker, 24 December).
 
 ## The lesson in one line
 **The idea was good enough to win even angry players; the first half hour was not.** Everything else in this manual leads back to that.

@@ -6,7 +6,7 @@ Short version: almost nothing carries over from one round to the next. A round i
 
 Everything is earned and lost again within the round. This is the real progression of the game.
 
-The thief starts with empty pockets and climbs one ladder: tools, open doors, photo, copy, roll, delivery (steps in `01-gameplay.md`). Each rung can be shared among friends, and an arrest throws the caught one back to empty pockets. Two things are safe once they are done: a code that was typed in (since 22 December) and a roll in the van. A copy that hangs seems safe too; no source tells of a guard who took one down.
+The thief starts with empty pockets and climbs one ladder: tools, open doors, photo, copy, roll, delivery (steps in `01-gameplay.md`). Each rung can be shared among friends, and an arrest throws the caught one back to empty pockets. Two things are safe once they are done: a code that was typed in (since 22 December) and a roll in the van. A copy that hangs seems safe too; no source tells of a guard who took one down, and one guard complains that a found fake helps him no more (forum, 23 December; see `09-what-players-disliked.md`, point 8).
 
 The official task menu of 22 December shows "Steal any 3 of these 5 paintings", so a team has two spare targets in that setting (Steam news, 2026-12-22).
 
@@ -47,10 +47,10 @@ There is no cloud save (markan.games, 2026-12-24). Each Steam account has its ow
 | Time played when a review was written | half of the positive ones after 3.2 hours or more, half of the negative ones after 0.5 hours or less | 194 reviews fetched from Valve's interface, 2026-12-25 (182 of them with real text) |
 | Longest time played by a reviewer | 76 hours | same |
 
-### How far players really get
-The achievements work like a funnel. Share of players on day two (Steam statistics via tontics.org, 2026-12-17) and nine days after release (Steam's achievement page, 2026-12-25):
+### Which steps players have done themselves
+Share of players who have done a step **personally**, on day two (Steam statistics via tontics.org, 2026-12-17) and nine days after release (Steam's achievement page, 2026-12-25):
 
-| Step reached | 17 Dec | 25 Dec |
+| Step done personally | 17 Dec | 25 Dec |
 |---|---|---|
 | Picked up a tool | 51.5% | 58.9% |
 | Took a photo | 22.1% | 27.9% |
@@ -58,10 +58,12 @@ The achievements work like a funnel. Share of players on day two (Steam statisti
 | Cut out a painting | 7.0% | 12.2% |
 | Hung the forgery | 5.8% | 10.3% |
 | Threw a roll into the van | 0.4% | 5.3% |
-| First win as a guard | 37.6% | 40.4% |
-| First win as a thief | 33.3% | 53.1% |
+| First win as a guard (whole side) | 37.6% | 40.4% |
+| First win as a thief (whole side) | 33.3% | 53.1% |
 
-On day two a third of the players had won as a thief, but only one in 250 had ever thrown a roll into the van, the act the game is about. Many early thief wins probably came from guards who ran out of arrests or left (guess). Nine days in, after the update of 22 December made the cut easier and counted a jump into the van with the roll as a delivery, the throw had reached one player in 19. Still about seven in ten had never taken a photo and nine in ten had never hung a copy.
+**This is not a funnel and doesn't say how far players come.** By their texts the step achievements go to the one who does the step ("Cut a painting out of its frame for the first time", "Tape your forgery into the frame of a painting you cut"), and friends share the steps of a theft. A thief whose friends did the cutting and the hanging gets neither, yet wins with them. The share of players whose *team* got that far is therefore higher; it was not found.
+
+On day two a third of the players had won as a thief, but only one in 250 had personally thrown a roll into the van. Sharing alone hardly explains so wide a gap, since a round has seven thieves at the very most. Many early thief wins probably came without a throw, from guards who ran out of arrests or left (guess). Nine days in, one player in 19 had thrown a roll. By then the update of 22 December had made the cut easier and also counted a jump into the van with the roll as a delivery; whether such a jump gives the achievement for the throw was not found.
 
 ## How the game earns money
 
@@ -89,7 +91,7 @@ Every player needs a copy. A group of five therefore pays five times before anyb
 ## What players find unfair
 
 - **Losing every tool at an arrest**, then starting the hunt again (N76, N86).
-- **Thieves have seven jobs, guards one** (N34). See `09-what-players-disliked.md`, point 8.
+- **Thieves have seven jobs, guards one** (N34), and for two players the clock is too short for those jobs (N76, N82). See `09-what-players-disliked.md`, point 8.
 - **No reward to look forward to.** One player asks for outfits from common to legendary and for a currency for stolen paintings (N10), another for more outfits for visitors and guards (P77).
 - **Losing because of somebody else.** If a guard leaves, the last guard is alone and loses (P77). Part of this was mended on 22 December.
 - **Paying and finding nobody to play with** in the first two days (16 and 17 December), around the time public lobbies came (10 negative reviews, see 09-5).
@@ -98,5 +100,5 @@ Every player needs a copy. A group of five therefore pays five times before anyb
 
 1. A party game can live without unlocks, but then the first round must be great. Here the first round was a 20-minute lesson.
 2. Levels without rewards are a cheap start. A better reward is something the *group* sees: a wall with its own best fakes, a new wing of the museum, a silly hat for the guard.
-3. Look at the funnel table before adding content. If only one player in eight has ever cut a painting, ten new maps help that one in eight.
+3. Nine days after release 87% of the players had not yet painted a copy themselves (100 minus 13.4%), though the painting is what makes this game special: friends share the work, and some never got past the start. Let every player do each step once in the first rounds. The small shares are no argument against new maps: everybody in a round uses the building, not only the one who cuts.
 4. **Not for ours:** the wish for outfits "from common to legendary" usually ends in paid random boxes. Clean replacement: show every outfit with its task from the start, for example *deliver a painting while a friend carries you*, and give it for certain.

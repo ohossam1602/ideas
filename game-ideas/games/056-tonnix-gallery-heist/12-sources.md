@@ -10,7 +10,7 @@ All pages were read on **2026-12-25**. Everything was fetched with the shared to
 | Sure | 182 player reviews, 22 forum threads | what players like, dislike, tricks, bugs |
 | Fair | tontics.org (names its source for each fact), markan.games, steamranker | achievements table, numbers, estimates |
 | Weak | tonticsgalleryheist.wiki, tontics.wiki, guideworlds.com | tactics, names of places; always marked "fan wiki" |
-| Not used, except one line marked unconfirmed (E takes tools, in `07`) | tonticsgalleryheist.shop | invents things ("ranked match", "paint fully dry") |
+| Not used, except one line marked unconfirmed (E takes tools, in `07`) | tonticsgalleryheist.shop | invents things ("ranked match", "paint is fully dry") |
 
 **Mistakes found in the guide sites:** the charge is on the right mouse button (mouse icon in the store pictures `001`, `012`, `013`, `016`; `002` and `015` show T, probably from an older build (guess), and T now opens the task menu), and no picture or note shows the middle button that guide sites name; the charge needs more than 33 seconds, not about 28; the blank canvas roll is *found* and is not the stolen picture; only *wrong* arrests cost a chance; the visitors' names Tony, Rosie, Gus, Nora and Bert appear in no official source. tontics.org reads 35% in the picture of the old couple (`005`), but text and bar show 55%, and it calls the dark storeroom (`013`) a cell.
 
@@ -38,7 +38,7 @@ Lists: https://steamcommunity.com/app/5644030/discussions/ and https://steamcomm
 
 563676416987720725, 563676416987687825, 358763165798120731, 358763165798116772, 358763165798108794, 568179925765370971, 358763165798049640, 358763165798015125, 358763165797977174, 358763165797962694, 358763165797958093, 358763165797951002, 358763165797934187, 358763165797914854, 358763165797911475, 563676416987707403, 358763165797872490, 358762728126657593, 358762988944027594, 358762988943993177, 358762728126679709, 563676416987710043
 
-From them: public rooms on 16 December, freezes, microphone help, lock-in bug, wish for a hide-and-seek mode, criticism of the new arrest ring, no inverted camera, AI debate, a big streamer's visit, a wish for guards' jobs, the long cell tasks, the lost-items box, the developer's list of ideas.
+From them: public rooms on 16 December, freezes, microphone help, lock-in bug, wish for a hide-and-seek mode, criticism of the new arrest ring, no inverted camera, AI debate, a big streamer's visit, a wish for guards' jobs, a wish for a lockdown of the doors when a guard finds a fake, the long cell tasks and how hard it is to leave the cell, the lost-items box, the developer's list of ideas.
 
 **Not read: 19 threads and the comments under the two posts.** The site asked for long pauses, because many readers use it at once.
 
@@ -129,4 +129,4 @@ The numbers (N = negative, P = positive) are those in `_work/reviews/`. All 182 
 | steamcommunity.com | long pauses | 19 threads; only a handful of the players' screenshots were fetched |
 
 ## Still open
-Who the makers are (no site, no interview, no press kit; web search in English and Turkish), music style, voices as they really sound, length of a normal round, plan of the building, walking speeds, points needed for each level, the content of the two end films, how a look is given to a player, whether visitors dance.
+Who the makers are (no site, no interview, no press kit; web search in English and Turkish), music style, voices as they really sound, length of a normal round, whether a guard can do anything with a copy he has found, how many teams get a copy onto the wall, plan of the building, walking speeds, points needed for each level, the content of the two end films, how a look is given to a player, whether visitors dance.

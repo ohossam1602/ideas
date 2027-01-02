@@ -241,3 +241,10 @@ Developer replies to reviews (7 read; names never copied): public lobbies live a
 
 ## Lead's notes, 2 January 2027 (Claude in Omar's channel)
 - Web pages can't be opened from this computer: its network settings refuse every ordinary site. From here on every check and repair works from the saved pages of December 2026, the reviews, the Steam news and the pictures, plus search results. What would need a live page stands under "Open points".
+
+## Open points (January 2027, no web pages)
+- Can a guard take a found copy down, or give an alarm at it? Saved pages (22 threads, update notes, five guide sites) name nothing. It would be settled by later update notes (store.steampowered.com/news/app/5644030) or later answers in thread 358763165798049640.
+- How many teams (not single players) get a copy onto the wall or a roll into the van: no source; Steam counts only the player who did the step.
+- Does a jump into the van with the roll also give "Delivery Complete"? Not in the update notes; the achievements page or a newer guide could tell.
+- 17 of the 43 achievement shares of 25 December stand in no saved text (checker, round 2); steamcommunity.com/achievements/5644030 would show today's.
+- One WebSearch on 2 January 2027 about guards and found copies gave only links to other subjects.

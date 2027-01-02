@@ -40,13 +40,15 @@ Everything here is our own thinking, built on the points in `08-what-players-lik
 *Answers 09-8 and 08-1.* Each original consists of five to eight large areas and one funny detail (a fly on the nose, a missing tooth). The copy counts as good if the areas are right *and* the detail is there. A copy takes 30 to 60 seconds. Six paint pots instead of twenty blobs: less choice, more daring.
 
 ### 6. Fun from two players on
-*Answers 09-5 and 08-2.* Computer players fill both teams from the first day. Two friends can play together against a computer guard, or one against the other. Computer guards make understandable mistakes: they get tired, chat, go for a sandwich. Test with two people first, with eight last.
+*Answers 09-5, 09-8 and 08-2.* Computer players fill both teams from the first day. Two friends can play together against a computer guard, or one against the other. Computer guards make understandable mistakes: they get tired, chat, go for a sandwich. The lobby suggests a clock and a number of targets that fit the group: the fewer thieves, the fewer pictures and the more time for each, so that two can finish as well as eight. Test with two people first, with eight last.
 
 ### 7. One buys, three play
 *Answers 09-5, 09-17 and 08-11.* A free guest version joins any friend who owns the game, for ever. Guests cannot open rooms. The group decides in a minute, not after four purchases.
 
 ### 8. A guard has a working day
 *Answers 09-8.* Straighten a crooked frame, answer a question, find a lost child's parent, check a door. Each small job gives a hint (*the lady in the café saw somebody with a tube*). Now both sides have about five tasks, the guard's way can be guessed and used, and nobody only walks around and stares.
+
+**A found fake pays at once.** (In Tontics we found nothing that it gives the guard, and a player asks for a lockdown of the doors.) The guard who touches a hanging copy feels fresh paint: for 30 seconds he sees the two main colours of the copy, and the painter still has exactly these on his sleeves. At the same time the gate at the loading door rolls down, slowly and loudly, for 30 seconds. That is a clue and a head start, not a proof. The thieves keep the original they have rolled up, and the copy goes to the lost-property desk, from where a bold thief can hang it up again.
 
 ### 9. The guided tour
 *Answers 09-8 and 08-8.* Once every three minutes the guard may start a tour: he claps, and everybody in the room gathers and follows. Visitors nod, turn their heads, take a step back when he points. Players among them must do the same at the right moment. A hunter who moves the hiding place, and a thief who has to act on a stage.

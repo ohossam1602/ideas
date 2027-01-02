@@ -66,16 +66,18 @@
 - **For a new game:** the search should look innocent: a cloakroom, a museum shop, a lost umbrella. Visitors must sometimes open drawers and carry bags too.
 
 ### 8. Thieves have seven jobs, guards one
-- **What:** find, photograph, paint, cut, hang, carry, deliver against "grab somebody".
+- **What:** find, photograph, paint, cut, hang, carry, deliver against "grab somebody". Two things make it worse: the clock can run out on all this work, and a guard who finds a hanging copy can do nothing with it.
 - **How often:** N34, N52, N76, N82, N86, P8, P60 find the thieves too weak. The opposite: one guard cannot hold two thieves who keep breaking out (N9), and it is too easy for thieves who carry everything (P77). A forum post of 19 December asks for jobs for the guards too: a camera room to keep in repair, and things that visitors break.
-- **Why it hurts:** the best part, the hanging copy, is hardly reached. On the second day only 5.8% had hung one and 0.4% had thrown a roll into the van; nine days in, still only 10.3% and 5.3% (Steam statistics).
-- **Quote:** the guards "have only one thing to do while thieves must collect a lot of tools" (N34)
-- **Update:** better through easy cutting, task menu and shorter puzzles.
-- **For a new game:** count the steps of both sides. Give the guards work too (visitors who ask the way, a round of checks), and let a small success count.
+- **Too little time:** N76 and N82, both from before the update of 22 December; neither says how long the clock ran.
+- **A found fake gives the guard nothing:** one forum thread of 23 December ("Security Improvements"). The player would like to call a lockdown of all doors for about 45 seconds, to have a chance of finding the one who carries the picture.
+- **Why it hurts:** for the thieves the best part, the hanging copy, stands near the end of a long chain, and an arrest or the clock can end the round before it. For the guard the discovery comes too late to matter, although the forgery is the heart of the game (our judgement). How often a team gets a copy onto the wall was not found; Steam's shares count only the one who hangs it (see `03-progression-and-economy.md`).
+- **Quotes:** the guards "have only one thing to do while thieves must collect a lot of tools" (N34) "the amount of time it takes to do the heist isn't long enough" (N76) "timing is almost impossible to complete the task unless you have a huge group of players" (N82) "when you spot a fake painting hung up it's already late" (forum)
+- **Update:** better for the thieves through easy cutting, task menu and shorter puzzles. The clock was the host's own setting from the start, and the update notes name no change to it. The found fake is open.
+- **For a new game:** count the steps of both sides. Give the guards work too (visitors who ask the way, a round of checks), and let a small success count. Suggest a clock that fits the size of the group. Finding a fake must be worth something at once: a clue or a head start, never a proof.
 
 ### 9. The puzzles in the cell
 - **What:** too long or too hard: memory with 42 pairs, a stacking game that starts again after one mistake.
-- **How often:** N34, N64, P8, P25, P77, and a forum post of 19 December, which finds that the long tasks leave prisoners little reason to try.
+- **How often:** N34, N64, P8, P25, P77, and two forum posts: one of 19 December, which finds that the long tasks leave prisoners little reason to try, and one of 22 December ("its very hard to get out of the cell"); both were written before the update.
 - **Why it hurts:** you do something boring alone while your friends laugh outside. (guess)
 - **Quote:** "Minigames are too hard: They feel overly punishing and take too much time." (P25)
 - **Update:** better: 30 pairs, 9 pieces instead of 16, friends go on where you stopped.
