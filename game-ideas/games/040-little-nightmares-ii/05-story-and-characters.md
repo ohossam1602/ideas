@@ -39,7 +39,7 @@ She leaves through a screen. He lands between eyes and flesh, walks to a single 
 | Theory | What speaks for it |
 |---|---|
 | She saw his face without the bag and knew the Thin Man in it | The long look before she lets go; he has no bag on for the first time |
-| Revenge for the music box, the one thing she loved | She screams at each blow; the box is with her from the first meeting, and as a giant she sets it down before him as if to share it (N976, P531). Against it: by the comic the box belongs to the Hunter's house, and she ran from the cellar without it (P63) |
+| Revenge for the music box, the one thing she loved | She screams at each blow; the box is with her from the first meeting, and as a giant she sets it down before him as if to share it (N976, P531). Against it: one long review concludes that the box belongs to the Hunter's house, because in the comic she has none when he catches her, and she ran from the cellar without it (P63) |
 | She was always like that | She breaks the fingers of a wooden hand, smashes a Bully, warms herself at the burning Doctor (P178; Cultured Vultures); in chapter 1 she runs away from her rescuer |
 | The tower changed her | After the tower a dark shadow is parted from her and hunger begins |
 | She wants to break the ring | Without Mono no Thin Man, but exactly this makes him |
@@ -131,8 +131,8 @@ That this question is open is probably the main reason why people still write ab
 - **Looks:** suit, hat, very long limbs, a face like old paper, flicker around him (`010-thin-man-suit-hat-long-limbs.jpg`).
 - **Personality:** tired, slow, certain. The publisher: he goes on through this place "searching for something".
 - **Habits:** climbs out of a lit television, walks and never runs, is gone and stands nearer, bends down to look through the gaps in a floor (Cultured Vultures), stretches out one hand. Near him the picture trembles, the signal hisses, a heavy heartbeat sets in (P618) and the hero moves as in slow motion (N492, N608).
-- **Role:** the one who is feared most is the one who once was the hero. He parts the two children, drives Mono to the tower and is the last one in his way. Theory: he takes Six to break the ring. Players find hints that he spares Mono: he goes easy in the chase (P287), and when he catches him one sees no killing as with the others (P178); both are readings of players.
-- **Memorable:** the two hands on the inside of the glass before he comes out (`080-hands-inside-the-television.jpg`); the figure far back in a corridor that grows step by step (P618); his own music, which "really makes you panic" (P189); and the discovery in the last minute that one has been running from oneself. **Against it:** he is "barely in the game" (P969), and the duel is too simple for so much build-up (P347).
+- **Role:** the one who is feared most is what the hero himself becomes at the end: the same man, as most players read it, or only the one whose place he takes (part 3). He parts the two children, drives Mono to the tower and is the last one in his way. Theory: he takes Six to break the ring. Players find hints that he spares Mono: he goes easy in the chase (P287), and when he catches him one sees no killing as with the others (P178); both are readings of players.
+- **Memorable:** the two hands on the inside of the glass before he comes out (`080-hands-inside-the-television.jpg`); the figure far back in a corridor that grows step by step (P618); his own music, which "really makes you panic" (P189); and the discovery in the last minute that one has been running from oneself (by the more common reading, part 3). **Against it:** he is "barely in the game" (P969), and the duel is too simple for so much build-up (P347).
 
 ### The flesh in the tower (chapter 5)
 - **Looks:** walls of wet flesh with eyes of all sizes (`092-flesh-with-eyes-chase.jpg`). No face.

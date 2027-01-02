@@ -23,7 +23,7 @@ Sources: the game's own pages (`099-gamepad-layout-page.jpg`, `100-keyboard-layo
 | Point | State |
 |---|---|
 | Keyboard | can be changed, but four reviews say the change is lost after loading or a restart (N229, N257, N667, N861); one player could not put two actions that share a key on separate ones (N93) |
-| Gamepad | cannot be changed (PCGamingWiki; ten negative reviews and a positive one in my sample name it: N84, N89, N192, N242, N331, N630, N757, N889, N928, N970, P702) |
+| Gamepad | cannot be changed (PCGamingWiki; ten negative reviews and a positive one in my sample name it: N84, N89, N192, N242, N331, N630, N757, N889, N928, N970, P702; N630, N889 and P702 only say that the controls cannot be changed, without naming the pad) |
 | Hold or toggle | only hold. Grab, run and crouch have no toggle |
 | Speed of the stick, inverted axes | not in the menu pictures |
 | Shake | cannot be switched off (PCGamingWiki) |
@@ -96,7 +96,7 @@ The third part (2025, by another studio) got what was missing here: three colour
 2. **Running into the edge** of a table or door stops the hero dead, and he needs a second to get going.
 3. **Grabbing** fails when he stands a hand's width beside the thing; a held tool must be dropped with one button and is thrown with another.
 4. **Keys:** eight directions, too coarse for planks, duel and torch.
-5. **Slide** needs run plus crouch at the right moment, or he only ducks. By one account crouch must be tapped while he is already running; both keys held down from the start do nothing (N720).
+5. **Slide** needs run plus crouch at the right moment, or he only ducks. By one account crouch must be tapped while he is already running; both keys held down from the start do nothing (N720). Another gives it so for the keyboard: press crouch while running, then let go of both keys together (P47, 91 votes).
 6. **Strike** turns the hero to the last direction, not to the enemy.
 7. **Credits** cannot be skipped, but one has to see them for the last achievement and the extra scene.
 

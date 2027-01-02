@@ -13,7 +13,7 @@ The player moves one small boy, Mono, mostly from left to right through a chain 
 | Crouch | Quiet, lower outline, fits under tables and beds; in deep water the hero dives | Must be held; standing up again takes a moment |
 | Slide | Run, then crouch: slides under low gaps | As far as I found, not explained on screen; two players complain of that (N580, N720) |
 | Jump | Over gaps, onto edges | Distance depends on the run-up |
-| Grab | Hold edges, handles, ropes, objects, a lever, or the girl's hand | Must be held the whole time; letting go = falling |
+| Grab | Hold edges, handles, ropes, objects, a lever, or the girl's hand | Must be held the whole time; letting go = falling. On a rope he swings back and forth for momentum; with the keyboard one first lets go and then jumps off the first rope, but jumps off the later ones without letting go first (P47, 91 votes). One player needed over an hour and more than 30 deaths for a rope in the school (P411) |
 | Carry and throw | Small things (shoe, can, toy, soap, brain, fuse) | One thing at a time; keys go into the pocket by themselves |
 | Drag and swing | Axe, hammer, mallet, ladle, pipe | Slow, both hands, hero cannot climb with it |
 | Push, pull, turn | Crates, drawers, beds, televisions, wheels, cranks | Some things need two children |

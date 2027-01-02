@@ -64,7 +64,7 @@ Prizes: the NAVGTR Awards for the year 2021 went to the game for character desig
 
 ## The game in five sentences
 
-A small boy with a paper bag over his head wakes up beside a television in a dark forest and walks to the right. He frees a girl from a locked cellar, and from then on the two children climb, push, hide and run together through a hunter's house, a school, a hospital and a rainy city. Every place belongs to one grotesque grown-up who can kill a child with one touch, so the player sneaks, runs, and solves small puzzles with things that lie around. Above the city stands a tower whose television signal keeps the adults staring at screens, and the boy alone can touch the screens and step through them. At the end he saves the girl, she lets him fall, and he grows old in the tower until he has become the very man who hunted him.
+A small boy with a paper bag over his head wakes up beside a television in a dark forest and walks to the right. He frees a girl from a locked cellar, and from then on the two children climb, push, hide and run together through a hunter's house, a school, a hospital and a rainy city. Every place belongs to one grotesque grown-up who can kill a child with one touch, so the player sneaks, runs, and solves small puzzles with things that lie around. Above the city stands a tower whose television signal keeps the adults staring at screens, and the boy alone can touch the screens and step through them. At the end he saves the girl, she lets him fall, and he grows old in the tower until he looks exactly like the man who hunted him (the same man in a ring of time, or only his successor: both readings in `05-story-and-characters.md`, part 3).
 
 ## What makes it special
 
