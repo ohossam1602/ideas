@@ -1,0 +1,321 @@
+=== 00-overview.md
+line 83
+  - ...omething to look at and listen to it is outstanding, as something to play it is average; "S Tier Music. A Tier Visuals. B Tier Gameplay." (positive Steam review P822).
+  + ...omething to look at and listen to it is outstanding, as something to play it is average; "A Tier Visuals. B Tier Gameplay." (positive Steam review P822, which ranks the music one step above both).
+line 91
+  - | One chapter (20 to 60 minutes, guess) | Quiet arrival, growing danger, chase or boss with three rounds, a burst of music, sile...
+  + | One chapter (guess: under 10 to about 45 minutes, a quarter of an hour on average; basis in 02) | Quiet arrival, growing danger, chase or boss with three rounds, a burst of music, sile...
+line 104
+  - | 10 May 2023 | First patch: lost saves, black film scene on Steam Deck, path in the swamp easier to see |
+  + | 10 May 2023 | First patch: lost saves; the film on the lighthouse that stays black on Steam Deck and some PCs is to be skipped (players still report it until December 2026, see 09); path in the swamp easier to see |
+=== 01-gameplay.md
+line 7
+  - ...rry, turn a crank, throw. Between the stages the narrator speaks or a picture book opens. Every 30 to 60 minutes a big creature breaks the walk and asks for everything at once (time is a guess). There are no points, no money, no experience levels, no bag of things, no map, no healt...
+  + ...rry, turn a crank, throw. Between the stages the narrator speaks or a picture book opens. About every 25 to 50 minutes a big creature breaks the walk and asks for everything at once (guess, from the chapter lengths in 02 and 03). There are no points, no money, no experience levels, no bag of things, no map, no healt...
+line 24
+  - There is no swimming: Olle wades through shallow water and mud, but deep water kills. Players cannot always tell which is which (N23, N282).
+  + **What water does to him.** There is no swimming as an action of its own; "Olle can't swim" (Adventure Game Hotspot). But the rule is not the same everywhere:
+line 25
+  + | Where | What happens |
+line 26
+  + |---|---|
+line 27
+  + | Swamp, river under planks and bridges, open water in the plague village | A step into the water is death, even right beside the plank (N6, N172, N365) |
+line 28
+  + | Mud at the Näcken, low water with traps in the troll forest, the pit of remains, the reeds and the shore by the boat in the plague village, the red river before the castle | He wades. In the pit something hunts him, so he must get onto a platform quickly (walkthrough; 049-stuck-in-the-mud.jpg, 035-pit-of-remains.jpg). The red river looks like wild water, and N365 first looked for a way round it |
+line 29
+  + | Rapids after the Näcken | The current carries him; you only steer left and right round the rocks (walkthrough) |
+line 30
+  + | On the hedgehog | The animal swims, he rides |
+line 31
+  + Three reviews complain that the game does not say which water is which: two write that the boy "could swim" or "can swim" in some places (N23, N282), one that he sometimes wades and sometimes drowns (P617, translated).
+line 61
+  - ...ugh). It looks like a choice between mercy and rage, but mercy is punished with death (N29);
+  + ...ugh). It looks like a choice between mercy and rage, but mercy is punished with death (N29; P238 tried to spare her many times in vain, translated, Chinese);
+=== 02-content.md
+line 10
+  - | Chapters | 17 |
+  + | Chapters | 17 (PowerPyx; see the note under the chapter table) |
+line 23
+  - "Size" is my guess from the length of the walkthrough texts (small: under 10 minutes; middle: 10 to 20; large: 20 to 45).
+  + "Size" is my guess (small: under 10 minutes; middle: 10 to 20; large: 20 to 45). No source measured the chapters one by one. The guess rests on the usual 4.5 hours for the whole game (HowLongToBeat, shown by Deku Deals), on the length of the walkthrough texts and on these five marks:
+line 24
+  + | Mark | Time | Source |
+line 25
+  + |---|---|---|
+line 26
+  + | The troll takes Lillemor (end of chapter 3) | about 40 minutes | TheXboxHub |
+line 27
+  + | Past the butcher, hunted by the troll's light (chapter 5) | under 0.9 hours | N418, who stopped there |
+line 28
+  + | Näcken is behind the player (end of chapter 6) | 99 minutes | P172 |
+line 29
+  + | Black film on top of the tower (end of chapter 13) | after 3 hours (N219); after "around 70% of the game" (N386) | the two reviews named |
+line 30
+  + | Whole game | 3.5 hours; just under 4; about 7 | N79; N374; SVG |
+line 31
+  + With them the 17 chapters come to about 270 minutes; 03 gives the minutes part by part.
+line 39
+  - ...d, river, well | Play and help with the sister | Being small, animals to drive, balance | middle |
+  + ...d, river, well | Play and help with the sister | Being small, animals to drive, balance | large |
+line 55
+  - ...chapter 10, the walkthrough has two Tuva parts and tells the summit scene at their start. All other numbers agree in both.
+  + ...chapter 10, the walkthrough has two Tuva parts and tells the summit scene at their start. One player counts one chapter fewer before the swamp: the swamp is number 9 there and Skogsrå's Grove number 11, with four more long chapters after it (P756, translated, Russian). If that count is right, only two chapters lie between the Näcken and the swamp, and the game has 16. The patch notes of 21 June 2023 speak of a "Dream 3" with flashbacks; the three summit scenes are probably these dreams (guess).
+line 179
+  - ...nished game:** Grey Dwarfs (wicked, live in crooked red huts), Bramble Mare, Bramble Fairy, Myling (spirit of an unbaptised child, perhaps the later shadow children: guess). The "Bramble Moose", whose hooves are hands, is mentioned by a player ("the moose with the hands", P477).
+  + ...nished game:** Grey Dwarfs (wicked, live in crooked red huts), Bramble Mare, Bramble Fairy (Steam news, 31 August and 17 December 2021).
+line 180
+  + **Announced then and named again by players:**
+line 181
+  + - **Bramble Moose**, a moose whose hooves are different; it minds its own business (Steam news, 17 December 2021). Players saw "the moose with the hands" (P477); it stands near the lake where Tuva sits (P756, translated).
+line 182
+  + - **Myling**, the spirit of an unbaptised child, usually drowned by its own mother (Steam news, 17 December 2021). One player counts them among the creatures of the finished game and adds the old belief: a myling finds rest when somebody finds its body and buries it (P756, translated). So the shadow children of the swamp are probably the mylings, and Olle's burial of the baby follows that belief (my reading).
+line 279
+  - **What the shares tell a designer:** 58 to 66% are still there in the first half, 48% finish. For a story game of five hours that is a good value (guess, no comparison lo...
+  + **What the shares tell a designer:** at least 66.5% reached the pit in chapter 5 (pushing the cage is a choice, so the true number is higher), 57.8% got past the mixing in chapter 10, 48% finish. For a story game of five hours that is a good value (guess, no comparison lo...
+line 296
+  - - The five small secrets shown in a YouTube video ("Easter eggs"); I could not read them in text form.
+  + - Four of the five small secrets that the makers show in a video ("5 Easter Eggs You May Have Missed", Steam news, 6 July 2023); the video was not opened. One nod may be to The Witcher: one player reports it without saying where (P214, translated, Russian). Also hidden in plain sight: paintings by John Bauer hang in the game (N90, P314, P331), and found trinkets stand on the shelf in the last scene (P969, translated).
+line 298
+  - - Minutes per chapter: no source measured them.
+  + - Minutes per chapter: no source measured them; five time marks stand under the heading "The 17 chapters".
+=== 03-progression-and-economy.md
+line 27
+  - | Part | Mood and load | Length (guess, measured on 4.5 to 6 hours) |
+  + The lengths are guesses for a run of 4.5 hours (270 minutes, HowLongToBeat), fitted to the five time marks in 02, "The 17 chapters". Who plays 6 or 7 hours needs more everywhere.
+line 28
+  - |---|---|---|
+  + | Part | Mood and load | Minutes (guess) | Share |
+line 29
+  - | Chapters 1 to 3 | Sweet, slow, almost without danger. TheXboxHub measured about 40 minutes to the kidnapping | 15% |
+  + |---|---|---|---|
+line 30
+  - | Chapter 5 | Shock, hiding, first boss, one long row of ideas | 20% |
+  + | Chapters 1 to 3 | Sweet, slow, almost without danger. TheXboxHub needed about 40 minutes to the kidnapping | 40 | 15% |
+line 31
+  - | Chapter 6 | Rest at the pond, then caves, then the violin player | 15% |
+  + | Chapter 4 | A walk through white flowers, no danger, first look at the mountain | 5 | 2% |
+line 32
+  - | Chapters 7 to 9 | Sadness, thorns, roofs | 8% |
+  + | Chapter 5 | Shock, hiding, first boss, one long row of ideas | 35 | 13% |
+line 33
+  - | Chapter 10 | The darkest story part, puzzles, chase | 15% |
+  + | Chapter 6 | Rest at the pond, then caves, then the violin player | 25 | 9% |
+line 34
+  - | Chapters 11, 12 | Rest in the library, first long fight | 7% |
+  + | Chapters 7 to 9 | Sadness, thorns, roofs | 15 | 6% |
+line 35
+  - | Chapters 13, 14 | The dead, dark houses, nightmare | 15% |
+  + | Chapter 10 | The darkest story part, puzzles, chase | 30 | 11% |
+line 36
+  - | Chapters 15 to 17 | Castle, forge, king, goodbye | 5 to 10% |
+  + | Chapters 11, 12 | Rest in the library, first long fight | 15 | 6% |
+line 37
+  + | Chapter 13 | The dead, dark houses, church, chase, tower | 30 | 11% |
+line 38
+  + | Chapter 14 | Rowing and the nightmare in three rounds | 20 | 7% |
+line 39
+  + | Chapters 15 to 17 | Summit, castle, clock, forge, king, goodbye | 55 | 20% |
+line 43
+  - - **The start is slow for some.** They call the first 30 to 45 minutes empty (P115, P386, P630, P1029, P1040; GamingBolt).
+  + - **The start is slow for some.** Two give a time: the first 30 to 45 minutes are "kind of boring" (P115), the first 30 minutes were an "absolute dislike" (P1040). Eight more only say that the start is slow, bland or drawn out (P243, P386, P438, P630, P756, P1029, N177, N370; also GamingBolt: "Pacing issues in the opening."). Six of these ten add that it then gets better (P115, P243, P386, P630, P1029, P1040). Two others like just this part best and say that the charm lasts about 40 minutes (N220, N225, translated, Russian).
+line 48
+  - The achievements that nobody can miss show how far people come (Steam, 2026-12-25):
+  + Three achievements come by themselves with the story, so nobody can pass these points without getting them (PowerPyx: "Unmissable"): the mixing in the swamp, the thorns on the summit, the end. "Bait" is different: pushing the cage is a choice (walkthrough), so its share only says that **at least** so many reached the place. All shares from Steam, 2026-12-25:
+line 50
+  - | Point | Share of players who got there |
+  + | Point | Share of players |
+line 52
+  - | Caged gnome in chapter 5 (at least this many reached it, because pushing the cage is a choice) | 66.5% |
+  + | Pushed the caged gnome in chapter 5 (lowest possible number of those who reached it) | 66.5% |
+line 53
+  - | Mixing puzzle in chapter 10 | 57.8% |
+  + | Solved the mixing puzzle in chapter 10 | 57.8% |
+line 54
+  - | Thorns on the summit, chapter 15 | 49.7% |
+  + | Cleared the thorns on the summit, chapter 15 | 49.7% |
+line 55
+  - | End | 48.0% |
+  + | Finished the game | 48.0% |
+line 58
+  - - About a third of all owners never came past the first hour and a half. Part of them never started the game (guess).
+  + - **At most** 33.5% stopped before the cage in chapter 5; some of these may have reached it and left the gnome alone. No figure measures the first 90 minutes.
+line 59
+  - - Between chapter 5 and 10 about 9 of 100 give up, between 10 and 15 again 8.
+  + - **At least** about 9 of 100 were lost between that cage and the swamp house in chapter 10, and 8 more between the swamp and the summit.
+line 98
+  - ...and 21 June 2023), then only sales and prizes in the news. The black screen on Steam Deck near the end is still reported in 2026 (N386).
+  + ...and 21 June 2023), then only sales and prizes in the news. The black screen on Steam Deck after the tower, which the first patch was meant to skip, is still reported from 2024 to December 2026 (N219, N386, N420; see 09, Bugs named).
+line 118
+  - ...he same: half of the negative reviews were written with less than 4.5 hours played, and 206 of 450 after 4 to 7 hours, so by people who had seen most or all of it. Many of them fini...
+  + ...he same: half of the negative reviews were written with less than 4.5 hours played, and 200 of 450 after 4 to 7 hours, so by people who had seen most or all of it. Many of them fini...
+=== 04-art-and-look.md
+line 41
+  - - Violet belongs to the thorns and to nobody else (056-light-bursts-the-bramble.jpg). So the player knows at once: that is the curse.
+  + - Violet is the colour of the curse, but not of the curse alone. It marks the stems and points of the thorns (056-light-bursts-the-bramble.jpg), the small flowers on the king's shoulders (098-flowers-on-the-kings-shoulder.jpg) and his shock wave (099-shock-wave-round-the-king.jpg). But the plague woman's skin is violet, too (088-mouth-from-below.jpg), so is the evening sky over the swamp (061-house-on-stilts-and-the-mountain.jpg), and even the hero's own light has a thin violet rim beside the green one (098). So colour alone does not tell the player what is cursed; the curled, thorny shape of the plant does.
+line 138
+  - - Steam Deck: marked "Verified", but players report 20 to 60 frames (N252, P601, P861), so a stable 40 to 45 needs lower settings.
+  + - Steam Deck: marked "Verified", but players report anything from 15 to 60 frames: jumps from 15 to 60 (N187), 20 to 40 (N252), under 20 in wide views (P601), a steady 45 on medium settings (P861). Steady play needs lowered settings.
+line 153
+  - 1. Choose one colour world per place and one colour that belongs only to the enemy.
+  + 1. Choose one colour world per place and one colour that belongs only to the enemy. Bramble comes near this with its violet thorns but breaks the rule itself (see the table notes above); a new game should keep it.
+=== 05-story-and-characters.md
+line 31
+  - ...r traps, only to see the troll smash their house. He hides from the troll's shining eyes, swims through remains, is caught, frees himself, and saves the stone giant Lemus from a crowd of nasty pinecone...
+  + ...r traps, only to see the troll smash their house. He hides from the troll's shining eyes, runs and wades through a pit of remains while something hunts him in the red mass (035-pit-of-remains.jpg), is caught, frees himself, and saves the stone giant Lemus from a crowd of nasty pinecone...
+line 36
+  - ... hearts. She tries the same with Olle. He kills her, and in his rage he goes on stabbing. Covered in blood he walks on.
+  + ... hearts. She tries the same with Olle. He kills her, and in his rage he goes on stabbing. Tuva feels what he has done and calls him to account (P238, translated, Chinese; N29, N355). Covered in blood he walks on.
+line 42
+  - 16. **At home.** Night in the bedroom. Now Lillemor wakes and finds Olle's bed empty. He is there; he tells her that all is well. Which part was a dream stays open.
+  + 16. **At home.** Night in the bedroom. Now it is Lillemor who wakes and finds Olle's bed empty. She looks for him in the room; then he appears and comforts her (Wikipedia). Which part was a dream stays open.
+line 46
+  - - **Näcken, "the dancing fool".** A poor man who had to dance whenever he heard music. The town laughed at him and beat him; only a girl at a food stall was kind. He told her to stay away in two weeks. He played his violin day and night until he was nearly dead, then came to the square and played. All had to dance until they died. When he looked up, the girl lay among them. He went into the water with his violin (Steam news, 5 October 2021).
+  + - **Näcken, "The Dancing Fool".** An ordinary but troubled man who broke into dance whenever he heard music. The town mocked him, and he shut himself in with his violin. When hunger drove him out one day, he was beaten; only a girl at a food stall had always been kind. He told her not to come to town when two weeks were over. For these two weeks he practised, forgot food and health, and then played in the square. All had to dance until they died. When he stopped, the girl lay among them. Full of guilt he left the town "to wander off deep into the woods, and all he carried with him was his violin" (Steam news, 5 October 2021). That he now lives in a lake and lures people to their death with his music stands in another post, the publisher's announcement of 11 June 2022 (Steam news).
+line 55
+  - ...e them; water lilies are his flowers | A mocked musician; lily pads are his hunting ground |
+  + ...e them; water lilies are his flowers | A mocked musician; lily pads are his hunting ground. One Scandinavian player says that the fiddler of the game is really another being, the "waterfall grim" (P80) |
+line 56
+  - ... of the wood; can become a good wife; very strong | Only the seductress and killer is left |
+  + ... of the wood; can become a good wife; very strong | Only the seductress and killer is left; P80 finds that this contradicts the old tales |
+line 62
+  - | Tuva | none; players see Bauer's picture "Tuvstarr" in her (N90, P331) | The lonely young witch |
+  + | Tuva | Princess Tuvstarr, painted by John Bauer (N90, P331). In the tale she rides into the magic wood on a moose, loses crown, dress and necklace, stays sitting by a dark lake and becomes a flower; the moose stands near the lake in the game, too (P756, translated, Russian) | The lonely young witch who helps |
+line 63
+  - | Kärrhäxan | no older source found | The midwife of the swamp |
+  + | Kärrhäxan | An invention for the game, resting on legends of witches and midwives who sacrifice babies (P756, translated) | The midwife of the swamp who guards dead children |
+line 64
+  + | Shadow children | Mylings: spirits of unbaptised children, mostly drowned by their mothers (Steam news, 17 December 2021); they rest when somebody buries the body (P756, translated) | They fear light; Olle buries the baby so that it does not become one of them. That they are meant as mylings is my reading |
+line 65
+  + | Pesta | The plague as an old woman, linked with the Black Death; the name is Norwegian for "plague" (P756, translated) | She watches with her rake, then fights in a nightmare |
+line 67
+  - ...merli, teacher at the Troll Museum in Tromsø, in Into Indie Games; Steam news, 2 July 2021.
+  + ...merli, teacher at the Troll Museum in Tromsø, in Into Indie Games; Steam news, 2 July 2021; players where a P or N number stands.
+line 78
+  + | **The toad king** ("King Frog") | A giant wet toad, head several times as high as the children, folded skin, a dark crown with thin points, strands of water weed (020-king-frog-and-the-children.jpg) | Calm; saves Olle's life and calls him a true friend (GamingBolt) | A friend in one scene of chapter 3 | He shows how small the children are. Some miss more of him: he comes once and is dropped (N27, N54, translated) |
+line 82
+  - | **Tuva** | Pale hair to the ground, sad eyes | Quiet, kind | Gives the strength to fight | Two lonely children meet for a few minutes |
+  + | **Tuva** | Pale hair to the ground, sad eyes | Quiet, kind; calls him to account after the Skogsrå (P238, N29, N355) | Gives the strength to fight | Two lonely children meet for a few minutes |
+line 84
+  + | **The shadow children** | Flat black child shapes with long fingers and two white points as eyes (063-shadow-children-fear-the-light.jpg) | Stand close together in the reeds, draw back from the light; harmless at first, deadly by touch later | The drowned children of the swamp, guarded by the Kärrhäxan (Wikipedia) | The enemy is a victim. One wants to get past without hurting them |
+line 89
+  + | **Prince Ulrik** | Never seen alive; one sees his things: an untouched room, a toy sword, a cup, a blue coat with yellow collar and cuffs, which Olle puts on (092-the-princes-room.jpg, 098-flowers-on-the-kings-shoulder.jpg) | The ill son; healed by the magic flower, then killed by the servants | The reason for the curse; his room is the clock puzzle | From then on the last fight shows a father against a boy in his dead son's coat (my reading) |
+=== 06-sound-and-music.md
+line 11
+  - ... lives in Norway). Written between February 2018 and March 2023 in Los Angeles and Oslo (soundtrack page). Singer: Linnéa Björn, who appears as BJOERN.
+  + ... lives in Norway). Written between February 2018 and March 2023 in Los Angeles and Oslo (seen only in a web search that pointed to the album page on VGMdb, vgmdb.net/album/129209; the page itself was not opened, so treat this line as unproven). Singer: Linnéa Björn, who appears as BJOERN.
+line 20
+  - ... female voice over long string notes (PC Gamer: "almost angelic vocals") | Hedgehog ride, end |
+  + ... female voice over long string notes (PC Gamer: "almost angelic vocals") | Hedgehog ride, and once more in a late part (see below) |
+line 26
+  - 1. **"Den blomstertid nu kommer"** (translated: Now the time of blossoms comes), an old hymn that Swedish and Finnish children sing on the last day of school. It is sung while Olle rides the hedgehog over the pond, and again near the end. Swedish players write that they wept (P19: "taken aback by emotion"). One reviewer in Sweden: his heart melted at that ride (M3, 16 May 2023, translated).
+  + 1. **"Den blomstertid nu kommer"** (the makers translate: "Now Comes the Time for Flowers"), an old hymn that is sung in Sweden and Finland at the end of the school year, before the summer holidays (Steam news, 24 April 2023; P9 remembers it from church). It is sung while Olle rides the hedgehog over the pond (M3). It very probably comes back later: one player hears "arguably the best song in the game" twice, at the beginning and at the end of the journey (P321, no title given), and the album has one song with a "Reprise", this one (Steam). On the album the reprise stands before Pesta's piece. The exact scene stands in no source. One player was "taken aback by emotion" (P19), another "just wanted to cry" (P383, translated, Ukrainian); a Swede says of the whole game that it brought back "my childhood and tears" (P50). One reviewer in Sweden: his heart melted at that ride (M3, 16 May 2023, translated).
+line 38
+  - | 4 | Fairies & Trolls | 2:03 | Gnome and troll wood (guess) |
+  + | 4 | Fairies & Trolls | 2:03 | Gnome and troll wood (guess); PC Gamer counts it among the tense pieces |
+line 46
+  - | 12 | Blood & Moonlight | 3:12 | Skogsrå (guess) |
+  + | 12 | Blood & Moonlight | 3:12 | Skogsrå (guess); the theme of her fight in the full edition is "Skogsrå's Labyrinth" (PC Gamer) |
+line 47
+  - | 13 | Blomsterid (Reprise) | 3:24 | Late part (guess) |
+  + | 13 | Blomsterid (Reprise) | 3:24 | A late part: at the end, says P321; between Skogsrå and Pesta, if the album follows the story (guess) |
+line 52
+  - ... list of 75 was not found: the soundtrack page on GOG gave no text, VGMdb refuses programs.
+  + ... list of 75 was not found: the soundtrack page on GOG gave no text, VGMdb refuses programs (it has an album page, number 129209).
+line 92
+  - ... one hears steps, wind and breathing. Adventure Game Hotspot calls it "piercing silence". Several players name it as the scariest part (P327, P726).
+  + ... one hears steps, wind and breathing. Adventure Game Hotspot calls it "piercing silence". Players count it among the things that work: P327 lists "the eerie silence" beside the music, P726 praises the change between bewitching melodies and heavy silences, P859 the tension and waiting that it creates (both translated). One finds the opposite: almost no music and constant silence (N375, translated, Russian).
+=== 07-controls-and-interface.md
+line 19
+  - | Row | not found | LT and RT (N341) | ZL and ZR (guess) |
+  + | Row | perhaps A and D: N375 names these two keys right after the rowing (translated, Russian; not certain) | LT and RT (N341) | ZL and ZR (guess) |
+line 29
+  - - Climbing is automatic and safe; jumping from vine to vine is only possible backwards (P833).
+  + - The hold while climbing is automatic. Leaving it is not harmless: he can only jump off backwards, never to the left or right, and P833 died several times before finding that out (translated, Chinese).
+line 65
+  - | Brightness (gamma) | Yes, asked at the start; players advise to set it higher (P382). N383 could not change it later |
+  + | Brightness (gamma) | Yes, asked at the start; players advise to set it higher (P382). Reports differ on later changes: SVG had to change it often while playing, N412 writes the same about brightness and contrast (translated), but three could not get back to the setting after the start (N227, N370, N383). Where the setting hides stands in no source |
+line 70
+  + | Skip film scenes | Yes (P132, translated, Japanese; the patch of 21 June 2023 repairs a fault that came "if you skipped the belltower cinematic") |
+line 80
+  - - Checkpoints come very often, in bosses after most rounds. Leaving the game brings you back to the last one, sometimes a bit earlier (P515).
+  + - Checkpoints come very often, in bosses after most rounds.
+line 81
+  + - **Quitting costs ground.** Who leaves the game goes on from the saved place in the chapter, not from where they stood, and may have to clear the same part again (P515, translated, Japanese). N35 had solved a puzzle and stood in front of it again after the next start (translated, Chinese); P17 was set back 40 minutes in the first days after release.
+line 83
+  - - The pause menu can load the last checkpoint. That counts as a death for the achievement "Survivor".
+  + - The pause menu can load the last checkpoint (the line stays untranslated in the Russian version, P756). That counts as a death for the achievement "Survivor".
+line 100
+  - ...lters for colour blindness | Any help with difficulty: no slower mode, no longer time, no skipping |
+  + ...lters for colour blindness | Any help with difficulty: no slower mode, no longer time, no way past a hard part (only films can be skipped) |
+line 114
+  - | Steam Deck | "Verified", but 20 to 60 frames; the film scene on the tower at the end of the plague village stays black for many and blocks the game. Ways out named by players: another Proton version (GE-Proton, P861) or playing that scene on a PC (P640) |
+  + | Steam Deck | "Verified", but 15 to 60 frames (N187, N252, P601, P861). The film scene on the tower (the patch notes call it the lighthouse) at the end of the plague village stays black for some and blocks the game; the patch of 10 May 2023 was meant to skip it, yet reports go on until December 2026 (09, Bugs named). Ways out named by players: another Proton version (GE-Proton helped P861, several other versions did not help N386), playing that scene on a PC (P640, N420), another player's save file (P841) |
+=== 08-what-players-liked.md
+line 127
+  - ...Voices:** "Does some really interesting things i've never seen before in a game." (P244). A list of one player: "Played hide-and-seek with some tiny gnomes. Waded through a swamp of guts. Befriended a rock monster." (P172)
+  + ...Voices:** "Does some really interesting things i've never seen before in a game." (P244). From the list of a player after 99 minutes: "Waded through a swamp of guts. Befriended a rock monster." (P172)
+=== 09-what-players-disliked.md
+line 86
+  - ... **Why it happens:** the signs are weak (dim water, small shadows) and some rules change: here the boy swims, there a step into water kills (N282).
+  + ... **Why it happens:** the signs are weak (dim water, small shadows) and some rules change: two players write that he can swim in some places while a step into water kills in others (N23, N282). The table on water in 01 sorts the places.
+line 190
+  - - **Why it happens:** the game seems built for a pad first (guess); with keys a diagonal needs two at once (P838).
+  + - **Why it happens:** two players find that everything is laid out for a console pad (N295, N346, translated in part, Chinese); with keys a diagonal needs two at once (P838).
+line 196
+  - - **What exactly:** some scenes are nearly black even at full brightness, then glaring; depth blur and grain cannot be switched off; 21:9 screens get black bars.
+  + - **What exactly:** some scenes are nearly black even at full brightness (P973), then glaring (N194); three could not get back to the brightness setting after the start (N227, N370, N383), others changed it again and again (N412, SVG); depth blur and grain cannot be switched off; 21:9 screens get black bars.
+line 214
+  - | Black screen instead of a film after climbing the tower; no way on | end of Plague Village, Steam Deck and Linux | N219, N339, N347, N386, N420, P640, P841 | still reported in 2026; players use another Proton version (P861) or pass the scene on a PC (P640) |
+  + | **Black screen instead of a film on top of the tower; no way on.** The patch notes call the place "the lighthouse in Pesta"; it is the tower that one climbs at the end of the Plague Village, before the boat and Pesta (N339 "after climbing the tower during the eclipse", N420 "after the lighthouse", translated, Polish). Often the sound goes on | Steam Deck, Linux and some PCs | the makers themselves (patch notes, 10 May 2023); N219, N302 (place not named), N339, N347, N386, N420, P640, P841, P861 | **Not cured.** The patch of 10 May 2023 was meant to skip the film where it does not play; reports go on from December 2024 to December 2026. Ways out: GE-Proton (P861; but several Proton versions did not help N386), playing the scene on a PC (P640, N420), another player's save file (P841) |
+line 216
+  - | Film on the lighthouse does not play, game stops | Pesta chapter | patch notes | patch of 10 May 2023 |
+line 217
+  + | Boy walks through walls, no way on | Plague Village, after the church, just before the chase | P640 | not known; a restart with other picture settings helped |
+line 218
+  + | Clock does not react to the right numbers | prince's room | N35 (translated, Chinese); set the hand slightly off and let it snap back | extra holes removed on 21 June 2023; whether that cured it is not known |
+line 219
+  + | View does not change, the boy only walks away and becomes tiny | after a stone wall; the place is not clear | N382 (translated, Korean, July 2026) | not known; the player gave up there |
+line 263
+  - - 89 of 450 negative reviewers (20%) had played under two hours, 39 under one hour; 26 asked for a refund.
+  + - 89 of 450 negative reviewers (20%) had played under two hours in all, 39 under one hour; 26 asked for a refund.
+line 266
+  - - Achievements show the road: 66.5% of owners reached the caged gnome (chapter 5), 57.8% the mixing puzzle (chapter 10), 49.7% the summit (chapter 15), 48.0% the end (Steam, 2026-12-25). At the last boss few give up.
+  + - Achievements show the road: **at least** 66.5% reached the caged gnome in chapter 5 (so many pushed it; pushing is a choice, so the number who came there is higher), 57.8% solved the mixing puzzle (chapter 10), 49.7% cleared the summit (chapter 15), 48.0% finished (Steam, 2026-12-25). So at most 33.5% stopped before the cage, and at least about 9 of 100 between it and chapter 10. No figure measures the first 90 minutes. Between the summit and the end, where the last boss stands, only 1.7 of 100 are lost.
+=== 12-sources.md
+line 14
+  - ...posts, through the collector) | Patch notes of 10 May and 21 June 2023, stories of Näcken and Kärrhäxan, demo figures, prizes, Game Pass date, boxed version |
+  + ...posts, through the collector) | Patch notes of 10 May and 21 June 2023, stories of Näcken (5 October 2021; the lake: 11 June 2022) and Kärrhäxan, Bramble Moose and Myling (17 December 2021), the school hymn and its singer (24 April 2023), demo figures, prizes, Game Pass date, boxed version |
+line 124
+  - | vgmdb.net | refused | The full list of 75 music pieces |
+  + | vgmdb.net | refused; the album page https://vgmdb.net/album/129209 was **seen only as a search result, page not opened** (searched again on 2 January 2027) | The full list of 75 music pieces; proof for the line in 06 on where and when the music was written |
+line 138
+  - | Certain names and order of chapters 7 to 9 | PowerPyx, walkthrough, Wikipedia |
+  + | Certain names and order of chapters 7 to 9 | PowerPyx, walkthrough, Wikipedia, reviews in all languages (P756 counts one chapter fewer than PowerPyx) |
+line 139
+  + | Which tale stands in storybooks 5 and 6 | PowerPyx, walkthrough, Indie Games Devel (quotes the Skogsrå book without its place), reviews |
+line 142
+  - | Minutes per chapter | Guides and reviews; none measured them |
+  + | Minutes per chapter | Guides, press and all 1,522 reviews; none measured them. Five time marks were found and stand in 02 |
+line 144
+  - | The five "Easter eggs" | Only found as a video; videos were not opened |
+  + | Four of the five "Easter eggs" | Only found as a video; videos were not opened. One player names a nod to The Witcher (P214) |
+line 145
+  + | The scene in which the hymn is sung a second time | Guides, press, reviews (P321 says only: at the end), two web searches |
+line 146
+  + | Where the brightness can be changed later | PCGamingWiki, reviews (they disagree, see 07) |
+line 147
+  + | US prices of the art book, the soundtrack and the Deluxe bundle | Saved store pages show a cheaper price region; the pages could not be opened again in the repair |
+line 150
+  + **First repair, 2 January 2027.** No new page could be opened (the computer used for it reaches no websites); the work rests on the pages saved on 25 December 2026, the Steam news and the reviews. Two web searches (soundtrack page, second singing of the hymn) gave titles and addresses only.
+=== images/index.md
+line 26
+  - | 020-king-frog-and-the-children.jpg | character | The crowned King Frog, as big as a house, looks down at the two children. | Size alone makes him a king; wet, folded skin catches the light and shows the scale. |...
+  + | 020-king-frog-and-the-children.jpg | character | The crowned King Frog, a wet toad whose head alone is several times as high as the children; his eyes are closed, and Lillemor and Olle look at him from the mossy bank at the height of his face. | Size alone makes him a king; wet, folded skin catches the light and shows the scale. |...
+line 77
+  - | 071-red-seeds-explode.jpg | effect | Red balls of light and leaves burst around Olle, the enemy floats in red fog. (Build of 28 Feb 2023.) | Every attack has its own colour, shape and spoken verse before...
+  + | 071-red-seeds-explode.jpg | effect | A ball of fire bursts beside Olle, a second seed breaks open in red petals on the right, red petals fly through the air; the enemy floats in red fog above. (Build of 28 Feb 2023.) | Every attack has its own colour, shape and spoken verse before...
+line 98
+  - | 092-the-princes-room.jpg | place | A dusty noble bedroom: empty shelves, white chair, gold mirror, patches of sun on the wooden floor, small dots on the things. | The first room of anothe...
+  + | 092-the-princes-room.jpg | place | A dusty noble room seen from a high corner (the bed is not in view): empty shelves, white chair, gold mirror, a half-open double door with an E ring, patches of sun on the wooden floor, small dots on the things. | The first room of anothe...
+115 places changed since the copy of 02.01. 04:11
