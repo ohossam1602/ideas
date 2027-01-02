@@ -282,3 +282,7 @@ State found: files 00-08 written (00-05 with small open corrections), 91 picture
 - 09:56 re-read 00-03, 08 done; fixed 00 (no one hurt), 01 (light meter, not-found line), 03 (206 sum 10,800, total 207,000). Next: advisor 2.
 - 10:12 02 achievements now full list with Steam percentages; 09 adds 9.6% finish story. Waiting for advisor turn (place 16).
 - 10:40 advisor 2 (last) done; its list mended (206 table, banners, taser, contracts date, 201/109 guide conflicts, row 20, picture 114 row, throw key, small fixes). check: form complete; quotes: only screen texts flagged. Manual handed in.
+
+### Taken over (2027-01-02)
+- This game was one of those kept for the Claudes without GitHub. It was taken from them at the owner's word of 2027-01-02. On GitHub there was no sign that somebody had already handed in work on it. If a result still comes in, compare it with this state first.
+- Work goes on from check round 2, on a Linux computer whose network settings refuse every outside website. So checks and repairs rest on the pages, reviews, Steam texts and pictures saved in `_work`.
