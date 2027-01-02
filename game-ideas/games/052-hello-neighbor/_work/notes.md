@@ -390,5 +390,17 @@ Refused: speedrun.com; apple store asked for a pause (try later).
 - Whether GameSkinny's red lever behind the couch and the wiki's lever by the platform (way to the supermarket) are the same: needs a video or another guide.
 - 050-birthday-room.jpg: Russian garland; build not known (early build or Russian version, guess). The file page on the wiki would give the upload date.
 
+- Security cameras in the release: does cutting the power stop them, or only a switch in a camera room? Would settle it: https://helloneighbor.wiki.gg/wiki/CCTV_Room (found by search, title only).
+- Globe: does the neighbour's freezer work? Would settle it: https://steamcommunity.com/app/521890/discussions/0/1621726179561915301 and https://steamcommunity.com/app/521890/discussions/0/1500126447406928600 (found by search, titles only).
+- Spots of the achievements outside the map: https://www.trueachievements.com/game/Hello-Neighbor/achievements (found by search, title only); speedrun.com refuses programs.
+
 ## Repair 1 (2 January 2027)
 - All nine gaps of checks/052-1.md mended; details there under "Repaired". Web searches used: 3 (no text in the results, only titles).
+
+## Repair 2 (2 January 2027)
+- The eight gaps of checks/052-2.md; details there under "Repaired". Web searches used: 3 (titles only, no text).
+- Childhood/nostalgia counted again: net of words in about twenty languages over all 1,090 positive reviews = 331 hits, each read in context (list in _work/tmp/child052.txt), the uncaught ones looked through. Mean it: 146 (124 childhood, nostalgia, old memories; 22 came by other people's videos). By year: 2017-19 3 of 224, 2020-22 27 of 304, 2023-24 35 of 301, 2025-26 81 of 261. The other "about" figures in 08 and 09 are still the first tallies.
+- Globe: 21 reviews name it. Illogical or unexplained 14 (N55 N68 N71 N75 N254 N267 N672 N891 N924 N993 P60 P417 P562 P579); faults 4 (N241 N534 N540 P51); early build 2 (N445 P3); likes it 1 (P569).
+- 08 re-ordered: childhood is now 08-7, look 08-2, puzzles 08-3, mods 08-4, sandbox 08-5, thrill 08-6; references in 03, 04 and 11 follow. Older check reports use the old numbers.
+- Seen, not touched (not in the list of gaps): 09-13 says that quest items have "no way home"; there is a "Lost and Found" box that brought a thing back for P63, while N216 and N726 say it did not help them.
+

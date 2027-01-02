@@ -4,13 +4,13 @@ This is about a game of our own that learns from Hello Neighbor. **Nothing copie
 
 ## Keep as an idea
 
-- One neighbour's house as one big puzzle, seen from a child's eye height (08-7).
-- A secret told by rooms, objects and dreams, without speech or blood (08-1, 08-3, 08-12).
-- Almost everything can be lifted, stacked or thrown (08-6).
+- One neighbour's house as one big puzzle, seen from a child's eye height (08-6).
+- A secret told by rooms, objects and dreams, without speech or blood (08-1, 08-2, 08-12).
+- Almost everything can be lifted, stacked or thrown (08-5).
 - Being caught moves you but keeps your progress (08-13).
 - An enemy who visibly answers your habits (08-8).
 - A first level small enough to hold in the head, with a goal shown in the first minute (08-9).
-- Playable test builds, a mod tool and honest updates that build a community (08-5, 08-14).
+- Playable test builds, a mod tool and honest updates that build a community (08-4, 08-14).
 
 ## Drop
 
@@ -32,12 +32,12 @@ This is about a game of our own that learns from Hello Neighbor. **Nothing copie
 | Books: the mother smokes by the kitchen window when stressed (wiki) | She waters a plant or folds paper boats when stressed |
 | Early concept art of a scrapped story: the grown hero smokes and drinks (wiki) | Show his bad time by an unkempt room and unopened letters |
 
-Alcohol, tobacco, gambling and card games: none found in the released game in the pages read (the neighbour drinks milk).
+Alcohol, tobacco, gambling and card games: none found in the released game in the pages read.
 
 ## Improvements
 
 ### 1. A neighbour whose memory you can see
-Answers 09-3 (and keeps 08-8). He does learn, and the house shows it: a new board comes with his hammer on the sill, a camera with a drawing of you pinned under it. A short cap on how many counters can stand at once, and they wear off, so weak players are not buried.
+Answers 09-3 (and keeps 08-8). He does learn, and the house shows it: a new board comes with his hammer on the sill, a camera with a drawing of you pinned under it, which visibly turns its head before it calls him and has one plain way to switch it off. A short cap on how many counters can stand at once, and they wear off, so weak players are not buried.
 
 ### 2. One rule, then another, then both
 Answers 09-2. Each new law (magnet, water, ice) gets a safe first use with one visible result before it is combined. Never more than one unexplained rule in a room.
@@ -85,13 +85,13 @@ Answers 09-6. Price to the polished hours. Give the first chapter free on every 
 Answers 09-4. Choose the look and the kind of game before the first public build. If something must go, say so early and keep the old build playable.
 
 ### 17. Better to play than to watch
-Answers 09-14 (serves 08-2). Small changes each run (which window is open, where the key hangs), and hiding and building choices that are the player's own, so that a video cannot solve it.
+Answers 09-14 (serves 08-7). Small changes each run (which window is open, where the key hangs), and hiding and building choices that are the player's own, so that a video cannot solve it.
 
 ### 18. Secrets with a trail
 Answers 09-16 (keeps 08-10). Every achievement shows its name and a picture hint; no waiting by the clock.
 
 ### 19. Colour tells what matters
-Answers 09-2 (keeps 08-3). Things a puzzle can use carry one accent colour or a painted outline; pure decoration stays muted, so the look itself sorts the pile of props.
+Answers 09-2 (keeps 08-2). Things a puzzle can use carry one accent colour or a painted outline; pure decoration stays muted, so the look itself sorts the pile of props.
 
 ### 20. A hunter with moods
 Answers 09-10 and 09-3 (keeps 08-8). He visibly tires, worries and grieves (sitting with a photo, trying a door twice); each mood opens a short, fair window for the player and tells the story without words.
@@ -109,7 +109,7 @@ Answers 09-10 and 09-3 (keeps 08-8). He visibly tires, worries and grieves (sitt
 
 - Full remapping, field-of-view and frame-rate options, ultrawide support, prompts that switch between keyboard and pad.
 - Several save slots and a restart-room option.
-- A level editor and workshop, since mods keep a house game alive (08-5).
+- A level editor and workshop, since mods keep a house game alive (08-4).
 
 ## Fresh ideas
 

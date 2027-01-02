@@ -13,7 +13,7 @@ A crooked storybook suburb in saturated colours, seen at a child's height, where
 - `090-trees-in-three-styles.jpg` shows one object in the three styles: realistic, smooth and mushroom shaped (final game), leafy again (second game).
 - Some older objects kept the old look even in the release, such as the toy rifle, the neighbour's phone and the bear trap (wiki).
 - Shop pictures taken from early builds promise more than the release holds (`098-early-chase-in-the-red-room.jpg`, early build).
-- Players who loved the early builds miss the old look; others name the cartoon style as the reason they stayed (09-4, 08-3).
+- Players who loved the early builds miss the old look; others name the cartoon style as the reason they stayed (09-4, 08-2).
 
 ## Shape language
 
@@ -31,7 +31,7 @@ A crooked storybook suburb in saturated colours, seen at a child's height, where
 
 | Place or time | Colours and light | Pictures |
 |---|---|---|
-| Street, Act 1 by day | Blue sky, white fences, green-gold trees, violet-blue house with orange car | `004-act1-house-front.jpg`, `045-neighbour-in-the-front-yard.jpg` |
+| Street, Act 1 by day | Blue sky, white fences, green-gold trees, violet-blue house with orange car | `004-act1-house-front.jpg`, `002-street-with-missing-poster.jpg` |
 | Evening | Low gold and orange light, long shadows | `015-neighbour-runs-at-golden-hour.jpg` |
 | Living room | Deep blue walls, two small lamps, the yellow basement door as the only warm block | `009-act1-living-room-basement-door.jpg`, `031-act2-sofa-hides-the-door.jpg` |
 | Bedrooms and stores | Teal, pink, pale stripes with red accents, patches of sun | `010-act1-bedroom-with-eye-pictures.jpg`, `011-act1-pantry-glue-jars.jpg` |
@@ -39,7 +39,7 @@ A crooked storybook suburb in saturated colours, seen at a child's height, where
 | Act 2 | The same house with a red box floor on top; fences | `029-act2-house-behind-the-fence.jpg` |
 | Adult city | Everything red-orange; striped blind light in the flat | `034-act3-city-rooftop.jpg`, `035-act3-flat-with-striped-light.jpg` |
 | Return and ruin | Violet and pink haze; then black planks against a pale sky; a whole frame tinted red-brown | `036-act3-road-into-town.jpg`, `037-act3-burnt-ruin.jpg`, `038-adult-nicky-at-the-ruin.jpg` |
-| Act 3 dream house | Each part its own colour (teal, yellow, red), readable even at night under a starry sky | `043-act3-view-from-the-garden.jpg`, `105-act3-dream-house-by-night.jpg` |
+| Act 3 dream house | Each part its own colour (teal, yellow, red), readable even at night under a starry sky. Its ground floor is **teal** with a red balcony rail and the railway above it: not the violet-blue house of Act 1 | `043-act3-view-from-the-garden.jpg`, `045-neighbour-in-the-front-yard.jpg` (by day), `105-act3-dream-house-by-night.jpg` |
 | Fear rooms | Dark green and teal halls, warm pools of light, red till lamps that turn green | `058-fear-darkness-giant-shelf.jpg`, `060-fear-supermarket-shopper.jpg`, `063-fear-school-classroom.jpg`, `107-supermarket-till-with-five-green-lamps.jpg` |
 | Finale | A white void that erases every hiding place | `070-giant-crouches-over-you.jpg`, `071-house-on-the-giants-back.jpg` |
 
@@ -86,7 +86,7 @@ A crooked storybook suburb in saturated colours, seen at a child's height, where
 | Level of detail | Few large shapes: lumpy tree crowns, plain background houses, simple furniture; grass stands as separate blades | `009-act1-living-room-basement-door.jpg`, `015-neighbour-runs-at-golden-hour.jpg`, `040-act3-player-house-rotten.jpg` |
 | Animation | He runs with spread arms and reaching gloves; in the release he limps on the right leg; patches added a catch animation (1.1), a new calm walk and lost-you move (1.1.4), a visible hammer while boarding (1.1.5) and new hero animations (1.1.7) (wiki patch notes) | `015-neighbour-runs-at-golden-hour.jpg`, `076-neighbour-ready-to-grab.jpg` |
 | Weather | None seen in the pictures or described in the pages read: the mood changes with the time of day and with colour tints | `045-neighbour-in-the-front-yard.jpg` (day), `015-neighbour-runs-at-golden-hour.jpg` (evening), `105-act3-dream-house-by-night.jpg` (night) |
-| Technique | Unreal Engine 4; PC minimum i5, 6 GB RAM, GTX 770, recommended i7, 8 GB, GTX 1060 (Steam); capped at 60 frames a second (PCGamingWiki). At launch PC Gamer reported frame drops, freezes and crashes, and Wccftech fell through floors; The phone version: reports differ, and each is one voice. One Google Play review (1 December 2026) gives 10 frames a second on a new phone at the lowest graphics, another (15 November 2026) calls it laggy without a figure; an App Store review of 27 August 2021 says it had run without lag until that month's update. Consoles: a 2026 update is listed with 60 frames a second, 4K, HDR, better light and sharper textures (wiki alone, no day given) | |
+| Technique | Unreal Engine 4; PC minimum i5, 6 GB RAM, GTX 770, recommended i7, 8 GB, GTX 1060 (Steam); capped at 60 frames a second (PCGamingWiki). At launch PC Gamer reported frame drops, freezes and crashes, and Wccftech fell through floors. The phone version: reports differ, and each is one voice. One Google Play review (1 December 2026) gives 10 frames a second on a new phone at the lowest graphics, another (15 November 2026) calls it laggy without a figure; an App Store review of 27 August 2021 says it had run without lag until that month's update. Consoles: a 2026 update is listed with 60 frames a second, 4K, HDR, better light and sharper textures (wiki alone, no day given) | |
 | Dated today (my judgement) | Plain textures and bare rooms close up; physics that sends props flying. The painted crooked style itself ages slowly | |
 
 ## Menus and interface art

@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 0 waiting, 0 researching, 2 checking, 12 repairing, 54 done, 0 stuck (2027-01-02 01:42)
+**Now:** 0 waiting, 0 researching, 3 checking, 11 repairing, 54 done, 0 stuck (2027-01-02 01:54)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -61,7 +61,7 @@
 | 049 | Gylt | games/049-gylt | removed | a75c2be56cc637147 | 2026-12-25 | Steam 2206210; finished 25.12. 10:23, 1,184 player reviews and 46 press reviews read; check round 1; check 1: 9 gaps; check 1: 9 gaps, all mended, how-often figures tested; next: check round 2; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 050 | White Shadows | games/050-white-shadows | removed | aa73651db5134c8f9 | 2026-12-25 | Steam 1158890; finished 25.12. 11:11, 1,971 reviews read; check round 1; check 1: 7 gaps; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 051 | Among the Sleep | games/051-among-the-sleep | done | a7ce5baa00eb025a8 | 2027-01-02 | Steam 250620; finished 25.12. 10:28, 1,899 reviews read; check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken from the kept games at the owner's word 2027-01-02; check 1: 11 gaps, all mended; check round 2; check 2: 9 gaps; second repair; check 2: 9 gaps, all mended; check round 3; check 3: PASS, small corrections put in; 100 pictures; open points in _work/notes.md; done |
-| 052 | Hello Neighbor | games/052-hello-neighbor | repairing | a0a840cff58cfde30 | 2027-01-02 | Steam 521890; finished 25.12. 10:49, 2,089 reviews read; check round 1; check 1: 9 gaps; first repair began 2.1.2027; all 9 mended; next: check 2; check 2: 8 gaps |
+| 052 | Hello Neighbor | games/052-hello-neighbor | checking | a0a840cff58cfde30 | 2027-01-02 | Steam 521890; finished 25.12. 10:49, 2,089 reviews read; check round 1; check 1: 9 gaps; first repair began 2.1.2027; all 9 mended; next: check 2; check 2: 8 gaps; all 8 mended; next: check 3 |
 | 053 | Hello Neighbor 2 | games/053-hello-neighbor-2 | removed | aab450f22811308c6 | 2026-12-25 | Steam 1321680; finished 25.12. 10:41, 2,087 reviews read; check round 1; check 1: 11 gaps; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 054 | Granny | games/054-granny | removed | a3f38a7d254d77abc | 2026-12-25 | Steam 962400; finished 25.12. 10:02, 1,555 reviews read; check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |
 | 055 | Neighbours from Hell | games/055-neighbours-from-hell | done | ae3496a4aa501c3c3 | 2027-01-02 | Steam 260750; finished 25.12. 10:54, 1,610 reviews read; check round 1; check 1: 12 gaps; first repair began 2.1.2027; all 12 mended; next: check 2; check 2: 6 gaps; all 6 mended; next: check 3; check 3: PASS, 6 exact corrections made (2.1.2027, from the saved pages, no web page could be opened) |

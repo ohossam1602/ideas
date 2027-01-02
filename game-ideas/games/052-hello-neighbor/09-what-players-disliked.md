@@ -15,14 +15,14 @@
 
 - **What:** players do not know what is a puzzle, what an object is for, or whether a step worked; many say a video guide was the only way.
 - **How often:** about 373 of 999 (37 %). About 127 of 1,090 positive reviews say the same. English keyword search (needs a guide, no hints, makes no sense): 190 of 646 (29 %).
-- **Why:** dream logic (a gramophone that grows plants, a toy that becomes life size), dozens of loose props that do nothing, no objective list and no highlight.
-- **Players:** "There is nothing worse than a game making you feel like an idiot for not understanding what to do or how it works." (N233). "puzzle games have a consistent theme. By that, I mean they have rules." (N685). "no highlight object, no todo list, no counter" (N187). "How was I supposed to know you had to freeze the globe?" (N55).
+- **Why:** dream logic (a gramophone that grows plants, a globe put in the fridge so that a pool freezes elsewhere, a toy that becomes life size), dozens of loose props that do nothing, no objective list and no highlight.
+- **Players:** "There is nothing worse than a game making you feel like an idiot for not understanding what to do or how it works." (N233). "puzzle games have a consistent theme. By that, I mean they have rules." (N685). "no highlight object, no todo list, no counter" (N187). "How was I supposed to know you had to freeze the globe?" (N55; 13 more reviews complain of this same puzzle; its steps are in 02).
 - **Press:** Paste (the review now stands on avclub.com): "no hints, no tips". Common Sense Media: "you quickly hit a wall of needing to experiment and exercise extreme patience". The lead designer had wanted it so: Each puzzle, he said, "requires you to investigate. And requires you to experiment." (Nikita Kolesnikov, Game Developer, 8 Dec 2017).
 - **For a new game:** teach each rule in a safe place before using it in a puzzle; give a visible reaction to every correct step; let a stuck player ask the house for a nudge.
 
 ### 3. The neighbour's AI is not what was promised: all-knowing or dumb
 
-- **What:** the shop page says he learns from every move. Players see a man who runs straight at them through walls, stands at the respawn point, or wanders where he last saw them, and "learns" by adding more cameras and traps.
+- **What:** the shop page says he learns from every move. Players see a man who runs straight at them through walls, stands at the respawn point, or wanders where he last saw them, and "learns" by adding more cameras and traps. What a camera does and how to beat it is never told (the rules: 01, "Security cameras").
 - **How often:** about 262 of 999 (26 %). English keywords: AI is mentioned in 153 of 646, stuck or dumb in 39, sees through walls or always knows in 44.
 - **Why:** more traps read as punishment, not cleverness; with no alert stages and no sight or hearing feedback, being found feels random.
 - **Players:** "It does not learn, it rarely sets traps and instead it increases in difficulty by increasing it's perception radius" (N98). "Break one and the neighbor will install ten more in response!" (N74). "seems to know where you are 90% of the time" (N62). "hide and seek with a person who already always knows where you are" (N575).
@@ -139,7 +139,7 @@
 
 ### 16. Hidden achievements and three-hour waits
 
-- **What:** all 17 achievements are hidden; one needs a tree to grow for about three hours of play.
+- **What:** all 17 achievements are hidden; one needs a tree to grow for about three hours of play; six are won only by leaving the map through a fake error (N782; 02).
 - **How often:** about 7 of 999.
 - **Why:** a hidden name gives nothing to aim for, and a three-hour wait is time spent doing nothing.
 - **Players:** "Achievements being all hidden is silly, doesn't promote replayability" (N646). "to get one achievement you have to wait for a tree to grow for 3 hours" (N643); N947 says the same.

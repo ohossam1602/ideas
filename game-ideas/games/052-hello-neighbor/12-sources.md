@@ -7,7 +7,7 @@ All pages were fetched with the shared tool, one request a second, respecting ro
 | Source | Address | Read on | What came from it |
 |---|---|---|---|
 | Store facts | https://store.steampowered.com/app/521890/ | 2026-12-25 | price, dates, languages, description, achievement count; the review histogram by month (31,094 reviews), added up by year in file 03 |
-| Reviews | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | 999 negative and 1,090 positive reviews (most helpful of ten periods, all languages), totals 30,479 positive and 4,769 negative; read by an earlier teammate, tallied in files 08 and 09 |
+| Reviews | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | 999 negative and 1,090 positive reviews (most helpful of ten periods, all languages), totals 30,479 positive and 4,769 negative; read by an earlier teammate, tallied in files 08 and 09. In January 2027 read again for three matters: childhood (08-7), the globe (02) and security cameras (01) |
 | Announcements | https://store.steampowered.com/news/app/521890/ | 2026-12-25 | 85 posts: patch notes, dates |
 | Players in game | https://steamcommunity.com/app/521890 | 2026-12-25 | 570 playing at 00:28 (PC time) |
 | Achievements | https://steamcommunity.com/achievements/521890 | 2026-12-25 | 17 hidden achievements (names not shown) |
@@ -109,7 +109,7 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 
 | Address | Read on | What came from it |
 |---|---|---|
-| https://helloneighbor.wiki.gg/wiki/Full_Release | 2026-12-25 | wiki: release overview, many screenshots |
+| https://helloneighbor.wiki.gg/wiki/Full_Release | 2026-12-25 | wiki: release overview, many screenshots; gift on the Epic store of 31 December 2019 |
 | https://helloneighbor.wiki.gg/wiki/Skrondolny%27s_Guide_to_Hello_Neighbor | 2026-12-25 | wiki: player walkthrough (includes a glitch route for Act 3) |
 | https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_Wiki | 2026-12-25 | wiki: overview |
 | https://helloneighbor.wiki.gg/wiki/Hello_Neighbor | 2026-12-25 | wiki: engine, ports, team, patch summary |
@@ -144,7 +144,7 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | https://helloneighbor.wiki.gg/wiki/Final_Boss | 2026-12-25 | wiki: finale boss |
 | https://helloneighbor.wiki.gg/wiki/Giant_Neighbor | 2026-12-25 | wiki: finale boss, pictures |
 | https://helloneighbor.wiki.gg/wiki/Command_Console | 2026-12-25 | wiki: console |
-| https://helloneighbor.wiki.gg/wiki/Glitches_and_Bugs | 2026-12-25 | wiki: known bugs |
+| https://helloneighbor.wiki.gg/wiki/Glitches_and_Bugs | 2026-12-25 | wiki: known bugs; the way out of the map in Act 3 and two achievements won there |
 | https://helloneighbor.wiki.gg/wiki/Hello_Neighbor/Patch_Notes | 2026-12-25 | wiki: patches 1.1 to 1.3; the 2026 console update (only source for it, no day given; see 00 and 04) |
 | https://helloneighbor.wiki.gg/wiki/Hello_Neighbor/Concept_Art | 2026-12-25 | wiki: concept drawings (pictures) |
 | https://helloneighbor.wiki.gg/wiki/Scrapped_Storylines | 2026-12-25 | wiki: dropped stories |
@@ -154,11 +154,11 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | https://helloneighbor.wiki.gg/wiki/Category:Beta_3 | 2026-12-25 | page list |
 | https://helloneighbor.wiki.gg/wiki/Objects | 2026-12-25 | wiki: object list |
 | https://helloneighbor.wiki.gg/wiki/Keys | 2026-12-25 | wiki: keys |
-| https://helloneighbor.wiki.gg/wiki/Security_Camera | 2026-12-25 | wiki: cameras |
+| https://helloneighbor.wiki.gg/wiki/Security_Camera | 2026-12-25 | wiki: how security cameras work and how to beat them, build by build |
 | https://helloneighbor.wiki.gg/wiki/Bear_Trap | 2026-12-25 | wiki: traps |
 | https://helloneighbor.wiki.gg/wiki/Elevator | 2026-12-25 | wiki: lift shaft |
 | https://helloneighbor.wiki.gg/wiki/Lift | 2026-12-25 | wiki: outdoor lift (picture) |
-| https://helloneighbor.wiki.gg/wiki/Train | 2026-12-25 | wiki: train |
+| https://helloneighbor.wiki.gg/wiki/Train | 2026-12-25 | wiki: starting and driving the train, its faults |
 | https://helloneighbor.wiki.gg/wiki/Birthday_Room | 2026-12-25 | wiki: puzzle |
 | https://helloneighbor.wiki.gg/wiki/Flooded_Room | 2026-12-25 | wiki: puzzle, pictures |
 | https://helloneighbor.wiki.gg/wiki/Pitching_Machine_Room | 2026-12-25 | wiki: puzzle |
@@ -169,7 +169,7 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | https://helloneighbor.wiki.gg/wiki/Subway_of_the_Subconscious | 2026-12-25 | wiki: train and stations |
 | https://helloneighbor.wiki.gg/wiki/The_Full_Game%27s_Fear_Levels | 2026-12-25 | wiki: fear rooms |
 | https://helloneighbor.wiki.gg/wiki/Phonographs | 2026-12-25 | wiki: green and red gramophones |
-| https://helloneighbor.wiki.gg/wiki/Globe | 2026-12-25 | wiki: freezing globe |
+| https://helloneighbor.wiki.gg/wiki/Globe | 2026-12-25 | wiki: freezing globe, all steps |
 | https://helloneighbor.wiki.gg/wiki/Golden_Apple | 2026-12-25 | wiki: hidden tree |
 | https://helloneighbor.wiki.gg/wiki/Toy_Rifle | 2026-12-25 | wiki: rifle |
 | https://helloneighbor.wiki.gg/wiki/Umbrella | 2026-12-25 | wiki: umbrella |
@@ -181,7 +181,7 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | https://helloneighbor.wiki.gg/wiki/Jar_of_Glue | 2026-12-25 | wiki: glue |
 | https://helloneighbor.wiki.gg/wiki/Tomato | 2026-12-25 | wiki: tomatoes |
 | https://helloneighbor.wiki.gg/wiki/Television | 2026-12-25 | wiki: television |
-| https://helloneighbor.wiki.gg/wiki/Fuse_Box | 2026-12-25 | wiki: power |
+| https://helloneighbor.wiki.gg/wiki/Fuse_Box | 2026-12-25 | wiki: power; contradicts the camera page on whether cutting it stops cameras |
 | https://helloneighbor.wiki.gg/wiki/Generator | 2026-12-25 | wiki: generator |
 | https://helloneighbor.wiki.gg/wiki/Mannequin | 2026-12-25 | wiki: mannequins |
 | https://helloneighbor.wiki.gg/wiki/Mannequin_Teacher | 2026-12-25 | wiki: school teacher |
@@ -195,9 +195,9 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | https://helloneighbor.wiki.gg/wiki/Nicky_Roth%27s_Car | 2026-12-25 | wiki: car |
 | https://helloneighbor.wiki.gg/wiki/Mr._Peterson%27s_Car | 2026-12-25 | wiki: car (picture) |
 | https://helloneighbor.wiki.gg/wiki/Error_World | 2026-12-25 | wiki: secret world |
-| https://helloneighbor.wiki.gg/wiki/Unreal_Engine_Missing_Script | 2026-12-25 | wiki: secret |
+| https://helloneighbor.wiki.gg/wiki/Unreal_Engine_Missing_Script | 2026-12-25 | wiki: the three red circles that lead out of the map |
 | https://helloneighbor.wiki.gg/wiki/Hello_Mod_Kit | 2026-12-25 | wiki: mod kit |
-| https://helloneighbor.wiki.gg/wiki/Secrets_and_Easter_Eggs | 2026-12-25 | wiki: secrets |
+| https://helloneighbor.wiki.gg/wiki/Secrets_and_Easter_Eggs | 2026-12-25 | wiki: secrets, what stands in the town outside the map |
 | https://helloneighbor.wiki.gg/wiki/Soundtrack | 2026-12-25 | wiki: composer and tracks |
 | https://helloneighbor.wiki.gg/wiki/Alpha_1 | 2026-12-25 | wiki: test build |
 | https://helloneighbor.wiki.gg/wiki/Alpha_2 | 2026-12-25 | wiki: test build |
@@ -254,6 +254,9 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | Credits list (MobyGames), Kickstarter and business articles (Rock Paper Shotgun, GamesIndustry.biz), speedrun.com | refused |
 | IGN and Eurogamer review pages | not requested: both are known to refuse programs; their scores come from the OpenCritic listing |
 | Xbox One Metacritic score 42 (13 reviews) | taken from a search excerpt, page not opened |
+| Whether cutting the power stops cameras in the release, how they sound, how far they notice you | wiki pages Security Camera and Fuse Box (they contradict each other), bit-tech, 73 reviews with the word camera in many languages; a web search on 2 January 2027 gave only titles |
+| Why the neighbour's freezer does not freeze the globe for everyone | wiki pages Globe, Flooded Room, 909 Friendly Court, SK, 21 reviews; a web search on 2 January 2027 gave only titles |
+| The exact spots of the achievements outside the map (Act 3) | wiki pages Glitches and Bugs, Secrets, Achievements; GameSkinny; reviews; a web search on 2 January 2027 gave only titles |
 | Achievement percentages | the Steam stats page shows none to an unsigned visitor (read after a pause) |
 | Console prices, Xbox and PlayStation pad layout | Nintendo, PlayStation and gamepressure pages: nothing usable |
 | Touch layout of the finished phone version, and a picture of the phone screen | saved Google Play and App Store pages (they hold text only), wiki, Steam news, reviews; three web searches on 2 January 2027 gave only titles, no text. Only the beta's layout of May 2018 is known (07) |

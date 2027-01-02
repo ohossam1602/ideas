@@ -1,8 +1,8 @@
 # Hello Neighbor: what players liked
 
-**Basis of the counts.** 1,090 positive Steam reviews with usable text were read (415 English, 300 Russian, the rest other languages), a sample of the most helpful ones from ten periods, December 2017 to December 2026. All-time the game has 30,479 positive and 4,769 negative reviews, 86 % positive (Steam, 2026-12-25). An "about" figure out of 1,090 is a rough hand tally made while reading; one review can count in several points. English keyword counts run over all 418 English positive entries (415 of them with usable text). Where something was not tallied it says so. P and N numbers are the review numbers in the sample (positive, negative). Press is kept apart. Order: how often, then weight for a designer.
+**Basis of the counts.** 1,090 positive Steam reviews with usable text were read (415 English, 300 Russian, the rest other languages), a sample of the most helpful ones from ten periods, December 2017 to December 2026. All-time the game has 30,479 positive and 4,769 negative reviews, 86 % positive (Steam, 2026-12-25). An "about" figure out of 1,090 is a rough hand tally made while reading; one review can count in several points. English keyword counts run over all 418 English positive entries (415 of them with usable text). Where something was not tallied it says so. P and N numbers are the review numbers in the sample (positive, negative). Press is kept apart. Order: how often, then weight for a designer. Point 7 alone was counted again review by review; its first tally had been about half again too high, so the other "about" figures may be too high as well.
 
-**Read this with the caveats.** Many positive reviews also complain: about 381 of 1,090 name bugs, about 144 say buy it only on sale, about 127 say a guide is needed. The mood on Steam rose from 62 % positive in December 2017 to about 90 % in late 2026 (Steam, 2026-12-25); free alphas, mods and childhood memory carry much of that (see 03 and 09).
+**Read this with the caveats.** Many positive reviews also complain: about 381 of 1,090 name bugs, about 144 say buy it only on sale, about 127 say a guide is needed. The mood on Steam rose from 62 % positive in December 2017 to about 90 % in late 2026 (Steam, 2026-12-25); free alphas, mods (point 4), deep sales (03) and, since 2025, childhood memory (point 7) have a share in that.
 
 ### 1. A story told without words, with a sad turn
 
@@ -13,16 +13,7 @@
 - **Press:** TheXboxHub finds that "the story within Hello Neighbor is found in the details" and calls the dream sequences the more interesting parts. Wccftech warns: "don't get your hopes up for a clear-cut or particularly satisfying narrative."
 - **For a new game:** give the antagonist one hidden, human reason and let the rooms tell it. Deliver an answer at the end: the same hunger made others angry (09-7).
 
-### 2. It is part of their childhood (and of YouTube)
-
-- **What:** many players watched videos of the alphas as children and bought or replayed the game later.
-- **How often:** about 225 of 1,090 (21 %).
-- **Why:** the game was watched before it was played. tinyBuild says the alphas passed 1 billion YouTube views before release (Game Developer, 27 Feb 2018).
-- **Players:** "It was a real part of my childhood." (P905). Another says it "has its own place in my heart" (P480).
-- **Press:** PC Gamer judged it "far better suited to Let's Plays than actual play", which is the same fact seen as a fault.
-- **For a new game:** design moments that read well to a spectator (a chase, a trap, a ridiculous flight), but do not let watching be better than playing (09-14).
-
-### 3. The crooked cartoon look
+### 2. The crooked cartoon look
 
 - **What:** leaning houses, thick warped furniture, strong flat colours, an antagonist with a clear silhouette.
 - **How often:** about 222 of 1,090 (20 %).
@@ -31,7 +22,7 @@
 - **Press:** GameSkinny: "Style is easily the game's strong suit", like Wallace and Gromit meeting We Happy Few. Game Informer praised a "Dr. Seuss-like artistic vision". bit-tech calls the art "fantastically uncanny".
 - **For a new game:** one strong shape language plus one accent colour per goal. Keep it from the first test build: a later change of style drew complaints (09-4).
 
-### 4. Puzzles that reward experiment, with more than one answer
+### 3. Puzzles that reward experiment, with more than one answer
 
 - **What:** stacking boxes, magnets through walls, freezing water, shrinking plants; many steps can be skipped or solved another way.
 - **How often:** about 210 of 1,090 (19 %).
@@ -40,7 +31,7 @@
 - **Press:** PC Gamer found the second act's puzzles inventive; Wccftech liked the wacky house but called the same act's pipe puzzle "finicky torture".
 - **For a new game:** design several routes to each goal on purpose and confirm each step with a visible change, so that invention is not guesswork (09-2).
 
-### 5. Mods, the Workshop and the old playable builds
+### 4. Mods, the Workshop and the old playable builds
 
 - **What:** Steam Workshop levels and story mods; the free alphas 1 to 4.
 - **How often:** about 169 of 1,090 (16 %). English keyword count: mods in 77 of 418 positive reviews (18 %).
@@ -49,7 +40,7 @@
 - **Press:** none of the launch reviews could judge this; tinyBuild's own post credits the mods for the 2025 to 2026 rise.
 - **For a new game:** ship the level editor and keep old test builds playable as "museum" extras.
 
-### 6. A physics sandbox to fool around in
+### 5. A physics sandbox to fool around in
 
 - **What:** flinging boxes and trash bags, floating with an umbrella, emptying a house of furniture, teasing the neighbour.
 - **How often:** about 162 of 1,090 (15 %).
@@ -58,7 +49,7 @@
 - **Press:** COGconnected saw the other side: with nothing reset, the tension turned into inconvenience (09-10).
 - **For a new game:** a free-play mode where the toys are the point, apart from the story where objects must be reliable.
 
-### 7. The thrill of being in somebody's home
+### 6. The thrill of being in somebody's home
 
 - **What:** creeping through rooms while a man who lives there moves about; the chase when seen.
 - **How often:** about 154 of 1,090 (14 %).
@@ -66,6 +57,16 @@
 - **Players:** "there is always a thrill when you enter your neighbor's house" (P298). "when the neighbor would come after you I was always on my toes and cautious" (P414). "there isn't a drop of blood in the game and yet it is super scary" (P206).
 - **Press:** PC Gamer's best moment was creeping through the kitchen while listening for him in another room. bit-tech: for the first half hour a "tense and thrilling game of cat-and-mouse". Pure Nintendo: "you genuinely feel like a naughty kid about to get caught". TheXboxHub: "The jump scares don't seem to have been intended by the developers, but they are effective."
 - **For a new game:** protect this first half hour. It is the part almost everybody agrees on.
+
+### 7. It is part of their childhood (and of YouTube)
+
+- **What:** players who grew up with the game come back to it. As children they played it or watched others play it, often the alphas; now they buy it or play it again.
+- **How often:** 146 of 1,090 (13 %). Counted again in January 2027 by reading: a word search in some twenty languages gave 331 reviews, each hit was read in its context, and the reviews it had missed were looked through for others. 124 speak of childhood, nostalgia or old memories of the game, 22 more came to it through other people's videos. Looking up a solution on YouTube and playing with one's own children (point 12) are not counted.
+- **When:** a late effect. 2017 to 2019: 3 of 224 positive reviews in the sample (1 %); 2020 to 2022: 27 of 304 (9 %); 2023 and 2024: 35 of 301 (12 %); 2025 and 2026: 81 of 261 (31 %).
+- **Why:** the game was watched before it was played, and the children of those years now have a computer of their own (P921, translated) or had waited years for their turn (P927, translated). tinyBuild says the alphas passed 1 billion YouTube views before release (Game Developer, 27 Feb 2018).
+- **Players:** "It was a real part of my childhood." (P905). Another says it "has its own place in my heart" (P480).
+- **Press:** PC Gamer judged it "far better suited to Let's Plays than actual play", which is the same fact seen as a fault.
+- **For a new game:** design moments that read well to a spectator (a chase, a trap, a ridiculous flight), but do not let watching be better than playing (09-14).
 
 ### 8. A neighbour who notices what you do
 
@@ -87,7 +88,7 @@
 
 ### 10. Secrets, achievements and replay
 
-- **What:** hidden "Error World", golden apple tree, YouTuber jokes, 17 achievements, speedruns.
+- **What:** hidden "Error World", a town outside the map (P528), golden apple tree, YouTuber jokes, 17 achievements, speedruns.
 - **How often:** about 45 of 1,090 (estimate from four of eight portions); "secrets or achievements" appear in 36 of 418 English positive reviews.
 - **Why:** a house full of odd details invites a second look.
 - **Players:** speedrunning is named as fun (P246, P342, paraphrase); one helpful review praises "finding secrets!" (P135).
