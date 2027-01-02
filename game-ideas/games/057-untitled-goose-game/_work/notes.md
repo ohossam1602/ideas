@@ -276,3 +276,4 @@ Garden list complete 44.6% | High Street 38.4% | Back Gardens 27.4% | Pub 20.0% 
 - Web pages can't be opened from this computer: its network settings refuse every ordinary site (`gm page` ends with "ProxyError"). Check 2, the second repair and check 3 therefore work from the saved pages of 25 December 2026, the reviews, the Steam news and the pictures, plus search results. What would need a live page stands under "Open points".
 
 - 2027-01-02: second repair done (7 gaps of checks/057-2.md, small things too); what was changed stands there under "## Repaired". No open points left from it.
+- Check 3 (fresh helper, 2 January 2027): PASS, 2 exact corrections put in. The game is done. Still open only because no web page could be opened: everything dated 25 December 2026 (prices, review counts, pages) wasn't compared with the live pages again.

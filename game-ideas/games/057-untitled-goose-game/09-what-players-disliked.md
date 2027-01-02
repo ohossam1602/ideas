@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1 | Chores, the joke wears off | about 223 | some |
 | 2 | Steering, keyboard and mouse | about 191 | about 110 |
-| 3 | Too short for the price | about 185 | about 200 short, 110 "wait for a sale" |
+| 3 | Too short for the price | about 185 | about 200 short, about 70 advise waiting for a sale |
 | 4 | Two players only on one device, one picture | about 115 | about 85 |
 | 5 | Vague jobs, no hints | about 86 | about 40 |
 | 6 | People undo your work and see too much | regular (estimate), often together with 1 and 5 | some |

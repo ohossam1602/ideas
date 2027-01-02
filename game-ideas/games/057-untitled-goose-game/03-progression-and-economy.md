@@ -72,7 +72,7 @@ Sources: GamesRadar, PowerPyx, Polygon guides, 2026-12-25.
 | No add-ons, no purchases, free second-player update | now and then | "every single second of this game was well spent" (P50) |
 | Short but complete | regular | "a simple comedy game like this doesn't need to overstay its welcome" (P368) |
 | New jobs after the end | regular | praised by about 7 of 156 in one portion |
-| Price in a sale | very often: about 110 of 999 happy players advise waiting for one | |
+| Price in a sale | often: about 70 of 999 happy players advise buying only on a sale or at a lower price, about 20 more just call the price too high (our count, from a word search for sale and price, the passages read) | |
 
 ## 7. What players find unfair
 
