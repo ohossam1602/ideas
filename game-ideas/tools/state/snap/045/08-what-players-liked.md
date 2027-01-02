@@ -77,7 +77,7 @@ The look holds its value for nine years without loss. Everything technical has a
 **What exactly:** Boris is loved, Sammy quoted, the Projectionist feared, Bertrum admired for his entrance.
 **How often:** about 100 reviews, 9%. After Bendy himself Boris is named most (111 of all 2,191 reviews, own word search in six scripts), then Alice and Henry (84 each); Joey (95) is left out of the ranking because his name is also the name of the studio.
 **Why:** Each has one clear shape (projector for a head, mask, half a face) and one clear wish.
-**Voices:** "My favourite fight was against that carousel thingy" (P1008). Words of the boss and his appearance fit together "really well" (P1040, translated). Players quote Sammy's sheep song to each other (P484, 54 votes).
+**Voices:** "My favourite fight was against that carousel thingy" (P1008). Words of the boss and his appearance fit together "really well" (P1040, translated). Two reviews quote Sammy's sheep song (P249, 17 votes; P484, 54 votes).
 **For a new game:** One silhouette, one tool, one wish per figure. Test: can a child draw him from memory?
 
 ### 7. Secrets, achievements and a second run
@@ -89,10 +89,10 @@ The look holds its value for nine years without loss. Everything technical has a
 
 ### 8. Horror for people who cannot stand horror
 **What exactly:** Little blood, few loud shocks, quick return after death, weak enemies, a cute hero on the walls.
-**How often:** about 85 reviews, 8%, often from people who finished a horror game for the first time.
+**How often:** about 85 reviews, 8%; at least three had never played a horror game before (P413, P436, P838).
 **Why:** The fear is real but the price of failing is small.
 **Voices:** "Perfect for people who can't stand games like amnesia, but that doesn't stop the game from making you paranoid" (P353). "Scary, but not too scary" (P417). "Cute and Scary at the same time" (P30, 45 votes).
-**For a new game:** This group is large and loyal and brings parents along. But the experts call the same thing "not scary" (09-3). Offer a second, harder rule set instead of choosing one side.
+**For a new game:** This group is large and loyal and brings parents along. But about 128 others complain of the same thing as "not scary" (09-3). Offer a second, harder rule set instead of choosing one side.
 
 ### 9. Easy, fair puzzles and a short, tidy game
 **What exactly:** Clear tasks, four to five hours, nothing that needs a guide except the achievements.
@@ -118,15 +118,22 @@ The look holds its value for nine years without loss. Everything technical has a
 ### 12. Much for little money
 **What exactly:** Sales at 1 to 6 dollars; a gift on the Epic store in autumn 2025.
 **How often:** about 15 reviews name it as a reason, nearly all since 2020.
+**Why:** At a small price the faults weigh little and the buyer feels richly served: "I was surprised at how low the sale went and I certainly would've spent more" (P929). The same people would not pay full price: 800 roubles are too much for 3.5 hours, in a sale it is fine (P1003, P920, both translated).
 **Voices:** "That price is like stealing from the creator" (P988, paid 1.50 euros).
 **For a new game:** Good for old games. It says nothing about the start price.
 
 ### 13. Small things with great effect
+**What exactly:** You may hit back, friends fight beside you, a museum opens after the end, some props can be played with, and fans may build on the game.
+**How often:** about 15 reviews, 1%.
+**Why:** Each of them gives something that other horror games withhold. After being hunted you are not helpless: "finally a game where somebody chases me, but at the same time I can defend myself" (P192, translated). The helpers are one of the "things that I have wished for other horror games to do better" (P348). The museum shows the makers' care: "You can tell there's a lot of work and heart put into it" (P352). And where the small thing leads to nothing, people are let down: 30 minutes of pool without any reward "made me sad" (P467).
+**Voices, one by one:**
 - **Hitting back:** after an hour of fear you may give the ink monsters "a proper smack in the mouth" with an axe or a plunger (P192, 24 votes, translated).
 - **Friends at your side:** "Actually collaborating/fighting with allies, even for short periods of time! Loved that" (P348, 22 votes).
 - **The museum after the end:** drafts and mistakes shown openly, "the game won me over" (P352, 36 votes).
 - **Things to play with:** half an hour at the billiard table (P467).
 - **Fan work that the makers allow:** a free VR version (P594, 24 votes), a smoother camera (P904), playing together (P761), better translations (P823, P862, P880).
+
+**For a new game:** Cheap extras, each of which must answer: let the friend stay longer, give the game of pool a small prize, open the museum piece by piece, and keep the door open for fan translations.
 
 ## What the press liked (kept apart from the players)
 

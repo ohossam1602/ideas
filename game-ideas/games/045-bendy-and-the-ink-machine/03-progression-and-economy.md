@@ -87,7 +87,7 @@ One fixed level, no choice. Health is always 6. Enemies hit harder later (Piper:
 | Chapter 3 tower | Lift down, order, lift up, 3 to 5 things, lift down, hand over; six times | A quarter of all negative reviews name it. "Get something, come back, get something, come back" (N534) |
 | First version of chapter 3 | Items spread over several floors | Put on one floor within a week (patch of 5 October 2017, five items) and made easier again in April 2018 (three) |
 | Coming back after death | Same black tunnel each time | Slow, breaks the tension (N220) |
-| Soup and tapes | Search every room again after a broken save | Hunters give up (N1074, N1085) |
+| Soup and tapes | Search every room again after a broken save | Hunters must start the chapter again (N1074); one played the game four times for it (N1085, translated) |
 
 There are no daily tasks, no login gifts, no season pass. The only calendar event is the October decoration (whole month since 2026, can be switched off).
 

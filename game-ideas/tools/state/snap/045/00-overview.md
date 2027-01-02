@@ -29,12 +29,14 @@ All facts were read on 2026-12-25 unless another date is given. Short sources st
 
 ## Players and sales
 
-No official sales number was found (looked at Steam, the studio's site, Wikipedia, Newsweek, Player.One, Game Developer).
+No official sales number was found (looked at Steam, the studio's site, Wikipedia, Newsweek, Player.One, Game Developer). A player's claim of 300,000 copies by 2020 and an estimate by SteamSpy stand in the table.
 
 | What | Number |
 |---|---|
 | Steam reviews | 33,932 positive and 4,165 negative, together 89% positive (Steam, 2026-12-25) |
 | Downloads by July 2017 | more than 750,000, plus 1.5 million fan videos on YouTube (Player.One, 20 Jul 2017) |
+| Owners on Steam | 1 to 2 million, an estimate by SteamSpy (2026-12-25; the owners of the once free chapter 1 are probably in it) |
+| Copies sold by July 2020 | 300,000 "according to the CEO", told by one player without a source (review N327) |
 | Google Play | 4.9 of 5, 18,300 reviews, over 100,000 downloads (2026-12-25) |
 | App Store, USA | 4.5 of 5 from 5,200 ratings (2026-12-25) |
 | PlayStation 5 / PlayStation 4 | 4.60 of 5 from 1,392 ratings / 4.51 from 7,648 ratings (2026-12-25) |
@@ -52,7 +54,7 @@ No official sales number was found (looked at Steam, the studio's site, Wikipedi
 | Middle | Gamereactor 8; Rely on Horror 7 (chapters 1 to 3); CGMagazine 7; GameCritics 6.5 | 2017, 2018 |
 | Lowest | VGChartz 5 (new Xbox version, 12 Jun 2025); PlayStation Official Magazine UK 50 (27 Jan 2019, Metacritic) | 2025, 2019 |
 
-Press and players differ: critics score about 70, players 89% positive. Both praise the look and blame the errands and the fights. Players forgive more because of price, nostalgia and story (own count of 2,191 reviews, see files 08 and 09).
+Press and players differ: critics score about 70, players 89% positive. Both praise the look and blame the errands and the fights. Players probably forgive more because of price, nostalgia and story (guess from our reading of 2,191 reviews, see files 08 and 09).
 
 ## The game in five sentences
 
@@ -68,7 +70,7 @@ Press and players differ: critics score about 70, players 89% positive. Both pra
 - **Cute turned wrong.** Happy figures in the style of about 1930 stand around as cardboard cutouts that move only when nobody looks.
 - **Story in tapes and wall writing.** The staff tell on 32 tapes how the studio went wrong; players love to puzzle it out (34% of the positive reviews).
 - **Made in public.** Five chapters in 20 months, each shaped by the reaction to the one before; older chapters were rebuilt for free with each new one.
-- **Mild horror.** Ink in place of blood, few sudden scares, easy puzzles: many people name it as their first horror game.
+- **Mild horror.** Ink in place of blood, few sudden scares, easy puzzles: at least three reviewers say it was the first horror game they ever played (P413, P436, P838), and about 85 praise it for being mild (08-8).
 
 ## The loops
 

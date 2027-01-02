@@ -16,7 +16,7 @@ You are Henry, seen only through his eyes. You walk, look, press one "use" butto
 
 - The current task slides in as a yellow paper note at the lower left (picture `081-objective-note.jpg`) and can be read again in the pause menu (GameCritics, 2018; review P1051).
 - A chapter is won when its last scene plays. The game is won when Henry puts the film reel "The End" into a projector (chapter 5).
-- **You cannot lose for good.** At zero health the picture sinks into ink; Henry walks or swims through a black tunnel towards a light and climbs out at the nearest Bendy statue. Finished tasks stay finished; only the walk back is lost (GamingTrend 2018; TV Tropes; reviews N434, N800). Players call this the main reason why the game stops being frightening (see 09-3).
+- **You cannot lose for good.** At zero health the picture sinks into ink; Henry walks or swims through a black tunnel towards a light and climbs out at the nearest Bendy statue. Finished tasks stay finished; only the walk back is lost (GamingTrend 2018; TV Tropes; reviews N434, N800). Players name this as one of the reasons why the fear fades (N284, N534; see 09-3).
 - Real loss comes only from quitting: until version 1.4.1 (8 May 2018) leaving a chapter lost everything; later saves still broke (see 09-1).
 
 ## Rules and numbers
@@ -48,9 +48,9 @@ You are Henry, seen only through his eyes. You walk, look, press one "use" butto
 | Plunger | 1 | Chapter 3, valve errand; in chapter 4 the Ink Maker can turn out plungers for the last boss | Joke weapon with its own achievement; for chapter 4 you must first find a hidden dial (Steam achievement guide) |
 | Tommy gun | 2 per bullet | Chapter 3, secret | Only gun; needs the Demon path, no death and a special toy set in the machine |
 | Empty soup can | 1 | Chapter 4 | Thrown; also lures enemies |
-| Scythe | 10 | Chapter 5, hidden | After all four hidden visions |
+| Scythe | 10 | Chapter 5, hidden, in an Administration room on a heap of rocks beside a damaged wall | Only if the hidden visions of chapters 2, 3 and 4 were all set off; with it you kill the Sammy Searcher, and that brings the fourth vision (wiki, "Scythe", "Internecion") |
 
-After each swing there is a dead time of 0.2 to 0.5 seconds in which further presses are lost, as one player measured (review N510). The small ring in the middle of the screen must lie on the body of the enemy, otherwise the swing goes through him. The good method is always the same: wait, step back, hit when he has finished his swing, circle round him (reviews P1051, N243). Since version 2.1.0 (Aug 2026) holding the button keeps attacking.
+After each swing there was a dead time of 0.2 to 0.5 seconds in which further presses were lost, as one player estimated in April 2022 (review N510, translated); since version 2.1.0 (Aug 2026) holding the button keeps attacking, so the lost presses matter less. The small ring in the middle of the screen must lie on the body of the enemy, otherwise the swing goes through him. The good method is always the same: wait, step back, hit when he has finished his swing, circle round him (reviews P1051, N243).
 
 ## Hiding
 
@@ -64,7 +64,7 @@ He is the threat over the whole game, but he plays by different rules in every c
 |---|---|---|
 | 1 | One fixed scare behind a boarded door | Run to the exit, fall |
 | 2 | Kills Sammy behind a door, then rises from a pool and chases you | Run a fixed maze: right, left, right, left, left, right; shut the door |
-| 3 | Roams. Appears near you about every three minutes, sooner if you sprint a lot or break certain cutouts. Faster than your sprint. Warning signs: heartbeat, whispers, ink veins creeping over walls and floor | Walk instead of run, hide in a box or the lift, wait until the ink fades |
+| 3 | Roams. Appears near you about every three minutes, sooner if you sprint a lot or break certain cutouts (wiki; one player who ran and jumped all the time found that it made no difference, P236, translated). Faster than your sprint. Warning signs: heartbeat, whispers, ink veins creeping over walls and floor | Walk instead of run, hide in a box or the lift, wait until the ink fades |
 | 4 | Passes in scripted scenes; kills the Projectionist while you hide | Watch |
 | 5 | Turns into the beast; cannot be hurt | Lead him into four ink pipes, then start the last film |
 
@@ -79,7 +79,7 @@ Health and damage are points; Henry has 6. The number of axe hits follows from d
 | Searcher | 2 | 1 | Upper body of ink, crawls out of puddles, follows in a straight line, sinks away when it loses you | One axe hit downwards; step back |
 | Miner Searcher | 12 | 2 | Slow, wears a helmet, loses you early, then stands still | Four hits; outrun it |
 | Swollen Searcher | 1 | 0 | Fat and shy, flees by sinking into the floor | Creep up, use the syringe |
-| Swollen Jack | (crate) | 0 | Hides a valve wheel under his hat, sinks when you come near | Drop a crate on him with a winch |
+| Swollen Jack | 1 (only the crate) | 0 | Wears a bowler hat and holds the valve wheel you need in his left hand; sinks into the ink when you come near; the axe never reaches him (wiki) | Drop a crate on him with a winch |
 | Searcher Miniboss | 6 | 2 | Faster, does not give up at the hiding box | Only in a secret fight |
 | Searcher Boss | 60 | 4 | Very slow, two hits kill | Only in a secret fight |
 | Piper | 6, later 3 and 2 | 1 to 3 | Walks a short route, runs at you when he sees you, wrench swing | Hit after his swing |
@@ -91,7 +91,7 @@ Health and damage are points; Henry has 6. The number of axe hits follows from d
 
 **Bosses.** *Bertrum Piedmont* (chapter 4) is a carousel with four arms: watch the spin, duck away, break four bolts on each arm when it rests on the ground, 16 in all; he gets faster with every arm. *Brute Boris* (chapter 4) has three phases: charge, jump, throwing carts (a thrown cart kills at once); each phase ends with one hit by a pipe that you must first make from collected thick ink. *Sammy* (chapter 5) has 15 health, the fight ends when his mask falls. *Beast Bendy* (chapter 5) is a maze with four levers, then a hall where he must charge into four pipes (wiki).
 
-**The harbour fight** (chapter 5) is the only mass battle. Waves of ten Searchers and Lost Ones come without end, every fifth wave is three Miner Searchers. It stops only when the player himself has beaten 25 of them and the last wave is gone; blows of the helpers do not count. Before version 1.5.1 it was 45 (Steam achievement guide, updated Jul 2025). The game never tells this, so players thought it would not end (N442, P604).
+**The harbour fight** (chapter 5) is the only mass battle. Waves of ten Searchers and Lost Ones come without end, every fifth wave is three Miner Searchers. It stops only when the player himself has beaten 25 of them and the last wave is gone; blows of the helpers do not count. Before version 1.5.1 it was 45 (Steam achievement guide, updated Jul 2025). The game never tells this: one player writes that it goes on "until the game arbitrarily decides to cease" (P604), others remember about 50 (N386) or 100 enemies (N442).
 
 **Safe spots that players found:** the barrels under the stairs on level 9, the oil drum in the harbour, the outer ring of the carousel hall. Standing there nothing can hit you (same guide). A new game should close such holes or turn them into a tactic.
 
@@ -107,20 +107,22 @@ Health and damage are points; Henry has 6. The number of axe hits follows from d
 | Type | Example | Hint |
 |---|---|---|
 | Collect and place | Six objects onto six pedestals (chapter 1) | A lamp above each pedestal lights up when its object stands there |
-| Sound order | Play five instruments in the right order while the film runs (chapter 2). The order differs in each game | A tape by the music director |
+| Sound order | Play four notes in the right order while the film runs (chapter 2). Each note is drawn by chance from five instruments (banjo, bass fiddle, drum, piano, violin), so one can come twice and at least one is not needed. The order differs in each game (wiki, "My Favorite Song"; TV Tropes) | A tape by the music director: one line for each note |
 | Valve panel | Turn three wheels until ink stands exactly at three marks (chapter 3) | Gauge beside it |
-| Timing | Lift a crate with one winch, wait until Swollen Jack is below it, drop it with the other | The valve wheel you need sits on him |
+| Timing | Lift a crate with one winch, wait until Swollen Jack is below it, drop it with the other | He clutches the valve wheel you need |
 | Books | Push five marked books in a library (chapter 4) | The spines stick out |
 | Make a tool | Put thick ink into the Ink Maker, set its dial to the thing you need (gear, pipe), pull the lever (chapters 4 and 5) | The dial on the machine |
 | Fairground | Win two of the booths, then ring the bell of the strength tester; each success opens a room (chapter 4) | Wally tells on tape that the warehouse games open the doors |
 | Pipes | Fit pipe pieces to drain a passage (chapter 5) | |
 | Hidden writing | Look through the framed glass for arrows and codes (chapter 5) | |
 
-They are easy on purpose. Only two stop many players: the music puzzle (38.7% solved it, Steam, 2026-12-25) and Wally's keys, which lie in a random waste bin.
+Players call nearly all of them easy (N116; N1095 and P203, translated). The one that gives trouble is the music puzzle: in our sample 15 reviews name it as hard, confusing, badly translated or annoying (N116, N214, N349, N506, N778, N823, N934, N941, N1014, P203, P268, P295, P489, P901, P990; own word search, every hit read). One never got past it (P901), one could not have done it without a guide (P990), for three more it did not react at all, a fault (N399, N527, N1039); in Chinese a wrong instrument name adds to it (see 06). Trouble with Wally's keys, which lie in a random waste bin, is hardly named, and then as a fault: they did not appear in any bin (N674).
+
+**What the achievements can and cannot show:** 64.8% of all Steam owners finished chapter 1 and 38.7% solved the music puzzle (Steam, 2026-12-25). The loss lies somewhere between these two points. It includes everybody who never opened chapter 2, so it does not prove that the puzzle stops people (the causes cannot be told apart; guess in 03).
 
 ## Chance
 
-Item places in chapter 1, the keys and the instrument order in chapter 2 change from game to game. In chapter 3 quest items lay on changing floors at first. After complaints a patch of 5 October 2017 put each errand on one floor with five items (Player.One; review P75, who likes it), and since the April 2018 remaster the floors are fixed and the tasks easier: three gears, three valve cores (wiki). Players still blame random places for useless guides (N532).
+Today only chapter 2 draws by chance: the bin with the keys and the notes of the music puzzle change from game to game (wiki; P264, translated). In the early versions the six objects of chapter 1 and the three switches at the start of chapter 2 also changed places; since the remaster of April 2018 they have fixed ones (wiki, "Remastered Edition 3"). In chapter 3 quest items lay on changing floors at first. After complaints a patch of 5 October 2017 put each errand on one floor with five items (Player.One; review P75, who likes it), and since the April 2018 remaster the floors are fixed and the tasks easier: three gears, three valve cores (wiki). Two later reviews still speak of random places in chapter 3 (N532 from 2022, N948 from December 2025, translated); the wiki says otherwise.
 
 ## Physics and small touches
 
@@ -154,7 +156,7 @@ Times are a guess from the walkthroughs; reviews say chapter 1 lasts 20 to 30 mi
 ## What creates tension, laughter and satisfaction
 
 **Tension**
-- The cutout at the end of a corridor that was not there before. Many players fear it more than the demon (P539, P1036).
+- The cutout at the end of a corridor that was not there before. One player fears it more than the demon himself (P539); for three others it is the only or the strongest scare of the game (P1036, N485, N893). Not everybody: "No, a cardboard cut out does not scare me" (N46), "goofy" (N982).
 - Creeping ink on the walls before the demon arrives, in the middle of an errand (P75: "always checking behind me").
 - The Projectionist's maze: slow walking in black liquid, his light sweeping over walls, a loud roar when he sees you.
 - The no-death goal for the Tommy gun: only then does death cost something (N302).
@@ -162,10 +164,10 @@ Times are a guess from the walkthroughs; reviews say chapter 1 lasts 20 to 30 mi
 **Laughter**
 - Boris with a bone in his mouth, fed with soup; the plunger as a weapon; litter barrels with the mascot's face.
 - Wally ends every tape with "I'm outta here!"
-- The gun that turns up and is taken away again after minutes. Some laugh, others are angry (N720).
+- The gun that turns up and is taken away again after minutes, meant as a joke. The players who write about it are rather annoyed (N720; P237, translated, who had played the chapter three times for it).
 
 **Satisfaction**
-- The machine that rises from the pit; the five instruments that, played in the right order, open a hidden room.
+- The machine that rises from the pit; the four notes that, played in the right order, open a hidden room.
 - The first blow back after being hunted (P192).
 - Knocking off Bertrum's arms one after the other: a boss that visibly falls apart.
 - The last scene that repeats the first: the story closes like a ring.

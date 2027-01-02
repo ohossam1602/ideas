@@ -21,26 +21,26 @@ The hero never grows stronger. There is no money, no experience, no skill tree, 
 | Chapter 5, harbour | Tom's axe | Until the floor breaks |
 | After the credits | Museum "The Archives"; hidden writing readable in chapters 1 to 4 | For good |
 
-**What this does.** Every chapter can teach one tool in peace, and the designers always know what is in the player's hand. But players feel robbed: "Either give me a weapon or don't. I hated the back and forth" (N444). See 09-12.
+**What this does.** Every chapter can teach one tool in peace, and the designers always know what is in the player's hand. But some players feel robbed: "Either give me a weapon or don't. I hated the back and forth" (N444). See 09-14.
 
 ## Pace
 
 | Chapter | Length | Kind of play | Rhythm |
 |---|---|---|---|
-| 1 | 15 to 30 minutes | Look, collect, one scare, one escape | Slow rise, one peak at the end |
-| 2 | under an hour (guess) | Fight, music puzzle, chase | Two peaks: tied to the post, demon chase |
-| 3 | longest, 1.5 to 2 hours (guess) | Six errands in one tower | Strong first third, then flat |
-| 4 | about an hour (guess) | New idea in every hall, two bosses | Best mixed, by press and players |
-| 5 | just under half an hour to an hour | Boat, two fights, maze, end boss | Rushed |
+| 1 | 15 to 30 minutes (P25, N11, P40, P26) | Look, collect, one scare, one escape | Slow rise, one peak at the end |
+| 2 | 20 to 30 minutes (P981, N39, P181) | Fight, music puzzle, chase | Two peaks: tied to the post, demon chase |
+| 3 | longest: about 1 hour (P181), 1 to 1.5 (N569), 1 to 2 (N605) | Six errands in one tower | Strong first third, then flat |
+| 4 | 30 minutes (P181) to an hour (P213) | New idea in every hall, two bosses | Best mixed, say Cultured Vultures and two players (P96; P248, translated) |
+| 5 | just under half an hour (VGCultureHQ), 40 minutes (N115), an hour (P213) | Boat, two fights, maze, end boss | Rushed |
 | Whole game | 3 to 6 hours | | |
 
-Sources: first and last chapter "just under a half-hour" each, whole game four hours (VGCultureHQ, quoted by Wikipedia); 15 minutes for chapter 1 (TV Tropes); 3 to 4 hours (Gamereactor); 3.5 hours (VGChartz 2025); about 4 (GameCritics, Impulse Gamer); 5 to 6 (TheXboxHub); around 6 (GamePitt). Two critics report only two hours (Nintendo Insider, TheGWW). Everything collected: two to three times as long (VGChartz), 15 hours in one player's case (P426). Speedrun about 30 minutes (Ani-Game).
+Sources: first and last chapter "just under a half-hour" each, whole game four hours (VGCultureHQ, quoted by Wikipedia); 15 minutes for chapter 1 (TV Tropes); 3 to 4 hours (Gamereactor); 3.5 hours (VGChartz 2025); about 4 (GameCritics, Impulse Gamer); 5 to 6 (TheXboxHub); around 6 (GamePitt). Two critics report only two hours (Nintendo Insider, TheGWW). Everything collected: two to three times as long (VGChartz), 8 hours (P823, translated) to 15 hours (P426, translated) in two players' cases. Chapter times with a review number are what single players wrote, not measurements. Speedrun about 30 minutes (Ani-Game).
 
 The studio itself said chapter 3 was "12 to 15 times larger" than the chapters before (Player.One, 4 Oct 2017). It grew by repeating rooms, and that is exactly what players dislike.
 
 ## Where players stop
 
-Share of all Steam owners who have the achievement (Steam, 2026-12-25). It works like a loss curve.
+Share of all Steam owners who have the achievement (Steam, 2026-12-25). It works like a loss curve, as long as one remembers that everybody is counted who ever owned the game, also those who only had the free chapter 1.
 
 | Point in the story | Achievement | Share | Lost since the line above |
 |---|---|---|---|
@@ -58,9 +58,9 @@ Share of all Steam owners who have the achievement (Steam, 2026-12-25). It works
 | Chapter 5, village | Shadows and Suffering | 19.7% | 1.7 |
 | Chapter 5, end | To Hell and Back | 18.3% | 1.4 |
 
-**Reading it.** The great loss is not in the hated errands but between the end of chapter 1 and the middle of chapter 2. Reasons (guess): chapter 1 was free for a year and a half and many looked at nothing else; the unclear start of chapter 2 (keys in a random bin, order of instruments) stops the rest. In July 2021 a player noted 57.3% for chapter 1 and only 7.6% for the credits (N434); the share of finishers has more than doubled since then, probably because the owners of the free part became a smaller group (guess).
+**Reading it.** The great loss is not in the hated errands but between the end of chapter 1 and the middle of chapter 2. The achievements cannot tell why, because they do not show who ever started chapter 2. Two reasons are likely (guess): chapter 1 was free for a year and a half and many looked at nothing else; and some got stuck on the music puzzle (15 reviews tell of trouble with it, see 01, "Puzzles"). Whoever solved the puzzle nearly always finished the chapter (38.7% and 37.4%). In July 2021 a player noted 57.3% for chapter 1 and only 7.6% for the credits (N434); the share of finishers has more than doubled since then, probably because the owners of the free part became a smaller group (guess).
 
-**Lesson.** The first puzzle after the first hour must be impossible to get stuck on.
+**Lesson** (own judgement). The first real puzzle must be impossible to get stuck on.
 
 ## Rewards
 
@@ -73,7 +73,7 @@ Share of all Steam owners who have the achievement (Steam, 2026-12-25). It works
 | Secret rooms | The maker sits there and greets | One wrong step and the moment is over until the next run |
 | Hidden writing in the second run | Real reason to play again; "instant replay value" (P604) | Only on the same save, and saves break |
 | Museum | Shows drafts and mistakes openly; "won me over" (P352) | Did not load on Xbox One at release (Gamereactor, Cultured Vultures 2018) |
-| Achievements (61) | Good for hunters: getting them all "does not wear you out" (P1056, translated) | Luck games, one only in October, one about walking unseen that people hate (P1012, P726) |
+| Achievements (61) | Good for hunters: getting them all "does not wear you out" (P1056, translated) | Luck games; one only in October (P1012); one about walking unseen that two players curse or warn of (P726, translated, P272) |
 | Playing pool, darts, organ | Funny pause | No reaction of the game at all (P467) |
 
 ## Difficulty
@@ -96,11 +96,11 @@ There are no daily tasks, no login gifts, no season pass. The only calendar even
 | Time | What it cost | Note |
 |---|---|---|
 | 10 Feb 2017 | Chapter 1 free on Game Jolt and Itch, donations possible | Worked as a sample. Five days of work by two people |
-| 18 Apr 2017 | Chapter 2 for USD 5.99 | First money. Many complain: 20 to 30 minutes for 6 dollars |
+| 18 Apr 2017 | Chapter 2 for USD 5.99 | First money. About 16 of the first 111 negative reviews complain: 20 to 30 minutes for 6 dollars |
 | 27 Apr 2017 | Steam: chapter 1 free, others as paid add-ons | 750,000 downloads by July 2017 (Player.One) |
 | 22 Jun 2017 | Chapter 2 at 60% off | |
 | 28 Sep 2017 / 30 Apr 2018 | Chapters 3 and 4, USD 5.99 each | All together about 18 dollars |
-| 6 Sep 2018 | Chapter 5 promised free to owners of 2, 3 and 4 | Well received |
+| 6 Sep 2018 | Chapter 5 promised free to owners of 2, 3 and 4 | "Most satisfying thing", says one owner (P406); whoever owned only some of the chapters got nothing (N109) |
 | 26/27 Oct 2018 | Complete Edition, USD 19.99; single chapters no longer sold | The great mistake, see below |
 | 20 Nov 2018 | Consoles: USD 19.99, GBP 21.19, CAD 26.99 | |
 | 21 Dec 2018 | Phones | App Store now USD 0.99 on sale; 100,000+ installs on Google Play |
@@ -108,7 +108,7 @@ There are no daily tasks, no login gifts, no season pass. The only calendar even
 | Until 6 Nov 2025 (reported 31 Oct) | Free on the Epic Games Store, PC and phones (Pocket Gamer, IndieGameBundles) | Followed by the best winter for reviews |
 | 2026 | 70% off in March, June and October (Steam news) and in December (store page); 90% off in July; 90% off in February for a bundle of all released games | USD 5.99 today |
 
-Players now name the price they paid as part of the praise: "like stealing from the creator" at 1.50 euros (P988). Full price is seen as too much for four hours (P920, P508).
+Players now name the price they paid as part of the praise: "like stealing from the creator" at 1.50 euros (P988). At full price it is another matter: a Russian fan finds 800 roubles "not justified" (P920, 54 votes, translated), another calls that price far too high for 3.5 hours of play (P1003, translated), a much helped review ticks "If it's on sale" (P508, 228 votes).
 
 ## The mistake of October 2018
 
@@ -133,16 +133,16 @@ Steam's public history holds 29,909 of the 38,097 reviews (those of the free tim
 | 2025 | 4,365 | 91% | New consoles, Epic gift; 1,174 reviews in December |
 | 2026 | 6,586 | 89% | 90% sale in July, 90% bundle in February, big update |
 
-A nine-year-old single-player game that gets **more Steam reviews than the year before** in every year but 2023 (2017 to 25 December 2026, Steam history) is rare; sales probably grew with them (guess: no sales figures were found). The reasons that can be seen: children of 2017 who only watched it can now buy it (nostalgia is named in about 15% of all positive reviews, but in about a third of those written since November 2025), new games in the series lead back to the first, very low sale prices, and one large free gift.
+A nine-year-old single-player game that gets **more Steam reviews than the year before** in every year but 2023 (2017 to 25 December 2026, Steam history) is unusual in our view; sales probably grew with them (guess: no official sales figures were found). The reasons that can be seen: children of 2017 who only watched it can now buy it (nostalgia is named in about 15% of all positive reviews, but in about a third of those written since November 2025), new games in the series lead back to the first, very low sale prices, and one large free gift.
 
-**Number of copies sold: not found** (looked at Steam page, studio site, interviews, Wikipedia). Known are only the 750,000 downloads of 2017 and 27,091 recommendations.
+**Number of copies sold: no official figure found** (looked at Steam page, studio site, interviews, Wikipedia, all saved pages and reviews). What there is: 750,000 downloads by July 2017 (Player.One), probably mostly of the free part (guess); "300,000 copies sold (according to the CEO)", as one player wrote in July 2020, where the CEO said it is not told (N327); an estimate by SteamSpy of 1 to 2 million owners on Steam, the owners of the free chapter probably included (read 2026-12-25; the count method is theirs); 27,091 recommendations on Steam.
 
 ## Money outside the game
 
 | Source | Facts |
 |---|---|
 | Toys, clothes, figures | Announced 24 May 2017, three months after the first chapter. The toy firm PhatMojo asked for a licence, then the team went to the licence fair in Las Vegas (Game Developer, Jul 2017). Sold at Walmart, GameStop, Hot Topic, where Bendy was the best-selling game brand (Player.One, Feb 2018; Newsweek, May 2018) |
-| Sound track | 19 tracks, 27 Aug 2025, USD 3.59 |
+| Sound track | 19 tracks, 27 Aug 2025, USD 5.99, on sale 2.99 (Steam, US shop, 2026-12-25) |
 | Phone runner | Bendy in Nightmare Run, made by Karman Interactive, 2018 |
 | Sequel and small games | Dark Revival (2022), Lone Wolf, Secrets of the Machine (free) |
 | Books | All with Scholastic: handbook (30 Jul 2019), novels Dreams Come to Life (3 Sep 2019), The Illusion of Living (2 Feb 2021), The Lost Ones (7 Dec 2021), Fade to Black (3 Oct 2023), comic strips (1 Sep 2020), graphic novel (6 Aug 2024) (Wikipedia, "Bendy (franchise)"). Copies sold: not found |
@@ -157,10 +157,10 @@ Several critics met Bendy first on a shop shelf or through their own children (P
 |---|---|
 | Free first chapter: "better than most full priced horror games" (P35, 82 votes) | 6 dollars for half an hour (about 16 of the first 111 negative reviews) |
 | Old chapters rebuilt three times for free (P108, P110) | Single chapters taken off sale, second payment (N161, N173, N408) |
-| Chapter 5 as a gift | Full price for four to five hours, half of it errands (N81, P920) |
+| Chapter 5 as a gift (P406) | The price of today: 800 roubles are "not justified" (P920, translated), "almost $17" for a game whose save fault stayed unrepaired for years (N827) |
 | No advertising, no in-game shop | Link to the toy shop in the main menu (N364; removed October 2024) |
 | Fan songs inside the game | "aimed at kids just to make money" (N532) |
-| Update after eight years | Years of silence before it, while films and toys were announced (N685, N724) |
+| Update after eight years | Years of silence before it, while a film and a sequel were announced (N685, N828) |
 
 ## For a new game
 
