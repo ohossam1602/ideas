@@ -52,7 +52,7 @@ There is no inventory, no health bar, no map, no weapon, no hiding place, no sav
 
 1. Come in at the entrance door. It shuts and never opens again in this loop.
 2. Walk the L to the exit door in the foyer.
-3. If the condition of this loop is met, the exit is open. If not, there are two kinds of "not yet": in loops 2, 4 and 8 the exit is shut until the task is done; in loops 11 and 15 it stays open, but it leads back into the same loop until the task is done.
+3. If the condition of this loop is met, the exit is open. If not, there are two kinds of "not yet": in loops 2, 4 and 8 the exit is shut until the task is done; in loops 11 and 15 it stays open, but it leads back into the same loop until the task is done (for the very end of loop 15 see section 6). The other two tasks hold you in their own way: in loop 6 you are shut into the bathroom, and in loop 13 you run in circles through the maze until you have looked through the hole.
 4. Stairs, link room, next door: you stand at the beginning again, and the next version of the house begins.
 
 Each version is an own map with an own number, joined at the doors without a loading screen (Kotaku, 2019-12-21).
@@ -137,10 +137,10 @@ Teaching is done in this order: door, loop, going back, R3, zooming at the gap, 
 ### The last riddle: what the code says
 After the clock has struck midnight:
 1. **Ten steps.** Take exactly 10 footsteps between two stand-stills. A baby laughs.
-2. **The word.** Say "Jack" into the microphone. A baby laughs. (The voice file knows only this one word. "Jarith", "Lisa" or single letters, as guides and rumours of 2014 claimed, are not in the data.) Whether the original can be finished in silence is open: a forum player wrote "I had headphones on but never spoke" and still got the phone to ring, after standing in the hallway and staring at the ghost until the controller shook (Prima also tells players to look at her until she is gone); another names two ways, one of them without a microphone (AVForums, August 2014), and Prima could not confirm that a voice is needed. A headset that caught some other sound would explain it (guess).
+2. **The word.** Say "Jack" into the microphone. A baby laughs. (The voice file knows only this one word. "Jarith", "Lisa" or single letters, as guides and rumours of 2014 claimed, are not in the data.) Whether the original can be finished in silence is open: a forum player wrote "I had headphones on but never spoke" and still got the phone to ring, after standing in the hallway and staring at the ghost until the controller shook (Prima also tells players to find the place her noise comes from and keep looking at it until she is gone); another names two ways, one of them without a microphone (AVForums, August 2014), and Prima could not confirm that a voice is needed. A headset that caught some other sound would explain it (guess).
    Steps 1 and 2 may come in any order.
 3. **Stand still.** 10 seconds after the second laugh the controller begins to shake. Do not move for 15 seconds. Third laugh. If you move, this loop is lost: take the exit and begin again.
-4. 3 seconds later the phone at the corner rings. Go there, zoom for 2 seconds: "You've been chosen." The exit opens. (All: port.)
+4. 3 seconds later the phone at the corner rings. Go there, zoom for 2 seconds: "You've been chosen." Now the exit leads out to the street and no longer back into the loop. (All: port. Two texts on the original, silenthillmemories.net and Wikipedia, say that a door is unlocked at this moment, so there the exit may be shut for a while before; not settled.)
 
 ### The clue behind it
 The hidden texts in seven languages make one poem. Sony's blog printed it in order two and a half months later (PlayStation Blog, 2014-10-31, as copied by silenthillmemories.net).

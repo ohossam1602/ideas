@@ -304,3 +304,6 @@ Files written so far: 00-overview.md (done).
 - All 92 pictures seen on small overview sheets (since deleted), details checked on light copies.
 - Advisor consulted before handing in (one answered call); its fixes are applied; check complete, quotes clean but for the verified 07 line. Manual finished.
 - Prices corrected after the advisor: US list prices from store.steampowered.com/api/appdetails?cc=us&filters=price_overview (read 2026-12-25): MADiSON 34.99 (not 17.99), The Exit 8 3.99 (not 2.49), Layers of Fear 19.99, Resident Evil 7 19.99, Luto 19.99, Infliction 19.99, The Park 12.99, Visage 34.99; POOLS 9.79 (manual 048). The older lines above with other prices are regional and wrong.
+
+## Problems and blockers
+- **State at the end (2027-01-02): done.** Check 1: 11 gaps, check 2: 11 gaps, check 3: 1 gap, all mended; check 4 (short, only the changed passages): PASS, 5 small rows put in. Checks and repairs worked from the saved pages, because no website opens from this computer. Small things of checks/038-2.md (the sign that recalls the Halo of the Sun, the options screen like Ground Zeroes, Lisa seen behind you in the bathroom mirror, 'he' for players whose gender nobody knows) are not all in.

@@ -73,7 +73,7 @@ None in words. The house teaches by doors, light and by blocking the way (see `0
 | Wider view | no, fixed 55 degrees high | up to 20 degrees more |
 | Head tilt and blur | cannot be switched off | each with its own switch |
 | Flashing pictures | shown | "reduced flashing" option |
-| Microphone | must | key or trigger can stand in; microphone test |
+| Microphone | asked for; whether it works without one is open (`01-gameplay.md`, section 6) | key or trigger can stand in; microphone test |
 | Faster walk | no | optional sprint |
 | Fear level | no | no |
 
