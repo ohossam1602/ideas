@@ -1,0 +1,465 @@
+=== 00-overview.md
+line 32
+  - ...und (looked at Steam, the studio's site, Wikipedia, Newsweek, Player.One, Game Developer).
+  + ...und (looked at Steam, the studio's site, Wikipedia, Newsweek, Player.One, Game Developer). A player's claim of 300,000 copies by 2020 and an estimate by SteamSpy stand in the table.
+line 38
+  + | Owners on Steam | 1 to 2 million, an estimate by SteamSpy (2026-12-25; the owners of the once free chapter 1 are probably in it) |
+line 39
+  + | Copies sold by July 2020 | 300,000 "according to the CEO", told by one player without a source (review N327) |
+line 57
+  - ... players 89% positive. Both praise the look and blame the errands and the fights. Players forgive more because of price, nostalgia and story (own count of 2,191 reviews, see files 08 and 09).
+  + ... players 89% positive. Both praise the look and blame the errands and the fights. Players probably forgive more because of price, nostalgia and story (guess from our reading of 2,191 reviews, see files 08 and 09).
+line 73
+  - - **Mild horror.** Ink in place of blood, few sudden scares, easy puzzles: many people name it as their first horror game.
+  + - **Mild horror.** Ink in place of blood, few sudden scares, easy puzzles: at least three reviewers say it was the first horror game they ever played (P413, P436, P838), and about 85 praise it for being mild (08-8).
+=== 01-gameplay.md
+line 19
+  - ...ed; only the walk back is lost (GamingTrend 2018; TV Tropes; reviews N434, N800). Players call this the main reason why the game stops being frightening (see 09-3).
+  + ...ed; only the walk back is lost (GamingTrend 2018; TV Tropes; reviews N434, N800). Players name this as one of the reasons why the fear fades (N284, N534; see 09-3).
+line 51
+  - | Scythe | 10 | Chapter 5, hidden | After all four hidden visions |
+  + | Scythe | 10 | Chapter 5, hidden, in an Administration room on a heap of rocks beside a damaged wall | Only if the hidden visions of chapters 2, 3 and 4 were all set off; with it you kill the Sammy Searcher, and that brings the fourth vision (wiki, "Scythe", "Internecion") |
+line 53
+  - After each swing there is a dead time of 0.2 to 0.5 seconds in which further presses are lost, as one player measured (review N510). The small ring in the middle of the screen must lie on the body of the enemy, otherwise the swing goes through him. The good method is always the same: wait, step back, hit when he has finished his swing, circle round him (reviews P1051, N243). Since version 2.1.0 (Aug 2026) holding the button keeps attacking.
+  + After each swing there was a dead time of 0.2 to 0.5 seconds in which further presses were lost, as one player estimated in April 2022 (review N510, translated); since version 2.1.0 (Aug 2026) holding the button keeps attacking, so the lost presses matter less. The small ring in the middle of the screen must lie on the body of the enemy, otherwise the swing goes through him. The good method is always the same: wait, step back, hit when he has finished his swing, circle round him (reviews P1051, N243).
+line 67
+  - ...rs near you about every three minutes, sooner if you sprint a lot or break certain cutouts. Faster than your sprint. Warning signs: heartbeat, whispers, ink veins creeping over wal...
+  + ...rs near you about every three minutes, sooner if you sprint a lot or break certain cutouts (wiki; one player who ran and jumped all the time found that it made no difference, P236, translated). Faster than your sprint. Warning signs: heartbeat, whispers, ink veins creeping over wal...
+line 82
+  - | Swollen Jack | (crate) | 0 | Hides a valve wheel under his hat, sinks when you come near | Drop a crate on him with a winch |
+  + | Swollen Jack | 1 (only the crate) | 0 | Wears a bowler hat and holds the valve wheel you need in his left hand; sinks into the ink when you come near; the axe never reaches him (wiki) | Drop a crate on him with a winch |
+line 94
+  - ...ion 1.5.1 it was 45 (Steam achievement guide, updated Jul 2025). The game never tells this, so players thought it would not end (N442, P604).
+  + ...ion 1.5.1 it was 45 (Steam achievement guide, updated Jul 2025). The game never tells this: one player writes that it goes on "until the game arbitrarily decides to cease" (P604), others remember about 50 (N386) or 100 enemies (N442).
+line 110
+  - | Sound order | Play five instruments in the right order while the film runs (chapter 2). The order differs in each game | A tape by the music director |
+  + | Sound order | Play four notes in the right order while the film runs (chapter 2). Each note is drawn by chance from five instruments (banjo, bass fiddle, drum, piano, violin), so one can come twice and at least one is not needed. The order differs in each game (wiki, "My Favorite Song"; TV Tropes) | A tape by the music director: one line for each note |
+line 112
+  - ...ift a crate with one winch, wait until Swollen Jack is below it, drop it with the other | The valve wheel you need sits on him |
+  + ...ift a crate with one winch, wait until Swollen Jack is below it, drop it with the other | He clutches the valve wheel you need |
+line 119
+  - They are easy on purpose. Only two stop many players: the music puzzle (38.7% solved it, Steam, 2026-12-25) and Wally's keys, which lie in a random waste bin.
+  + Players call nearly all of them easy (N116; N1095 and P203, translated). The one that gives trouble is the music puzzle: in our sample 15 reviews name it as hard, confusing, badly translated or annoying (N116, N214, N349, N506, N778, N823, N934, N941, N1014, P203, P268, P295, P489, P901, P990; own word search, every hit read). One never got past it (P901), one could not have done it without a guide (P990), for three more it did not react at all, a fault (N399, N527, N1039); in Chinese a wrong instrument name adds to it (see 06). Trouble with Wally's keys, which lie in a random waste bin, is hardly named, and then as a fault: they did not appear in any bin (N674).
+line 120
+  + **What the achievements can and cannot show:** 64.8% of all Steam owners finished chapter 1 and 38.7% solved the music puzzle (Steam, 2026-12-25). The loss lies somewhere between these two points. It includes everybody who never opened chapter 2, so it does not prove that the puzzle stops people (the causes cannot be told apart; guess in 03).
+line 125
+  - Item places in chapter 1, the keys and the instrument order in chapter 2 change from game to game. In chapter 3 quest items lay on changing floors at first. After complaints a patch of 5 October 2017 put each errand on one floor with five items (Player.One; review P75, who likes it), and since the April 2018 remaster the floors are fixed and the tasks easier: three gears, three valve cores (wiki). Players still blame random places for useless guides (N532).
+  + Today only chapter 2 draws by chance: the bin with the keys and the notes of the music puzzle change from game to game (wiki; P264, translated). In the early versions the six objects of chapter 1 and the three switches at the start of chapter 2 also changed places; since the remaster of April 2018 they have fixed ones (wiki, "Remastered Edition 3"). In chapter 3 quest items lay on changing floors at first. After complaints a patch of 5 October 2017 put each errand on one floor with five items (Player.One; review P75, who likes it), and since the April 2018 remaster the floors are fixed and the tasks easier: three gears, three valve cores (wiki). Two later reviews still speak of random places in chapter 3 (N532 from 2022, N948 from December 2025, translated); the wiki says otherwise.
+line 159
+  - - The cutout at the end of a corridor that was not there before. Many players fear it more than the demon (P539, P1036).
+  + - The cutout at the end of a corridor that was not there before. One player fears it more than the demon himself (P539); for three others it is the only or the strongest scare of the game (P1036, N485, N893). Not everybody: "No, a cardboard cut out does not scare me" (N46), "goofy" (N982).
+line 167
+  - - The gun that turns up and is taken away again after minutes. Some laugh, others are angry (N720).
+  + - The gun that turns up and is taken away again after minutes, meant as a joke. The players who write about it are rather annoyed (N720; P237, translated, who had played the chapter three times for it).
+line 170
+  - - The machine that rises from the pit; the five instruments that, played in the right order, open a hidden room.
+  + - The machine that rises from the pit; the four notes that, played in the right order, open a hidden room.
+=== 02-content.md
+line 31
+  - | Black-and-white picture | Secret reward for a no-death challenge that hardly anybody finds; PC only in working form |
+  + | Black-and-white picture | Secret reward for a no-death challenge that its programmer thought nobody would find; PC only in working form (wiki, "Internecion") |
+line 70
+  - ...ally's keys in one of the waste bins (place changes), open his closet, hear Sammy's tape: a rhyme that gives an order of five instruments |
+  + ...ally's keys in one of the waste bins (place changes), open his closet, hear Sammy's tape: four lines of a rhyme, one for each note of his favourite song. Each line is drawn by chance from five instruments; if one comes twice, its second line has other words (wiki, "My Favorite Song") |
+line 71
+  - | 6 | Start the film projector in the booth, run down, play the five instruments (banjo, drum, bass, piano, violin) in that order before the film stops; a door opens to Sammy's hidden room; turn valve 1 |
+  + | 6 | Start the film projector in the booth, run down, play the four notes in the order of the tape before the film stops (to choose from: banjo, drum, bass fiddle, piano, violin; at least one of the five is not needed); a door opens to Sammy's hidden room; turn valve 1 |
+line 107
+  - | Thick ink from Swollen Searchers | 11 | 3 | Syringe | They flee; the Fisher carries one |
+  + | Thick ink from Swollen Searchers | 11 | 3 (Steam achievement guide; reviews N226 and N948, translated, N617; the wiki speaks of "four or five" Swollen Searchers to look for) | Syringe | They flee; the Fisher carries one |
+line 147
+  - | Cave radio | Not found but made: set the Ink Maker in the cave to the radio picture |
+  + | Radio of this chapter | Nobody finds it ready made: set the dial of the Ink Maker in the cave to the radio picture, put in thick ink, pull the lever (Steam achievement guide) |
+line 219
+  - | 2 | My Favorite Song | Sammy | Order of the instruments |
+  + | 2 | My Favorite Song | Sammy | Order of the four notes, drawn anew in each game |
+line 283
+  - | My Favorite Song | Music puzzle | 38.7 |
+  + | My Favorite Song | Music puzzle (four notes) | 38.7 |
+=== 03-progression-and-economy.md
+line 24
+  - ... teach one tool in peace, and the designers always know what is in the player's hand. But players feel robbed: "Either give me a weapon or don't. I hated the back and forth" (N444). See 09-12.
+  + ... teach one tool in peace, and the designers always know what is in the player's hand. But some players feel robbed: "Either give me a weapon or don't. I hated the back and forth" (N444). See 09-14.
+line 30
+  - | 1 | 15 to 30 minutes | Look, collect, one scare, one escape | Slow rise, one peak at the end |
+  + | 1 | 15 to 30 minutes (P25, N11, P40, P26) | Look, collect, one scare, one escape | Slow rise, one peak at the end |
+line 31
+  - | 2 | under an hour (guess) | Fight, music puzzle, chase | Two peaks: tied to the post, demon chase |
+  + | 2 | 20 to 30 minutes (P981, N39, P181) | Fight, music puzzle, chase | Two peaks: tied to the post, demon chase |
+line 32
+  - | 3 | longest, 1.5 to 2 hours (guess) | Six errands in one tower | Strong first third, then flat |
+  + | 3 | longest: about 1 hour (P181), 1 to 1.5 (N569), 1 to 2 (N605) | Six errands in one tower | Strong first third, then flat |
+line 33
+  - | 4 | about an hour (guess) | New idea in every hall, two bosses | Best mixed, by press and players |
+  + | 4 | 30 minutes (P181) to an hour (P213) | New idea in every hall, two bosses | Best mixed, say Cultured Vultures and two players (P96; P248, translated) |
+line 34
+  - | 5 | just under half an hour to an hour | Boat, two fights, maze, end boss | Rushed |
+  + | 5 | just under half an hour (VGCultureHQ), 40 minutes (N115), an hour (P213) | Boat, two fights, maze, end boss | Rushed |
+line 37
+  - ... (Nintendo Insider, TheGWW). Everything collected: two to three times as long (VGChartz), 15 hours in one player's case (P426). Speedrun about 30 minutes (Ani-Game).
+  + ... (Nintendo Insider, TheGWW). Everything collected: two to three times as long (VGChartz), 8 hours (P823, translated) to 15 hours (P426, translated) in two players' cases. Chapter times with a review number are what single players wrote, not measurements. Speedrun about 30 minutes (Ani-Game).
+line 43
+  - ... all Steam owners who have the achievement (Steam, 2026-12-25). It works like a loss curve.
+  + ... all Steam owners who have the achievement (Steam, 2026-12-25). It works like a loss curve, as long as one remembers that everybody is counted who ever owned the game, also those who only had the free chapter 1.
+line 61
+  - ...is not in the hated errands but between the end of chapter 1 and the middle of chapter 2. Reasons (guess): chapter 1 was free for a year and a half and many looked at nothing else; the unclear start of chapter 2 (keys in a random bin, order of instruments) stops the rest. In July 2021 a player noted 57.3% for chapter 1 and only 7.6% for the credits (N434); th...
+  + ...is not in the hated errands but between the end of chapter 1 and the middle of chapter 2. The achievements cannot tell why, because they do not show who ever started chapter 2. Two reasons are likely (guess): chapter 1 was free for a year and a half and many looked at nothing else; and some got stuck on the music puzzle (15 reviews tell of trouble with it, see 01, "Puzzles"). Whoever solved the puzzle nearly always finished the chapter (38.7% and 37.4%). In July 2021 a player noted 57.3% for chapter 1 and only 7.6% for the credits (N434); th...
+line 63
+  - **Lesson.** The first puzzle after the first hour must be impossible to get stuck on.
+  + **Lesson** (own judgement). The first real puzzle must be impossible to get stuck on.
+line 76
+  - ...ood for hunters: getting them all "does not wear you out" (P1056, translated) | Luck games, one only in October, one about walking unseen that people hate (P1012, P726) |
+  + ...ood for hunters: getting them all "does not wear you out" (P1056, translated) | Luck games; one only in October (P1012); one about walking unseen that two players curse or warn of (P726, translated, P272) |
+line 99
+  - | 18 Apr 2017 | Chapter 2 for USD 5.99 | First money. Many complain: 20 to 30 minutes for 6 dollars |
+  + | 18 Apr 2017 | Chapter 2 for USD 5.99 | First money. About 16 of the first 111 negative reviews complain: 20 to 30 minutes for 6 dollars |
+line 103
+  - | 6 Sep 2018 | Chapter 5 promised free to owners of 2, 3 and 4 | Well received |
+  + | 6 Sep 2018 | Chapter 5 promised free to owners of 2, 3 and 4 | "Most satisfying thing", says one owner (P406); whoever owned only some of the chapters got nothing (N109) |
+line 111
+  - ...e they paid as part of the praise: "like stealing from the creator" at 1.50 euros (P988). Full price is seen as too much for four hours (P920, P508).
+  + ...e they paid as part of the praise: "like stealing from the creator" at 1.50 euros (P988). At full price it is another matter: a Russian fan finds 800 roubles "not justified" (P920, 54 votes, translated), another calls that price far too high for 3.5 hours of play (P1003, translated), a much helped review ticks "If it's on sale" (P508, 228 votes).
+line 136
+  - ...han the year before** in every year but 2023 (2017 to 25 December 2026, Steam history) is rare; sales probably grew with them (guess: no sales figures were found). The reasons that can be seen: children of 2017 who only watche...
+  + ...han the year before** in every year but 2023 (2017 to 25 December 2026, Steam history) is unusual in our view; sales probably grew with them (guess: no official sales figures were found). The reasons that can be seen: children of 2017 who only watche...
+line 138
+  - **Number of copies sold: not found** (looked at Steam page, studio site, interviews, Wikipedia). Known are only the 750,000 downloads of 2017 and 27,091 recommendations.
+  + **Number of copies sold: no official figure found** (looked at Steam page, studio site, interviews, Wikipedia, all saved pages and reviews). What there is: 750,000 downloads by July 2017 (Player.One), probably mostly of the free part (guess); "300,000 copies sold (according to the CEO)", as one player wrote in July 2020, where the CEO said it is not told (N327); an estimate by SteamSpy of 1 to 2 million owners on Steam, the owners of the free chapter probably included (read 2026-12-25; the count method is theirs); 27,091 recommendations on Steam.
+line 145
+  - | Sound track | 19 tracks, 27 Aug 2025, USD 3.59 |
+  + | Sound track | 19 tracks, 27 Aug 2025, USD 5.99, on sale 2.99 (Steam, US shop, 2026-12-25) |
+line 160
+  - | Chapter 5 as a gift | Full price for four to five hours, half of it errands (N81, P920) |
+  + | Chapter 5 as a gift (P406) | The price of today: 800 roubles are "not justified" (P920, translated), "almost $17" for a game whose save fault stayed unrepaired for years (N827) |
+line 163
+  - | Update after eight years | Years of silence before it, while films and toys were announced (N685, N724) |
+  + | Update after eight years | Years of silence before it, while a film and a sequel were announced (N685, N828) |
+=== 04-art-and-look.md
+line 93
+  - **Concept art style** (own view): thick clean line, ochre wash, black spots, figure on an empty ground with its name hand-lettered (`084` to `093`, `095` to `098`). The end credits use a third style, a scratchboard look of yellow cuts on black (`083-cre...
+  + **Concept art style** (own view): thick clean line, ochre wash, black spots, the subject alone on an empty ground. Single figures: `085`, `088` to `093`, `095`; the names of the gang and of the Projectionist are hand-lettered beside them (`088`, `089`, `090`, `092`). Things and parts in the same style: the giant machine (`096`), the hand in the river (`097`), the throne (`098`). `084` is a softer painting of the Ink Demon on dark grey. Not drawings but 3D models: `086`, `087`, `094`, `100`. The end credits use a third style, a scratchboard look of yellow cuts on black (`083-cre...
+line 164
+  - - One colour for hours tires some eyes; a few call it brown rather than sepia (N224); the black-and-white mode shows the rooms without it (`077-black-and-white-mode-corridor...
+  + - One colour for hours tires some eyes (N224 and N291 call it brown; P640 and P645, translated); the black-and-white mode shows the rooms without it (`077-black-and-white-mode-corridor...
+=== 05-story-and-characters.md
+line 23
+  - **2. The Old Song.** He wakes under the music department. On a tape the music director Sammy prays to the ink figure, then a ...
+  + **2. The Old Song.** He wakes in the same room, among the candles and coffins, picks up his axe and goes down through Utility Shaft 9 to the music department. On a tape the music director Sammy prays to the ink figure, then a ...
+line 29
+  - ...mpty: the demon took it. Inside the giant machine hangs a throne room full of screens. On Joey's last tape: the demon was the first try, made without a soul, and hidden because he frightened the investors. He has seen every one of his cartoons but never an end. He becomes a beast; Henry breaks the pipes and starts the film "The End".
+  + ...mpty: the demon took it. Inside the giant machine hangs a throne room full of screens. On a tape in the office maze ("Listen Tommy") Joey had called the "grinning thing" the first attempt and wanted it locked up, because the sight of it "might scare off investors"; as such figures lack a soul, he means to get them one. In the throne room lies his last tape ("The End"): only the monsters are left, Henry can save them, for the demon "was there for his beginning, but he's never seen... The End" (both tapes: Wikiquote). The demon becomes a beast; Henry breaks the pipes and starts the film "The End".
+line 48
+  - | Tapes | 32 short recordings | Each one shows a whole person and a crack in him | Players ask why everyone records himself (P980); half add nothing to the plot (VGChartz) |
+  + | Tapes | 32 short recordings | Each one shows a whole person and a crack in him | One player asks why everyone records himself (P980); half add nothing to the plot (VGChartz) |
+line 53
+  - ... Loudspeakers | Alice talks to you for a whole chapter | A person grows close and hated | Many liken her to the voice in Portal (Player.One) |
+  + ... Loudspeakers | Alice talks to you for a whole chapter | A person grows close and hated | Two articles in Player.One liken her to GLaDOS, the voice in Portal (30 Sep and 4 Oct 2017) |
+line 72
+  - ...or a redeemer does to a man. **Memorable.** First human voice in the depths; the lullaby. Many wanted more of him (P604). He returns once, as a broken man who mistakes Henry for the demon. The tapes imply a re...
+  + ...or a redeemer does to a man. **Memorable.** First human voice in the depths; the lullaby. Three players would have liked more of him: "a little underused" (P604), "not enough sammy lawrence though. sigh..." (P801), seen only once in chapter 2 (N49, translated). He returns once, as a broken man who mistakes Henry for the demon. The tapes imply a re...
+line 75
+  - ...r in two tapes as a happy young woman first. "A part of me died when he said that" is the best motive in the game.
+  + ...r in two tapes as a happy young woman first. "A part of me died when he said that" is the clearest motive in the game (own view).
+line 78
+  - ...xe. **Role.** A second try at the same figures: what they could have been. **Memorable.** Players love them and get them for a few minutes only (P96, P348).
+  + ...xe. **Role.** A second try at the same figures: what they could have been. **Memorable.** You have them at your side for a few minutes only (P348 loved it "even for short periods of time"; P96 and N510, translated, regret how short it is).
+line 81
+  - ...morable.** His light is both warning and weapon; you know where he looks at every second. Favourite monster of many (P606, P1040, N270).
+  + ...morable.** His light is both warning and weapon; you know where he looks at every second. One player's favourite (P606); another was not scared until here: "The Projectionist was properly scary" (N270); a third felt real pressure only here (P1040, translated), a fourth counts him among the "amazing designs" (N1067).
+line 84
+  - ...nt of his ride begins as a memory and ends as an answer to you: "I'm still here!" (wiki). Players call it the best boss entrance of the game (P1040, P1008).
+  + ...nt of his ride begins as a memory and ends as an answer to you: "I'm still here!" (wiki). One player describes how well the words and the entrance of the boss fit together: shock, surprise and a trace of panic at once (P1040, translated). Another names it as the favourite fight (P1008).
+line 89
+  - ### The workers on tape
+  + ### The workers
+line 90
+  + All but Allison Pendle are heard on tape; of her there is only Susie's tape about her and a letter in Joey's flat (wiki, list of audio logs; "Allison Pendle").
+line 104
+  - ...hem, who stand and look and do nothing. It is the quietest and saddest scene of the game (P96: "depressing figures").
+  + ...hem, who stand and look and do nothing. It is the quietest and saddest scene of the game (own view; P96 calls them "depressing figures").
+line 132
+  - ...iews name the story; "actually listen to the Tapes" (P888). The loop is called perfect by some (P958).
+  + ...iews name the story; "actually listen to the Tapes" (P888). The loop is called perfect by one (P958, translated, 44 votes).
+line 133
+  - ...t 95 negative reviews; "more questions than answers" (N148), ending rushed, helpers wasted, too much left to books, sequel and videos (N240).
+  + ...t 95 negative reviews; "more questions than answers" (N148), ending rushed, helpers wasted; to get the hidden meaning "you'll need to watch a couple of Game Theory videos" (N240), and the answers went on in books and a sequel (own view).
+=== 06-sound-and-music.md
+line 11
+  - **Composer:** theMeatly, the same man who drew the cartoons. **Album:** 19 tracks, 27 Aug 2025, USD 3.59, MP3 and WAV, 96% positive from 32 reviews (Steam). In the game itself the wiki lists 53 pieces plus four fan songs; several album tracks join two or three short pieces of the ga...
+  + **Composer:** theMeatly, the same man who drew the cartoons; additional music by Ray Gould; the song "Lonely Angel" was written and sung by Lauren Synger, the voice of Alice (wiki, credits). **Album:** 19 tracks, 27 Aug 2025, USD 5.99, on sale 2.99 (Steam, US shop, 2026-12-25), MP3 and WAV, 96% positive from 32 reviews (Steam). In the game itself the wiki lists 52 pieces plus four fan songs; several album tracks join two or three short pieces of the ga...
+line 68
+  - English only; all other languages have text. The cast in full is in `05-story-and-characters.md`.
+  + English only; all other languages have text. This table names the voice actors; the characters themselves are described in `05-story-and-characters.md`.
+line 90
+  - 2. **Hints by ear.** The tape before the music puzzle gives a rhyme for each instrument: the drum "thunders", the piano "delicately calls", the banjo "playfully plucks", the violin "shudders". The five instruments must then be played in that order.
+  + 2. **Hints by ear.** The song on the tape before the music puzzle has four notes, each with its own line of rhyme, drawn by chance from five: the banjo "playfully plucks", the bass fiddle "sings with deep articulation", the drum "thunders in triumph", the piano "delicately calls", the violin "shudders with a piercing voice". If an instrument comes a second time, its line changes ("the drum echoes out once more"). The four notes must then be played in that order (wiki, "My Favorite Song").
+line 98
+  - | The music puzzle depends on words. In Chinese the bass fiddle was called "low violin": players got stuck | N938, N941, N965, N974, N985, N1014, N1023 |
+  + | The music puzzle depends on words. In Chinese the bass fiddle was called "low violin" or simply "violin": players were misled or got stuck. Even in English one did not know that "bass" and "bass fiddle" are the same thing | N941, N214, P295, N1014 (all translated); N116 |
+line 99
+  + | Nobody says that the projector must run while you play | N823 |
+line 100
+  + | In Chinese so many letters were missing from the subtitles that hints and story were lost | N974, N510, P203 (translated) |
+=== 07-controls-and-interface.md
+line 16
+  - | Hit, throw, shoot | Left mouse button | RT | R2 | Not found |
+  + | Hit, throw, shoot | Left mouse button | RT | R2 | Not found (the store pictures show no weapon scene; the patch notes name only an "interact button" and a pause button) |
+line 17
+  - | Run | Not found which key | LB | L1 | Button with a shoe |
+  + | Run | A key to be held, toggle since 1.5.1; which key was not found (searched: all reviews, PCGamingWiki, wiki, Steam news) | LB | L1 | Button with a shoe |
+line 20
+  - | Pause | Not found | | | Small gear, upper left |
+  + | Pause, read the task again | Esc (wiki bug list; N102, N844, N1039) | | | Small gear, upper left; moved inwards in 2.1.0 for screens with round corners |
+line 22
+  - ... N56, N243, P268 and others (keyboard), store pictures (phone). Phone version also takes a Bluetooth controller (Google Play).
+  + ... N56, N243, P268 and others (keyboard), store pictures (phone). Phone version also takes an Xbox pad by Bluetooth, since 2.1.0 in all chapters (Google Play; wiki). The first version of 2017 had no run button at all (P3, translated).
+line 29
+  - - On a stick the camera is called sluggish (N490, N574).
+  + - On a stick turning is called too weak (N490, translated; P11, 2017) and the controls loose (N574, Steam Deck).
+line 41
+  - | Save sign | Small dancing Bendy at the lower right | The save is **not** ready while it dances: "you better quit the whole game and reload" (N600) |
+  + | Save sign | Small dancing Bendy at the lower right | Normal while the game saves; wait until it is gone. If it **never** goes away, nothing is saved any more: "you better quit the whole game and reload" (N600) |
+line 44
+  - | Map, compass, item list, counter of cans | None | Wish of many (N510, N948, N997) |
+  + | Map, compass, item list, counter of cans | None | A map or a counter is missed by at least six (N510, N588, N948, N997, N1097, N773) |
+line 59
+  - Menus are printed on old yellow paper in the same hand as the game. Two mistakes became famous: a button to the **toy shop** in the main menu (removed 24 Oct 2024) and chapter selectio...
+  + Menus are printed on old yellow paper in the same hand as the game. Two mistakes stand out: a button to the **toy shop** in the main menu (removed 24 Oct 2024) and chapter selectio...
+line 111
+  - | Xbox One, PS4 (2018) | Frame drops, long loading (Gamereactor); museum did not start (Cultured Vultures) |
+  + | Xbox One (2018) | Frame drops, long loading, the museum did not start (Gamereactor, Cultured Vultures); "chuggy framerates" (CGMagazine) |
+line 112
+  + | PS4 (2018) | Steamy fog and other effects missing against PC (Ani-Game). None of the six saved PS4 reviews (GameCritics, PlayStation LifeStyle, GamePitt, Worthplaying, Impulse Gamer, GamingTrend) speaks of frame drops or long loading. The museum may stay locked when the end goes black (wiki bug list) |
+line 123
+  - - **Eyes:** one colour for hours tires (CGMagazine, N220, P645).
+  + - **Eyes:** one colour for hours tires (CGMagazine; N224; P640 and P645, translated).
+line 124
+  - - **Interruptions:** cannot be left at any moment without fear for the save. Parents and children suffer most (N520, N753).
+  + - **Interruptions:** cannot be left at any moment without fear for the save. Two parents tell how play with their sons ended in lost saves (N520, N753).
+line 134
+  - 7. Fonts change or letters are missing in some languages (N788, N822, N866).
+  + 7. Fonts change or letters are missing in some languages (N788, N974, translated; N822); tidied in 2.1.0.
+line 135
+  - 8. Scenes could not be skipped for six years.
+  + 8. Scenes cannot be skipped (P303); only the opening of chapter 5 can, and that only since 2024, six years after it came out (P726, translated).
+=== 08-what-players-liked.md
+line 80
+  - ...08). Words of the boss and his appearance fit together "really well" (P1040, translated). Players quote Sammy's sheep song to each other (P484, 54 votes).
+  + ...08). Words of the boss and his appearance fit together "really well" (P1040, translated). Two reviews quote Sammy's sheep song (P249, 17 votes; P484, 54 votes).
+line 92
+  - **How often:** about 85 reviews, 8%, often from people who finished a horror game for the first time.
+  + **How often:** about 85 reviews, 8%; at least three had never played a horror game before (P413, P436, P838).
+line 95
+  - **For a new game:** This group is large and loyal and brings parents along. But the experts call the same thing "not scary" (09-3). Offer a second, harder rule set instead of choosing one side.
+  + **For a new game:** This group is large and loyal and brings parents along. But about 128 others complain of the same thing as "not scary" (09-3). Offer a second, harder rule set instead of choosing one side.
+line 121
+  + **Why:** At a small price the faults weigh little and the buyer feels richly served: "I was surprised at how low the sale went and I certainly would've spent more" (P929). The same people would not pay full price: 800 roubles are too much for 3.5 hours, in a sale it is fine (P1003, P920, both translated).
+line 126
+  + **What exactly:** You may hit back, friends fight beside you, a museum opens after the end, some props can be played with, and fans may build on the game.
+line 127
+  + **How often:** about 15 reviews, 1%.
+line 128
+  + **Why:** Each of them gives something that other horror games withhold. After being hunted you are not helpless: "finally a game where somebody chases me, but at the same time I can defend myself" (P192, translated). The helpers are one of the "things that I have wished for other horror games to do better" (P348). The museum shows the makers' care: "You can tell there's a lot of work and heart put into it" (P352). And where the small thing leads to nothing, people are let down: 30 minutes of pool without any reward "made me sad" (P467).
+line 129
+  + **Voices, one by one:**
+line 135
+  + **For a new game:** Cheap extras, each of which must answer: let the friend stay longer, give the game of pool a small prize, open the museum piece by piece, and keep the door open for fan translations.
+=== 09-what-players-disliked.md
+line 20
+  - | 12 | Weapons taken back, dead switches | about 16 | 1% |
+  + | 12 | Feeling of being milked and forgotten | about 30 | 3% |
+line 21
+  - | 13 | No change of keys, missing choices | about 12 | 1% |
+  + | 13 | Luck games and broken achievements | about 25 | 2% |
+line 22
+  - | 14 | Luck games and broken achievements | about 12 | 1% |
+  + | 14 | Weapons taken back, dead switches | about 16 | 1% |
+line 23
+  - | 15 | Feeling of being milked and forgotten | about 15 | 1% |
+  + | 15 | No change of keys, missing choices | about 16 | 1% |
+line 36
+  - | Dec 2025 to Nov 2026 (151) | 31% | 38% | 10% | 9% | Camera stutter 11% |
+  + | Dec 2025 to 1 Nov 2026 (151) | 31% | 38% | 10% | 9% | Camera stutter 11% |
+line 37
+  + | 1 Nov to 24 Dec 2026 (17, a small sample) | 24% (4) | 35% (6) | 35% (6) | 35% (6) | After version 2.1.0: short, slow, boring |
+line 52
+  - ...our of five hearts exist after loading, or five counted and nothing happens | Chapter 3 | Still named shortly before version 2.1.0 (N1045, N1058) |
+  + ...our of five hearts exist after loading, or five counted and nothing happens | Chapter 3 | From 2019 (N258, translated) over 2023 (N664) and 2024 (N867) to shortly before version 2.1.0 (N1058) |
+line 53
+  - | Boris or the lift stuck at the end | Chapter 3 | Repaired Oct 2024, still named later (N897, and on a Steam Deck in 2026, N1027) |
+  + | Boris or the lift stuck, after loading or at the end | Chapter 3 | Repaired Oct 2024, still named later (N897; on a Steam Deck in 2026, N1027) |
+line 56
+  - | Killed by the last thrown cart of the brute: no return | Chapter 4 | N895, N900 |
+  + | Killed by the last thrown cart of the brute: no return | Chapter 4 | N895; N900, translated; N914 |
+line 59
+  - | Keys do not appear in any bin | Chapter 2 | Named again and again |
+  + | Keys do not appear in any bin | Chapter 2 | Named once in our sample (N674, 2023) |
+line 83
+  - ...e of 5 miles" (N211). "Holding S and clicking on the goop monsters till they die" (N926). Fifty or more ink people in the harbour, "the horror is the terrible combat mechanics" (N442).
+  + ...e of 5 miles" (N211). "Holding S and clicking on the goop monsters till they die" (N926). On the harbour, where one counts about 50 (N386) and another 100 ink people: "The horror is the terrible combat mechanics" (N442).
+line 119
+  + **Why it hurts:** The free part is all that people have to judge the rest by, and it shows none of the rest. "This first free chapter has to really hook the player" (N28); "too short to get an idea of what the game is about" (N20); "no interesting mechanics or gameplay elements introduced" (N3, 20 votes).
+line 126
+  + **Why it hurts:** The eye has nothing to steer by: "it doesn't exactly help navigation when every room is the same washed out sepia" (N2, 110 votes). Without a map the walks grow longer, and they are slow already (N1097). And being lost takes away the fear: "each time you get lost and have to back track you lower your gaurd a bit more" (N28).
+line 133
+  + **Why it hurts:** Tasks and story are told in words. With a wrong word or missing letters an easy game becomes a closed door: from chapter 3 on key hints were missing (P203, translated), and one player did not understand the story at all, because about 70% of the subtitles had gaps (N974, translated).
+line 138
+  - ### 12. Weapons taken back, switches that are dead
+  + ### 12. The feeling of being milked and forgotten
+line 139
+  + **What exactly:** Toys, shirts, books, a film and a sequel were sold or announced while known faults stayed in the game for six years (October 2018 to October 2024); until then a toy shop button stood in the main menu. Three reviews speak of bad treatment of the staff (N506, N532, N792), one of them also of lay-offs (N532). TV Tropes reports accusations of this kind by former employees; we have not checked them.
+line 140
+  + **How often:** about 30, 3%, spread over all years (own word search, every hit read: about half speak of goods and money, the other half of a studio that no longer cares).
+line 141
+  + **Why it hurts:** People see where the work goes. "More time should have been spent fixing the bugs than gouging the brand for merchandising" (N633). "This bug is known by the developers yet they continue to ignore it and work on sequels instead" (N828). A story about a boss who uses up his staff makes it worse: one Brazilian fan finds the creator like his own Joey Drew (P559, 23 votes, translated).
+line 142
+  + **Voices:** "This game was made to sell shirts in Hot Topic" (N364, 12 votes). "In the year 2024 I get the same bugs that I see people reporting in 2017" (N724, 30 votes). "I don't want to support this company or series any further" (N792, on the staff).
+line 143
+  + **The other side:** after the repair of October 2024 a player with a long list of faults added "Props to the devs for actually going back!" (N302).
+line 144
+  + **For a new game:** First repair, then sell; an open list of known faults with dates.
+line 145
+  + ### 13. Luck games and broken achievements
+line 146
+  + **What exactly:** Target shooting and bottle throwing in chapter 4; collected things forgotten after quitting; achievements that do not count; one only in October; one that demands a walk past all enemies unseen.
+line 147
+  + **How often:** about 25 negative, 2% (own word search, hits read: 9 on the booths, the rest on achievements and finds), and about ten positive reviews.
+line 148
+  + **Why it hurts:** The booths stand in the way of the story, and losing is not one's own fault. "I cant even complete chapter four because of the ball throwing minigame" (N743). In the shooting booth the mouse turns far too fast (N650, translated), its setting resets itself (N586), and an old PC shows too few pictures a second to hit anything (N112, 13 votes). Collectors lose hours of search by one reload: "Enjoy collecting the soup again on your next run of that chapter" (N1093).
+line 149
+  + **Voices:** "Anything tied to collectibles have to be done in one sitting" (N1074, 15 votes). "I got stuck for almost an hour there" (N315, 14 votes, on the shooting booth).
+line 150
+  + **For a new game:** Skill games with a practice round and a mild pass mark; finds are saved at once.
+line 151
+  + ### 14. Weapons taken back, switches that are dead
+line 156
+  + **Why it hurts:** A tool that is lent for one scene leaves nothing to grow with: "no weapon swapping, no strategy around different approaches to enemies" (N969). And a thing that is dead today and alive tomorrow makes looking around worthless: one Chinese player felt that the whole search had been done for nothing (N510, translated).
+line 160
+  - ### 13. No change of keys, missing choices
+  + ### 15. No change of keys, missing choices
+line 162
+  - **How often:** about 12 name keys or controls as their main reason.
+  + **How often:** about 16 name one of these (own word search, hits read), most of them the keys.
+line 163
+  + **Why it hurts:** It shuts people out before the game begins. With a French keyboard the keys lie in the wrong places: one player asked for the money back (N160, translated), another calls it dead for such a keyboard (N959, 10 votes, translated). A colour-blind player gave it back because the things to find could hardly be seen (N755).
+line 166
+  - ### 14. Luck games and broken achievements
+line 166
+  - **What exactly:** Target shooting and bottle throwing in chapter 4; collected things forgotten after quitting; one achievement only in October; one that demands a walk past all enemies unseen.
+line 166
+  - **How often:** about 12 negative, about as many positive reviews.
+line 166
+  - **Voices:** "Anything tied to collectibles have to be done in one sitting" (N1074, 15 votes).
+line 166
+  - **For a new game:** Skill games with a practice round and a mild pass mark; finds are saved at once.
+line 166
+  - ### 15. The feeling of being milked and forgotten
+line 166
+  - **What exactly:** Toy shop in the main menu, new films, books and games announced while the old game stayed broken for six years; reports about how staff was treated.
+line 166
+  - **How often:** about 15, spread over all years (counted less exactly than the others).
+line 166
+  - **Voices:** "This game was made to sell shirts in Hot Topic" (N364, 12 votes). "In the year 2024 I get the same bugs that I see people reporting in 2017" (N724, 30 votes).
+line 166
+  - **For a new game:** First repair, then sell; an open list of known faults with dates.
+line 180
+  - 3. Getting lost at the keys or the music in chapter 2; the achievements show the biggest loss there (03).
+  + 3. The music puzzle of chapter 2: 15 reviews tell of trouble with it, one of them never got past it (P901, translated), one turned the game off there (N506); see 01, "Puzzles". The achievements show a great loss somewhere between the end of chapter 1 and the solved puzzle, but not why (03).
+line 194
+  - | 2018 console version | Simpler light and effects also on PC, say some (N80, N418) |
+  + | Autumn 2017, versions with chapter 3 | Made lighter for weak PCs and consoles: turning in steps of 30 a second, less ink (N80, Nov 2017) |
+line 195
+  - | Apr 2018 | Chairs and barrels can no longer be pushed |
+  + | Apr 2018, rebuilt graphics | Runs much worse on some PCs (N240, on Linux). Chairs and barrels can no longer be pushed (wiki; no complaint about it found) |
+line 196
+  - | Oct 2024 | No more Mac and Linux |
+  + | All updates | "The updates changed too much" (N418) |
+line 197
+  + | Oct 2024 | No more Mac and Linux (Steam news; no complaint about it in our sample) |
+=== 10-similar-games.md
+line 51
+  - - The twist of its story also explains why the player obeys orders. In *Bendy* players run errands for Alice and ask why (N-numbers in 09-2).
+  + - The twist of its story also explains why the player obeys orders. In *Bendy* the errands for Alice have no such reason; one player sees no real need for them (P347, translated).
+line 70
+  - ...h the hands. In *Bendy* many doors stay shut for good and nothing can be shut behind you; players ask for it: "please let me close doors behind me after I've opened them" (N336).
+  + ...h the hands. In *Bendy* many doors stay shut for good and nothing can be shut behind you; one player asks for it: "please let me close doors behind me after I've opened them" (N336).
+line 117
+  - ...tory. Sold in chapters: the first is free, four more are paid; all four together cost USD 48.76, on sale 28.34 (Steam).
+  + ...tory. Sold in chapters: the first is free, four more are paid; all four together cost USD 64.96, on sale 37.76 (Steam, US shop, 2026-12-25).
+line 127
+  - - Seen as goods first and game second. Players of *Bendy* are harsh: a Brazilian fan calls it a cheap copy (P1088); another thinks *Ben...
+  + - Seen as goods first and game second. Some fans of *Bendy* are harsh: a Brazilian fan calls it a cheap copy (P1088); another thinks *Ben...
+line 155
+  - - Saving is a scene of its own. In *Bendy* the punch clocks look the same but players were not sure they saved at all (N374, 09-1).
+  + - Saving is a scene of its own. In *Bendy* the punch clocks look the same, but one player who tested them several times found that nothing was saved (N374, 09-1).
+line 168
+  - - It moves like an old cartoon, not only looks like one. Players see this: such games do a better job "by having actually-good animation" (N519). *Bendy* prints the lines on s...
+  + - It moves like an old cartoon, not only looks like one. One player of *Bendy* says it: games like Cuphead do a better job "by having actually-good animation" (N519). *Bendy* prints the lines on s...
+line 202
+  - - Kindness counts: helping puppets changes the ending. *Bendy* has one ending, and players blame it (09-5).
+  + - Kindness counts: helping puppets changes the ending. *Bendy* has one ending, and about 95 negative reviews blame the story or this ending (09-5).
+line 236
+  - | 09-14 Luck games | Cuphead | Skill only, with a mark at the end |
+  + | 09-13 Luck games | Cuphead | Skill only, with a mark at the end |
+=== 11-how-ours-could-be-better.md
+line 32
+  - | Finds forgotten when you quit | Save at pickup | 09-14 |
+  + | Finds forgotten when you quit | Save at pickup | 09-13 |
+line 33
+  - | A toy shop button in the main menu | Nothing but the game | 09-15 |
+  + | A toy shop button in the main menu | Nothing but the game | 09-12 |
+line 76
+  - ### 12. What you earn stays; nothing is dead (answers 09-12)
+  + ### 12. What you earn stays; nothing is dead (answers 09-14)
+line 79
+  - ### 13. A comfort menu from day one (answers 09-13)
+  + ### 13. A comfort menu from day one (answers 09-15)
+line 82
+  - ### 14. Fair skill games, finds that stick (answers 09-14)
+  + ### 14. Fair skill games, finds that stick (answers 09-13)
+line 85
+  - ### 15. Repair first, then sell (answers 09-15)
+  + ### 15. Repair first, then sell (answers 09-12)
+line 146
+  - ...oise as a circle; a jam game called Onomatopoeia Squad uses comic sound words against foes. **Difference:** the words are things you collect, carry and place.
+  + ...oise as a circle; a jam game called Onomatopoeia Squad uses comic sound words against foes (seen only in the summary of a web search, its page was not opened). **Difference:** the words are things you collect, carry and place.
+=== 12-sources.md
+line 20
+  - | https://store.steampowered.com/app/3966680/ | soundtrack add-on |
+  + | https://store.steampowered.com/app/3966680/ | soundtrack add-on: tracks, date, share of positive reviews (this copy showed prices of the PC's own region) |
+line 21
+  + | https://store.steampowered.com/app/3966680/?cc=us | the same page of the US shop: USD 5.99, on sale 2.99 |
+line 50
+  + | https://bendy.wiki.gg/wiki/My_Favorite_Song | the tape of the music puzzle: four lines drawn from five instruments, second lines for a repeated one |
+line 157
+  - | https://www.player.one/bendy-and-ink-machine-chapter-3-mike-mood-117823 | interview, Oct 2017: making of chapter 3 |
+  + | https://www.player.one/bendy-and-ink-machine-chapter-3-mike-mood-117823 | interview, 20 Jul 2017: 750,000 downloads, videos, young players, toys; plans for chapter 3 |
+line 159
+  - | https://player.one/how-bendy-ink-machine-lived-hype-120559 | downloads, videos, young players, July 2017 |
+  + | https://player.one/how-bendy-ink-machine-lived-hype-120559 | interview, 4 Oct 2017: making of chapter 3, Alice and GLaDOS |
+line 220
+  + | https://steamspy.com/app/238320 | SteamSpy's table of similar games under Outlast: 1,000,000 to 2,000,000 owners of Bendy and the Ink Machine on Steam, an estimate (page saved for another manual of this collection, 2026-12-25; the same figure stands on https://steamspy.com/app/250620) |
+line 253
+  - ...e.steampowered.com/app/1721470/ | Steam page of a similar game: maker, date, review share |
+  + ...e.steampowered.com/app/1721470/ | Steam page of a similar game: maker, date, review share (this copy showed prices of the PC's own region) |
+line 254
+  + | https://store.steampowered.com/app/1721470/?cc=us | the same page of the US shop: four paid chapters USD 64.96, on sale 37.76 |
+line 320
+  - ... that the small game Secrets of the Machine was free (the article it found was then read).
+  + ... that the small game Secrets of the Machine was free (the article it found was then read). In the repair of January 2027 two more searches, titles and addresses only: the PC key list (nothing on this game) and copies sold.
+line 321
+  + - Seen only as search result, page not opened: https://www.steampageanalyzer.com/games/622650 (a page on copies sold, by its title), https://datahumble.com/bendy-and-the-ink-machine-622650, https://games-stats.com/steam/game/bendy-and-the-ink-machinetm/, https://steamdb.info/app/622650 (estimates or statistics; no figure was visible, none used).
+line 323
+  - - Not found anywhere we looked: sales figures of the game, average play time from a time-tracking site, the Steam share of 35 hidden achievements, floor plans of chapters 3 to 5 (only a remove...
+  + - Not found anywhere we looked: official sales figures of the game (a player's claim and an estimate stand in 03), the PC key for running, the phone's button for hitting, average play time from a time-tracking site (single players' times stand in 03), the Steam share of 35 hidden achievements, floor plans of chapters 3 to 5 (only a remove...
+=== images/index.md
+line 81
+  - | 075-joeys-storyboards.jpg | late | Chapter 5, sketches on the wall of Joey's flat: storyboard pages with scenes from the whole game, page numbers such as 347, 369 and 615 | The last room sh...
+  + | 075-joeys-storyboards.jpg | late | Chapter 5, texture sheet on black, not a view of the room: the storyboard pages and sketches that hang on the wall of Joey's flat, with scenes from the whole game, page numbers such as 347, 369 and 615 | The last room sh...
+line 90
+  - ... Demon: tall thin man-like body of dripping ink, small horns, wide yellow teeth, bow tie, one human hand and one glove | The mascot's four signs (horns, grin, bow tie, glove) stay, all soft shapes are gone | ...
+  + ... Demon: tall thin man-like body of dripping ink, small horns, wide yellow teeth, bow tie, two yellow hands alike, each with the two black marks of a cartoon glove but long thin fingers | The mascot's four signs (horns, grin, bow tie, glove) stay, all soft shapes are gone | ...
+line 100
+  - ...ck-model.jpg | art | Model of Swollen Jack, a harmless fat ink man with a bowler hat who hides the valve the player needs | A hat turns a blob into a person; a shy target instead of one more attacker | https://b...
+  + ...ck-model.jpg | art | Model of Swollen Jack, a harmless fat ink man with a bowler hat who holds the valve wheel the player needs in his hand (seen on black; faint mark KALGEEKSOUT of the person who made the render) | A hat turns a blob into a person; a shy target instead of one more attacker | https://b...
+166 places changed since the copy of 02.01. 04:36
