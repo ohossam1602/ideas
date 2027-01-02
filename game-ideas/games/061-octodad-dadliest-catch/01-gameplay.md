@@ -68,7 +68,7 @@ Under the skin there are 75 bones and about 60 physics bodies tied together with
 | Enduring what a human cannot, such as fire | anybody | suspicion |
 | Being in sight at all | marine biologists | rises all the time |
 | Touching a biologist | the biologist | about half the bar (TV Tropes) |
-| Contact with Chef Fujimoto or his knife | – | full at once in the chases (TV Tropes); in the last fight a push and some suspicion since the rework of March 2014 |
+| Contact with Chef Fujimoto or his knife | – | full at once in the chases. The same happens in two other places: when the crew on the bridge of the ship sees him undisguised, and when he leaves the break room without an alarm and the biologist in the men's room sees him (TV Tropes); in the last fight a push and some suspicion since the rework of March 2014 |
 
 The rules were simplified on purpose. In the first game they were "essentially arbitrary"; now suspicion is tied to living watchers, and only three kinds of behaviour are suspicious (post-mortem, part 3).
 
@@ -96,7 +96,7 @@ It is set in the options and decides how fast people become suspicious (Wikipedi
 
 | Step | What it does | Source |
 |---|---|---|
-| Easy | The bar does not fill at all, apart from the cases that end the try at once (the chef and his knives). A shop can be wrecked and a naked octopus can walk among sailors without anybody minding. Biologists can be passed at a walk or a run | TV Tropes ("lowest difficulty level"); two trophy guides; Cheat Code Central |
+| Easy | The bar does not fill at all, apart from the cases that end the try at once (such as the chef and his knives). A shop can be wrecked and a naked octopus can walk among sailors without anybody minding. Biologists can be passed at a walk or a run | TV Tropes ("lowest difficulty level"); two trophy guides; Cheat Code Central |
 | Medium, also called normal | The bar fills as described above; for one player "a good amount of challenge that won't get you ripping your hair out" | P438 |
 | Hard | People catch on faster, so that a mess can end the try. For the same player "tedious and boring"; an Italian player on the contrary advises the highest step, because it gives some challenge | Wikipedia; P438, N188 |
 

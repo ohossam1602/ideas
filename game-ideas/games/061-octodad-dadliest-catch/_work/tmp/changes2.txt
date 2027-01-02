@@ -1,0 +1,282 @@
+=== 00-overview.md
+line 21
+  + | Difficulty | at least three steps: Easy, Medium (also called normal), Hard; see `01-gameplay.md`, section 4 |
+line 26
+  - ..." (free, 31 Oct / 1 Nov 2010), made by 18 students of DePaul University in 4 to 5 months. Free on Steam since 25 Apr 2023 as "Octodad (Student Edition)" |
+  + ..." (free, 31 Oct / 1 Nov 2010), made by 18 students of DePaul University in 4 to 5 months. One of the eight winners of the student showcase at the Independent Games Festival 2011 (press kit). Free on Steam since 25 Apr 2023 as "Octodad (Student Edition)" |
+=== 01-gameplay.md
+line 3
+  - ...ibed (version after the rework of 12 March 2014); older rules are named where they matter.
+  + ...ibed (version after the rework of 12 March 2014); older rules are named where they matter. Numbers such as N22 or P438 are single Steam reviews (N = not recommended, P = recommended).
+line 28
+  - ...). In January 2015 more helper forces and flashing lights were added to the climbing hall because so many people got stuck there (patch 1.2.13414).
+  + ...). In January 2015 more helper forces and flashing lights were added to the climbing hall of the World of Kelp (patch 1.2.13414). The patch note gives no reason; that too many players got stuck there is our guess. One App Store review fits it: it blames "the kelp grow and the jungle gym" for a first run of six hours.
+line 36
+  - | Swimming | Shark Naked | simple: pressing one button again and again pushes him forward (Stevivor, players); steering with the stick is our guess |
+  + | Swimming | Shark Naked | simple on purpose: the makers wanted his controls in the water "as simple as possible" (post-mortem, part 3). Pressing one button again and again pushes him forward (Stevivor, players). One can lose here: a player who knew the level still "couldn't find the pattern to flee from it on my first try" (P781). Whether the stick steers him was not found (pages and reviews searched) |
+line 95
+  - It is set in the options and decides how fast people become suspicious (Wikipedia). On **Easy** watchers hardly see you: two trophy guides say you can simply walk or run past everyone. One critic found that too much: "Removing all challenge feels like overkill." (Kotaku). There was nothing between the annoying parts and no challenge at all. The names of all steps were not found in the pages we could open.
+  + It is set in the options and decides how fast people become suspicious (Wikipedia). There are at least three steps. One player names Easy, Medium and Hard (P438, 46 hours played); the middle one is called "normal" by Kotaku and by another player (P674). How the menu itself words them was not found.
+line 96
+  + | Step | What it does | Source |
+line 97
+  + |---|---|---|
+line 98
+  + | Easy | The bar does not fill at all, apart from the cases that end the try at once (the chef and his knives). A shop can be wrecked and a naked octopus can walk among sailors without anybody minding. Biologists can be passed at a walk or a run | TV Tropes ("lowest difficulty level"); two trophy guides; Cheat Code Central |
+line 99
+  + | Medium, also called normal | The bar fills as described above; for one player "a good amount of challenge that won't get you ripping your hair out" | P438 |
+line 100
+  + | Hard | People catch on faster, so that a mess can end the try. For the same player "tedious and boring"; an Italian player on the contrary advises the highest step, because it gives some challenge | Wikipedia; P438, N188 |
+line 101
+  + How many seconds or points lie between the steps was not found. Our sources describe them only through suspicion; one Chinese player found even the climb in the World of Kelp really easy on Easy (P464), another still lost the last fight easily there (P389).
+line 102
+  + **What players think of Easy:** it is a way out when patience ends, but it takes the game's tension away: "Removing all challenge feels like overkill." (Kotaku). The player who names the three steps says much the same (P438). A third one learned of it only afterwards and was glad, because the challenge made it "much more interesting" (P585).
+line 152
+  - ... anybody (Kotaku). With four players each has one of the four limbs, the left arm included; other pairs share left side and right side (Steam reviews).
+  + ... anybody (Kotaku). With four players each has one of the four limbs, the left arm included (P299). Two players can also split the body down the middle: one works the left arm and left leg, the other the right arm and right leg (P471, P514).
+line 156
+  - - Weak point: with two players one walks and the other has only the arm and waits; one player asked for more ways to share.
+  + - Weak point: in the usual split for two, one walks and the other has only the arm and waits. One player asks for a split into both arms and both legs (P674); three others report that one can choose who works which limb (P66, P622, P698), so that player may have missed the setting (our reading).
+=== 02-content.md
+line 63
+  + - **Layout:** one open hall. Air hockey stands in the middle, Chop Blocker to its left, the two lanes of Dolphin Dunks and a corner marked "PRIZES" to its right; at the back Scarlet waits by a bench, with the lever machine (Mighty River-Serpent) beside her and glass walls behind (`037-air-hockey-against-matt.jpg`). Pump It Up! is next to Scarlet, and Reel the Eels stands beside the Fish Toss, so that one can climb from one onto the other (walkthrough). Where the claw machine, Fruit Blaster and Drip Dropper stand was not found.
+line 71
+  + - **Layout:** one way through (walkthrough; Steam guide): a lift down to the dark hall with the swivelling lamp and the poster; the dance floor; stairs down to corridors with a side passage of jellyfish and the biologist with the torch; an escalator up behind him; an unlit hall with the dark statue and the maintenance room; two escalators against one's direction to the exit.
+line 79
+  + - **Layout:** four parts one behind the other, each left by stairs for adults or a tunnel slide for children (walkthrough; TV Tropes): the entrance with the globe; a hall with Tilt-A-Quiz, Sun Wheel, growing kelp and spores; the otter room; the climbing hall, which leads up to Tommy and ends in a long slide out.
+line 97
+  - - **Order:** swim away from the shark with one button until it is over.
+  + - **Layout:** no rooms and no side ways: he swims in the round tank, and the halls the player has just walked through are seen through its windows.
+line 98
+  + - **Order:** swim away from the shark with one button until it is over. One can lose: a picture for the loss was added on 12 March 2014 (patch note).
+line 101
+  - ... dedicated to slowly pushing" one button "repeatedly to escape a shark" (Steam, Feb 2014).
+  + ... dedicated to slowly pushing" one button "repeatedly to escape a shark" (Steam, Feb 2014). See `09`, point 13.
+line 106
+  + - **Layout (walkthrough):** storeroom, corridor, gift shop with a locked gate; the front hall with trolley, ticket booth and crate; ladies' room; air vent; break room; air vent above the fridge; men's room; turnstile; the round hall about the shark tank with two ways up, on the left past the Amazon Arcade, on the right past the World of Kelp; at the top the cafeteria with its tray return.
+line 114
+  + - **Layout (walkthrough and pictures):** one big burning hall on two levels: long tables as a path below, with a gap; rafters above, leading to Stacy and the fire alarm; then the far side with fish fountains, columns and a back table, where the chef stands.
+line 138
+  - ...Gamer Walkthroughs, Cheat Code Central, PlayStation LifeStyle, PC Gamer news, makers' blog).
+  + ...Gamer Walkthroughs, Cheat Code Central, PlayStation LifeStyle, PC Gamer news, makers' blog, and at all reviews that name the Shorts).
+line 156
+  - | Dolphin Dunks | score six | hold the ball, push it through the hoop and pull it out again (`039-hanging-in-the-bask...
+  + | Dolphin Dunks | put the ball through the hoop again and again; how often was not found (the sign on the machine begins "BASKET THE", the rest is hidden in our picture) | hold the ball, push it through the hoop and pull it out again (`039-hanging-in-the-bask...
+line 187
+  - | | Shark Attack Tie | in the sweets machine below the entrance |
+  + | | Shark Attack Tie | in the sweets machine below the entrance; pressing "C" on it brings the tie forward (Steam guide) |
+line 188
+  - | | Coral Tie | staff locker room, third locker from the end on the left |
+  + | | Coral Tie | staff locker room, third locker from the end on the left. **Only in the story:** in Free Play the door stays shut (Steam guide) |
+line 202
+  - | Silent but Dadly | White Tie | middle toilet of the ladies' room, pull with the plunger |
+  + | Silent but Dadly | White Tie (walkthrough) or Pi Tie (Steam guide) | the sources differ: White Tie in the middle toilet of the ladies' room, pulled out with the plunger; or Pi Tie under a toy snake in the gift shop. Which one today's game has was not found |
+line 208
+  - | Secret level | Zebra Stripes, El Tigre, Pie Tie | names from the game's tie list (`101-menu-ties-list.jpg`) |
+  + | Secret level | Zebra Stripes, El Tigre, Pie Tie | all three at the exit (Steam guide); names from the game's tie list (`101-menu-ties-list.jpg`). Only in the story |
+line 239
+  - | Au Naturel | story, after the shark | 9 | 15 | 40.7% |
+  + | Au Naturel | story, after the shark (PS4 guide; the Steam guide puts it already after the ship) | 9 | 15 | 40.7% |
+line 242
+  - | Poor Workplace Etiquette | set off the alarm in all three ways | 10 | 25 | 3.6% |
+  + | Poor Workplace Etiquette | set off the alarm with all three kitchen things: stove, microwave, counter-top grill (trophy guides; breaking the fish tank also rings it, but does not count here) | 10 | 25 | 3.6% |
+line 250
+  - | Cod of Duty | "The fishslap is the ultimate insult." (hit somebody with a fish; a player names the chef and a cod) | 8 | Steam only | 6.3% |
+  + | Cod of Duty | "The fishslap is the ultimate insult." Hit the chef with one of the fish at the front of the ship before talking to him (Steam guide) | 8 | Steam only | 6.3% |
+line 262
+  - | Nothing | chapters 8, 9, 11 | everybody recognises an octopus |
+  + | Nothing | start of chapter 8, all of 9 and 11, and chapter 10 whenever no disguise is worn (`070-cut-outs-as-cover.jpg`) | everybody recognises an octopus |
+line 288
+  - | Story | 11 chapters, difficulty can be chosen; on Easy one can walk past watchers almost unseen (trophy guides) |
+  + | Story | 11 chapters; at least three steps of difficulty (Easy, Medium or normal, Hard); on Easy the bar does not fill except in the cases that end the try at once (TV Tropes). See `01`, section 4 |
+line 290
+  - | Free Play | every chapter from every save point, best time against the makers' time |
+  + | Free Play | every chapter from every save point, best time against the makers' time. Not reachable here: the secret level and the staff locker room with the Coral Tie |
+line 293
+  - ... of achievements (patch note of 25 Apr 2014); what else is in it was not found. Free Play appears in the main menu after the story (trophy guide). A tie list and a Stats screen are known from pictures (`101-menu-ties-list.jpg`, `102-me...
+  + ... of achievements (patch note of 25 Apr 2014); what else is in it was not found. Free Play stands in the main menu (trophy guide); for when it opens see `03`, section 2. A tie list and a Stats screen are known from pictures (`101-menu-ties-list.jpg`, `102-me...
+=== 03-progression-and-economy.md
+line 15
+  - | Free Play | after the end of the story (Cheat Code Central). Since Oct 2014 holding the right arrow for ten seconds in this menu unlocks all levels (...
+  + | Free Play | after the end of the story (Cheat Code Central; reviews P106, P506); a PS4 guide says that each level opens here as soon as it has been completed. Since Oct 2014 holding the right arrow for ten seconds in this menu unlocks all levels (...
+line 21
+  - Nothing can be missed for ever; all ties and achievements can be fetched later in Free Play (trophy guides).
+  + **What can only be had in the story.** Four of the 39 ties: the three of the secret level, which opens only in a story game (Cheat Code Central), and the Coral Tie in the staff locker room, whose door "will not open in free play" (Steam guide "All Octodad Achievements & Ties"). The achievement for all ties therefore needs a story game too. The three achievements for a whole run (finish it, finish it without losing, lose more than 100 times) belong to the story by their nature.
+line 22
+  + **What can be fetched later.** The other ties, either in Free Play or in the Shorts, and the single tasks: both PS4 guides say that a missed trophy can be earned in Free Play. None of the 20 PS4 trophies is for ties, so those guides say nothing about the four. Whoever missed one of the four starts a new story; ties once found are remembered (since October 2014 they stand as "ghost ties" in a level that is played again).
+line 96
+  - | ties are optional and always possible to fetch later | one achievement needs a gamepad and others need perfect runs; one player lost the no-de...
+  + | ties are optional (only the very first hangs in the way), and 35 of the 39 can be fetched without a new story game | one achievement needs a gamepad and others need perfect runs; one player lost the no-de...
+line 97
+  - | Easy mode for people who only want the story | Easy takes away everything, normal is too hard at the end |
+  + | three steps of difficulty, with Easy for people who only want the story | Easy takes the challenge away (Kotaku, P438), Hard is "tedious and boring" (P438), and on the step between them the last third is a jump (section 4) |
+=== 04-art-and-look.md
+line 26
+  - ...l.jpg`): small eyes on stalks and wrinkled skin first, big eyes and smooth skin at the end. In the 2010 game he was brown and wore black (`097-first-game-2010-living-room.jpg`); th...
+  + ...l.jpg`): small eyes on stalks and wrinkled skin first, big eyes and smooth skin at the end (that the stages run from left to right is our guess from the title of the picture, "character progression"). In the 2010 game he was brown and wore black (`097-first-game-2010-living-room.jpg`); th...
+line 80
+  - ...rosses invisible borders (plan with coloured zones, `091-church-level-plan-march-2012.jpg`). Wide angle, usually a little above head height, looking down the long side of the room.
+  + ...rosses invisible borders (plan with coloured zones, `091-church-level-plan-march-2012.jpg`; that the red and blue boxes are zones for camera and events is our guess). Wide angle, usually a little above head height, looking down the long side of the room.
+line 109
+  - ... White star glints | small four-pointed stars on some things in the store | not explained in our sources; guess: hint or cold shine (`025-inside-the-frozen-food-row.jpg`) |
+  + ... White star glints | small four-pointed stars on some things in the store | not explained by the makers. In the frozen food row one stands near the pizza that is being looked for (`025-inside-the-frozen-food-row.jpg`), and a Steam guide says that the cereal to fetch has "a glowing effect on it"; so probably a hint at the thing wanted (guess) |
+=== 05-story-and-characters.md
+line 114
+  - ...ult body becomes light. The last one is the best idea and the most weakly used (one button).
+  + ...ult body becomes light. The last one is the best idea and the most weakly used (one button; our judgement). The makers say so themselves: it "was not the big impactful moment we hoped it would be" (post-mortem, part 3).
+line 135
+  - ...; the family "barely react" (fan wiki). The moment the whole game waits for lasts seconds.
+  + ...; the family "barely react" (fan wiki). The moment the whole game waits for lasts seconds. Players feel it too: "a hasty conclusion" (Steam review P180); two French reviews call the end disappointing (translated, N110, P292). Others love it (see `08`, point 3).
+=== 07-controls-and-interface.md
+line 23
+  - | Grab and let go | one button (R1 on PS4) | click once, not hold |
+  + | Grab and let go | one button: R1 on PS4 (Stevivor, trophy guide), A on the Xbox 360 pad (Digital Trends) | click once, not hold |
+line 24
+  + | Glance with the camera | D-pad, in the direction pressed | one player, who finds it "not helpful" (P180); another says that one can only look a little to the left and right (translated, P238) |
+line 25
+  + | Lie down flat | B on the pad of a Steam guide's author | he used it under the X-ray machine in Medical Mess; no other source names it |
+line 47
+  - | Windows 8 touch screens | supported (Steam) | not found |
+  + | Windows 8 touch screens | supported (Steam) | one player: great for the first hours, then "an exercise in tedium"; on Windows 10 crashes and a pause button that did not work (N280, Oct 2016) |
+line 49
+  - | PS Vita | pad, or two players on one device, one on each side | not found |
+  + | PS Vita | its own sticks and buttons, or two players on one device, one on each side | one player who began on the Vita remembers it fondly (P949); nothing about comfort was found |
+line 50
+  + | Apple TV | the App Store page lists PlayStation, Xbox and MFi pads for the app; whether the remote of the Apple TV works was not found | not found |
+line 82
+  - ...y timer came with the patch of 14 Oct 2014; which of these the picture shows was not found | `103-speedrun-clocks.jpg` |
+  + ...y timer came with the patch of 14 Oct 2014; which of these the picture shows was not found. Guess: orange is the whole game and blue this level, since the makers speak of "level and game timers" (post-mortem, part 2) | `103-speedrun-clocks.jpg` |
+line 90
+  - ...), SHORTS, EXTRAS, SETTINGS; behind it a real, wrecked corner of the church. Free Play is added after the story.
+  + ...), SHORTS, EXTRAS, SETTINGS; behind it a real, wrecked corner of the church. Free Play is not in this picture; for when it opens see `03`, section 2.
+line 94
+  - - **Settings known from patch notes and press kit:** difficulty; screen size, window without frame, smoothing; shadow and shader quality; "Level Quality"...
+  + - **Settings known from patch notes, press kit and reviews:** difficulty (at least Easy, Medium or normal, Hard; see `01`, section 4); "Auto Mode Switch", the automatic change between arm and legs (patch note of 25 Apr 2014, which names it for the Mac trackpad); screen size, window without frame, smoothing; shadow and shader quality; "Level Quality"...
+line 95
+  - - Explanations pop up when the pointer rests on a setting (patch note).
+  + - Explanations pop up when the pointer rests on a setting (patch note). A model of Octodad bounces about in the options menu, so that one can compare how he looks and moves with other video settings (P337).
+line 120
+  - - One lead player owns the menus (guess). Where the limbs are shared out was not found (guess: in the CO-OP line of the main menu); "roulette" deals them again af...
+  + - One lead player owns the menus (guess). Who works which limb can be chosen (Kotaku; P66, P622, P698: "Co-op lets you pick which players control which limbs"); where in the menus was not found (guess: in the CO-OP line of the main menu); "roulette" deals them again af...
+line 121
+  - - With two players one has the legs and the other only one arm: a player finds this unfair and asks for more ways to split.
+  + - In the usual split for two, one has the legs and the other only one arm: a player finds this unfair and asks for both arms against both legs (P674). Others play left side against right side (P471, P514), so the setting allows more than that player found (our reading).
+line 129
+  - | subtitles, captions for sounds, moods written out | two triggers held for hours: pain in hand or wrist named in at least 6 reviews (own reading) |
+  + | subtitles, captions for sounds, moods written out | every step is steered by hand: pain in hand, wrist or fingers named in 7 reviews (own reading; three of them name the mouse, none a pad; see `09`, point 15) |
+line 130
+  - | Easy mode in which watchers hardly see you | no speed setting, no option to hold or toggle legs (not found) |
+  + | Easy, on which the suspicion bar does not fill except in the cases that end the try at once (TV Tropes) | no speed setting, no option to hold or toggle legs (not found) |
+line 149
+  - 4. No way to untangle legs except wriggling; the first game had a hidden "go limp" key (Q); for this one none was found.
+  + 4. No sure way to untangle legs except wriggling. The first game had a hidden "go limp" key (Q). Here one Steam guide names B on the pad for lying down flat; whether it frees a caught leg is not said.
+=== 08-what-players-liked.md
+line 174
+  + - **Reason:** the body slips all the time, so the game stays pleasant only if a slip costs little. That is what players themselves praise (numbers are single positive reviews): "its like a rage game but its pretty forgiving and casual so its fun" (P953); "frequent and fast loading checkpoints" for the times one gets stuck (P522); "a reasonable amount of lock on when picking up objects" (P180); a German player finds every task demanding but the game "always fair" (translated, P6, 88).
+=== 09-what-players-disliked.md
+line 5
+  - ...lpful votes stand in brackets. Reviews in other languages are translated by us and marked.
+  + ...lpful votes stand in brackets. Reviews in other languages are translated by us and marked. Numbers such as N22 or P289 are single reviews (N = one of the 575, P = one of the 1,000 positive ones).
+line 52
+  + - **The real finale** belongs here: chapter 11 is a chase over burning tables, then a walk over beams that break, then thrown knives while fish lanterns must be put on fountains. "The last level is a STUPIDLY long chase on a small narrow path with DEATH behind you and to the sides." (N22, two days after release) After the rebuild one player still needed an hour for the rafters alone (N174, 2015), another fifteen tries too many because the tentacle took everything but the lanterns (N93, June 2014). Positive reviews say it as well: "LAST LEVEL IS INSANLY HARD" (P57, July 2014), and P694 names the last boss. P57 shows that the rebuild brought a new annoyance: whoever falls off the beams must "watch the same animation of Octodad climbing back up" each time. The other side: a player writing in Chinese calls the last fight not hard but exciting, a race through fire (translated, P329), and one wished for "a harder ending" (P878).
+line 98
+  - ...exactly:** legs wrap round furniture, the body wedges into a corner, only a restart helps.
+  + ...exactly:** legs wrap round furniture, the body wedges into a corner, only a restart helps. (A Steam guide names a button, B on its pad, that lets him lie down flat; whether that frees a caught leg was not found.)
+line 120
+  - ### 13. The ending: one button and a cut-scene
+  + ### 13. The shark swim: one button
+line 122
+  - - **What exactly:** in the shark tank one presses the same button for minutes; the last conflict is solved in a talk.
+  + - **What exactly:** in chapter 9 of 11, Shark Naked, one presses the same button for minutes to get away from the shark. This is not the ending: two chapters follow. What players say against the real finale stands under point 4.
+line 123
+  - - **How often:** a handful of 575 (from reading, not counted exactly).
+  + - **How often:** 2 of 575 in clear words (N37, N152) and 2 of the 1,000 positive ones (P238, P289; P289 loosely calls this part "the ending"). One critic names it too: "press one button repeatedly for at least 5 minutes" (Stevivor).
+line 124
+  - - **Quote:** "an entire level dedicated to slowly pushing" one button (Steam, 1); a Russian player calls it one-button swimming (translated, 29). Others see a meaning in it: free in the water, he gives that up for his family (positive review, 90).
+  + - **Quote:** "an entire level dedicated to slowly pushing" one button (N37, 1). A player writing in Chinese had hoped to feel the difference between land and water and was very disappointed that one only presses a button to get through (translated, P238, 6). A Russian player calls it one-button swimming, without blame (translated, P862, 29). Others see a meaning in it: free in the water, he gives that up for his family (positive review P342, 90).
+line 125
+  - - **Reason:** underwater the best part of the game, the legs, is switched off.
+  + - **Reason:** underwater the best part of the game, the legs, is switched off and nothing takes its place. The makers wanted it "as simple as possible", as a contrast to the flailing on land, but came to it late. They say themselves: "the swimming section was not the big impactful moment we hoped it would be" (post-mortem, part 3).
+line 126
+  - - **For a new game:** the finale must use everything the player has learned, and be funny.
+  + - **For a new game:** a new place needs its own way to move that is as much fun as the old one. One button carries ten seconds, not five minutes (our judgement).
+line 137
+  - - **What exactly:** holding buttons and dragging for hours.
+  + - **What exactly:** hand, wrist or fingers hurt from steering.
+line 138
+  - - **How often:** 3 of 575 and 3 of 1,000, but a clear reason to stop.
+  + - **How often:** 4 of 575 (N119, N179, N198, N217) and 3 of 1,000 (P487 in loose words, P492, P916).
+line 139
+  - - **Quote:** "Cute for a few minutes, but then it started to hurt my hand".
+  + - **Quote:** "Cute for a few minutes, but then it started to hurt my hand" (N198).
+line 140
+  + - **Reason:** every step is hand work. Three of the seven name the mouse: "there too much mouse work, it makes my hand hurt" (N217; also N179, P487); another names "how much effort you had to put in to do some of the actions" (P492). Nobody names the triggers of a pad or a length of time; that holding a button down adds to it is our guess.
+line 178
+  - | A fairer way to share the limbs between two people (both arms, both legs) | one review |
+  + | A fairer way to share the limbs between two people (both arms, both legs) | one review (P674); three others report that one can choose who works which limb (P66, P622, P698), so the wish may be a setting that player did not find |
+line 187
+  + | 12 Mar 2014 | late levels rebuilt (stealth parts replaced) | worse only for people who play against the clock: the makers got "a lot of requests to host the original levels" (post-mortem, part 2), although most old paths still exist (patch note). No complaint about it was found in the reviews read |
+line 189
+  - | 12 Mar 2014 | late levels rebuilt (stealth parts replaced) | no complaint about it was found in the reviews read; the patch note says most original paths still exist for speed runs |
+  + | 14 Oct 2014 | 8x and 16x smoothing removed from the menu | can only be set in a file; the reason given is that it was buggy on many graphics cards (patch note) |
+line 190
+  - | Oct 2014 | 8x and 16x smoothing removed from the menu | can only be set in a file (PCGamingWiki) |
+  + | 29 Oct 2015 | phone version | weather effects in the late levels slow down even an iPad Air 2 (148Apps) |
+line 191
+  - | 2015 | phone version | weather effects in the late levels slow down even an iPad Air 2 (148Apps) |
+  + An update that mended something late: the 64-bit version for the Mac came only in January 2020 (14 Jan, corrected on 31 Jan); before it the game could not run on the newest Mac system (guess from the patch texts).
+line 192
+  - | Jan 2020 | 64-bit version for the Mac (14 Jan, corrected on 31 Jan) | before it the game could not run on the newest Mac system (guess from the patch texts) |
+line 200
+  - 3. **The first hour:** a quarter of the negative reviews were written after less than one hour of play, many of them with a mouse (guess).
+  + 3. **The first hour:** a quarter of the negative reviews (141 of 575) were written after less than one hour of play. Few say what they steered with: 5 name the mouse or a track pad, 2 a pad (word count).
+=== 11-how-ours-could-be-better.md
+line 75
+  - **Answers 09-10.** Hold one second: all limbs go soft, slip out of every gap and the hero stands up with a si...
+  + **Answers 09-10.** (For Octodad one guide names a button for lying down flat; see `07`, section 2.) Hold one second: all limbs go soft, slip out of every gap and the hero stands up with a si...
+line 79
+  - **Answers 09-3.** The hands stay the same, the feeling changes. A list to start from:
+  + **Answers 09-3, 09-13.** The hands stay the same, the feeling changes. No state takes the limbs away without giving something in return, as the one-button swim does. A list to start from:
+line 122
+  - **Answers 09-13.** The last order needs each body state once, runs through the known places in fast order...
+  + **Answers 09-4 (the finale is a chase with loss) and `05`, section 8, point 1 (the reveal is over in seconds).** The last order needs each body state once, runs through the known places in fast order...
+line 195
+  - **Why:** a reveal one can play, warm and funny at once (08-3, 09-13); it needs only a second set of movements for the crowd. **First test:** ten figures that...
+  + **Why:** a reveal one can play, warm and funny at once (08-3; `05`, section 8, point 1); it needs only a second set of movements for the crowd. **First test:** ten figures that...
+=== 12-sources.md
+line 44
+  - ...ievements & Ties", by a player) | the six ties of the two Shorts, how to get Domino Dynamo, wearing ties |
+  + ...ievements & Ties", by a player) | the six ties of the two Shorts, how to get Domino Dynamo and Cod of Duty, wearing ties, the Coral Tie that exists only in the story, the Pi Tie, the B button for lying down |
+line 112
+  + | Third tie in Silent but Dadly | White Tie in the ladies' room (Gamer Walkthroughs), Pi Tie in the gift shop (Steam guide of Dec 2024) | both named |
+line 113
+  + | When Free Play opens | after the story (Cheat Code Central, two reviews), each level after it is completed (PS4 Trophies Gaming) | both named |
+line 114
+  + | Name of the middle step of difficulty | Medium (review P438), normal (Kotaku, review P674) | both named |
+line 119
+  - ## 9. How sure we are
+  + ## 9. Repair of 2 January 2027
+line 120
+  + The manual was mended after a check. No new page could be opened (the network of the computer used refuses all outside sites); everything added comes from the saved pages, the patch notes, the pictures and the 1,575 saved reviews. Numbers such as N22 or P438 in the text are the numbers of single reviews in our collection (N = not recommended, P = recommended).
+line 121
+  + Seen only as search result, page not opened (nothing in the manual rests on them; they may settle what is still open):
+line 122
+  + - a list of ties at https://strategywiki.org/wiki/Octodad:_Dadliest_Catch/Ties (title only): White Tie or Pi Tie
+line 123
+  + - a walkthrough with general hints at https://www.trueachievements.com/game/Octodad-Dadliest-Catch/walkthrough/2 (title only): steps of difficulty
+line 124
+  + - "Easy Number 1 Dad Achievement or Trophy Guide" at https://www.chaptercheats.com/cheat/pc/123689/octodad-dadliest-catch/hint/126080 (title only)
+line 125
+  + - a review at https://www.gamezebo.com/reviews/octodad-dadliest-catch-review/ (title only)
+line 126
+  + - a page on unused content at https://new.tcrf.net/Octodad:_Dadliest_Catch (title only)
+line 127
+  + ## 10. How sure we are
+=== images/index.md
+line 22
+  - ...he complete screen: subtitle on top, task ribbon below, a watcher's line of sight across. All chores of the level can be seen from here. | https://gamerwalkthroughs.com/octodad-dadliest-catch/home-sweet-home/ |
+  + ...he complete screen: subtitle on top, task ribbon below, a watcher's line of sight across. Part of the garden is in view too (tree with birdhouse, seesaw, water slide); the flower bed and the shed are not. | https://gamerwalkthroughs.com/octodad-dadliest-catch/home-sweet-home/ |
+line 50
+  - ...The way ahead is split by body size, stairs for adults and a tunnel for kids, and Octodad takes the wrong one. | https://gamerwalkthroughs.com/octodad-dadliest-catch/world-of-kelp/ |
+  + ...The way ahead is split by body size, stairs for adults and a tunnel for kids, and Octodad may take the wrong one (TV Tropes). | https://gamerwalkthroughs.com/octodad-dadliest-catch/world-of-kelp/ |
+101 places changed since the copy of 02.01. 00:06

@@ -57,7 +57,7 @@ The share of the playing time is our guess from the walkthrough and the length p
 
 **Skill as progress.** The strongest reward is not in any menu: after an hour the player walks upright. Two opposite voices show the limits: "It ends just as you master the weird and wacky movement mechanics" (Steam) and "your precision and understanding of the controls never improve" (Game Informer).
 
-**How far players got** (Steam's achievement page, read 2026-12-25): 40.7% passed the shark tank of chapter 9, 36.5% finished the story, so about nine in ten of those who got that far also saw the end (our arithmetic).
+**How far players got** (Steam's achievement page, read 2026-12-25): 40.7% have the achievement given after the shark tank of chapter 9 (the Steam guide puts it already after the ship, chapter 8), 36.5% finished the story, so about nine in ten of those who got that far also saw the end (our arithmetic).
 
 ## 5. Grind
 

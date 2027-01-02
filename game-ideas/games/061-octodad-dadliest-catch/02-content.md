@@ -60,7 +60,7 @@ Main sources of this file: the full walkthrough on Gamer Walkthroughs, the lists
 ### Chapter 5: Amazon Arcade
 
 - **Place:** a jungle fair with ten machines and a big fish tank (`037-air-hockey-against-matt.jpg`, `040-strength-tester-and-scarlet.jpg`).
-- **Layout:** one open hall. Air hockey stands in the middle, Chop Blocker to its left, the two lanes of Dolphin Dunks and a corner marked "PRIZES" to its right; at the back Scarlet waits by a bench, with the lever machine (Mighty River-Serpent) beside her and glass walls behind (`037-air-hockey-against-matt.jpg`). Pump It Up! is next to Scarlet, and Reel the Eels stands beside the Fish Toss, so that one can climb from one onto the other (walkthrough). Where the claw machine, Fruit Blaster and Drip Dropper stand was not found.
+- **Layout:** one open hall. Air hockey stands in the middle, Chop Blocker to its left, the two lanes of Dolphin Dunks and a corner marked "PRIZES" to its right; at the back Scarlet waits by a bench, with the lever machine (Mighty River-Serpent) beside her and glass walls behind (`037-air-hockey-against-matt.jpg`). Pump It Up! is next to Scarlet, and Reel the Eels stands beside the Fish Toss, so that one can climb from one onto the other (walkthrough). Fruit Blaster is on the other side of the tree trunk with the PRIZES sign, right next to Dolphin Dunks (`038-fruit-blaster-turtle-gun.jpg`, `039-hanging-in-the-basketball-hoop.jpg`). To the right of Dolphin Dunks stands a tall green board with round pegs, probably the Drip Dropper (guess, `039-hanging-in-the-basketball-hoop.jpg`). Where the claw machine stands was not found.
 - **Orders:** win seven prizes and carry each to Scarlet; when she has them, the tank springs leaks: plug the holes with toys before the room fills (`041-plugging-the-leaking-tank.jpg`).
 - **New:** ten small rule sets, cheating as the clever way. Details in section 5.
 - **Mood:** make up with the wife, who is unhappy that he never tells her anything.
@@ -153,7 +153,7 @@ Already on the first visit to the aquarium one can slip past the gift shop into 
 | Chop Blocker | stop small saw blades with one arm for 30 seconds | swish left and right | needs several tries |
 | Amazon Air Hockey | beat Matt | – | played against a person |
 | Fruit Blaster | shoot 20 fruits in 30 seconds with a toy turtle | wave it wildly | `038-fruit-blaster-turtle-gun.jpg` |
-| Dolphin Dunks | put the ball through the hoop again and again; how often was not found (the sign on the machine begins "BASKET THE", the rest is hidden in our picture) | hold the ball, push it through the hoop and pull it out again (`039-hanging-in-the-basketball-hoop.jpg`) | – |
+| Dolphin Dunks | put the ball through the hoop again and again; how often was not found (the sign reads "BASKET TH", then Octodad hides a part, then "LS!"; so probably "BASKET THE BALLS!", without a number) | hold the ball, push it through the hoop and pull it out again (`039-hanging-in-the-basketball-hoop.jpg`) | – |
 | Drip Dropper | drop balls until one falls through the middle | – | luck |
 
 Seven prizes are needed, all ten bring a tie. Bystanders comment on cheating and there is an achievement for it ("In the jungle, you survive by any means necessary. Even cheating."). **Not for ours:** the claw machine and the ball drop are games of chance in looks; no money is involved, but a clean replacement is a machine in which only skill counts.
@@ -199,7 +199,7 @@ Seven prizes are needed, all ten bring a tie. Bystanders comment on cheating and
 | | Anchors Away Tie | below the bridge |
 | | Rising Tide Tie | top of the crane; hardest of all |
 | Shark Naked | none | – |
-| Silent but Dadly | White Tie (walkthrough) or Pi Tie (Steam guide) | the sources differ: White Tie in the middle toilet of the ladies' room, pulled out with the plunger; or Pi Tie under a toy snake in the gift shop. Which one today's game has was not found |
+| Silent but Dadly | White Tie (walkthrough) or Pi Tie (Steam guide) | the sources differ: White Tie in the middle toilet of the ladies' room, pulled out with the plunger; or Pi Tie under a toy snake in the gift shop. Probably the Pi Tie is today's: the guide is the newest source (posted Dec 2024), and its numbers and texts follow the game's own tie list. A patch note of 12 March 2014 says that a tie of this level was moved |
 | | Winter Season Tie | on the urinal next to the door in the men's room (`069-mens-room-at-night.jpg`) |
 | | Tropical Night Tie | trolley near the biologist at the World of Kelp |
 | Hot Concessions | Sky High Tie | right end of the rafters |

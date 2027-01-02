@@ -396,6 +396,7 @@ New facts found while looking: three steps of difficulty (P438, N188, P674); fou
 Mistakes also mended elsewhere: a two-player split by sides or by choice exists (P471, P514, P66, P622, P698), although P674 asks for it; "many of them with a mouse" was unfounded (5 of 141 name mouse or track pad).
 
 ## Problems and blockers
+- **State at the end (2027-01-02): done.** Check 1: 5 gaps, all mended; check 2: PASS, 6 small passages put in. Check and repair worked from the saved pages, because no website opens from this computer. Open: the exact menu names of the difficulty steps, how many balls Dolphin Dunks needs, White Tie or Pi Tie, which menu opens the tie list, the task order in the two Shorts.
 
 - No outside page can be opened from this computer (network refuses). Left open because of that: exact menu names of the difficulty steps; White Tie or Pi Tie as third tie of Silent but Dadly; how many balls Dolphin Dunks needs; where the machines Cayman Jaw Claw, Fruit Blaster and Drip Dropper stand; whether the swimmer can be steered with the stick; which menu opens the tie list, the Stats and the limb choice; whether the Apple TV remote works; exact order of tasks in the two Shorts.
 - The web search gives titles only. StrategyWiki has a page "Ties" and TrueAchievements a walkthrough that may answer the first two, but both sites refused the tool on 2026-12-25.
