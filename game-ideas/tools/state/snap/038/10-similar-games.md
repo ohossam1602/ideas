@@ -28,15 +28,15 @@
 
 ### 1. Visage
 The best known heir. Its makers name the playable teaser as their main inspiration (Wikipedia). A family home of the 1980s, three inhabitants with one chapter each, and the hero's own guilt.
-- **Better:** a whole house that you get to know like your own. Darkness wears down the mind, and a worn mind draws ghosts, so there is something to look after between two scares. Each chapter has its own ghost with its own story. In our manual 62 % of 997 happy reviews praise the lasting dread and 31 % the lifelike house (manual 043).
-- **Worse:** 51 % of 995 unhappy reviews say that they never knew what to do next, 28 % complain about hands, bag and doors, 27 % were bored (manual 043). Only 20.8 % of all owners finished the first chapter (Steam achievement, manual 043).
+- **Better:** a whole house that you get to know like your own. Darkness wears down the mind, and a worn mind draws ghosts, so there is something to look after between two scares. Each chapter has its own ghost with its own story. In our manual 47 % of 997 happy reviews praise the lasting dread, 50 % call it very frightening and 26 % praise the lifelike house (manual 043).
+- **Worse:** 49 % of 995 unhappy reviews say that they never knew what to do next, 35 % were bored or not frightened, 28 % complain about hands, bag and doors (manual 043). Only 20.8 % of all owners finished Lucy's chapter (Steam achievement, manual 043).
 - **Worth learning:** dark riddles do not survive being stretched. One player says about the secrecy: "It worked for P.T. because it was nothing more than a 30 minute teaser" (Steam review, February 2023). Keep the ghost with her own chapter; drop the searching.
 - **Not for ours:** the suicide and family shooting shown in the opening.
 
 ### 2. MADiSON
-A boy of sixteen gets an old instant camera that opens ways into another world. Two people in Argentina made it (manual 044).
-- **Better:** the player has a tool. Photos open walls, show clues and light the dark for a moment, so looking closely becomes an action with a result. Codes change with every run. Of 992 happy reviews 49 % call it really frightening, 30 % praise the story (manual 044).
-- **Worse:** half of the unhappy reviews miss clues, 23 % are tired of loud shocks that repeat and do no harm (manual 044). The first deadly danger comes only in chapter 7 of 12, and attentive players notice it (manual 044). P.T. makes you believe in the danger from the third round on.
+A boy of sixteen gets an old instant camera that opens ways into another world. Two people made it, one in Argentina and one in the Dominican Republic (manual 044).
+- **Better:** the player has a tool. Photos open walls, show clues and light the dark for a moment, so looking closely becomes an action with a result. Codes change with every run. Of 992 happy reviews about two of three call it really frightening, 31 % praise the story (manual 044).
+- **Worse:** 37 % of the 441 unhappy reviews miss clues (54 % with those who call the puzzles dull, bad or too many), 28 % are tired of loud shocks that repeat and do no harm (manual 044). The first deadly danger comes only in chapter 7 of 12, and attentive players notice it (manual 044). P.T. makes you believe in the danger from the third round on.
 - **Worth learning:** the zoom of P.T. could be more than a zoom. Give the act of looking a result that can be kept, such as a photo. And the opposite lesson: never let the player find out that nothing can happen.
 - **Not for ours:** the rite with sacrifices.
 
@@ -81,8 +81,8 @@ A once happy home, letters and diaries, one spirit that hunts you. Almost the wo
 
 ### 9. POOLS
 Six, later seven, chapters of walking through impossible baths. No enemy, no riddle, no story.
-- **Better:** it proves that light, water, tiles and echo alone can carry a feeling: 46 % of 999 happy reviews speak of tension without any monster (manual 048). It also calms people, so more people dare to play it. No one gets stuck at a riddle.
-- **Worse:** 40 % of the 301 unhappy reviews say "I only walk" (manual 048). Nothing answers the player, nothing is at stake.
+- **Better:** it proves that light, water, tiles and echo alone can carry a feeling: 72 % of 999 happy reviews speak of fear and tension without any monster (manual 048). It also calms people, so more people dare to play it. No one gets stuck at a riddle.
+- **Worse:** 35 % of the 327 unhappy reviews say that they only walk (manual 048). Nothing answers the player, nothing is at stake.
 - **Worth learning:** sound and light first. P.T. and POOLS mark the two ends of one scale: too hidden a task, and no task at all. Our game should stand between them.
 
 ### 10. Silent Hill: The Short Message
@@ -129,7 +129,7 @@ Read for this: the English passages that name P.T. in the Steam reviews collecte
 1. One place so small that the player knows every nail after ten minutes, and every change is felt in the stomach.
 2. Being caught is part of the play: about 20 seconds of film, then you go on where you were.
 3. A follower who is really there, 3 metres behind you, though you cannot see her.
-4. No word about what it is, not even in the shop.
+4. No word about what it is, not even in the shop: the text there only quotes "My voice, can you hear it?", dares you to "Be the first in the world to find out" and warns people with a heart condition (Metacritic; TV Tropes).
 
 ## The gap for our game
 

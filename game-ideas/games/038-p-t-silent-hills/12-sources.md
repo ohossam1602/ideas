@@ -30,7 +30,7 @@
 | https://www.silenthillmemories.net/silent_hills/screens_en.htm, /arts_en.htm, /videos_en.htm | pictures and films |
 | https://www.silenthillmemories.net/silent_hills/2014.09.26_kojimas_terrifying_world_of_the_unknown_en.html | interview with Kojima at Tokyo Game Show 2014 (from The Japan Times) |
 | https://www.silenthillmemories.net/silent_hills/2014.10.31_pt_on_ps4_survival_tips_en.html | PlayStation Blog survival tips and the clue poem in order |
-| https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/PT | frame rate, store picture, loading symbol, references |
+| https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/PT | frame rate, store picture and text, loading symbol, references, the "look behind you" trap of loops 7 and 8, readings of the story |
 | https://www.gamesradar.com/pt-silent-hills-demo-walkthrough-guide/ (pages 1-5) | step by step walkthrough, pictures |
 | https://primagames.com/news/silent-hills-pt-complete-guide-and-walkthrough | walkthrough with its loop numbers, standing still against the music |
 | https://allthings.how/?p=250296 | guide of 2026 (PC port), what being caught costs |
@@ -89,8 +89,8 @@ Project page https://github.com/LoreanXavier/pt-pc (README: what the port adds, 
 | http://www.slantmagazine.com/features/article/the-25-best-video-games-of-2014/P4 | place 8 of 2014 |
 | https://bloody-disgusting.com/news/3324839/fear-awards-best-worst-horror-games-2014/ | reader awards |
 | https://gameinformer.com/b/news/archive/2014/08/16/reader-discussion-have-you-finished-the-silent-hills-playable-teaser-p-t.aspx | first rumours about the last riddle |
-| https://multiplayer.it/articoli/136201-silent-hills-dentro-la-nebbia.html | first-week preview (Italian) |
-| https://www.ppe.pl/publicystyka/325236/p-t-jak-demo-stalo-sie-dowodem-ze-wciaz-obawiamy-sie-najbardziej-tego-czego-nie-widac-a-slychac.html | later view (Polish): fear of what is heard |
+| https://multiplayer.it/articoli/136201-silent-hills-dentro-la-nebbia.html | first-week preview (Italian), order of the names in the ending |
+| https://www.ppe.pl/publicystyka/325236/p-t-jak-demo-stalo-sie-dowodem-ze-wciaz-obawiamy-sie-najbardziej-tego-czego-nie-widac-a-slychac.html | later view (Polish): fear of what is heard, death after obeying the radio |
 | https://press-start.gla.ac.uk/press-start/article/view/121 (PDF: https://press-start.gla.ac.uk/index.php/press-start/article/download/121/78) | essay (a Freud reading): familiar and wrong, slow changes |
 | https://www.gamesradar.com/uk/latest-pt-hack-reveals-lisas-highly-distressing-offscreen-behavior/ , https://www.gamesradar.com/hidden-pt-files-are-unearthing-what-silent-hills-could-have-been/ , https://www.gamesradar.com/the-latest-pt-hack-lets-you-explore-silent-hills-like-never-before , https://www.gamesradar.com/uk/all-pt-references-metal-gear-solid-5/ | hacked files: hidden behaviour, unused models, street, nods in Metal Gear Solid V |
 | https://www.techspot.com/news/83302-modder-escapes-pt-hallway-explore-streets-silent-hill.html , https://kotaku.com/modder-breaks-out-of-pt-and-explores-the-town-of-silent-1840577860 , https://comicbook.com/gaming/news/pt-modder-silent-hill-map/ , https://www.svg.com/180587/the-untold-truth-of-p-t/ | outside map: each corridor its own map, the street and what lies on it |

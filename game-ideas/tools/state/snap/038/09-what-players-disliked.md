@@ -8,7 +8,7 @@
 - **What:** ten steps, a spoken word, standing still, phone. Nothing on the screen tells which part was right or wrong; the clues are torn pieces in several languages.
 - **How often:** the most named fault. 7 of 46 reviews, at least 8 forum posts, and the press pieces in point 16.
 - **Why it hurts:** most earlier tasks show where to act (a gap, a photo, a word on the wall); the last shows nothing and joins several unseen deeds, so fear turns into homework, and the reward is behind it.
-- **Quotes:** "an awfully obtuse last 'puzzle' that takes the wind out of its sails" (6/10, September 2014) | "I've been trying different things for about an hour and getting absolutely nowhere!" (forum, August 2014). Years later a player of MADiSON praises that game for keeping the spirit of P.T.'s puzzles "while removing the completely frustrating parts of it" (Steam review, October 2025)
+- **Quotes:** "an awfully obtuse last 'puzzle' that takes the wind out of its sails" (6/10, September 2014) | "I've been trying different things for about an hour and getting absolutely nowhere!" (forum, August 2014). Years later a player of MADiSON praises that game for keeping the spirit of P.T.'s puzzles "while removing the completely frustrating parts of it" (Steam review, October 2025). A player of the PC port still had to look up the end on the internet (8/10, October 2026, Turkish)
 - **For a new game:** the last riddle must use only things the player has already done. Give a second and third hint after each failed round.
 
 ### 2. You do not know what can be used, and how
@@ -27,7 +27,7 @@
 ### 4. "Is it broken?"
 - **What:** the game plays with fake faults, so players cannot tell a riddle from a real fault. Locked bathroom: seems like a trap without exit. Fake crash: taken for the real end. Door that will not open: taken for a bug.
 - **How often:** 5 forum posts.
-- **Why:** the game fakes a crash and shuts doors without a word, and one player saw no way to start again short of deleting it, so trick and fault look alike and players compare with videos: "the door just won't open when it does for others" (forum, April 2015).
+- **Why:** the game fakes a crash and shuts doors without a word, and one player saw no way to start again short of deleting it, so trick and fault look alike and players compare with videos: "the door just won't open when it does for others" (forum, April 2015). Two days before, the same player had looked at the "gouge it out" picture and written "it won't work for me": most likely X was never pressed, because no button is named (our reading). The player gave up.
 - **Quotes:** "My demo ended with the screen going white, some upside down black text and then it just restarted." (forum, 2014) | "I think it's glitched on me, and without deleting and re-downloading it, I can't see a way to start again." (forum, April 2015)
 - **For a new game:** a fake crash only if the next second proves that it was a trick; always a visible "start again" and "back one loop" in the menu.
 
@@ -87,7 +87,7 @@
 
 ### 13. Killed again and again at the same place
 - **What:** one player died in every try although he followed a guide.
-- **How often:** 1 forum post. (The rebuilt code allows only one kill per session, so this point is not clear.)
+- **How often:** 1 forum post. (The rebuilt code allows only one kill per session, but a Polish critic, ppe.pl, also tells of a third or fourth death, so the original seems to kill more often.)
 - **Why:** the player sees the warning and knows no way out of it: "As soon as I can see her shadow behind me that's it, I know my fate" (forum, April 2015). The game never says what sets her off; in the rebuilt code it is a second quick turn (port).
 - **Quote:** "the creepy women killed me every time, and scared the hell out of me in the process" (forum, April 2015)
 - **For a new game:** the second death must teach something, the third must open a way round.
@@ -112,7 +112,7 @@ Kotaku (2015-05-06): "the puzzles are bad", "purposely obtuse"; the way after th
 - **Why:** the makers built the last riddle for many people with different languages, not for one (GAME Watch, 2014-08-14), so a player alone lacks pieces; the AV Club says such puzzles feel designed "for online collaboration instead of individual solving".
 
 ### 17. Old ghost, cheap shocks
-Den of Geek (2019) admits that one could call the ghost design "derivative", because the scary female ghost is known from many films. The AV Club (2024) finds the radio report of the murders "somewhat tasteless" and the crying baby and the vengeful woman "shlocky". Kill Screen (2015): the shocks come "straight out of the horror rulebook". **For a new game:** invent a being nobody has seen, and treat real pain with care.
+Den of Geek (2019) admits that one could call the ghost design "derivative", because the scary female ghost is known from many films. The AV Club (2024) finds the radio report of the murders "somewhat tasteless" and the crying baby and the vengeful woman "shlocky". Kill Screen (2015): the shocks come "straight out of the horror rulebook". One player agrees in part: "I was disappointed by the reliance on jump scares later on", but finds them well used (player blog, 2014-09-01). **For a new game:** invent a being nobody has seen, and treat real pain with care.
 
 ### 18. Straight line
 GamesRadar (2014) reports that some critics mind the single path and the lack of real choice. **For a new game:** one or two decisions that change what the house shows later.

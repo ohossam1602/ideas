@@ -4,7 +4,7 @@
 - **P.T.** means "playable teaser". It is a short, free, first-person horror game for PlayStation 4 from August 2014. It was made as a secret advert for **Silent Hills**, a big Silent Hill game that was cancelled in April 2015 and never came out.
 - The owner's list says "P.T. (Silent Hills)". Only P.T. can be played, so this manual treats P.T. in full. What is known about the cancelled Silent Hills stands in `05-story-and-characters.md`.
 - It was never on Steam, so there is no Steam number and there are no Steam reviews. Since October 2026 fans can run it on PC with an unofficial port that needs an own copy of the PS4 data (see "Versions").
-- **Counting the loops:** different guides count differently. This manual counts 15 loops after the start room, in the order found in the rebuilt code of the PC port; the Prima Games guide also comes to 15. When a file says "loop 9" it means this list (full table in `02-content.md`).
+- **Counting the loops:** different guides count differently. This manual counts 15 loops after the start room, in the order found in the rebuilt code of the PC port; the Prima Games guide also comes to 15, but it counts the second visit to the start room as a loop and has one round fewer before it. When a file says "loop 9" it means this list (full table in `02-content.md`).
 
 ## Facts at a glance
 

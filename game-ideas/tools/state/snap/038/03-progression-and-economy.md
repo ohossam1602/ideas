@@ -70,7 +70,7 @@ The missing loop choice hurts to this day: who wants to show a friend "the bathr
 
 **What the free price did:** nobody had to think before trying, families and friends tried it together, streams and videos of screaming people carried it on (Den of Geek: it spread "through the screams of those who had already experienced it"). Free and without a brand also meant freedom to experiment (Polygon, 2014-08-18).
 
-**What players would have paid:** two forum posts speak of it. One asks for more short pieces like P.T. and names 5 dollars each (Quarter to Three, April 2015); one would line up for a spin-off in the same style (AVForums, August 2014).
+**What players would have paid:** three forum posts speak of it. One asks for more short pieces like P.T. and names 5 dollars each, another in that thread would "absolutely be willing to spend money on a similar experience" (Quarter to Three, April 2015); one would line up for a spin-off in the same style (AVForums, August 2014).
 
 ### Prices of games of the same family (Steam, US list price, read 2026-12-25; sales ran that day)
 

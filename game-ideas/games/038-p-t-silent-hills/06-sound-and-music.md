@@ -1,7 +1,7 @@
 # P.T. (Silent Hills): sound and music
 
 ## 1. In short
-The sound is praised by 9 of the 46 Metacritic reviews read and by more than 10 posts in the forums. One forum player took his headset off after a few minutes and another had to pause the game only because of the sound. There is hardly any melody. What you hear is a house: humming lamps, a creaking lantern, somebody else's steps, a radio, a baby. Music in the normal sense comes only in the maze and in the ending.
+The sound is praised by 9 of the 46 Metacritic reviews read and by more than 10 posts in the forums. One forum player took the headset off after a few minutes and another had to pause the game only because of the sound. There is hardly any melody. What you hear is a house: humming lamps, a creaking lantern, somebody else's steps, a radio, a baby. Music in the normal sense comes only in the maze and in the ending.
 
 - Composer: **Ludvig Forssell**, a Swede who also worked on Metal Gear Solid V (silenthillmemories.net). P.T. also includes the old Silent Hill theme by **Akira Yamaoka** (same source).
 - Speakers of the voices: not found (looked in Wikipedia, silenthillmemories.net credits, press pieces).
@@ -36,7 +36,7 @@ The rip gives lengths only by number: 1:05, 1:59, 3:56, 4:11, 2:33, 0:56, 5:24, 
 | Door handle rattling | loops 2 and 6 | someone wants out, later someone wants in |
 | Bang on the door, dull thud | loop 3 | strength |
 | Door slam, slow creak | loops 4 and 6 | the house decides |
-| Crying (woman), crying (baby, three strengths) | loops 3 to 11 | grief behind the wall; the baby gets louder from loop to loop |
+| Crying (woman), crying (baby, three strengths) | loops 3 to 11 | grief behind the wall; the baby is soft in loop 4, rises to loud in 6 and 9, is soft again in the fridge of 10 and loud in 11 (after the names of the sounds in the port) |
 | Window breaking | loop 9 | biggest noise so far, from above |
 | Bare feet running | loop 9 | upstairs is not empty |
 | Drops, rattling fridge | loops 10, 11 | look up |

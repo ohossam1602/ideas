@@ -79,7 +79,7 @@ None in words. The house teaches by doors, light and by blocking the way (see `0
 
 (Port files and page, 2026-12-25; pictures `090-graphics-menu-pc-port.jpg`, `091-pc-settings-pc-port.jpg`.)
 
-**Who is shut out in the original:** deaf players (three laughs, phone and steps are sound clues), people without a microphone or who cannot speak, people who get seizures from flashes, people who get sick from tilt and blur, and everyone who cannot read small thin letters. For red-blind people the red loops are likely much darker than meant (own remark, not tested).
+**Who is shut out in the original:** deaf players (three laughs, phone and steps are sound clues), people without a microphone or who cannot speak (unless the silent way that two forum players tell of works, see `01-gameplay.md`, section 6), people who get seizures from flashes, people who get sick from tilt and blur, and everyone who cannot read small thin letters. For red-blind people the red loops are likely much darker than meant (own remark, not tested).
 
 ## 8. Comfort
 - Walking is slow and even; no complaint about the speed was found in the reviews and posts searched. A blogger praised the footsteps and the light swaying because it feels like really walking (2014-09-01).

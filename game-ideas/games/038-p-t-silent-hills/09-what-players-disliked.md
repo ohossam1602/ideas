@@ -27,7 +27,7 @@
 ### 4. "Is it broken?"
 - **What:** the game plays with fake faults, so players cannot tell a riddle from a real fault. Locked bathroom: seems like a trap without exit. Fake crash: taken for the real end. Door that will not open: taken for a bug.
 - **How often:** 5 forum posts.
-- **Why:** the game fakes a crash and shuts doors without a word, and one player saw no way to start again short of deleting it, so trick and fault look alike and players compare with videos: "the door just won't open when it does for others" (forum, April 2015). Two days before, the same player had looked at the "gouge it out" picture and written "it won't work for me": most likely X was never pressed, because no button is named (our reading). The player gave up.
+- **Why:** the game fakes a crash and shuts doors without a word, and one player saw no way to start again short of deleting it, so trick and fault look alike and players compare with videos: "the door just won't open when it does for others" (forum, April 2015). Two days before, the same player had looked at the "gouge it out" picture and written "it won't work for me": perhaps X was never pressed, because no button is named (our reading; later the player wrote of having done exactly what the walkthroughs showed). The player gave up.
 - **Quotes:** "My demo ended with the screen going white, some upside down black text and then it just restarted." (forum, 2014) | "I think it's glitched on me, and without deleting and re-downloading it, I can't see a way to start again." (forum, April 2015)
 - **For a new game:** a fake crash only if the next second proves that it was a trick; always a visible "start again" and "back one loop" in the menu.
 
@@ -86,7 +86,7 @@
 - **For a new game:** 60 pictures per second, switch for each picture effect, sharp textures where the player is asked to zoom.
 
 ### 13. Killed again and again at the same place
-- **What:** one player died in every try although he followed a guide.
+- **What:** one player died in every try although following guides.
 - **How often:** 1 forum post. (The rebuilt code allows only one kill per session, but a Polish critic, ppe.pl, also tells of a third or fourth death, so the original seems to kill more often.)
 - **Why:** the player sees the warning and knows no way out of it: "As soon as I can see her shadow behind me that's it, I know my fate" (forum, April 2015). The game never says what sets her off; in the rebuilt code it is a second quick turn (port).
 - **Quote:** "the creepy women killed me every time, and scared the hell out of me in the process" (forum, April 2015)

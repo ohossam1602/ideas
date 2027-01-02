@@ -41,7 +41,7 @@
 
 ### 6. Being helpless
 - **What:** no weapon, no hiding, only walking and looking closer.
-- **How often:** about 5 forum posts argue about it; one wants a gun, the others say weapons would kill the fear.
+- **How often:** about 5 forum posts argue about it: one player wants a gun, one says that being able to fight back kills the fear, one answers that with few bullets the odds still feel hopeless.
 - **Why:** the player's only tool (zoom) brings the danger nearer.
 - **Quote:** "you're terrified because you're completely defenceless. Give me a gun and you'll need to add shootable things" (forum, 2014)
 - **For a new game:** give no power, but give clear small actions, so that helpless does not mean "no idea what to do".

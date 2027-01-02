@@ -14,7 +14,7 @@ Full spoilers. What the game says stands apart from what players believe, becaus
 3. The house repeats. Something cries and beats in the bathroom; a dead woman looks out of the gap.
 4. She stands in the hall. The light goes out. She is gone.
 5. In the bathroom an unborn child lies in the sink. Somebody comes to the door and goes away again.
-6. The news runs once more and speaks to you: look behind you. She walks behind you.
+6. The news runs once more and speaks to you: look behind you. She walks behind you, and who obeys is caught.
 7. On the wedding photo stands an order to gouge out the bride's eye. You obey. Over the door appears: "Forgive me, Lisa. There's a monster inside of me."
 8. A window falls out. She stands on the balcony. On the wall someone writes that he hears them calling from ... hell.
 9. A fridge hangs in ropes from the ceiling, bleeding, with a baby's cry inside. The radio says the father hanged himself with a hose.
@@ -35,13 +35,13 @@ Full spoilers. What the game says stands apart from what players believe, becaus
 |---|---|---|
 | Who is Lisa? | the murdered wife and mother (BFI, TV Tropes); one fan linked her to nurse Lisa of the first Silent Hill (Kotaku) | only the wall sentence names her; the blood on the dress fits the news |
 | Who are you? | the husband, or some poor man who is taken for him (TV Tropes); one of several selves (Kotaku) | first voice, bag speech |
-| Whose child is it? | left open by the remark "ten months back" (own reading, guess) | the child's own words |
+| Whose child is it? | the boss's and not the husband's, from the remark "ten months back" (TV Tropes); the game leaves it open | the child's own words |
 | Who writes the letter signed "J."? | "Jarith" was a popular fan name (Kotaku; GamesRadar); the voice file of the game knows only "Jack" (port) | none |
 | What is 204863? | Kojima's birthday, 24 August 1963, with two digits swapped (TV Tropes); also a place in the Bermuda Triangle (TV Tropes) | fan reading; not confirmed by him in any page read |
 | Who are "they"? | aliens was one well-known guess (Kotaku, 2014-09-19) | Swedish speech |
 | Who speaks at the end? | one of the dead children (guess from "he goes and kills us all") | the words |
 
-Sources: BFI, 2024-08-12; TV Tropes; Kotaku, 2014-08-14 and 2014-09-19; silenthillmemories.net. Polygon (2014-10-03) quotes two players who make videos about the game: one had put more than 60 hours into such questions; the other says why so little is told: "nothing destroys fear like knowledge."
+Sources: BFI, 2024-08-12; TV Tropes; Kotaku, 2014-08-14 and 2014-09-19; silenthillmemories.net. Polygon (2014-10-03) quotes two players who make videos about the game: one had put more than 60 hours into such questions; the other says why so little is told: "nothing destroys fear like knowledge." Two more readings (Wikipedia): the radio itself drives the fathers to murder; or the whole game is a picture of Kojima's quarrel with Konami.
 
 **References players found:** the 1938 radio play "The War of the Worlds" (75 years before the preacher speaks), the film "God Told Me To" (1976), "Eraserhead" for the baby, "The Shining" for corridor, bathroom and number (silenthillmemories.net; TV Tropes; PopMatters, 2014-10-23), the Bible verse about gouging out an eye.
 
@@ -94,8 +94,8 @@ Mostly serious, slow and sad. The humour is dry and comes at the most tense mome
 | Kojima asked by Konami's president in 2012; work from September 2012 | Wikipedia "Silent Hills" |
 | Hero played by Norman Reedus; directors Kojima and del Toro; Junji Ito (manga artist) was to join, but said in 2019 that he had not begun to draw monsters | Wikipedia; Game Informer, 2020-10-14 |
 | P.T. was no part of it, but a separate idea made only for the teaser | silenthillmemories.net; Wikipedia |
-| "Hills" because every person has his own fears | GAME Watch, 2014-08-14 |
-| Idea of short episodes like a TV series, since horror wears out over a long game; the last aim was to feel family ties through fear | Japanese Wikipedia |
+| "Hills" in the plural because the fear is plural too (Kojima, in our own words) | GAME Watch, 2014-08-14 |
+| Idea of short episodes like a TV series, a few at first and a second season only if people liked them: a very big game must hold so many things that the horror falls apart; the last aim was to feel family ties through fear | Japanese Wikipedia |
 | Del Toro speaks of "hundreds upon hundreds of designs"; Ito recalled in 2019 that del Toro wanted the game in one location, with the horror in the player's face | Game Informer, 2020-10-14 |
 | Cancelled 26-27 April 2015 | Wikipedia |
 | Kojima, del Toro and Reedus later made Death Stranding (2019) together | Wikipedia |

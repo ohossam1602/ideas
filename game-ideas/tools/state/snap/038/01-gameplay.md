@@ -9,7 +9,7 @@
 | Walk | left stick | Slow walk, no jump, no crouch, no run button |
 | Look | right stick | Turn head and body; the flashlight follows the head |
 | Zoom / look closer | press or hold R3 (right stick) | Picture comes 1.35 times nearer (port). This is the "use" button for almost everything: read, collect, trigger, answer the phone |
-| Gouge | X | Works at one place only: the marked wedding photo in loop 8 |
+| Gouge | X | Works at one place only: the marked wedding photo in loop 8 (port: already in loop 7) |
 | Speak | headset microphone | Works once: the word "Jack" in the last riddle |
 | Stand still | nothing | A real action in the last riddle and against Lisa |
 | Pause / options | Options button | Brightness, subtitles, camera direction; hides one photo piece |
@@ -70,7 +70,7 @@ Each version is an own map with an own number, joined at the doors without a loa
 | 4 | The bathroom door | task | Exit slams as you come near. Bathroom door is now open a crack. Stand before the gap and zoom in: Lisa's face, she slams it, the exit opens |
 | 5 | Lisa down the hall | walk | Lisa stands under the lantern. Walk towards her: light goes out, she is gone, light comes back with cockroaches |
 | 6 | The bathroom | task | Go in, take the flashlight, door shuts; look at the thing in the sink; footsteps and rattling; look into the mirror; the door opens a crack; push out |
-| 7 | Lisa follows you | walk | Nothing. The news again, now it speaks to you; steps behind you |
+| 7 | Lisa follows you | walk | Nothing, the exit is open. The news again, now it speaks to you and orders you to look behind you: who obeys can be caught (section 7). The marked photo of loop 8 hangs here already |
 | 8 | The X-mark photo | task | Exit is shut. Look at the wedding photo by the radio and press X. Turning round here can get you killed. The loop repeats until done |
 | 9 | The window breaks | walk | Nothing. A window falls out; writing appears; Lisa on the balcony if you look up |
 | 10 | The bleeding fridge | walk | Nothing. A fridge hangs in the foyer |
@@ -108,8 +108,8 @@ Times are a guess for a careful first player; the order is exact.
 Teaching is done in this order: door, loop, going back, R3, zooming at the gap, walking towards her, flashlight, mirror. Only some of it comes back. Door and loop are used in every round, going back again in loop 4 (the exit slams and the way leads back to the bathroom door), zooming again at the hole (loop 13) and the phone (loop 15), and the flashlight stays to the end. Walking towards her and looking into the mirror are asked only once. The port's test route for the last loop is ten steps, "Jack" and the phone, with no mirror; only Prima's guide (2014) has players look at "bathroom, mirror or phone" there, wherever her noise comes from.
 
 ## 5. The rest of the game, step by step
-- **Loop 7.** The corridor is dark now, only your flashlight cone. The news runs again, but with new lines in between: "You can't trust the tap water", "Don't touch that dial now, we're just getting started", "Look behind you. I said, look behind you." (AV Club, 2024-08-06). Steps walk when you walk.
-- **Loop 8.** Exit shut. The wedding photo by the radio now has a blue X over the woman and the words "Gouge it out!" (`042`). Press X: her eye is a hole (`043`). If you turn round quickly instead, Lisa is there and breaks your neck; you wake in the start room beside the talking paper bag.
+- **Loop 7.** The corridor is dark now, only your flashlight cone. The news runs again, but with new lines in between: "You can't trust the tap water", "Don't touch that dial now, we're just getting started", "Look behind you. I said, look behind you." (AV Club, 2024-08-06). Steps walk when you walk. **This is the best known trap of the game:** who obeys the radio and turns round is caught by Lisa (AV Club, 2024-08-06; TV Tropes, for loops 7 and 8; a Polish critic tells of obeying and dying, ppe.pl). GamesRadar's guide (2014) warns that she may also attack whoever waits here too long. In the port the follower of loop 7 is still harmless, only the one of loop 8 kills.
+- **Loop 8.** Exit shut. The wedding photo by the radio now has a blue X over the woman and the words "Gouge it out!" (`042`). Press X: her eye is a hole (`043`). If you turn round quickly instead, Lisa is there and breaks your neck; you wake in the start room beside the talking paper bag. In the port loops 7 and 8 are the same map: the photo is marked and the task is on already in loop 7, and who presses X there goes straight on to loop 9. That fits Prima and silenthillmemories.net, where the photo comes in the round right after the bathroom.
 - **After the gouge** a sentence stands over the door in the link room: "Forgive me, Lisa. There's a monster inside of me" (`066`).
 - **Loop 9.** A window in the foyer falls out (`044`). New writing beside the coats: "I can hear them calling to me from" (`046`). Bare feet run somewhere above. Who looks up sees Lisa on the balcony (`077`).
 - **Loop 10.** Red lantern, a fridge tied in ropes swings overhead and drips blood; a baby cries in it (`047`). The radio says the father hanged himself with a garden hose; a second voice says "umbilical cord".
@@ -137,7 +137,7 @@ Teaching is done in this order: door, loop, going back, R3, zooming at the gap, 
 ### The last riddle: what the code says
 After the clock has struck midnight:
 1. **Ten steps.** Take exactly 10 footsteps between two stand-stills. A baby laughs.
-2. **The word.** Say "Jack" into the microphone. A baby laughs. (The voice file knows only this one word. "Jarith", "Lisa" or single letters, as guides and rumours of 2014 claimed, are not in the data.)
+2. **The word.** Say "Jack" into the microphone. A baby laughs. (The voice file knows only this one word. "Jarith", "Lisa" or single letters, as guides and rumours of 2014 claimed, are not in the data.) Whether the original can be finished in silence is open: a forum player wrote "I had headphones on but never spoke" and still got the phone to ring, another names two ways, one of them without a microphone (AVForums, August 2014), and Prima could not confirm that a voice is needed. A headset that caught some other sound would explain it (guess).
    Steps 1 and 2 may come in any order.
 3. **Stand still.** 10 seconds after the second laugh the controller begins to shake. Do not move for 15 seconds. Third laugh. If you move, this loop is lost: take the exit and begin again.
 4. 3 seconds later the phone at the corner rings. Go there, zoom for 2 seconds: "You've been chosen." The exit opens. (All: port.)
@@ -164,13 +164,13 @@ Lisa is nearly the only opponent. In the port her behaviour has six states: None
 | Dash, then Kill | Dash in loops 11 and 15 once she has noticed you; Kill after the second quick turn in KillChase | The rush at you; the catch |
 
 **The comes-and-goes state in detail (port):**
-- She has 9 places: three in the first leg, two in the second leg and foyer, one in the bathroom, one that is only seen in the bathroom mirror, and two outside behind the windows. She takes one that is more than 5.5 m away and not in your view.
+- She has 9 places: three in the first leg, two in the second leg and foyer, one in the bathroom, one that is only seen in the bathroom mirror, and two outside behind the windows. She takes one that is more than 5.5 m away and not in your view. In loop 11 the three places in the first leg are left out.
 - She makes one of three sounds there: short cry, long cry or breath.
-- She "notices" you when you are nearer than 4 m **and** look at her within about 30 degrees. Then she rushes at you; under 0.8 m the rush ends and she is your follower again, 3 m behind you, of the killing kind unless she has already killed you once.
+- She "notices" you when you are nearer than 4 m (in the bathroom 1.7 m) **and** look at her within about 30 degrees. Then she rushes at you; under 0.8 m the rush ends and she is your follower again, 3 m behind you, of the killing kind unless she has already killed you once.
 - Solving any riddle switches her off for the rest of that loop (port).
 - If you do not come near or look away she vanishes and the waiting starts again. Behind the window and in the mirror she is harmless. Prima gives the same advice in player words: she cannot hurt you while you look away, stand still until the music stops.
 
-**What being caught costs:** a scene of about 20 seconds (a fan soundtrack rip lists its sound as 0:21, silenthillmemories.net), then you wake in the start room and walk back into the same loop. All solved things and photo pieces stay (Digital Spy, 2014-08-22; allthings.how, 2026-10-09). In the rebuilt code she kills only once in a session, later catches just turn her back into a follower; but one forum player wrote that he died again and again at the same place, so this point is uncertain.
+**What gets you caught** is told in different ways: the port counts quick turns (see the table); AV Club, TV Tropes and Den of Geek (2019) name turning round; GamesRadar (2014) and Game Informer (2020-10-14) also name waiting too long in one place. **What being caught costs:** a scene of about 20 seconds (a fan soundtrack rip lists its sound as 0:21, silenthillmemories.net), then you wake in the start room and walk back into the same loop (in the port a catch in loop 8 sends you back to loop 7). All solved things and photo pieces stay (Digital Spy, 2014-08-22; allthings.how, 2026-10-09). In the rebuilt code she kills only once in a session, later catches just turn her back into a follower; but one forum player wrote of dying again and again at the same place (AVForums, April 2015) and a Polish critic of a third or fourth death (ppe.pl), so the original seems to kill more often.
 
 **What the player believes:** that she reacts to everything. She does not. Nearly all scares are fixed scenes. Players noticed after some rounds: "everything was very scripted moment-to-moment rather than depending on my actions or errors" (Metacritic, 7/10, March 2025).
 
@@ -183,7 +183,7 @@ Lisa is nearly the only opponent. In the port her behaviour has six states: None
 | Creature in the sink (baby) | Cries in loops 4, 6, 9, 10 and 11 (the crying of loop 3 is Lisa's, port); speaks in loop 13; laughs in loop 15 | Look at it |
 | Paper bag | Speaks once, in the start room, after Lisa has caught you (port): "I walked. I could do nothing but walk." Then the voice tells of seeing itself walking ahead | Zoom in |
 | Fridge | Shakes, opens a little, drips every 2 seconds or more; drops run over the camera if you stand under it and look up (port) | Walk under it |
-| Radio voice | Loops 1, 7, 10, 12, 13, 14 | Listen |
+| Radio voice | Loops 1, 7, 8, 10, 12, 13, 14 | Listen |
 | The man | Only heavy footsteps in loop 12 and the voice behind the hole | Nothing |
 | Cockroaches | Run out of the bathroom, sit on walls and floors | Nothing; they warn that a loop is "bad" |
 | Phone | Rings only at the very end | Answer by zooming |
@@ -197,7 +197,7 @@ Lisa is nearly the only opponent. In the port her behaviour has six states: None
 | Turning | up to about 109 degrees per second | A look over the shoulder takes about 1.7 seconds |
 | Look up / down | 70 / 55 degrees | You can see the balcony, but not straight up |
 | Width of view | 55 degrees high, about 85 wide | Normal for the room, no help from the corner of the eye |
-| Flashlight | reach 5 m, soft edge, warm-white 5000 K | Lights a wall, never the end of the corridor |
+| Flashlight | reach 5 m, soft edge, neutral white, 5000 K | Lights a wall, never the end of the corridor |
 | Head | leans and sways with the steps | You feel a body |
 | Loop 13 | clearly faster; number not found | Panic, loss of place |
 
@@ -234,7 +234,7 @@ Small things differ from game to game: Lisa behind a window, extra sounds, which
 | Closeness | Family or friends on one sofa | "So frightening my partner, who also screamed out loud with me, had to walk me to the toilet." (Metacritic, 10/10, September 2014) |
 
 ## 14. Playing together without multiplayer
-P.T. has no online part, but it was built for a crowd: texts in several languages on purpose so that people of different countries need each other (GAME Watch, 2014-08-14), a riddle too hard for one, and scares that are fun to watch. The first finish happened live on a stream (Polygon, 2014-12-22). For Kojima that was the best result: people talked to each other to solve it.
+P.T. has no online part, but it was built for a crowd: texts in several languages on purpose so that people of different countries need each other (GAME Watch, 2014-08-14), a riddle too hard for one, and scares that are fun to watch. The first finish happened live on a stream (Polygon, 2014-12-22). Kojima said that he was satisfied with this: people talked to each other, on Twitch for example, to solve it (GAME Watch, 2014-08-14).
 
 ## 15. Ten rules a designer can take from this
 1. Make one place so well known that a moved lamp is an event.
