@@ -109,7 +109,7 @@ Basis: Steam reviews in all languages, ten equal periods from 2014 to 2026. A te
 ### 14. Annoying minigames and sickness
 
 - **What:** the bird-flapping minigame on a tiny screen; hard space ship steering; dizziness from the camera.
-- **How often:** about 14 of 1,085 for the minigame, about 14 for motion sickness.
+- **How often:** 17 of 1,085 for the minigame, 11 for sickness or a headache from playing; 7 of 994 good reviews warn of sickness too (word search in several languages, hits read).
 - **Why:** a precision test inside a toy feels unfair, and a restless camera makes some people ill.
 - **Quotes:** "The hitbox on the character is the size of a football field" (2024, on the bird minigame) / "you'll get sick if you play it for too long" (2017)
 - **For a new game:** no precision tests inside a toy; a comfort option for camera speed and blur.

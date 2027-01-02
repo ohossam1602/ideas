@@ -1,0 +1,220 @@
+=== 00-overview.md
+line 3
+  - ... the console versions and the 2024 "Remastered" version are described by their differences. The sequel (Goat Simulator 3, 2022) is a different game and only appears in `10-similar-...
+  + ... the console versions and the 2024 "Remastered" version are described by their differences (`02-content.md`, section "Versions and how they differ"). The sequel (Goat Simulator 3, 2022) is a different game and only appears in `10-similar-...
+=== 01-gameplay.md
+line 112
+  - | Goat City Bay | Four turtle fighters in the sewer; dancing homeless people in the alley; a woman who defends her barbecue on the beach |
+  + | Goat City Bay | Four turtle fighters in the sewer (on consoles people in green tracksuits with coloured headbands); on phones a "Slender Goat" in the cemetery; dancing homeless people in the alley; a woman who defends her barbecue on the beach |
+line 114
+  - ...ater red "ghost" versions that take many hits. Also half-naked men who steal your weapon (**not for ours**: a scarecrow in patched rags who grabs it and hops away) |
+  + ...ater red "ghost" versions that take many hits. Also half-naked men who steal your weapon (on consoles one with a censored head; **not for ours**: a scarecrow in patched rags who grabs it and hops away) |
+line 123
+  - ... power: giraffe, ostrich, whale, penguin, shopping trolley, jetpack, tornado, black hole. There are 120 over all maps and versions: 119 on the wiki's list page and one more, "Swindler", in its menu; the tables are in `02-content.md`.
+  + ... power: giraffe, ostrich, whale, penguin, shopping trolley, jetpack, tornado, black hole. We can describe 120 over all maps and versions: the 119 on the wiki's list page and the one won from the boss of Waste of Space. Two more on phones, "French Goat" and the secret "Pumpkin Goat", are known only by name. The tables are in `02-content.md`.
+line 136
+  - ... may play "before the outbreak" (free roaming, start the plague by bleating at five people) or "after the outbreak".
+  + ... may play "before the outbreak" (free roaming, start the plague by bleating at five people; phones do not have this part) or "after the outbreak".
+line 152
+  - ...akers of PAYDAY 2. You steer **four animals** and change between them at any time with TAB: ibex (no power), flamingo (flies, takes over people it licks), dolphin in a wheelchair (...
+  + ...akers of PAYDAY 2. You steer **four animals** and change between them at any time with TAB (on phones one animal at a time): ibex (no power), flamingo (flies, takes over people it licks), dolphin in a wheelchair (...
+=== 02-content.md
+line 26
+  - | GoatZ before / after the outbreak | Free roaming, or survival with hunger |
+  + | GoatZ before / after the outbreak | Free roaming, or survival with hunger; phones have only the survival game |
+line 65
+  - | Weathers | Hat shop with six hats, paid with stacks of money you carry in on the tongue (`images/033-hat-shop.jpg`) |
+  + | Weathers | Hat shop with six hats; a seventh, a crown, lies in the Capra Restaurant & Bar or in the gallery (wiki). Paid with stacks of money you carry in on the tongue (`images/033-hat-shop.jpg`) |
+line 66
+  - | Sewer | Drain pipe at the harbour; four turtle fighters (`images/026-turtle-fighters-in-the-sewer.jpg`) |
+  + | Sewer | Drain pipe in the river beside the fairground, under the bridge; four turtle fighters (`images/026-turtle-fighters-in-the-sewer.jpg`), on consoles people in green tracksuits |
+line 153
+  + ## Versions and how they differ
+line 154
+  + Everything in this file describes the full PC game of 2014 unless a line says otherwise. The other versions are the same game with parts cut, changed or added. (Official wiki, pages "Mobile Version", "Console Version", "Old-Gen Console Version", "PC Version", "Goat Simulator: Remastered", "Low Gravity Testing Facility" and "Enemies", and the phone guide on player.one of December 2016; all saved on 2026-12-25.)
+line 155
+  + ### Which version has what
+line 156
+  + | Subject | PC (2014) | Consoles | Phones | Remastered (2024) |
+line 157
+  + |---|---|---|---|---|
+line 158
+  + | Maps | Two base maps and four theme maps | The same | The same, cut down; also GoatVille High and three event maps | All PC maps and GoatVille High |
+line 159
+  + | GoatZ | Free roaming before the outbreak, or survival | No difference named | Survival only | No difference named |
+line 160
+  + | PAYDAY crew | Change between four animals at any time | No difference named | One animal at a time | No difference named |
+line 161
+  + | Choosing forms | Before the map loads | During play (D-pad down); Xbox 360 and PS3 in the pause menu | During play | During play, from a menu that mixes forms |
+line 162
+  + | Pause | The world goes on | The world stops | Not found | Not found |
+line 163
+  + | Keys | Free to change | Fixed | A second touch layout can be chosen (free version 2.13) | Not found |
+line 164
+  + | Player-made content | Workshop and the makers' editor | None | None | None (Steam review P487 complains of it) |
+line 165
+  + | Adult jokes | Can be switched on or off | Always off | Always off | Not found |
+line 166
+  + | Graphics settings | Yes | Not listed by the wiki | Not listed by the wiki | Not found |
+line 167
+  + | Players on one screen | Up to 4 | 4, or 2 (see `00-overview.md`) | No shared screen named; the Apple Arcade version has daily score challenges against friends | See `00-overview.md` |
+line 168
+  + ### Phones: what is different on the maps
+line 169
+  + | Map | Difference |
+line 170
+  + |---|---|
+line 171
+  + | GoatVille | A train runs on a track between two tunnels. A lever sends it onto an unfinished track, where it crashes. No other version has it, though it can be seen on the map choice of Remastered |
+line 172
+  + | GoatVille | The Low Gravity hall stands elsewhere. Lick the black hole on the second floor of the building site, drag it to the green tube beside the track and drop it there: it becomes an opening, and you slide down a long bend into the hall |
+line 173
+  + | GoatVille | The building site has three floors instead of six, the start house one instead of two; the roof of the gas station cannot be destroyed. A school bus leads to GoatVille High |
+line 174
+  + | GoatVille, Goat City Bay | Fewer trophies (number not found), all cars blue, one model for all goats, other models for the people, who have fewer lines and only make sounds when they are hurt |
+line 175
+  + | Goat City Bay | A hostile "Slender Goat" in the cemetery; "You can't enter a house", says the wiki, without naming which |
+line 176
+  + | MMO | You cannot type in the chat; the giant mermaid outside the map is gone |
+line 177
+  + | GoatZ | No time before the outbreak, no elephant form (Fireman Goat) |
+line 178
+  + | PAYDAY | One animal at a time, a large part of the desert cut, no cows, no "Goatball", no prank "Space Cow", white instead of teal wheelchair parts |
+line 179
+  + | Waste of Space | No small map, other test chambers, a loading screen before the domes and the museum, which cannot be looked into from outside |
+line 180
+  + **Look:** textures, shading, dynamic shadows, bloom, motion blur, edge smoothing, particles and plants were all reduced so that the game runs fast enough.
+line 181
+  + **Only on phones:** Goat Bucks, daily challenges, mystery boxes (**not for ours**, see `03-progression-and-economy.md`), adventure zones, and the event maps Trick or Bleat, Winter or Whatever and Lover Fair. The wiki adds that in the free version a form won on an add-on map works on that map only.
+line 182
+  + **Forms phones lack:** Goast, Fireman, Censored, Half a Goat and Juvenile (wiki page of each), and those that only the PC has (see below).
+line 183
+  + **Other ways to forms on phones** (player.one, an iPhone version of December 2016; later versions may differ):
+line 184
+  + | Form | Way on the phone |
+line 185
+  + |---|---|
+line 186
+  + | Classy, Egg, Jet Pack, Spider | Open from the start |
+line 187
+  + | Ripped | 3 trophies of GoatVille |
+line 188
+  + | Tall | 5 trophies of GoatVille |
+line 189
+  + | Pitching Machine (on PC "Power Pitcher") | 6 trophies of GoatVille |
+line 190
+  + | Feather | 10 trophies of GoatVille |
+line 191
+  + | Anti-Gravity | Go through the Low Gravity hall by way of the black hole and come out at the far end |
+line 192
+  + | Rocket-Skate | 1 trophy of Goat City Bay |
+line 193
+  + | Giant (there "Whale Goat") | 3 trophies of Goat City Bay |
+line 194
+  + | Robot | 6 trophies of Goat City Bay |
+line 195
+  + | Hitchhiker | Lick the towel "42" beside a pool at the foot of the mountain |
+line 196
+  + | Space | Carry a part from the crashed UFO to the alien resurrection device in a garage |
+line 197
+  + ### Consoles
+line 198
+  + - The pause menu really stops the game. The buttons cannot be changed. Score and tasks stand nearer to the centre, because some televisions cut off the edge.
+line 199
+  + - The main menu shows one map that joins all maps and the trophy progress of each; you can zoom into one (`images/088-map-choice-as-an-island-switch.jpg`). Locked forms can be looked at before you have them. The view through the goat's eyes is gone.
+line 200
+  + - **Forms that cannot be had:** Builder, Spider (the wiki calls it "Uncle Goat" here), I Am Bread, I Am Toaster, I Am Baguette; by two other wiki pages also Fake Goat and Balloon Goat. Inventory works only in the MMO map, Goat Zero only in GoatZ.
+line 201
+  + - In the sewer of Goat City Bay people in green tracksuits with coloured headbands stand in for the four turtles, with the same voices and behaviour. Flowers replace the mushrooms. "Boulder of Death" is only "Boulder", "Michael Bay" is "Bayhem". The weapon thief of GoatZ has a censored head.
+line 202
+  + - **17 achievements cannot be had:** Cardio kills your gains, Columbian Sugar Lord, Don't Panic, FINALLY, Flip-Kick, GoatBuilt, Goatta catch 'em all!, Here's Johnny!, I can't believe that worked, Maximum MLG Big Plays, Neckbeard, Powerhoof SMASH, Stand by for Goatfall, SteamWorld Goat, The mage's favourite, The Savage, and Involuntary QA, because the console game cannot be crashed on purpose.
+line 203
+  + - Adult jokes are always off, for the sake of the ESRB rating T.
+line 204
+  + - Xbox One has its own light: sunrise in GoatVille, a greenish tone in Goat City Bay. Until June 2020 viewers of a stream could drop objects into the game through the service Mixer.
+line 205
+  + ### Only on PC, and Remastered
+line 206
+  + - **Only on PC:** the Workshop and the makers' editor, free keys, graphics settings, the switch for adult jokes, and the forms Builder, Spider by the blue crystal ("Uncle Goat"), I Am Bread, I Am Toaster and I Am Baguette. The wiki's PC page also lists Burger Goat; its console page does not say that it is missing there.
+line 207
+  + - **Remastered:** new textures, new light and new plants, every add-on and the school map in one purchase, forms mixed and changed during play, general repairs ("they mainly fixed the boring ones", says the wiki). It has 42 achievements instead of 127 (Steam). Differences in place and light: `04-art-and-look.md`.
+line 208
+  + **For a new game:** phones got smaller maps, fewer floors and loading screens, yet also the train, which no other version has. So plan each place so that it still works with half its floors and fewer things. Keep choosing forms during play, a real pause and looking at locked forms in every version from the start (our own conclusion).
+line 326
+  - ...wording is a crude pun, **not for ours**: score with the mascot costume), Rolling Stoned (enter the camper van; drug pun, **not for ours**: a mattress seller's van that makes you drowsy).
+  + ...wording is a crude pun, **not for ours**: score with the mascot costume), Rolling Stoned (ring the school bell and enter the camper van that arrives, where a history lesson waits; drug pun, **not for ours**: a mattress seller's van that makes you drowsy).
+line 328
+  - ## 4. Goat forms: all 120
+  + ## 4. Goat forms: 120 described, two more known by name
+line 329
+  + The two known only by name are "French Goat" (Valentine update of 2017) and the secret "Pumpkin Goat", both on phones. What they do and how to get them: not found (the wiki's pages on the phone versions and on Waste of Space only list the names).
+line 364
+  - | Repulsive | A stink cloud pushes everybody back | Lick the drain pipe in the sewer |
+  + | Repulsive | A stink cloud pushes everybody back | Go into the drain pipe in the river beside the fairground; it leads to the sewer |
+line 368
+  - ... tongue shoots where you look and pulls you there | Lick the blue crystal in the workshop |
+  + ... tongue shoots where you look and pulls you there | Lick the blue crystal in the workshop (the wiki's form list says "Spider Goat", its menu and console page "Uncle Goat"; not on consoles; on phones open from the start) |
+line 370
+  - ...aces blocks of grass, stone or wood | Find three blocks (skate ramp, cemetery, fairground) |
+  + ...aces blocks of grass, stone or wood | Find three blocks (skate ramp, cemetery, fairground); PC only |
+line 384
+  - | Goast | A cartoon ghost that licks with an eyeball | Start |
+  + | Goast | A cartoon ghost that licks with an eyeball | Start (not on phones) |
+line 392
+  - | Jouster | Horse and lance | Headbutt the galloping horse in the lists |
+  + | Jouster | Horse and lance | Headbutt the horse that now and then runs along the road at Goatwind Wall towards Mermaid's Tail |
+line 402
+  - Most have two ways: one while strolling before the outbreak, one in the survival game.
+  + Most have two ways: one while strolling before the outbreak, one in the survival game. Phones have only the survival game, so the ways of the four phone-only forms in the middle column must work there (our conclusion).
+line 453
+  - ...t way to the million (both guides) | Butt the boss in his lair after 100,000 dollars. The name stands in the wiki's menu, which has no page for it; that it belongs to this form is a guess from the boss's name, S. Windler |
+  + ...t way to the million (both guides) | Butt the boss in his lair after 100,000 dollars. The form is proven by both guides, its name is not: "Swindler" stands in the wiki's menu without a page, and the wiki's page on the phone versions lists it among the forms that only phones have. That it is this form is a guess from the boss's name, S. Windler |
+line 455
+  - | Half a Goat | Only the front half | By chance when using the transporter |
+  + | Half a Goat | Only the front half | By chance when using the transporter (not on phones) |
+line 458
+  - | Juvenile | Sprays paint on walls | Drop a guard into the empty cell |
+  + | Juvenile | Sprays paint on walls | Drop a guard into the empty cell of the slammer (wiki; "cannot be unlocked" on phones). The Russian guide names another way: bring an escaped prisoner back from the beach to his cell |
+line 474
+  - | Hex Goat | Turns people into animals | **Not for ours** (magic); a costume cannon would do |
+  + | Hex Goat | Turns people at random into goats, sheep or mermaids, who then stay limp | Butt or run into the two magicians behind the school. **Not for ours** (magic); a costume cannon would do |
+line 475
+  - | Stoned Goat | Powers not found | Quest "Rolling Stoned" with the camper van (guess from the names and one App Store comment). **Not for ours** (drugs); a sleepy goat that nods off in mid-run would do |
+  + | Stoned Goat | Powers not found | Quest "Rolling Stoned": ring the school bell, then sit through a history lesson in the "homeschooling" camper bus that arrives. **Not for ours** (drugs); a sleepy goat that nods off in mid-run would do |
+line 512
+  - | Survival | Three household items (names not found) | Barrel + bin; bin + garden wheel; door sign + plank |
+  + | Survival | Three household items (names not found) | Barrel + bin; bin + pinwheel on a spike; door sign + plank |
+line 528
+  - | Four turtles with cloths | Sewer | Beat you |
+  + | Four turtles with cloths (consoles: people in green tracksuits with coloured headbands) | Sewer | Beat you |
+line 529
+  + | "Slender Goat" (phones only) | Cemetery of Goat City Bay | Attacks whoever enters |
+line 533
+  - ...only be stopped with the Heartbreaker, by drowning or by swallowing them (official wiki). The half-naked thief is **not for ours**: a scarecrow in patched rags who grabs the weapon...
+  + ...only be stopped with the Heartbreaker, by drowning or by swallowing them (official wiki). On consoles the thief has a censored head instead. The half-naked thief is **not for ours**: a scarecrow in patched rags who grabs the weapon...
+line 723
+  + - What the phone forms "French Goat" and "Pumpkin Goat" do and how to get them; how many trophies the phone maps have.
+=== 05-story-and-characters.md
+line 58
+  - | Four turtle fighters | Sewer | Parody of a cartoon team (`images/026-turtle-fighters-in-the-sewer.jpg`; do not copy) |
+  + | Four turtle fighters | Sewer | Parody of a cartoon team; on consoles people in green tracksuits take their place (`images/026-turtle-fighters-in-the-sewer.jpg`; do not copy) |
+line 87
+  - ...lephants, later red "ghost" versions), half-naked men in boots and hat who steal weapons (**not for ours**: a scarecrow in patched rags), a governor who, once infected, turns into ...
+  + ...lephants, later red "ghost" versions), half-naked men in boots and hat who steal weapons (on consoles a man with a censored head; **not for ours**: a scarecrow in patched rags), a governor who, once infected, turns into ...
+=== 08-what-players-liked.md
+line 95
+  + (More frequent than points 10 and 11; it keeps its place so that the numbers used in the other files stay the same.)
+line 98
+  - - **How often:** about 42 of 994 (4 %).
+  + - **How often:** 63 of 994 (6 %) name the Workshop or player-made content as something good (77 good reviews with workshop, mod or the same words in other languages, every hit read; word list in `12-sources.md`).
+=== 09-what-players-disliked.md
+line 122
+  - - **How often:** 37 of 1,085 (3 %) call the look bad, old or unpleasant (all 72 bad reviews with a word for graphics or l...
+  + - **How often:** 38 of 1,085 (4 %) call the look bad, old or unpleasant (all 72 bad reviews with a word for graphics or l...
+=== 12-sources.md
+line 368
+  - | 09-15, look | graphic, grafik, gráfic, grafic, graphis, 画质, 画面, 建模, 贴图, график, textur, текстур, グラフィック, 그래픽, visual, ugly, görsel, looks bad / ugly / old / outdated / dated; bad reviews only | 72 | 37: N26, 72, 149, 157, 199, 216, 240, 241, 286, 323, 433, 485, 525, 555, 558, 567, 589, 625, 636, 648, 660, 661, 674, 686, 703, 801, 805, 852, 923, 930, 1003, 1009, 1015, 1018, 1061, 1063, 1077 |
+  + | 08-12, Workshop | workshop, work shop, mod / mods / modded / modding / mody / modlar and the like as whole words, modificable, мод with its endings, мастерск, воркшоп, 工坊, 模组, 模組, モッド, ワークショップ, 모드, 창작마당, warsztat, atölye, community map / content, player made, custom map; good reviews only | 77 | 63: P13, 24, 29, 37, 39, 42, 57, 62, 66, 85, 92, 99, 101, 105, 106, 107, 108, 111, 123, 135, 142, 150, 169, 183, 189, 190, 229, 234, 236, 276, 290, 325, 346, 389, 392, 397, 401, 403, 419, 438, 440, 446, 473, 478, 481, 487, 534, 555, 656, 723, 731, 739, 743, 756, 778, 784, 786, 820, 826, 930, 955, 964, 986. Left out: Garry's Mod, "mode" in Turkish and Italian, doubts or neutral remarks (P30, 268, 626, 798) |
+line 369
+  + | 09-15, look | graphic, grafik, gráfic, grafic, graphis, 画质, 画面, 建模, 贴图, график, textur, текстур, グラフィック, 그래픽, visual, ugly, görsel, looks bad / ugly / old / outdated / dated; bad reviews only | 72 | 38: N26, 72, 149, 157, 199, 216, 240, 241, 286, 323, 433, 485, 525, 555, 558, 567, 589, 625, 636, 648, 660, 661, 674, 686, 703, 801, 805, 852, 923, 930, 978, 1003, 1009, 1015, 1018, 1061, 1063, 1077 |
+91 places changed since the copy of 02.01. 00:27

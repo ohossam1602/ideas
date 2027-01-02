@@ -160,8 +160,8 @@ Everything in this file describes the full PC game of 2014 unless a line says ot
 | Subject | PC (2014) | Consoles | Phones | Remastered (2024) |
 |---|---|---|---|---|
 | Maps | Two base maps and four theme maps | The same | The same, cut down; also GoatVille High and three event maps | All PC maps and GoatVille High |
-| GoatZ | Free roaming before the outbreak, or survival | No difference named | Survival only | No difference named |
-| PAYDAY crew | Change between four animals at any time | No difference named | One animal at a time | No difference named |
+| GoatZ | Free roaming before the outbreak, or survival | No difference in the rules named | Survival only | No difference in the rules named |
+| PAYDAY crew | Change between four animals at any time | No difference in the rules named | One animal at a time | No difference in the rules named |
 | Choosing forms | Before the map loads | During play (D-pad down); Xbox 360 and PS3 in the pause menu | During play | During play, from a menu that mixes forms |
 | Pause | The world goes on | The world stops | Not found | Not found |
 | Keys | Free to change | Fixed | A second touch layout can be chosen (free version 2.13) | Not found |
@@ -186,7 +186,7 @@ Everything in this file describes the full PC game of 2014 unless a line says ot
 
 **Look:** textures, shading, dynamic shadows, bloom, motion blur, edge smoothing, particles and plants were all reduced so that the game runs fast enough.
 
-**Only on phones:** Goat Bucks, daily challenges, mystery boxes (**not for ours**, see `03-progression-and-economy.md`), adventure zones, and the event maps Trick or Bleat, Winter or Whatever and Lover Fair. The wiki adds that in the free version a form won on an add-on map works on that map only.
+**Only on phones:** Goat Bucks, daily challenges, mystery boxes (**not for ours**, see `03-progression-and-economy.md`), adventure zones, and the event maps Trick or Bleat, Winter or Whatever and Lover Fair. The wiki adds that in the free version a form won on an add-on map works on that map only; its page on the Clown Goat says that most phone forms can be used on every map, so this may differ between the phone versions.
 
 **Forms phones lack:** Goast, Fireman, Censored, Half a Goat and Juvenile (wiki page of each), and those that only the PC has (see below).
 
@@ -338,7 +338,7 @@ A form (the game says "mutator") changes looks, body or power. On PC you tick an
 | Blue Streak | White goat with white eyes; turns into a spinning blue ball and dashes | Start |
 | Italian Dinosaur Goat | Swallows what you lick; a melon drops behind and explodes | Start |
 | Double Jump | A second jump in the air | Start |
-| Virtual reality goat | Cardboard box as glasses; picture is bent, points count double | Start |
+| Virtual reality goat | Cardboard box as glasses; picture is bent, points count double. Came out on PlayStation in August 2015; the wiki calls it a form of the consoles only, a Steam guide lists it too, so whether the old PC game has it is open | Start |
 | Egg Goat | An egg on chicken legs, no power | Start (phones, Remastered) |
 | Tall Goat | Giraffe | 5 trophies |
 | Feather Goat | Ostrich; jumps higher, falls slower, runs faster | 10 trophies |
@@ -399,7 +399,7 @@ A form (the game says "mutator") changes looks, body or power. On PC you tick an
 | Scandinavian | Straw goat that sets things on fire | Burning hut in the winter version; Remastered all year |
 
 ### GoatZ (15)
-Most have two ways: one while strolling before the outbreak, one in the survival game. Phones have only the survival game, so the ways of the four phone-only forms in the middle column must work there (our conclusion).
+Most have two ways: one while strolling before the outbreak, one in the survival game. Phones have only the survival game, and the tunnels of the map lead to the Halloween map Trick or Bleat. So the four phone-only forms in the middle column must be won in one of these two (our conclusion; the wiki puts the TV set at "Mysteria Lane" and the witch's cauldron beside a "haunted mansion", without naming the map).
 
 | Form | What it is and does | Before the outbreak | Survival |
 |---|---|---|---|

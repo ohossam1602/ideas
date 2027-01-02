@@ -307,3 +307,5 @@ Base/High extras: I Am Toaster (PC; quest The Eucharist = piece of bread on the 
 - The name "Swindler" for the form that calls up crates of money is a guess from the wiki's menu and the boss's name; the wiki's phone page even lists "Swindler Goat" among the forms only phones have, so the name may belong to another form.
 - Second repair (2027-01-02, no web search): not found in the saved material are what the phone forms "French Goat" and "Pumpkin Goat" do and how to get them, how many trophies the phone maps have, and whether Remastered pauses, lets keys be changed or has the switch for adult jokes. The phone ways to forms in 02 come from a guide of December 2016 and may have changed.
 - The wiki says the Switch version has no split screen; the Nintendo page and pictures show it. 00 follows Nintendo.
+
+Final state 2027-01-02: third check (checks/059-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.
