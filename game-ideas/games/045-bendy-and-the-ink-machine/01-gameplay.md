@@ -84,7 +84,7 @@ Health and damage are points; Henry has 6. The number of axe hits follows from d
 | Searcher Boss | 60 | 4 | Very slow, two hits kill | Only in a secret fight |
 | Piper | 6, later 3 and 2 | 1 to 3 | Walks a short route, runs at you when he sees you, wrench swing | Hit after his swing |
 | Fisher | 5, later 2 and 3 | 3 | Slowest of the gang | Keep distance |
-| Striker | 2 to 4 | 1 to 3 | Fastest, small and low | Hit downwards |
+| Striker | 2 to 4 | 1 to 3 | Fastest of the three; punches from a distance with his long mechanical arm (wiki) | When all three come together, beat him before the Piper (wiki, "Piper"); in chapter 4 you have no weapon against the gang: run, or lure them away with cans |
 | The Projectionist | 22, in chapter 4: 5 | 3 | Wanders a dark maze in knee-deep ink; you see his light cone and hear his roar. He runs to the place where a heart was just taken | Stay out of the cone, move behind him; can be killed for an achievement |
 | Lost One | 4 | 1 to 2 | Peaceful in chapter 4; attacks in groups in chapter 5 | With two allies |
 | Giant hand | cannot be hurt | deadly | Rises from the river when the boat stops | Clear the paddle wheel fast, drive on |
@@ -95,7 +95,7 @@ Health and damage are points; Henry has 6. The number of axe hits follows from d
 
 **Safe spots that players found:** the barrels under the stairs on level 9, the oil drum in the harbour, the outer ring of the carousel hall. Standing there nothing can hit you (same guide). A new game should close such holes or turn them into a tactic.
 
-**Cardboard cutouts** are the cleverest "enemies". They do nothing at all, but they change place or lean round a corner while you look away. You can smash them; in chapter 2 they stand again when you come back.
+**Cardboard cutouts** are the cleverest "enemies". They do nothing at all, but they change place or lean round a corner while you look away. You can smash them; in chapter 2 some of them, those in front of a drawn ink sign, stand again as soon as you look away (TV Tropes).
 
 ## Friends
 

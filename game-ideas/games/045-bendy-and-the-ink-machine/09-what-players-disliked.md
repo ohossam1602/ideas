@@ -43,7 +43,7 @@
 ### 1. Lost saves, dead ends and crashes
 **What exactly:** Save slots empty after a restart; a chapter that will not open; parts of a task that never appear; saves made in a place from which there is no way out; "missing exe" after an update.
 **How often:** about 475 negative reviews, 43%; also about 110 of the positive ones.
-**Why it hurts:** The game is short and quiet; its value is the unbroken mood. Who has to walk through chapter 3 for the third time sees only the errands. There is no second save to go back to.
+**Why it hurts:** The game is short and quiet; its value is the unbroken mood. Who has to walk through chapter 3 for the third time sees only the errands. Each of the three slots keeps only one save, and the automatic saving writes over it (N371, N837), so there is no older one to go back to.
 **Voices:** "A glitch in Chapter 3 that softlocks the game, and then autosaves, making it a hardlock" (N275, 92 votes). "I am not replaying the same few hours of content for the FOURTH TIME" (N249, 41 votes). "The biggest source of tension/fear came from worrying about the game soft locking on me" (N581).
 
 | Known fault | Where | State |

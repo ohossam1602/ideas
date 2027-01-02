@@ -47,7 +47,7 @@ The makers knew only the beginning and the end when they started (question round
 |---|---|---|---|
 | Tapes | 32 short recordings | Each one shows a whole person and a crack in him | One player asks why everyone records himself (P980); half add nothing to the plot (VGChartz) |
 | Wall writing in ink | Short: "The creator lied to us" | Can be read while running past | |
-| Rooms | A lunch room with a dartboard, time clocks everywhere, a chart of ink used per week | Tells about working life without words | |
+| Rooms | A lunch room with a dartboard, time clocks for the staff, a chart of ink used per week | Tells about working life without words | |
 | Henry's short remarks | One line per new room | Calm, dry | So calm that he does not fit the horror (P348, P408) |
 | Cartoon posters | Titles of films that never existed | Fun, hints on secrets | |
 | Loudspeakers | Alice talks to you for a whole chapter | A person grows close and hated | Two articles in Player.One liken her to GLaDOS, the voice in Portal (30 Sep and 4 Oct 2017) |

@@ -409,6 +409,7 @@ SESSION 6 end (2026-12-25, about 11:00): advisor turn 2 used (no third). Mended:
 - Player.One: article 117823 is of 20 Jul 2017 (750,000 downloads), article 120559 of 4 Oct 2017; they were swapped in 12.
 
 ## Problems and blockers
+- **State at the end (2027-01-02): done.** Check 1: 12 gaps, check 2: 4 gaps, check 3: 2 gaps, all mended; check 4 (short, only the changed passages): PASS, 6 small rows put in. Checks and repairs worked from the saved pages, because no website opens from this computer. Open: whether the things in chapter 3 lie in fixed spots today (sources disagree); since when there are three save slots; the PC key for running; the phone's hit button; official sales; the shares of 35 hidden achievements; floor plans of chapters 3 to 5.
 - This computer can't open web pages, so these stay open: the PC key for running, the phone's button for hitting, official sales figures, floor plans of chapters 3 to 5, the Steam share of the 35 hidden achievements. WebSearch showed titles and addresses only (two searches used).
 - Chapter lengths are single players' words, not measurements. Counts in 09 points 12, 13 and 15 come from word searches whose hits were read; a review that says it in other words is missed.
 - The accusations about the treatment of staff (09-12) are only reported, never checked.
