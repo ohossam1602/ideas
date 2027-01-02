@@ -48,7 +48,7 @@ The names were counted with a word search in several scripts. Critics' figures a
 **Better.**
 - The world is alive without the player: guards ignore you until you attack. In *Bendy* nearly nothing happens unless you trigger it (our view).
 - Many ways to win a fight: traps, water and current, hacked machines, ammunition for each kind of enemy. *Bendy* has one swing.
-- The twist of its story also explains why the player obeys orders. In *Bendy* players run errands for Alice and ask why (N-numbers in 09-2).
+- The twist of its story also explains why the player obeys orders. In *Bendy* the errands for Alice have no such reason; one player sees no real need for them (P347, translated).
 - Dying without a price can be switched off since a patch. Critics had blamed exactly this: revival chambers let you "wear down enemies through sheer perseverance" (Wikipedia, on the reviews).
 
 **Worse.**
@@ -233,4 +233,4 @@ These gaps come from comparing the eleven games and our 2,191 reviews; they are 
 | 09-6 Slow walking | Outlast | Fast hero, faster hunter |
 | 09-7 Price of parts | The Dark Revival | All chapters on one day |
 | 09-10 No map, same corridors | Hello Neighbor | One house with many faces |
-| 09-14 Luck games | Cuphead | Skill only, with a mark at the end |
+| 09-13 Luck games | Cuphead | Skill only, with a mark at the end |

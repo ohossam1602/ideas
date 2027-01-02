@@ -29,8 +29,8 @@ Built on 08 (liked), 09 (disliked), 10 (similar games). "09-3" means point 3 of 
 | Camera tied to 50 updates a second; unwarned flashing | Smooth camera, soft-light switch | 09-8 |
 | One colour for pickups and walls | A second colour that means "take me" | 09-10 |
 | Puzzles that hang on a word | Picture and sound clues | 09-11 |
-| Finds forgotten when you quit | Save at pickup | 09-14 |
-| A toy shop button in the main menu | Nothing but the game | 09-15 |
+| Finds forgotten when you quit | Save at pickup | 09-13 |
+| A toy shop button in the main menu | Nothing but the game | 09-12 |
 | Ritual circles, worship, pork soup, tight dresses, cards (**not for ours**) | See file 04, last table | section 7 |
 
 ## Improvements
@@ -73,16 +73,16 @@ Built on 08 (liked), 09 (disliked), 10 (similar games). "09-3" means point 3 of 
 ### 11. Puzzles without words, text for every eye (answers 09-11)
 **Rule:** clues by picture, shape and sound; no lock depends on reading a word. Subtitles and tape text in three sizes with a dark backing. Native readers check each language before release. Signs that carry story are redrawn per language or subtitled when looked at.
 
-### 12. What you earn stays; nothing is dead (answers 09-12)
+### 12. What you earn stays; nothing is dead (answers 09-14)
 **Rule:** tools stay in the hero's satchel once earned; a story may break one, on screen. Every object answers from the first visit (a remark, a wobble, a locked sound), even if its task comes later. New task items never appear in places the player has already cleared without a sign.
 
-### 13. A comfort menu from day one (answers 09-13)
+### 13. A comfort menu from day one (answers 09-15)
 **Rule:** full key and pad remapping; field of view slider; two rule sets (point 3); thicker-outline and high-contrast options for colour-weak eyes; a journal with the current task and past hints; a counter for finds per area. All of it reachable from the pause menu.
 
-### 14. Fair skill games, finds that stick (answers 09-14)
+### 14. Fair skill games, finds that stick (answers 09-13)
 **Rule:** every booth has a free practice round, a low pass mark to go on and a high mark for honour. Finds are saved the moment they are picked up. No achievement needs one unbroken sitting, a real calendar month, or walking past every enemy unseen without a way to retry.
 
-### 15. Repair first, then sell (answers 09-15)
+### 15. Repair first, then sell (answers 09-12)
 **Rule:** an open list of known faults with dates; one programmer stays on repairs for a year after the last chapter (proposal); no shop or advert in the menus; new goods are announced after a patch, not instead of one.
 
 ### 16. A place that notices you in every chapter (answers 08-3)
@@ -143,7 +143,7 @@ Before each night the villain's plan hangs as six drawn panels: where he will go
 
 ### 4. Catch a sound
 Every noise appears as a drawn word (a creak, a clang) that hangs where it was made for a few seconds. Catch one in a jar and let it out somewhere else to draw the hunter there. He reads the words too, so running leaves a trail. Deaf players see every sound.
-**Nearest:** Mark of the Ninja shows the reach of a noise as a circle; a jam game called Onomatopoeia Squad uses comic sound words against foes. **Difference:** the words are things you collect, carry and place.
+**Nearest:** Mark of the Ninja shows the reach of a noise as a circle; a jam game called Onomatopoeia Squad uses comic sound words against foes (seen only in the summary of a web search, its page was not opened). **Difference:** the words are things you collect, carry and place.
 
 ### 5. The recording that answers back
 At certain points you record one of three short lines on a blank reel and leave it in an earlier room. The story runs in a circle: in the next round the person who made the reel beside yours has heard you, and waits, hands over a key, or hides it from you. The ending depends on what you said to whom.

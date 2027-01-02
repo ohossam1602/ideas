@@ -95,9 +95,9 @@ English only; all other languages have text. This table names the voice actors; 
 
 | Problem | Seen in |
 |---|---|
-| The music puzzle depends on words. In Chinese the bass fiddle was called "low violin" or simply "violin": players got stuck. Even in English one did not know that "bass" and "bass fiddle" are the same thing | N941, N214, P295, N1014 (all translated); N116 |
+| The music puzzle depends on words. In Chinese the bass fiddle was called "low violin" or simply "violin": players were misled or got stuck. Even in English one did not know that "bass" and "bass fiddle" are the same thing | N941, N214, P295, N1014 (all translated); N116 |
 | Nobody says that the projector must run while you play | N823 |
-| In Chinese so many letters were missing from the subtitles that the story was lost | N974, N510, P203 (translated) |
+| In Chinese so many letters were missing from the subtitles that hints and story were lost | N974, N510, P203 (translated) |
 | No captions for sounds such as the heartbeat; subtitles cannot be made larger | GameCritics, PCGamingWiki, N876 |
 | Tape text is hard to read on a Switch and even on a 42-inch television | Ani-Game, N876 |
 | Loud urgent music where nothing is urgent | N445 |

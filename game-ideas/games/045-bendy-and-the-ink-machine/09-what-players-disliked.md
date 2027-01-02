@@ -17,10 +17,10 @@
 | 9 | First chapter short and empty | about 35 | 3% |
 | 10 | All corridors look alike, no map | about 30 | 3% |
 | 11 | Broken translations, tiny text | about 30 | 3% |
-| 12 | Weapons taken back, dead switches | about 16 | 1% |
-| 13 | No change of keys, missing choices | about 12 | 1% |
-| 14 | Luck games and broken achievements | about 12 | 1% |
-| 15 | Feeling of being milked and forgotten | about 15 | 1% |
+| 12 | Feeling of being milked and forgotten | about 30 | 3% |
+| 13 | Luck games and broken achievements | about 25 | 2% |
+| 14 | Weapons taken back, dead switches | about 16 | 1% |
+| 15 | No change of keys, missing choices | about 16 | 1% |
 
 **How the complaints changed**
 
@@ -33,7 +33,8 @@
 | Dec 2021 to Jun 2023 (137) | 57% | 31% | 11% | 13% | |
 | Jul 2023 to Jul 2024 (166) | 58% | 20% | 12% | 13% | Peak of broken saves, just before the repair of Oct 2024 |
 | Jul 2024 to Dec 2025 (146) | 45% | 19% | 12% | 8% | |
-| Dec 2025 to Nov 2026 (151) | 31% | 38% | 10% | 9% | Camera stutter 11% |
+| Dec 2025 to 1 Nov 2026 (151) | 31% | 38% | 10% | 9% | Camera stutter 11% |
+| 1 Nov to 24 Dec 2026 (17, a small sample) | 24% (4) | 35% (6) | 35% (6) | 35% (6) | After version 2.1.0: short, slow, boring |
 
 **Reading it.** When the technical faults go down, the errands come up. Repair alone would not have made these players happy: the second layer of the problem is the content of the middle part.
 
@@ -48,14 +49,14 @@
 | Known fault | Where | State |
 |---|---|---|
 | Pausing in a hiding box, then an automatic save | Chapter 3 | Named 2019; repairs 2024 and 2026 |
-| Only four of five hearts exist after loading, or five counted and nothing happens | Chapter 3 | Still named shortly before version 2.1.0 (N1045, N1058) |
-| Boris or the lift stuck at the end | Chapter 3 | Repaired Oct 2024, still named later (N897, and on a Steam Deck in 2026, N1027) |
+| Only four of five hearts exist after loading, or five counted and nothing happens | Chapter 3 | From 2019 (N258, translated) over 2023 (N664) and 2024 (N867) to shortly before version 2.1.0 (N1058) |
+| Boris or the lift stuck, after loading or at the end | Chapter 3 | Repaired Oct 2024, still named later (N897; on a Steam Deck in 2026, N1027) |
 | Black screen at the start | Chapter 5 | Opening can be skipped since Oct 2024 |
 | Time clock room, both doors locked after loading | Chapter 5 | N386, N675, N678, N702 |
-| Killed by the last thrown cart of the brute: no return | Chapter 4 | N895, N900 |
+| Killed by the last thrown cart of the brute: no return | Chapter 4 | N895; N900, translated; N914 |
 | Sammy pushes the player through the wall | Chapter 5 | Repaired Aug 2026 |
 | Weak plank does not break | Chapter 5 | Workaround Oct 2024 |
-| Keys do not appear in any bin | Chapter 2 | Named again and again |
+| Keys do not appear in any bin | Chapter 2 | Named once in our sample (N674, 2023) |
 
 The wiki lists 67 bugs. **For a new game:** three rolling saves; a save only in checked, open places; every quest thing can appear again if it is missing; a tester must break the game by quitting at every single step.
 
@@ -79,7 +80,7 @@ The wiki lists 67 bugs. **For a new game:** three rolling saves; a save only in 
 **What exactly:** One button, no block, no dodge; the ring must lie exactly on the body; enemies hit from farther away; standing too close, your swing goes through them; presses are lost after a swing.
 **How often:** about 107, 10%.
 **Why it hurts:** You do everything right and lose health all the same.
-**Voices:** "I'm out of range for hitting enemies but they have the range of 5 miles" (N211). "Holding S and clicking on the goop monsters till they die" (N926). Fifty or more ink people in the harbour, "the horror is the terrible combat mechanics" (N442).
+**Voices:** "I'm out of range for hitting enemies but they have the range of 5 miles" (N211). "Holding S and clicking on the goop monsters till they die" (N926). On the harbour, where one counts about 50 (N386) and another 100 ink people: "The horror is the terrible combat mechanics" (N442).
 **Changes:** longer reach (2024, 2026), shorter harbour fight (2024), hold to attack (2026).
 **For a new game:** Either no fighting at all or a good one: clear reach, a step aside, a reaction to every hit, three enemy types that need three answers.
 
@@ -115,45 +116,53 @@ The wiki lists 67 bugs. **For a new game:** three rolling saves; a save only in 
 ### 9. The first chapter is short and empty
 **What exactly:** 15 to 30 minutes, six things to collect, one shock.
 **How often:** about 35, nearly all from 2017.
+**Why it hurts:** The free part is all that people have to judge the rest by, and it shows none of the rest. "This first free chapter has to really hook the player" (N28); "too short to get an idea of what the game is about" (N20); "no interesting mechanics or gameplay elements introduced" (N3, 20 votes).
 **Voices:** "If I bought a book and the first chapter was three sentences long ... I would not buy that book" (N28).
 **For a new game:** A free part must contain one full circle: riddle, fear, victory, question.
 
 ### 10. All corridors look alike, and there is no map
 **What exactly:** Same planks, same brown, same lamps on every floor; things to find shine yellow in a yellow world.
 **How often:** about 30, 3%. A critic ran in circles for about 40 minutes (Impulse Gamer).
+**Why it hurts:** The eye has nothing to steer by: "it doesn't exactly help navigation when every room is the same washed out sepia" (N2, 110 votes). Without a map the walks grow longer, and they are slow already (N1097). And being lost takes away the fear: "each time you get lost and have to back track you lower your gaurd a bit more" (N28).
 **Voices:** "That style is applied to every area in the game it makes every room look the same" (N312). "Trying to find yellow things in yellow environment" (N969). "3D pixel hunter" (N917).
 **For a new game:** One strange landmark for each hall, one own shape of door for each district, one second colour that only means "take me", and a map drawn by the hero.
 
 ### 11. Broken translations, tiny text
 **What exactly:** Missing letters, mixed fonts, wrong names; tape text too small.
 **How often:** about 30, 3%, mostly Chinese, Russian, Japanese, Spanish.
+**Why it hurts:** Tasks and story are told in words. With a wrong word or missing letters an easy game becomes a closed door: from chapter 3 on key hints were missing (P203, translated), and one player did not understand the story at all, because about 70% of the subtitles had gaps (N974, translated).
 **Voices:** A Chinese player tried every instrument, because none was a "low violin" (N941, translated). The text of the tapes "cannot be read at all" (N876, translated).
 **State:** all languages reviewed and fonts unified in version 2.1.0.
 **For a new game:** Puzzles by picture and sound, native readers for each language, three text sizes.
 
-### 12. Weapons taken back, switches that are dead
+### 12. The feeling of being milked and forgotten
+**What exactly:** Toys, shirts, books, a film and a sequel were sold or announced while known faults stayed in the game for six years (October 2018 to October 2024); until then a toy shop button stood in the main menu. Three reviews speak of bad treatment of the staff (N506, N532, N792), one of them also of lay-offs (N532). TV Tropes reports accusations of this kind by former employees; we have not checked them.
+**How often:** about 30, 3%, spread over all years (own word search, every hit read: about half speak of goods and money, the other half of a studio that no longer cares).
+**Why it hurts:** People see where the work goes. "More time should have been spent fixing the bugs than gouging the brand for merchandising" (N633). "This bug is known by the developers yet they continue to ignore it and work on sequels instead" (N828). A story about a boss who uses up his staff makes it worse: one Brazilian fan finds the creator like his own Joey Drew (P559, 23 votes, translated).
+**Voices:** "This game was made to sell shirts in Hot Topic" (N364, 12 votes). "In the year 2024 I get the same bugs that I see people reporting in 2017" (N724, 30 votes). "I don't want to support this company or series any further" (N792, on the staff).
+**The other side:** after the repair of October 2024 a player with a long list of faults added "Props to the devs for actually going back!" (N302).
+**For a new game:** First repair, then sell; an open list of known faults with dates.
+
+### 13. Luck games and broken achievements
+**What exactly:** Target shooting and bottle throwing in chapter 4; collected things forgotten after quitting; achievements that do not count; one only in October; one that demands a walk past all enemies unseen.
+**How often:** about 25 negative, 2% (own word search, hits read: 9 on the booths, the rest on achievements and finds), and about ten positive reviews.
+**Why it hurts:** The booths stand in the way of the story, and losing is not one's own fault. "I cant even complete chapter four because of the ball throwing minigame" (N743). In the shooting booth the mouse turns far too fast (N650, translated), its setting resets itself (N586), and an old PC shows too few pictures a second to hit anything (N112, 13 votes). Collectors lose hours of search by one reload: "Enjoy collecting the soup again on your next run of that chapter" (N1093).
+**Voices:** "Anything tied to collectibles have to be done in one sitting" (N1074, 15 votes). "I got stuck for almost an hour there" (N315, 14 votes, on the shooting booth).
+**For a new game:** Skill games with a practice round and a mild pass mark; finds are saved at once.
+
+### 14. Weapons taken back, switches that are dead
 **What exactly:** Every tool is taken away after its scene, even the secret gun. Things you see do nothing until some other event has happened, so you search a room twice.
 **How often:** about 16.
+**Why it hurts:** A tool that is lent for one scene leaves nothing to grow with: "no weapon swapping, no strategy around different approaches to enemies" (N969). And a thing that is dead today and alive tomorrow makes looking around worthless: one Chinese player felt that the whole search had been done for nothing (N510, translated).
 **Voices:** "Either give me a weapon or don't. I hated the back and forth" (N444, 17 votes). "Objects that you need also spawn in places you have already been multiple times because a trigger happened later" (N498, 20 votes).
 **For a new game:** What the player earns he keeps; and every dead thing gives an answer.
 
-### 13. No change of keys, missing choices
+### 15. No change of keys, missing choices
 **What exactly:** Fixed keys, no difficulty, no field of view, no help for colour-blind players, no journal, no counter.
-**How often:** about 12 name keys or controls as their main reason.
+**How often:** about 16 name one of these (own word search, hits read), most of them the keys.
+**Why it hurts:** It shuts people out before the game begins. With a French keyboard the keys lie in the wrong places: one player asked for the money back (N160, translated), another calls it dead for such a keyboard (N959, 10 votes, translated). A colour-blind player gave it back because the things to find could hardly be seen (N755).
 **Voices:** "I was really enjoying this game, despite the fact the controls can't be remapped" (N419, 34 votes).
 **For a new game:** Basic duties, cheap if planned from the first day.
-
-### 14. Luck games and broken achievements
-**What exactly:** Target shooting and bottle throwing in chapter 4; collected things forgotten after quitting; one achievement only in October; one that demands a walk past all enemies unseen.
-**How often:** about 12 negative, about as many positive reviews.
-**Voices:** "Anything tied to collectibles have to be done in one sitting" (N1074, 15 votes).
-**For a new game:** Skill games with a practice round and a mild pass mark; finds are saved at once.
-
-### 15. The feeling of being milked and forgotten
-**What exactly:** Toy shop in the main menu, new films, books and games announced while the old game stayed broken for six years; reports about how staff was treated.
-**How often:** about 15, spread over all years (counted less exactly than the others).
-**Voices:** "This game was made to sell shirts in Hot Topic" (N364, 12 votes). "In the year 2024 I get the same bugs that I see people reporting in 2017" (N724, 30 votes).
-**For a new game:** First repair, then sell; an open list of known faults with dates.
 
 ## Boredom: where people say it begins
 
@@ -168,7 +177,7 @@ The wiki lists 67 bugs. **For a new game:** three rolling saves; a save only in 
 
 1. A lost or blocked save (by far the most named).
 2. The errands of chapter 3.
-3. Getting lost at the keys or the music in chapter 2; the achievements show the biggest loss there (03).
+3. The music puzzle of chapter 2: 15 reviews tell of trouble with it, one of them never got past it (P901, translated), one turned the game off there (N506); see 01, "Puzzles". The achievements show a great loss somewhere between the end of chapter 1 and the solved puzzle, but not why (03).
 4. Sickness and headache.
 5. "I recommend just watching a let's play" (N377; also N81, N439, N454, N1059): the story can be had without playing.
 
@@ -182,9 +191,10 @@ A map; a notebook; a faster run; a dodge; a lamp of one's own; more scenes with 
 |---|---|
 | Oct 2017, Neighbor and Halloween event | "A terrible halloween "skin" ruined it for me" (N78), said by somebody who saw the game for the first time that week |
 | Oct 2018, one game instead of chapters | Shut-out, missing exe, lost saves |
-| 2018 console version | Simpler light and effects also on PC, say some (N80, N418) |
-| Apr 2018 | Chairs and barrels can no longer be pushed |
-| Oct 2024 | No more Mac and Linux |
+| Autumn 2017, versions with chapter 3 | Made lighter for weak PCs and consoles: turning in steps of 30 a second, less ink (N80, Nov 2017) |
+| Apr 2018, rebuilt graphics | Runs much worse on some PCs (N240, on Linux). Chairs and barrels can no longer be pushed (wiki; no complaint about it found) |
+| All updates | "The updates changed too much" (N418) |
+| Oct 2024 | No more Mac and Linux (Steam news; no complaint about it in our sample) |
 | 2026 | New stutter on some PCs (P1050) |
 
 ## What the press disliked (kept apart from the players)

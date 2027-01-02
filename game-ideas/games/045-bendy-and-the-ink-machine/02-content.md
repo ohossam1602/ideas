@@ -216,7 +216,7 @@ Doors, levers, valves, lift, projector, time clock (saves), Little Miracle Stati
 | 2 | The Projectionist | Norman Polk | Sammy starts the projector and runs down to the studio: the hint for the puzzle |
 | 2 | New Voice Actress | Susie Campbell | Happy to be the voice of Alice |
 | 2 | Lost Keys | Wally | Keys fell into a waste bin |
-| 2 | My Favorite Song | Sammy | Order of the instruments |
+| 2 | My Favorite Song | Sammy | Order of the four notes, drawn anew in each game |
 | 2 | Nose Closed | Jack Fain, song writer | Writes his texts in the quiet, stinking sewer |
 | 3 | Crooked Smiles | Shawn Flynn, toy maker | Painted dolls with crooked smiles; Alice toys do not sell |
 | 3 | Everything Is Coming Apart | Susie | Her part was given to Allison without a word |

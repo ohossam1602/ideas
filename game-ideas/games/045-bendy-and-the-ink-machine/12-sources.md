@@ -17,7 +17,8 @@ All pages read on 2026-12-25. Pages were fetched with the shared tool, one reque
 |---|---|
 | https://steamcommunity.com/stats/622650/achievements | global achievement percentages |
 | https://joeydrewstudios.com/batim | official page: stores and platforms |
-| https://store.steampowered.com/app/3966680/ | soundtrack add-on |
+| https://store.steampowered.com/app/3966680/ | soundtrack add-on: tracks, date, share of positive reviews (this copy showed prices of the PC's own region) |
+| https://store.steampowered.com/app/3966680/?cc=us | the same page of the US shop: USD 5.99, on sale 2.99 |
 
 ## Official community wiki (bendy.wiki.gg)
 
@@ -46,6 +47,7 @@ All pages read on 2026-12-25. Pages were fetched with the shared tool, one reque
 | https://bendy.wiki.gg/wiki/List_of_interactables_(Bendy_and_the_Ink_Machine) | usable objects |
 | https://bendy.wiki.gg/wiki/List_of_locations_(Bendy_and_the_Ink_Machine) | room lists of all chapters |
 | https://bendy.wiki.gg/wiki/List_of_audio_logs_(Bendy_and_the_Ink_Machine) | audio logs with speakers and places; the normal-map remark of theMeatly |
+| https://bendy.wiki.gg/wiki/My_Favorite_Song | the tape of the music puzzle: four lines drawn from five instruments, second lines for a repeated one |
 | https://bendy.wiki.gg/wiki/List_of_Easter_eggs_(Bendy_and_the_Ink_Machine) | secrets, radios, developer rooms |
 | https://bendy.wiki.gg/wiki/List_of_memos_(Bendy_and_the_Ink_Machine) | letters |
 | https://bendy.wiki.gg/wiki/Category:Minigames_in_Bendy_and_the_Ink_Machine | list of minigames |
@@ -215,6 +217,7 @@ All pages read on 2026-12-25. Pages were fetched with the shared tool, one reque
 
 | Address | What came from it |
 |---|---|
+| https://steamspy.com/app/238320 | SteamSpy's table of similar games under Outlast: 1,000,000 to 2,000,000 owners of Bendy and the Ink Machine on Steam, an estimate (page saved for another manual of this collection, 2026-12-25; the same figure stands on https://steamspy.com/app/250620) |
 | https://steamcommunity.com/app/622650/guides/?browsefilter=toprated | list of player guides |
 | https://steamcommunity.com/sharedfiles/filedetails/?id=1896583376 | player guide to the achievements (save folder, soup places, challenge rules) |
 | https://steamcommunity.com/sharedfiles/filedetails/?id=3808857145 | a collectible map guide: map pictures only, Steam marks it removed; no layout text, nothing used |
@@ -247,7 +250,8 @@ All pages read on 2026-12-25. Pages were fetched with the shared tool, one reque
 | https://store.steampowered.com/app/238320/ | Steam page of a similar game: maker, date, review share |
 | https://store.steampowered.com/app/747660/ | Steam page of a similar game: maker, date, review share |
 | https://store.steampowered.com/app/521890/ | Steam page of a similar game: maker, date, review share |
-| https://store.steampowered.com/app/1721470/ | Steam page of a similar game: maker, date, review share |
+| https://store.steampowered.com/app/1721470/ | Steam page of a similar game: maker, date, review share (this copy showed prices of the PC's own region) |
+| https://store.steampowered.com/app/1721470/?cc=us | the same page of the US shop: four paid chapters USD 64.96, on sale 37.76 |
 | https://store.steampowered.com/app/1574260/ | Steam page of a similar game: maker, date, review share |
 | https://en.wikipedia.org/wiki/Bendy_and_the_Dark_Revival | facts on a similar game (files 10, 11) |
 | https://en.wikipedia.org/wiki/BioShock | facts on a similar game (files 10, 11) |
@@ -313,6 +317,7 @@ https://bendy.wiki.gg/wiki/Version_1.4.0.0_(Bendy_and_the_Ink_Machine), https://
 
 ## Notes on method
 
-- Web search: the shared search budget ran out in the night of 25 December; the work then went on from known addresses. Four later searches: three checked the ideas in file 11 (their result pages, for example small games on itch.io, were seen only as search summaries, not opened), one that the small game Secrets of the Machine was free (the article it found was then read).
+- Web search: the shared search budget ran out in the night of 25 December; the work then went on from known addresses. Four later searches: three checked the ideas in file 11 (their result pages, for example small games on itch.io, were seen only as search summaries, not opened), one that the small game Secrets of the Machine was free (the article it found was then read). In the repair of January 2027 two more searches, titles and addresses only: the PC key list (nothing on this game) and copies sold.
+- Seen only as search result, page not opened: https://www.steampageanalyzer.com/games/622650 (a page on copies sold, by its title), https://datahumble.com/bendy-and-the-ink-machine-622650, https://games-stats.com/steam/game/bendy-and-the-ink-machinetm/, https://steamdb.info/app/622650 (estimates or statistics; no figure was visible, none used).
 - Archived copies (web.archive.org): five news posts of Joey Drew Studios whose live pages are gone, and one copy of the GameCritics review. The GameCritics page was later read live. Two pictures that came through the archive were not kept.
-- Not found anywhere we looked: sales figures of the game, average play time from a time-tracking site, the Steam share of 35 hidden achievements, floor plans of chapters 3 to 5 (only a removed Steam guide, 3808857145, shows collectible maps; its pictures were not taken).
+- Not found anywhere we looked: official sales figures of the game (a player's claim and an estimate stand in 03), the PC key for running, the phone's button for hitting, average play time from a time-tracking site (single players' times stand in 03), the Steam share of 35 hidden achievements, floor plans of chapters 3 to 5 (only a removed Steam guide, 3808857145, shows collectible maps; its pictures were not taken).

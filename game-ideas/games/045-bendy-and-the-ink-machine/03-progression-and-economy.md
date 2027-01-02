@@ -21,7 +21,7 @@ The hero never grows stronger. There is no money, no experience, no skill tree, 
 | Chapter 5, harbour | Tom's axe | Until the floor breaks |
 | After the credits | Museum "The Archives"; hidden writing readable in chapters 1 to 4 | For good |
 
-**What this does.** Every chapter can teach one tool in peace, and the designers always know what is in the player's hand. But players feel robbed: "Either give me a weapon or don't. I hated the back and forth" (N444). See 09-12.
+**What this does.** Every chapter can teach one tool in peace, and the designers always know what is in the player's hand. But some players feel robbed: "Either give me a weapon or don't. I hated the back and forth" (N444). See 09-14.
 
 ## Pace
 
@@ -96,7 +96,7 @@ There are no daily tasks, no login gifts, no season pass. The only calendar even
 | Time | What it cost | Note |
 |---|---|---|
 | 10 Feb 2017 | Chapter 1 free on Game Jolt and Itch, donations possible | Worked as a sample. Five days of work by two people |
-| 18 Apr 2017 | Chapter 2 for USD 5.99 | First money. Many complain: 20 to 30 minutes for 6 dollars |
+| 18 Apr 2017 | Chapter 2 for USD 5.99 | First money. About 16 of the first 111 negative reviews complain: 20 to 30 minutes for 6 dollars |
 | 27 Apr 2017 | Steam: chapter 1 free, others as paid add-ons | 750,000 downloads by July 2017 (Player.One) |
 | 22 Jun 2017 | Chapter 2 at 60% off | |
 | 28 Sep 2017 / 30 Apr 2018 | Chapters 3 and 4, USD 5.99 each | All together about 18 dollars |
@@ -135,7 +135,7 @@ Steam's public history holds 29,909 of the 38,097 reviews (those of the free tim
 
 A nine-year-old single-player game that gets **more Steam reviews than the year before** in every year but 2023 (2017 to 25 December 2026, Steam history) is unusual in our view; sales probably grew with them (guess: no official sales figures were found). The reasons that can be seen: children of 2017 who only watched it can now buy it (nostalgia is named in about 15% of all positive reviews, but in about a third of those written since November 2025), new games in the series lead back to the first, very low sale prices, and one large free gift.
 
-**Number of copies sold: no official figure found** (looked at Steam page, studio site, interviews, Wikipedia, all saved pages and reviews). What there is: 750,000 downloads by July 2017, mostly of the free part (Player.One); "300,000 copies sold (according to the CEO)", as one player wrote in July 2020, where the CEO said it is not told (N327); an estimate by SteamSpy of 1 to 2 million owners on Steam, the owners of the free chapter probably included (read 2026-12-25; the count method is theirs); 27,091 recommendations on Steam.
+**Number of copies sold: no official figure found** (looked at Steam page, studio site, interviews, Wikipedia, all saved pages and reviews). What there is: 750,000 downloads by July 2017 (Player.One), probably mostly of the free part (guess); "300,000 copies sold (according to the CEO)", as one player wrote in July 2020, where the CEO said it is not told (N327); an estimate by SteamSpy of 1 to 2 million owners on Steam, the owners of the free chapter probably included (read 2026-12-25; the count method is theirs); 27,091 recommendations on Steam.
 
 ## Money outside the game
 

@@ -54,7 +54,7 @@ No official sales number was found (looked at Steam, the studio's site, Wikipedi
 | Middle | Gamereactor 8; Rely on Horror 7 (chapters 1 to 3); CGMagazine 7; GameCritics 6.5 | 2017, 2018 |
 | Lowest | VGChartz 5 (new Xbox version, 12 Jun 2025); PlayStation Official Magazine UK 50 (27 Jan 2019, Metacritic) | 2025, 2019 |
 
-Press and players differ: critics score about 70, players 89% positive. Both praise the look and blame the errands and the fights. Players forgive more because of price, nostalgia and story (own count of 2,191 reviews, see files 08 and 09).
+Press and players differ: critics score about 70, players 89% positive. Both praise the look and blame the errands and the fights. Players probably forgive more because of price, nostalgia and story (guess from our reading of 2,191 reviews, see files 08 and 09).
 
 ## The game in five sentences
 
@@ -70,7 +70,7 @@ Press and players differ: critics score about 70, players 89% positive. Both pra
 - **Cute turned wrong.** Happy figures in the style of about 1930 stand around as cardboard cutouts that move only when nobody looks.
 - **Story in tapes and wall writing.** The staff tell on 32 tapes how the studio went wrong; players love to puzzle it out (34% of the positive reviews).
 - **Made in public.** Five chapters in 20 months, each shaped by the reaction to the one before; older chapters were rebuilt for free with each new one.
-- **Mild horror.** Ink in place of blood, few sudden scares, easy puzzles: many people name it as their first horror game.
+- **Mild horror.** Ink in place of blood, few sudden scares, easy puzzles: at least three reviewers say it was the first horror game they ever played (P413, P436, P838), and about 85 praise it for being mild (08-8).
 
 ## The loops
 
