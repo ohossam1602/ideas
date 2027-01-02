@@ -410,3 +410,20 @@ NEW PICTURES c137-c155: c137 Justine? room with portrait of bearded man, green c
 - reread/verify of 00-10 done, fixes made; all 18 achievements found (vgtimes). NEXT: after 10:36 one Steam discussion (Justine) + guides, then second advisor.
 - 10:33: check passes (22k words, 97 pictures), quotes 2 flags are texts read off pictures. 07/11 claims fixed. NOW second advisor, then after 10:36 max 2 steamcommunity reads.
 - 11:20: advisor 2 done; all its points and the new "Why" lines fixed; check passes, quotes all OK (07: 2 texts read off pictures). Hand-back next.
+
+## First repair, 2027-01-02 (from check report 036-1, 18 gaps)
+- Worked only from pages, reviews, code and pictures already saved. Every puzzle of 02 was gone through once against W (Cyberly) and, where they differ, G (GamesRadar) and the Mogelpower copy of G.
+- 02 rewritten: areas with layouts in words, new table "Machines and puzzles with their answers", items, enemies, the four levels of Justine after the Russian Steam guide, endings. New picture 100 (Alexander, upper part only, cut from candidate c032, its source page is in the index).
+- Mistakes found beyond the report: the Pressure machine has SIX levers in one row (a number above and one below each), not six above and six below; the route of W holds 116 tinderboxes, not 115 (Refinery 4, Storage 20, Choir 7, Transept 3, Nave 9 and 5, Chancel again 1), so 35 are missed; the two boxes "without a place" are in the chest of the Back Hall; in the Wine Cellar a door only bangs; no source for rain on the ledge of the Study; the opening trail is liquid drops, petals are a second thing; review N705 is of July 2021; N199-N304 was a loose range.
+- Reviews: all about 113 review numbers cited in 01 and 05 to 09 were read in full beside their sentence. Wrong or too wide: N705 (year), N199-N304 (split into N199, N251 and the mouse and resolution ones), N991 (says only "resolution glitches"), P243 (a joke recipe, not "couples and friends"). Too long quotes cut: P448, P603, P270, Alexander's line.
+- New counts in 08: point 12 at least 25 of 999 (68 hits read), point 14: 5 of 999 (15 hits read), point 15: about 14 of 999 (105 hits read).
+- Safety net of sanity confirmed twice: code (`cLuxPlayerSanity::Update`) and Grip in The Escapist, 2011.
+- Saved half-way with savepart.sh: answered "saved on GitHub".
+
+## Problems and blockers
+- No web page can be opened on this computer, so nothing new was fetched. Wanted and not there: the map pictures of the Steam guides 829150730 (all areas) and 824000115 (Justine). Only their text is saved. Next one who can open pages: fetch the maps and put two or three into images/ (they come from the fan wiki: study only).
+- Not found in any saved picture (186 looked through again): main menu, journal with its lists, death screen, Brute, water monster in action, insects on the screen.
+- Not found in any saved text: use of the wooden crank from the Control Room, burn time of a full lantern, real damage and sanity limits (settings files are not in the code release), track list, full texts of the notes.
+- The two walkthroughs contradict each other: G warns of a water monster in the Cistern, W and the fan lists do not; the ambush in the Chancel is by Brutes in W, by Grunts in the code and three Grunts in TV; the Morgue monster is a Brute in TV, only "a servant" in W and G; the Pressure machine has two right answers. The manual gives both sides each time.
+- The fan pages contradict each other on Hazel's fate; both versions are in 05.
+- No WebSearch was used: titles alone would not have closed any open point.

@@ -18,6 +18,7 @@ Default keys, as the options screen shows them (`061-options-input-and-keys.jpg`
 | Misc | inventory | Tab |
 | Misc | journal, mementos (task list), last read text | J, M, N |
 | Misc | crosshair dot on and off | X |
+| Fixed | lean freely: hold and move the mouse (not in the key list) | Left Alt (code) |
 | Fixed | pause menu | Esc |
 
 The mouse wheel moves a held thing nearer or farther in steps of 15 cm (editor wiki).
@@ -121,7 +122,7 @@ The blur and distortion switches lie one level down, so many players may miss th
 | Pad on PC: buttons cannot be reassigned | N665 |
 | Look axes reversed with a pad over Steam Link, no option to fix it | N289 (2015) |
 | Mouse input feels "drunk and imprecise" and still sluggish at top sensitivity | N710 (2021) |
-| Resolution and screen shape: picture moves into a corner, ultrawide breaks | N896, N990, N991 |
+| Resolution and screen shape: ultrawide breaks (N896), picture moves into a corner (N990), "resolution glitches" without detail (N991) | as named |
 | No borderless window; menus do not grow at 4K | N1027; PCGamingWiki |
 | Text off centre with Windows display scaling | P834 |
 

@@ -44,7 +44,7 @@ Each monster carries three layers. They lie over the music of the area.
 
 | Sound | What it means | Detail (code) |
 |---|---|---|
-| Dry crackle | the dark is eating your sanity | three strengths: above 75, 50-75, below 50. Made by crushing egg shells at a microphone (Grip, 2014) |
+| Dry crackle | the dark is eating your sanity | three strengths: sanity above 75, 51 to 75, 50 and below. Made by crushing egg shells at a microphone (Grip, 2014) |
 | Heartbeat | sanity is low | up to three times faster as sanity falls |
 | Panting, whimpering | very low sanity or wounds | every 0.5 to 5 seconds |
 | Deep breath with a blue flash | a puzzle is solved, sanity returns | fans call it the most welcome sound of the game |
@@ -81,7 +81,7 @@ The options offer one master volume only; music, voices and effects cannot be se
 - About 275 of 999 positive reviews mention sound or music; about 100 of all reviews read name headphones (keyword count in several languages).
 - "The Dark Descent also boasts the best score of any horror game" (P996, 2026).
 - "It takes clever design and spooky sounds." (P396)
-- "PLAY IN THE DARK. WEAR HEADPHONES. KEEP THE GAMMA LOW." (P603)
+- "PLAY IN THE DARK. WEAR HEADPHONES." (P603)
 - Press: Game Informer called the audio design "perfect" (9.25, 2010). Gamereactor gave sound 8 of 10.
 
 **Complaints**
