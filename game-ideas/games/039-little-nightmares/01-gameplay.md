@@ -16,7 +16,7 @@ Short marks for sources in this file: **(guide)** = walkthroughs of PowerPyx 202
 | Action | How it works | Good to know |
 |---|---|---|
 | Walk | Free in all directions, also into the depth of the room | Starts slowly and slides on a little; turning takes time (players) |
-| Run | Hold the button | After a long run, or 3 to 4 jumps in a row, she gets tired and slower. No meter shows this (press: Destructoid; players) |
+| Run | Hold the button | Running with jumps is often faster than running alone, but after a long run, or 3 to 4 jumps in a row, she gets tired and slower (Prima Games). No meter shows this (Destructoid) |
 | Jump | Press = short, hold = long (players) | Needed with a run for wide gaps |
 | Grab | Hold the button, let go = fall | Used for ledges, handles, chains, drawers, levers, boxes and small things |
 | Climb | Grab a ledge, then push the stick up | No automatic hold: jump, grab and push up are three steps |
@@ -24,9 +24,9 @@ Short marks for sources in this file: **(guide)** = walkthroughs of PowerPyx 202
 | Carry and throw | Grab a small thing, press jump to throw it, hold jump for a longer throw | She cannot climb while she carries something: a key is first thrown up the step, then followed |
 | Crouch, crawl | Hold the button | Quieter, fits under furniture and into vents |
 | Slide | Crouch while running | Gets under pipes, tables and closing doors in chases |
-| Lighter | One button on and off | Small warm circle of light. She shields the flame with her hand when running. Enemies do not notice it (Prima Games; one reviewer felt the opposite: Polygon) |
+| Lighter | One button on and off | Small warm circle of light that never runs out (Prima Games). She shields the flame with her hand when running. Enemies do not notice it (Prima Games; one reviewer felt the opposite: Polygon) |
 | Look around | Right stick or arrow keys | Shifts the camera a little to see the next room |
-| Hug | Grab a Nome | Counts a collectible |
+| Hug | Grab a Nome | Counts a collectible. Nomes run away when first seen and stand still at a later place (Prima Games); following them sometimes shows the way (P867) |
 
 Five pad buttons and two sticks give seven actions (`096-pad-map.jpg`; pushing in the right stick is a second way to light the lighter). Everything is available from the first minute; nothing is unlocked later.
 
@@ -144,7 +144,7 @@ A chase starts with a burst (a door breaks, a shelf falls), runs mostly to the r
 
 ## 12. Hunger
 
-Five times Six doubles up, her stomach growls, she can hardly walk and cannot run. Control is not taken away, only made heavy. Each time food is near: bread from a caged child, meat in a trap cage, a living rat in a trap, a Nome that offers a sausage, and at last the Lady herself. There is nothing to win or lose in these scenes; they carry the story. For players in a hurry they are slow.
+Five times Six doubles up, her stomach growls, she can hardly walk, cannot run and sometimes cannot use the lighter (Prima Games). Control is not taken away, only made heavy. Each time food is near: bread from a caged child, meat in a trap cage, a living rat in a trap, a Nome that offers a sausage, and at last the Lady herself. There is nothing to win or lose in these scenes; they carry the story. For players in a hurry they are slow.
 
 ## 13. The last fight
 

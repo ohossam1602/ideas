@@ -87,8 +87,8 @@
 - **For us:** never more than two at once.
 
 ### 12. Waiting: slow scenes and credits that cannot be skipped
-- **What:** hunger walks, eating, waking up after death; five to six minutes of credits, which run *slower* when one tries to skip them, and an important scene behind them.
-- **How often:** about 35 of 1,000 complain that the credits are too long or cannot be skipped; so do 6 of the 999 positive reviews (P87, P112, P156, P520, P791, P824).
+- **What:** hunger walks, eating, waking up after death; five minutes of credits and more (N253, N468, N586; others say ten to fifteen: N108, N252, N451, N515), which run *slower* when one tries to skip them, and an important scene behind them.
+- **How often:** about 36 of 1,000 complain that the credits are too long or cannot be skipped; so do 6 of the 999 positive reviews (P87, P112, P156, P520, P791, P824).
 - **Reason:** the last scene stands behind the credits, so whoever wants it cannot simply close the game (N253: "All that for one extra scene"). Players read it as their time being wasted: "Seriously, stop wasting our time" (N785); N7 even suspects that the credits are there to push the play time past the limit for a refund.
 - **Voices:** "incredibly long unskippable credits" (N7, 205 votes).
 - **For us:** everything seen once can be skipped.
@@ -128,14 +128,14 @@
 
 ### 18. Regional prices, languages, and the free upgrade that left people out
 - **What:** China 168 yuan and Brazil 80 real at the start, dearer than comparable games. Only Traditional Chinese until 2025. In October 2025 owners of a gift copy did not get the Enhanced Edition for a week; and it is a separate app without old saves and achievements (N871, N872).
-- **How often:** about 50 of 1,000. 12 complain of the price for their own region, 11 from China (N5, N10, N22, N25, N50, N98, N181, N198, N258, N468, N722) and one from Brazil (N44); about 33 more only call the price in their own money too high (yuan, real, rouble, zloty, lira). 4 miss Simplified Chinese (N142, N706, N722, N844), one cannot read the letters of the Traditional one (N312), 3 were left out of the upgrade or warn of it (N559, N871, N872).
+- **How often:** about 50 of 1,000. 12 complain of the price for their own region, 11 from China (N5, N10, N22, N25, N50, N98, N181, N198, N258, N468, N722) and one from Brazil (N44); about 33 more only call the price in their own money too high (yuan, real, rouble, zloty, lira). 3 miss Simplified Chinese (N142, N722, N844), one says only that there is no Chinese setting (N706), one cannot read the letters of the Traditional one (N312), 3 were left out of the upgrade or warn of it (N559, N871, N872).
 - **Reason:** decisions far from the play. They cost stars all the same.
 - **Voices:** "Congratulations to the China region on the third highest price in the world" (N198, translated). "the enhanced edition isnt an update its another version of the game" (N872).
 - **For us:** see file 03, section 6.
 
 ### 19. No reason to come back
 - **What:** one way, one end, collectibles that change nothing in the world (the Enhanced Edition of 2025 lets finds unlock the masks).
-- **How often:** 19 of 1,000 say that there is little or no reason to play it again. Even in the English positive reviews as many say "once is enough" as look forward to a second run (10 each of 284).
+- **How often:** 20 of 1,000 say that there is little or no reason to play it again. Even in the English positive reviews as many say "once is enough" as look forward to a second run (10 each of 284).
 - **Reason:** "there are no secret endings or unlockable items/characters" (N168), one straight way (N421) and "no choice" (N673); the second run is the same one in another hat (N38).
 - **Voices:** "There is also no notable replayability unless you count a few sparse collectibles." (N218)
 - **For us:** let the second run show something else, for example the same house from another height.
@@ -146,14 +146,14 @@
 |---|---|---|
 | Start, 2017 to 2019 | Closes at once on processors without SSE4.2; "UE4 fatal error" | about 27 of the first 198 |
 | The Depths | Crash at every death or in water scenes; graphics from Ultra to Medium helped one player | N165, N176, N468, N554 (2022: still there), P242, P920 |
-| The Hideaway | Nomes stand still, float, cannot be picked up; door shut behind the save point | N92, N212, N239, N246, N931, N998 |
-| The Residence | Door closed after a save, chapter from the start | N980 |
-| Main game | Crash after the last lift of chapter 4, in the last fight (three times), at the end with loss of the save; a key object gone after a glitch | N343, N925, N805, N280 |
+| The Hideaway | Nomes stand still, get stuck or cannot be picked up, the wooden one too; a table that could no longer be climbed (N212); door shut behind the save point (N92). | N92, N212, N239, N246, N805, N931, N998 |
+| The Residence | Door closed after a save, chapter from the start (N980); the boy, already a Nome, hung floating in the air after a jump in the basket lift (N246) | N246, N980 |
+| Main game | Crash after the lift beside the mirror washroom in chapter 4, the one the Chef came out of, twice at the same spot (N343); the very last part had to be won three times, once after getting stuck in an object and once after a fatal error (N925); crashes in the closing scene with loss of the save (N805); a key object gone after a glitch (N280) | N343, N925, N805, N280 |
 | Enemies | Janitor runs against a door for ever; grabs through a wall; hero jumps into his hand | N165, N969 |
 | Sound | None until restart, vanishing, one shrill tone, freeze when headphones change | N414, N433, N567, N675, N808, N830 |
 | Window | Click leaves the game, starts minimised, wrong scaling | N317, N655, N774, P639 |
 | Pads | Not recognised in spite of "Full Controller Support" | N548, N637, N985 |
-| Counting | Achievement counter wrong when a chapter is repeated for one find | N295, P789 |
+| Counting | Achievement counter wrong when a chapter is repeated for one find (P789); a find shown as missing in two chapters where the player had them all (N295) | N295, P789 |
 | Heat | Graphics card at 80 to 95% even on low | N953, N766 |
 | Phones | Version 1.0.14 of 17 December (year not shown) fixes a crash on iOS, a checkpoint fault and the Russian settings menus; a small shader fault stays | App Store version notes |
 

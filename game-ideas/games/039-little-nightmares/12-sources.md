@@ -55,7 +55,7 @@ These reviews belong to the shop page of the 2017 version. The names of reviewer
 | https://store.steampowered.com/api/appdetails?appids=601710&cc=us&l=english | 2026-12-25 | Shop data of one add-on, mask or the soundtrack: price and release. |
 | https://store.steampowered.com/api/appdetails?appids=2149010&cc=us&l=english | 2026-12-25 | Shop data of the Enhanced Edition: features, languages, system needs, no own price. |
 | https://store.steampowered.com/api/appdetails?appids=424840&cc=us&l=english | 2026-12-25 | Shop data of the game. |
-| https://store.steampowered.com/app/2149010/ | 2026-12-25 | 94% of 1,080 English reviews positive. |
+| https://store.steampowered.com/app/2149010/ | 2026-12-25 | 94% of 1,080 English reviews positive; system needs. |
 | https://store.steampowered.com/search/?term=little+nightmares&cc=us | 2026-12-25 | Found the right shop page of this or a similar game. |
 | https://store.steampowered.com/search/?term=limbo&cc=us | 2026-12-25 | Found the right shop page of this or a similar game. |
 | https://store.steampowered.com/search/?term=inside&cc=us | 2026-12-25 | Found the right shop page of this or a similar game. |
@@ -85,7 +85,7 @@ These reviews belong to the shop page of the 2017 version. The names of reviewer
 | Address | Read on | What came from it |
 |---|---|---|
 | https://en.wikipedia.org/wiki/Little_Nightmares | 2026-12-25 | Release dates, platforms, engine, plot, sales, scores (also the Metacritic figures), awards. |
-| https://www.pcgamingwiki.com/wiki/Little_Nightmares | 2026-12-25 | Engine version, resolutions, ultrawide, PC faults and fixes. |
+| https://www.pcgamingwiki.com/wiki/Little_Nightmares | 2026-12-25 | Engine version, resolutions, ultrawide, limit of 144 pictures per second, PC faults and fixes. |
 | https://en.wikipedia.org/wiki/Little_Nightmares_II | 2026-12-25 | Part two: facts, scores, sales, the secret scene (files 05, 10). |
 | https://en.wikipedia.org/wiki/Little_Nightmares_III | 2026-12-25 | Part three: facts and reception (file 10). |
 | https://www.pcgamingwiki.com/wiki/Little_Nightmares_Enhanced_Edition | 2026-12-25 | Add-ons in the new edition, no microtransactions, settings. |
@@ -116,7 +116,7 @@ These reviews belong to the shop page of the 2017 version. The names of reviewer
 | https://www.gamesradar.com/little-nightmares-nome-statue-collectibles-walkthrough-guide/6 | 2026-12-25 | Walkthrough by chapter with Nomes and statues; pictures. |
 | https://www.gamesradar.com/little-nightmares-nome-statue-collectibles-walkthrough-guide/7 | 2026-12-25 | Walkthrough by chapter with Nomes and statues; pictures. |
 | https://www.gamesradar.com/little-nightmares-nome-statue-collectibles-walkthrough-guide/8 | 2026-12-25 | Walkthrough by chapter with Nomes and statues; pictures. |
-| https://primagames.com/walkthrough/little-nightmares-walkthrough-and-guide-all-collectibles | 2026-12-25 | Walkthrough and tips (lighter, saving). |
+| https://primagames.com/walkthrough/little-nightmares-walkthrough-and-guide-all-collectibles | 2026-12-25 | Walkthrough and tips (lighter, saving, running and jumping, hunger, Nomes). |
 | https://www.gamepressure.com/little-nightmares/ | 2026-12-25 | Walkthrough and facts, used to cross-check. Facts only; no text or picture copied. |
 | https://www.gamepressure.com/little-nightmares/games-length/z4e870 | 2026-12-25 | Walkthrough and facts, used to cross-check. Facts only; no text or picture copied. |
 | https://www.gamepressure.com/little-nightmares/beginners-guide/z8e86e | 2026-12-25 | Walkthrough and facts, used to cross-check. Facts only; no text or picture copied. |
@@ -142,7 +142,7 @@ These reviews belong to the shop page of the 2017 version. The names of reviewer
 | https://www.gamepressure.com/little-nightmares/confront-the-lady-watch-the-epilogue/z69c5e | 2026-12-25 | Walkthrough and facts, used to cross-check. Facts only; no text or picture copied. |
 | https://rawg.io/games/little-nightmares | 2026-12-25 | Rating spread and twelve player comments. |
 | https://www.powerpyx.com/?s=little+nightmares | 2026-12-25 | Search page; nothing used. |
-| https://www.powerpyx.com/little-nightmares-enhanced-trophy-guide-roadmap/ | 2026-12-25 | Achievement guide: difficulty, one save slot, lamp count. |
+| https://www.powerpyx.com/little-nightmares-enhanced-trophy-guide-roadmap/ | 2026-12-25 | Achievement guide: difficulty, one save slot, lamp count, rules of the one-hour run, missable trophies. |
 | https://www.gamepressure.com/games/little-nightmares-enhanced-edition/z36e53 | 2026-12-25 | Facts on the Enhanced Edition. Facts only; no text or picture copied. |
 | https://gameranx.com/features/id/140247/article/little-nightmares-the-residence-dlc-all-collectibles-locations-guide/ | 2026-12-25 | Achievement and collectible guide, to cross-check. |
 | https://gameranx.com/tag/little-nightmares/ | 2026-12-25 | Index page; nothing used beyond links. |
@@ -269,7 +269,7 @@ All counts use `_work/reviews/raw.jsonl` (the whole texts). "English" = 284 posi
 | 08-1, "great atmosphere, but" (English) | atmosph* followed by "but" within 60 letters; "but" or "however" just before atmosph* | 56 hits, 47 kept |
 | 08-4, theories (English) | theory, theories, theorize, interpret*, lore, figure out the story, make up your | 30 positive, 12 negative |
 | 08-5, disgust (English) | grotesque*, disgust*, gross, revolt* | 31, 13 |
-| 08-5, Janitor as favourite (all positive) | janitor and his names in Chinese, Russian, Spanish, Portuguese, Turkish, German, Polish; favourite or best boss, monster, enemy, character; scariest | 4 |
+| 08-5, Janitor as favourite (all positive) | janitor and his names in Chinese, Russian, Spanish, Portuguese, Turkish, German, Polish, Korean; long arms, blind, first boss in the same languages; favourite or best boss, monster, enemy, character; scariest. The 80 reviews found by his names, his arms or his blindness were read on 2 January 2027 | 7: P124, P179, P287, P491, P640, P811, P978 |
 | 08-6, small (English) | tiny, small, little girl, vulnerab*, helpless, powerless, defenceless | 36 of 52 hits, 7 of 24 |
 | 08-7, hiding (English) | hide(s), hiding, hidden, stealth, sneak* | 48 of 54, 40 of 42 |
 | 08-7, chases (English) | chase(s), chased, chasing, pursu*, run or ran away or for, hunted, caught | 24 of 27, 34 of 43 |
@@ -285,11 +285,11 @@ All counts use `_work/reviews/raw.jsonl` (the whole texts). "English" = 284 posi
 | 08-15, watching is enough (English negative) | YouTube, let's play, stream, twitch, walkthrough, playthrough, watch* | 25 |
 | 09-10, enemies against their rule (all negative) | blind, teleport, hitbox, detect*, spotted, script*, AI, cheat, arbitrary, random, through walls, out of reach and the same in other languages (list below) | 41: N55, N61, N89, N99, N116, N122, N165, N168, N187, N189, N190, N194, N276, N277, N374, N378, N393, N404, N451, N479, N502, N546, N553, N625, N633, N647, N680, N701, N704, N761, N810, N838, N875, N876, N878, N931, N936, N937, N953, N969, N975 |
 | 09-11, buttons (all negative) | button(s), hold, at the same time, at once, finger, cramp, RT and the same in other languages (list below) | 23: N17, N65, N186, N199, N211, N253, N269, N280, N366, N451, N455, N526, N527, N550, N563, N596, N704, N715, N736, N756, N768, N830, N983 |
-| 09-12, credits (all negative) | credits, unskippable, cutscene, the names of the credits in other languages (list below) | 35: N7, N42, N108, N218, N231, N243, N250, N252, N253, N265, N271, N314, N316, N348, N375, N390, N451, N452, N468, N491, N515, N530, N577, N586, N635, N673, N680, N785, N793, N844, N869, N875, N946, N956, N963 |
+| 09-12, credits (all negative) | credits, unskippable, cutscene, the names of the credits in other languages (list below) | 36: N925, N7, N42, N108, N218, N231, N243, N250, N252, N253, N265, N271, N314, N316, N348, N375, N390, N451, N452, N468, N491, N515, N530, N577, N586, N635, N673, N680, N785, N793, N844, N869, N875, N946, N956, N963 |
 | 09-15, order of the monsters (all) | janitor and his names, later or last chapter, level, boss, easier, weaker, second half, first boss, tails off and the same in other languages (list below) | 8 negative, 2 positive |
 | 09-17, add-ons (all negative) | dlc(s), expansion, hideaway, residence, season pass and the same in other languages (list below) | 29 on paying: N2, N44, N71, N85, N90, N93, N109, N124, N128, N132, N133, N175, N182, N223, N325, N332, N365, N392, N425, N452, N504, N522, N546, N583, N636, N681, N842, N892, N963. 49 on quality: N39, N92, N96, N99, N119, N121, N144, N165, N176, N180, N190, N212, N227, N239, N240, N246, N257, N279, N299, N318, N338, N400, N468, N499, N554, N569, N578, N587, N625, N627, N662, N678, N701, N705, N716, N754, N767, N805, N809, N815, N846, N854, N906, N916, N931, N970, N973, N979, N980 |
 | 09-18, prices, languages, upgrade (all negative) | the Chinese, Brazilian, Russian, Polish and Turkish words for price, region and currency; language, Chinese; enhanced, gift and their Chinese words (list below) | named in the point; the 33 that only call the price too high: N4, N8, N11, N17, N33, N34, N37, N71, N72, N75, N119, N216, N297, N301, N308, N367, N420, N425, N448, N461, N469, N472, N514, N518, N521, N618, N734, N769, N804, N873, N878, N931, N963 |
-| 09-19, playing again (all negative; English positive) | replay*, second time, run or playthrough, play again, twice and the same in other languages (list below) | 19: N28, N38, N75, N90, N103, N140, N168, N218, N337, N421, N435, N461, N481, N493, N673, N680, N876, N931, N992. Positive, happily: P97, P123, P165, P213, P215, P219, P286, P491, P734, P962; once is enough: P30, P34, P85, P146, P494, P600, P690, P718, P929, P992 |
+| 09-19, playing again (all negative; English positive) | replay*, second time, run or playthrough, play again, twice and the same in other languages (list below) | 20: N14, N28, N38, N75, N90, N103, N140, N168, N218, N337, N421, N435, N461, N481, N493, N673, N680, N876, N931, N992. Positive, happily: P97, P123, P165, P213, P215, P219, P286, P491, P734, P962; once is enough: P30, P34, P85, P146, P494, P600, P690, P718, P929, P992 |
 
 The longer lists, word for word (regular expressions, all languages in one):
 
@@ -311,7 +311,7 @@ The longer lists, word for word (regular expressions, all languages in one):
   ```
 - 09-12:
   ```
-  credits|abspann|générique|créditos|титр|制作人员|製作人員|名单|名單|片尾|字幕|크레딧|스탭롤|creadit|credito|スタッフロール|napisów|jenerik|unskip|can'?t skip|cutscene|überspring
+  credits|abspann|générique|créditos|титр|制作人员|製作人員|名单|名單|片尾|字幕|크레딧|크래딧|스탭롤|creadit|credito|スタッフロール|napisów|jenerik|unskip|can'?t skip|cutscene|überspring
   ```
 - 09-15:
   ```

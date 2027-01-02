@@ -453,3 +453,4 @@ c242-c248 OFFICIAL CHARACTER CUT-OUTS on white, 500x700: Six with key (c242), La
 - The reviews on the Enhanced Edition's own shop page were not collected, so what players think of its checkpoints and bugs rests on single remarks (N890, N892, N977) and its rating.
 - Hand counts "about N of 999 or 1,000" in points 1 to 9, 13, 14 and 16 of file 09 and the first value in file 08 come from notes made while reading; they were not repeated with word lists.
 - Still not found: see the last table of 12-sources.md.
+- Second repair, 2 January 2027: all seven gaps of checks/039-2.md mended, nothing blocked. Left open because the sources disagree: whether replaying a chapter for one find spoils the achievement counter (P789 against PowerPyx).

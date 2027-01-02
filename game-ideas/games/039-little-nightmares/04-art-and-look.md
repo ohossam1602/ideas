@@ -62,7 +62,7 @@ One rule: **the raincoat is the only strong colour.** Its yellow is about `#a191
 | Prison | blue-black `#0b0b0e`, `#181825`, `#28293a` | cold white beam, warm lamp `#99825d` |
 | Lair | brown `#262123`, `#4a4031`; green-grey wallpaper `#858369`; blue fog `#1c2033` | red carpet (`026-arms-over-suitcase.jpg`) |
 | Kitchen | cream tiles `#c8bda3`, `#a1927b`; brown `#544c43`; blue shadow `#091028` | pink meat, orange fire |
-| Guest Area | blue-violet mist `#22274a`, `#4e5b7d` | white-yellow paper lamps, red armchairs |
+| Guest Area | hull and lounge: blue-violet mist `#22274a`, `#4e5b7d` (`059-guests-on-the-bridge.jpg`); eating rooms: dark grey `#2b2b2b` and brown `#706961` with a blue haze behind (`061-guest-gorging.jpg`, `063-guest-dives-to-the-floor.jpg`) | white-yellow paper lamps, red armchairs |
 | Lady's Quarters | violet-grey `#362e3f`, `#514854` | dark red damask (`071-lady-at-the-mirror.jpg`) |
 | Outside | yellow fog `#ada470`, `#c7c190` | none |
 | Depths | green-black `#0d1417`, `#151714` | red leather sofa (`082-sofa-and-granny-hand.jpg`) |
@@ -148,7 +148,7 @@ Ray-traced reflections, shadows and ambient occlusion, more particles, volumetri
 
 ## 14. Technical quality and what looks old today
 
-**Good:** very steady style; it runs well even on a Steam Deck (player); only four loading screens between the chapters (Destructoid); animation of small actions praised by nearly every magazine.
+**Good:** very steady style; it runs well even on a Steam Deck (player); only four loading screens between the chapters (Destructoid); animation of small actions praised by nearly every magazine. **What a PC needs (Steam):** version of 2017 at least a Core i3, 4 GB of memory, a GTX 460, 10 GB of disk space, 64-bit Windows 7 and a processor with SSE4.2; recommended a Core i7, 8 GB and a GTX 660; the picture rate is capped at 144 per second (PCGamingWiki). Enhanced Edition at least an i3-2100, 6 GB, a GTX 650 Ti and Windows 10; recommended an i5-6600, 8 GB and an RTX 2070.
 
 **Old or weak:**
 - All Guests share few bodies and heads; after the Chefs the monsters are all short and fat (players).

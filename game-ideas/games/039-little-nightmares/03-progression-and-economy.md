@@ -42,9 +42,9 @@ There is **no experience, no level, no skill tree, no money in the game, no shop
 | Who collects | 10.4% light 20 lamps, 2.7% hug all Nomes, 1.6% do the one-hour run without a death | Steam achievements |
 | Who plays the add-ons to the end | 6.0% The Depths, 5.2% The Hideaway (share of all players of the game, also of those who never bought them) | Steam achievements |
 
-There is no grind at all. What players call "time stealing" is something else: repeated walks after a death, slow hunger scenes, credits of 5 to 6 minutes that cannot be skipped.
+There is no grind at all. What players call "time stealing" is something else: repeated walks after a death, slow hunger scenes, credits of five minutes and more that cannot be skipped (file 09, point 12).
 
-A trap for collectors: replaying one chapter for a single missed Nome can confuse the counter, so guides tell people to do everything in one run (player; the PowerPyx walkthrough covers all in one run).
+A possible trap for collectors, on which the sources disagree: one player warns that replaying a chapter for a single missed find confuses the achievement counter (P789), and another was shown a find as missing in two chapters where he had them all (N295). PowerPyx writes the opposite: nothing is missable, because chapter select lets you fetch everything after the story; yet its own trophy guide counts eight missable trophies. Not settled.
 
 ## 4. What it costs
 
@@ -98,9 +98,9 @@ Other prices on record: 15.99 GBP in 2021 (NME); 19.99 USD at the start in 2017 
 |---|---|---|
 | Too short for the full price | about 196 | 2 to 4 hours for 20 USD; one long review calls less than 10 euros fair |
 | Regional price | 12 for their own region, 2017 to 2024; about 33 more call the price in their own money too high | China 168 yuan (about 24 USD), Brazil 80 real, dearer than comparable games (file 09, point 18) |
-| Add-ons cut from the main story, or too dear | about 10 | The Kid's story explains who the eaten Nome was; people feel the key was sold apart |
+| Add-ons cut from the main story, or too dear | about 29 | The Kid's story explains who the eaten Nome was; people feel the key was sold apart |
 | Early buyers pay more | a few | In a sale the Complete Edition cost less than the pass alone (8.99 against 9.99 euros, N133) |
-| Add-ons and masks count toward "100%" | a few | Nine of 22 achievements need purchases |
+| Add-ons count toward "100%" | at least five | Nine of the 22 achievements belong to the add-ons (N175, N332, N365, N636, N842) |
 | Locked add-ons in the chapter list | one long, angry review (N109) | After the end a "!" leads to locked chapters. The player took them for a prize for collectors, collected, and then a shop window opened |
 | Upgrade politics | a few, 2025 | see section 6 |
 

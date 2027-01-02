@@ -45,7 +45,7 @@
 - **How often:** about 191 of 999. 11% call them or their world grotesque or disgusting (negative 3%).
 - **Why:** they are not waiting for the player. They wrap, cook, eat, comb. A player with a long analysis says every place is both a home and a work place (P739). Each needs a new way of thinking.
 - **Voices:** "gloriously grotesque" (P528). "Very few games allow you to play as the prey, and Little Nightmares does it very well." (P213)
-- **Favourite:** the Janitor is singled out in four positive reviews: two call him their favourite (P287, P491), one likes his last scene best (P179), one finds only him perhaps frightening (P811). The problem is that he comes so early (file 09, point 15).
+- **Favourite:** the Janitor is singled out in seven positive reviews: two call him their favourite (P287, P491), two like or remember his last scene best (P179, P640), one calls him "Absolute genius on the part of the devs" (P124), one remembers him above all because he was the most unnerving (P978), one finds only him perhaps frightening (P811). The problem is that he comes so early (file 09, point 15).
 - **For us:** write the enemy's daily work first, then his way to catch.
 
 ### 6. Being tiny
@@ -152,7 +152,7 @@ Average of critics: OpenCritic 79 of 100 from 138 reviews, 71% recommend it; Met
 | Pocket Gamer 2024, phones | none in the text | Swiping works; the small screen makes Six more vulnerable |
 | TheXboxHub 2025, new edition | 4 of 5 | Ray tracing, stronger contrast, sound |
 
-**Press and players agree** on mood, picture, sound and the Janitor. **They differ** in three points: magazines praise the empty screen, while about 54 of 1,000 negative player reviews got lost because of it; some critics find the end flat (DualShockers, Destructoid), while about 85 of 999 positive players call it a high point; and price is a side note in the press but one of the biggest subjects among players.
+**Press and players agree** on mood, picture and sound. For the Janitor the agreement is thin: PC Gamer finds his kind "probably the scariest in the game", but only seven of 999 positive reviews single him out. **They differ** in three points: magazines praise the empty screen, while about 54 of 1,000 negative player reviews got lost because of it; some critics find the end flat (DualShockers, Destructoid), while about 85 of 999 positive players call it a high point; and price is a side note in the press but one of the biggest subjects among players.
 
 ## The three things to remember
 

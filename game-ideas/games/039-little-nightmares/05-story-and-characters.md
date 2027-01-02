@@ -84,7 +84,7 @@ The five meals are the backbone. Each asks a little more of the player's sympath
 
 ## 7. Tone and humour
 
-A dark fairy tale: cruel things told with a straight, almost gentle face. The makers avoid the word "horror" and speak of "intense dread" (Spin 2021). Humour comes from bodies and habits: twin toilets, a Chef who trips over himself, bouncing on a monster's bed, plungers everywhere, foam on the nose. It never winks at the player and never explains a joke.
+A dark fairy tale: cruel things told with a straight, almost gentle face. The makers avoid the word "horror" and speak of "intense dread" (Spin 2021). Humour comes from bodies and habits: twin toilets, Chefs who are clumsy and slow-witted (P323, P705), bouncing on a monster's bed, toilet plungers standing in many rooms (P389), foam that sticks to the coat (P95). It never winks at the player and never explains a joke.
 
 ## 8. What players say about the story
 

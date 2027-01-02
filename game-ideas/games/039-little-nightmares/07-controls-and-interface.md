@@ -115,7 +115,7 @@ Checkpoints are named in about 139 of 1,000 negative reviews. The Enhanced Editi
 | Colour help | None listed | The game hardly uses colour as a rule, so the harm is small (my judgement) |
 | Brightness | Slider, but it turns black into grey | N883, N639 |
 | Easier mode, skip a room | No | "The game needs a 'stop rushing me' setting" (N556) |
-| Skip credits | No, 5 to 6 minutes, and an important last scene comes after them | N7, N468, N586 |
+| Skip credits | No. They last five minutes and more (N253, N468, N586), others say ten to fifteen (N108, N252, N451, N515); an important last scene comes after them | N7 and the reviews named |
 | App Store list of accessibility functions | None stated | Read 25 December 2026 |
 
 **Sessions:** natural stops are the ends of chapters, on average some 40 minutes apart (3 to 4 hours, five chapters). Because leaving can cost progress (section 7), a stop in between is a risk. On a phone that is a real fault (my judgement).

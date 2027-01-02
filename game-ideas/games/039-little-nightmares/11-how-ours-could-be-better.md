@@ -164,7 +164,7 @@ The mobile version of the original shows what goes wrong: basic moves are hard t
 
 ## On PC
 
-1. **Runs on old machines:** 60 pictures per second at 1080p on a card of the class of a GTX 1050 (goal), quiet fans, frame limit in the menu.
+1. **Runs on old machines:** 60 pictures per second at 1080p on a card of the class of a GTX 1050 (goal; for comparison, this game asks for at least a GTX 460 in the version of 2017 and a GTX 650 Ti in the Enhanced Edition, file 04, section 14), quiet fans, frame limit in the menu.
 2. **Keyboard as a first-class way to play:** at most two keys at once, mouse for light and look, lines instead of odd angles, signs change at once with the device.
 3. **Every pad,** with free buttons and the choice which signs are shown.
 4. **Screens:** borderless as normal setting, very wide screens with more room to see instead of black bars, captions in three sizes.

@@ -228,7 +228,7 @@ Share of players: Steam, 25 December 2026. "Hidden" = Steam shows no number ther
 | The Lady's Quarters | Finish the story | 30.0% |
 | Light Up Your Life | Light 20 lamps or candles (there are more than 20) | 10.4% |
 | Little Lost Things | Hug all 13 Nomes | 2.7% |
-| Hard to the Core | Whole story in under one hour without a death | 1.6% |
+| Hard to the Core | Whole story in under one hour without a death. Pausing stops the clock, no clock is shown, and the run may be spread over several sessions (PowerPyx, for the Enhanced Edition); one player needed over nine hours for it (P712) | 1.6% |
 | Rascal | Smash all 10 statues | hidden |
 | Highly Sprung | Bounce on a bed | hidden |
 | Six's Song | Run up and down the piano keys | hidden |
