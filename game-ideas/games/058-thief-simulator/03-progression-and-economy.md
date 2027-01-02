@@ -52,7 +52,7 @@ A lock therefore asks three questions: do you have the level, the point, and the
 
 All tools of the launch version together cost about 123,400 dollars; the laptop alone is 42% of it (calculated). Tips cost 80 to 260 each.
 
-**The two bumps.** Step 2 to 5: the first gloves cost 1,200 while the known houses give pots worth 8 to 20 dollars. A review of Nov 2018 with 70 votes tells how one stands before the house with a finished plan, lacks 100 dollars for the gloves, and has to steal pans from the two empty houses again and again. Step 11 to 12: a laptop for 52,000 while, one player says, a trip brings less than a thousand (review, Oct 2023, Chinese).
+**The two bumps.** Step 2 to 5: the first gloves cost 1,200 while the known houses give pots worth 8 to 20 dollars. A review of Nov 2018 with 70 votes tells how one stands before the house with a finished plan, lacks 100 dollars for the gloves, and has to steal pans from the two empty houses again and again. Step 11 to 12: a laptop for 52,000. One player already complains about late tools for 20,000 while a trip brings him less than a thousand (review, Oct 2023, Chinese).
 
 ## 4. Where the money comes from
 
@@ -62,7 +62,7 @@ All tools of the launch version together cost about 123,400 dollars; the laptop 
 | Phones, headsets, routers, receivers | 40 to 180 each at the pawn shop | Phones must be wiped first |
 | Jobs in the first quarter | 100 to 500 | More than the loot of the same trip |
 | Watches | 1,500 to 2,000 each at the pawn shop | From Richie R. St on |
-| One car | Body 500, parts up to 4,800 (Dec 2019); BlackBay part orders 1,900 to 15,000 per car (calculated from the table in 02) | 15 to 30 minutes of screws |
+| One car | Body 500, parts up to 4,800 (Dec 2019); a car comes back to its garage after you have sold it, so it can be stolen again (patch 1.07; review, Nov 2019); BlackBay part orders 1,900 to 15,000 per car (calculated from the table in 02) | 15 to 30 minutes of screws |
 | Antiques | 1,600 to 20,000 each, once only | See below |
 | Industrial sets | 6,000 to 24,000 per set | Full every day, but only 1 to 5 big things fit in the car |
 
@@ -79,7 +79,7 @@ All tools of the launch version together cost about 123,400 dollars; the laptop 
 | 208 | 21,200 (silver trophy and medal, trombone) |
 | **Together** | **about 192,000** |
 
-Watches (3,000 to 4,000 dollars each) and lamps come on top. One clean walk through the seven rich houses pays all launch tools about one and a half times. From this moment on, money has no meaning. Players finish with 120,000 (StopGame.ru), "a mil with nothing to spend on" (May 2026) or "more than 1 million and nothing left to spend it on" (Nov 2026).
+Watches (3,000 to 4,000 dollars each) and lamps come on top. One clean walk through the seven rich houses pays all launch tools about one and a half times. From this moment on, money has no meaning. Stolen cars never run out either, because they stand in their garages again once they are sold (section 4, "One car"): "you can repeatedly steal cars to make loads of money" (review, Nov 2019). Players finish with 120,000 (StopGame.ru), "a mil with nothing to spend on" (May 2026) or "more than 1 million and nothing left to spend it on" (Nov 2026).
 
 **The pawn rule.** The pawn shop pays exactly half of the BlackBay price per piece. So a player who knows this never sells sets there. The game does not say it. Many learn it after hours, one of them with anger (review, Oct 2021).
 
@@ -137,7 +137,7 @@ There are **no daily tasks, no login rewards, no season pass and no energy**. Th
 ## 9. Lessons for a designer
 
 1. Tie money to a *visible wish*, not only to the next key. In this game the wish ends with the laptop.
-2. Put the sum of all unique loot close to the sum of all prices, or open new sinks (home, helpers, better car, charity to the robbed poor family) before the sum is reached.
+2. Put the sum of all unique loot close to the sum of all prices, or open new sinks (home, helpers, better car, charity to the robbed poor family) before the sum is reached. Count endless sources too, such as cars that come back.
 3. Show the double price of the collector at the moment of the first sale.
 4. When a tool is needed for a story task, offer at least two new ways to earn its price at the same time.
 5. One new verb per hour is enough to carry about eight hours. Plan the next eight hours with *combinations*, not with more keys.

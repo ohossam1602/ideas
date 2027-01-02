@@ -91,6 +91,12 @@ One picture that was not kept, https://steamcommunity.com/sharedfiles/filedetail
 
 The team's shared web search budget was used up early in the work, so pages were found mostly by links. At the end three searches were made: no interview with the developers turned up; one found the phone spin-off.
 
+## Word lists used for a count
+
+| Count | Where | Words searched (upper and lower case alike), all hits read |
+|---|---|---|
+| 09, point 8: at least 15 of 997 negative reviews say that there is no manual or free save (counted again on 2027-01-02; 33 reviews hit, 18 of them speak of lost saves or something else) | 997 negative reviews | no, without, lack, missing, add, need, cannot shortly before save; manual save; quick save; save anywhere; the same sense in Chinese (手动, 主动, 中途, 自己, 不能 before 存档 or 保存), Japanese, Russian, German, Turkish, Spanish, French, Korean and Polish |
+
 ## Refused or not found
 
 | Address | Answer | What is missing because of it |

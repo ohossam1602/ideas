@@ -6,7 +6,7 @@ Everything we could find, as tables. What is missing is written under each table
 
 | Place | Since | Opens | What it is | Pictures |
 |---|---|---|---|---|
-| Hideout garage | Launch | Start | Base: sofa, computer, box without limit for small things, training locks, benches for hacking and jewellery, car lift. Destroyed at the end of the first story part | 027, 028, 114 |
+| Hideout garage | Launch | Start | Base: sofa, computer, box without limit for small things, training locks, benches for hacking and jewellery, car lift. Big things, also those of a BlackBay set, have to stand on the floor (Guide 2018; review, Dec 2026). Destroyed at the end of the first story part: what stood openly can be lost, so buy the new home and carry everything over before you take the parcel (review, Jun 2024, 104 votes) | 027, 028, 114 |
 | Greenview St (100s) | Launch | Start | Ordinary suburb, 13 houses, much foot traffic | 003 to 017 |
 | Pawn shop | Launch | After the first job | Sells the van too | 037, 039, 095 |
 | Richie R. St (200s) | Launch | About the middle of the story | Rich quarter, 7 known houses (201 to 208 without 203), cameras, blinds, armed residents | 051 to 053, 057, 058, 060, 062, 064, 105, 115 |
@@ -80,10 +80,10 @@ The order above is about the order in which the story uses them. Look at the "Em
 |---|---|---|---|---|
 | 300 | Warehouse, patch 1.6 (Jul 2022) | 3 listed guards (front, back, corridor or store room) and a fourth that the list does not show | 5 video tapes for an achievement; film poster "The Toiletnator" | picture 112, patch notes; review, Dec 2026 |
 | 301 | Warehouse | 3: Storeroom, Front of House, Car Gate | Cinema cameras, projectors, scanners, servers; detonator for the story; "valuable packages" | picture 065, item guide, players' pictures |
-| 302 | Motor shop | 3: Car Gate, Back of the House, Office | Story: explosives in the workshop garage (job 500); laser marker, engineering laptop, costly sculpture; job: destroy the motorcycle (4,500); two gates to hack | picture 106, reviews |
+| 302 | Motor shop | 3: Car Gate, Back of the House, Office | Story: explosives in the workshop garage (job 500); laser marker, engineering laptop, costly sculpture; job: destroy the motorcycle (4,500); two gates to hack. By one review (Jul 2024) the cameras cannot be switched off and the walls are too high and have no plant or pipe, so the hacked car gate is the only way; the loot on the right behind the second gate has no hiding place near it, and guards pass there almost all the time | picture 106, reviews |
 | 303 | Software house | 2: Car Gate, Office | Displays, keyboards, software boxes; for the story a hard drive on the second floor and the server on the top floor; interactive board, billiard table | picture 067, players' pictures |
-| 304 | The Lombardis, mansion with white columns | 4, always there, all armed: Office, Car Gate, two behind the house | Story end; bronze statue, old recorder, painting "Orange" | picture 104; reviews, Oct 2019 and Sep 2026 |
-| 305 | Construction Site, patch 1.2.6 (Sep 2019) | 4 guards | Jackhammers, power cutters, nail guns, forklift and skid loader to steal, five yellow tool boxes, blueprints | picture 049, patch notes |
+| 304 | The Lombardis, mansion with white columns | 4, always there, all armed: Office, Car Gate, two behind the house | Story end; bronze statue, golden face sculpture (does not come back), old recorder, painting "Orange", Vinny's car to steal; most wardrobes are empty | picture 104; reviews, Oct 2019, Aug 2026 and Sep 2026 |
+| 305 | Construction Site, patch 1.2.6 (Sep 2019) | 4 guards | Jackhammers, power cutters, nail guns, forklift and skid loader to steal, five yellow tool boxes, blueprints. No hole in the fence and the gate panel is out of the laptop's reach: the way in is over the fence from the roof of the van (review, Dec 2026) | picture 049, patch notes |
 | 306 | Abandoned house (Halloween), Oct 2019 | 2: Car Gate, Side of House | Maze with frights, moving statues, dolls, pumpkins | picture 108, patch notes, reviews |
 | 307 | Factory (toys), Dec 2019 | 3 guards | Toy cars, six big toy boxes, a car | picture 068, patch notes |
 | 308 | Car tuning company, patch 1.45 (Nov 2020) (number is a guess) | not found | Tuned car, women's wallet upstairs | item guide comments, patch notes |
@@ -97,7 +97,7 @@ The gates here open only with the laptop and cannot be closed again. Players fin
 | Sunny Valley | Three farms with house and barn (review, May 2024): 401 (the Macdonalds) with a special pesticide (contract), 402 (the Greens) with the farmer's box of accounts (contract), 403 (the Carters) with a climbing plant into a barn full of tools worth several thousand dollars. 404 Train Hangar: three guards, train plans in the garage, a blue gate to open for the train (109). 405 railway station: garages behind an orange gate and a low wall, rail tongs worth hundreds each (review of 2019, extended Jun 2025). Tractors to drive away. Farmers shoot with tasers (102). Many doors need the round lockpick, which is sold only after several tasks of the contract |
 | Golden Heights | 701 to 704. 702 The Kochs: six residents, statue of Sekhmet in the garage safe (job 2,200), car key near the tennis court (job 2,100), car near the back gate (job 1,000). 703: bronze dagger in the basement (contract), a flat black sports car under a roof. 704: sports car "Luxardo". Glass walls, motion sensors, guards with vests |
 | Shopping quarter | Supermarket with vegetable and fruit aisles, LEAF MARKET, mall street with SHOP & LEAVE, SPORTS'R'US, CHEAPEST STUFF, a gym, back yard with camera, petrol station. 802: signed football (contract). 803 appears in jobs. 804: department store with five people, key card of the supermarket in the store room (job 500), air shaft at the back |
-| Raven Hills | Villas of a watchmaker, a violinist, a professor and a rich investor; 15 residents; 16 masterpieces in four collections and a fifth secret one (Aurelian Cabinet) |
+| Raven Hills | Villas of a watchmaker, a violinist, a professor and a rich investor; 15 residents; 16 masterpieces in four collections and a fifth secret one (Aurelian Cabinet). Each villa is another kind of heist: a household that runs to the minute, a concert hall during rehearsal, a professor whose lamplight you avoid, and laser corridors with armed guards and a camera on backup power. A dropped piece is damaged for good and brings half the price; no pawn shop takes these pieces, and a buyer appears on BlackBay only for a complete collection. Safes here have several dials. 552, 553 and 554 have hidden passages, marked once you know the hint (store page; patches 1.9 and 1.9.2) |
 | Business District (not out) | Start-up, accounting office, security company, technical facility. 901: "Drive to 901 parking", "Steal the Robo-Dog from 901, Floor 1" |
 
 ## 6. Tools
@@ -124,6 +124,8 @@ Prices at launch from pictures 031 and the guide; skill from the guide.
 | Car lock pick gun | 8,000 | Car Theft 2 | Cars without alarm |
 | Car key signal cloner | 28,000 | Car Theft 3 | Switches off car alarms; first copy the key near the owner |
 | PRO hacking laptop | 120,000 (review, Dec 2025) | level not found | Longer reach |
+| "Bumper" | not found | not found | A faster but louder and less exact opener for the locks of the first two lockpicks (review, May 2025); perhaps the unnamed "new tool" of patch 1.8 (guess) |
+| Disguise ("suit") | 1,000 (review, Jul 2026) | not found | Works once, then you buy a new one (Jul 2026); a Russian player says it helps little (Dec 2025). Patch 1.9 speaks of residents "spotting you in a disguise" |
 | Cloaking device | 150,000 (reviews, 2025) | New Game+ | Nobody sees you; noise still counts |
 | Round lockpick | not found | farm contract | Special round locks on farms (patch 1.7) |
 | Deciphering device, under-door camera, keycard duplicator, universal window remote | not found | Luxury Houses | Code locks, look under a door, copy cards, open all blinds |
@@ -158,6 +160,7 @@ One point per level (level 3 with two skills learned and no point left in pictur
 | Bolthorn Family MkV | 201 | Blue pick-up, alarm (051) |
 | Vulcan Spectre | 205 | White coupe, alarm, key in the house (052) |
 | Kubra GTS | 207 | Dark sports car, alarm, key in the house (053) |
+| Vinny's car | 304 (two reviews call 304 Vinny's house) | Model and alarm not found (review, Aug 2026; a player of Oct 2019 also took a car on the last mission) |
 | Forklift, skid loader | 305 | Achievements |
 | Santa's sleigh car | Christmas event, place not found | Achievement |
 | Tuned car "TCV23" | 308 | review, Aug 2026 |
@@ -165,6 +168,8 @@ One point per level (level 3 with two skills learned and no point left in pictur
 | Luxardo, Galigati and a third car | Golden Heights | Add-on; one is a 1950s style coupe with doors that open upwards (store picture) |
 | Truck, delivery car | Shopping quarter | Add-on |
 | Robot dog | 901 | Put in the boot like a big thing (081) |
+
+Stolen cars come back: once sold, a car stands in its garage again and can be stolen once more (patch 1.07, Mar 2019; review, Nov 2019).
 
 ## 9. Loot: what BlackBay buys
 
@@ -224,11 +229,11 @@ Put together from goal lines in our pictures and in players' pictures, from the 
 | 23 | Buy the new home; "Take the box near your gate" (own translation, picture 114): the bonus of the family, a bomb | level 23, 27,292 |
 | 24 | "Go to a spy location in the industrial neighborhood" (112) | level 36, 159,181 |
 | 25 | 303: take the hard drive with the proof from the second floor (job 500), hack it at home | level 29, 107,127 |
-| 26 | "Hack the server located on the top floor of 303" | level 37, 387,692 |
+| 26 | "Hack the server located on the top floor of 303"; then put the USB stick into the evidence box (reviews, Dec 2024 and Nov 2026; it probably stands at home, guess). Never sell this box: without it the story cannot go on (Oct 2021). If it does not react, the console word `solazy` pushes the story on (Dec 2024) | level 37, 387,692 |
 | 27 | "Steal the explosives from 302" (069, 106; job 500) | level 32, 9,408 |
 | 28 | 301: steal the detonator | level 36, 170,591 |
-| 29 | 304: put the evidence into the garage (the goal seen in a picture), then the explosives into the office (Wikipedia; review, Nov 2026) | level 34, 7,615 |
-| 30 | Drive to the marked place, press the detonator, credits (110, 111) | end |
+| 29 | 304: put the evidence into the garage (the goal seen in a picture), then the explosives into the office (Wikipedia; review, Nov 2026); the task text says ground floor, but the spot is one floor up (review, May 2025, Japanese). In Nov 2019 the spot in the garage did not react for one player, who could not finish the story | level 34, 7,615 |
+| 30 | Drive to the marked place, press the detonator, credits (110, 111). A stolen car used for this drive is gone afterwards and has to be stolen again (reviews, Oct 2019 and Apr 2025) | end |
 
 The table shows one weak point: the same task was seen with very different purses. The laptop task stands on screen with 4,910 and with 70,084 dollars, the documents of 102 with 93 and with 13,879. The story does not know how rich the thief already is.
 
@@ -277,11 +282,11 @@ The game reads the date of the PC, so players change the clock to get them. One 
 | Houses and buildings, base game today | about 34: 13 + 7 + 9 + about 5 |
 | Houses in the add-ons | 4 + several shops + 4, 4 more announced |
 | Residents or guards per building | 0 to 6 |
-| Tools | 20 in the base game, 12 in the add-ons that are out, 5 announced |
+| Tools | 22 in the base game, two of them known only from players' words, 12 in the add-ons that are out, 5 announced |
 | Skills | 22 |
 | BlackBay orders | 104 in the item guide, without the add-ons |
 | Achievements | 44 |
-| Animals | none found in our pictures or the patch notes; the robot dog of 901 is a thing to steal, not a guard |
+| Animals | none found in our pictures or the patch notes, and a review says that there are no children or dogs (Jul 2021); the robot dog of 901 is a thing to steal, not a guard |
 
 ## 15. What we could not find
 

@@ -10,7 +10,7 @@ How to read the sources in brackets: see the small table in `00-overview.md`. "G
 | What do I see? | The world through the thief's eyes; a small map with view cones; the clock; a noise meter; each resident's day as a coloured bar |
 | What do I decide? | Which house, which hour, which way in, what to carry with a small bag, when to stop, and what to buy next |
 | How do I win? | Each trip: drive or walk over the edge of the quarter with the loot. The whole game: finish the story (blow up the Lombardi mansion), then buy a home, fill it, do contracts, start New Game+ |
-| How do I lose? | Only a trip: taser or handcuffs, an armed resident, or a hit pedestrian send you to the last checkpoint. There is no prison and no fine. The one "game over" screen that a player reports is an advertisement for Prison Simulator after an arrest, probably from the crossover of Nov 2021 (guess; 02, section 11) |
+| How do I lose? | Only a trip: taser or handcuffs, an armed resident, or a person hit with the car, the crowbar or a brick send you to the last checkpoint (hitting somebody: reviews, Jun 2020, Oct 2021, Jan 2023 and Jul 2024; TV Tropes). One player saw it otherwise: whoever is hit with the crowbar lies on the floor for five seconds and the alarm goes off at once (review, May 2026). There is no prison and no fine. The one "game over" screen that a player reports is an advertisement for Prison Simulator after an arrest, probably from the crossover of Nov 2021 (guess; 02, section 11) |
 | Players | One. No co-op, no versus, no shared high score |
 
 ## 2. Time
@@ -19,7 +19,7 @@ How to read the sources in brackets: see the small table in `00-overview.md`. "G
 - Time can only be skipped by sleeping: on the sofa or bed in the base, or in the car when it stands inside a parking space marked "P". You set the hour in a dialog (picture 036).
 - Inside a house time cannot be skipped. Who waits in a wardrobe waits for real. A review with 105 votes asks for a fast-forward while hidden (Jul 2023).
 - After sleeping the player always stands beside the car, and every lock he has picked in that quarter is closed again; loot in bag and boot stays (review, Jun 2025). Sleeping is therefore also a reset button for mistakes.
-- Loot comes back after 24 game hours, but televisions, consoles and paintings do not (Guide 2018; review, Jun 2023).
+- Loot comes back after 24 game hours, but televisions, consoles and paintings do not (Guide 2018; review, Jun 2023). Players saw small things return faster, see section 17.
 
 ## 3. Preparing: how a house is read
 
@@ -31,7 +31,7 @@ Each house has a number, a family name and an entry at the top right of the scre
 |---|---|---|---|
 | Mark people yourself | Time | Outline through walls, about 6 h of the bar per mark | Standing around near a house is suspicious; many players find the waiting dull |
 | Buy a tip on StealYourForums | 80 to 100 dollars for loot or security, 250 to 260 for the routines (picture 032) | Full bar, one-line hints such as "The power switch will turn off the cameras" (picture 097) | Kills the scouting; once bought, the hidden camera can no longer be used in that house (review, Jan 2025) |
-| Micro camera in the letterbox | 700 dollars, Electronics 1 | Full bar after 24 hours, some experience | You must come back for it |
+| Micro camera in the letterbox | 700 dollars, Electronics 1 | Full bar after 24 hours, some experience | You must come back for it; not every house has a letterbox (Guide 2018; one player counts three in Richie R. St, review, Jan 2023) |
 | Binoculars | 1,000 dollars, Appraisal 3 | Marking from far away and the tool each door needs (picture 072) | Holding them in the open makes passers-by call the police (review, Nov 2018) |
 
 **What the timetable looks like.** Residents change their place about every six hours ("Kitchen", "Living Room", "Toilet", "Bedroom", "Out"). The hour in the bar is the hour they *start walking* (review, Jun 2024, 104 votes). They may come home between a few and a few dozen minutes early (Guide 2018). That inaccuracy produces the best moments: "The tension is great, especially when a resident comes home earlier than expected" (review, Nov 2026).
@@ -51,12 +51,12 @@ A house has two or three possible ways in at the start of the game and one or tw
 | Simple lock | DIY lockpick, Lockpicking 1 | Quiet | Door counts as "unlocked": a resident who passes it calls the police |
 | Better lock | Lockpick, Lockpicking 2 | Quiet | Same |
 | Best mechanical lock | Mini electric lockpick, Lockpicking 3 | Silent | Same |
-| Window with glass knife | Lockpicking 4 | Quiet, no alarm | The cut hole is not noticed, the *open* window is, so close it. Does not work when the blinds are down |
+| Window with glass knife | Lockpicking 4 | Quiet, no alarm | The cut hole is not noticed, the *open* window is, so close it: that works only from outside, not from inside (reviews, Nov 2020, Jan 2025, Apr 2025 and Feb 2026); one player calls it nearly impossible from inside (Jun 2021), another says windows cannot be closed at all (May 2022). One had to go out, shut it and so block his only entrance (Nov 2020); another pulls it to from outside and slips in quickly (Jan 2025). Does not work when the blinds are down |
 | Climbing plant on the wall | Climbing gloves, Agility 2 | Quiet | None |
 | Drainpipe | Agility 4 | Quiet | None |
 | From the roof of your own car over a wall | A car, jump key | None | None; the favourite trick of experienced players (reviews, Jun 2020 and Feb 2022) |
 | Electric blinds, garage doors, panels | Hacking PDA from inside, laptop from outside | Silent | An electronic lock cannot be closed again, so somebody will find it |
-| Power box or control panel | Electronics 1, wire cutting | Silent if the right wires are cut | Cameras and alarms are off, but not for ever: a red band counts the seconds until the electricity is back (176 left in picture 100, nearly three game hours). One player found the cameras on again after one hour (review, Jul 2026) |
+| Power box or control panel | Electronics 1, wire cutting | Silent if the right wires are cut | Cameras and alarms are off, but not for ever: a red band counts the seconds until the electricity is back (176 left in picture 100, nearly three game hours). One player found the cameras on again after one hour (review, Jul 2026), another says that devices are reset as soon as you go a little away from the building (Apr 2023). While the police are still around, a panel lets you play the puzzle to the end but unlocks nothing and does not say so (Dec 2026) |
 
 Since patch 1.7 (April 2023) a picked mechanical door can be locked again from inside by holding the mark button. That removes the trace. It does not work on electronic locks, which a player calls a hidden time limit: from the moment you hack the door the clock runs until somebody walks past it (review, Mar 2026).
 
@@ -112,15 +112,15 @@ Not found anywhere: how far people see and hear in metres, the angle of the view
 
 ### The warnings
 
-Red bands and floating words tell what has happened: "Heard by a tenant!" (pictures 049, 057, 101), "A tenant called the police!" (101), "The police were called! Hide or run away!" (016, 048), "Burglary discovered by a tenant!" (players' reviews of 2021 and 2025; in picture 104 in German), "Car parked in a strange place!" (a player's picture that we did not keep, Steam community id 2171247464), and "DETECTED" on a red minimap (048, 101) or in the band itself (049). When the police are called, a small replay at the bottom left shows the moment you were noticed (review, Jun 2024, 104 votes). It is a good idea, but most players never mention it.
+Red bands and floating words tell what has happened: "Heard by a tenant!" (pictures 049, 057, 101), "A tenant called the police!" (101), "The police were called! Hide or run away!" (016, 048), "Burglary discovered by a tenant!" (players' reviews of 2021 and 2025; in picture 104 in German), "Car parked in a strange place!" (a player's picture that we did not keep, Steam community id 2171247464), and "DETECTED" on a red minimap (048, 101) or in the band itself (049). Players also name "Blocking path", "Weird parking spot", "Doing something shady", "Trespassing" and "Seen by tenant" (review, Nov 2019). So short words do give some reasons, but not which trace gave a break-in away. When the police are called, a small replay at the bottom left shows the moment you were noticed (review, Jun 2024, 104 votes). It is a good idea, but most players never mention it.
 
 ### The police
 
 1. The call goes out. About ten seconds later the first car is there (reviews, 2023 and 2026).
 2. Red circles on the map show where they search. Since patch 1.032 they search the house around the last place you were seen and no longer walk straight to you.
 3. Stars show how serious it is. A search lasts about a minute (TV Tropes).
-4. They do not look into hiding places. You can hide in a bin or container, a wardrobe, a bush or a gap between houses, and on Switch also under a bed (pictures 041, 042, 098). You are safe if nobody saw you get in.
-5. If you leave the quarter by car or on foot, the chase is over and you keep the loot.
+4. They do not look into hiding places. You can hide in a bin or container, a wardrobe, a bush or a gap between houses, and, on Switch and in the PC version of 2018, also under a bed (later PC players disagree, see section 17) (pictures 041, 042, 098). You are safe if nobody saw you get in.
+5. If you leave the quarter by car or on foot, the chase is over and you keep the loot in bag and car. On foot, your own car comes home by itself with all that is in it (reviews, Jul 2019, Nov 2022, Jul 2024 and Feb 2026); a big thing still in your arms is lost (reviews, Jul 2024 and Apr 2025).
 6. Close officers use a taser (patch 1.050; picture 102 shows the same weapon fired by a farmer); a police car must ram yours to stop you. Caught means: the screen says "You have been caught!" (translated), a small window replays the shot, and two buttons offer the main menu or the last checkpoint (picture 103). The loot of this trip is lost.
 7. Since patch 1.055 the police remember. After several alarms in one quarter they come faster and then patrol it. The badge on the travel screen shows it, and it fades if you behave. If they know your car, it is hunted: "The police are looking for your car!" (translated, picture 017).
 
@@ -149,12 +149,12 @@ A trip ends when you cross the edge of the quarter. The summary (pictures 034, 0
 
 | Letter | Meaning |
 |---|---|
-| S! | Never seen; probably also needs a good haul (guess from pictures 034 and 092) |
+| S! | Meant for a trip on which nobody saw you; probably also needs a good haul (guess from pictures 034 and 092). One player got it several times although the police had been called, and could not work out the rule (review, Jul 2020) |
 | S, A | Not seen; A also came with five stars when little was taken (picture 092: three things, 37 points; that the small haul is the reason is a guess) |
-| B | Police were called |
-| D | Named by players for a very bad trip. We did not see a C, but it is probable (guess) |
+| B | Police were called; the lowest letter according to the guide of 2018 |
+| D | No source found for a D or a C, both are only probable (guess); the one low letter a player names is an E, after a police call and with "No exp" (review, Oct 2019) |
 
-The Gamepressure guide of 2018 says "the higher the score (up to S), the more points you will get". The summaries in our pictures do not show this between A and S!: each adds a stealth bonus of a quarter of the item experience, rounded down, at five stars, and nothing else (70 + 17 = 87 with S!, picture 034; 30 + 7 = 37 with A, picture 092). What a B or D does to the sum was not seen. A thing you have never stolen before gives ten times as much as a repeat (10 against 1). This single rule pushes players to new houses instead of repeating one.
+The Gamepressure guide of 2018 says "the higher the score (up to S), the more points you will get". The summaries in our pictures do not show this between A and S!: each adds a stealth bonus of a quarter of the item experience, rounded down, at five stars, and nothing else (70 + 17 = 87 with S!, picture 034; 30 + 7 = 37 with A, picture 092). What a B does to the sum is not in our pictures, but the guide says that you "lose a whole lot of experience points", and a review with 112 votes that being spotted once drastically lowers the reward (Jul 2021). A passer-by who only grows suspicious can lower the mark too, without a police call (Guide 2018). A thing you have never stolen before gives ten times as much as a repeat (10 against 1). This single rule pushes players to new houses instead of repeating one.
 
 ## 9. Selling
 
@@ -166,22 +166,22 @@ The Gamepressure guide of 2018 says "the higher the score (up to S), the more po
 | Rent-a-Thug | Damage instead of things: break dishes, toilets, windows | 100 to 500, in the luxury quarter 1,000 to 2,200 |
 | Contract clients (patch 1.7) | Lists of similar things, for example farm tools, games, trains | Money and reputation, which opens new things |
 
-Locked phones, laptops and drives must first be wiped at the bench, jewellery taken apart. The way from the shelf to the money has therefore up to four steps, and that is a strength: "detail" is praised often. But the pawn shop also has a trap: beginners sell there before they see the order list, and one needed story thing could even be sold for ever (reviews, Oct 2021).
+Locked phones, laptops and drives must first be wiped at the bench, jewellery taken apart. The way from the shelf to the money has therefore up to four steps, and that is a strength: "detail" is praised often. But the pawn shop also has a trap: beginners sell there before they see the order list (review, Oct 2021), and one needed story thing, the evidence box of the last chapter (02, section 10, task 26), could even be sold for ever, so that the story had to be begun again (another review, Oct 2021).
 
 ## 10. Driving
 
-The car is a tool, not a sport. Open the door, sit down, start the engine: three separate presses each time, disliked by many (reviews 2019 to 2026). It steers heavily; Screen Rant compares it with a brick on two and a half wheels. Its uses are transport of large loot, bed, wardrobe, ladder and checkpoint. Hitting a person sends you back to the checkpoint; hitting a wall costs repair money. An open car door and open boot before the break-in save the seconds that matter (Guide 2018).
+The car is a tool, not a sport. Open the door, sit down, start the engine: three separate presses each time, disliked by many (reviews 2019 to 2026). It steers heavily; Screen Rant compares it with a brick on two and a half wheels. Its uses are transport of large loot, bed, wardrobe, ladder and checkpoint. A car left outside a "P" space gets reported and towed by the police, which also means the last checkpoint; some say that it happened in a correct space too (reviews, May 2022 and Apr 2023). Two players advise a spot by trees or grass, far from road and pavement (Nov 2019, Feb 2026); a third was reported even deep in the wood (Sep 2026). Hitting a person sends you back to the checkpoint; hitting a wall costs repair money. An open car door and open boot before the break-in save the seconds that matter (Guide 2018).
 
-Cars of other people can be stolen from the skill Car Theft on: search the key in the house, or use the lock-pick gun on cars without an alarm, or the signal cloner on cars with one. For the cloner you first stand near the *owner*, who carries the key, and then near the car (review, Jun 2020).
+Cars of other people can be stolen from the skill Car Theft on: search the key in the house, or use the lock-pick gun on cars without an alarm, or the signal cloner on cars with one. For the cloner you first stand near the *owner*, who carries the key, and then near the car (review, Jun 2020). You leave in the stolen car, and your own comes home by itself with the loot in it (review, Feb 2026). Big things cannot be put into a stolen car (review, Mar 2022). Once sold, a stolen car stands in its garage again (patch 1.07; review, Nov 2019).
 
 ## 11. Difficulty and replay
 
 | Mode | What changes |
 |---|---|
 | Normal (some players call it easy) | Minimap, resident outlines, noise meter and eye |
-| Hard | No minimap, no noise meter, no eye, only the clock is left (picture 115); no outlines through walls, people notice faster; camera beams, loot outlines and timetables stay (GameSkinny 2018; review, Apr 2020). Fans recommend it after the first ten hours |
-| New Game+ (patch 1.06) | After the last scene make a new profile: level 50 and all skills, but no tools, no money, no story and no experience. Routines, locks and loot places are changed; nearly everybody is always at home. The goal is the Cloaking Device for 150,000 dollars |
-| Console (~) | Cheat codes built into the game, for example `freemoney` (10,000), `freeexp` (100), `iknowall` (all tips), `solazy` (skips a stuck story step) (player reviews, Jan 2024 and Dec 2024; one calls them official, nothing from the studio was found) |
+| Hard | No minimap, no noise meter, no eye, only the clock is left (picture 115); no outlines through walls, people notice faster; camera beams, loot outlines and timetables stay (GameSkinny 2018; review, Apr 2020). It is a box to tick when a new game is started (review, Jul 2022); whether it can be changed later was not found. Fans recommend it after the first ten hours |
+| New Game+ (patch 1.06) | After the last scene make a new profile: level 50 and all skills, but no tools, no money, no story and no experience. All three streets are open at once (review, Oct 2019), but contracts, side jobs and add-ons no longer work properly, so finish them first (reviews, Jul 2024 and Jan 2025): some things can then no longer be stolen and some places no longer reached, and the day bars shown differ from what people really do (Jan 2025). Hard mode can be combined with it (review, Apr 2019). Routines, locks and loot places are changed; nearly everybody is always at home. The goal is the Cloaking Device for 150,000 dollars |
+| Console (~) | Cheat codes built into the game, for example `freemoney` (10,000), `freeexp` (100), `iknowall` (all tips), `solazy` (skips a stuck story step, for example when the evidence box does not react after the server of 303) (player reviews, Jan 2024 and Dec 2024; one calls them official, nothing from the studio was found) |
 
 The cloak hides you from people and cameras but not from ears, and it fails while you carry something big (review, Jan 2023). So the last toy of the game still leaves a game.
 
@@ -193,6 +193,8 @@ The game saves by itself when you leave the car, put something in the car box, s
 
 - Big things are loose bodies: they slide, fall through floors, get stuck in door frames and push the player. TheXboxHub and players find this funny and annoying in equal parts.
 - Things inside a drawer do not move with the drawer (reviews, 2025 and 2026).
+- Big flat things thrown the wrong way vanish until you leave the quarter and come back (review, Dec 2026).
+- Swimming pools are traps: whoever falls in does not get out again (reviews, Jun 2020, Sep 2026 and Nov 2026).
 - Cars push people into rows; a car across the pavement stops a whole street (PC Gamer 2018).
 - The boot of the van is a step to every wall. For the mansion 202 this is nearly the only way (review, Jun 2021).
 - Trick with checkpoints: put loot in the car box, sit in, start the engine: saved.
@@ -249,7 +251,8 @@ Not taught, or badly: what makes people suspicious; that a picked door is a trac
 |---|---|---|
 | Blinds close | 7 PM (Guide, tools page) | 9 PM (Guide, house pages) |
 | Shutters of house 201 | 9 PM to 7 AM (Gamepressure) | 10 PM to 11 AM (Steam guide) |
-| Hiding under beds | PC Gamer, press and Switch players: yes | A PC player in 2025: not on PC |
+| Hiding under beds | PC Gamer, the guide of 2018, nine PC players from Nov 2018 to Jan 2019, one more each in Nov 2019 and Jan 2022, and Switch players: yes; a loading tip still says so | PC players of Feb 2020, Nov 2022 and Mar 2025: not possible on PC |
+| Loot is back | After 24 game hours (Guide 2018) | The small things after less than an hour (Mar 2020); most valuables at each return to the quarter (May 2024) |
 | Darkness hides you | Yes (Jul 2022) | No effect (Dec 2023, Dec 2026) |
 | Quick slots | 3 (reviews 2025, 2026) | 4 (review, Dec 2023) |
 | Open cupboards and drawers are noticed | Yes (TV Tropes; review, Feb 2025) | No (review, Jun 2020) |

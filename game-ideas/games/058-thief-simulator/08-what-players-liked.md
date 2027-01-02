@@ -109,7 +109,7 @@ We read 995 positive Steam reviews from start to end (of 35,541; a mixed sample 
 
 ### 11. You steal, you do not kill
 
-**What.** No weapon, no body, no blood. Hurting somebody ends the trip.
+**What.** No weapon, no body, no blood. Hurting somebody with car, crowbar or brick ends the trip.
 **How often.** Only about 10 say it, but with weight; parents mention it.
 **Why it works.** It keeps the crime playful and forces the player to think.
 **In their words.** "This game is Grand Theft Auto without the violence. You steal, you do not kill." (Dec 2019, 25 votes) "players can't just bungle a burglary and shoot up a building to escape - there is a certain finesse to the action" (Nov 2018, 347 votes)
@@ -149,7 +149,7 @@ We read 995 positive Steam reviews from start to end (of 35,541; a mixed sample 
 
 ### 16. Harder, if you want
 
-**What.** Hard mode without map and outlines, New Game+ with changed routines, locks and loot, the cloak as last prize.
+**What.** Hard mode without map and outlines, New Game+ with changed routines, locks and loot, the cloak as last prize. Contracts and add-ons suffer in New Game+ (01, section 11).
 **How often.** About 20.
 **Why it works.** The same houses ask new questions.
 **In their words.** "NG+ mode is particularly clever." (Jul 2022, 52 votes) "Everything is much more intense when you don't get a minimap or person radar" (Nov 2018, 20 votes)

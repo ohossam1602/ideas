@@ -286,3 +286,16 @@ State found: files 00-08 written (00-05 with small open corrections), 91 picture
 ### Taken over (2027-01-02)
 - This game was one of those kept for the Claudes without GitHub. It was taken from them at the owner's word of 2027-01-02. On GitHub there was no sign that somebody had already handed in work on it. If a result still comes in, compare it with this state first.
 - Work goes on from check round 2, on a Linux computer whose network settings refuse every outside website. So checks and repairs rest on the pages, reviews, Steam texts and pictures saved in `_work`.
+
+### Second repair (2027-01-02)
+- All 12 gaps of check round 2 mended, 34 exact corrections put in, the rest by hand. Every review named there was read whole or at the cited place. No web search used.
+- Counted again: no manual or free save, 15 of 997 negative reviews: N61 N69 N184 N209 N369 N385 N530 N535 N555 N608 N680 N730 N747 N877 N889 (words in 12-sources.md).
+
+## Problems and blockers
+- No outside page could be opened on this computer: everything added in the second repair rests on saved pages, Steam texts and reviews.
+- Evidence box of the last chapter: no source says where it stands; "at home" is marked as a guess in 02, section 10, task 26.
+- Hard mode: chosen with a check box at the start of a new game (P444, N12); whether it can be changed later was not found in any review, page or patch note.
+- Rating letters C and D: no source. The only low letter a player names is E (N107).
+- "Bumper" (N807) and the disguise (N926, P866, patch 1.9): price of the first, skill of both and origin not found; that the bumper is the "new tool" of patch 1.8 is a guess.
+- Vinny's car in 304: model and alarm not found (P945 only names it).
+- Still missing because the fan wiki refuses programs: the official list of story tasks and jobs; furniture list and prices of the own house.

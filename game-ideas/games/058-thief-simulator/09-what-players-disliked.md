@@ -13,7 +13,7 @@
 | 5 | Stuck body, low fences, stiff controls | about 130 or more | yes |
 | 6 | Tools are only keys, options shrink | about 50 (estimate) | design unchanged |
 | 7 | Never told why you were noticed | part of point 1 | design unchanged |
-| 8 | No manual save | at least 8 | not added |
+| 8 | No manual save | at least 15 | not added |
 | 9 | Price, add-ons and sequel before fixes | about 80 | yes |
 | 10 | Thin story, nagging phone | about 50 | unchanged |
 | 11 | Taking cars and jewellery apart | about 35 | unchanged |
@@ -52,7 +52,7 @@
 
 **What.** Crashes (many Chinese players at launch: every 5 to 10 minutes), freezes near the end of loading, empty or lost profiles, a quest painting that disappears and blocks the story, an ending that will not finish.
 **How often.** About 230.
-**Why.** One checkpoint system, one story line with unique items. If a unique item is sold, dropped through the floor or lost by a bad save, nothing gives it back.
+**Why.** One checkpoint system, one story line with unique items. If a unique item is sold, dropped through the floor or lost by a bad save, nothing gives it back. One player sold the evidence box of the last chapter by mistake and had to begin again (Oct 2021).
 **In their words.** "Cannot in good conscience recommend a game that is literally unfinishable" (Mar 2025, 26 votes). "These bugs are the only challenge in the game btw." (Jun 2022, 27 votes)
 **Today.** A backup save came in the first week (patch 1.024), cloud saves work since 1.6, and patch 1.9 announced "Safer saves" with a backup of the last good save. Still on 16 Dec 2026: a player cannot use the home computer at the start and so cannot play.
 **For a new game.** Story items cannot be sold, dropped or lost. Keep several save slots and repair a missing quest item by itself.
@@ -86,17 +86,18 @@
 
 ### 7. Never told why the police were called
 
-**What.** A message says that the break-in was noticed, without saying what was seen: an unlocked door, an open window, a sound, the player on the pavement.
+**What.** Short words on the screen name some reasons ("Blocking path", "Weird parking spot", "Trespassing", "Heard by tenant"; review, Nov 2019), but for a discovered break-in the message does not say what gave it away: an unlocked door, an open window, a light. A small replay shows the moment (review, Jun 2024), and one has to guess the rest. Nothing shows in advance what people react to.
 **How often.** Part of point 1.
 **Why.** The game checks many traces. One player counted, among others, unlocked doors and windows, noise, touching locks or gates in view, crouching or slow walking, tools or loot in the hand, and a badly parked car (Jul 2021).
 **In their words.** "The game does NOTHING to tell you what the guards notice and what they don't." (Nov 2023). "One major issue is the lack of a \"caution\" state." (Jul 2021, 112 votes)
-**Today.** A "heard" sign and red banners show that you were noticed; hotfix 1.9.1 moved the sign above the person. The reason is still not told.
+**A trap inside it.** An open window is a trace, but it cannot be shut from inside, only from outside (four reviews, Nov 2020 to Feb 2026; a fifth calls it nearly impossible, Jun 2021, a sixth says windows cannot be closed at all, May 2022). So the thief either leaves the trace or blocks his own way in.
+**Today.** A "heard" sign and red banners show that you were noticed; hotfix 1.9.1 moved the sign above the person. For a found trace the reason is still not told.
 **For a new game.** Show a small picture of what was noticed, then give a few seconds of doubt before the call, with a way to undo it.
 
 ### 8. No save of your own
 
 **What.** The game saves at set moments, mainly around the car. Being caught means "Load checkpoint", and reloading can reset doors and cameras you had already opened.
-**How often.** At least 8 of 997 say plainly that there is no manual save (word search).
+**How often.** At least 15 of 997 say plainly that there is no manual or free save (word search in ten languages, hits read; word list in 12).
 **Why.** The game saves only at its own moments, so every other fault, such as a stray passer-by or a car caught on a stone, costs the whole trip again (reviews, Oct 2021 and Oct 2023). One player writes that without a manual save all design faults are magnified (Dec 2021, translated from Chinese).
 **In their words.** "one unlucky break with a passing NPCs can wipe 20 - 30 minutes of playtime" (Oct 2021). A Chinese player wants an "unstuck" button, because a car caught on a stone meant starting again (translated).
 **Today.** No manual save in any patch note.

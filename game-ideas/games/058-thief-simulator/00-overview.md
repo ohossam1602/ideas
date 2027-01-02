@@ -100,7 +100,7 @@ You are a nameless, silent, bald burglar whom the Lombardi crime family has bail
 |---|---|
 | **One minute** | Look at the minimap cones and the noise meter; listen; hold the key to open a door or drawer without noise; see an outlined thing with price and weight; take it or leave it; look at the clock and at the resident's room name; next room or wardrobe. |
 | **Ten minutes** | Take a job, a tip or an order at the hideout computer; drive to the quarter; stop on a parking place; mark people or fetch the hidden camera from the letterbox; sleep in the car until the right hour; break in; carry big things to the boot; drive over the edge of the map; read the summary (stars, experience, letter); sell. |
-| **Whole game** | Experience, level, skill point, skill, tool, new kind of house, new story call. Quarter after quarter: Greenview St, Richie R., Industrial St; beside them farm, trains and the paid quarters. Then buy a home, finish the revenge, start New Game+ with all skills and no tools. |
+| **Whole game** | Experience, level, skill point, skill, tool, new kind of house, new story call. Quarter after quarter: Greenview St, Richie R., Industrial St; beside them farm, trains and the paid quarters. Then buy a home, finish the revenge, start New Game+ with all skills and no tools (do contracts and add-ons before that: they no longer work properly there, 01, section 11). |
 
 ## Relatives of this game
 
