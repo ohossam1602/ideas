@@ -33,7 +33,7 @@ Five pad buttons and two sticks give seven actions (`096-pad-map.jpg`; pushing i
 ## 3. Physics and hidden helpers
 
 - **Things have weight.** Drawers slide, toys tumble, cloth swings, cans roll, soap slides away, plates clatter. Knocked things make noise that some enemies hear.
-- **Traces:** wet footprints after a puddle, foam on her coat after the wash tubs, dust from a bed when she jumps on it (players). They change nothing in the rules, but many players praise them.
+- **Traces:** wet footprints after a puddle, foam on her coat after the wash tubs, dust from a bed when she jumps on it (players). They change nothing in the rules, but players who like small details enjoy them (for example P54).
 - **Jump Alignment** bends a jump gently toward ledges, handles and lamps. **Beam Alignment** keeps her on a beam if the player roughly holds the direction. Both work in secret (makers, Game Developer 2017).
 - **Limits of these helpers:** on narrow beams, stairs seen at an angle and plate edges players still slip off. The camera turns while the stick stays in the same place, so she walks off to the side (players, very often; see file 09).
 - **No rescue at edges:** if the jump button comes a moment late she falls, and she does not stop at an edge when the stick is released (players).
@@ -45,12 +45,12 @@ Five pad buttons and two sticks give seven actions (`096-pad-map.jpg`; pushing i
 |---|---|---|---|---|
 | **Leeches** (Prison, Depths) | Nearness | Drop down behind her and crawl after her; one touch is the end | Hang in wet, dark places | Run without stopping, use high ground (`015-cages-above-leeches.jpg`) |
 | **The Eye** (Prison, Depths, Residence) | Everything in its cone of light | Turns the child to stone at once | Sweeps left and right in a fixed rhythm | Stay in the shadow of beds, pillars, moving carts (`017-eye-beam-and-upturned-bed.jpg`, `022-moving-cart-as-cover.jpg`) |
-| **The Janitor** (Lair, Hideaway) | Noise: loud boards, fallen toys, a turning crank. He is blind; he also sniffs | Stops, holds his hand to his ear, comes, feels the floor and shelves with his long arms. A striking clock stuns him for a few seconds | Wraps bundles, works on toys at his bench, carries cages | Walk on carpet, crawl, lure him away with thrown things or a television, move while clocks strike (`035-clock-room-shoe-throw.jpg`, `038-silent-carpet.jpg`) |
+| **The Janitor** (Lair, Hideaway) | Noise: loud boards, fallen toys, a turning crank. He is blind; he also sniffs | Stops, holds his hand to his ear, comes, feels the floor and shelves with his long arms. While the clocks strike he is helpless for a few seconds (Gamepressure: it "stuns" him) | Wraps bundles, works on toys at his bench, carries cages | Walk on carpet, crawl, lure him away with thrown things or a television, move while clocks strike (`035-clock-room-shoe-throw.jpg`, `038-silent-carpet.jpg`) |
 | **Monster under the shoes** (Lair) | Steps in the shoes | Rushes along under the surface | None, never seen | Jump from suitcase to suitcase (`030-sea-of-shoes.jpg`) |
 | **The Twin Chefs** (Kitchen) | Sight, loud noise | Run after her, bend down to the furniture, then give up quite soon | Chop, stir, bake, sleep, wash up, scratch under the loose skin | Hide under the nearest table until they return to work; close an oven door or press a machine button to lure them (`043-stealth-beside-the-chef.jpg`) |
 | **The Guests** (Guest Area) | Sight at short distance | Reach over the table, throw themselves down and crawl, roll over each other in a wave | Eat without end, sleep | Never stop running; climb over a fallen Guest's back; swing away on a lantern (`063-guest-dives-to-the-floor.jpg`, `068-wave-of-guests-lantern-swing.jpg`) |
 | **The Lady** (Quarters, Residence) | Any look at the child, running or jumping behind her | Kills at once; later flies at her through the dark | Hums, does her hair before a broken mirror, sits among her dolls | Creep; run and slide; in the last fight hold up a mirror (`075-mirror-flash.jpg`) |
-| **The Granny** (Depths) | Everybody who stays in the water | Drags the child down; later breaks wooden platforms from below | Swims, mostly unseen | Short time in the water, running jumps, throw fish as bait, push a television into the water (`082-sofa-and-granny-hand.jpg`) |
+| **The Granny** (Depths) | Everybody who stays in the water | Drags the child down; later breaks wooden platforms from below | Swims, mostly unseen | Short time in the water, running jumps, throw fish as bait, push a television into the water (`082-sofa-and-granny-hand.jpg`, `083-tv-as-weapon.jpg`) |
 | **Shadow Children** (Residence) | The boy's presence | Walk at him from the dark | Appear in groups | Hold the torch beam on each one until it dissolves (`093-torch-against-shadow-children.jpg`) |
 
 **What works about them**
@@ -76,7 +76,7 @@ Five pad buttons and two sticks give seven actions (`096-pad-map.jpg`; pushing i
 ## 6. Checkpoints
 
 - Saving is automatic, in one slot. A small white eye at the lower right shows it (`037-piano-autosave-eye.jpg`).
-- Lighting a lamp or hugging a Nome shows the same eye, so many players think the lamp is the place of return. It is not: they wake up further back, sometimes past two lamps (players, press).
+- Lighting a lamp or hugging a Nome shows the same eye, so players think the lamp is the place of return (N302, N461, N489, N883). It is not: they wake up further back, sometimes past two lamps (players, press).
 - Quitting the game can throw the player back even further than dying (players).
 - Falling into an earlier room can overwrite the newer checkpoint (players).
 - The Enhanced Edition of 2025 promises "better checkpoint placement" and "gameplay helpers" (Bandai Namco, Steam news, 24 June 2025). The publisher's Q&A of 23 June 2025 says what they are: "more checkpoints and tutorials, reduced loading times".
@@ -84,7 +84,7 @@ Five pad buttons and two sticks give seven actions (`096-pad-map.jpg`; pushing i
 ## 7. Difficulty
 
 - One level of difficulty, no options. PowerPyx rates the way to all trophies 3 of 10.
-- The curve is uneven: the Lair is a hard step after the Prison, then many players find the Kitchen and the Guests easier. The last area is very short.
+- The curve is uneven: the Lair is a hard step after the Prison, then some players find the Kitchen and the Guests easier (N20, N165, N253, P90). The last area is very short.
 - Steam numbers fit this: of Steam players 51.3% finished the Prison, 36.7% the Lair, 32.1% the Kitchen, 30.7% the Guest Area, 30.0% the game (25 December 2026). The big loss is before the end of chapter 1 and in chapter 2. Of those who pass the Janitor, about four in five go on to finish. (Part of the early loss may be people who got it free in 2021 and barely tried it; my guess.)
 - Hardest places named by players: the leech run, the Eye with the moving cart, the crank and trapdoor, breaking the two bars between the Janitor's hands, the run over the Guests' table, the turn in the great chase; in the add-ons the battery carried past the Janitor and the torch fights.
 
@@ -138,7 +138,7 @@ Two or three steps are the normal size. Press and players call them simple. The 
 
 A chase starts with a burst (a door breaks, a shelf falls), runs mostly to the right, needs a run, one or two jumps, one slide, and ends with a swing or a squeeze through a gap that the monster cannot follow.
 
-- **Good:** the way is lit, the enemy is just behind, the end is a real release. Many players call the Guests' wave the best moment of the game.
+- **Good:** the way is lit, the enemy is just behind, the end is a real release. For some players the Guests' wave is the best moment of the game (N766, P154).
 - **Bad:** the great chase in the Guest Area suddenly turns toward the camera; "almost everyone" runs into the wall the first time (player). A swinging door looks like a wall (press: WorthPlaying). One wrong touch and the whole run begins again.
 - **Lesson:** in a chase the player may fail at the *doing*, never at the *finding of the way*.
 

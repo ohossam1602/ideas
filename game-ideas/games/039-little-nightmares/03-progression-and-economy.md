@@ -35,10 +35,10 @@ There is **no experience, no level, no skill tree, no money in the game, no shop
 | Part | Observation | Source |
 |---|---|---|
 | Whole story | 3 to 4 hours, second run about 1 hour | HowLongToBeat values, PowerPyx, players |
-| Chapters | Each is shorter than the one before. One player needed under 30 minutes for the last two together | Steam reviews |
+| Chapters | They get shorter towards the end. Two players say that each is shorter than the one before (P34, P601); in PowerPyx's walkthrough the Lair is the longest (1,575 words; Prison 1,357, Kitchen 1,310, Guest Area 770, Lady's Quarters 399). One player needed under 30 minutes for the last two together (N22) | Steam reviews, PowerPyx |
 | Add-ons | 1 to 1.5 hours each | Gamepressure |
 | Everything | 9 to 10 hours | HowLongToBeat values, PowerPyx |
-| Where people leave | 51.3% of Steam players finish chapter 1, 36.7% chapter 2, then hardly anybody stops: 32.1, 30.7, 30.0% | Steam achievements |
+| Where people leave | 51.3% of Steam players finish chapter 1, 36.7% chapter 2, then the loss is smaller: 32.1, 30.7, 30.0%, almost one in five of those who finished chapter 2 | Steam achievements |
 | Who collects | 10.4% light 20 lamps, 2.7% hug all Nomes, 1.6% do the one-hour run without a death | Steam achievements |
 | Who plays the add-ons to the end | 6.0% The Depths, 5.2% The Hideaway (share of all players of the game, also of those who never bought them) | Steam achievements |
 
@@ -58,7 +58,7 @@ A trap for collectors: replaying one chapter for a single missed Nome can confus
 | Expansion Pass (all three) | 10.99 | -75% | 85% of 455 |
 | Each mask (4), 2017 version; free by finds in the Enhanced Edition | 0.99 | -51% | 100% of 26 (Tengu), 100% of 43 (Fox) |
 | Soundtrack | 4.99 | -75% | 90% of 72 |
-| Enhanced Edition | not sold alone; comes with the game | | 94% of 1,080 (English) |
+| Enhanced Edition | on Steam not sold alone, comes with the game; on Switch 2 it must be bought (section 6) | | 94% of 1,080 (English) |
 | iPhone, iPad, Android | 8.99 | | 4.4 (App Store), 4.6 (Google Play) |
 
 Other prices on record: 15.99 GBP in 2021 (NME); 19.99 USD at the start in 2017 (press). Playdigious names 8.99 EUR for mobile.
@@ -68,8 +68,8 @@ Other prices on record: 15.99 GBP in 2021 (NME); 19.99 USD at the start in 2017 
 1. **One price, once.** No adverts, no paid boxes, no currency. Masks have no effect on play. The Google Play page says "In-app purchases"; what is sold inside the app is not stated there.
 2. **Add-ons that tell the missing half of the story.** Three in eight months (July 2017 to February 2018), sold alone or as a pass.
 3. **Deep sales.** Up to 75% off for years; many reviews say "buy it on sale".
-4. **Gifts as advertising.** Free keys from Bandai Namco's shop until 17 January 2021, shortly before part two (11 February 2021); free on Steam until 30 May 2021. The number of Steam reviews jumped: 2,732 positive in February 2021 and 3,267 in May 2021. 2021 brought 13,943 positive reviews, more than any other year.
-5. **Every new part sells the old one.** Part two, part three and the spiritual follow-up Reanimal bring newcomers; many reviewers write that they saw the game as children on YouTube and bought it years later.
+4. **Gifts as advertising.** Free keys from Bandai Namco's shop until 17 January 2021, shortly before part two (11 February 2021); free on Steam until 30 May 2021. The number of Steam reviews jumped: 2,732 positive in February 2021 and 3,267 in May 2021. 2021 brought 13,943 positive reviews, more than any other year. (These monthly numbers come from the history on the shop page, which adds up to only 57,073 of the 117,153 reviews.)
+5. **Every new part sells the old one.** Part two, part three and the spiritual follow-up Reanimal bring newcomers. Nine of the 999 positive reviews tell that the writer first met the game years before, most of them as a child or at school and in somebody's video, and played it only later (file 08, point 15).
 6. **New platforms late in life:** Switch 2018, Stadia 2020, mobile 2023, PlayStation 5, Xbox Series and Switch 2 in 2025, Xbox Game Pass on 6 January 2026 (Instant Gaming News), China on Android 2026.
 7. **Things around the game:** figures, comics, a novel, a podcast with over 2 million listens by September 2025 (Steam news), and in summer 2027 a place in season 2 of the series Secret Level (Steam news, 11 December 2026).
 
@@ -97,9 +97,9 @@ Other prices on record: 15.99 GBP in 2021 (NME); 19.99 USD at the start in 2017 
 | Point | How often in the 1,000 negative reviews I read | Reason |
 |---|---|---|
 | Too short for the full price | about 196 | 2 to 4 hours for 20 USD; one long review calls less than 10 euros fair |
-| Regional price | about 18, mostly 2017 | China 168 yuan (about 24 USD), Brazil 80 real, dearer than comparable games |
+| Regional price | 12 for their own region, 2017 to 2024; about 33 more call the price in their own money too high | China 168 yuan (about 24 USD), Brazil 80 real, dearer than comparable games (file 09, point 18) |
 | Add-ons cut from the main story, or too dear | about 10 | The Kid's story explains who the eaten Nome was; people feel the key was sold apart |
-| Early buyers pay more | a few | In a sale the Complete Edition cost less than the pass alone (8.99 against 9.99) |
+| Early buyers pay more | a few | In a sale the Complete Edition cost less than the pass alone (8.99 against 9.99 euros, N133) |
 | Add-ons and masks count toward "100%" | a few | Nine of 22 achievements need purchases |
 | Locked add-ons in the chapter list | one long, angry review (N109) | After the end a "!" leads to locked chapters. The player took them for a prize for collectors, collected, and then a shop window opened |
 | Upgrade politics | a few, 2025 | see section 6 |

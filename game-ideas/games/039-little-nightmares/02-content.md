@@ -64,7 +64,7 @@ Percentages: Steam, 25 December 2026, share of players as Steam counts them. The
 | 10 | Hall of shoes | Jump from suitcase to suitcase; something moves below (`030-sea-of-shoes.jpg`) | Unseen monster | |
 | 11 | Corridor and lift | Run, slide under a pipe, hide in a box in the lift while he stands beside you (`032-hiding-in-lift-box.jpg`) | First long chase | |
 | 12 | Toy room | Push a box so a floorboard sinks; creep below the floor; throw a toy to lure him; stay on the carpet | Floor as rule | Statue 4 at the far end below the floor |
-| 13 | Clock room | Wait for the bell, throw a shoe at the button by the door (`035-clock-room-shoe-throw.jpg`) | Noise covers noise | |
+| 13 | Clock room | Wait for the bell, throw a shoe at the button by the door (`035-clock-room-shoe-throw.jpg`) | The bell puts him out of action | |
 | 14 | Library, first part | Climb shelves, cross a hanging piano | | Nome 6 behind the first book stack, candle 14, achievement "Six's Song" |
 | 15 | Library, second part | Boards between shelves; books and carpet instead of bare floor (`038-silent-carpet.jpg`) | | Candle 15 above the shelf |
 | 16 | Television room | Switch on the set, take the crank, sneak out while he feels the screen | Lure with a machine | Candle 16 in the middle of the library |

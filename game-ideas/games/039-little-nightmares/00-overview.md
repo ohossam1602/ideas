@@ -22,7 +22,7 @@ All facts were read on 25 December 2026 unless another date is given. Full addre
 | Sales | 1 million by August 2018, 2 million by May 2020; the whole series 20 million by 24 June 2025 | Wikipedia, Steam news |
 | Achievements | 22 (13 base game, 9 add-ons) | Steam, PowerPyx |
 
-**How long is it really?** HowLongToBeat values as quoted on the GOG shop page (seen only as search-result text): story 3.5 hours, with extras 5, everything 9. PowerPyx (2025): story about 3 hours, add-ons about 3, all trophies 10 or more. Reviewers of 2017 name 2 to 7 hours. A run without mistakes takes about 50 minutes (PowerPyx).
+**How long is it really?** HowLongToBeat values as quoted on the GOG shop page (seen only as search-result text): story 3.5 hours, with extras 5, everything 9. PowerPyx (2025): story about 3 hours, add-ons about 3, all trophies 10 or more. Reviewers of 2017 name between "two to three" (bit-tech) and "seven or eight" hours (Destructoid). A run without mistakes takes about 50 minutes (PowerPyx).
 
 ## Scores (25 December 2026)
 

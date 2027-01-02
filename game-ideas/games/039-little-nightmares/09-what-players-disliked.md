@@ -3,7 +3,7 @@
 ## How to read this file
 
 - **Read:** all 1,000 collected negative Steam reviews, 27 April 2017 to December 2026. They belong to the shop page of the 2017 version. Only about 5 of 100 reviews on Steam are negative (6,129 of 117,153), so this file is about a loved game with clear faults.
-- **"How often":** "about 414" is my hand count over all 1,000 negative reviews (one review can count for several points). A percentage is an exact script count: how many of the 430 **English** negative reviews contain a word of that subject; in brackets the same for the 284 English *positive* ones. A complaint that also stands in positive reviews is a real one.
+- **"How often":** "about 414" is my hand count over all 1,000 negative reviews (one review can count for several points). A percentage is a script count of bare word hits: how many of the 430 **English** negative reviews contain a word of that subject; in brackets the same for the 284 English *positive* ones. Points 10, 11, 12, 15, 17, 18 and 19 were counted again on 2 January 2027 over all 1,000 reviews with word lists in several languages, and every hit was read (lists in file 12). A complaint that also stands in positive reviews is a real one.
 - Middle play time when writing: 3.6 hours. 273 of 1,000 wrote after less than 2 hours, 34 took their money back.
 - P or N plus a number = review in `_work/reviews`; "translated" = by me.
 - **For us** = what it means for a new game. The answers are in file 11, which uses the numbers of this file.
@@ -74,21 +74,22 @@
 
 ### 10. Enemies that break their own rule
 - **What:** the blind man comes without a sound; Chefs see through a table; hands pull the hero through the air.
-- **How often:** not counted alone; part of points 1 and 8 and of many long reviews (N194, N404, N502, N651, N680, N838, N931, N936).
+- **How often:** about 41 of 1,000. Roughly half were found without a reason they could understand (for example N55, N122, N194, N502, N546, N701, N838), roughly half were caught from out of reach or through a wall or floor (for example N61, N189, N277, N479, N633, N680, N761, N931, N936, N969).
 - **Reason:** scenes are partly staged: at a certain point he *always* turns round. The catching movement starts before the hand arrives and sucks her in. There is no sign whether one is hidden (also Wccftech and Slant).
 - **Voices:** the creature "does not ACT blind" (N838). "I'd teleport 5 feet across the room into the enemy's hand" (N936).
 - **For us:** a rule is a promise. If the script must cheat, it should cheat in favour of the player.
 
 ### 11. Three buttons at once
 - **What:** hold run, press jump, hold grab, push up. Hands cramp; mixing up buttons kills.
-- **How often:** not counted alone; part of the 414.
+- **How often:** about 23 of 1,000 complain of too many buttons at once, of having to hold a button all the time, or of run and jump lying under the same thumb (for example N186, N211, N366, N451, N527, N550, N715, N736, N983). They are part of the 414.
 - **Reason:** no choice of buttons on the pad, no "press once", nothing for people with weak hands.
 - **Voices:** "clamping down on a grab button while simultaneously trying to sprint and jump" (N983).
 - **For us:** never more than two at once.
 
 ### 12. Waiting: slow scenes and credits that cannot be skipped
 - **What:** hunger walks, eating, waking up after death; five to six minutes of credits, which run *slower* when one tries to skip them, and an important scene behind them.
-- **How often:** about 21 name the credits.
+- **How often:** about 35 of 1,000 complain that the credits are too long or cannot be skipped; so do 6 of the 999 positive reviews (P87, P112, P156, P520, P791, P824).
+- **Reason:** the last scene stands behind the credits, so whoever wants it cannot simply close the game (N253: "All that for one extra scene"). Players read it as their time being wasted: "Seriously, stop wasting our time" (N785); N7 even suspects that the credits are there to push the play time past the limit for a refund.
 - **Voices:** "incredibly long unskippable credits" (N7, 205 votes).
 - **For us:** everything seen once can be skipped.
 
@@ -105,8 +106,9 @@
 
 ### 15. The best monster comes first
 - **What:** after the Janitor the Chefs, Guests and Lady feel easier; chapter 5 brings little new play.
-- **How often:** not counted; in many long reviews (N20, N55, N165, N303, P601), PC Gamer and Destructoid.
-- **Reason:** each chapter is shorter; the later monsters are fat and slow; the player has become strong in practice.
+- **How often:** about 8 of 1,000. Four say that the later monsters are weaker or harmless (N20, N165, N435, N643), four that the last chapters are thin or rushed (N22, N55, N175, N452). In the positive reviews P29 finds the monsters ever friendlier and P94 sees fewer new ideas in each part. PC Gamer and Destructoid say it too. Not everybody agrees: for N182, N239 and N303 the Guests' chapter is the best.
+- **Reason:** from the third chapter on each is shorter than the one before (file 03, section 3); the later monsters are fat and slow; the player has had his hardest training with the Janitor (N20: "overtrained").
+- **Voices:** "we begin with the worst that the game has to offer, then proceed steadily to the most harmless and visually uninteresting" (N165).
 - **For us:** begin with a hint of the worst, meet it in the middle, and turn it round at the end.
 
 ### 16. The eaten friend
@@ -118,19 +120,23 @@
 
 ### 17. The add-ons
 - **What:** paid separately, needed for the full list of achievements, harder and buggier; after the end a "!" in the menu leads to locked chapters that look like a prize (N109).
-- **How often:** about 20 by hand; add-ons are named by 14% (26%).
+- **How often:** about 78 of 1,000: about 29 are angry about paying for them, about 49 about their quality. The word itself stands in 14% of the English negative reviews (26%).
+- **Reason:** to pay: nine of the 22 achievements of the main game can only be had with them (N175, N332, N365, N636, N842), and early buyers got no better price (N132, N133). To play: new rules are not explained and no hint helps (N121, N627), it is darker and the torch is hard to aim (N119, N681), and crashes and stuck Nomes are reported (see the table of bugs).
 - **Voices:** "NOTHING off the DLC, on a game that is a year and a half old" (N124: a recommendation turned into a "no" because of the sale policy).
 - **Play:** throwing Nomes again and again, a torch that needs a third hand, water that shows its age.
 - **For us:** sell more world, not the missing answer; show shop items only in the shop.
 
 ### 18. Regional prices, languages, and the free upgrade that left people out
-- **What:** China 168 yuan and Brazil 80 real at the start, dearer than comparable games (about 18 reviews). Only Traditional Chinese until 2025. In October 2025 owners of a gift copy did not get the Enhanced Edition for a week; and it is a separate app without old saves and achievements (N871, N872).
+- **What:** China 168 yuan and Brazil 80 real at the start, dearer than comparable games. Only Traditional Chinese until 2025. In October 2025 owners of a gift copy did not get the Enhanced Edition for a week; and it is a separate app without old saves and achievements (N871, N872).
+- **How often:** about 50 of 1,000. 12 complain of the price for their own region, 11 from China (N5, N10, N22, N25, N50, N98, N181, N198, N258, N468, N722) and one from Brazil (N44); about 33 more only call the price in their own money too high (yuan, real, rouble, zloty, lira). 4 miss Simplified Chinese (N142, N706, N722, N844), one cannot read the letters of the Traditional one (N312), 3 were left out of the upgrade or warn of it (N559, N871, N872).
 - **Reason:** decisions far from the play. They cost stars all the same.
+- **Voices:** "Congratulations to the China region on the third highest price in the world" (N198, translated). "the enhanced edition isnt an update its another version of the game" (N872).
 - **For us:** see file 03, section 6.
 
 ### 19. No reason to come back
 - **What:** one way, one end, collectibles that change nothing in the world (the Enhanced Edition of 2025 lets finds unlock the masks).
-- **How often:** replay is named by 10% (15%, there with joy).
+- **How often:** 19 of 1,000 say that there is little or no reason to play it again. Even in the English positive reviews as many say "once is enough" as look forward to a second run (10 each of 284).
+- **Reason:** "there are no secret endings or unlockable items/characters" (N168), one straight way (N421) and "no choice" (N673); the second run is the same one in another hat (N38).
 - **Voices:** "There is also no notable replayability unless you count a few sparse collectibles." (N218)
 - **For us:** let the second run show something else, for example the same house from another height.
 
@@ -158,11 +164,11 @@
 
 ## CHANGES THAT MADE IT WORSE
 
-No patch that spoiled the play is named in any review I read. What cost trust were **decisions around the game**: add-ons announced soon after the start (some felt cut content), the season pass dearer than the Complete Edition in a sale (2018), the gift copies left out in October 2025, bonus content taken away after a refund (P880). In October 2024 about 53 negative reviews arrived in one month because Chinese players protested against the publisher for a quarrel at a Tekken tournament; that says nothing about this game (N770; PC Gamer).
+No patch of the 2017 version that spoiled the play is named in any review I read. About the Enhanced Edition of 2025 they disagree: N890 calls it full of bugs and worse than the original, N892 and N977 prefer it. They all stand on the page of the old version; the reviews on the new edition's own page (94% of 1,080 English ones positive) were not read. What cost trust were **decisions around the game**: add-ons announced soon after the start (some felt cut content), the season pass dearer than the Complete Edition in a sale (2018), the gift copies left out in October 2025, bonus content taken away after a refund (P880). In October 2024 the share of good reviews fell to 90% for one month (516 positive, 53 negative; the months around it had 45, 34 and 40 negative ones). Part of that may be a protest of Chinese players against the publisher, who had shut a Chinese player out of a Tekken tournament (guess). How many it were is not known: of the 9 collected negative reviews of that month only one reads like it (N770: "sanctioned" overnight, he looked for a game of this publisher to leave his mark, translated), and PC Gamer's report on the quarrel does not name this game.
 
 ## WHY PEOPLE STOPPED, AND WHERE
 
-Steam, 25 December 2026: 51.3% of all owners finish chapter 1, 36.7% chapter 2; after that almost nobody leaves (32.1, 30.7, 30.0%). Many of the others probably never really started, because the game was given away twice (guess).
+Steam, 25 December 2026: 51.3% of all owners finish chapter 1, 36.7% chapter 2; after that far fewer leave (32.1, 30.7, 30.0%: almost one in five of those who passed the Janitor). Many of the others probably never really started, because the game was given away twice (guess).
 
 Places where people stopped, or nearly did:
 

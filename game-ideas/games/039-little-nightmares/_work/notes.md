@@ -443,3 +443,13 @@ c242-c248 OFFICIAL CHARACTER CUT-OUTS on white, 500x700: Six with key (c242), La
 ### Taken over (2027-01-02)
 - This game was one of those kept for the Claudes without GitHub. It was taken from them at the owner's word of 2027-01-02. On GitHub there was no sign that somebody had already handed in work on it. If a result still comes in, compare it with this state first.
 - Work goes on from the first repair, on a Linux computer whose network settings refuse every outside website. So repairs and checks rest on the pages, reviews, Steam texts and pictures saved in `_work`.
+
+## First repair, 2 January 2027
+- All 11 gaps of checks/039-1.md and the small things mended; the counts of 08 (points 1, 4 to 15) and 09 (points 10, 11, 12, 15, 17, 18, 19) made again on the whole texts, hits read; word lists and review numbers in 12-sources.md.
+- Helper scripts of this repair: _work/tmp/rp_hits.py (search with snippets), rp_ctx.py (passages), rp_show.py (whole reviews).
+
+## Problems and blockers
+- No web page and no new picture could be fetched on this computer (network settings); no web search was needed.
+- The reviews on the Enhanced Edition's own shop page were not collected, so what players think of its checkpoints and bugs rests on single remarks (N890, N892, N977) and its rating.
+- Hand counts "about N of 999 or 1,000" in points 1 to 9, 13, 14 and 16 of file 09 and the first value in file 08 come from notes made while reading; they were not repeated with word lists.
+- Still not found: see the last table of 12-sources.md.
