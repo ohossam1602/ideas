@@ -1,12 +1,12 @@
 # Hello Neighbor: sources
 
-All pages were fetched with the shared tool, one request a second, respecting robots files. A site that refused was not asked again. Pictures and their addresses are listed one by one in `images/index.md` (46 addresses). Reviews, patch notes and achievement text came from Valve's own interfaces.
+All pages were fetched with the shared tool, one request a second, respecting robots files. A site that refused was not asked again. Pictures and their addresses are listed one by one in `images/index.md` (44 different addresses). Reviews, patch notes and achievement text came from Valve's own interfaces.
 
 ## Steam data
 
 | Source | Address | Read on | What came from it |
 |---|---|---|---|
-| Store facts | https://store.steampowered.com/app/521890/ | 2026-12-25 | price, dates, languages, description, review history, achievement count |
+| Store facts | https://store.steampowered.com/app/521890/ | 2026-12-25 | price, dates, languages, description, achievement count; the review histogram by month (31,094 reviews), added up by year in file 03 |
 | Reviews | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | 999 negative and 1,090 positive reviews (most helpful of ten periods, all languages), totals 30,479 positive and 4,769 negative; read by an earlier teammate, tallied in files 08 and 09 |
 | Announcements | https://store.steampowered.com/news/app/521890/ | 2026-12-25 | 85 posts: patch notes, dates |
 | Players in game | https://steamcommunity.com/app/521890 | 2026-12-25 | 570 playing at 00:28 (PC time) |
@@ -66,6 +66,8 @@ All pages were fetched with the shared tool, one request a second, respecting ro
 | https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/HelloNeighbor | 2026-12-25 | tropes: speed, tone, foreshadowing |
 | https://play.google.com/store/apps/details?id=com.tinybuildgames.helloneighbor | 2026-12-25 | phone rating, downloads, ads, purchases, player reports |
 | https://apps.apple.com/us/app/hello-neighbor/id1386358600 | 2026-12-25 | phone rating, age, in-app purchases and prices, device needs, a few reviews |
+| https://bleedingcool.com/games/hello-neighbor-mobile-devices-july | 2026-12-25 | the developers' list of touch controls for the phone beta (10 May 2018) |
+| https://www.ludo.guide/guide/hello-neighbor/getting-started/ui-overview | 2026-12-25 | a table of pad buttons; not used, because it contradicts the in-game key list and Game Informer |
 | https://www.nintendo.com/us/store/products/hello-neighbor-switch/ | 2026-12-25 | Switch page |
 | https://store.playstation.com/en-us/concept/232076 | 2026-12-25 | PlayStation page (did not clearly match this title) |
 | https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-1407177.html | 2026-12-25 | PEGI 7, release, size |
@@ -143,7 +145,7 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | https://helloneighbor.wiki.gg/wiki/Giant_Neighbor | 2026-12-25 | wiki: finale boss, pictures |
 | https://helloneighbor.wiki.gg/wiki/Command_Console | 2026-12-25 | wiki: console |
 | https://helloneighbor.wiki.gg/wiki/Glitches_and_Bugs | 2026-12-25 | wiki: known bugs |
-| https://helloneighbor.wiki.gg/wiki/Hello_Neighbor/Patch_Notes | 2026-12-25 | wiki: patches 1.1 to 1.3 and the 2026 console update |
+| https://helloneighbor.wiki.gg/wiki/Hello_Neighbor/Patch_Notes | 2026-12-25 | wiki: patches 1.1 to 1.3; the 2026 console update (only source for it, no day given; see 00 and 04) |
 | https://helloneighbor.wiki.gg/wiki/Hello_Neighbor/Concept_Art | 2026-12-25 | wiki: concept drawings (pictures) |
 | https://helloneighbor.wiki.gg/wiki/Scrapped_Storylines | 2026-12-25 | wiki: dropped stories |
 | https://helloneighbor.wiki.gg/wiki/Category:Places | 2026-12-25 | page list |
@@ -254,5 +256,7 @@ Read by teammates for facts about rooms, items, characters and test builds. The 
 | Xbox One Metacritic score 42 (13 reviews) | taken from a search excerpt, page not opened |
 | Achievement percentages | the Steam stats page shows none to an unsigned visitor (read after a pause) |
 | Console prices, Xbox and PlayStation pad layout | Nintendo, PlayStation and gamepressure pages: nothing usable |
+| Touch layout of the finished phone version, and a picture of the phone screen | saved Google Play and App Store pages (they hold text only), wiki, Steam news, reviews; three web searches on 2 January 2027 gave only titles, no text. Only the beta's layout of May 2018 is known (07) |
+| Day and console names of the 2026 console update | wiki patch page (none given), Steam news (not mentioned) |
 | Sales per platform | not published in the pages read |
 | Full dialogue or text | the game has none to quote |

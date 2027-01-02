@@ -100,7 +100,7 @@ Answers 09-10 and 09-3 (keeps 08-8). He visibly tires, worries and grieves (sitt
 
 - A touch layout with one large context button, a hold ring, a drag-to-aim throw with the landing point shown (answers 09-5).
 - Climbing by a button near marked edges, so no fine jumping.
-- A small house and simple physics so it holds 30 frames a second on a mid phone; players of the phone port report far less (09, "Updates and versions").
+- A small house and simple physics so it holds 30 frames a second on a mid phone; reports on this game's phone port differ: one review of December 2026 gives 10 on a new phone, one of 2021 had seen no frame drops before an update (09, "Updates and versions").
 - Save after every key; chapters of 10 to 20 minutes.
 - One free chapter, then one purchase; no ads inside a chase, no paid random boxes.
 - Sound cues doubled with pictures for players without headphones.

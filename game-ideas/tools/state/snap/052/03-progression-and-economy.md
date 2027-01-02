@@ -58,14 +58,26 @@ A hard throw is available from the start; it was once meant to be won in a cut "
 
 **Price and fairness.** The complaint that the game was not worth USD 30 is one of the most common (09-6). Many players call the sale price fair, and about 144 of the 1,090 positive reviews say to buy it only on sale.
 
-## How it did over time (Steam reviews by period)
+## How it did over time (Steam reviews by year)
 
-| Period | Positive | Negative | Share positive |
+| Year | Positive | Negative | Share positive |
 |---|---|---|---|
-| December 2017 (launch) | 278 | 167 | 62 % |
-| November 2019 | 165 | 8 | 95 % |
-| January 2020 | 154 | 6 | 96 % |
-| January 2021 | 219 | 18 | 92 % |
+| 2017 (December only, launch) | 278 | 167 | 62 % |
+| 2018 | 602 | 210 | 74 % |
+| 2019 | 643 | 106 | 86 % |
+| 2020 | 1,746 | 256 | 87 % |
+| 2021 | 1,786 | 262 | 87 % |
+| 2022 | 2,128 | 336 | 86 % |
+| 2023 | 2,313 | 351 | 87 % |
+| 2024 | 3,073 | 388 | 89 % |
+| 2025 | 5,384 | 636 | 89 % |
+| 2026 (to 25 December) | 9,379 | 1,050 | 90 % |
+
+Basis: Steam's review histogram for app 521890, read on 2026-12-25, added up by year; it holds 31,094 reviews. The all-time figure in 00 (86 %) rests on 35,248 reviews; why the two differ is not said there.
+
+- The rise came in two steps, from 62 to 74 % in 2018 and to 86 % in 2019; since then the yearly figure has hardly moved.
+- Single months swing more: the lowest were May 2018 (58 % of 78) and September 2018 (60 % of 45), both below the launch month; the highest were January 2020 (96 % of 160) and November 2019 (95 % of 173).
+- More than half of all reviews in the histogram (16,449 of 31,094) were written in 2025 and 2026.
 
 Read with care: patches, a large price cut and a later, younger audience that had watched it on video all arrived in the same years (the numbers show the change, not its cause).
 

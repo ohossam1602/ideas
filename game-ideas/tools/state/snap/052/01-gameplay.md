@@ -23,8 +23,8 @@ The player is a boy (later a man) in first person. He walks into a neighbour's c
 | Throw | Hold the right mouse button; longer hold = farther and harder. A short click only puts the object down and does not break windows (GS) |
 | Use an item | Left mouse button (magnet, umbrella, toy rifle, crowbar, watering can) |
 | Interact | E: doors, levers, valves, wardrobes, paintings |
-| Look through a keyhole | Use the keyhole of a door, then look left and right (GS) |
-| Hide | E on a wardrobe opens both doors and climbs in; beds also work |
+| Look through a keyhole | Use the keyhole of a door, then look left and right (GS). Not a safe spot: since patch 1.3 he can knock the door out while you look (Steam post, 30 November 2018) |
+| Hide | E on a wardrobe opens both doors and climbs in; crawling under a bed also works (PC Gamer, bit-tech). Lying low in the bathroom or standing on a bed no longer protects: since patch 1.3 he can catch you there (Steam post, 30 November 2018) |
 | Block a door | Put a chair under it |
 
 ## Goals, winning and losing
@@ -37,7 +37,14 @@ The player is a boy (later a man) in first person. He walks into a neighbour's c
 | Act 3 | Win three powers, get keycard and crowbar, open the basement | Basement run |
 | Finale | Bring down the giant neighbour, protect the child Nicky | Credits |
 
-**Being caught.** The neighbour grabs you, the screen fades, and you stand again outside your own house (in Act 2 you stay inside his walls). Your inventory stays, opened doors and finished steps stay, he keeps the key hooks and boards he had. What changes is that he may add boards, cameras or traps. So being caught is often used on purpose, to get home fast or to turn day into night.
+**Being caught.** The neighbour grabs you, the screen fades, and you stand again outside your own house (in Act 2 you stay inside his walls). The time of day may change (Wccftech). Nothing of yours is taken back, and nothing of his is cleared away:
+
+| Side | After a capture |
+|---|---|
+| Yours | Your inventory stays; opened doors and solved steps stay (P24); things you moved lie where you left them (P286, N300): COGconnected found the box still on the shelf and even the lawnmower still running. A chair you pulled away from a door is not put back (Wccftech) |
+| His | The boards, cameras and bear traps he has already set stay, and new ones come on top where he met you (Plugged In; P37; P67 counted 18 cameras in one room). Broken windows are repaired (N335, N704) or, if you keep using them, boarded (bit-tech). He may still be standing where he caught you (N782, Wccftech) |
+
+One review says the opposite, that solved puzzles were reset as well (N704). Loading a save also puts you back at the start point (N254). So being caught is often used on purpose, to get home fast or to turn day into night.
 
 **Exceptions.** In the Act 1 basement chase a catch only puts you back at the start of that corridor. In the fear rooms a catch resets the room. A long fall kills (and returns you home); the train knocks you over or kills; the mechanical shark throws you back into the yard.
 
@@ -58,6 +65,8 @@ The player is a boy (later a man) in first person. He walks into a neighbour's c
 | Fallen or moved objects | Sets traps and cameras near them | wiki |
 | You hide in a wardrobe he saw you enter | Opens it and pulls you out; hidden unseen, you are usually safe unless he stands close | wiki, GS |
 | You climb out of his reach | Sucks you down with a vacuum cleaner (since patch 1.3, 30 November 2018) | wiki, news |
+| You are in the bathroom or on a bed | Catches you there too (since patch 1.3) | news, wiki |
+| You look through a keyhole | Can knock the door out in front of you (since patch 1.3) | news, wiki |
 | A chair-propped door | Slams into it until the chair gives (four blows) | wiki |
 | The power goes off at the fuse box | Is drawn to it | wiki |
 | You leave his property | Gives up the chase at the boundary | Plugged In |
@@ -76,11 +85,12 @@ The player is a boy (later a man) in first person. He walks into a neighbour's c
 |---|---|---|
 | Thrown object (a mug is enough) | Staggers him for a few seconds | Hold the throw for a stronger hit (GS) |
 | Toy rifle (Act 3) | Endless pellets; slows him, breaks glass, hits levers, disarms traps and cameras | wiki |
-| Bear trap you set or pick up | Holds him while he chases | He ignores his own traps while chasing (wiki) |
+| Bear trap you set or pick up | Holds him for a short time, only while he chases you | Not reliable: sometimes your trap closes and he runs on. His own traps: the wiki's Bear Trap page says they never hold him in a chase, its page on him says you can lure him into them |
 | Glue jar | Slows him if he steps in it | |
 | Chair under a door | Buys seconds | |
-| Wardrobe, bed, locker | Hides you if unseen | |
-| Smashing a far window, cutting the power, turning on a TV | Draws him away | Players say the TV and lawnmower do not work |
+| Wardrobe, under a bed, locker | Hides you if unseen | On top of a bed he can catch you since patch 1.3 |
+| Smashing a far window, cutting the power | Draws him away (wiki) | |
+| Switching on a TV or the lawnmower | Meant as bait (the producer named the TV remote, Impulse Gamer, 28 October 2017) | One player found that he ignores both and reacts only to the power switch, and not always to that (N120) |
 | Shove (Act 3, from the school) | Push him off when he grabs you: press jump repeatedly | "about 30 seconds" between uses (wiki, Fear School) or "once per break-in" (wiki, Act 3) |
 | Crouch and stay still (Act 3, from the supermarket) | Invisible | Moving ends it |
 | Bear trap on your foot | Tap the jump key repeatedly to get out | |
@@ -122,7 +132,7 @@ The rest of Act 1: at the back of the house the magnet lifts a lockpick through 
 
 ## How the game teaches itself
 
-- No tutorial and no objective text; TheXboxHub found the controls listed only on the pause screen.
+- No tutorial and no objective text; TheXboxHub found the controls listed only on the pause screen. One player says the phone version does have a control tutorial (P209).
 - It teaches by showing: the opening lock and key, the ring on the dot, the noise of glass that brings him, pictures on walls (in Act 3 a painting shows how to furnish a child's room), a hanging sign in the supermarket with two eyes and two figures that explains crouching.
 - A bear trap shows a hint to hammer the jump key.
 - What it does not teach: that you must hold E, that a longer hold throws harder, what is a puzzle and what is decoration (players, GameSkinny).
@@ -150,4 +160,4 @@ Single player only. Mods: a mods menu (patch 1.1.8) and Steam Workshop (1.1.9, F
 | Alpha 4 | 4 May 2017 | Fear sequences and new powers, the family, super jump, day and night |
 | Beta 3 | 14 August 2017 | 8 floors and 20 rooms (the release's Act 3 has 24), giant boss, new birthday puzzle; about 40 % of the final game (tinyBuild) |
 
-Changes after release that matter for play: Friendly mode (1.1), physics changes (1.1.2), act selection (1.1.5), puzzles "with more intuitive hints" and a new Act 3 cutscene (1.1.6), manual saves and better navigation for the neighbour (1.2, June 2018), the vacuum cleaner and hit sounds (1.3, November 2018).
+Changes after release that matter for play: Friendly mode (1.1), physics changes (1.1.2), act selection (1.1.5), puzzles "with more intuitive hints" and a new Act 3 cutscene (1.1.6), manual saves and better navigation for the neighbour (1.2, June 2018), the vacuum cleaner and hit sounds (1.3, 30 November 2018). The same patch 1.3 took away three safe spots: he can now catch you in the bathroom and on beds, and he can knock a door out while you look through its keyhole (developers' Steam post; the wiki patch notes agree).

@@ -50,7 +50,7 @@ Aaron's voice is credited to Alexander Dorokhin (wiki). Nobody speaks a line of 
 
 ## Humour and tone
 
-- A family tragedy (death, a locked-up child, a man who has lost his mind) wrapped in a bright, crooked cartoon. TV Tropes: "A horror game that happens to look like a Pixar movie." The designer put the style "between Tim Burton and Pixar" (summary of the Game Developer interview).
+- A family tragedy (death, a locked-up child, a man who has lost his mind) wrapped in a bright, crooked cartoon. TV Tropes: "A horror game that happens to look like a Pixar movie." Game Developer writes that the team itself acknowledges a style "somewhere between Tim Burton and Pixar", though it was never the intention (8 December 2017).
 - No blood and no corpses: a cardboard cut-out stands for the daughter, an empty bed for the wife, a coffin holds only a key (TV Tropes).
 - Slapstick from the physics: mugs bouncing off his head, a yelp when a trash can fells him, tomatoes in your face, furniture piled in the street, both of you jumping through windows.
 - The team says it did not set out to make a horror game, more a suspenseful thriller; bright pictures make it easier on children, while one of its own artists would not play it alone (Game Developer, 8 December 2017).
