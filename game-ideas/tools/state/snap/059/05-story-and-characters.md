@@ -57,7 +57,7 @@ Store text calls the goat the latest "simulation technology"; in Waste of Space 
 | Deadgoa7 / the DJ | Skyscraper roof | A parody of the musician deadmau5 with a mouse head (`images/106-rooftop-concert-with-dj.jpg`) |
 | Four turtle fighters | Sewer | Parody of a cartoon team (`images/026-turtle-fighters-in-the-sewer.jpg`; do not copy) |
 | Dancers, barbecue woman, hat seller | City Bay | Small scenes |
-| The developers | Their own office, and an island | Makers as targets (`images/008-coffee-stain-office.jpg`). Their beach party island holds a stripper cage and a paddle pool of wine (**not for ours**) |
+| The developers | Their own office, and an island | Makers as targets (`images/008-coffee-stain-office.jpg`). Their beach party island holds a stripper cage and a paddle pool of wine (**not for ours**: a paddling pool of lemonade and a dance floor) |
 
 **MMO cast** (givers of the 27 quests)
 
@@ -70,9 +70,9 @@ Store text calls the goat the latest "simulation technology"; in Waste of Space 
 | King of Goatwind | Afraid of his giant pet ant; later sends you against the Old Goat and then says he was joking |
 | McSlowpants | Walks home so slowly that players swallow him into the inventory |
 | Krirkman | Looks for a lost "dirge", which is a tin opener (parody of a famous online-game quest) |
-| Ariel Waterhouse | Misses Miranda on the beach (love story, **not for ours**) |
-| The wizard in Twistram | Wants a demon's horn to open a portal (wizard theme **not for ours**) |
-| A pig in Goatwind | Wants crisps and soda (quest "Wizard Ascension"; wizard theme **not for ours**) |
+| Ariel Waterhouse | Misses Miranda on the beach (love story, **not for ours**: two old friends) |
+| The wizard in Twistram | Wants a demon's horn to open a portal (wizard theme **not for ours**: an inventor whose lift lacks one part) |
+| A pig in Goatwind | Wants crisps and soda (quest "Wizard Ascension"; wizard theme **not for ours**: training for a snack contest) |
 | Invented players | Argue in the chat: one says microwaves are too strong |
 
 **PAYDAY crew** (change at any time)
@@ -84,9 +84,9 @@ Store text calls the goat the latest "simulation technology"; in Waste of Space 
 | Dolph Spaghetti, dolphin in a wheelchair | The sharp one; background secret | Wheels climb walls; seat rises | `images/071-dolphin-drives-a-pickup.jpg` |
 | Humphrey Ciabatta, camel | Resilient, shrugs off heat | Drinks and sprays water; jumps higher | `images/069-bank-robbery-with-water-camel.jpg` |
 
-**GoatZ:** zombies of several kinds (walkers, spitters, large bodyguards, zombie goats, ostriches, penguins and elephants, later red "ghost" versions), naked men who steal weapons (**not for ours**), a governor who, once infected, turns into a red zombie bodyguard (official wiki), and a developer who cries in front of bad reviews.
+**GoatZ:** zombies of several kinds (walkers, spitters, large bodyguards, zombie goats, ostriches, penguins and elephants, later red "ghost" versions), half-naked men in boots and hat who steal weapons (**not for ours**: a scarecrow in patched rags), a governor who, once infected, turns into a red zombie bodyguard (official wiki), and a developer who cries in front of bad reviews.
 
-**Waste of Space:** colonists, miners and CrowdKicker staff with names and speech boxes, a food seller with a parasol (Shalo Urban), police and pirates in ships, convicts in orange, robot turret dogs and test cows; four romance partners (**not for ours**).
+**Waste of Space:** colonists, miners and CrowdKicker staff with names and speech boxes, a food seller with a parasol (Shalo Urban), police and pirates in ships, convicts in orange, robot turret dogs and test cows; four romance partners (**not for ours**: four rivals who become friends).
 
 ## 5. Humour and tone
 
@@ -107,7 +107,7 @@ No blood and no lasting harm on the base maps: people stand up again, so the vio
 ## 6. Theme and mood
 
 - **Freedom without consequences.** Nothing is forbidden and nothing lasts. Players use it to let off steam.
-- **Loneliness.** A few long reviews, most in Chinese, describe it: the goat breaks into other people's fun, nobody cares, and the joke feels empty when nobody else is there to laugh (translated; see `09-what-players-disliked.md`).
+- **Loneliness.** Five reviews, all in Chinese and four of them recommending the game, describe it: the goat breaks into other people's fun, nobody cares, and the joke feels empty when nobody else is there to laugh (translated; see `09-what-players-disliked.md`).
 - **Sunny daytime suburb.** The ordinary look is what makes the nonsense work.
 
 ## 7. What it means for a new game

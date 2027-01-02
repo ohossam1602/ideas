@@ -47,7 +47,7 @@ Award: honourable mention for Excellence in Audio, Independent Games Festival 20
 | Cartoon noises | PAYDAY form Slap Stick | Every blow gets a comic sound |
 | Computer voice | Form Professor; MMO chat read aloud by a text-to-speech voice | Patch of 8 June 2015: "Stephen Hawking's voice is now back"; the MMO chat sounds like the robot chat of the game Moonbase Alpha (TV Tropes) |
 | Anthem and dance music | Forms Deadgoa7 and I Am Baguette, the GoatZ Mind Controller | Everybody around starts to dance: a power that you hear before you see it |
-| Street music | PAYDAY | The wiki and guides mention a pan flute that earns money |
+| Street music | PAYDAY | A band near the bank plays a pan flute song of about two minutes when you pay 10 dollars; hearing it to the end is an achievement (guides) |
 | Silence | GoatZ, a small hill with a chair | Every sound stops: the joke is silence |
 
 Slow motion slows the music too, which adds to the comedy. The mini-game Flappy Goat keeps normal speed (TV Tropes).
@@ -72,7 +72,7 @@ Separate volume sliders for music, sound effects and speech; 5.1 surround (PCGam
 
 ## 7. What players say
 
-Words about music appear in about 6 % of the 994 positive and 2 % of the 1,098 negative reviews that were searched (word search over 11 languages). Reading them, about 20 positive reviews praise the music and about 10 negative ones complain about music or voices.
+Words about music appear in about 6 % of the 994 positive and 2 % of the 1,097 saved negative reviews, the 12 without real text included (word search over 11 languages). Reading them, about 20 positive reviews praise the music and about 10 negative ones complain about music or voices.
 
 | For | Against |
 |---|---|

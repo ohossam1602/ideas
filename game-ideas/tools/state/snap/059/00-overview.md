@@ -9,9 +9,9 @@ This manual treats the first game (2014) with all its add-ons in full. The phone
 | Title | Goat Simulator |
 | Developer | Coffee Stain Studios, Skövde, Sweden; founded in 2010 by nine university students (Wikipedia, 2026-12-25) |
 | Publisher | Coffee Stain Publishing on Steam today; boxed versions by Koch Media / Deep Silver in 2014 |
-| Other makers | Gone North Games, now Coffee Stain North (GoatZ and Waste of Space); Double Eleven (Xbox and PlayStation ports); Ryan C. Gordon (Mac and Linux); Deep Silver Fishlabs (co-maker of the Remastered version) |
-| Team size | Exact number not found (looked in Wikipedia, six interviews, credits page not readable). The studio had 24 people in 2018 (Wikipedia). 15 of the people models in the game are named after staff, so guess: about 10 to 15 people |
-| Lead people | Armin Ibrisagic (lead designer and director), Johannes Aspeby (producer), Gustaf Tivander, called GSTF (art and music), Anton Westbergh (head of the studio) |
+| Other makers | Gone North Games, now Coffee Stain North (GoatZ and Waste of Space); Double Eleven (Xbox and PlayStation ports; Wikipedia's footnote names Lucid Games beside it for the consoles, without saying which version); Ryan C. Gordon (Mac and Linux); Deep Silver Fishlabs (co-maker of the Remastered version) |
+| Team size | Exact number not found (looked in Wikipedia, six interviews, credits page not readable). Known marks: nine founders in 2010, 24 people in the studio in November 2018 (Wikipedia). No better guess is possible: the 15 people models named after staff say who was pictured, not who built the game |
+| Lead people | Armin Ibrisagic (lead designer and director), Johannes Aspeby (producer), Gustaf Tivander, called GSTF (art and music), Anton Westbergh (head of the studio). Wikipedia's box also names Paul Yance (designer) and, as programmers, Johannes Aspeby, Stefan Hanna and Gustav Löfstedt |
 | First release | 1 April 2014 on Windows (Steam); people who ordered early played three days sooner |
 | Development time | One-month internal game jam in January 2014, first video after about two weeks, about two more months until release (developer interviews, 2014) |
 | Engine | Unreal Engine 3 with PhysX; phone versions and Remastered use Unreal Engine 4 |
@@ -91,7 +91,7 @@ You are an ordinary-looking grey goat in a small wooded town, and nobody tells y
 | App Store US | Paid version 4.5 of 5 (9,400 ratings); Pocket Edition 4.7 (42,000); Apple Arcade 4.7 (28,000) | 2026-12-25 |
 | Google Play | Pocket Edition 4.4 of 5 (734,000) | 2026-12-25 |
 
-The gap between press (60) and players (91 %) is the most useful fact here. Magazines judged a complete game and found too little: PC Gamer gave 30 of 100, IGN 8 of 10. My guess: many players paid little, wanted a laugh, got it and voted yes, even when they stopped after a few hours.
+The gap between press (60) and players (91 %) is the most useful fact here. The press was split: IGN gave 8 of 10 and called it "a hell of a good time", PC Gamer gave 30 of 100 and was bored after 23 minutes; the average of 62 on Metacritic means "mixed". Those who marked it down judged a complete game and found too little (press tables in `08` and `09`). My guess: many players paid little, wanted a laugh, got it and voted yes, even when they stopped after a few hours.
 
 Mood over time (Steam review history, 2026-12-25): every month from April 2014 on lies between 79.6 % and 98.1 % good.
 
@@ -105,4 +105,4 @@ Mood over time (Steam review history, 2026-12-25): every month from April 2014 o
 
 ## Not for ours
 
-The game holds a few things our studio does not make: a casino with card tables and slot machines (PAYDAY), a "sugar" and mushroom joke and a drug kitchen joke (Goat City Bay, GoatZ), beer jokes, wizard clubs, love quests (Waste of Space), a random "mystery box" in the free phone version. They are described soberly where they matter and marked **not for ours**, with a clean idea instead.
+The game holds a few things our studio does not make: a casino with card tables and slot machines (PAYDAY), a "sugar" and mushroom joke and a drug kitchen joke (Goat City Bay, GoatZ), a drinking funnel as weapon part (GoatZ) and a paddling pool of wine (the developers' island), half-naked weapon thieves and a fortune teller (GoatZ), wizards, a magician and a magic club (MMO, GoatVille High), rituals, a pork pun, love quests (Waste of Space), a random "mystery box" in the free phone version. They are described soberly where they stand (mostly in `02`) and marked **not for ours**, with a clean idea instead; `11`, "Drop", lists the replacements together.

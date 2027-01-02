@@ -26,7 +26,11 @@ The numbers such as 08-4 or 09-1 point to the numbered points in `08-what-player
 | Precision minigames on a tiny screen | 09-14 |
 | Meme jokes of a certain year and crude signs or graffiti | 09-13; **not for ours**, use physical and visual jokes |
 | Rituals with satanic pictures, romance partners, stripper cage, wine pool | **Not for ours**: use silly inventions, friendships, a paddling pool with water |
-| Blackjack, slot machines, random boxes | **Not for ours**: a fixed reward you can see first |
+| Blackjack, slot machines, prize wheel, random boxes | **Not for ours**: a ring-toss stall and a fixed reward you can see first |
+| Wizards, magician with cards, magic club, voodoo, witch's broom | **Not for ours**: inventors and their machines, a pancake-throwing cook, a street juggler, a foam machine, a leaf blower |
+| Fortune teller and crystal ball | **Not for ours**: a caricature painter, a mirror ball |
+| Drug jokes ("sugar", mushrooms, camper van, "Stoned Goat"), drinking funnel | **Not for ours**: fizzy lemonade for a sprint, horn magnets, an ice-cream van for the freezing breath, a sleepy goat, a brass horn |
+| Half-naked weapon thief | **Not for ours**: a scarecrow in patched rags |
 | Taking paid or earned things away in updates | 09-12 |
 
 ## Improvements
@@ -69,7 +73,7 @@ The last thirty seconds can be saved, slowed, angled and shared. It turns watchi
 
 ### 10. A readable, warm art style of our own
 
-Stylised, clear silhouettes, bright colours, strong lighting; the hero carries one elastic coloured part (a scarf or long tail) that shows every swing. Old-looking textures and copied store assets are avoided. Answers 08-3 and the dated look in `04`.
+Stylised, clear silhouettes, bright colours, strong lighting; the hero carries one elastic coloured part (a scarf or long tail) that shows every swing. Old-looking textures and copied store assets are avoided. Answers 09-15 and 08-3.
 
 ### 11. Day, night and weather that change jokes
 

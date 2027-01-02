@@ -61,9 +61,9 @@ Basis: Steam reviews in all languages, ten equal periods from 2014 to 2026. A te
 ### 8. It feels lonely
 
 - **What:** you crash into other people's fun, nobody cares, and there is no one to share the joke with.
-- **How often:** few reviews, but several are very highly agreed with (228, 134 and 113 helpful votes), mostly in Chinese.
+- **How often:** five reviews found, all in Chinese. Four of them **recommend** the game (228, 134, 20 and 3 helpful votes), one does not (113 helpful votes). So this is the sad side seen mostly by players who liked it, not a common reason for a bad vote; three of the five got high agreement.
 - **Why:** comedy needs an answer; people here forget you in seconds.
-- **Quotes:** "a world where everyone but the hero is happy" (translated, 2019, 228 helpful) / "a joke is only funny when you tell it to someone and see their smiling face" (translated, 2019, 134 helpful)
+- **Quotes:** "a world where everyone but the hero is happy" (translated, 2019, recommended, 228 helpful) / "a joke is only funny when you tell it to someone and see their smiling face" (translated, 2019, recommended, 134 helpful) / after an hour "I felt loneliness, and boredom" (translated, 2017, not recommended, 113 helpful)
 - **For a new game:** people who react, remember and play along; a companion; easy couch co-op.
 
 ### 9. Too little world
@@ -113,6 +113,16 @@ Basis: Steam reviews in all languages, ten equal periods from 2014 to 2026. A te
 - **Why:** a precision test inside a toy feels unfair, and a restless camera makes some people ill.
 - **Quotes:** "The hitbox on the character is the size of a football field" (2024, on the bird minigame) / "you'll get sick if you play it for too long" (2017)
 - **For a new game:** no precision tests inside a toy; a comfort option for camera speed and blur.
+
+### 15. It looks poor and old
+
+(About as frequent as point 9; it stands last so that the numbers used in the other files stay the same.)
+
+- **What:** plain, blurry or ugly picture, stiff people with the same few movements.
+- **How often:** 37 of 1,085 (3 %) call the look bad, old or unpleasant (all 72 bad reviews with a word for graphics or looks were read).
+- **Why:** reviewers write that it was weak even for 2014, and by now it also loses against newer games and the makers' own Remastered version.
+- **Quotes:** "For a game made in 2014, the graphics aren't even that good." (2016) / "the graphics already look wooden" (2026)
+- **For a new game:** a clear drawn style of our own ages better than half-realistic models.
 
 ## Why people stopped
 
