@@ -165,3 +165,14 @@ c112: collected signs (diamond, square) hand-drawn top left; labels on bottles: 
 - Advisor call 2 done and its six points mended (01 Shacknews, Grieg citation, women were put to death not burnt, funding sentence, Steam achievement page read at 10:41, file 10 wording, 12 rows).
 - All 100 pictures looked at; descriptions corrected in images/index.md; 097 renamed to 097-kings-fork-on-the-stone-table.jpg.
 - check: form complete. quotes: only the 089 subtitle (read in the picture). Hand back now.
+
+## FIRST REPAIR, 2 January 2027 (from checks/046-1.md)
+- All 8 gaps and the small rows mended; what was done stands in the report under "Repaired".
+- New evidence found in the saved reviews: time marks for the chapter lengths (P172: 99 min to the end of chapter 6; N418: under 0.9 h past the butcher; N219: 3 h and N386: 70% at the tower; N79: whole game 3.5 h); P321 hears the best song twice, at the beginning and end; P756 (Russian) counts the swamp as chapter 9 and Skogsra's Grove as 11, names the moose at Tuva's lake, the mylings and the old tale of Tuvstarr; P238/N29/N355: Tuva calls Olle to account after the Skogsra; N227/N370/N383 could not get back to the brightness setting, SVG/N412 could; N35/P17/P515: quitting costs ground; P132: films can be skipped; P214: a nod to The Witcher.
+- The checker was wrong in one small row: that the hymn is sung in Sweden AND Finland at the end of the school year stands in the Steam news of 24 April 2023.
+- Helper scripts of this repair: _work/tmp/edit046.py, fix_a.py to fix_k.py, ctx046.py, stop046.py, long_quotes.py.
+
+## Problems and blockers
+- No website could be opened in this repair (the computer refuses all of them), so nothing new was fetched. Two web searches gave titles and addresses only.
+- Not provable with the saved material: when and where the music was written (VGMdb album page 129209 seen only as a search result), the scene of the second hymn, US prices of the art book, soundtrack and Deluxe bundle (saved pages show a cheaper price region), names and number of chapters 7 to 9 (PowerPyx 17 chapters, P756 one fewer), tales in storybooks 5 and 6, pictures of menus, pad buttons for jump and action, the five "Easter eggs" of the makers' video.
+- Chapter lengths stay guesses; they are now one consistent guess in 00, 01, 02 and 03.

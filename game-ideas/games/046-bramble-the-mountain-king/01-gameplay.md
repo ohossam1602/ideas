@@ -58,7 +58,7 @@ Few things, and none changes the story:
 - when to leave a hiding place and which cover to run to next;
 - how wide to lead the eight gnomes around the bear traps, so that all live or some die;
 - whether to push a caged gnome towards a monster as bait, or to run without help (chapter 5). Two thirds of the players on Steam pushed the cage: the achievement "Bait" has 66.5% (Steam, 2026-12-25), more than finished the game;
-- how often to stab the beaten Skogsrå. Fewer than five or six stabs and she kills you; after that you must stop pressing (walkthrough). It looks like a choice between mercy and rage, but mercy is punished with death (N29);
+- how often to stab the beaten Skogsrå. Fewer than five or six stabs and she kills you; after that you must stop pressing (walkthrough). It looks like a choice between mercy and rage, but mercy is punished with death (N29; P238 tried to spare her many times in vain, translated, Chinese);
 - whether to look into side corners for 11 wooden figures.
 
 ## Goals, winning, losing

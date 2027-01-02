@@ -135,7 +135,7 @@ On very wide screens black bars stay left and right (037-ultrawide-screen-with-b
 
 - Unreal Engine 4.27. The camera cannot come close to most objects, so the makers built only what is seen; far objects were cut "from thousands down to tens of triangles", their surfaces from 2,048 to 32 pixels. That saved more than half of memory, triangles and disk space (80.lv, 23 June 2023).
 - PC: runs on a middle card from 2017 (P26: RX 580 with 4 GB). With standard settings some cards run at full load even in the menu (N37, P241); a frame limit from 30 to 240 helps (PCGamingWiki).
-- Steam Deck: marked "Verified", but players report anything from 15 to 60 frames: jumps from 15 to 60 (N187), 20 to 40 (N252), under 20 in wide views (P601), a steady 45 on medium settings (P861), so a stable 40 to 45 needs lower settings.
+- Steam Deck: marked "Verified", but players report anything from 15 to 60 frames: jumps from 15 to 60 (N187), 20 to 40 (N252), under 20 in wide views (P601), a steady 45 on medium settings (P861). Steady play needs lowered settings.
 - PlayStation 5 and Xbox Series: smooth in the reviews I read, with few complaints.
 - **Switch:** clearly weaker. Compare the same place on PlayStation 5 (041-deer-by-the-pond-ps5.jpg) and on Switch (042-deer-by-the-pond-switch.jpg): single plants stand on a flat painted ground, the shade under stones and trees is missing, everything lies in a milky light, the sharp layer and the grain are gone. Nintendo Life advised against it at release (6/10, via Wikipedia); a player: "It looks gruesome, and it very laggy." (P365).
 

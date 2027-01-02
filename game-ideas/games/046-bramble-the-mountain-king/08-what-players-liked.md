@@ -124,7 +124,7 @@
 - **What exactly:** ride, hide and seek, climbing, mixing, chase, fight, nightmare, castle.
 - **How often:** 32 (3%).
 - **Why it works:** small ideas are used and thrown away before they get old. The first half does this better than the second.
-- **Voices:** "Does some really interesting things i've never seen before in a game." (P244). A list of one player: "Played hide-and-seek with some tiny gnomes. Waded through a swamp of guts. Befriended a rock monster." (P172)
+- **Voices:** "Does some really interesting things i've never seen before in a game." (P244). From the list of a player after 99 minutes: "Waded through a swamp of guts. Befriended a rock monster." (P172)
 - **For a new game:** one place, one idea, three uses of it, then go on.
 
 ### 14. The small friends

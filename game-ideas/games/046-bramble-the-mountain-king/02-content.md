@@ -27,8 +27,8 @@ Main sources: the 18-part walkthrough by Into Indie Games (read in full), the co
 | The troll takes Lillemor (end of chapter 3) | about 40 minutes | TheXboxHub |
 | Past the butcher, hunted by the troll's light (chapter 5) | under 0.9 hours | N418, who stopped there |
 | Näcken is behind the player (end of chapter 6) | 99 minutes | P172 |
-| Top of the tower (end of chapter 13) | 3 hours; "around 70% of the game" | N219; N386 |
-| Whole game | just under 4 hours to 7 hours | N374; SVG |
+| Black film on top of the tower (end of chapter 13) | after 3 hours (N219); after "around 70% of the game" (N386) | the two reviews named |
+| Whole game | 3.5 hours; just under 4; about 7 | N79; N374; SVG |
 
 With them the 17 chapters come to about 270 minutes; 03 gives the minutes part by part.
 

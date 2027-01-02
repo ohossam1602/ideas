@@ -8,7 +8,7 @@ Sound carries half of the fear and half of the sweetness. The music mixes Nordic
 
 ## The music
 
-**Makers:** Martin Wave (Sweden) and Dan Wakefield (English, lives in Norway). Written between February 2018 and March 2023 in Los Angeles and Oslo (soundtrack page). Singer: Linnéa Björn, who appears as BJOERN.
+**Makers:** Martin Wave (Sweden) and Dan Wakefield (English, lives in Norway). Written between February 2018 and March 2023 in Los Angeles and Oslo (seen only in a web search that pointed to the album page on VGMdb, vgmdb.net/album/129209; the page itself was not opened, so treat this line as unproven). Singer: Linnéa Björn, who appears as BJOERN.
 
 **Amount:** 75 pieces in the full edition on Bandcamp and the streaming services, 16 in the paid extra on Steam (PC Gamer; Steam, 2026-12-25). PC Gamer compares: Little Nightmares has 24.
 
@@ -17,13 +17,13 @@ Sound carries half of the fear and half of the sweetness. The music mixes Nordic
 | Colour | Instruments and voices | Where |
 |---|---|---|
 | Fairy land | Light folk tunes, soft voices (PC Gamer: "folky, tavern-esque") | Gnome village, pond |
-| Longing | One clear female voice over long string notes (PC Gamer: "almost angelic vocals") | Hedgehog ride, end |
+| Longing | One clear female voice over long string notes (PC Gamer: "almost angelic vocals") | Hedgehog ride, and once more in a late part (see below) |
 | Danger | "tense, droning strings" (PC Gamer) | Butcher, caves, trolls |
 | The violin player | A Swedish dance form (polska) on the fiddle | Näcken |
 | Greatness | Orchestra (Entertainium) | Mountain, king |
 
 **Two pieces that people already know give the game its strongest moments**
-1. **"Den blomstertid nu kommer"** (translated: Now the time of blossoms comes), an old hymn that Swedish and Finnish children sing on the last day of school. It is sung while Olle rides the hedgehog over the pond, and again near the end. Swedish players write that they wept (P19: "taken aback by emotion"). One reviewer in Sweden: his heart melted at that ride (M3, 16 May 2023, translated).
+1. **"Den blomstertid nu kommer"** (the makers translate: "Now Comes the Time for Flowers"), an old hymn that is sung in Sweden and Finland at the end of the school year, before the summer holidays (Steam news, 24 April 2023; P9 remembers it from church). It is sung while Olle rides the hedgehog over the pond (M3). It very probably comes back later: one player hears "arguably the best song in the game" twice, at the beginning and at the end of the journey (P321, no title given), and the album has one song with a "Reprise", this one (Steam). On the album the reprise stands before Pesta's piece. The exact scene stands in no source. One player was "taken aback by emotion" (P19), another "just wanted to cry" (P383, translated, Ukrainian); a Swede says of the whole game that it brought back "my childhood and tears" (P50). One reviewer in Sweden: his heart melted at that ride (M3, 16 May 2023, translated).
 2. **"In the Hall of the Mountain King"** by Edvard Grieg (1875). The title of the game promises it for hours; it comes only in the last fight. "I got to fight a boss to Edvard Grieg's 'Hall of the Mountain King'" (P435). It is saved up, and so it works.
 
 Both are free of rights as compositions (guess: the tunes are older than 100 years); the recordings are new.
@@ -35,7 +35,7 @@ Both are free of rights as compositions (guess: the tunes are older than 100 yea
 | 1 | Bramble | 2:44 | Main tune (published with the first trailer in June 2021) |
 | 2 | Midnight Secrets | 2:19 | First night (guess) |
 | 3 | Spark of Courage | 3:01 | Finding the light (guess) |
-| 4 | Fairies & Trolls | 2:03 | Gnome and troll wood (guess) |
+| 4 | Fairies & Trolls | 2:03 | Gnome and troll wood (guess); PC Gamer counts it among the tense pieces |
 | 5 | The Loneliest Child in the World | 1:50 | Tuva (guess) |
 | 6 | Blomsterid | 2:33 | Hedgehog ride |
 | 7 | Nacken's Polska | 1:17 | Näcken |
@@ -43,13 +43,13 @@ Both are free of rights as compositions (guess: the tunes are older than 100 yea
 | 9 | Light in the Darkness | 3:03 | Tuva or thorns (guess) |
 | 10 | A Proper Burial | 1:14 | The grave in the swamp |
 | 11 | Gatherer of Stories | 1:35 | Library |
-| 12 | Blood & Moonlight | 3:12 | Skogsrå (guess) |
-| 13 | Blomsterid (Reprise) | 3:24 | Late part (guess) |
+| 12 | Blood & Moonlight | 3:12 | Skogsrå (guess); the theme of her fight in the full edition is "Skogsrå's Labyrinth" (PC Gamer) |
+| 13 | Blomsterid (Reprise) | 3:24 | A late part: at the end, says P321; between Skogsrå and Pesta, if the album follows the story (guess) |
 | 14 | Pesta's Nightmare | 3:47 | Pesta |
 | 15 | The Mountain King | 7:11 | Last fight, with Grieg |
 | 16 | Finale | 4:01 | End |
 
-(Titles as Steam writes them.) Further titles from the full edition: Gnome Pond, The Gnome Village, Coless The Butcher, Skuggrotta (shadow cave), Skogsrå's Labyrinth, Vakna (wake up), The Nearby Forest, Kurragömma (hide and seek), Häxans Hus (the witch's house), Draugr, Epilogue (translations in brackets are mine). The complete list of 75 was not found: the soundtrack page on GOG gave no text, VGMdb refuses programs.
+(Titles as Steam writes them.) Further titles from the full edition: Gnome Pond, The Gnome Village, Coless The Butcher, Skuggrotta (shadow cave), Skogsrå's Labyrinth, Vakna (wake up), The Nearby Forest, Kurragömma (hide and seek), Häxans Hus (the witch's house), Draugr, Epilogue (translations in brackets are mine). The complete list of 75 was not found: the soundtrack page on GOG gave no text, VGMdb refuses programs (it has an album page, number 129209).
 
 **What the makers wanted:** "Synergy and authenticity"; the music shall show both sides of the land, the dark and "beauty, friendship, wonder, and joy" (TheXboxHub interview, 3 Aug 2022).
 
@@ -89,7 +89,7 @@ So sound is a tool, not decoration. The best example is the fight on the raft: n
 
 ## Silence
 
-After loud scenes the music goes away, and one hears steps, wind and breathing. Adventure Game Hotspot calls it "piercing silence". Several players name it as the scariest part (P327, P726).
+After loud scenes the music goes away, and one hears steps, wind and breathing. Adventure Game Hotspot calls it "piercing silence". Players count it among the things that work: P327 lists "the eerie silence" beside the music, P726 praises the change between bewitching melodies and heavy silences, P859 the tension and waiting that it creates (both translated). One finds the opposite: almost no music and constant silence (N375, translated, Russian).
 
 ## Technique
 

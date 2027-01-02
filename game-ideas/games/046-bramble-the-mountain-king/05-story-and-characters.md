@@ -28,22 +28,22 @@ There are almost no spoken scenes between figures.
 2. **The spark.** He falls through a hole and finds a glowing stone. Lillemor waits at her secret place, a ruin. They play ball with the light. Then the ground takes them both: they wake up as small as hedgehogs.
 3. **The good land.** Gnomes play hide and seek with them. They herd little berry people, jump over lily pads, meet a crowned toad who saves Olle and calls him a friend. It is the happiest hour of the tale.
 4. **The hand.** They are big again, when a huge troll reaches out of the dark, takes Lillemor and carries her away. Olle rolls down a slope and is alone. (From here on his size changes from place to place; the game does not explain it.)
-5. **The troll's kitchen.** He comforts a crying gnome, falls into the den of a butcher, blinds him and flees. He leads eight gnomes home between bear traps, only to see the troll smash their house. He hides from the troll's shining eyes, swims through remains, is caught, frees himself, and saves the stone giant Lemus from a crowd of nasty pinecone folk. Lemus becomes his friend.
+5. **The troll's kitchen.** He comforts a crying gnome, falls into the den of a butcher, blinds him and flees. He leads eight gnomes home between bear traps, only to see the troll smash their house. He hides from the troll's shining eyes, runs and wades through a pit of remains while something hunts him in the red mass (035-pit-of-remains.jpg), is caught, frees himself, and saves the stone giant Lemus from a crowd of nasty pinecone folk. Lemus becomes his friend.
 6. **The violin.** A day of peace: a ride on a hedgehog while a summer hymn is sung. Then music from the water pulls him away. Näcken hunts him over the pond. At the end both fall down a waterfall; Näcken dies.
 7. **Tuva.** In a dead forest sits a young witch with long pale hair, as lonely as he is. She comforts him and gives his stone a part of her power. With it he drives back the thorns and crosses the roofs of an empty town, with Lemus as the last helper.
 8. **The swamp.** At sunset he sees a woman carry a baby over the planks. She wants to give it to a dark power in a ritual. Under the water live the drowned children of the swamp, guarded by the dead midwife Kärrhäxan. Olle beats her, runs, and comes too late: the mother has drowned the child and hangs herself. He takes the small body and buries it, so that it does not become a shadow. If he found the toy duck, he lays it on the grave.
 9. **The library.** Lyktgubben, the keeper of stories, leads him to a book. It tells of King Nils. His son Ulrik was dying. The king searched for a cure and shed much blood. A good witch gave him a flower and warned him to use only a small piece. The boy was healed. But the servants, full of hate for the king, killed the boy. In his pain the king used the whole flower. He grew into a mad giant, and the Bramble broke out over the land. The witch raised a mountain over him and his castle and bound him there. Since then trolls must bring him living beings to eat.
-10. **The grove.** The Skogsrå, a shape changer, lured men into the wood and took power from their hearts. She tries the same with Olle. He kills her, and in his rage he goes on stabbing. Covered in blood he walks on.
+10. **The grove.** The Skogsrå, a shape changer, lured men into the wood and took power from their hearts. She tries the same with Olle. He kills her, and in his rage he goes on stabbing. Tuva feels what he has done and calls him to account (P238, translated, Chinese; N29, N355). Covered in blood he walks on.
 11. **The village.** Because of the men who vanished, the villagers had once put their own young black-haired women to death as witches and then set the forest on fire. Later came the plague, brought by the old woman Pesta. The dead walk there now, grown through with thorns. Olle steals through, climbs a tower, sees the sun go dark, and takes a boat.
 12. **Pesta.** On the water she sits behind him. She pulls him into a nightmare in which she is as big as the world. He passes it.
 13. **The mountain.** In the castle he finds the room of prince Ulrik and puts on his coat. He crosses the forge and reaches the hall just in time to see how the giant swallows Lillemor.
 14. **The king.** Olle shoots the flowers off the king's shoulders. For a moment the king is himself again; he tears out the root of the Bramble, and the plant dies. But he is still a giant with a child in his belly. Olle climbs up his beard, falls, and in falling throws the light into the open mouth. The king dies. Olle dies, too.
 15. **The light.** Lillemor cuts her way out with the light, kneels beside her brother, and the light gives him back his life. She carries him while the castle breaks; Lemus catches them.
-16. **At home.** Night in the bedroom. Now Lillemor wakes and finds Olle's bed empty. He is there; he tells her that all is well. Which part was a dream stays open.
+16. **At home.** Night in the bedroom. Now it is Lillemor who wakes and finds Olle's bed empty. She looks for him in the room; then he appears and comforts her (Wikipedia). Which part was a dream stays open.
 
 ## The tales in the books
 
-- **Näcken, "the dancing fool".** A poor man who had to dance whenever he heard music. The town laughed at him and beat him; only a girl at a food stall was kind. He told her to stay away in two weeks. He played his violin day and night until he was nearly dead, then came to the square and played. All had to dance until they died. When he looked up, the girl lay among them. He went into the water with his violin (Steam news, 5 October 2021).
+- **Näcken, "The Dancing Fool".** An ordinary but troubled man who broke into dance whenever he heard music. The town mocked him, and he shut himself in with his violin. When hunger drove him out one day, he was beaten; only a girl at a food stall had always been kind. He told her not to come to town when two weeks were over. For these two weeks he practised, forgot food and health, and then played in the square. All had to dance until they died. When he stopped, the girl lay among them. Full of guilt he left the town "to wander off deep into the woods, and all he carried with him was his violin" (Steam news, 5 October 2021). That he now lives in a lake and lures people to their death with his music stands in another post, the publisher's announcement of 11 June 2022 (Steam news).
 - **Kärrhäxan.** A midwife with a home for orphans in the swamp. The people called her a witch and burnt her and the house. Now she guards the dead children (Steam news, 31 August 2021).
 - **Skogsrå.** A lovely woman with black hair was seen at the edge of the wood at every full moon. Men followed her and vanished or came back mad. The villagers put the young black-haired women to death, set the wood on fire, "had killed their own mothers, their own daughters". At last five men in cloaks went in. She showed each what he wished to see, opened their chests and hung them in the trees (quoted in Indie Games Devel). These five are the hanging figures that you must hit in the fight. A tale thus becomes a rule of play.
 - **King Nils.** See point 9 above. Note: one press review confuses him with Nils Holgersson, a boy in another Swedish book.
@@ -52,17 +52,19 @@ There are almost no spoken scenes between figures.
 
 | Figure | Old tale | What the game makes of it |
 |---|---|---|
-| Näcken | A water being that eats people; turns into a boat or a grey horse to lure them; water lilies are his flowers | A mocked musician; lily pads are his hunting ground |
-| Skogsrå (Hulder) | Beautiful guardian of the wood; can become a good wife; very strong | Only the seductress and killer is left |
+| Näcken | A water being that eats people; turns into a boat or a grey horse to lure them; water lilies are his flowers | A mocked musician; lily pads are his hunting ground. One Scandinavian player says that the fiddler of the game is really another being, the "waterfall grim" (P80) |
+| Skogsrå (Hulder) | Beautiful guardian of the wood; can become a good wife; very strong | Only the seductress and killer is left; P80 finds that this contradicts the old tales |
 | Trolls | Big, strong, a bit stupid; steal girls; turn to stone in the sun | Child thieves in the service of the king |
 | Gnomes | Hidden people near houses; one must be polite and warn them before pouring out hot water | Sweet helpers |
 | Mountain King | The king under the Ekeberg hill in Oslo; the king of Dovre in Ibsen's play Peer Gynt, for which Grieg wrote his music | A human king made mad by grief |
 | Olle | The name comes from Saint Olav, a troll killer of the legends | A small boy who ends the troll king |
 | Lemus | none | Own idea of the studio after a painting by John Bauer |
-| Tuva | none; players see Bauer's picture "Tuvstarr" in her (N90, P331) | The lonely young witch |
-| Kärrhäxan | no older source found | The midwife of the swamp |
+| Tuva | Princess Tuvstarr, painted by John Bauer (N90, P331). In the tale she rides into the magic wood on a moose, loses crown, dress and necklace, stays sitting by a dark lake and becomes a flower; the moose stands near the lake in the game, too (P756, translated, Russian) | The lonely young witch who helps |
+| Kärrhäxan | An invention for the game, resting on legends of witches and midwives who sacrifice babies (P756, translated) | The midwife of the swamp who guards dead children |
+| Shadow children | Mylings: spirits of unbaptised children, mostly drowned by their mothers (Steam news, 17 December 2021); they rest when somebody buries the body (P756, translated) | They fear light; Olle buries the baby so that it does not become one of them. That they are meant as mylings is my reading |
+| Pesta | The plague as an old woman, linked with the Black Death; the name is Norwegian for "plague" (P756, translated) | She watches with her rake, then fights in a nightmare |
 
-Sources: Tonje Lysfjord Sommerli, teacher at the Troll Museum in Tromsø, in Into Indie Games; Steam news, 2 July 2021.
+Sources: Tonje Lysfjord Sommerli, teacher at the Troll Museum in Tromsø, in Into Indie Games; Steam news, 2 July 2021; players where a P or N number stands.
 
 ## The figures
 
@@ -73,15 +75,18 @@ Sources: Tonje Lysfjord Sommerli, teacher at the Troll Museum in Tromsø, in Int
 | **The gnomes** | See 04 | They speak in squeaks, wave with short arms, follow like chicks, cry loudly | Friends who trust you | Their trust is the trick: the game makes you love them and then puts bear traps on the path |
 | **Lemus** | Mossy stone giant with a flower wreath | Slow, sleepy, soft; is teased by smaller ones | Helper three times | "I would die for Lemus the friendly giant." (P158) |
 | **Hedgehog** | With saddle and a worm on a rod | Calm | Ten minutes of happiness | "let me pet the hedgehog" (P603) |
+| **The toad king** ("King Frog") | A giant wet toad, head several times as high as the children, folded skin, a dark crown with thin points, strands of water weed (020-king-frog-and-the-children.jpg) | Calm; saves Olle's life and calls him a true friend (GamingBolt) | A friend in one scene of chapter 3 | He shows how small the children are. Some miss more of him: he comes once and is dropped (N27, N54, translated) |
 | **The troll** | Beak nose, dark ropes of hair, slobber | Takes children for his king. A servant, not a master | The threat of the first half | One sees only parts for a long time: an eye, a hand, a shadow |
 | **The butcher** | Fat, pig-like, red | Cuts up all that lives; heavy, slow, easily fooled | First boss | Olle runs over his table like an insect |
 | **Näcken** | Wet, thin, long hair | Lonely; plays, stops, listens, strikes | Second boss | You hear him before you see him |
-| **Tuva** | Pale hair to the ground, sad eyes | Quiet, kind | Gives the strength to fight | Two lonely children meet for a few minutes |
+| **Tuva** | Pale hair to the ground, sad eyes | Quiet, kind; calls him to account after the Skogsrå (P238, N29, N355) | Gives the strength to fight | Two lonely children meet for a few minutes |
 | **The mother** | Hood, bundle in her arms | Desperate, led by voices | Shows evil that has no monster face | The only place where the hero fails for good |
+| **The shadow children** | Flat black child shapes with long fingers and two white points as eyes (063-shadow-children-fear-the-light.jpg) | Stand close together in the reeds, draw back from the light; harmless at first, deadly by touch later | The drowned children of the swamp, guarded by the Kärrhäxan (Wikipedia) | The enemy is a victim. One wants to get past without hurting them |
 | **Kärrhäxan** | Animal skull, nurse's dress | Protects her dead children, screams | Third boss | The cradle in the dark water |
 | **Lyktgubben** | Bent, barefoot, leaves on his back, lantern | Polite, silent, tired | Guide and librarian | The only warm room in the second half |
 | **Skogsrå** | Horned, blue skin | Proud, sings verses before each blow | Fourth boss | Her death shows what killing does to the boy |
 | **Pesta** | Black shawl, rake | Watches from far away, patient | Fifth boss | One notices her in the back of the picture hours before |
+| **Prince Ulrik** | Never seen alive; one sees his things: an untouched room, a toy sword, a cup, a blue coat with yellow collar and cuffs, which Olle puts on (092-the-princes-room.jpg, 098-flowers-on-the-kings-shoulder.jpg) | The ill son; healed by the magic flower, then killed by the servants | The reason for the curse; his room is the clock puzzle | From then on the last fight shows a father against a boy in his dead son's coat (my reading) |
 | **King Nils** | Giant with grey beard | Mad with grief; at the end sane for one breath | Last boss | The monster is a father |
 
 ## Themes
