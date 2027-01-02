@@ -271,3 +271,6 @@ Garden list complete 44.6% | High Street 38.4% | Back Gardens 27.4% | Pub 20.0% 
 - 09:33 corrections done in 00-09 (rates, artist, markers, quotes), 5 pictures added (096-100). Next: fact check of 01/02, new facts, second advisor call.
 - 09:36 fact check of 00-02 done, all files final draft, 100 pictures. Next: second advisor call, mend, hand in.
 - FINISHED (third teammate, 2026-12-25): 13 files and 100 pictures; second advisor check mended (file 10 mention counts, picture descriptions 001/035/042/081/084/100, contradictions in 00/03/05/09, assist page as improvement 21, update line in 09-13). gm check: form complete; gm quotes: only two texts read from pictures (02, 07). Nothing open.
+
+## Lead's notes, 2 January 2027 (Claude in Omar's channel)
+- Web pages can't be opened from this computer: its network settings refuse every ordinary site (`gm page` ends with "ProxyError"). Check 2, the second repair and check 3 therefore work from the saved pages of 25 December 2026, the reviews, the Steam news and the pictures, plus search results. What would need a live page stands under "Open points".
