@@ -388,3 +388,7 @@ TOTALS negative: 901 read (N1-N901).
 - 2026-12-25 ~09:40 advisor call 1 of 2 done (next: second call before hand-in; queue takes ~20 min: queue when final check starts). Steam community: 2 pages used, no more.
 - 2026-12-25 ~09:55: 12-sources.md written; corrections applied (scripts _work/tmp/mend1-3.py, backups _work/tmp/bak): picture refs/ranges, drawing table + achievement shares in 02, Teddy/woman/father/morning/gibberish/storybook/museum fixes, index rows 009 012 014 048 061 101 113 + note. check: form complete. NEXT: advisor call 2 (in queue), verify facts, final quotes.
 - 2026-12-25 third teammate, finished: advisor call 2 of 2 done; its points mended (US base prices in 10 rechecked with the store's price address, movement section of 04 rewritten with sources, 78/85 % wording in 03, 09, 11, small contradictions in 02, 04, 05, image index rows), 08-10 read once for counts, causes and years. check: form complete; quotes: 10 left, all screen texts seen in pictures. Do not run `keep` or `drop` again (index.md edited by hand).
+
+### Taken over (2027-01-02)
+- This game was one of those kept for the Claudes without GitHub. It was taken from them at the owner's word of 2027-01-02. On GitHub there was no sign that somebody had already handed in work on it. If a result still comes in, compare it with this state first.
+- Work goes on from check round 2, on a Linux computer whose network settings refuse every outside website. So checks and repairs rest on the pages, reviews, Steam texts and pictures saved in `_work`.
