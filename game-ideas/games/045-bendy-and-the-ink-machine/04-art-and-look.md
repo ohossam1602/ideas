@@ -90,7 +90,7 @@ Measured by us on 62 in-game screenshots from `images/` (Python image library, 2
 | Brute Boris | Boris swollen, huge fists, open belly | Matte and ink | Small friendly head | `093-concept-brute-boris-poses.jpg` |
 | Bertrum | A man's giant head on a fairground ride | Painted model | Lined caricature | `100-bertrum-head-model.jpg`, `065-bertrum-carousel-arena.jpg` |
 
-**Concept art style** (own view): thick clean line, ochre wash, black spots, figure on an empty ground with its name hand-lettered (`084` to `093`, `095` to `098`). The end credits use a third style, a scratchboard look of yellow cuts on black (`083-credits-art-boris-copies.jpg`).
+**Concept art style** (own view): thick clean line, ochre wash, black spots, the subject alone on an empty ground. Single figures: `085`, `088` to `093`, `095`; the names of the gang and of the Projectionist are hand-lettered beside them (`088`, `089`, `090`, `092`). Things and parts in the same style: the giant machine (`096`), the hand in the river (`097`), the throne (`098`). `084` is a softer painting of the Ink Demon on dark grey. Not drawings but 3D models: `086`, `087`, `094`, `100`. The end credits use a third style, a scratchboard look of yellow cuts on black (`083-credits-art-boris-copies.jpg`).
 
 ## Places: how they are built
 - A small kit does almost all of it: plank floor, plank or tile wall, beamed ceiling, door frame, poster, cutout, lamp, pipe, barrel, crate, desk (`004-lobby-work-room.jpg`, `023-cutout-peeks-round-doorway.jpg`, `026-sammys-sanctuary-valve.jpg`).
@@ -161,7 +161,7 @@ None. The whole game is indoors or underground: studio floors, sewers, caves, a 
 ## What looks dated or weak today
 - Flat, box-like geometry and repeated props are obvious once the novelty fades; corridors of one chapter look alike (about 30 negative reviews, see 09-10; compare `041-demon-or-angel-signpost.jpg` with `047-little-miracle-station-corridor.jpg`, both chapter 3).
 - Stiff or limited character movement (N532, P916; stills cannot show it).
-- One colour for hours tires some eyes; a few call it brown rather than sepia (N224); the black-and-white mode shows the rooms without it (`077-black-and-white-mode-corridor.jpg`).
+- One colour for hours tires some eyes (N224 and N291 call it brown; P640 and P645, translated); the black-and-white mode shows the rooms without it (`077-black-and-white-mode-corridor.jpg`).
 - Weak camera smoothness on fast screens (see table above; not visible in stills).
 - Own view: the ink on floors is often a flat decal; the lifelike faces of the two angels (`052-twisted-alice-at-control-desk.jpg`, `068-allison-and-tom.jpg`) sit less well in the drawn world than Boris and Bendy do; flat black splashes on the floor boards in `016-ink-flooded-basement.jpg` and `034-sammys-mask-and-axe-in-ink.jpg`.
 

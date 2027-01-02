@@ -8,7 +8,7 @@ The sound does three jobs at once. It recalls a cheap old cartoon (crackling fil
 
 ## The music
 
-**Composer:** theMeatly, the same man who drew the cartoons. **Album:** 19 tracks, 27 Aug 2025, USD 3.59, MP3 and WAV, 96% positive from 32 reviews (Steam). In the game itself the wiki lists 53 pieces plus four fan songs; several album tracks join two or three short pieces of the game.
+**Composer:** theMeatly, the same man who drew the cartoons; additional music by Ray Gould; the song "Lonely Angel" was written and sung by Lauren Synger, the voice of Alice (wiki, credits). **Album:** 19 tracks, 27 Aug 2025, USD 5.99, on sale 2.99 (Steam, US shop, 2026-12-25), MP3 and WAV, 96% positive from 32 reviews (Steam). In the game itself the wiki lists 52 pieces plus four fan songs; several album tracks join two or three short pieces of the game.
 
 **Style.** "Jangly piano numbers and orchestral pieces that change according to your situation" (Rely on Horror, 2017). It goes from "friendly but creepy" old cartoon music to "here comes the monster" (CGMagazine, 2018). Strings carry the fear: a player names high trembling violins "at every impactful moment" (P980), another a "heavy emphasis on strings" (N302). In between there is long quiet.
 
@@ -65,7 +65,7 @@ Record players, radios, projectors and an organ are real things in the rooms, of
 
 ## Voices
 
-English only; all other languages have text. The cast in full is in `05-story-and-characters.md`.
+English only; all other languages have text. This table names the voice actors; the characters themselves are described in `05-story-and-characters.md`.
 
 | Voice | Played by | How |
 |---|---|---|
@@ -87,7 +87,7 @@ English only; all other languages have text. The cast in full is in `05-story-an
 ## How sound helps the play
 
 1. **Warning in steps.** Faint heartbeat: walk. Heartbeat with voices: hide. Both work with the picture (ink veins on the wall).
-2. **Hints by ear.** The tape before the music puzzle gives a rhyme for each instrument: the drum "thunders", the piano "delicately calls", the banjo "playfully plucks", the violin "shudders". The five instruments must then be played in that order.
+2. **Hints by ear.** The song on the tape before the music puzzle has four notes, each with its own line of rhyme, drawn by chance from five: the banjo "playfully plucks", the bass fiddle "sings with deep articulation", the drum "thunders in triumph", the piano "delicately calls", the violin "shudders with a piercing voice". If an instrument comes a second time, its line changes ("the drum echoes out once more"). The four notes must then be played in that order (wiki, "My Favorite Song").
 3. **Way finding.** Music behind a wall means a room.
 4. **Voice as company.** Alice comments on your errands over loudspeakers, so long walks are not empty.
 
@@ -95,7 +95,9 @@ English only; all other languages have text. The cast in full is in `05-story-an
 
 | Problem | Seen in |
 |---|---|
-| The music puzzle depends on words. In Chinese the bass fiddle was called "low violin": players got stuck | N938, N941, N965, N974, N985, N1014, N1023 |
+| The music puzzle depends on words. In Chinese the bass fiddle was called "low violin" or simply "violin": players got stuck. Even in English one did not know that "bass" and "bass fiddle" are the same thing | N941, N214, P295, N1014 (all translated); N116 |
+| Nobody says that the projector must run while you play | N823 |
+| In Chinese so many letters were missing from the subtitles that the story was lost | N974, N510, P203 (translated) |
 | No captions for sounds such as the heartbeat; subtitles cannot be made larger | GameCritics, PCGamingWiki, N876 |
 | Tape text is hard to read on a Switch and even on a 42-inch television | Ani-Game, N876 |
 | Loud urgent music where nothing is urgent | N445 |

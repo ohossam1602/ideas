@@ -28,7 +28,7 @@ Main source is the wiki bendy.wiki.gg (chapter walkthroughs, lists, room pages),
 | Chapter selection | Any chapter; all open from the start since version 2.1.0 (Aug 2026), before that one after the other |
 | Second run with the Seeing Tool | After the credits, start again on the same save: the framed glass shows hidden writing in chapters 1 to 4 as well |
 | The Archives | A walk-in museum with old and new character models, drawings and texts by the makers |
-| Black-and-white picture | Secret reward for a no-death challenge that hardly anybody finds; PC only in working form |
+| Black-and-white picture | Secret reward for a no-death challenge that its programmer thought nobody would find; PC only in working form (wiki, "Internecion") |
 | October decoration | Halloween costumes and signs, at first 23 to 31 October, since version 2.1.0 all October with a switch "Seasonal" in the options |
 
 ## Chapter 1: Moving Pictures
@@ -67,8 +67,8 @@ Main source is the wiki bendy.wiki.gg (chapter walkthroughs, lists, room pages),
 | 2 | Three switches open the gate: beside the poster Train Troubles, right of the second floor circle, behind soup cans |
 | 3 | Music Department: stairs to the exit are under ink. Switch on the power; Searchers attack |
 | 4 | Sammy's office has the pump lever, but a leak blocks the door |
-| 5 | Find Wally's keys in one of the waste bins (place changes), open his closet, hear Sammy's tape: a rhyme that gives an order of five instruments |
-| 6 | Start the film projector in the booth, run down, play the five instruments (banjo, drum, bass, piano, violin) in that order before the film stops; a door opens to Sammy's hidden room; turn valve 1 |
+| 5 | Find Wally's keys in one of the waste bins (place changes), open his closet, hear Sammy's tape: four lines of a rhyme, one for each note of his favourite song. Each line is drawn by chance from five instruments; if one comes twice, its second line has other words (wiki, "My Favorite Song") |
+| 6 | Start the film projector in the booth, run down, play the four notes in the order of the tape before the film stops (to choose from: banjo, drum, bass fiddle, piano, violin; at least one of the five is not needed); a door opens to Sammy's hidden room; turn valve 1 |
 | 7 | Infirmary: the second valve lacks its wheel. Down in the sewer Swollen Jack holds it; drop a crate on him |
 | 8 | Pump lever: stairs drain. A blow from behind |
 | 9 | Tied to a post. Sammy sings a lullaby about sheep, calls the Ink Demon through loudspeakers and is killed behind the door |
@@ -104,7 +104,7 @@ Alice's errands, each given by loudspeaker, each back to level 9:
 | Errand | Floor | Count | Tool | What disturbs |
 |---|---|---|---|---|
 | Special gears from boxes on the wall | K | 3 | Pipe wrench | Piper; Ink Demon from now on |
-| Thick ink from Swollen Searchers | 11 | 3 | Syringe | They flee; the Fisher carries one |
+| Thick ink from Swollen Searchers | 11 | 3 (Steam achievement guide; reviews N226 and N948, translated, N617; the wiki speaks of "four or five" Swollen Searchers to look for) | Syringe | They flee; the Fisher carries one |
 | Valve cores | P | 3 | Plunger | Turn three wheels to the marks; the Striker carries one |
 | Smash cutouts | K | all (15 in the wiki count) | Axe | The Ink Demon comes at once afterwards |
 | Beat the gang | 9 | Piper, Fisher, Striker | Gent pipe | |
@@ -144,7 +144,7 @@ The first version sent the player up and down between floors (Player.One, 2017);
 | Costume closet | Hanging mascot costumes round a power switch |
 | Research and Design | 29 empty cans that can be used as weapons for the rest of the chapter; a crying Lost One; half-built walking Bendy machine |
 | Attraction storage | Train engines of the "Buddy Boris Railway"; octopus ride |
-| Cave radio | Not found but made: set the Ink Maker in the cave to the radio picture |
+| Radio of this chapter | Nobody finds it ready made: set the dial of the Ink Maker in the cave to the radio picture, put in thick ink, pull the lever (Steam achievement guide) |
 
 ## Chapter 5: The Last Reel
 
@@ -280,7 +280,7 @@ Percent of players where Steam shows it; the other 35 are hidden to visitors.
 | **Story (20)** | | |
 | Picking Up the Pieces | All six objects, chapter 1 | 67.1 |
 | Hello Bendy | Fall through the floor | 64.8 |
-| My Favorite Song | Music puzzle | 38.7 |
+| My Favorite Song | Music puzzle (four notes) | 38.7 |
 | The Believer | Survive the chase | 37.4 |
 | A Special Hat | Meet Jack Fain | 36.3 |
 | Spare Parts | Gears on level K | 29.8 |

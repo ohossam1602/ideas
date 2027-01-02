@@ -67,7 +67,7 @@ The names were counted with a word search in several scripts. Critics' figures a
 
 **Better.**
 - Light is a budget. Every dark corner is a decision: spend a match, or suffer. In *Bendy* light is only decoration (our view).
-- Doors, crates and barricades are played with the hands. In *Bendy* many doors stay shut for good and nothing can be shut behind you; players ask for it: "please let me close doors behind me after I've opened them" (N336).
+- Doors, crates and barricades are played with the hands. In *Bendy* many doors stay shut for good and nothing can be shut behind you; one player asks for it: "please let me close doors behind me after I've opened them" (N336).
 - A hard mode added in 2018 takes real things away: saving costs four matchboxes, the warning music is silent, monsters search longer. That is a better hard mode than one that only gives enemies more health.
 
 **Worse.**
@@ -114,7 +114,7 @@ The names were counted with a word search in several scripts. Critics' figures a
 
 ### 6. Poppy Playtime (since 2021)
 
-**What it is.** A former worker returns to a dead toy factory. On his back he wears two shooting hands on wires that grab, pull, carry current, later swing and fly. Old video tapes tell the story. Sold in chapters: the first is free, four more are paid; all four together cost USD 48.76, on sale 28.34 (Steam).
+**What it is.** A former worker returns to a dead toy factory. On his back he wears two shooting hands on wires that grab, pull, carry current, later swing and fly. Old video tapes tell the story. Sold in chapters: the first is free, four more are paid; all four together cost USD 64.96, on sale 37.76 (Steam, US shop, 2026-12-25).
 
 **Better.**
 - One toy-like tool grows with every chapter, and each new hand brings new riddles. *Bendy* gives and takes weapons but the player's hands never learn anything.
@@ -124,7 +124,7 @@ The names were counted with a word search in several scripts. Critics' figures a
 **Worse.**
 - Many errors, much repeated riddling (Wikipedia on the reviews); chapter 5 got 74.
 - Dearer: *Bendy* is a whole game for USD 19.99, often far less.
-- Seen as goods first and game second. Players of *Bendy* are harsh: a Brazilian fan calls it a cheap copy (P1088); another thinks *Bendy* was wrongly blamed for the games that followed (P625). One hater still says: "If you want a first person mascot horror game with bad puzzles, go play Poppy Playtime" (N1018).
+- Seen as goods first and game second. Some fans of *Bendy* are harsh: a Brazilian fan calls it a cheap copy (P1088); another thinks *Bendy* was wrongly blamed for the games that followed (P625). One hater still says: "If you want a first person mascot horror game with bad puzzles, go play Poppy Playtime" (N1018).
 
 **Worth learning.** A single bodily tool that is fun with no enemy near, and that grows. Chapters may be sold, but the sum must stay fair and be told on the first day.
 
@@ -152,7 +152,7 @@ The names were counted with a word search in several scripts. Critics' figures a
 **Better.**
 - The hunter. A player compares directly: "the Alien was *fast* and *smart*", while the ink demon "walks at an absolutely glacial pace" (N116).
 - Hiding has a risk: if it sees you climb in, you die. In *Bendy* the monster must then leave you alone, which a French player likens to "chat perché" (N637), a French game of tag with a safe perch.
-- Saving is a scene of its own. In *Bendy* the punch clocks look the same but players were not sure they saved at all (N374, 09-1).
+- Saving is a scene of its own. In *Bendy* the punch clocks look the same, but one player who tested them several times found that nothing was saved (N374, 09-1).
 
 **Worse.**
 - Long, with much repeating and save points far apart; critics complained of trial and error (Wikipedia).
@@ -165,7 +165,7 @@ The names were counted with a word search in several scripts. Critics' figures a
 **What it is.** A side-view shooting game made of boss fights in the style of 1930s cartoons, alone or for two. Drawn by hand on paper, backgrounds in watercolour, 24 drawings a second while the game runs at 60 (Wikipedia). About 6 million copies by July 2020, not counting the addition.
 
 **Better.**
-- It moves like an old cartoon, not only looks like one. Players see this: such games do a better job "by having actually-good animation" (N519). *Bendy* prints the lines on stiff 3D figures (file 04).
+- It moves like an old cartoon, not only looks like one. One player of *Bendy* says it: games like Cuphead do a better job "by having actually-good animation" (N519). *Bendy* prints the lines on stiff 3D figures (file 04).
 - Colour: "Cuphead has a similar style that includes more vibrant colors" (N321).
 - Bosses with several forms, a mark at the end of each fight, a wish to try again. Metacritic 88.
 
@@ -199,7 +199,7 @@ The names were counted with a word search in several scripts. Critics' figures a
 **Better.**
 - Fights with a question: spend tape now, or meet him again? *Bendy*'s fights ask nothing.
 - No blood, and still respected by adults: 96% on Steam, 82 on Metacritic, the best value among the mascot games in this list.
-- Kindness counts: helping puppets changes the ending. *Bendy* has one ending, and players blame it (09-5).
+- Kindness counts: helping puppets changes the ending. *Bendy* has one ending, and about 95 negative reviews blame the story or this ending (09-5).
 - A map, and a loop of rooms that you come to know.
 
 **Worse.**

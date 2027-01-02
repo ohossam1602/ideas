@@ -13,20 +13,20 @@ Six actions, one free hand, almost nothing on the screen. The idea is right: a h
 | Walk | W A S D | Left stick | Left stick | Ring at the lower left |
 | Look | Mouse | Right stick | Right stick | Drag on the right half (guess) |
 | Use, take, listen, hide | E | X | Circle | Button with a white cartoon glove |
-| Hit, throw, shoot | Left mouse button | RT | R2 | Not found |
-| Run | Not found which key | LB | L1 | Button with a shoe |
+| Hit, throw, shoot | Left mouse button | RT | R2 | Not found (the store pictures show no weapon scene; the patch notes name only an "interact button" and a pause button) |
+| Run | A key to be held, toggle since 1.5.1; which key was not found (searched: all reviews, PCGamingWiki, wiki, Steam news) | LB | L1 | Button with a shoe |
 | Jump | Space | A | X | Not found, no button in the store pictures |
 | Skip a scene | E twice (opening of chapter 5, since 1.5.1.1) | | | |
-| Pause | Not found | | | Small gear, upper left |
+| Pause, read the task again | Esc (wiki bug list; N102, N844, N1039) | | | Small gear, upper left; moved inwards in 2.1.0 for screens with round corners |
 
-Sources: TheXboxHub (Xbox), GameCritics (PlayStation), Steam news 24 Oct 2024 (skip), reviews N56, N243, P268 and others (keyboard), store pictures (phone). Phone version also takes a Bluetooth controller (Google Play).
+Sources: TheXboxHub (Xbox), GameCritics (PlayStation), Steam news 24 Oct 2024 (skip), reviews N56, N243, P268 and others (keyboard), store pictures (phone). Phone version also takes an Xbox pad by Bluetooth, since 2.1.0 in all chapters (Google Play; wiki). The first version of 2017 had no run button at all (P3, translated).
 
 **Not possible:** crouch, block, dodge, lean, zoom, change of weapon, change of keys. "It's 2023 and you can't rebind the keys" (N584). Players work around it with other programs (PCGamingWiki).
 
 **Feel**
 - Walking is slow, running is a "slightly faster walk" (N1097); you cannot run backwards or sideways (N846), though stepping back is the main defence.
 - Turning the mouse shows steps, because the camera is moved only 50 times a second (N1038). A small fan-made mod, "Smooth Bendy", repairs this and adds a wider view (PCGamingWiki; P904).
-- On a stick the camera is called sluggish (N490, N574).
+- On a stick turning is called too weak (N490, translated; P11, 2017) and the controls loose (N574, Steam Deck).
 - The head sways while walking; in the first years there was no switch, now "Camera motion" can be turned off.
 
 ## What is on the screen
@@ -38,10 +38,10 @@ Sources: TheXboxHub (Xbox), GameCritics (PlayStation), Steam news 24 Oct 2024 (s
 | Subtitles | One line at the bottom, light on dark; see `038-heavenly-toys-with-subtitle.jpg` | Fixed size |
 | Tape text | Sheet of paper with the full text | Too small on a television (N876) and on a Switch (Ani-Game) |
 | Tips | One sentence, first time only | Can be switched off, completely since 2.1.0 |
-| Save sign | Small dancing Bendy at the lower right | The save is **not** ready while it dances: "you better quit the whole game and reload" (N600) |
+| Save sign | Small dancing Bendy at the lower right | Normal while the game saves; wait until it is gone. If it **never** goes away, nothing is saved any more: "you better quit the whole game and reload" (N600) |
 | Usable things | Soft yellow-white shine | Yellow shine in a yellow world: things blend into the background (P1040, translated); "trying to find yellow things in yellow environment" (N969) |
 | Health | Nothing; the edge of the picture gets dirty with ink | Players do not know how many hits they have left |
-| Map, compass, item list, counter of cans | None | Wish of many (N510, N948, N997) |
+| Map, compass, item list, counter of cans | None | A map or a counter is missed by at least six (N510, N588, N948, N997, N1097, N773) |
 
 **What works.** The task is part of the drawn world, a sheet of animator's paper. The big light at the end of a corridor replaces the arrow. No numbers disturb the fear.
 
@@ -56,7 +56,7 @@ Sources: TheXboxHub (Xbox), GameCritics (PlayStation), Steam news 24 Oct 2024 (s
 | Options, advanced | Full screen, resolution, quality (down to "very low"), edge smoothing, vsync, depth blur, bloom, ambient occlusion, motion blur, film grain | `080-advanced-graphics-menu.jpg` |
 | Pause | Task, options, quit | |
 
-Menus are printed on old yellow paper in the same hand as the game. Two mistakes became famous: a button to the **toy shop** in the main menu (removed 24 Oct 2024) and chapter selection **that did not save** although it looked like a normal start (since 1.5.1.2 saving is switched off there on purpose; "use Continue instead", say the notes).
+Menus are printed on old yellow paper in the same hand as the game. Two mistakes stand out: a button to the **toy shop** in the main menu (removed 24 Oct 2024) and chapter selection **that did not save** although it looked like a normal start (since 1.5.1.2 saving is switched off there on purpose; "use Continue instead", say the notes).
 
 ## Teaching
 
@@ -108,7 +108,8 @@ The PlayStation Store lists only two helps: volume controls and pausing.
 | Platform | State |
 |---|---|
 | PC | Best picture; Windows only since 2024; Steam Deck checked since Aug 2026 |
-| Xbox One, PS4 (2018) | Frame drops, long loading (Gamereactor); museum did not start (Cultured Vultures) |
+| Xbox One (2018) | Frame drops, long loading, the museum did not start (Gamereactor, Cultured Vultures); "chuggy framerates" (CGMagazine) |
+| PS4 (2018) | Steamy fog and other effects missing against PC (Ani-Game). None of the six saved PS4 reviews (GameCritics, PlayStation LifeStyle, GamePitt, Worthplaying, Impulse Gamer, GamingTrend) speaks of frame drops or long loading. The museum may stay locked when the end goes black (wiki bug list) |
 | Switch (2018) | Blurred textures, jagged edges, "shaky" 30 frames (TheGWW); steam and particles partly missing (Ani-Game); 1.2 GB |
 | PS5, Xbox Series (2025) | Xbox: 60 frames and more, 4K, HDR10 (Microsoft Store); PS5: no figures in the store |
 | Phones | Bad at first, good since 2026 (Google Play review, 65 helpful votes). Crashes and lost saves still named |
@@ -119,8 +120,8 @@ The PlayStation Store lists only two helps: volume controls and pausing.
 
 - **Sickness:** sway, narrow corridors, blur at a distance and flicker come together. Named in about 55 negative reviews with picture stutter (own count); one player compares the depth blur to wearing somebody's reading glasses (P42).
 - **Darkness:** one player lowered his screen to 10% because of the lamps (N914), others found the Switch version too dark (Gaming Age).
-- **Eyes:** one colour for hours tires (CGMagazine, N220, P645).
-- **Interruptions:** cannot be left at any moment without fear for the save. Parents and children suffer most (N520, N753).
+- **Eyes:** one colour for hours tires (CGMagazine; N224; P640 and P645, translated).
+- **Interruptions:** cannot be left at any moment without fear for the save. Two parents tell how play with their sons ended in lost saves (N520, N753).
 
 ## What is clumsy, in order
 
@@ -130,8 +131,8 @@ The PlayStation Store lists only two helps: volume controls and pausing.
 4. The task disappears before it is read.
 5. No count of what is still missing.
 6. Things in reach are dead without a word until the story allows them (N498, N566).
-7. Fonts change or letters are missing in some languages (N788, N822, N866).
-8. Scenes could not be skipped for six years.
+7. Fonts change or letters are missing in some languages (N788, N974, translated; N822); tidied in 2.1.0.
+8. Scenes cannot be skipped (P303); only the opening of chapter 5 can, and that only since 2024, six years after it came out (P726, translated).
 
 ## For a new game
 

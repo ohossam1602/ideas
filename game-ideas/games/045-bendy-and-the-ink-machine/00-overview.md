@@ -29,12 +29,14 @@ All facts were read on 2026-12-25 unless another date is given. Short sources st
 
 ## Players and sales
 
-No official sales number was found (looked at Steam, the studio's site, Wikipedia, Newsweek, Player.One, Game Developer).
+No official sales number was found (looked at Steam, the studio's site, Wikipedia, Newsweek, Player.One, Game Developer). A player's claim of 300,000 copies by 2020 and an estimate by SteamSpy stand in the table.
 
 | What | Number |
 |---|---|
 | Steam reviews | 33,932 positive and 4,165 negative, together 89% positive (Steam, 2026-12-25) |
 | Downloads by July 2017 | more than 750,000, plus 1.5 million fan videos on YouTube (Player.One, 20 Jul 2017) |
+| Owners on Steam | 1 to 2 million, an estimate by SteamSpy (2026-12-25; the owners of the once free chapter 1 are probably in it) |
+| Copies sold by July 2020 | 300,000 "according to the CEO", told by one player without a source (review N327) |
 | Google Play | 4.9 of 5, 18,300 reviews, over 100,000 downloads (2026-12-25) |
 | App Store, USA | 4.5 of 5 from 5,200 ratings (2026-12-25) |
 | PlayStation 5 / PlayStation 4 | 4.60 of 5 from 1,392 ratings / 4.51 from 7,648 ratings (2026-12-25) |

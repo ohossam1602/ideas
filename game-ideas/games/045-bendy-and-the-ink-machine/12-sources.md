@@ -152,9 +152,9 @@ All pages read on 2026-12-25. Pages were fetched with the shared tool, one reque
 | https://consafosmag.com/2018/02/10/ink-demons-the-indie-canadian-game-scene-an-interview-with-bendy-and-the-ink-machine-programmer-mike-mood | interview with Mike Mood, Feb 2018: team, time per chapter |
 | https://www.gamereactor.eu/creating-a-monster-bendy-and-the-ink-machine/ | interview with Mike Mood, Dec 2018: design rules, BioShock |
 | https://shacknews.com/article/105978/rooster-teeth-games-interview-building-bendy-and-the-ink-machine | Rooster Teeth Games interview, 2018: episodes |
-| https://www.player.one/bendy-and-ink-machine-chapter-3-mike-mood-117823 | interview, Oct 2017: making of chapter 3 |
+| https://www.player.one/bendy-and-ink-machine-chapter-3-mike-mood-117823 | interview, 20 Jul 2017: 750,000 downloads, videos, young players, toys; plans for chapter 3 |
 | https://www.player.one/bendy-ink-machine-one-year-later-124285 | player numbers and team, Feb 2018 |
-| https://player.one/how-bendy-ink-machine-lived-hype-120559 | downloads, videos, young players, July 2017 |
+| https://player.one/how-bendy-ink-machine-lived-hype-120559 | interview, 4 Oct 2017: making of chapter 3, Alice and GLaDOS |
 | https://www.newsweek.com/bendy-ink-machine-chapter-4-906038 | making of chapter 4, May 2018 |
 
 ## Press reviews and scores
