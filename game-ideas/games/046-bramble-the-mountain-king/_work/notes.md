@@ -179,6 +179,7 @@ c112: collected signs (diamond, square) hand-drawn top left; labels on bottles: 
 - Helper scripts: _work/tmp/second_repair.py, second_tune.py, second_fix2.py, second_notes.py.
 
 ## Problems and blockers
+- **State at the end (2027-01-02): done.** Check 1: 8 gaps, check 2: 4 gaps, all mended; check 3: PASS, 3 small rows put in. Checks and repairs worked from the saved pages, because no website opens from this computer. Open: US prices of the three extras; where and when the music was written; the scene of the second hymn; the names and number of chapters 7 to 9; where the gate of N413 is; a word of the makers themselves on wide screens.
 - No website could be opened in this repair (the computer refuses all of them), so nothing new was fetched. Two web searches gave titles and addresses only.
 - Not provable with the saved material: when and where the music was written (VGMdb album page 129209 seen only as a search result), the scene of the second hymn, US prices of the art book, soundtrack and Deluxe bundle (saved pages show a cheaper price region), names and number of chapters 7 to 9 (PowerPyx 17 chapters, P756 one fewer), tales in storybooks 5 and 6, pictures of menus, pad buttons for jump and action, the five "Easter eggs" of the makers' video.
 - Chapter lengths stay guesses; they are now one consistent guess in 00, 01, 02 and 03.

@@ -1,0 +1,247 @@
+=== 00-overview.md
+line 104
+  - | 10 May 2023 | First patch: lost saves; the film on the lighthouse that stays black on Steam Deck and some PCs is to be skipped ...
+  + | 10 May 2023 | First patch: saves that fell back to chapter 2 (crashes that wipe the only save are reported until December 2025, see 09); the film on the lighthouse that stays black on Steam Deck and some PCs is to be skipped ...
+=== 01-gameplay.md
+line 29
+  - | Mud at the Näcken, low water with traps in the troll forest, the pit of remains, the reeds and the shore by t...
+  + | Mud at the Näcken, the pond with the crying gnome on his head, the butcher's lake of offal, low water with traps in the troll forest, the pit of remains, the reeds and the shore by t...
+line 30
+  - ...ken | The current carries him; you only steer left and right round the rocks (walkthrough) |
+  + ...ken | The current carries him; you only steer left and right round the rocks (walkthrough); a crash into one means trying again, for one player 20 times (N290) |
+line 115
+  - In round 3 there are no trees left and two attacks can come together. At the end the stab signs come again and again; the scene ends only when you stop pressing...
+  + In round 3 there are no trees left and two attacks can come together. One player took an attack over the whole field in this round for a fault, because no tree is left to hide behind (P1039, translated, Chinese): probably the red wave, which one can jump over (guess). The game does not seem to teach that jump clearly (my reading). At the end the stab signs come again and again; the scene ends only when you stop pressing...
+=== 02-content.md
+line 183
+  - ...elief: a myling finds rest when somebody finds its body and buries it (P756, translated). So the shadow children of the swamp are probably the mylings, and Olle's burial of the baby follows that belief (my reading).
+  + ...elief: a myling finds rest when somebody finds its body and buries it (P756, translated). Another player says it outright: the black shadows of the swamp are mylings (P559, translated, Russian). Olle's burial of the baby follows the old belief (my reading).
+=== 03-progression-and-economy.md
+line 77
+  - - After the end every chapter can be chosen. There is only one automatic save.
+  + - After the end every chapter can be chosen. There is only one automatic save, and a crash can wipe it (see the table of unfair things below).
+line 98
+  - ...skip, is still reported from 2024 to December 2026 (N219, N386, N420; see 09, Bugs named).
+  + ...skip, is still reported from 2024 to December 2026 (N219, N386, N420; see 09, Bugs named). Crashes and broken scripts that wipe or ruin the only save are reported from December 2024 to December 2025 and were never repaired.
+line 102
+  - ...in the base game, no second payment (own observation; nobody complains about paid extras).
+  + ...in the base game, no second payment (own observation; nobody complains about paid extras). Steam adds five trading cards with badges, emoticons and profile backgrounds (Steam news, 4 May 2023).
+line 106
+  - ...ered: one developer repaired a lost save for a player in person at six in the morning (P55; the most helpful review of all, 140 votes).
+  + ...ered: one developer repaired a lost save for a player in person at six in the morning (P55, 5 May 2023; the most helpful review of all, 140 votes), another got a new save file at once (P70, 18 May 2023, translated, German).
+line 114
+  - | Lost progress by a bug or by the chapter menu | about 34 of 425 name bugs | N10: back to chapter 2 |
+  + | Lost progress by a bug or by the chapter menu | about 34 of 425 name bugs | First weeks: back to chapter 2 (N10, 3 May 2023) or save gone (P55, 5 May 2023; P70, 18 May 2023); the fall-back was repaired on 10 May 2023. Later, never repaired: a crash or a broken script wipes or ruins the only save (N230, 27 December 2024; P460, 5 January 2025; N247, 23 January 2025; N328, 14 December 2025): "it crashed almost two hours in and deleted all my save data" (N328). Chapter menu: N142, N210 |
+line 127
+  - 6. Never let a menu wipe progress.
+  + 6. Never let a menu or a crash wipe progress.
+=== 04-art-and-look.md
+line 99
+  - ...ry wide screens black bars stay left and right (037-ultrawide-screen-with-black-bars.jpg).
+  + ...ry wide screens black bars stay left and right (037-ultrawide-screen-with-black-bars.jpg). The makers' reason, as one player passes it on: one could see past the edge of the sets (P350, who says that this does not happen). PC players take the bars away with outside tools (07); N206 finds that it looks odd. A set built for one camera ends where the picture ends; whoever wants to fill wide screens must build further to both sides from the first day (my reading).
+line 115
+  - | Strong blur in front and behind | Everywhere; cannot be switched off in the menu |
+  + | Strong blur in front and behind, and motion blur (P60, P233, P635) | Everywhere; no switch in the menu, on PC only by hand in a settings file (07) |
+line 137
+  - - PC: runs on a middle card from 2017 (P26: RX 580 with 4 GB). With standard settings some cards...
+  + - PC: Steam asks for Windows 10, a Core i5-2300 or FX-4350, 4 GB of memory and a GTX 570 or Radeon HD 7850 as the least, and advises a Core i5-4590, 8 GB and a GTX 1660; 8 GB on the disk (Steam, 2026-12-25). It runs on a middle card from 2017 (P26: RX 580 with 4 GB). With standard settings some cards...
+line 147
+  - ...lur and grain.** "looks like 7 diopters myopia simulator" (N38), "abuse" of effects (P1066, translated).
+  + ...lur and grain.** "looks like 7 diopters myopia simulator" (N38), "abuse" of effects (P1066); P60 names depth blur, motion blur and grain together. Some love it: P635 finds the motion and depth blur better than in any other game that the player remembers.
+line 154
+  - 2. Build for one camera: put the work where the lens looks. This is how 13 people made a picture that players call "possibly the most beautiful art ...
+  + 2. Build for one camera: put the work where the lens looks, with a margin at both sides for very wide screens. This is how 13 people made a picture that players call "possibly the most beautiful art ...
+line 158
+  - 6. Give blur, grain and brightness their own switches.
+  + 6. Give depth blur, motion blur, grain and brightness their own switches.
+=== 05-story-and-characters.md
+line 28
+  - 2. **The spark.** He falls through a hole and finds a glowing stone. Lillemor waits at her secret place, a ruin. They play ball with the light. Then the grou...
+  + 2. **The spark.** He falls through a hole and finds a glowing stone (from a statue of the goddess Tuva, writes P312, translated, Portuguese; no other source says so). Lillemor waits at her secret place, a ruin. They play ball with the light. Then the grou...
+line 55
+  - ... eats people; turns into a boat or a grey horse to lure them; water lilies are his flowers | A mocked musician; lily pads are his hunting ground. One Scandinavian player says that ...
+  + ... eats people; turns into a boat or a grey horse to lure them; water lilies are his flowers, he hides under their leaves and seizes people (P559, translated, Russian) | A mocked musician; lily pads are his hunting ground. One Scandinavian player says that ...
+line 64
+  - ...anslated) | They fear light; Olle buries the baby so that it does not become one of them. That they are meant as mylings is my reading |
+  + ...anslated) | They fear light; Olle buries the baby so that it does not become one of them. P559 calls the black shadows of the swamp mylings outright (translated, Russian) |
+line 65
+  - ... woman, linked with the Black Death; the name is Norwegian for "plague" (P756, translated) | She watches with her rake, then fights in a nightmare |
+  + ... woman, linked with the Black Death; the name is Norwegian for "plague" (P756, translated). If she enters a town with a rake, she thins it out; with a broom, she sweeps it empty (P559, translated, Russian) | She carries the rake of the tale: she watches with it, then fights in a nightmare |
+line 78
+  - ... (GamingBolt) | A friend in one scene of chapter 3 | He shows how small the children are. Some miss more of him: he comes once and is dropped (N27, N54, translated) |
+  + ... (GamingBolt) | A friend in one scene of chapter 3 | He shows how small the children are. One finds that he is only touched in passing (N54, translated, Chinese); another misses the whole idea of being tiny, frog king included, which is dropped later (N27) |
+line 83
+  - | **The mother** | Hood, bundle in her arms | Desperate, led by voices | Shows evil that has no monster face | The only place where the hero fails for good |
+  + | **The mother** | Hood, bundle in her arms | Desperate; wants to give her child to a dark power in a satanic ritual (Wikipedia) | Shows evil that has no monster face | The only place where the hero fails for good |
+line 99
+  - ... A minority feels the opposite: 32 of 425 negative reviews (8%) call it too cruel or cheap.
+  + ... A minority feels the opposite: 32 of 425 negative reviews (8%) call it too cruel or cheap, and six of these name the satanic or occult side (09-15).
+line 124
+  - ...r in a satanic ritual, with a book and a goat's head | Occult rite, child killing, suicide | A mother who hides her child in the swamp out of fear of the neighbours and loses the w...
+  + ...r in a satanic ritual, with a book and a goat's head | Occult rite, child killing, suicide; some players turn away from it, too (09-15) | A mother who hides her child in the swamp out of fear of the neighbours and loses the w...
+line 125
+  - | Mixing by signs on a burning door | Witchcraft | Dyeing, baking or healing with plants |
+  + | Mixing by signs on a burning door | Witchcraft (N250 is repelled by "a rite of witchcraft", probably this scene, guess) | Dyeing, baking or healing with plants |
+=== 06-sound-and-music.md
+line 20
+  - ...onging | One clear female voice over long string notes (PC Gamer: "almost angelic vocals") | Hedgehog ride, and once more in a late part (see below) |
+  + ...onging | One clear female voice over long string notes (PC Gamer: "almost angelic vocals"); one player recognises kulning and praises its use (P342; kulning is an old Nordic herding call, general knowledge, not from the review) | Hedgehog ride, and once more in a late part (see below) |
+line 26
+  - ... P9 remembers it from church). It is sung while Olle rides the hedgehog over the pond (M3). It very probably comes back later: one player hears "arguably the best song in the game"...
+  + ... P9 remembers it from church). It is sung while Olle rides the hedgehog over the pond (M3); P559 hears it in a short rest on a meadow full of flowers, in the sun beside sparkling water (translated, Russian), probably the same part of chapter 6 (guess). It very probably comes back later: one player hears "arguably the best song in the game"...
+line 39
+  - | 5 | The Loneliest Child in the World | 1:50 | Tuva (guess) |
+  + | 5 | The Loneliest Child in the World (sung by BJOERN, a bonus track: The Ongaku) | 1:50 | Tuva (guess) |
+line 92
+  - ...e music, P726 praises the change between bewitching melodies and heavy silences, P859 the tension and waiting that it creates (both translated). One finds the opposite: almost no music and constant silence (N375, tr...
+  + ...e music, P726 praises the change between bewitching melodies and heavy silences, P859 the discreet music that creates tension, silence and waiting (both translated). One finds the opposite: almost no music and constant silence (N375, tr...
+=== 07-controls-and-interface.md
+line 9
+  - | Move | WASD | Left stick; the direction cross works, too (P1067) | Left stick |
+  + | Move | WASD | Left stick; the direction cross works, too, and one player finds that the boy walks faster with it than with the stick (P1067, translated, Russian) | Left stick |
+line 68
+  - | Switch off blur, grain | No (N38, P1066) |
+  + | Switch off depth blur, motion blur, grain | Not in the menu (N38, P60, P1066). On PC by hand: P60 passes on lines for the file Engine.ini (under AppData/Local/Bramble_TMK/Saved/Config/WindowsNoEditor) that take away all three, and wishes them as options in the game; N38 says that most of the depth blur can be taken off there |
+line 69
+  - | Very wide screen | No, black bars (037-ultrawide-screen-with-black-bars.jpg) |
+  + | Very wide screen | Not in the menu: black bars (037-ultrawide-screen-with-black-bars.jpg). On PC with outside help: PCGamingWiki names the Universal Unreal Unlocker against the bars, a line for Engine.ini that changes the angle of view, and "Lyall's fix"; N206 finds that the fix looks odd. The makers' reason, as P350 passes it on: one could see past the edge of the sets; P350 says that this does not happen |
+line 73
+  - ..., praised (P700); PlayStation 5 with special triggers and pad speaker, on PC only by cable |
+  + ..., praised (P700); PlayStation 5 with special triggers and pad speaker, on PC only by cable; there triggers and vibration may fail until Steam's own pad settings are switched off (P543, translated, Ukrainian) |
+line 85
+  - - At release some saves fell back to chapter 2; repaired on 10 May 2023. Single later reports remain (N10, P460).
+  + - **Lost saves, old fault:** in the first weeks the save fell back to chapter 2, Nearby Forest (N10, 3 May 2023), or was gone at the next start (P55, 5 May 2023; P70, 18 May 2023). The patch of 10 May 2023 repaired the fall-back.
+line 86
+  + - **Lost saves, never repaired:** a crash or a broken script wipes or ruins the only save (N230, 27 December 2024; P460, 5 January 2025; N247, 23 January 2025; N328, 14 December 2025). Steam shows no patch after 21 June 2023. Details in 09, Bugs named.
+line 115
+  - ...9, Bugs named). Ways out named by players: another Proton version (GE-Proton helped P861, several other versions did not help N386), playing that scene on a PC (P640, N420), anothe...
+  + ...9, Bugs named). Ways out named by players: another Proton version (GE-Proton helped P861, and P936 finished the game on Linux with it and says that it runs smoothly, June 2026, translated, Portuguese; several other versions did not help N386), playing that scene on a PC (P640, N420), anothe...
+line 129
+  - 8. Blur, grain and darkness that cannot be switched off.
+  + 8. Depth blur, motion blur and grain without a switch in the menu, and scenes that stay too dark.
+line 138
+  - 6. Three save places, and the chapter choice always opens a copy.
+  + 6. Three save places, and the chapter choice always opens a copy. The last good save stays until the new one is complete, so a crash costs minutes, not the whole game.
+=== 08-what-players-liked.md
+line 156
+  - ...veloper added the player on Steam at six in the morning and repaired a lost save by hand. People also like that the game has no shop and runs on old computers (P26). **Lesson:** on...
+  + ...veloper added the player on Steam at six in the morning and repaired a lost save by hand. A second player whose save was gone after a restart got a new one at once and could go on (P70, 18 May 2023, translated, German). People also like that the game has no shop and runs on old computers (P26). **Lesson:** on...
+=== 09-what-players-disliked.md
+line 21
+  - | 15 | Gore and harm to children | 32 (8%) | not counted |
+  + | 15 | Gore, harm to children, satanic scenes | 32 (8%) | not counted |
+line 27
+  - | 21 | Dark, blur, no wide screen | 13 (3%) | not counted |
+  + | 21 | Dark, blur, no wide screen | 14 (3%) | not counted |
+line 118
+  - - **Why it matters:** there is one automatic save. A fault or a wrong menu click costs hours.
+  + - **Why it matters:** there is one automatic save. A crash or a broken script can wipe or ruin it (N230, 27 December 2024; P460, 5 January 2025; N247, 23 January 2025; N328, 14 December 2025), and a wrong menu click throws away the running place (N142, N210).
+line 119
+  - ...lay and lots of glitches" (N87). "Bug still not fixed in 2026" (N386, on the black screen)
+  + ...lay and lots of glitches" (N87). "Bug still not fixed in 2026" (N386, on the black screen). "it crashed almost two hours in and deleted all my save data" (N328)
+line 120
+  - - **For a new game:** several save slots, a chapter select that never erases, and a test of every film scene on every target device.
+  + - **For a new game:** several save slots, a spare copy that a crash cannot touch, a chapter select that never erases, and a test of every film scene on every target device.
+line 146
+  - ### 15. Too cruel, above all to children
+  + ### 15. Too cruel, above all to children, and for some too satanic
+line 148
+  - ...f bodies, a drowned baby that the boy must pick up and bury, hard death scenes of the boy.
+  + ...f bodies, a drowned baby that the boy must pick up and bury, hard death scenes of the boy. Beside the blood stands the occult: a mother gives her baby to a dark power in a satanic ritual, and the boy mixes a potion by signs (05, Not for ours).
+line 149
+  - - **How often:** 32 (8%).
+  + - **How often:** 32 (8%). Six of these 32 name the satanic or occult side: N169, N204, N250, N300 (translated, Polish, only as a warning to buyers), N394, N425 (translated, Lithuanian), about 1% of the negative reviews. One happy player lists it, too, as a part of the dark tale (P235, translated, Russian).
+line 150
+  - ... it happens:** the game looks like a children's book at the start and is rated for adults.
+  + ... it happens:** the game looks like a children's book at the start and is rated for adults. One player had a good time as long as it was "really fun and fantasy" (N394); N204 finds such pictures overdone in horror and says that they break the mood.
+line 151
+  - ... disgustingly cute gardenmidgets to WADING IN GORE and BABY SACRIFICES TO SATAN." (N169). A player who was pregnant while playing warns of the drowned baby (N372).
+  + ... disgustingly cute gardenmidgets to WADING IN GORE and BABY SACRIFICES TO SATAN." (N169). "it just got way too satanic" (N394). "Honestly we all have our limits and drowned babies is as far as I'll go." (N250). A player who was pregnant while playing warns of the drowned baby (N372).
+line 152
+  - ...judgement). Say clearly on the shop page what is inside, and offer a mild picture setting.
+  + ...judgement). Say clearly on the shop page what is inside, and offer a mild picture setting. Rites and spells are not for ours anyway; the clean replacements stand in 11 under "Drop".
+line 196
+  - ...er the start (N227, N370, N383), others changed it again and again (N412, SVG); depth blur and grain cannot be switched off; 21:9 screens get black bars.
+  + ...er the start (N227, N370, N383), others changed it again and again (N412, SVG); depth blur, motion blur and grain have no switch in the menu; 21:9 screens get black bars. On PC the blurs and the grain can be taken out by hand in the file Engine.ini (N38, P60), the bars with outside tools (PCGamingWiki; N206 finds that it looks odd); see 07.
+line 197
+  - - **How often:** 7 too dark or bright, 6 blur (3% together).
+  + - **How often:** 7 too dark or bright, 6 blur, 1 wide screen (N206): 3% together. Four positive ones also miss wide screens (P314, P350, P384, P500).
+line 198
+  - ...ing out the light (Generación Xbox), and blur and grain belong to the look, with no switch.
+  + ...ing out the light (Generación Xbox), and blur and grain belong to the look, with no switch in the menu. Against wide screens the makers said, as P350 passes it on, that one could see past the edge of the sets; P350 says that this does not happen.
+line 200
+  - - **For a new game:** brightness, blur and grain can be changed at any moment.
+  + - **For a new game:** brightness, depth blur, motion blur and grain can be changed at any moment in the menu; sets are built wide enough for 21:9.
+line 214
+  - ...s not play; reports go on from December 2024 to December 2026. Ways out: GE-Proton (P861; but several Proton versions did not help N386), playing the scene on a PC (P640, N420), an...
+  + ...s not play; reports go on from December 2024 to December 2026. Ways out: GE-Proton (P861; P936 finished the game on Linux with it, June 2026; but several Proton versions did not help N386), playing the scene on a PC (P640, N420), an...
+line 215
+  - | Progress jumps back to Nearby Forest | save system | N10 | patch of 10 May 2023 |
+  + | Progress falls back to Nearby Forest (chapter 2), or the save is gone at the next start | save system | N10 (3 May 2023), P55 (5 May 2023), P70 (18 May 2023), all translated | the fall-back: patch of 10 May 2023; P55 and P70 got their saves back from the makers |
+line 216
+  + | **A crash or a broken script wipes or ruins the only save** | anywhere | N230 (27 December 2024: names crashes and ruined saves together); P460 (5 January 2025, translated, Russian: broken scripts ruined the save file, and only odd tricks got round it); N247 (23 January 2025, translated, Spanish: the PC crashed and the whole game was erased); N328 (14 December 2025: crash after almost two hours, everything deleted) | **not repaired**; no patch after 21 June 2023 |
+line 217
+  + | **Something that should happen does not, until the checkpoint is loaded again** | many places; once a log, in which the boy is stuck (P823: 20 minutes; P125 names "the log by the troll") | N1 (April 2023), N35 (May 2023, translated, Chinese: a ledge could be climbed only after loading), P125 (November 2023, translated, Russian), N216 (December 2024: twice in four hours, translated, Korean), P555 (April 2025, translated, Portuguese), N305 (September 2025: "more softlocks" than hard parts), P823 (December 2025), N423 (December 2026) | not repaired |
+line 218
+  + | The boy dies although nothing touches him, and jerks back and forth; no way on | Troll Forest, the water with the bear traps | N310 (October 2025; the refund was refused) | not known |
+line 219
+  + | Climbing the vines at a huge gate leads to a checkpoint with no way back | Troll Forest, after the troll's light in the reeds | N413 (October 2026), one player. The walkthrough, too, goes on by vines after the second hiding place; whether it is the same spot is not clear | not known |
+line 220
+  + | Action signs vanish, only a restart helps; the stick fails | signs: place not said; stick: while he hangs on cages | N23 (11 May 2023) | not known; N23 hopes that the patch of the day before cured the signs |
+line 221
+  + | The boy is stuck in small corners and cannot move | anywhere | N65 (August 2023), P157 (December 2023), N282 (June 2025), P845 (January 2026, translated, Chinese: only loading the checkpoint helps) | not known |
+line 222
+  + | A close view cannot be left; the game must be closed | while looking for things | P949 (July 2026, translated, Spanish) | not known |
+line 227
+  - | Scripts break and can spoil the save | not said | P460 (translated, Russian, January 2025) | not known |
+line 227
+  - | Boy stuck in a log until reload | a scripted event | P823 | not known |
+line 231
+  + | An attack over the whole field comes in round 3, where no tree is left | Skogsrå | P1039 (October 2026, translated, Chinese) | perhaps no fault: the red wave can be jumped over (01; guess) |
+line 250
+  - | Blur and camera effects off | P1066 |
+  + | Depth blur, motion blur and grain off | N38, P60, P84, P1066 |
+line 251
+  - | Wide screen 21:9 | P314, P350, P384, P500 |
+  + | Wide screen 21:9 or wider | N206, P314, P350, P384, P500 |
+line 272
+  + - **Satanic scenes:** N204 stopped in the "4th chapter" (own count) because of them, N250 goes no further than the drowned baby; for N394 they ruined "a perfectly good game".
+line 273
+  + - **A lost save:** N10 and N328 had no wish to play it all again.
+line 274
+  + - **No way on:** the black film (above), the bear traps (N310), the gate (N413).
+=== 11-how-ours-could-be-better.md
+line 32
+  - | Mixing by signs on a burning door (01, 05) | Witchcraft | Help a dyer or a herb healer: read marks on jars, weigh, heat, see and hear whether it i...
+  + | Mixing by signs on a burning door (01, 05) | Witchcraft (09-15) | Help a dyer or a herb healer: read marks on jars, weigh, heat, see and hear whether it i...
+line 35
+  - ...s her baby to a dark power, drowns it and hangs herself (05) | Occult rite, child killing | A mother hides her child in the marsh out of fear of the neighbours and cannot find the ...
+  + ...s her baby to a dark power, drowns it and hangs herself (05) | Occult rite, child killing (09-15) | A mother hides her child in the marsh out of fear of the neighbours and cannot find the ...
+line 37
+  - **Dropped for quality and taste:** stabbing a beaten enemy as long as one presses (05; one hard decision with two real results instead), endless crying (09-19), a chapter menu that wipes progress (09-11), a whole grey chapter of walking dead (09-18), blur that cannot be switched off (09-21), a whole-game no-death award (09-22).
+  + Players of Bramble point the same way: six negative reviews name the satanic and occult scenes (N169, N204, N250, N300, N394, N425; 09-15), N300 only as a warning, and N204 stopped playing because of them. So the replacements for the mixing and for the mother take away a reason to turn away (my judgement).
+line 38
+  + **Dropped for quality and taste:** stabbing a beaten enemy as long as one presses (05; one hard decision with two real results instead), endless crying (09-19), a chapter menu that wipes progress and a single save that a crash can destroy (09-11), a whole grey chapter of walking dead (09-18), blur without a switch in the menu (09-21), a whole-game no-death award (09-22).
+line 92
+  - Answers 09-21 and 09-4. Brightness, depth blur, grain and shake can be changed at any moment from the pause menu; the hero's pale outline appears whenever anything covers him; wide screens are filled.
+  + Answers 09-21 and 09-4. Brightness, depth blur, motion blur, grain and shake can be changed at any moment from the pause menu; the hero's pale outline appears whenever anything covers him; wide screens are filled, because every set is built further than the edge of the normal picture.
+line 95
+  - ...ble saving mark, chapter choice that always opens a copy, a "last five checkpoints" list. On PC and Deck every film scene is either drawn by the engine or tested on each system bef...
+  + ...ble saving mark, chapter choice that always opens a copy, a "last five checkpoints" list. The old save is kept until the new one is complete and tested, so a crash can cost one scene at most. If an event does not start, the game itself offers to load the last checkpoint. On PC and Deck every film scene is either drawn by the engine or tested on each system bef...
+line 104
+  - Answers 09-15. Loss, shadows and blood traces stay; no child dies on screen. A switch softens death scenes and gore. The store page says plainly what is shown.
+  + Answers 09-15. Loss, shadows and blood traces stay; no child dies on screen, and no rite is shown. A switch softens death scenes and gore. The store page says plainly what is shown.
+=== 12-sources.md
+line 14
+  - ...l hymn and its singer (24 April 2023), demo figures, prizes, Game Pass date, boxed version |
+  + ...l hymn and its singer (24 April 2023), demo figures, prizes, Game Pass date, boxed version, trading cards (4 May 2023) |
+line 48
+  - ...ntain_King | Engine version, picture and sound options, controls, languages, Metacritic 77 |
+  + ...ntain_King | Engine version, picture and sound options, controls, languages, Metacritic 77, place of the settings file, ways to fill wide screens |
+line 152
+  + **Second repair, 2 January 2027.** No page opened and no search made; lost saves, faults, blur, wide screens and the satanic scenes were looked up again in all saved reviews, PCGamingWiki and the Steam news.
+=== images/index.md
+line 102
+  - ...jpg | play | The king's hand drives a knife into the stone table beside Olle, sparks fly; white flowers grow from his shoulders. | A child on a dinner table: the oldest fear of fairy ta...
+  + ...jpg | play | The king's hand drives a knife into the stone table beside Olle, sparks fly; pale violet flowers grow from his shoulders. | A child on a dinner table: the oldest fear of fairy ta...
+83 places changed since the copy of 02.01. 04:27
