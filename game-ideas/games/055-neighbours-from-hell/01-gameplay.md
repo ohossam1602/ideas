@@ -129,7 +129,7 @@ Players found the mother too passive: she "mostly spends her time either sleepin
 
 - **Hiding places are rare and fixed.** House: wardrobe in the hall, under the bed in the bedroom (from season 2). Part 2: none named by the guides in levels 1 to 5, where they wait in an area he doesn't come to or on the stairs; one each in levels 6 to 11 and 14 (air pipe, hooded beach chair, big basket twice, dustbin, deck chair with a newspaper twice); two in levels 12 and 13 (statue and mine cart).
 - **The cheaper way is timing.** Two doors lead up from the hall, left to the living room, right to the kitchen. While he goes down one side, you go up the other.
-- **Stairs in part 2 are a safe place.** Two staircases, one at each side, make a ring of the four areas, so there is mostly a second way out. While Woody is on them, nobody else can enter. Walking up and down holds up the neighbour or his mother (RB28, Cyberly).
+- **Stairs in part 2 are a safe place.** Two staircases, one at each side, make a ring of the four areas, so there is mostly a second way out. While Woody is on them, nobody else can enter. Walking up and down holds up the neighbour or his mother (RB28, Cyberly). In the remaster this trick was closed, one player says (RC32).
 - **Sneaking** exists in part 1 only. The remaster added it to part 2 without changing the sleeping times, which made these levels harder and more restless (RH41; about 14 of the newest 100 negative reviews). On stairs a tiptoeing Woody has only about a quarter of his speed (RB35).
 - **The remaster's noise bar:** near a sleeper a bar fills while you walk normally and sinks when you tiptoe. Changing quickly between the two buttons gave silent running, a hole in the rules (RB5).
 
@@ -166,7 +166,7 @@ Five gags in one breath, and the second is the reason for the third. This is wha
 
 **Three means to build a chain:** traps that send him to another room (laxative, phone, dog), loose things as a bridge, and the breakdown itself, because he rages for some seconds and does not cool down.
 
-**Two-part pranks (part 2).** Some traps need each other: soap **and** an open railing send him overboard; nails in the board **and** the moved line give two hits in a row; one rubber band on the harpoon hits three times. In "Mummy's Darling" a crab in the sand castle, a sea urchin under the towel and Olga's fist follow each other from one single step: three coins.
+**Two-part pranks (part 2).** Some traps need each other: soap **and** an open railing send him overboard; nails in the board **and** the moved line give two hits in a row; the plush rabbit **and** the rubber band at the harpoon hit back three times. In "Mummy's Darling" a crab in the sand castle, a sea urchin under the towel and Olga's fist follow each other from one single step: three coins.
 
 ## 10. Skill tasks
 
@@ -220,7 +220,7 @@ Part 2 starts directly on the ship with text boxes by the man from the TV, a gre
 
 ## 15. How it teaches itself
 
-- **One verb per training.** Good, short, playable. But they cannot be skipped in the original (RB13).
+- **One verb per training.** Good, short, playable. Players disagree whether the original let you skip them: no (RB13), yes (RC27).
 - **The same places come back.** Chest, medicine box, fridge and bin hold the new items in every episode, so nobody has to learn new hiding places for objects.
 - **Hints on the page before the episode** ("Blowing the dog whistle will make the dog bark", `007-pause-menu-as-tv-magazine.jpg`) and a line of text for each object under the mouse.
 - **What stays unexplained:** that the row counts more than the number, how fast he cools down, that loose items may be laid anywhere. Most of the 100 % knowledge comes from guides.

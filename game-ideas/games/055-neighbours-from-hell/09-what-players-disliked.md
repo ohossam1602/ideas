@@ -95,11 +95,11 @@ Basis and codes as in file 08. The originals have 74 usable negative reviews aga
 
 ### 12. The price and the forced bundle
 
-- **What:** the two originals became a bundle with the remaster, so the old version can no longer be bought alone; price in some regions went up.
-- **How often:** a few (N36, N51, N52, P636, P638, P994, P1011, P954, P222).
-- **Why it hurts:** two things in the players' own words. They measure the price against age and length (P954: 959 roubles for 8 to 10 hours at most; N51), and they feel forced, because they must pay for a part they don't want: one can't see why originals and remaster are not sold apart (P994), another that you can no longer buy just one (P636).
-- **Quotes:** "Charging $14.50 for what's basically abandonware from 2004 is reprehensible, too." (N51) "price is too high, wait until its on sale for $2 like I did" (P222) "after the release of the 'gorgeous' remaster these rascals raised the price of the original two games" (P636, translated)
-- **Today:** 7.99 USD for the bundle, 2.63 USD on sale until 4 January (Steam, 2026-12-25).
+- **What:** two different complaints. **Before the remaster** (8 October 2020): the two old games alone are too dear at about 10 USD, 10 EUR or 200 roubles. **Since then:** the old version can no longer be bought alone, only in a bundle with the remaster, and the bundle costs more: 14.99 USD in the US, in Russia about 730 roubles instead of about 200 (P568, RC12, P876).
+- **How often** (found by a search for price words, then read): too dear before the remaster: 13 good and bad reviews of the originals (N36, N51, N52, P157, P171, P184, P222, P357, P518, P552, P583, P596, P617). Forced bundle or dearer since: 8 (P636, P638, P677, P704, P876, P920, P954, P994), and on the remaster's own page RB6, RC24 and R48 miss the old games as a separate purchase.
+- **Why it hurts:** they measure the price against age (N51) and length (P617: both parts done in 2.8 hours; P954: 959 roubles for 8 to 10 hours at most). Since 2020 they also feel forced, because they must pay for a part they don't want: one can't see why originals and remaster are not sold apart (P994), another that you can no longer buy just one (P636).
+- **Quotes, before:** "Charging $14.50 for what's basically abandonware from 2004 is reprehensible, too." (N51) "price is too high, wait until its on sale for $2 like I did" (P222). **After:** "after the release of the 'gorgeous' remaster these rascals raised the price of the original two games" (P636, translated)
+- **Today:** 14.99 USD for the bundle, the same as in 2020, and 4.94 USD on sale until 4 January (Steam's US search data, 2026-12-25).
 - **For a new game:** let people buy only what they want; never raise the price of an old version by bundling it.
 
 ## The remaster: why it plays differently

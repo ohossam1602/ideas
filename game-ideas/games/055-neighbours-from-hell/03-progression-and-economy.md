@@ -53,7 +53,7 @@ One player puts the pleasure in a sentence: "the house slowly expands, giving mo
 
 | Section | Playing time | Feeling |
 |---|---|---|
-| Training | 5 to 7 minutes (guess from the guides) | cannot be skipped |
+| Training | 5 to 7 minutes (guess from the guides) | players disagree: could not be switched off (RB13), could be skipped (RC27) |
 | Season 1 | about 45 minutes at the minimum rating (guess: 6 episodes of 5 to 6 minutes and some new starts) | the same bathroom gags come up to four times |
 | Season 2 | about 40 minutes (guess) | best mix of new and known (guess) |
 | Season 3 | about 60 minutes (guess) | large, long ways, ten traps |
@@ -73,11 +73,12 @@ Measured on Steam: half of the 1,087 positive reviewers stopped before 3.6 hours
 | season 4 open | 34.4 % | 9.4 |
 | last episode open | 26.0 % | 8.4 |
 | last episode finished | 24.7 % | 1.3 |
-| everything with statuette ("Prank Master") | 23.7 % | 1.0 |
+| every episode finished ("Prank Master") | 23.7 % | 1.0 |
 
 What it says:
 - The biggest loss lies between season 2 and season 3, after about ten episodes with the same rooms and the same props.
-- Who gets to the end finishes almost everything: only one of a hundred is missing between "finished" and "everything". So in the remaster full marks are no challenge any more; the last climb of the original is gone.
+- Who gets to the end has nearly always finished every episode: only one of a hundred is missing between the last two lines.
+- How many reach full marks is **not known**. Steam's text for "Prank Master" is "Finished all episodes" and names no statuette; one player complains that no achievement rewards the best scores (R91). That full marks became easy is said by players, not by this table: the statuette now comes for doing all pranks, in any order (R63, R75, RB2).
 
 ## 5. Reward design, step by step
 
@@ -106,11 +107,13 @@ Repetition exists all the same, inside an episode: at every new start you collec
 | 2004 | part 2, UK, with part 1 in the box | 14.99 GBP | WorthPlaying, 2 February 2004 |
 | 2005 | GameCube, Xbox | 19.99 GBP | WorthPlaying |
 | 2006 | part 2 in the US, with the 14 episodes of part 1 | 19.99 USD | PSIllustrated news |
-| 2009, 2013 | download on GOG and Steam as a compilation | not found; one player calls it pennies in a sale (P300, translated) | Steam reviews |
+| 2009, 2013 | download on GOG and Steam as a compilation | on Steam 8.99 USD (P101, March 2015), "9.99 bucks" (P115, June 2015), 10 USD (P596, June 2020); 9.99 EUR (P59, June 2014; P462, November 2018); 199 to 200 roubles (P293, September 2017; P568, March 2020). In sales about 2 to 2.50 USD (P222, P428, P101, P123), 1 GBP (N38), 50 roubles (P227, P356). On GOG: not found | player reviews, not a store page |
 | 2017 | phones: Season 1 and Season 2 | free start with adverts; all episodes 3.99 USD and 1.99 USD | App Store US, 2026-12-25 |
 | 2020 | remaster on PC | 14.99 USD, free for owners of the compilation | Hey Poor Player; Steam news of 9 October 2020 |
-| today | remaster on PC, old games included | 7.99 USD, in sales 2.63 USD (67 % off) | Steam US, 2026-12-25 |
+| today | remaster on PC, old games included | 14.99 USD, unchanged since 2020; in the winter sale 4.94 USD (67 % off) | Steam's US search data, 2026-12-25 |
 | today | remaster on phones | 1.99 USD, once | App Store US, 2026-12-25 |
+
+**What the remaster did to the price.** Whoever wants the two old games pays more since October 2020, because they are sold only with the remaster: in the US about 10, then 14.99 USD; in Russia about 200, then about 730 roubles (RC12, October 2020; P876, February 2024) and 959 to 1,000 in 2025 (P954, P994). Two complaints are older than the remaster: in January 2020 one player names "$14.50" for the old games (N51, which dollar isn't said), in February another speaks of "insane price gouging" (N52). Others name the old price from March to August 2020 (P568, P583, P596, P617), so whether it was raised anywhere then is open.
 
 **Business model.** Always the finished game for one price. No extra content was ever sold. The publisher earned three times with the same material: box, compilation, remaster.
 
@@ -122,8 +125,8 @@ Repetition exists all the same, inside an episode: at every new start you collec
 
 | Fair | Unfair |
 |---|---|
-| 1 to 4 USD in a sale for two games: "worth it" is one of the most common sentences | 14.99 USD for a remaster of 3 to 5 hours (N51, RC11, RC32) |
-| the remaster was given to all owners of the old games | the old games can no longer be bought alone; who wants 2003 must pay for 2020 (N51, N52, N36) |
+| about 1 to 2.50 USD, EUR or GBP in a sale for two games, before the remaster (N38, P101, P123, P168, P222, P428); 22 of the 1,087 good reviews have words for "worth it" (word search in five languages; of 11 read, 7 mean it) | 14.99 USD, or about 730 roubles, for a remaster of 3 to 5 hours (RC12, RC32, RB73, all October 2020) |
+| the remaster was given to all owners of the old games | the old games can no longer be bought alone; who wants 2003 must pay for 2020 (P636, P876, P994; RB6, RC24 on the remaster's page) |
 | no paid extras at all | season 1 for phones: a very long advert after the first small level, "Too many ads for trial game" (App Store) |
 | one purchase, everything open | three beloved levels missing at launch, back after two months |
 
@@ -139,4 +142,4 @@ Repetition exists all the same, inside an episode: at every new start you collec
 
 ## 10. Not found
 
-Price of the compilation on Steam before 2020, sales after 2005, income of the phone versions, unlock rules of the console version. Looked at Steam, VGChartz, App Store, WorthPlaying, Wikipedia, and in all reviews.
+Price of the compilation on GOG, and an official price history for Steam (the prices in section 7 come from players), sales after 2005, income of the phone versions, unlock rules of the console version, share of players who reach full marks. Looked at Steam, VGChartz, App Store, WorthPlaying, Wikipedia, and in all reviews.

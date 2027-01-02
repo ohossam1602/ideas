@@ -63,7 +63,7 @@ All pages were read on 2026-12-25 through the shared fetch tool, one request a s
 
 | Address | What came from it |
 |---|---|
-| https://store.steampowered.com/app/1283190/Neighbours_back_From_Hell/ | Remaster store facts: date, price, languages, review score, age notes |
+| https://store.steampowered.com/app/1283190/Neighbours_back_From_Hell/ | Remaster store facts: date, languages, review score, age notes, end of the sale. Its price is the one of our region, not the US price, and not used |
 | https://www.handy-games.com/en/games/neighbours-back-from-hell/ | Publisher pages and press kit: description, screenshots, key art, mobile release news |
 | https://www.handy-games.com/en/games/ | Publisher pages and press kit: description, screenshots, key art, mobile release news |
 | https://www.thqnordicmobile.com/en/games/neighbours-back-from-hell/ | Publisher pages and press kit: description, screenshots, key art, mobile release news |
@@ -75,12 +75,12 @@ All pages were read on 2026-12-25 through the shared fetch tool, one request a s
 | https://media.thqnordicmobile.com/NeighboursBackFromHell/NeighboursBackFromHell_PressKit_07102020/NBFH_Videos/ | Publisher pages and press kit: description, screenshots, key art, mobile release news |
 | https://media.thqnordicmobile.com/NeighboursBackFromHell/NeighboursBackFromHell_PressKit_07102020/NBFH_Screenshots/PC/ | Publisher pages and press kit: description, screenshots, key art, mobile release news |
 | https://media.thqnordicmobile.com/NeighboursBackFromHell/NeighboursBackFromHell_PressKit_07102020/NBFH_Logos/DeveloperLogo/ | Publisher pages and press kit: description, screenshots, key art, mobile release news |
-| https://store.steampowered.com/api/appdetails?appids=1283190&l=english | Remaster store facts: date, price, languages, review score, age notes |
+| https://store.steampowered.com/api/appdetails?appids=1283190&l=english | Remaster store facts: date, languages, age notes. Read without a country, so its price is the one of our region and not used |
 | https://store.steampowered.com/feeds/news/app/1283190/?l=english | Patch history of the remaster (1.0.3 to 1.0.5), announcements |
 | https://store.steampowered.com/feeds/news/app/260750/?l=english | Patch history of the remaster (1.0.3 to 1.0.5), announcements |
 | https://generacionxbox.com/analisis-neighbours-back-from-hell/ | Xbox page: developer and publisher names, PEGI rating |
 | https://steamcommunity.com/stats/1283190/achievements | The 11 achievements with their percentages |
-| https://apps.apple.com/app/neighbours-back-from-hell/id1537362903 | Phone versions: price, rating, age rating, reviews |
+| https://apps.apple.com/app/neighbours-back-from-hell/id1537362903 | Phone versions: price, rating, age rating, reviews (address without a country; price in $ and dates in US form, so taken as the US page) |
 | https://apps.apple.com/us/app/neighbours-from-hell-season-1/id1114028201 | Phone versions: price, rating, age rating, reviews |
 | https://apps.apple.com/us/app/neighbours-from-hell-season-2/id1201202939 | Phone versions: price, rating, age rating, reviews |
 | https://www.nintendo.com/store/products/neighbours-back-from-hell-switch/ | Switch page: developer name MIG, ratings, size |
@@ -180,24 +180,24 @@ All pages were read on 2026-12-25 through the shared fetch tool, one request a s
 | https://store.steampowered.com/appreviews/658850?json=1&num_per_page=0&language=all&purchase_type=all | Answered with Steam's front page; nothing used |
 | https://store.steampowered.com/api/appdetails?appids=1659040&cc=us&l=english | Price, release date, developer |
 | https://store.steampowered.com/appreviews/1659040?json=1&num_per_page=0&language=all&purchase_type=all | Answered with Steam's front page; nothing used |
-| https://store.steampowered.com/app/521890/Hello_Neighbor/ | Store description, price, review rating and totals |
-| https://store.steampowered.com/app/837470/Untitled_Goose_Game/ | Store description, price, review rating and totals |
-| https://store.steampowered.com/app/356570/Party_Hard/ | Store description, price, review rating and totals |
-| https://store.steampowered.com/app/475550/Beholder/ | Store description, price, review rating and totals |
-| https://store.steampowered.com/app/704850/Thief_Simulator/ | Store description, price, review rating and totals |
-| https://store.steampowered.com/app/241240/Contraption_Maker/ | Store description, price, review rating and totals |
-| https://store.steampowered.com/app/658850/Do_Not_Feed_the_Monkeys/ | Store description, price, review rating and totals |
-| https://store.steampowered.com/app/1659040/HITMAN_World_of_Assassination/ | Store description, price, review rating and totals |
+| https://store.steampowered.com/app/521890/Hello_Neighbor/ | Store description, review rating and totals; its price is the one of our region and not used (US price: store data with cc=us) |
+| https://store.steampowered.com/app/837470/Untitled_Goose_Game/ | Store description, review rating and totals; its price is the one of our region and not used (US price: store data with cc=us) |
+| https://store.steampowered.com/app/356570/Party_Hard/ | Store description, review rating and totals; its price is the one of our region and not used (US price: store data with cc=us) |
+| https://store.steampowered.com/app/475550/Beholder/ | Store description, review rating and totals; its price is the one of our region and not used (US price: store data with cc=us) |
+| https://store.steampowered.com/app/704850/Thief_Simulator/ | Store description, review rating and totals; its price is the one of our region and not used (US price: store data with cc=us) |
+| https://store.steampowered.com/app/241240/Contraption_Maker/ | Store description, review rating and totals; its price is the one of our region and not used (US price: store data with cc=us) |
+| https://store.steampowered.com/app/658850/Do_Not_Feed_the_Monkeys/ | Store description, review rating and totals; its price is the one of our region and not used (US price: store data with cc=us) |
+| https://store.steampowered.com/app/1659040/HITMAN_World_of_Assassination/ | Store description, review rating and totals; its price is the one of our region and not used (US price: store data with cc=us) |
 | https://store.steampowered.com/api/storesearch/?term=ghost%20master&cc=us&l=english | Search used to find the store pages |
 | https://store.steampowered.com/api/storesearch/?term=prank%20neighbor&cc=us&l=english | Search used to find the store pages |
-| https://store.steampowered.com/api/storesearch/?term=neighbours%20from%20hell&cc=us&l=english | Search used to find the store pages |
+| https://store.steampowered.com/api/storesearch/?term=neighbours%20from%20hell&cc=us&l=english | **US price of the remaster**: 14.99 USD, on sale 4.94 USD; the compilation has no price of its own |
 | https://en.wikipedia.org/wiki/Spy_vs._Spy_(1984_video_game) | What each game is, reception |
 | https://en.wikipedia.org/wiki/Ghost_Master | What each game is, reception |
 | https://en.wikipedia.org/wiki/Little_Computer_People | What each game is, reception |
 | https://store.steampowered.com/api/appdetails?appids=6200&cc=us&l=english | Price, release date, developer |
 | https://store.steampowered.com/api/appdetails?appids=3289090&cc=us&l=english | Price, release date, developer |
 | https://store.steampowered.com/app/6200/Ghost_Master/ | Store description, price, review rating and totals |
-| https://store.steampowered.com/app/3289090/Ghost_Master_Resurrection/ | Store description, price, review rating and totals |
+| https://store.steampowered.com/app/3289090/Ghost_Master_Resurrection/ | Store description, review rating and totals; its price is the one of our region and not used (US price: store data with cc=us) |
 | https://en.wikipedia.org/wiki/Untitled_Goose_Game | What each game is, reception |
 | https://en.wikipedia.org/wiki/Party_Hard_(video_game) | What each game is, reception |
 | https://en.wikipedia.org/wiki/Hello_Neighbor | What each game is, reception |
@@ -232,6 +232,8 @@ All pages were read on 2026-12-25 through the shared fetch tool, one request a s
 | GameCube standard mode: season 1 has 26 pranks and needs 20, season 2 has 34, season 3 has 40 | 02, section 8; search summary of retroachievements.org, which refuses programs |
 | Console level names Peeping, Do It Yourself, Barbecue, Finale, PicnicBoat | 02, section 8; search summary of speedrun.com, which refuses programs |
 | Credits: Noah Falstein (design consulting), Erik Simon (head of development) | 00; search summary of mobygames.com, which refuses programs |
+
+Three more web searches on 2 January 2027 (what the single pranks do to him, for 02, section 5) gave only links and no text; nothing was used.
 
 ## Refused, missing or paused
 
