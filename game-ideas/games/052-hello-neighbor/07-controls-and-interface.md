@@ -14,9 +14,29 @@
 
 Movement keys are not on this screen; PCGamingWiki says movement and camera cannot be remapped, and an early player could change only action, sprint and inventory keys. Mouse sensitivity and Y-axis inversion are adjustable.
 
-**Gamepad (Xbox, PlayStation, Switch).** Steam lists full controller support. Game Informer: you hold a shoulder button for about a second to pick things up, and throwing and using have two more buttons. The exact layout: not found (gamepressure shows its pad icons too small to read; the store pages give none).
+**Gamepad (Xbox, PlayStation, Switch).** Steam lists full controller support. Game Informer: you hold a shoulder button for about a second to pick things up, and throwing and using have two more buttons. The exact layout: not found (gamepressure shows its pad icons too small to read; the store pages give none; ludo.guide prints a table, but it is not used here because it puts throwing and using on one button, against Game Informer and the game's own key list).
 
-**Phones.** Touch controls with an on-screen jump button (the wiki names it for the shove). Player reports: a short press and a long press on the same control get mixed up, for example opening a door looks through the keyhole and putting a box down throws it (Google Play, late 2026). Patch 1.3 fixed a touch screen fault after using binoculars. The App Store page lists English only, 1.8 GB and iOS 13 or later.
+**Phones.** The only full list found is the developers' own, for the **beta of May 2018**, two months before release; they wrote that they were still trying out control schemes, so the finished game may differ (Bleeding Cool, 10 May 2018):
+
+| What you do | Touch control in the beta |
+|---|---|
+| Move | Left thumb: a floating stick that appears wherever you touch |
+| Look | Swipe over the screen; look sensitivity can be set |
+| Jump, crouch | One big button on the right: tap to jump, hold to crouch |
+| Use the held item; pick up; throw or put down | Three extra buttons |
+| Doors and other things you use on the spot | Tap the thing itself |
+| Carried items | Touch boxes at the bottom of the screen |
+
+Running is not named in that list. The layout of today's phone version: not found (looked in the saved Google Play and App Store pages, the wiki, the reviews and three web searches). No picture of the phone screen could be had either.
+
+What single players say of it:
+
+- Google Play, one review of 15 November 2026: opening a door makes you look through the keyhole, and putting a box down throws it.
+- App Store, one review of 27 August 2021: the controls are "pretty good for a pc to Mobile game port", the jumping sometimes a little weird.
+- Steam, P209: the phone version has a control tutorial, the PC version none. P750, who knows both, says jumping on PC is better than in the phone version.
+- The wiki's list of glitches says phone players cannot move or pick up armchairs.
+
+Patch 1.3 (30 November 2018) mended a fault after using the binoculars: the developers' post names the cutscenes, the wiki the touch screen. The App Store page lists English only, 1.8 GB and iOS 13 or later.
 
 ## Menus
 
@@ -44,7 +64,7 @@ Style: the chosen line gets a crooked black bar, hint keys are drawn like paper 
 
 ## Teaching
 
-No tutorial (TheXboxHub: the controls are only listed on the pause screen). The opening scene sets the goal; rules are taught by the world (a sign with two eyes for crouching, a wall painting that shows a room to rebuild). The toggle called Friendly Mode came with no explanation of what it changes (GameSkinny).
+No tutorial on PC and consoles (TheXboxHub: the controls are only listed on the pause screen); one player says the phone version has one (P209). The opening scene sets the goal; rules are taught by the world (a sign with two eyes for crouching, a wall painting that shows a room to rebuild). The toggle called Friendly Mode came with no explanation of what it changes (GameSkinny).
 
 ## Accessibility and comfort
 
@@ -62,7 +82,7 @@ No tutorial (TheXboxHub: the controls are only listed on the pause screen). The 
 ## Saving
 
 - Autosave, with manual saves added in patch 1.2 (21 June 2018), when the save system was rebuilt.
-- At launch, save files could break (the developers' patch notes of 9 and 11 December 2017 name a corruption bug).
+- At launch, save files could break (the developers' patch notes of 9 and 11 December 2017 name a corruption bug). Their post of 22 December 2017 gives the cause: when a player stacked a bunch of traps, these began to snap to each other, and if the game saved during that physics chaos, the physics crashed and spoilt the save file. A lesson for any physics game: save only when the loose objects are at rest, and keep the last good save.
 - Act selection from the start menu since patch 1.1.5, which lets players restart an act after a fault.
 - PC saves: `%LOCALAPPDATA%\HelloNeighbor\Saved\SaveGames` (PCGamingWiki). Nintendo's US page lists cloud saves; its UK page does not.
 - The game pauses when minimised (patch 1.3).

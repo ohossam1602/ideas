@@ -379,3 +379,16 @@ Refused: speedrun.com; apple store asked for a pause (try later).
 ## PLAYER NUMBERS (read 2026-12-25)
 - Steam Charts https://steamcharts.com/app/521890 : 528 playing, 24-h peak 865, all-time peak 2,076 (March 2026, average 522.85 that month); December 2017 peak 1,399 (average 363.7); 2019-2021 average about 90-150; Nov 2025 average 517 (peak 1,337), Dec 2025 average 561 (peak 1,238), Oct 2025 average 154; last 30 days average 313.6, peak 923. Alphas (free app) only 0-3 on average here because they ran under another app number (guess).
 - SteamSpy https://steamspy.com/app/521890 : owners estimate 1,000,000 .. 2,000,000 (data 2026-12-23); followers 156,884; playtime total average 12:02 h, median 3:43 h; userscore 88 %; most used tags: Horror 2403, Sandbox 1544, First-Person 1521, Story Rich 1514, Stealth 1505, Survival Horror 1485, Difficult 1472, Action-Adventure, 3D Platformer 1462 ... Family Friendly 1384, Surreal 1384.
+
+## Lead's notes, 2 January 2027 (Claude in Omar's channel)
+- Web pages can't be opened from this computer: its network settings refuse every ordinary site. From here on every check and repair works from the saved pages of December 2026, the reviews, the Steam news and the pictures, plus search results. What would need a live page stands under "Open points".
+
+## Open points (January 2027, no web pages)
+- Touch layout of the finished phone version: only the beta's layout (May 2018) is known. Would settle it: https://www.appunwrapper.com/2018/07/29/hello-neighbor-ios-gameplay-video-and-impressions/ (found by search, title only), the store pages' own screenshots (https://play.google.com/store/apps/details?id=com.tinybuildgames.helloneighbor and https://apps.apple.com/us/app/hello-neighbor/id1386358600), which could also give a phone picture for images/.
+- Whether the phone version takes a pad: https://app.backbone.com/games/8YLjRqoLnV/hello-neighbor/ (found by search, title only).
+- Day and consoles of the 2026 next-gen update: only the wiki's patch page names it. The Xbox and PlayStation store pages would settle it.
+- Whether GameSkinny's red lever behind the couch and the wiki's lever by the platform (way to the supermarket) are the same: needs a video or another guide.
+- 050-birthday-room.jpg: Russian garland; build not known (early build or Russian version, guess). The file page on the wiki would give the upload date.
+
+## Repair 1 (2 January 2027)
+- All nine gaps of checks/052-1.md mended; details there under "Repaired". Web searches used: 3 (no text in the results, only titles).

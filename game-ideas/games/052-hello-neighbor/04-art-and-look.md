@@ -9,7 +9,7 @@ A crooked storybook suburb in saturated colours, seen at a child's height, where
 ## How the style came about
 
 - The first public build looked realistic: tall blue house among leafy trees on a dirt road (`099-pre-alpha-house-from-above.jpg`, early build).
-- From Alpha 2 the team moved to a cartoon style; the creator said modellers had each been making assets in their own way, so the game had no identity (wiki, Art style page). The designer placed the result "between Tim Burton and Pixar" (summary of the Game Developer interview, 2017).
+- From Alpha 2 the team moved to a cartoon style; the creator said modellers had each been making assets in their own way, so the game had no identity (wiki, Art style page). The Game Developer article of 8 December 2017 says the team acknowledges, almost with frustration, that the result is "somewhere between Tim Burton and Pixar", and that this was never the intention (the article's words, not a quote of the designer).
 - `090-trees-in-three-styles.jpg` shows one object in the three styles: realistic, smooth and mushroom shaped (final game), leafy again (second game).
 - Some older objects kept the old look even in the release, such as the toy rifle, the neighbour's phone and the bear trap (wiki).
 - Shop pictures taken from early builds promise more than the release holds (`098-early-chase-in-the-red-room.jpg`, early build).
@@ -54,7 +54,7 @@ A crooked storybook suburb in saturated colours, seen at a child's height, where
 | Character | Look | Pictures |
 |---|---|---|
 | Neighbour | Red-brown swept hair with a cowlick, heavy brows, long moustache, huge chin, red nose, yellow shirt, violet-blue argyle vest, orange-brown trousers, black rubber gloves; reads at any distance as a top-heavy hook shape | `045-neighbour-in-the-front-yard.jpg`, `076-neighbour-ready-to-grab.jpg`, `079-neighbour-with-vacuum-cleaner.jpg` |
-| Neighbour, feelings | Afraid with hands up; hiding his face; asleep in an armchair (debug view text on screen) | `077-neighbour-frightened.jpg`, `078-neighbour-hides-his-face.jpg`, `102-neighbour-asleep-in-his-armchair.jpg` |
+| Neighbour, feelings | Afraid with hands up; hiding his face; asleep in an armchair (that picture is from an early build: posted on 9 December 2016, a year before release, with the engine's debug text on screen) | `077-neighbour-frightened.jpg`, `078-neighbour-hides-his-face.jpg`, `102-neighbour-asleep-in-his-armchair.jpg` (early build) |
 | Neighbour, early idea | Green checked vest, hammer, bare hands | `089-early-neighbour-green-vest.jpg` (early) |
 | Nicky | Cap and turquoise shirt; torn and one bare foot; grown with plaid shirt and red shoes; same nose and stance at every age | `080-nicky-in-act1.jpg`, `081-nicky-in-act2.jpg`, `082-nicky-in-act3.jpg`, `064-young-nicky-in-the-school.jpg` |
 | The Thing | A flat black figure with two lamp eyes and splinters: least detail, strongest fear | `067-the-thing-in-the-poster-corridor.jpg`, `068-the-thing-full-figure.jpg` |
@@ -64,7 +64,7 @@ A crooked storybook suburb in saturated colours, seen at a child's height, where
 
 ## Signs, writing and symbols
 
-- Letters are scrambled so no line needs translation: "SIMMING" on missing posters, "RAWK DOOF", "LOVESH!", invented drink labels (`002-street-with-missing-poster.jpg`, `034-act3-city-rooftop.jpg`, `036-act3-road-into-town.jpg`, `085-drinks-with-mixed-letters.jpg`). A few pictures show Russian letters (`048-train-station-in-the-house.jpg`, `050-birthday-room.jpg`); probably the Russian version (guess).
+- Letters are scrambled so no line needs translation: "SIMMING" on missing posters, "RAWK DOOF", "LOVESH!", invented drink labels (`002-street-with-missing-poster.jpg`, `034-act3-city-rooftop.jpg`, `036-act3-road-into-town.jpg`, `085-drinks-with-mixed-letters.jpg`). Two pictures show Russian letters. `048-train-station-in-the-house.jpg` is from a build before release: until then the three stations had Russian names on the wall, in the release they are Peedo, Deenvleem and Tower Moor (wiki; `049-train-map-poster.jpg`). The garland in `050-birthday-room.jpg` is in Russian letters too; that is probably also an early build, or else the Russian version (guess).
 - Pictures of eyes and moustaches hang in rooms and do the watching when he is away (`010-act1-bedroom-with-eye-pictures.jpg`, `031-act2-sofa-hides-the-door.jpg`, `047-keycard-terminal.jpg`).
 - Lamps and signs carry rules: a sun over the day door (`054-door-with-a-sun.jpg`), two eyes and two figures for crouching (`062-sign-that-teaches-crouching.jpg`), a line map with three station names (`049-train-map-poster.jpg`).
 - The logo puts a keyhole in the O and a key in the last letters (`086-cover-painting-under-the-bed.jpg`, `001-main-menu-blue-room.jpg`).
@@ -86,7 +86,7 @@ A crooked storybook suburb in saturated colours, seen at a child's height, where
 | Level of detail | Few large shapes: lumpy tree crowns, plain background houses, simple furniture; grass stands as separate blades | `009-act1-living-room-basement-door.jpg`, `015-neighbour-runs-at-golden-hour.jpg`, `040-act3-player-house-rotten.jpg` |
 | Animation | He runs with spread arms and reaching gloves; in the release he limps on the right leg; patches added a catch animation (1.1), a new calm walk and lost-you move (1.1.4), a visible hammer while boarding (1.1.5) and new hero animations (1.1.7) (wiki patch notes) | `015-neighbour-runs-at-golden-hour.jpg`, `076-neighbour-ready-to-grab.jpg` |
 | Weather | None seen in the pictures or described in the pages read: the mood changes with the time of day and with colour tints | `045-neighbour-in-the-front-yard.jpg` (day), `015-neighbour-runs-at-golden-hour.jpg` (evening), `105-act3-dream-house-by-night.jpg` (night) |
-| Technique | Unreal Engine 4; PC minimum i5, 6 GB RAM, GTX 770, recommended i7, 8 GB, GTX 1060 (Steam); capped at 60 frames a second (PCGamingWiki). At launch PC Gamer reported frame drops, freezes and crashes, and Wccftech fell through floors; late-2026 Google Play reviews give about 10 frames a second on a new phone | |
+| Technique | Unreal Engine 4; PC minimum i5, 6 GB RAM, GTX 770, recommended i7, 8 GB, GTX 1060 (Steam); capped at 60 frames a second (PCGamingWiki). At launch PC Gamer reported frame drops, freezes and crashes, and Wccftech fell through floors; The phone version: reports differ, and each is one voice. One Google Play review (1 December 2026) gives 10 frames a second on a new phone at the lowest graphics, another (15 November 2026) calls it laggy without a figure; an App Store review of 27 August 2021 says it had run without lag until that month's update. Consoles: a 2026 update is listed with 60 frames a second, 4K, HDR, better light and sharper textures (wiki alone, no day given) | |
 | Dated today (my judgement) | Plain textures and bare rooms close up; physics that sends props flying. The painted crooked style itself ages slowly | |
 
 ## Menus and interface art

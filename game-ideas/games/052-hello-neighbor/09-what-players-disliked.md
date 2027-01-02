@@ -162,8 +162,8 @@
 
 - Release build against alphas: see point 4. One positive reviewer: "its sad that with every version they dumbed down the ai and removed features like unscrewing light bulbs" (P822).
 - Patches after launch moved puzzle parts and closed shortcuts (P94: the green phonograph moved, a lightning rod added; N112, paraphrased: alternative solutions patched out).
-- Phone version, an App Store review of 27 August 2021: an update put the camera so low that looking down shows the inside of the body; the reviewer says "it broke the game".
-- Phone version, reviews of November and December 2026 on Google Play: acts after the first must be bought, about 10 frames a second on a new phone, and broken windows are no longer repaired.
+- Phone version, one App Store review of 27 August 2021: an update put the camera so low that looking down shows the inside of the body; the reviewer says "it broke the game", which until then had run with "no lag spikes or fps drops".
+- Phone version, the three Google Play reviews shown on 2026-12-25, one voice for each point unless said otherwise: later acts must be paid for (two reviews, 15 November and 1 December 2026); it lags (the same two; only the one of 1 December gives a figure, 10 frames a second on a new phone at the lowest graphics, and says the old version never did); objects fling the player in Act 3 (15 November); a broken window stays broken (12 November, from a player who otherwise praises the update). So the reports on speed differ between 2021 and 2026, and nothing here is a measurement.
 
 ## Missing things players asked for
 

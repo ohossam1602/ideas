@@ -59,7 +59,7 @@ At the fence he chases; Aaron smashes a window to draw him back, and Nicky gets 
 
 ### Act 3
 
-- **Opening:** adult Nicky in a city flat gets an eviction letter, drives back, takes a key from his car boot (a blue padlock per the wiki; GS calls it the green key), finds the neighbour's house burnt down, answers a ringing phone and falls asleep on the couch.
+- **Opening:** adult Nicky in a city flat gets an eviction letter and drives back. The neighbour's house is a burnt ruin. His own old house, number 909, is locked with a blue padlock on the front door; the key lies in the boot of his yellow car (wiki). Inside, the phone rings as he enters; he answers it and falls asleep on the couch. (GS calls it a green key "to access the neighbor’s house": a slip, since that house is burnt down.)
 - **The dream house:** stacked house-pieces with coaster track around them, a train ("Subway of the Subconscious" with stations Peedo, Deenvleem, Tower Moor), a windmill, an elevator shaft with ladders, rooftop plants, a hanging shed, outdoor balconies. He is slow to reach the upper floors, the station and the rails (wiki).
 
 **Special rooms**
@@ -87,10 +87,19 @@ At the fence he chases; Aaron smashes a window to draw him back, and Nicky gets 
 | 6 | Magnet, shower | Lift the crowbar, cool it under the shower (the wiki also says the freezer) | A usable crowbar |
 | 7 | Chair, drawer | In a room of TV screens, open the drawer: a floor hatch opens | Ground floor; pull the boards off the basement door |
 | 8 | Train, boxes, umbrella | Ride the train, jam the gears on the roof, glide to the hanging shed, red key | Fear of darkness |
-| 9 | Guitar, flashlight | Child's room arrangement, generator | Green key |
+| 9 | Flashlight, guitar, hat, pillow, skateboard | Put the five where the wall painting in the child's room shows them, then switch off the generator | Green key |
 | 10 | Green key | Cluttered hallway | Fear of school |
-| 11 | Red lever behind a blue couch | Wooden door | Fear of the supermarket |
+| 11 | Nothing to carry: back to the room where the umbrella lay and the crowbar fell (step 5) | Red lever behind the blue couch | A wooden door: fear of the supermarket |
 | 12 | All fears done | Kitchen freezer | The basement keycard (SK: it sits in ice and needs hot water from the stove) |
+
+**Two ways to the supermarket.** Both end in the room where the crowbar falls. GS comes down into it from the top floor (steps 5 and 11) and needs no key. The wiki comes in from the second floor with the blue key:
+
+1. The blue key lies in the blocked-off part of the birthday room, in a display case whose bottom shelf holds the electromagnet (probably the part behind the bars at the left of `050-birthday-room.jpg`, guess).
+2. Hit the golden-apple painting and then the lever behind it with a thrown object; a wall rises and the birthday room is open. Pull the key to you with the electromagnet.
+3. The key opens the door across from the large apple painting on the second floor.
+4. In the room behind it, stand on the platform and throw something at the lever so that it moves up; the door to the supermarket opens.
+
+Whether GS's red lever and the wiki's lever are the same one is not said in either.
 
 Keycard, crowbar, then the basement: hide from The Thing by crouching, double-jump a fence to the EXIT door, shove the neighbour, lock him out, and walk through the door that had three locks in Act 1.
 
@@ -99,10 +108,22 @@ Keycard, crowbar, then the basement: hide from The Thing by crouching, double-ju
 | Room | Entry | What you do | Fail | Power won |
 |---|---|---|---|---|
 | Darkness | Red key, hanging shed | Climb a giant pantry: shelves, cups that knock a vase, a toaster catapult, paper planes, darts as steps; eyes watch | Falling | Double jump |
-| Supermarket | Lever platform (after the blue key) | Push a cart, collect the same five goods as faceless shoppers (chips, orange juice, pickles, and two pink or juice and jam items: GS and the wiki name them differently), pay; five lamps on the till show right and wrong | Red lamps drop you; touch or alarm resets | Crouch still to vanish |
+| Supermarket | A lever in the crowbar room opens the door; you get into that room with the blue key or from the floor above (see the two ways above) | Push a cart, collect the same five goods as the faceless shoppers (listed below), pay; five lamps on the till show right and wrong | Red lamps drop you; touch or alarm resets | Crouch still to vanish |
 | School | Green key | Move only during lessons, hide in lockers in breaks, watch the white-faced teacher; at the door, mash jump to fight a mannequin off | Caught: restart | Shove |
 
 The dark figure watches from a beam or under a desk in each.
+
+**The five goods for the cart.** Three names agree everywhere, two are described by contents or by colour:
+
+| Good | wiki, Fear Supermarket | wiki, Fear Levels | GS, achievement guide |
+|---|---|---|---|
+| 1 | Chips | Bag of chips | Chips |
+| 2 | Orange juice | Orange juice | Orange juice |
+| 3 | Pickles | Pickles | Pickles |
+| 4 (large, pink) | Apple juice | Larger jar of pink liquid | Pink 2-litre soda |
+| 5 (small, pink) | Jam | Small jar of pink liquid | Pink round jar |
+
+That rows 4 and 5 are the same things under other names is my reading (guess): each list has exactly five goods.
 
 ### Finale
 
@@ -124,7 +145,7 @@ The dark figure watches from a beam or under a desk in each.
 | Giant neighbour | 1 | A huge man buries his daughter; you hide under a giant bed |
 | Rollercoaster | 2 | You ride with white cartoon hands; a cardboard girl smashes into your face |
 | Hospital | 2 | An empty bed, a heart monitor going flat, the man crying outside |
-| Error World | secret | Start a new game, stand still 10 minutes, enter the green box in the street, type the given console lines; a purple, broken Act 1 where the neighbour says he does not want to be the test unit; afterwards he is deleted from your save |
+| Error World | secret | Start a new game and stand still for 10 minutes; a green box appears in the street. Walk into it ("CONSOLE ENABLED") and set `AI_errorDumping=` to 0. The neighbour twitches, and messages say he does not want to be the test unit any more; after a countdown you are moved to a purple, broken Act 1. Find more green boxes and enter a command in each; after five you are back at the title screen, and when you continue he is gone from your save (wiki, which lists the commands) |
 
 ## Characters that act against you
 
@@ -161,10 +182,11 @@ Boards on windows, bear traps, security cameras, a water bucket over a door, glu
 |---|---|---|
 | Red | 1, 2, 3 | Basement padlock (1); front gate (2); Fear of darkness (3) |
 | Yellow | 1, 2, 3 | Shortcut doors, attic or second-floor bathroom route |
-| Blue | 2, 3 | Shortcut (2); the way to the supermarket (3) |
+| Blue | 2, 3 | Shortcut (2); the door across from the large apple painting, on the way to the supermarket (3; found in the birthday room) |
 | Green | 3 | Fear of school |
 | White | 3 | Shortcut to the second floor and lift (usually after the school) |
 | Car key | 1 | Trunk with the magnet |
+| Key in the boot of Nicky's own car | 3, opening | The blue padlock on the front door of his own old house |
 | Dollhouse key | 2 | The dollhouse (found in the coffin) |
 | Keycard | 3 | Electronic lock of the basement |
 
