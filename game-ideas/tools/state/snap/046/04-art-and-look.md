@@ -38,7 +38,7 @@ The makers name the painter John Bauer (Swedish troll pictures from around 1910)
 **What an artist can learn from the table**
 - The curve of colour strength tells the story: strong in the green forest, gone in the memory, strongest in the grove of the seductress, gone again in the land of the dead, glowing in the forge.
 - Red is saved up. It stands for gnomes' hats and mushrooms (friendly) at first, then for flesh (butcher), then for attack (grove), at last for blood on the hero (090).
-- Violet belongs to the thorns and to nobody else (056-light-bursts-the-bramble.jpg). So the player knows at once: that is the curse.
+- Violet is the colour of the curse, but not of the curse alone. It marks the stems and points of the thorns (056-light-bursts-the-bramble.jpg), the small flowers on the king's shoulders (098-flowers-on-the-kings-shoulder.jpg) and his shock wave (099-shock-wave-round-the-king.jpg). But the plague woman's skin is violet, too (088-mouth-from-below.jpg), so is the evening sky over the swamp (061-house-on-stilts-and-the-mountain.jpg), and even the hero's own light has a thin violet rim beside the green one (098). So colour alone does not tell the player what is cursed; the curled, thorny shape of the plant does.
 - Pictures are darker than in most games: 12 of the 20 groups lie under 26% brightness. That is mood, and it is also the reason for complaints (N194, N227, P602, P677, P973).
 
 ## Light
@@ -135,7 +135,7 @@ On very wide screens black bars stay left and right (037-ultrawide-screen-with-b
 
 - Unreal Engine 4.27. The camera cannot come close to most objects, so the makers built only what is seen; far objects were cut "from thousands down to tens of triangles", their surfaces from 2,048 to 32 pixels. That saved more than half of memory, triangles and disk space (80.lv, 23 June 2023).
 - PC: runs on a middle card from 2017 (P26: RX 580 with 4 GB). With standard settings some cards run at full load even in the menu (N37, P241); a frame limit from 30 to 240 helps (PCGamingWiki).
-- Steam Deck: marked "Verified", but players report 20 to 60 frames (N252, P601, P861), so a stable 40 to 45 needs lower settings.
+- Steam Deck: marked "Verified", but players report anything from 15 to 60 frames: jumps from 15 to 60 (N187), 20 to 40 (N252), under 20 in wide views (P601), a steady 45 on medium settings (P861). Steady play needs lowered settings.
 - PlayStation 5 and Xbox Series: smooth in the reviews I read, with few complaints.
 - **Switch:** clearly weaker. Compare the same place on PlayStation 5 (041-deer-by-the-pond-ps5.jpg) and on Switch (042-deer-by-the-pond-switch.jpg): single plants stand on a flat painted ground, the shade under stones and trees is missing, everything lies in a milky light, the sharp layer and the grain are gone. Nintendo Life advised against it at release (6/10, via Wikipedia); a player: "It looks gruesome, and it very laggy." (P365).
 
@@ -150,7 +150,7 @@ On very wide screens black bars stay left and right (037-ultrawide-screen-with-b
 
 ## Notes for our artists
 
-1. Choose one colour world per place and one colour that belongs only to the enemy.
+1. Choose one colour world per place and one colour that belongs only to the enemy. Bramble comes near this with its violet thorns but breaks the rule itself (see the table notes above); a new game should keep it.
 2. Build for one camera: put the work where the lens looks. This is how 13 people made a picture that players call "possibly the most beautiful art direction in any game" (after P409).
 3. Keep the hero readable: a light head, a light shirt, a pale outline as soon as something covers him.
 4. Use real plants in giant size; they need no invention and feel true.

@@ -26,8 +26,8 @@ You lead a small child along one path. The path is a row of small stages. Each s
 | Where | What happens |
 |---|---|
 | Swamp, river under planks and bridges, open water in the plague village | A step into the water is death, even right beside the plank (N6, N172, N365) |
-| Mud at the Näcken, low water with traps in the troll forest, the pit of remains, the reeds and the shore by the boat in the plague village, the red river before the castle | He wades. In the pit something hunts him, so he must get onto a platform quickly (walkthrough; 049-stuck-in-the-mud.jpg, 035-pit-of-remains.jpg). The red river looks like wild water, and N365 first looked for a way round it |
-| Rapids after the Näcken | The current carries him; you only steer left and right round the rocks (walkthrough) |
+| Mud at the Näcken, the pond with the crying gnome on his head, the butcher's lake of offal, low water with traps in the troll forest, the pit of remains, the reeds and the shore by the boat in the plague village, the red river before the castle | He wades. In the pit something hunts him, so he must get onto a platform quickly (walkthrough; 049-stuck-in-the-mud.jpg, 035-pit-of-remains.jpg). The red river looks like wild water, and N365 first looked for a way round it |
+| Rapids after the Näcken | The current carries him; you only steer left and right round the rocks (walkthrough); a crash into one means trying again, for one player 20 times (N290) |
 | On the hedgehog | The animal swims, he rides |
 
 Three reviews complain that the game does not say which water is which: two write that the boy "could swim" or "can swim" in some places (N23, N282), one that he sometimes wades and sometimes drowns (P617, translated).
@@ -112,7 +112,7 @@ The rhythm behind nearly all of them is the same: **a clear sign, a pause, a dea
 | Exploding red seeds | Storm | Keep changing direction; they fall ahead of you | 2, 3 |
 | Beams from the sky | Light on the ground | Move out | 3 |
 
-In round 3 there are no trees left and two attacks can come together. At the end the stab signs come again and again; the scene ends only when you stop pressing.
+In round 3 there are no trees left and two attacks can come together. One player took an attack over the whole field in this round for a fault, because no tree is left to hide behind (P1039, translated, Chinese): probably the red wave, which one can jump over (guess). The game does not seem to teach that jump clearly (my reading). At the end the stab signs come again and again; the scene ends only when you stop pressing.
 
 **5. Pesta (chapter 14).** A black empty space with film noise. Three rounds, in each of them both eyes must be hit twice. Each round has the same ideas in a harder form:
 

@@ -83,7 +83,7 @@ Even so, 161 negative reviews (38%) praise the look before they complain, 53 the
 
 - **What exactly:** one touch kills; traps and attacks are learned by dying; wrong guesses end in the water.
 - **How often:** 57 (13%), 15 positive (1%). No choice of difficulty exists.
-- **Why it happens:** the signs are weak (dim water, small shadows) and some rules change: here the boy swims, there a step into water kills (N282).
+- **Why it happens:** the signs are weak (dim water, small shadows) and some rules change: two players write that he can swim in some places while a step into water kills in others (N23, N282). The table on water in 01 sorts the places.
 - **Voices:** "About 70% of this game is dedicated to hard-fail sequences" (N24). "you often won't have an idea what to do until you've died several times" (N303). "a death simulator" (N360)
 - **For a new game:** show each danger once harmlessly. Keep one rule for water, fire and height.
 
@@ -187,13 +187,13 @@ Even so, 161 negative reviews (38%) praise the look before they complain, 53 the
 
 - **What exactly:** turning things and book pages stays on WASD (P241), some keys cannot be remapped (N393), prompts ask for several keys at once.
 - **How often:** 14 (3%), 9 positive (1%).
-- **Why it happens:** the game seems built for a pad first (guess); with keys a diagonal needs two at once (P838).
+- **Why it happens:** two players find that everything is laid out for a console pad (N295, N346, translated in part, Chinese); with keys a diagonal needs two at once (P838).
 - **Voices:** "Great atmosphere. Terrible controls for a keyboard." (N215)
 - **For a new game:** every input remappable, one-button choice for hold, tap and repeat.
 
 ### 21. Too dark, blurred, black bars on wide screens
 
-- **What exactly:** some scenes are nearly black even at full brightness, then glaring; depth blur and grain cannot be switched off; 21:9 screens get black bars.
+- **What exactly:** some scenes are nearly black even at full brightness (P973), then glaring (N194); three could not get back to the brightness setting after the start (N227, N370, N383), others changed it again and again (N412, SVG); depth blur and grain cannot be switched off; 21:9 screens get black bars.
 - **How often:** 7 too dark or bright, 6 blur (3% together).
 - **Why it happens:** darkness makes the player bring out the light (Generación Xbox), and blur and grain belong to the look, with no switch.
 - **Voices:** "looks like 7 diopters myopia simulator" (N38)
@@ -211,10 +211,12 @@ Even so, 161 negative reviews (38%) praise the look before they complain, 53 the
 
 | Fault | Where | Reported by | Fixed? |
 |---|---|---|---|
-| Black screen instead of a film after climbing the tower; no way on | end of Plague Village, Steam Deck and Linux | N219, N339, N347, N386, N420, P640, P841 | still reported in 2026; players use another Proton version (P861) or pass the scene on a PC (P640) |
+| **Black screen instead of a film on top of the tower; no way on.** The patch notes call the place "the lighthouse in Pesta"; it is the tower that one climbs at the end of the Plague Village, before the boat and Pesta (N339 "after climbing the tower during the eclipse", N420 "after the lighthouse", translated, Polish). Often the sound goes on | Steam Deck, Linux and some PCs | the makers themselves (patch notes, 10 May 2023); N219, N302 (place not named), N339, N347, N386, N420, P640, P841, P861 | **Not cured.** The patch of 10 May 2023 was meant to skip the film where it does not play; reports go on from December 2024 to December 2026. Ways out: GE-Proton (P861; but several Proton versions did not help N386), playing the scene on a PC (P640, N420), another player's save file (P841) |
 | Progress jumps back to Nearby Forest | save system | N10 | patch of 10 May 2023 |
-| Film on the lighthouse does not play, game stops | Pesta chapter | patch notes | patch of 10 May 2023 |
 | Choosing a chapter wipes the running progress | menu | N142, N210 | not fixed (design) |
+| Boy walks through walls, no way on | Plague Village, after the church, just before the chase | P640 | not known; a restart with other picture settings helped |
+| Clock does not react to the right numbers | prince's room | N35 (translated, Chinese); set the hand slightly off and let it snap back | extra holes removed on 21 June 2023; whether that cured it is not known |
+| View does not change, the boy only walks away and becomes tiny | after a stone wall; the place is not clear | N382 (translated, Korean, July 2026) | not known; the player gave up there |
 | Scripts break and can spoil the save | not said | P460 (translated, Russian, January 2025) | not known |
 | Boy stuck in a log until reload | a scripted event | P823 | not known |
 | Stuck in the ground while riding the hedgehog | hedgehog ride | Pure Nintendo (press) | not known |
@@ -258,10 +260,10 @@ None found. Steam shows two patches with fixes (10 May and 21 June 2023) and no 
 
 ## Why people stop playing
 
-- 89 of 450 negative reviewers (20%) had played under two hours, 39 under one hour; 26 asked for a refund.
+- 89 of 450 negative reviewers (20%) had played under two hours in all, 39 under one hour; 26 asked for a refund.
 - Among the 89 early ones: controls 38 (43%), boredom 23 (26%), camera 18 (20%).
 - Refunders give the same reasons. Single cases: a low frame rate on Steam Deck (N252), a killed gnome child (N45), twenty minutes of searching for one gnome (N293, translated, Portuguese).
-- Achievements show the road: 66.5% of owners reached the caged gnome (chapter 5), 57.8% the mixing puzzle (chapter 10), 49.7% the summit (chapter 15), 48.0% the end (Steam, 2026-12-25). At the last boss few give up.
+- Achievements show the road: **at least** 66.5% reached the caged gnome in chapter 5 (so many pushed it; pushing is a choice, so the number who came there is higher), 57.8% solved the mixing puzzle (chapter 10), 49.7% cleared the summit (chapter 15), 48.0% finished (Steam, 2026-12-25). So at most 33.5% stopped before the cage, and at least about 9 of 100 between it and chapter 10. No figure measures the first 90 minutes. Between the summit and the end, where the last boss stands, only 1.7 of 100 are lost.
 
 ## What the press criticised
 

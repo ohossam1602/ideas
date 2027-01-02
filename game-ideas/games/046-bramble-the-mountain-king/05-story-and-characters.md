@@ -25,7 +25,7 @@ There are almost no spoken scenes between figures.
 ## The story from beginning to end
 
 1. **The window.** Olle, eight, wakes from a nightmare. The bed of his sister Lillemor, eleven, is empty, the window stands open, a rope of bed sheets hangs down. She does this often; she loves the wood at night. He is afraid and goes after her.
-2. **The spark.** He falls through a hole and finds a glowing stone. Lillemor waits at her secret place, a ruin. They play ball with the light. Then the ground takes them both: they wake up as small as hedgehogs.
+2. **The spark.** He falls through a hole and finds a glowing stone (from a statue of the goddess Tuva, writes P312, translated, Portuguese; no other source says so). Lillemor waits at her secret place, a ruin. They play ball with the light. Then the ground takes them both: they wake up as small as hedgehogs.
 3. **The good land.** Gnomes play hide and seek with them. They herd little berry people, jump over lily pads, meet a crowned toad who saves Olle and calls him a friend. It is the happiest hour of the tale.
 4. **The hand.** They are big again, when a huge troll reaches out of the dark, takes Lillemor and carries her away. Olle rolls down a slope and is alone. (From here on his size changes from place to place; the game does not explain it.)
 5. **The troll's kitchen.** He comforts a crying gnome, falls into the den of a butcher, blinds him and flees. He leads eight gnomes home between bear traps, only to see the troll smash their house. He hides from the troll's shining eyes, runs and wades through a pit of remains while something hunts him in the red mass (035-pit-of-remains.jpg), is caught, frees himself, and saves the stone giant Lemus from a crowd of nasty pinecone folk. Lemus becomes his friend.
@@ -52,7 +52,7 @@ There are almost no spoken scenes between figures.
 
 | Figure | Old tale | What the game makes of it |
 |---|---|---|
-| Näcken | A water being that eats people; turns into a boat or a grey horse to lure them; water lilies are his flowers | A mocked musician; lily pads are his hunting ground. One Scandinavian player says that the fiddler of the game is really another being, the "waterfall grim" (P80) |
+| Näcken | A water being that eats people; turns into a boat or a grey horse to lure them; water lilies are his flowers, he hides under their leaves and seizes people (P559, translated, Russian) | A mocked musician; lily pads are his hunting ground. One Scandinavian player says that the fiddler of the game is really another being, the "waterfall grim" (P80) |
 | Skogsrå (Hulder) | Beautiful guardian of the wood; can become a good wife; very strong | Only the seductress and killer is left; P80 finds that this contradicts the old tales |
 | Trolls | Big, strong, a bit stupid; steal girls; turn to stone in the sun | Child thieves in the service of the king |
 | Gnomes | Hidden people near houses; one must be polite and warn them before pouring out hot water | Sweet helpers |
@@ -61,8 +61,8 @@ There are almost no spoken scenes between figures.
 | Lemus | none | Own idea of the studio after a painting by John Bauer |
 | Tuva | Princess Tuvstarr, painted by John Bauer (N90, P331). In the tale she rides into the magic wood on a moose, loses crown, dress and necklace, stays sitting by a dark lake and becomes a flower; the moose stands near the lake in the game, too (P756, translated, Russian) | The lonely young witch who helps |
 | Kärrhäxan | An invention for the game, resting on legends of witches and midwives who sacrifice babies (P756, translated) | The midwife of the swamp who guards dead children |
-| Shadow children | Mylings: spirits of unbaptised children, mostly drowned by their mothers (Steam news, 17 December 2021); they rest when somebody buries the body (P756, translated) | They fear light; Olle buries the baby so that it does not become one of them. That they are meant as mylings is my reading |
-| Pesta | The plague as an old woman, linked with the Black Death; the name is Norwegian for "plague" (P756, translated) | She watches with her rake, then fights in a nightmare |
+| Shadow children | Mylings: spirits of unbaptised children, mostly drowned by their mothers (Steam news, 17 December 2021); they rest when somebody buries the body (P756, translated) | They fear light; Olle buries the baby so that it does not become one of them. P559 calls the black shadows of the swamp mylings outright (translated, Russian) |
+| Pesta | The plague as an old woman, linked with the Black Death; the name is Norwegian for "plague" (P756, translated). If she enters a town with a rake, she thins it out; with a broom, she sweeps it empty (P559, translated, Russian) | She carries the rake of the tale: she watches with it, then fights in a nightmare |
 
 Sources: Tonje Lysfjord Sommerli, teacher at the Troll Museum in Tromsø, in Into Indie Games; Steam news, 2 July 2021; players where a P or N number stands.
 
@@ -75,12 +75,12 @@ Sources: Tonje Lysfjord Sommerli, teacher at the Troll Museum in Tromsø, in Int
 | **The gnomes** | See 04 | They speak in squeaks, wave with short arms, follow like chicks, cry loudly | Friends who trust you | Their trust is the trick: the game makes you love them and then puts bear traps on the path |
 | **Lemus** | Mossy stone giant with a flower wreath | Slow, sleepy, soft; is teased by smaller ones | Helper three times | "I would die for Lemus the friendly giant." (P158) |
 | **Hedgehog** | With saddle and a worm on a rod | Calm | Ten minutes of happiness | "let me pet the hedgehog" (P603) |
-| **The toad king** ("King Frog") | A giant wet toad, head several times as high as the children, folded skin, a dark crown with thin points, strands of water weed (020-king-frog-and-the-children.jpg) | Calm; saves Olle's life and calls him a true friend (GamingBolt) | A friend in one scene of chapter 3 | He shows how small the children are. Some miss more of him: he comes once and is dropped (N27, N54, translated) |
+| **The toad king** ("King Frog") | A giant wet toad, head several times as high as the children, folded skin, a dark crown with thin points, strands of water weed (020-king-frog-and-the-children.jpg) | Calm; saves Olle's life and calls him a true friend (GamingBolt) | A friend in one scene of chapter 3 | He shows how small the children are. One finds that he is only touched in passing (N54, translated, Chinese); another misses the whole idea of being tiny, frog king included, which is dropped later (N27) |
 | **The troll** | Beak nose, dark ropes of hair, slobber | Takes children for his king. A servant, not a master | The threat of the first half | One sees only parts for a long time: an eye, a hand, a shadow |
 | **The butcher** | Fat, pig-like, red | Cuts up all that lives; heavy, slow, easily fooled | First boss | Olle runs over his table like an insect |
 | **Näcken** | Wet, thin, long hair | Lonely; plays, stops, listens, strikes | Second boss | You hear him before you see him |
 | **Tuva** | Pale hair to the ground, sad eyes | Quiet, kind; calls him to account after the Skogsrå (P238, N29, N355) | Gives the strength to fight | Two lonely children meet for a few minutes |
-| **The mother** | Hood, bundle in her arms | Desperate, led by voices | Shows evil that has no monster face | The only place where the hero fails for good |
+| **The mother** | Hood, bundle in her arms | Desperate; wants to give her child to a dark power in a satanic ritual (Wikipedia) | Shows evil that has no monster face | The only place where the hero fails for good |
 | **The shadow children** | Flat black child shapes with long fingers and two white points as eyes (063-shadow-children-fear-the-light.jpg) | Stand close together in the reeds, draw back from the light; harmless at first, deadly by touch later | The drowned children of the swamp, guarded by the Kärrhäxan (Wikipedia) | The enemy is a victim. One wants to get past without hurting them |
 | **Kärrhäxan** | Animal skull, nurse's dress | Protects her dead children, screams | Third boss | The cradle in the dark water |
 | **Lyktgubben** | Bent, barefoot, leaves on his back, lantern | Polite, silent, tired | Guide and librarian | The only warm room in the second half |
@@ -96,7 +96,7 @@ Sources: Tonje Lysfjord Sommerli, teacher at the Troll Museum in Tromsø, in Int
 3. **A mob is worse than a troll.** The worst wrongs in the tales are done by neighbours and servants: the crowd that burnt the midwife, the villagers who killed their own women, the servants who killed the prince.
 4. **Brother and sister.** First she leads and he follows; in the end each saves the other once.
 
-PC Gamer praises that these cruel things are "not exploited for their shock value" and shown with "a measure of humanity". A minority feels the opposite: 32 of 425 negative reviews (8%) call it too cruel or cheap.
+PC Gamer praises that these cruel things are "not exploited for their shock value" and shown with "a measure of humanity". A minority feels the opposite: 32 of 425 negative reviews (8%) call it too cruel or cheap, and six of these name the satanic or occult side (09-15).
 
 ## Humour and tone
 
@@ -121,8 +121,8 @@ PC Gamer praises that these cruel things are "not exploited for their shock valu
 | In the game | Why not | Clean replacement |
 |---|---|---|
 | Tuva gives power by magic; the stone obeys like a spell | Magic | A real lamp that the child learns to master; Tuva could be a lonely mirror maker who grinds him a lens |
-| The mother gives her baby to a dark power in a satanic ritual, with a book and a goat's head | Occult rite, child killing, suicide | A mother who hides her child in the swamp out of fear of the neighbours and loses the way back; the hero can find it |
-| Mixing by signs on a burning door | Witchcraft | Dyeing, baking or healing with plants |
+| The mother gives her baby to a dark power in a satanic ritual, with a book and a goat's head | Occult rite, child killing, suicide; some players turn away from it, too (09-15) | A mother who hides her child in the swamp out of fear of the neighbours and loses the way back; the hero can find it |
+| Mixing by signs on a burning door | Witchcraft (N250 is repelled by "a rite of witchcraft", probably this scene, guess) | Dyeing, baking or healing with plants |
 | Skogsrå tempts with her body; bare skin | Nakedness | A voice that speaks like the lost sister |
 | Naked berry folk | Nakedness, though childlike | Give them leaf coats |
 

@@ -11,7 +11,7 @@
 | https://store.steampowered.com/app/2362250/ | Soundtrack extra: 16 pieces with lengths, price, 68% of 22 reviews |
 | https://store.steampowered.com/app/2362270/ | Art book extra: 82 pages, price, 14 reviews |
 | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 450 negative and 1,099 positive reviews from ten periods; 425 and 1,097 had usable text and were read (the rest are only a word or a sign) |
-| Steam news of the game (58 posts, through the collector) | Patch notes of 10 May and 21 June 2023, stories of Näcken (5 October 2021; the lake: 11 June 2022) and Kärrhäxan, Bramble Moose and Myling (17 December 2021), the school hymn and its singer (24 April 2023), demo figures, prizes, Game Pass date, boxed version |
+| Steam news of the game (58 posts, through the collector) | Patch notes of 10 May and 21 June 2023, stories of Näcken (5 October 2021; the lake: 11 June 2022) and Kärrhäxan, Bramble Moose and Myling (17 December 2021), the school hymn and its singer (24 April 2023), demo figures, prizes, Game Pass date, boxed version, trading cards (4 May 2023) |
 | Steam achievement figures (through the collector) | 30 achievements and the share of players for 21 of them |
 | https://steamcommunity.com/stats/1623940/achievements/ | Public achievement page, read at 10:41 after a pause: the shares of the 21 open achievements (Bait 66.4% there, 66.5% in the data fetched earlier), 9 hidden ones without shares |
 | https://steamcommunity.com/sharedfiles/filedetails/?id=2977573605 | One player screenshot page about the storybooks |
@@ -45,7 +45,7 @@
 | Address | What came from it |
 |---|---|
 | https://en.wikipedia.org/wiki/Bramble:_The_Mountain_King | Credits, plot, platforms, release, reception, Nintendo Life's advice on Switch |
-| https://www.pcgamingwiki.com/wiki/Bramble:_The_Mountain_King | Engine version, picture and sound options, controls, languages, Metacritic 77 |
+| https://www.pcgamingwiki.com/wiki/Bramble:_The_Mountain_King | Engine version, picture and sound options, controls, languages, Metacritic 77, place of the settings file, ways to fill wide screens |
 | https://opencritic.com/game/14848/bramble-the-mountain-king | 79 average, 76% recommend, 38 reviews |
 | https://opencritic.com/game/14848/bramble-the-mountain-king/reviews and ?page=2 | Scores and short texts of critics, among them Try Hard Guides, GamingTrend, Nintendo Life |
 | https://www.dekudeals.com/items/bramble-the-mountain-king | Playing times of HowLongToBeat, Switch size, lowest price, player rating |
@@ -148,5 +148,7 @@ Opened for pictures or checks, no fact taken into the text: https://www.qualbert
 | Numbers of copies sold | Owner's reports give none |
 
 **First repair, 2 January 2027.** No new page could be opened (the computer used for it reaches no websites); the work rests on the pages saved on 25 December 2026, the Steam news and the reviews. Two web searches (soundtrack page, second singing of the hymn) gave titles and addresses only.
+
+**Second repair, 2 January 2027.** No page opened and no search made; lost saves, faults, blur, wide screens and the satanic scenes were looked up again in all saved reviews, PCGamingWiki and the Steam news.
 
 **Searching.** A web search budget shared with many others ran out during the work, so most further pages were found by links; one search near the end (chapter names) led to nothing new.

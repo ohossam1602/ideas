@@ -11,7 +11,7 @@
 | https://store.steampowered.com/app/2362250/ | Soundtrack extra: 16 pieces with lengths, price, 68% of 22 reviews |
 | https://store.steampowered.com/app/2362270/ | Art book extra: 82 pages, price, 14 reviews |
 | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 450 negative and 1,099 positive reviews from ten periods; 425 and 1,097 had usable text and were read (the rest are only a word or a sign) |
-| Steam news of the game (58 posts, through the collector) | Patch notes of 10 May and 21 June 2023, stories of Näcken and Kärrhäxan, demo figures, prizes, Game Pass date, boxed version |
+| Steam news of the game (58 posts, through the collector) | Patch notes of 10 May and 21 June 2023, stories of Näcken (5 October 2021; the lake: 11 June 2022) and Kärrhäxan, Bramble Moose and Myling (17 December 2021), the school hymn and its singer (24 April 2023), demo figures, prizes, Game Pass date, boxed version |
 | Steam achievement figures (through the collector) | 30 achievements and the share of players for 21 of them |
 | https://steamcommunity.com/stats/1623940/achievements/ | Public achievement page, read at 10:41 after a pause: the shares of the 21 open achievements (Bait 66.4% there, 66.5% in the data fetched earlier), 9 hidden ones without shares |
 | https://steamcommunity.com/sharedfiles/filedetails/?id=2977573605 | One player screenshot page about the storybooks |
@@ -121,7 +121,7 @@ Opened for pictures or checks, no fact taken into the text: https://www.qualbert
 | bramble-the-mountain-king.fandom.com, bramblethemountainking.fandom.com, villains.fandom.com | refused | Player wiki with lists of things and figures |
 | trueachievements.com | refused | Hints and hidden-achievement notes |
 | mobygames.com, gameuidatabase.com, nexusmods.com | refused, robots rules | Menu pictures, credits list, mods |
-| vgmdb.net | refused | The full list of 75 music pieces |
+| vgmdb.net | refused; the album page https://vgmdb.net/album/129209 was **seen only as a search result, page not opened** (searched again on 2 January 2027) | The full list of 75 music pieces; proof for the line in 06 on where and when the music was written |
 | esrb.org, howlongtobeat.com, store.epicgames.com | robots rules, refused | Rating details, own playing-time figures, the Epic page |
 | steamdb.info | refused | Build history |
 | steamcommunity.com: community hub and guide list | closed to visitors who are not signed in (content warning); not bypassed | Player guides and discussions |
@@ -135,12 +135,18 @@ Opened for pictures or checks, no fact taken into the text: https://www.qualbert
 | Missing | Looked in |
 |---|---|
 | Pictures of main menu, options, chapter choice, death scenes | Steam community, PCGamingWiki, MobyGames, Fandom, TrueAchievements, Try Hard Guides, Game UI Database, Interface In Game, about 20 press reviews |
-| Certain names and order of chapters 7 to 9 | PowerPyx, walkthrough, Wikipedia |
+| Certain names and order of chapters 7 to 9 | PowerPyx, walkthrough, Wikipedia, reviews in all languages (P756 counts one chapter fewer than PowerPyx) |
+| Which tale stands in storybooks 5 and 6 | PowerPyx, walkthrough, Indie Games Devel (quotes the Skogsrå book without its place), reviews |
 | Full list of the 75 music pieces | Bandcamp not opened as text; GOG, VGMdb |
 | Shares of the 9 hidden achievements | Steam achievement data and the public achievement page (both hide them) |
-| Minutes per chapter | Guides and reviews; none measured them |
+| Minutes per chapter | Guides, press and all 1,522 reviews; none measured them. Five time marks were found and stand in 02 |
 | Full button table for PlayStation and Xbox | Guides, PCGamingWiki, reviews |
-| The five "Easter eggs" | Only found as a video; videos were not opened |
+| Four of the five "Easter eggs" | Only found as a video; videos were not opened. One player names a nod to The Witcher (P214) |
+| The scene in which the hymn is sung a second time | Guides, press, reviews (P321 says only: at the end), two web searches |
+| Where the brightness can be changed later | PCGamingWiki, reviews (they disagree, see 07) |
+| US prices of the art book, the soundtrack and the Deluxe bundle | Saved store pages show a cheaper price region; the pages could not be opened again in the repair |
 | Numbers of copies sold | Owner's reports give none |
+
+**First repair, 2 January 2027.** No new page could be opened (the computer used for it reaches no websites); the work rests on the pages saved on 25 December 2026, the Steam news and the reviews. Two web searches (soundtrack page, second singing of the hymn) gave titles and addresses only.
 
 **Searching.** A web search budget shared with many others ran out during the work, so most further pages were found by links; one search near the end (chapter names) led to nothing new.

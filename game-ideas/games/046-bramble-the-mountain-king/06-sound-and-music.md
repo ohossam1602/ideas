@@ -17,13 +17,13 @@ Sound carries half of the fear and half of the sweetness. The music mixes Nordic
 | Colour | Instruments and voices | Where |
 |---|---|---|
 | Fairy land | Light folk tunes, soft voices (PC Gamer: "folky, tavern-esque") | Gnome village, pond |
-| Longing | One clear female voice over long string notes (PC Gamer: "almost angelic vocals") | Hedgehog ride, and once more in a late part (see below) |
+| Longing | One clear female voice over long string notes (PC Gamer: "almost angelic vocals"); one player recognises kulning and praises its use (P342; kulning is an old Nordic herding call, general knowledge, not from the review) | Hedgehog ride, and once more in a late part (see below) |
 | Danger | "tense, droning strings" (PC Gamer) | Butcher, caves, trolls |
 | The violin player | A Swedish dance form (polska) on the fiddle | Näcken |
 | Greatness | Orchestra (Entertainium) | Mountain, king |
 
 **Two pieces that people already know give the game its strongest moments**
-1. **"Den blomstertid nu kommer"** (the makers translate: "Now Comes the Time for Flowers"), an old hymn that is sung in Sweden and Finland at the end of the school year, before the summer holidays (Steam news, 24 April 2023; P9 remembers it from church). It is sung while Olle rides the hedgehog over the pond (M3). It very probably comes back later: one player hears "arguably the best song in the game" twice, at the beginning and at the end of the journey (P321, no title given), and the album has one song with a "Reprise", this one (Steam). On the album the reprise stands before Pesta's piece. The exact scene stands in no source. One player was "taken aback by emotion" (P19), another "just wanted to cry" (P383, translated, Ukrainian); a Swede says of the whole game that it brought back "my childhood and tears" (P50). One reviewer in Sweden: his heart melted at that ride (M3, 16 May 2023, translated).
+1. **"Den blomstertid nu kommer"** (the makers translate: "Now Comes the Time for Flowers"), an old hymn that is sung in Sweden and Finland at the end of the school year, before the summer holidays (Steam news, 24 April 2023; P9 remembers it from church). It is sung while Olle rides the hedgehog over the pond (M3); P559 hears it in a short rest on a meadow full of flowers, in the sun beside sparkling water (translated, Russian), probably the same part of chapter 6 (guess). It very probably comes back later: one player hears "arguably the best song in the game" twice, at the beginning and at the end of the journey (P321, no title given), and the album has one song with a "Reprise", this one (Steam). On the album the reprise stands before Pesta's piece. The exact scene stands in no source. One player was "taken aback by emotion" (P19), another "just wanted to cry" (P383, translated, Ukrainian); a Swede says of the whole game that it brought back "my childhood and tears" (P50). One reviewer in Sweden: his heart melted at that ride (M3, 16 May 2023, translated).
 2. **"In the Hall of the Mountain King"** by Edvard Grieg (1875). The title of the game promises it for hours; it comes only in the last fight. "I got to fight a boss to Edvard Grieg's 'Hall of the Mountain King'" (P435). It is saved up, and so it works.
 
 Both are free of rights as compositions (guess: the tunes are older than 100 years); the recordings are new.
@@ -36,7 +36,7 @@ Both are free of rights as compositions (guess: the tunes are older than 100 yea
 | 2 | Midnight Secrets | 2:19 | First night (guess) |
 | 3 | Spark of Courage | 3:01 | Finding the light (guess) |
 | 4 | Fairies & Trolls | 2:03 | Gnome and troll wood (guess); PC Gamer counts it among the tense pieces |
-| 5 | The Loneliest Child in the World | 1:50 | Tuva (guess) |
+| 5 | The Loneliest Child in the World (sung by BJOERN, a bonus track: The Ongaku) | 1:50 | Tuva (guess) |
 | 6 | Blomsterid | 2:33 | Hedgehog ride |
 | 7 | Nacken's Polska | 1:17 | Näcken |
 | 8 | Forbidden Melodies | 1:33 | Näcken (guess) |
@@ -89,7 +89,7 @@ So sound is a tool, not decoration. The best example is the fight on the raft: n
 
 ## Silence
 
-After loud scenes the music goes away, and one hears steps, wind and breathing. Adventure Game Hotspot calls it "piercing silence". Players count it among the things that work: P327 lists "the eerie silence" beside the music, P726 praises the change between bewitching melodies and heavy silences, P859 the tension and waiting that it creates (both translated). One finds the opposite: almost no music and constant silence (N375, translated, Russian).
+After loud scenes the music goes away, and one hears steps, wind and breathing. Adventure Game Hotspot calls it "piercing silence". Players count it among the things that work: P327 lists "the eerie silence" beside the music, P726 praises the change between bewitching melodies and heavy silences, P859 the discreet music that creates tension, silence and waiting (both translated). One finds the opposite: almost no music and constant silence (N375, translated, Russian).
 
 ## Technique
 

@@ -96,7 +96,7 @@ The makers name the painter John Bauer (Swedish troll pictures from around 1910)
 
 The strength: "each angle, subject and timing exquisitely designed" (P40, translated). The price: depth is hard to judge, and the grass in front sometimes hides the hero (see 09, points 1 and 4). When he sits in tall grass the game draws him as a pale shining outline (078), a good idea that should be used everywhere.
 
-On very wide screens black bars stay left and right (037-ultrawide-screen-with-black-bars.jpg).
+On very wide screens black bars stay left and right (037-ultrawide-screen-with-black-bars.jpg). The makers' reason, as one player passes it on: one could see past the edge of the sets (P350, who says that this does not happen). PC players take the bars away with outside tools (07); N206 finds that it looks odd. A set built for one camera ends where the picture ends; whoever wants to fill wide screens must build further to both sides from the first day (my reading).
 
 ## Movement and animation
 
@@ -112,7 +112,7 @@ On very wide screens black bars stay left and right (037-ultrawide-screen-with-b
 | Effect | Where |
 |---|---|
 | Fog in layers, dust and pollen in the light | Everywhere (026, 041-deer-by-the-pond-ps5.jpg) |
-| Strong blur in front and behind | Everywhere; cannot be switched off in the menu |
+| Strong blur in front and behind, and motion blur (P60, P233, P635) | Everywhere; no switch in the menu, on PC only by hand in a settings file (07) |
 | Film grain, stronger in the nightmare, almost like a broken television | 14 (087-which-head-breathes-in.jpg, 088). One player says it breaks the tale (N411) |
 | Sound wave: a turquoise edge that runs over the stones | 6 (051-sound-wave-of-the-violin.jpg) |
 | Light burst: white core, green ring, rainbow rim | 8 onward (056) |
@@ -134,7 +134,7 @@ On very wide screens black bars stay left and right (037-ultrawide-screen-with-b
 ## Technique and speed
 
 - Unreal Engine 4.27. The camera cannot come close to most objects, so the makers built only what is seen; far objects were cut "from thousands down to tens of triangles", their surfaces from 2,048 to 32 pixels. That saved more than half of memory, triangles and disk space (80.lv, 23 June 2023).
-- PC: runs on a middle card from 2017 (P26: RX 580 with 4 GB). With standard settings some cards run at full load even in the menu (N37, P241); a frame limit from 30 to 240 helps (PCGamingWiki).
+- PC: Steam asks for Windows 10, a Core i5-2300 or FX-4350, 4 GB of memory and a GTX 570 or Radeon HD 7850 as the least, and advises a Core i5-4590, 8 GB and a GTX 1660; 8 GB on the disk (Steam, 2026-12-25). It runs on a middle card from 2017 (P26: RX 580 with 4 GB). With standard settings some cards run at full load even in the menu (N37, P241); a frame limit from 30 to 240 helps (PCGamingWiki).
 - Steam Deck: marked "Verified", but players report anything from 15 to 60 frames: jumps from 15 to 60 (N187), 20 to 40 (N252), under 20 in wide views (P601), a steady 45 on medium settings (P861). Steady play needs lowered settings.
 - PlayStation 5 and Xbox Series: smooth in the reviews I read, with few complaints.
 - **Switch:** clearly weaker. Compare the same place on PlayStation 5 (041-deer-by-the-pond-ps5.jpg) and on Switch (042-deer-by-the-pond-switch.jpg): single plants stand on a flat painted ground, the shade under stones and trees is missing, everything lies in a milky light, the sharp layer and the grain are gone. Nintendo Life advised against it at release (6/10, via Wikipedia); a player: "It looks gruesome, and it very laggy." (P365).
@@ -144,15 +144,15 @@ On very wide screens black bars stay left and right (037-ultrawide-screen-with-b
 - **Faces of the children.** Wide glass eyes and little expression. "a little... weird" (Use a Potion); N138 says they look as if they came from another game.
 - **Hair** stands like a cap and takes on strange green tones in blue light (026, 066).
 - **Close surfaces**: some models are not sharp when the camera comes near (P283); bodies pass through each other (SVG); dead bodies fly about (Indie Games Devel).
-- **Too much blur and grain.** "looks like 7 diopters myopia simulator" (N38), "abuse" of effects (P1066, translated).
+- **Too much blur and grain.** "looks like 7 diopters myopia simulator" (N38), "abuse" of effects (P1066); P60 names depth blur, motion blur and grain together. Some love it: P635 finds the motion and depth blur better than in any other game that the player remembers.
 - **The village of the dead** repeats the same few bodies and grey tones; about 5% of the negative reviews and nine positive ones call the late part weaker.
 - **Violence shown very openly** (027-butchers-den.jpg, 035-pit-of-remains.jpg). For most fans a strength, for 32 of 425 negative reviews too much.
 
 ## Notes for our artists
 
 1. Choose one colour world per place and one colour that belongs only to the enemy. Bramble comes near this with its violet thorns but breaks the rule itself (see the table notes above); a new game should keep it.
-2. Build for one camera: put the work where the lens looks. This is how 13 people made a picture that players call "possibly the most beautiful art direction in any game" (after P409).
+2. Build for one camera: put the work where the lens looks, with a margin at both sides for very wide screens. This is how 13 people made a picture that players call "possibly the most beautiful art direction in any game" (after P409).
 3. Keep the hero readable: a light head, a light shirt, a pale outline as soon as something covers him.
 4. Use real plants in giant size; they need no invention and feel true.
 5. Give the children faces that can smile, frown and be afraid; that is the weakest point here.
-6. Give blur, grain and brightness their own switches.
+6. Give depth blur, motion blur, grain and brightness their own switches.

@@ -18,13 +18,13 @@
 | 12 | No exploration, one straight line | 34 (8%) | not counted |
 | 13 | Unclear where to go or what to do | 33 (8%) | 12 (1%) |
 | 14 | Repetition | 32 (8%) | not counted |
-| 15 | Gore and harm to children | 32 (8%) | not counted |
+| 15 | Gore, harm to children, satanic scenes | 32 (8%) | not counted |
 | 16 | Slow walking | 25 (6%) | 8 (1%) |
 | 17 | Poor performance | 24 (6%) | 9 (1%) |
 | 18 | Weaker second half | 20 (5%) | 9 (1%) |
 | 19 | Crying gnomes and other noises | 14 (3%) | not counted |
 | 20 | Keyboard trouble, fixed keys | 14 (3%) | 9 (1%) |
-| 21 | Dark, blur, no wide screen | 13 (3%) | not counted |
+| 21 | Dark, blur, no wide screen | 14 (3%) | not counted |
 | 22 | Achievement for never dying; one broken achievement | not counted | 19 (2%) name the no-death one |
 
 Even so, 161 negative reviews (38%) praise the look before they complain, 53 the music, 50 the atmosphere.
@@ -115,9 +115,9 @@ Even so, 161 negative reviews (38%) praise the look before they complain, 53 the
 
 - **What exactly:** see the table under Bugs named.
 - **How often:** 34 (8%), 20 positive (2%).
-- **Why it matters:** there is one automatic save. A fault or a wrong menu click costs hours.
-- **Voices:** "Great atmosphere. Dull gameplay and lots of glitches" (N87). "Bug still not fixed in 2026" (N386, on the black screen)
-- **For a new game:** several save slots, a chapter select that never erases, and a test of every film scene on every target device.
+- **Why it matters:** there is one automatic save. A crash or a broken script can wipe or ruin it (N230, 27 December 2024; P460, 5 January 2025; N247, 23 January 2025; N328, 14 December 2025), and a wrong menu click throws away the running place (N142, N210).
+- **Voices:** "Great atmosphere. Dull gameplay and lots of glitches" (N87). "Bug still not fixed in 2026" (N386, on the black screen). "it crashed almost two hours in and deleted all my save data" (N328)
+- **For a new game:** several save slots, a spare copy that a crash cannot touch, a chapter select that never erases, and a test of every film scene on every target device.
 
 ### 12. No way off the path
 
@@ -143,13 +143,13 @@ Even so, 161 negative reviews (38%) praise the look before they complain, 53 the
 - **Voices:** "Very boring but beautiful. It is all the same" (N75, translated, Russian).
 - **For a new game:** the second time must add a twist, the third time must be worth it or go.
 
-### 15. Too cruel, above all to children
+### 15. Too cruel, above all to children, and for some too satanic
 
-- **What exactly:** gnomes killed by bear traps and a troll, hanged people, a swamp of bodies, a drowned baby that the boy must pick up and bury, hard death scenes of the boy.
-- **How often:** 32 (8%).
-- **Why it happens:** the game looks like a children's book at the start and is rated for adults.
-- **Voices:** "From disgustingly cute gardenmidgets to WADING IN GORE and BABY SACRIFICES TO SATAN." (N169). A player who was pregnant while playing warns of the drowned baby (N372).
-- **For a new game:** dread and blood can stay; harm to babies is not needed (my judgement). Say clearly on the shop page what is inside, and offer a mild picture setting.
+- **What exactly:** gnomes killed by bear traps and a troll, hanged people, a swamp of bodies, a drowned baby that the boy must pick up and bury, hard death scenes of the boy. Beside the blood stands the occult: a mother gives her baby to a dark power in a satanic ritual, and the boy mixes a potion by signs (05, Not for ours).
+- **How often:** 32 (8%). Six of these 32 name the satanic or occult side: N169, N204, N250, N300 (translated, Polish, only as a warning to buyers), N394, N425 (translated, Lithuanian), about 1% of the negative reviews. One happy player lists it, too, as a part of the dark tale (P235, translated, Russian).
+- **Why it happens:** the game looks like a children's book at the start and is rated for adults. One player had a good time as long as it was "really fun and fantasy" (N394); N204 finds such pictures overdone in horror and says that they break the mood.
+- **Voices:** "From disgustingly cute gardenmidgets to WADING IN GORE and BABY SACRIFICES TO SATAN." (N169). "it just got way too satanic" (N394). "Honestly we all have our limits and drowned babies is as far as I'll go." (N250). A player who was pregnant while playing warns of the drowned baby (N372).
+- **For a new game:** dread and blood can stay; harm to babies is not needed (my judgement). Say clearly on the shop page what is inside, and offer a mild picture setting. Rites and spells are not for ours anyway; the clean replacements stand in 11 under "Drop".
 
 ### 16. The boy walks slowly
 
@@ -193,11 +193,11 @@ Even so, 161 negative reviews (38%) praise the look before they complain, 53 the
 
 ### 21. Too dark, blurred, black bars on wide screens
 
-- **What exactly:** some scenes are nearly black even at full brightness (P973), then glaring (N194); three could not get back to the brightness setting after the start (N227, N370, N383), others changed it again and again (N412, SVG); depth blur and grain cannot be switched off; 21:9 screens get black bars.
-- **How often:** 7 too dark or bright, 6 blur (3% together).
-- **Why it happens:** darkness makes the player bring out the light (Generación Xbox), and blur and grain belong to the look, with no switch.
+- **What exactly:** some scenes are nearly black even at full brightness (P973), then glaring (N194); three could not get back to the brightness setting after the start (N227, N370, N383), others changed it again and again (N412, SVG); depth blur, motion blur and grain have no switch in the menu; 21:9 screens get black bars. On PC the blurs and the grain can be taken out by hand in the file Engine.ini (N38, P60), the bars with outside tools (PCGamingWiki; N206 finds that it looks odd); see 07.
+- **How often:** 7 too dark or bright, 6 blur, 1 wide screen (N206): 3% together. Four positive ones also miss wide screens (P314, P350, P384, P500).
+- **Why it happens:** darkness makes the player bring out the light (Generación Xbox), and blur and grain belong to the look, with no switch in the menu. Against wide screens the makers said, as P350 passes it on, that one could see past the edge of the sets; P350 says that this does not happen.
 - **Voices:** "looks like 7 diopters myopia simulator" (N38)
-- **For a new game:** brightness, blur and grain can be changed at any moment.
+- **For a new game:** brightness, depth blur, motion blur and grain can be changed at any moment in the menu; sets are built wide enough for 21:9.
 
 ### 22. An achievement for never dying
 
@@ -211,18 +211,24 @@ Even so, 161 negative reviews (38%) praise the look before they complain, 53 the
 
 | Fault | Where | Reported by | Fixed? |
 |---|---|---|---|
-| **Black screen instead of a film on top of the tower; no way on.** The patch notes call the place "the lighthouse in Pesta"; it is the tower that one climbs at the end of the Plague Village, before the boat and Pesta (N339 "after climbing the tower during the eclipse", N420 "after the lighthouse", translated, Polish). Often the sound goes on | Steam Deck, Linux and some PCs | the makers themselves (patch notes, 10 May 2023); N219, N302 (place not named), N339, N347, N386, N420, P640, P841, P861 | **Not cured.** The patch of 10 May 2023 was meant to skip the film where it does not play; reports go on from December 2024 to December 2026. Ways out: GE-Proton (P861; but several Proton versions did not help N386), playing the scene on a PC (P640, N420), another player's save file (P841) |
-| Progress jumps back to Nearby Forest | save system | N10 | patch of 10 May 2023 |
+| **Black screen instead of a film on top of the tower; no way on.** The patch notes call the place "the lighthouse in Pesta"; it is the tower that one climbs at the end of the Plague Village, before the boat and Pesta (N339 "after climbing the tower during the eclipse", N420 "after the lighthouse", translated, Polish). Often the sound goes on | Steam Deck, Linux and some PCs | the makers themselves (patch notes, 10 May 2023); N219, N302 (place not named), N339, N347, N386, N420, P640, P841, P861 | **Not cured.** The patch of 10 May 2023 was meant to skip the film where it does not play; reports go on from December 2024 to December 2026. Ways out: GE-Proton (P861; P936 finished the game on Linux with it, June 2026; but several Proton versions did not help N386), playing the scene on a PC (P640, N420), another player's save file (P841) |
+| Progress falls back to Nearby Forest (chapter 2), or the save is gone at the next start | save system | N10 (3 May 2023), P55 (5 May 2023), P70 (18 May 2023), all translated | the fall-back: patch of 10 May 2023; P55 and P70 got their saves back from the makers |
+| **A crash or a broken script wipes or ruins the only save** | anywhere | N230 (27 December 2024: names crashes and ruined saves together); P460 (5 January 2025, translated, Russian: broken scripts ruined the save file, and only odd tricks got round it); N247 (23 January 2025, translated, Spanish: the PC crashed and the whole game was erased); N328 (14 December 2025: crash after almost two hours, everything deleted) | **not repaired**; no patch after 21 June 2023 |
+| **Something that should happen does not, until the checkpoint is loaded again** | many places; once a log, in which the boy is stuck (P823: 20 minutes; P125 names "the log by the troll") | N1 (April 2023), N35 (May 2023, translated, Chinese: a ledge could be climbed only after loading), P125 (November 2023, translated, Russian), N216 (December 2024: twice in four hours, translated, Korean), P555 (April 2025, translated, Portuguese), N305 (September 2025: "more softlocks" than hard parts), P823 (December 2025), N423 (December 2026) | not repaired |
+| The boy dies although nothing touches him, and jerks back and forth; no way on | Troll Forest, the water with the bear traps | N310 (October 2025; the refund was refused) | not known |
+| Climbing the vines at a huge gate leads to a checkpoint with no way back | Troll Forest, after the troll's light in the reeds | N413 (October 2026), one player. The walkthrough, too, goes on by vines after the second hiding place; whether it is the same spot is not clear | not known |
+| Action signs vanish, only a restart helps; the stick fails | signs: place not said; stick: while he hangs on cages | N23 (11 May 2023) | not known; N23 hopes that the patch of the day before cured the signs |
+| The boy is stuck in small corners and cannot move | anywhere | N65 (August 2023), P157 (December 2023), N282 (June 2025), P845 (January 2026, translated, Chinese: only loading the checkpoint helps) | not known |
+| A close view cannot be left; the game must be closed | while looking for things | P949 (July 2026, translated, Spanish) | not known |
 | Choosing a chapter wipes the running progress | menu | N142, N210 | not fixed (design) |
 | Boy walks through walls, no way on | Plague Village, after the church, just before the chase | P640 | not known; a restart with other picture settings helped |
 | Clock does not react to the right numbers | prince's room | N35 (translated, Chinese); set the hand slightly off and let it snap back | extra holes removed on 21 June 2023; whether that cured it is not known |
 | View does not change, the boy only walks away and becomes tiny | after a stone wall; the place is not clear | N382 (translated, Korean, July 2026) | not known; the player gave up there |
-| Scripts break and can spoil the save | not said | P460 (translated, Russian, January 2025) | not known |
-| Boy stuck in a log until reload | a scripted event | P823 | not known |
 | Stuck in the ground while riding the hedgehog | hedgehog ride | Pure Nintendo (press) | not known |
 | Sound drops out, or vanishes after a long pause | anywhere | P394, P17 | not known |
 | Hit area of the king's blow larger than its shadow | last fight | P838, N190 | not known |
 | "Book worm" not awarded | achievement | P689 | open in July 2025 |
+| An attack over the whole field comes in round 3, where no tree is left | Skogsrå | P1039 (October 2026, translated, Chinese) | perhaps no fault: the red wave can be jumped over (01; guess) |
 
 The June 2023 patch fixed a row of others: hidden planks, floating boxes, mine cart speed tied to frame rate, a sister running in circles, a wrong ingredient after a wrong potion (Steam news, 21 June 2023).
 
@@ -241,8 +247,8 @@ The places named: walking through pretty woods without a task, turning cranks, s
 | Collected things that give something | P81 |
 | All keys changeable | P241, N393 |
 | Own volume for gnome noises | N40 |
-| Blur and camera effects off | P1066 |
-| Wide screen 21:9 | P314, P350, P384, P500 |
+| Depth blur, motion blur and grain off | N38, P60, P84, P1066 |
+| Wide screen 21:9 or wider | N206, P314, P350, P384, P500 |
 | A Swedish voice | P64 |
 
 ## Price
@@ -263,6 +269,9 @@ None found. Steam shows two patches with fixes (10 May and 21 June 2023) and no 
 - 89 of 450 negative reviewers (20%) had played under two hours in all, 39 under one hour; 26 asked for a refund.
 - Among the 89 early ones: controls 38 (43%), boredom 23 (26%), camera 18 (20%).
 - Refunders give the same reasons. Single cases: a low frame rate on Steam Deck (N252), a killed gnome child (N45), twenty minutes of searching for one gnome (N293, translated, Portuguese).
+- **Satanic scenes:** N204 stopped in the "4th chapter" (own count) because of them, N250 goes no further than the drowned baby; for N394 they ruined "a perfectly good game".
+- **A lost save:** N10 and N328 had no wish to play it all again.
+- **No way on:** the black film (above), the bear traps (N310), the gate (N413).
 - Achievements show the road: **at least** 66.5% reached the caged gnome in chapter 5 (so many pushed it; pushing is a choice, so the number who came there is higher), 57.8% solved the mixing puzzle (chapter 10), 49.7% cleared the summit (chapter 15), 48.0% finished (Steam, 2026-12-25). So at most 33.5% stopped before the cage, and at least about 9 of 100 between it and chapter 10. No figure measures the first 90 minutes. Between the summit and the end, where the last boss stands, only 1.7 of 100 are lost.
 
 ## What the press criticised

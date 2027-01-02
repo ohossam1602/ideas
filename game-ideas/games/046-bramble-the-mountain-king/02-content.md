@@ -180,7 +180,7 @@ You are Lillemor and Olle's bed is empty. Look at the picture, the bookshelf (al
 
 **Announced then and named again by players:**
 - **Bramble Moose**, a moose whose hooves are different; it minds its own business (Steam news, 17 December 2021). Players saw "the moose with the hands" (P477); it stands near the lake where Tuva sits (P756, translated).
-- **Myling**, the spirit of an unbaptised child, usually drowned by its own mother (Steam news, 17 December 2021). One player counts them among the creatures of the finished game and adds the old belief: a myling finds rest when somebody finds its body and buries it (P756, translated). So the shadow children of the swamp are probably the mylings, and Olle's burial of the baby follows that belief (my reading).
+- **Myling**, the spirit of an unbaptised child, usually drowned by its own mother (Steam news, 17 December 2021). One player counts them among the creatures of the finished game and adds the old belief: a myling finds rest when somebody finds its body and buries it (P756, translated). Another player says it outright: the black shadows of the swamp are mylings (P559, translated, Russian). Olle's burial of the baby follows the old belief (my reading).
 
 ## Things you use
 

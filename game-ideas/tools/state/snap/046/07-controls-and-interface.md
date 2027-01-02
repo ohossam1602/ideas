@@ -16,7 +16,7 @@ Sources: Pure Nintendo (Switch, 1 May 2023), PCGamingWiki, Magic Game World (def
 | Hold up the light, aim | Hold right mouse button | Hold LT | Hold ZL |
 | Throw | Left mouse button, only when the white ring shows (N365) | RT | ZR |
 | Turn objects, turn pages | WASD | Stick | Stick |
-| Row | not found | LT and RT (N341) | ZL and ZR (guess) |
+| Row | perhaps A and D: N375 names these two keys right after the rowing (translated, Russian; not certain) | LT and RT (N341) | ZL and ZR (guess) |
 | Menu | Esc (guess) | Menu button | + (did not always react, Pure Nintendo) |
 
 On a keyboard some scenes ask for two or three keys at once (081-three-keys-at-once.jpg: Space, E and Left Shift). The patch of 21 June 2023 repaired these for keyboards on which several keys together were not read. Players advise a pad (P838); one says he could not finish some parts with keys (N393).
@@ -26,7 +26,7 @@ On a keyboard some scenes ask for two or three keys at once (081-three-keys-at-o
 - Olle turns slowly, starts slowly and has a floating jump. Press words: "sluggish" (PS3Blog, COGconnected), "clunky" (Shacknews, TheXboxHub, Use a Potion).
 - Direction follows the camera. When the view swings, your "forward" changes under your thumb (N172, SVG).
 - Aiming with a pad is stiff, so the game helps strongly: the ring jumps to targets. Without the ring the throw does nothing useful (walkthrough).
-- Climbing is automatic and safe; jumping from vine to vine is only possible backwards (P833).
+- The hold while climbing is automatic. Leaving it is not harmless: he can only jump off backwards, never to the left or right, and P833 died several times before finding that out (translated, Chinese).
 - Running needs the stick pushed fully (N312). Some press jump all the time because it is faster (N320).
 - **Hold, tap or hit fast?** The signs do not tell. Rowing, stabbing and turning differ (SVG, P617).
 
@@ -62,11 +62,12 @@ There is no life bar, no map, no list of tasks, no arrow, no hint button, no bag
 | Text language | 18 languages |
 | Subtitles | Yes; the PlayStation Store calls them "Subtitles (Basic)": main story and main characters only |
 | Volume | Total, effects, music, narrator |
-| Brightness (gamma) | Yes, asked at the start; players advise to set it higher (P382). N383 could not change it later |
+| Brightness (gamma) | Yes, asked at the start; players advise to set it higher (P382). Reports differ on later changes: SVG had to change it often while playing, N412 writes the same about brightness and contrast (translated), but three could not get back to the setting after the start (N227, N370, N383). Where the setting hides stands in no source |
 | Colour blindness | Three filters (for red, green and blue weakness) with a slider for strength |
 | Picture quality | Several steps; frame limit 30 to 240; edge smoothing TAA |
 | Switch off blur, grain | No (N38, P1066) |
 | Very wide screen | No, black bars (037-ultrawide-screen-with-black-bars.jpg) |
+| Skip film scenes | Yes (P132, translated, Japanese; the patch of 21 June 2023 repairs a fault that came "if you skipped the belltower cinematic") |
 | Key change | Partly: moving and acting can be changed, turning objects and pages stay on WASD (P241); some mouse buttons can be chosen but do not react (N393) |
 | Turn the up-down axis | For aiming and looking only |
 | Vibration | Yes, praised (P700); PlayStation 5 with special triggers and pad speaker, on PC only by cable |
@@ -76,9 +77,10 @@ There is no life bar, no map, no list of tasks, no arrow, no hint button, no bag
 ## Saving
 
 - One automatic save. No saving by hand, no second place.
-- Checkpoints come very often, in bosses after most rounds. Leaving the game brings you back to the last one, sometimes a bit earlier (P515).
+- Checkpoints come very often, in bosses after most rounds.
+- **Quitting costs ground.** Who leaves the game goes on from the saved place in the chapter, not from where they stood, and may have to clear the same part again (P515, translated, Japanese). N35 had solved a puzzle and stood in front of it again after the next start (translated, Chinese); P17 was set back 40 minutes in the first days after release.
 - No sign tells when it was saved (P523).
-- The pause menu can load the last checkpoint. That counts as a death for the achievement "Survivor".
+- The pause menu can load the last checkpoint (the line stays untranslated in the Russian version, P756). That counts as a death for the achievement "Survivor".
 - **Danger:** "Select chapter" starts that chapter and throws away the running place (N142, N210).
 - At release some saves fell back to chapter 2; repaired on 10 May 2023. Single later reports remain (N10, P460).
 - Steam stores the save online. Hunters of the no-death achievement switch that off and copy the file by hand (P1080).
@@ -95,7 +97,7 @@ There is no life bar, no map, no list of tasks, no arrow, no hint button, no bag
 
 | Good | Missing |
 |---|---|
-| Filters for colour blindness | Any help with difficulty: no slower mode, no longer time, no skipping |
+| Filters for colour blindness | Any help with difficulty: no slower mode, no longer time, no way past a hard part (only films can be skipped) |
 | Narrator reads all books aloud | Signs on the picture for important sounds (N258) |
 | Four volume sliders | Own slider for cries (N40) |
 | Generous aiming help | Switch instead of holding for running, crouching, light |
@@ -109,7 +111,7 @@ P91 (89 votes) is typical: "Maybe if they add a casual setting for older gamers 
 | Device | Facts |
 |---|---|
 | PC | Needs little; default settings heat some cards (P241) |
-| Steam Deck | "Verified", but 20 to 60 frames; the film scene on the tower at the end of the plague village stays black for many and blocks the game. Ways out named by players: another Proton version (GE-Proton, P861) or playing that scene on a PC (P640) |
+| Steam Deck | "Verified", but 15 to 60 frames (N187, N252, P601, P861). The film scene on the tower (the patch notes call it the lighthouse) at the end of the plague village stays black for some and blocks the game; the patch of 10 May 2023 was meant to skip it, yet reports go on until December 2026 (09, Bugs named). Ways out named by players: another Proton version (GE-Proton helped P861, several other versions did not help N386), playing that scene on a PC (P640, N420), another player's save file (P841) |
 | PlayStation 5 | Best equipped: pad speaker, triggers |
 | Xbox | One report of sound behind the picture (Indie Games Devel) |
 | Switch | Weak picture and pace; holding ZL for the light while balancing is tiring (Pure Nintendo) |

@@ -29,12 +29,14 @@ Keep the eye and the ear, rebuild the hands. Six of the seven best-liked things 
 |---|---|---|
 | A stone whose power obeys like a spell (01) | Magic | A wind-up lantern with a mirror: turned by hand, aimed, focused, covered; lenses are added as gifts for real help |
 | A young witch who gives it more power (05) | Magic | A lonely mirror maker who grinds the child a lens |
-| Mixing by signs on a burning door (01, 05) | Witchcraft | Help a dyer or a herb healer: read marks on jars, weigh, heat, see and hear whether it is right |
+| Mixing by signs on a burning door (01, 05) | Witchcraft (09-15) | Help a dyer or a herb healer: read marks on jars, weigh, heat, see and hear whether it is right |
 | A forest woman who tempts with her bare body (04, 05) | Nakedness | A figure of bark, moth wings and a long cloak of leaves that speaks in the voice of someone the child misses |
 | Naked berry folk (05) | Nakedness | Leaf coats |
-| A mother gives her baby to a dark power, drowns it and hangs herself (05) | Occult rite, child killing | A mother hides her child in the marsh out of fear of the neighbours and cannot find the way back; the hero leads her |
+| A mother gives her baby to a dark power, drowns it and hangs herself (05) | Occult rite, child killing (09-15) | A mother hides her child in the marsh out of fear of the neighbours and cannot find the way back; the hero leads her |
 
-**Dropped for quality and taste:** stabbing a beaten enemy as long as one presses (05; one hard decision with two real results instead), endless crying (09-19), a chapter menu that wipes progress (09-11), a whole grey chapter of walking dead (09-18), blur that cannot be switched off (09-21), a whole-game no-death award (09-22).
+Players of Bramble point the same way: six negative reviews name the satanic and occult scenes (N169, N204, N250, N300, N394, N425; 09-15), N300 only as a warning, and N204 stopped playing because of them. So the replacements for the mixing and for the mother take away a reason to turn away (my judgement).
+
+**Dropped for quality and taste:** stabbing a beaten enemy as long as one presses (05; one hard decision with two real results instead), endless crying (09-19), a chapter menu that wipes progress and a single save that a crash can destroy (09-11), a whole grey chapter of walking dead (09-18), blur without a switch in the menu (09-21), a whole-game no-death award (09-22).
 
 ## Improvements
 
@@ -87,10 +89,10 @@ Answers 09-12 and 09-5. Thirty to ninety seconds off the path: a living scene, a
 Answers 09-10. Either the children get eyes and mouths that can fear and smile, or they are made openly as carved wooden puppets or cut paper, so that stiffness is charm. Decide before the first model is built.
 
 ### 17. Light, blur and grain in the player's hand
-Answers 09-21 and 09-4. Brightness, depth blur, grain and shake can be changed at any moment from the pause menu; the hero's pale outline appears whenever anything covers him; wide screens are filled.
+Answers 09-21 and 09-4. Brightness, depth blur, motion blur, grain and shake can be changed at any moment from the pause menu; the hero's pale outline appears whenever anything covers him; wide screens are filled, because every set is built further than the edge of the normal picture.
 
 ### 18. Progress cannot be lost
-Answers 09-11. Three save places, a visible saving mark, chapter choice that always opens a copy, a "last five checkpoints" list. On PC and Deck every film scene is either drawn by the engine or tested on each system before release.
+Answers 09-11. Three save places, a visible saving mark, chapter choice that always opens a copy, a "last five checkpoints" list. The old save is kept until the new one is complete and tested, so a crash can cost one scene at most. If an event does not start, the game itself offers to load the last checkpoint. On PC and Deck every film scene is either drawn by the engine or tested on each system before release.
 
 ### 19. Built for the weakest device first
 Answers 09-17. A frame cap on by default, a tested preset per handheld, water and grass in cheaper forms. No "Verified" badge without a full play-through on the device.
@@ -99,7 +101,7 @@ Answers 09-17. A frame cap on by default, a tested preset per handheld, water an
 Answers 09-19. A lost child calls for a few seconds, then only on a button; an own volume slider for voices of small figures; a sign at the edge of the picture for every important sound (also for players who cannot hear).
 
 ### 21. Dread without harm to babies, and a mild picture setting
-Answers 09-15. Loss, shadows and blood traces stay; no child dies on screen. A switch softens death scenes and gore. The store page says plainly what is shown.
+Answers 09-15. Loss, shadows and blood traces stay; no child dies on screen, and no rite is shown. A switch softens death scenes and gore. The store page says plainly what is shown.
 
 ### 22. A price that fits, and a second look that is worth it
 Answers 09-5 and 09-22. Five to six dense hours at about 15 dollars. After the end: the second night (fresh idea 2) and mastery awards per chapter.

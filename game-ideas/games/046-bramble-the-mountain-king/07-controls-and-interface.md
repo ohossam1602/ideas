@@ -6,7 +6,7 @@ Sources: Pure Nintendo (Switch, 1 May 2023), PCGamingWiki, Magic Game World (def
 
 | Action | PC, keyboard and mouse | Pad (Xbox names) | Switch |
 |---|---|---|---|
-| Move | WASD | Left stick; the direction cross works, too (P1067) | Left stick |
+| Move | WASD | Left stick; the direction cross works, too, and one player finds that the boy walks faster with it than with the stick (P1067, translated, Russian) | Left stick |
 | Run | Hold Left Shift | Hold right shoulder button (guess, after Switch) | Hold R ("Right to run") |
 | Jump | Space | not found, probably A | not found |
 | Crouch | Left Ctrl | Left shoulder button (guess, after Switch) | L ("Left to crouch") |
@@ -65,12 +65,12 @@ There is no life bar, no map, no list of tasks, no arrow, no hint button, no bag
 | Brightness (gamma) | Yes, asked at the start; players advise to set it higher (P382). Reports differ on later changes: SVG had to change it often while playing, N412 writes the same about brightness and contrast (translated), but three could not get back to the setting after the start (N227, N370, N383). Where the setting hides stands in no source |
 | Colour blindness | Three filters (for red, green and blue weakness) with a slider for strength |
 | Picture quality | Several steps; frame limit 30 to 240; edge smoothing TAA |
-| Switch off blur, grain | No (N38, P1066) |
-| Very wide screen | No, black bars (037-ultrawide-screen-with-black-bars.jpg) |
+| Switch off depth blur, motion blur, grain | Not in the menu (N38, P60, P1066). On PC by hand: P60 passes on lines for the file Engine.ini (under AppData/Local/Bramble_TMK/Saved/Config/WindowsNoEditor) that take away all three, and wishes them as options in the game; N38 says that most of the depth blur can be taken off there |
+| Very wide screen | Not in the menu: black bars (037-ultrawide-screen-with-black-bars.jpg). On PC with outside help: PCGamingWiki names the Universal Unreal Unlocker against the bars, a line for Engine.ini that changes the angle of view, and "Lyall's fix"; N206 finds that the fix looks odd. The makers' reason, as P350 passes it on: one could see past the edge of the sets; P350 says that this does not happen |
 | Skip film scenes | Yes (P132, translated, Japanese; the patch of 21 June 2023 repairs a fault that came "if you skipped the belltower cinematic") |
 | Key change | Partly: moving and acting can be changed, turning objects and pages stay on WASD (P241); some mouse buttons can be chosen but do not react (N393) |
 | Turn the up-down axis | For aiming and looking only |
-| Vibration | Yes, praised (P700); PlayStation 5 with special triggers and pad speaker, on PC only by cable |
+| Vibration | Yes, praised (P700); PlayStation 5 with special triggers and pad speaker, on PC only by cable; there triggers and vibration may fail until Steam's own pad settings are switched off (P543, translated, Ukrainian) |
 
 **The main menu** is hard to read: it is not clear which line is chosen, "BAD font choices and shading" (N142). At release the menu took button presses while it was still fading in, and "new game" was chosen first; the patch of 10 May 2023 repaired this, because players lost their progress that way.
 
@@ -82,7 +82,8 @@ There is no life bar, no map, no list of tasks, no arrow, no hint button, no bag
 - No sign tells when it was saved (P523).
 - The pause menu can load the last checkpoint (the line stays untranslated in the Russian version, P756). That counts as a death for the achievement "Survivor".
 - **Danger:** "Select chapter" starts that chapter and throws away the running place (N142, N210).
-- At release some saves fell back to chapter 2; repaired on 10 May 2023. Single later reports remain (N10, P460).
+- **Lost saves, old fault:** in the first weeks the save fell back to chapter 2, Nearby Forest (N10, 3 May 2023), or was gone at the next start (P55, 5 May 2023; P70, 18 May 2023). The patch of 10 May 2023 repaired the fall-back.
+- **Lost saves, never repaired:** a crash or a broken script wipes or ruins the only save (N230, 27 December 2024; P460, 5 January 2025; N247, 23 January 2025; N328, 14 December 2025). Steam shows no patch after 21 June 2023. Details in 09, Bugs named.
 - Steam stores the save online. Hunters of the no-death achievement switch that off and copy the file by hand (P1080).
 
 ## How the player is taught
@@ -111,7 +112,7 @@ P91 (89 votes) is typical: "Maybe if they add a casual setting for older gamers 
 | Device | Facts |
 |---|---|
 | PC | Needs little; default settings heat some cards (P241) |
-| Steam Deck | "Verified", but 15 to 60 frames (N187, N252, P601, P861). The film scene on the tower (the patch notes call it the lighthouse) at the end of the plague village stays black for some and blocks the game; the patch of 10 May 2023 was meant to skip it, yet reports go on until December 2026 (09, Bugs named). Ways out named by players: another Proton version (GE-Proton helped P861, several other versions did not help N386), playing that scene on a PC (P640, N420), another player's save file (P841) |
+| Steam Deck | "Verified", but 15 to 60 frames (N187, N252, P601, P861). The film scene on the tower (the patch notes call it the lighthouse) at the end of the plague village stays black for some and blocks the game; the patch of 10 May 2023 was meant to skip it, yet reports go on until December 2026 (09, Bugs named). Ways out named by players: another Proton version (GE-Proton helped P861, and P936 finished the game on Linux with it and says that it runs smoothly, June 2026, translated, Portuguese; several other versions did not help N386), playing that scene on a PC (P640, N420), another player's save file (P841) |
 | PlayStation 5 | Best equipped: pad speaker, triggers |
 | Xbox | One report of sound behind the picture (Indie Games Devel) |
 | Switch | Weak picture and pace; holding ZL for the light while balancing is tiring (Pure Nintendo) |
@@ -125,7 +126,7 @@ P91 (89 votes) is typical: "Maybe if they add a casual setting for older gamers 
 5. Light on a held button while climbing and balancing.
 6. Chapter choice that wipes the place in the story.
 7. Keys that cannot be changed.
-8. Blur, grain and darkness that cannot be switched off.
+8. Depth blur, motion blur and grain without a switch in the menu, and scenes that stay too dark.
 
 ## For our game
 
@@ -134,4 +135,4 @@ P91 (89 votes) is typical: "Maybe if they add a casual setting for older gamers 
 3. Every sign has three clear forms: a full ring for tap, a ring that fills for hold, a beating ring for fast presses. A setting turns all of them into "hold".
 4. Light on or off by one press; hold only for aiming.
 5. Touch screens: walk with the left thumb anywhere on the left half, tap an object to use it, draw a line to throw. Nothing in this game needs more than that (guess).
-6. Three save places, and the chapter choice always opens a copy.
+6. Three save places, and the chapter choice always opens a copy. The last good save stays until the new one is complete, so a crash costs minutes, not the whole game.

@@ -153,7 +153,7 @@
 
 ## Good will towards the makers
 
-Several players praise the studio itself. The most helpful review of all (140 votes, P55) tells how a developer added the player on Steam at six in the morning and repaired a lost save by hand. People also like that the game has no shop and runs on old computers (P26). **Lesson:** one personal answer in the first weeks is worth more than an advertisement.
+Several players praise the studio itself. The most helpful review of all (140 votes, P55) tells how a developer added the player on Steam at six in the morning and repaired a lost save by hand. A second player whose save was gone after a restart got a new one at once and could go on (P70, 18 May 2023, translated, German). People also like that the game has no shop and runs on old computers (P26). **Lesson:** one personal answer in the first weeks is worth more than an advertisement.
 
 ## What the press praised
 

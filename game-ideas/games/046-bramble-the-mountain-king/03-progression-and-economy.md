@@ -74,7 +74,7 @@ There is no grind at all. Nothing has to be repeated to become stronger. Players
 
 ## Replaying
 
-- After the end every chapter can be chosen. There is only one automatic save.
+- After the end every chapter can be chosen. There is only one automatic save, and a crash can wipe it (see the table of unfair things below).
 - **Trap:** who chooses a chapter while a story is running loses the running progress (N142, N210). The menu does not warn clearly.
 - One ending. Choices do not matter. About 8% of the negative reviews complain that there is no reason to come back; a few happy ones played it twice (P391) or go for the no-death run.
 
@@ -95,15 +95,15 @@ There is no grind at all. Nothing has to be repeated to become stronger. Players
 
 **Estimates of the result:** 93,000 sold on Steam and 1.5 million USD (steamdata.ai) or 200,000 to 500,000 owners (SteamSpy), both 2026-12-25, both only estimates and far apart. The owner wrote "well above our internal targets" (report of 16 Aug 2023).
 
-**After the release:** two announced patches (10 May and 21 June 2023), then only sales and prizes in the news. The black screen on Steam Deck after the tower, which the first patch was meant to skip, is still reported from 2024 to December 2026 (N219, N386, N420; see 09, Bugs named).
+**After the release:** two announced patches (10 May and 21 June 2023), then only sales and prizes in the news. The black screen on Steam Deck after the tower, which the first patch was meant to skip, is still reported from 2024 to December 2026 (N219, N386, N420; see 09, Bugs named). Crashes and broken scripts that wipe or ruin the only save are reported from December 2024 to December 2025 and were never repaired.
 
 ## What players find fair
 
-- Everything is in the base game, no second payment (own observation; nobody complains about paid extras).
+- Everything is in the base game, no second payment (own observation; nobody complains about paid extras). Steam adds five trading cards with badges, emoticons and profile backgrounds (Steam news, 4 May 2023).
 - The price in a sale. Many reviews say "buy it on sale".
 - Buy once, play on PlayStation 4 and 5; Xbox and PC version belong together (PCGamingWiki: Play Anywhere).
 - A free demo with a whole monster.
-- The makers answered: one developer repaired a lost save for a player in person at six in the morning (P55; the most helpful review of all, 140 votes).
+- The makers answered: one developer repaired a lost save for a player in person at six in the morning (P55, 5 May 2023; the most helpful review of all, 140 votes), another got a new save file at once (P70, 18 May 2023, translated, German).
 
 ## What players find unfair
 
@@ -111,7 +111,7 @@ There is no grind at all. Nothing has to be repeated to become stronger. Players
 |---|---|---|
 | Too expensive for the length | 64 of 425 negative (15%); 24 of 1,097 positive name the price, 35 the shortness | "I felt this game is not worth the price, 30$ for 4 hours." (N2) |
 | Nothing to do after the end | 34 of 425 negative (linear, no replay) | "basically no replayability" (P913) |
-| Lost progress by a bug or by the chapter menu | about 34 of 425 name bugs | N10: back to chapter 2 |
+| Lost progress by a bug or by the chapter menu | about 34 of 425 name bugs | First weeks: back to chapter 2 (N10, 3 May 2023) or save gone (P55, 5 May 2023; P70, 18 May 2023); the fall-back was repaired on 10 May 2023. Later, never repaired: a crash or a broken script wipes or ruins the only save (N230, 27 December 2024; P460, 5 January 2025; N247, 23 January 2025; N328, 14 December 2025): "it crashed almost two hours in and deleted all my save data" (N328). Chapter menu: N142, N210 |
 | No reward for searching | single voices | P81 |
 | Survivor counts reloading a checkpoint as a death | 19 positive reviews curse this achievement | "the bane of my existence" (P285) |
 
@@ -124,4 +124,4 @@ Hours show the same: half of the negative reviews were written with less than 4.
 3. If the moves are complete after 15 minutes, every later place needs one new thing to do with them.
 4. Things to find must give something: a scene, a tale, a new tool for the lamp.
 5. A demo with one complete creature sells better than the first ten minutes (guess, from the case described above).
-6. Never let a menu wipe progress.
+6. Never let a menu or a crash wipe progress.

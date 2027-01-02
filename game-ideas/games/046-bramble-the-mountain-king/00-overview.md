@@ -101,7 +101,7 @@ Both are estimates; Game Pass, PlayStation Plus and Switch are not in them.
 | 11 June 2022 | Merge Games named as publisher, new trailer |
 | 31 Oct 2022 | Demo "Näcken's Pond" on Steam, later also PlayStation 5 (8 Dec) |
 | 27 Apr 2023 | Release |
-| 10 May 2023 | First patch: lost saves; the film on the lighthouse that stays black on Steam Deck and some PCs is to be skipped (players still report it until December 2026, see 09); path in the swamp easier to see |
+| 10 May 2023 | First patch: saves that fell back to chapter 2 (crashes that wipe the only save are reported until December 2025, see 09); the film on the lighthouse that stays black on Steam Deck and some PCs is to be skipped (players still report it until December 2026, see 09); path in the swamp easier to see |
 | 21 June 2023 | Second and last patch announced on Steam: about 20 repairs |
 | 27 June 2023 | Xbox Game Pass |
 | 16 June 2024 | Leaves Xbox Game Pass |

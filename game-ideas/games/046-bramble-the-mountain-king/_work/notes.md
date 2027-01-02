@@ -172,7 +172,15 @@ c112: collected signs (diamond, square) hand-drawn top left; labels on bottles: 
 - The checker was wrong in one small row: that the hymn is sung in Sweden AND Finland at the end of the school year stands in the Steam news of 24 April 2023.
 - Helper scripts of this repair: _work/tmp/edit046.py, fix_a.py to fix_k.py, ctx046.py, stop046.py, long_quotes.py.
 
+## SECOND REPAIR, 2 January 2027 (from checks/046-2.md)
+- All 4 gaps, the 14 rows and the small things mended; the list stands in the report under "Repaired".
+- Lost saves are two faults: old one (N10 3 May 2023, P55 5 May 2023, P70 18 May 2023; fall-back repaired 10 May 2023) and one never repaired (N230 27 Dec 2024, P460 5 Jan 2025, N247 23 Jan 2025, N328 14 Dec 2025). Same words and dates in 03, 07 and 09 (and short in 00 and 11).
+- Found beyond the report: N216, P555, N305, N35, P125 (events that need the checkpoint loaded again), N65 and N282 (boy stuck), P949 (close view cannot be left), N250 and N300 (occult scenes), P84 (blur).
+- Helper scripts: _work/tmp/second_repair.py, second_tune.py, second_fix2.py, second_notes.py.
+
 ## Problems and blockers
 - No website could be opened in this repair (the computer refuses all of them), so nothing new was fetched. Two web searches gave titles and addresses only.
 - Not provable with the saved material: when and where the music was written (VGMdb album page 129209 seen only as a search result), the scene of the second hymn, US prices of the art book, soundtrack and Deluxe bundle (saved pages show a cheaper price region), names and number of chapters 7 to 9 (PowerPyx 17 chapters, P756 one fewer), tales in storybooks 5 and 6, pictures of menus, pad buttons for jump and action, the five "Easter eggs" of the makers' video.
 - Chapter lengths stay guesses; they are now one consistent guess in 00, 01, 02 and 03.
+- Second repair: the makers' reason against wide screens stands only in one player's words (P350); no statement by the makers themselves is saved. The spot of N413 (vines at the gate) could not be fixed with the walkthrough. P70 does not say when its save was lost (before or after the patch of 10 May 2023). That kulning is a herding call is general knowledge and marked so in 06.
+- Checker's report, small slips: P157 does not say that loading helps (only P845 does); P350 itself doubts the makers' reason; N300 and N250 belong to the occult voices, too; P1066 was written in English, so "translated" in 04 was wrong.
