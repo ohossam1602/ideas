@@ -18,8 +18,8 @@ All facts were read on 2026-12-25 unless another date stands beside them. Full a
 | Engine | Unreal Engine 4 (4.24 in the first version, 4.26 in the Enhanced Edition), sound with Wwise | PCGamingWiki; Wikipedia (Unreal Engine 4) |
 | Genre | Horror puzzle-platformer: climbing, hiding, running away, small physical puzzles, a little fighting. One player calls the kind of game a "cinematic platformer" | Wikipedia; Steam review |
 | Camera | Fixed side view into rooms that are cut open like a doll's house, with real depth: one can walk towards and away from the camera | Own look at 100 pictures; Unreal Engine interview |
-| Players | One. No co-op, although a second child is always there. Steam carries the tags "Multiplayer" and "Co-op", which misleads buyers | Steam; player reviews |
-| Price | 29.99 USD, on sale for 9.89 USD (minus 67 %) on the day of reading; Deluxe Edition 39.99 USD. The deepest sale named by players was 90 % off in June and July 2025 | Steam; player reviews |
+| Players | One. No co-op, although a second child is always there. Steam's own list of features says "Single-player", but the tags that users gave include "Multiplayer" and "Co-op", which misled at least two buyers (N493, N980) | Steam; player reviews |
+| Price | 29.99 USD, on sale for 9.89 USD (minus 67 %) on the day of reading; Deluxe Edition 39.99 USD; the add-on only inside the "Digital Content Bundle", 9.99 USD (4.99 on that day). The deepest sale named by players was 90 % off in June and July 2025 (P732) | Steam; player reviews |
 | Age rating | USA: ESRB Teen (Blood, Violence). Europe: PEGI 16 (Violence). Germany: USK 16 | esrb.org; Nintendo UK; Bandai Namco |
 | Length | 5 to 6 hours for a first run without a guide, under 3 hours for a second run. Slow players report 8 to 9 hours | Cultured Vultures; gamepressure; Nintendo World Report; TechRadar |
 | Amount of content | 5 chapters, 18 secret "Glitching Remains", 12 hats (paper bag included), 35 achievements, 1 paid add-on of about 5 minutes | gamepressure; Cultured Vultures; Steam |
@@ -37,7 +37,7 @@ All facts were read on 2026-12-25 unless another date stands beside them. Full a
 | Copies of this game alone since 2021 | not found (looked in Wikipedia, Bandai Namco news, Steam news) | |
 | Steam reviews | 55,410 positive and 4,219 negative = 93 % positive | Steam, 2026-12-25 |
 | Most players on Steam at one time | 10,484 in June 2025 (90 % sale); the launch month reached 5,368 | steamcharts.com |
-| Players on Steam now | 228 on average over the last 30 days, best day 598 | steamcharts.com |
+| Players on Steam now | 228 on average over the last 30 days; the most at one time in those 30 days was 598 | steamcharts.com |
 
 Two things stand out. First, the highest peak (10,484) and the highest monthly average (2,761 in July 2025, against 2,616 in the launch month February 2021) came with deep sales four years later, not at launch (steamcharts.com). Second, the share of good Steam reviews fell slowly: 95 % in 2021, 92 to 93 % from 2022 to 2024, 90 % in 2025, 89 % in 2026 (summed from Steam's monthly review history). A guess at the cause: later buyers came through discounts and were a wider crowd with other hopes, and faults that were never repaired add to it (`09-what-players-disliked.md`, "Updates").
 

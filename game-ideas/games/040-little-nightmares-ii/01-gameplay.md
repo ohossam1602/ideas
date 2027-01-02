@@ -11,17 +11,17 @@ The player moves one small boy, Mono, mostly from left to right through a chain 
 | Walk | Slow and quiet | On a keyboard only 8 directions |
 | Run | Fast and loud. Needed for all long jumps and all chases | The button must be held |
 | Crouch | Quiet, lower outline, fits under tables and beds; in deep water the hero dives | Must be held; standing up again takes a moment |
-| Slide | Run, then crouch: slides under low gaps | As far as I found, not explained on screen; one player writes that he was never taught it |
+| Slide | Run, then crouch: slides under low gaps | As far as I found, not explained on screen; one player writes of never having been taught it (N580) |
 | Jump | Over gaps, onto edges | Distance depends on the run-up |
 | Grab | Hold edges, handles, ropes, objects, a lever, or the girl's hand | Must be held the whole time; letting go = falling |
 | Carry and throw | Small things (shoe, can, toy, soap, brain, fuse) | One thing at a time; keys go into the pocket by themselves |
 | Drag and swing | Axe, hammer, mallet, ladle, pipe | Slow, both hands, hero cannot climb with it |
 | Push, pull, turn | Crates, drawers, beds, televisions, wheels, cranks | Some things need two children |
 | Call | "Hey!"; the girl comes or answers; also lures one enemy | |
-| Light | Torch from chapter 3, aimed with the second stick; breaks in chapter 4 | |
+| Light | Torch from chapter 3, aimed with the second stick; breaks in chapter 4 | Takes the hand that could hold Six: torch and hand-holding do not go together (P593) |
 | Remote control | Switches televisions on and off from a distance in chapter 4 | |
 
-**What the player decides.** Almost every decision is about *when* and *where to stand*, not about *what to build or choose*: go now or wait, near edge or far edge, throw left or right, light on this puppet or that one. There is normally one right solution. Some players count it as a weakness that there is only one way through.
+**What the player decides.** Almost every decision is about *when* and *where to stand*, not about *what to build or choose*: go now or wait, near edge or far edge, throw left or right, light on this puppet or that one. There is normally one right solution. Some players count it as a weakness that there is only one way through (for example N280, N386, N989).
 
 ## 2. Goal, winning, losing
 
@@ -44,7 +44,7 @@ The player moves one small boy, Mono, mostly from left to right through a chain 
 
 **Physics.** Objects have weight and swing: hanging bags, ropes with counterweights, televisions that pull a rope up when pushed over an edge (`031-tv-as-counterweight.jpg`), floors that break after several jumps, wooden boards that tip. Physics is mostly staged (guess from the two guides, which describe the same falls at the same places): a board breaks at the same moment in every try. Small loose things (cans, books, toys) really roll and make noise.
 
-**Rules that players found unsteady.** The hero can jump further in places where the scene wants it; a gap that looks possible is blocked by an invisible wall because the designers want another route; the depth of a deadly fall is not always the same (two reviews of 2023).
+**Rules that players found unsteady.** The hero can jump further in places where the scene wants it; a gap that looks possible is blocked by an invisible wall because the designers want another route; the depth of a deadly fall is not always the same (longer jumps: P303, N470, N499; invisible wall: P303, N499; falls: N336, N470).
 
 ## 4. The companion
 
@@ -61,9 +61,9 @@ Six, the girl, is moved by the computer from the first cellar to the bridge at t
 
 **Rules.** She cannot be killed by the Hunter and does not give the player away. Calling brings her to the hero. Holding the grab button near her makes both walk hand in hand; this does not slow the hero down (gamepressure), and the pair can run like that. There is no need to hold hands anywhere, which is probably why players feel it as their own choice.
 
-**Why it matters.** The game trains one reflex: jump, reach out, she catches. This works several times, from the broken bridge in chapter 1 to the roofs of chapter 4. In the last scene the same button and the same gesture lead to the opposite result. One player wrote: "the game conditions you to trust Six to catch you every time you jump a large gap. It's vile."
+**Why it matters.** The game trains one reflex: jump, reach out, she catches. This works several times, from the broken bridge in chapter 1 to the roofs of chapter 4. In the last scene the same button and the same gesture lead to the opposite result. One player wrote: "the game conditions you to trust Six to catch you every time you jump a large gap. It's vile." (P571)
 
-**Weak points.** She sometimes stands in a narrow way during a chase, answered the call at the wrong moment and failed to catch before the patch of March 2021, and the grab button can take her hand when the player wanted the leg up. Some buyers expected that a second person could play her, because the shop tags say "Co-op" (two reviews in my sample).
+**Weak points.** She sometimes stands in a narrow way during a chase (N117, N492), answered the call at the wrong moment and failed to catch before the patch of March 2021 (Steam news), and the grab button can take her hand when the player wanted the leg up (N527). Two buyers expected that a second person could play her, because the shop tags say "Co-op" (N493, N980).
 
 ## 5. Tools, one after the other
 
@@ -85,7 +85,7 @@ Six, the girl, is moved by the computer from the first cellar to the bridge at t
 | 5 | Sound as a compass | The right door plays the music box | Not taught; the wrong door leads back to the start |
 | 5 | The call | Draw the giant Six away from her box | Known from the whole game, now used against her |
 
-Good order: each tool belongs to one chapter, so the hands learn something new about every hour. Weak side: ideas are dropped before they are used up. One review says so of the remote control ("basically a worse portal gun").
+Good order: each tool belongs to one chapter, so the hands learn something new about every hour. Weak side: ideas are dropped before they are used up. One review says so of the remote control ("basically a worse portal gun", N747).
 
 ## 6. What enemies notice and how they behave
 
@@ -97,10 +97,10 @@ Every large enemy is a machine with three parts: a **routine** (searching, writi
 | **Teacher** (ch. 2) | Falling things, running feet, a child outside the shadow; she turns round from the blackboard without warning | Writes, fills cupboards, plays the piano | The neck grows and searches the room, even through doors and air shafts; the pupils attack as well | Move while she writes or plays, stop when it is quiet; hide in a carton or behind jars; on book towers climb round to the far side |
 | **Bullies** (ch. 2) | Any child nearby | Squabble over food, hide in lockers, play with a frog; one, tied on a rope, draws eyes | Run up, wait half a second, leap; can pretend to leap; often come in twos | One hit on the head breaks them; lead them into traps; wear one of their heads and they ignore you |
 | **Living Hand** (ch. 3) | Sound and movement in the workshop | Runs on fingers, climbs, drums on the floor | Draws back, then jumps; lies dazed for a moment when it misses | Jump over tables and crates; hit it after a missed jump, two or three hits; the torch does nothing |
-| **Patients** (ch. 3) | They are always "on" | Stand, sit in wheelchairs, wait behind doors | Walk jerkily towards the hero **only in the dark** | Keep light on them, walk backwards or in a circle; with several, swing the beam from one to the next |
+| **Patients** (ch. 3) | Nothing that the child does: only light and dark count. While light lies on one it is frozen; as soon as it leaves, it comes straight at him | Stand, sit in wheelchairs, wait behind doors | Walk jerkily towards the hero **only in the dark** | Keep light on them, walk backwards or in a circle; with several, swing the beam from one to the next |
 | **Doctor** (ch. 3) | A child out in the open; noises | Crawls over the ceiling, lifts beds and shelves to look under them, runs to a patient whose machine stops | Comes over the ceiling faster than he looks and grabs the child | Wait until he has left the bed row; hide under beds, but not under the one he will lift; lure him away with the machine; trap him in the furnace |
 | **Viewers** (ch. 4) | Only one thing: whether a screen is on | Stand in front of televisions, also in the bath; walk off roofs | If their screen goes dark they rush to the next lit one, or at the child who stands in the way; touch = death | Switch screens so that they go where you want: into another room, into a hole, into water under current |
-| **Thin Man** (ch. 4) | Everything | Walks slowly, disappears and appears; the picture trembles near him | Reaches out; time seems to slow down | Hide under a bed or floor boards; run, use the train; in the last meeting push the signal back at him |
+| **Thin Man** (ch. 4) | Sight: he looks through the gaps in the floor (Cultured Vultures). In each scene he already knows roughly where the child is and comes for it. Whether he hears steps or the call: not found (looked in both guides and the reviews) | Walks slowly, disappears and appears; the picture trembles near him | Reaches out; time seems to slow down | Hide under a bed or floor boards; run, use the train; in the last meeting push the signal back at him |
 | **Giant Six** (ch. 5) | The call; blows against her music box | Sits with the box, peaceful until it is hit | Hunts with long arms, also through the magic doors | Hide under a table; call from one side, strike from the other; four rounds |
 | **Flesh with eyes** (ch. 5) | None, it simply follows | Fills the corridors | Catches whoever stops | Run to the right, no choices |
 
@@ -126,9 +126,9 @@ Nearly all puzzles are built from nine forms. Few need more than two rooms.
 
 ## 8. Tuning the television and the duel
 
-Three times Mono walks up to a flickering screen and puts his hands on it. The player leans the stick slowly in all directions; when the picture turns whiter and the controller shakes more, the direction is right. After two pictures he is inside, walks down a long corridor towards a door with an eye, and Six pulls him out. The third time the door opens and the Thin Man comes through.
+Three times Mono walks up to a flickering screen and puts his hands on it. The player leans the stick slowly in all directions; where the picture turns whiter, the direction is right (Cultured Vultures, chapters 2 and 4; for the one in the hospital the same guide says only: the direction "that you get the most feedback from", without saying what kind). Whether the pad shakes with it: not found (none of the 13 reviews that name the shake ties it to the televisions). After two pictures he is inside, walks down a long corridor towards a door with an eye, and Six pulls him out. The third time the door opens and the Thin Man comes through.
 
-The duel in the rainy street uses the same gesture: lean the stick to where the Thin Man is brightest, hold until he is thrown back, and do it again until he falls apart. No button is shown. It is the clearest example in the game of teaching early and using late, and at the same time a place where players who missed the lesson stand without a hint. One long Chinese review finds it too simple for a final meeting.
+The duel in the rainy street uses the same gesture: lean the stick to where the Thin Man is brightest, hold until he is thrown back, and do it again until he falls apart; his outstretched hand also points the way (Cultured Vultures). No button is shown, and at least three negative reviews stood there without an idea what to press (N17, N264, N975). It is the clearest example in the game of teaching early and using late, and at the same time a place where players who missed the lesson stand without a hint. One long Chinese review finds it too simple for a final meeting (P347); another player calls it the best moment of the game, because the hero can at last stand up to him (P454).
 
 ## 9. Chases
 
@@ -139,7 +139,7 @@ There are 14 chases (table in `02-content.md`). Nearly all have the same bones:
 3. A row of obstacles: jump, slide, climb, slam, turn. In several chases Six runs ahead and shows the way.
 4. A last gap or hatch that closes the door behind the player.
 
-**Effect.** The first try is a thrill; about 6 % of the positive reviews name the chases as a high point (`08-what-players-liked.md`, point 11). After the third or fourth try the fear is gone. Players report very different numbers. One content player needed one or two tries for most chases and puzzles; many who vote no write of ten, twenty or fifty and more.
+**Effect.** The first try is a thrill; about 6 % of the positive reviews name the chases as a high point (`08-what-players-liked.md`, point 11). After the third or fourth try the fear is gone. Players report very different numbers. One content player needed one or two tries for most chases and puzzles (P908); about 40 of the 998 negative reviews write of ten, twenty, fifty and more tries at one place (for example N16, N41, N355, N434).
 
 **Why they fail.** Depth (hero runs against a door frame), running and crouching and grabbing on one hand, no second chance after a slip, no early warning which object can be used.
 
@@ -149,7 +149,7 @@ Fighting is new in this part of the series. The makers wanted heavy weapons so t
 
 - Pick up with grab, keep holding; the head of the tool drags behind and scrapes over the floor.
 - The attack button lifts it and lets it fall: a slow move of about one second, no aiming help worth the name.
-- The enemy gives a sign before it leaps. The player must strike *before* the leap ends. One player measured the window at "~.4 seconds" (his estimate).
+- The enemy gives a sign before it leaps. The player must strike *before* the leap ends. One player puts the window at "~.4 seconds" (N95, an estimate). Hitting from behind, before the foe has seen the child, is the safe way (gamepressure).
 - A miss is nearly always death.
 
 Places: two Bullies near the lockers (one of them falls into a trap), four in the kitchen, about six in and behind the hammer corridor (one under a trap), two in the washroom, one with the frog, one in the room with the mallet; in the hospital one Hand in the workshop and two in the cellar. All other enemies cannot be beaten with a weapon.
@@ -180,13 +180,13 @@ What is strong here: eight verbs in fifteen minutes (run, jump, grab, crouch, sw
 
 ## 12. How the game teaches
 
-- **Light** marks the next useful thing: the makers light a scene by what is important to see (Unreal Engine interview). One player writes that where light does not help, sounds do.
-- **White eyes** drawn with chalk point to places that matter.
+- **Light** marks the next useful thing: the makers light a scene by what is important to see (Unreal Engine interview). One player writes that where light does not help, sounds do (P149).
+- **White eyes** drawn with chalk point to places that matter; one Chinese review names them, together with Six's body language, as the quiet guide through the whole game (P705).
 - **Six** looks, points, stands ready.
 - **Safe copy first:** a small gap before a deadly one, one Patient before five.
 - **One new thing per room,** and rooms close behind the player so that he does not search in the wrong place.
 
-**Where teaching fails:** sliding, aiming the torch (on PC the arrow keys or the held right mouse button), the duel with the Thin Man, the melody doors. In dark rooms players miss that a board or a crate can be moved. About 4 % of the negative reviews are about weak guidance (`09-what-players-disliked.md`, point 10).
+**Where teaching fails:** sliding, aiming the torch (on PC the arrow keys or the held right mouse button; the hint names only on and off, N315, and by one account a hint on the direction comes after the first death, N207), the duel with the Thin Man, the melody doors. In dark rooms players miss that a board or a crate can be moved. About 4 % of the negative reviews are about weak guidance (`09-what-players-disliked.md`, point 10).
 
 **"Die to learn".** Swinging lamps, floor boards that shoot up and lockers that fall kill the player the first time without any sign he could know (GamesRadar+ describes a second bucket that waits exactly where you dodge the first). 22 % of the negative reviews name this.
 
@@ -225,11 +225,11 @@ What is strong here: eight verbs in fifteen minutes (run, jump, grab, crouch, sw
 | Ch. 5, door maze | Only by ear |
 | Ch. 5, giant Six, third round | Doors that lead to each other, she reaches through them |
 
-Between the peaks the game is easy and slow. Players who like it call the tasks "challenging but never unfair" (62 votes); players who leave name the hospital most often as the place where they stopped.
+Between the peaks the game is easy and slow. Players who like it call the tasks "challenging but never unfair" (P35, 62 votes); players who leave name the hospital most often as the place where they stopped.
 
 ## 15. Playing with others
 
-There is no mode for two people, neither at one screen nor online. The idea was looked at before production and dropped for the story (Wikipedia; GamingBolt). Players make their own version: taking turns at the pad, or, in one report, two friends sharing keyboard and mouse to get through the torch part.
+There is no mode for two people, neither at one screen nor online. The idea was looked at before production and dropped for the story (Wikipedia; GamingBolt). Players make their own version: taking turns at the pad, or, in one report, two friends sharing keyboard and mouse to get through the torch part (N919).
 
 ## 16. Not for ours
 

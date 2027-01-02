@@ -1,0 +1,36 @@
+A='00-overview.md'; C='03-progression-and-economy.md'; D='04-art-and-look.md'; G='01-gameplay.md'
+E=[
+(G,'about 30 of the 998 negative reviews write of ten,','about 40 of the 998 negative reviews write of ten,'),
+# 00
+(A,'Steam carries the tags "Multiplayer" and "Co-op", which misleads buyers | Steam; player reviews |','Steam\'s own list of features says "Single-player", but the tags that users gave include "Multiplayer" and "Co-op", which misled at least two buyers (N493, N980) | Steam; player reviews |'),
+(A,'Deluxe Edition 39.99 USD. The deepest sale named by players was 90 % off in June and July 2025 | Steam; player reviews |','Deluxe Edition 39.99 USD; the add-on only inside the "Digital Content Bundle", 9.99 USD (4.99 on that day). The deepest sale named by players was 90 % off in June and July 2025 (P732) | Steam; player reviews |'),
+(A,'228 on average over the last 30 days, best day 598 |','228 on average over the last 30 days; the most at one time in those 30 days was 598 |'),
+# 03
+(C,'(player review) |','(P149) |'),
+(C,'One player asks for hats with small effects, like the porcelain head that disguises him among the Bullies.','One player asks for hats with small effects, like the porcelain head that serves as a disguise among the Bullies (P208).'),
+(C,'second run a curse and "don\'t come near me" (translated from Chinese).','second run a curse and "don\'t come near me" (P353, translated from Chinese).'),
+(C,'but at least eight negative reviews report a counter that stayed too low, an achievement that did not come, or a saved game that jumped back after choosing an old chapter.','but at least eight negative reviews report a counter that stayed too low or an achievement that did not come (N612, N655, N795, N816), or a saved game that jumped back or was gone after choosing an old chapter (N180, N439, N473, N924).'),
+(C,'| Pre-order | - | Mokujin tree-stump mask |','| Digital Content Bundle (the add-on for owners of the plain game, Steam) | 9.99 USD; 4.99 USD on sale on the day of reading | add-on with the Nome\'s hat, soundtrack, 56-page digital art book, wallpapers, avatars; 69 % of its 357 Steam reviews are good |\n| Pre-order | - | Mokujin tree-stump mask |'),
+(C,'(gamepressure; Bandai Namco; Twisted Voxel.)','(gamepressure; Bandai Namco; Twisted Voxel; Steam page of the bundle, 2026-12-25. No offer of the add-on by itself was found. Prices that players name for it: about 10 dollars, N34, 2021; 9.99 euros, N148, 2021; 78 yuan, N392, 2023.)'),
+(C,'some earlier buyers were angry: one had paid 38 yuan a month before.','some earlier buyers were angry: one had paid 38 yuan a month before (P732, 316 votes).'),
+(C,'A widely read review sums the game up as short and best played once, for everybody and for weak PCs.','A widely read review sums the game up as short and best played once, for everybody and for weak PCs (P537, 125 votes).'),
+(C,'- The add-on: about five minutes, its hat costs more than the whole game during a sale, and buyers expected a real side story as in the first game.','- The add-on: about five minutes for 9.99 USD. In the deep sale of July 2025 it cost more than the whole game (P764), and buyers expected a real side story as in the first game (N343, N392).'),
+(C,'- Steam\'s label "Co-op", which makes pairs buy a game for one.','- The users\' tag "Co-op" on Steam, which made at least two people buy a game for one to play it as a pair (N493, N980).'),
+# 04
+(D,'Only in the air shaft does he grow to 27 % (`057-crawling-in-a-vent-with-torch.jpg`).','He grows only in narrow or quiet scenes: 27 % in the air shaft (`057-crawling-in-a-vent-with-torch.jpg`), 28 % on his knees before the girl (`018-first-meeting-hand-to-six.jpg`).'),
+(D,'| Place | Black to light (measured) | Average brightness | Share of almost black area | Warm','Brightness was measured once more in January 2027, so that it can be repeated: each picture made 320 x 180 grey points, pure black borders left out, then averaged over the pictures of a place. "Almost black" = below 12 % of full brightness (grey value under 31 of 255). Pictures used: forest 013 to 015, 023, 024, 027, 028; house 016, 017, 019 to 022, 029; school 034 to 046, 048 to 050; hospital 052 to 057, 059 to 070; city 072 to 083, 086, 087; tower 088 to 091. Some press pictures have lifted blacks, so the true shares are rather a little higher.\n\n| Place | Black to light (measured) | Average brightness | Share of almost black area | Warm'),
+(D,'`#43829a` | 17 % | 45 % |','`#43829a` | 20 % | 30 % |'),
+(D,'`#5c7389` | 17 % | 44 % |','`#5c7389` | 16 % | 45 % |'),
+(D,'`#5b6168` | 14 % | 61 % |','`#5b6168` | 16 % | 48 % |'),
+(D,'`#4e5c69` | 13 % | 62 % |','`#4e5c69` | 13 % | 60 % |'),
+(D,'`#7b9baf` | 23 % | 36 % |','`#7b9baf` | 22 % | 38 % |'),
+(D,'`#8860ad` | 19 % | 32 % |','`#8860ad` | 21 % | 21 % |'),
+(D,'bright areas together cover only 2 to 4 % of the picture inside and about 9 % in the city (measured average).','bright areas (more than half of full brightness) together cover only 2 to 4 % of the picture in the forest, the house, the school, the hospital and the tower, and about 8 % in the city (same measurement as in part 3).'),
+(D,'Six in yellow draws the eye first (guess); one player of the first game often got confused which of the two he was steering, now that its heroine walks beside him (translated from Portuguese).','Six in yellow draws the eye first, and that has a price. In dark rooms one player saw the yellow coat, steered it in thought and noticed too late that the shadow behind was the hero (N331). Another, used to Six from the first game, often mixed up which of the two was being steered (P962, translated from Portuguese).'),
+(D,'One player: "I can\'t think of many video game worlds that feel this tactile."','One player: "I can\'t think of many video game worlds that feel this tactile." (P386)'),
+(D,'for the viewer "in an aquarium sort of way".','for the viewer "in an aquarium sort of way" (P82).'),
+(D,'- **Hunted:** long vertical shape behind the hero, diagonals, lamp swings (`040-neck-reaches-through-the-door.jpg`).','- **Hunted:** one pale shape pushes across the empty half of the picture towards the hero (`041-teacher-head-at-the-shelf.jpg`; without him in `040-neck-reaches-through-the-door.jpg`), or hands from both sides point at him (`063-corridor-of-grabbing-arms.jpg`); he himself is the one bright small thing in the middle.'),
+(D,'Runs well on Steam Deck, about four hours of battery (player) |','Runs well on Steam Deck (P476, P502, P699, P709), about four hours of battery (P502) |'),
+(D,'stops of 2 to 3 seconds when a new area loads (Steam Deck), a picture that is too dim and cannot be changed, about 30 frames with a GTX 1080.','stops of 2 to 3 seconds when a new area loads (Steam Deck, P736), a picture that is too dim and cannot be changed (N755), about 30 frames with a GTX 1080 and little more than 10 in the rain (P425).'),
+(D,'for example a table cloth (one player, Steam review).','for example a table cloth (P836).'),
+]
