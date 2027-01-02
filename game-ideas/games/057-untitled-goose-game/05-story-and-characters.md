@@ -40,7 +40,7 @@ Players: "The best ending sequence in video games history" (P703). "Masterful co
 
 ## 4. The hero
 
-**The goose.** White, orange beak that looks like a frown, one black dot as eye. Walks like a small mayor, runs like a thief. Greedy for shiny and forbidden things, proud, stubborn, never sorry. It can't fly. The makers wanted it *unemotional*: no smile, no wink, so the joke stays in the player's head. It is "not really you": you steer an animal that has its own fears, for it runs by itself when people come too close (GamesRadar preview).
+**The goose.** White, orange beak that looks like a frown, one black dot as eye. Walks like a small mayor, runs like a thief. Greedy for shiny and forbidden things, proud, stubborn, never sorry. It can't fly. The makers wanted it *unemotional*: no smile, no wink, so the joke stays in the player's head. For Jake Strasser the goose "isn't actually you as the player. You're sort of corralling this animal around": it has its own fears and runs by itself when people come too close (GamesRadar preview).
 **Memorable:** the look over the shoulder; the slap of its feet; the honk after a deed. One critic answered every stare with "a single, faux-quizzical HONK" (Kotaku).
 
 **The second goose** (two-player mode): redder beak and feet, knob on the beak, own honk, no story of its own (`065-key-art-heap-of-objects.jpg`). After the end it has its own small gold crown and can wear a blue ribbon (players' screenshots, not kept).
@@ -59,7 +59,7 @@ Players: "The best ending sequence in video games history" (P703). "Masterful co
 | **The Publican's Husband**, on the list **"the burly man"** | Broad, balding, blue vest, rolled sleeves, brown trousers, loose laces (`042-burly-man-shoos-the-goose.jpg`) | Leans in the arch all day and takes this for work | Door guard, target of the last joke | Bucket (`050-bucket-on-the-burly-man.jpg`) |
 | **The Delivery Person** | White cap and white coat, green trousers (`041-pub-entrance-with-delivery.jpg`) | Carries, rests at the van, learns nothing | Your ticket into the pub | Carries the same goose in again and again |
 | **The Patron in Blue** and **the Patron in Yellow** | Blue jumper, short black hair, earrings; yellow jumper, red head scarf, cream skirt (`048-performing-for-the-patrons.jpg`) | Chat over a flower; love the goose | The only applause in the game | They ask for tricks: honk, bow, wings |
-| **The Old Man** | White hair, blue bobble hat, cream shirt, braces, high trousers (`044-old-man-throwing-darts.jpg`, `047-old-man-with-ring-toss-game.jpg`) | Plays darts, harmonica and ring toss all by himself, in that round | Victim of two classic jokes | Takes aim three times |
+| **The Old Man** | White hair, blue bobble hat, pale yellow shirt, braces, high trousers (`044-old-man-throwing-darts.jpg`, `047-old-man-with-ring-toss-game.jpg`) | Plays darts, harmonica and ring toss all by himself, in that round | Victim of two classic jokes | Takes aim three times |
 
 There are no villains and no bosses. Even the strictest only shoos.
 
@@ -78,7 +78,7 @@ There are no villains and no bosses. Even the strictest only shoos.
 - **Kind:** silent film and Laurel and Hardy, Mr Bean, Wallace & Gromit, Looney Tunes; reviews and players use these names (Polygon, entertainment.ie, P596). Falls, wrong hats, water, a door that gives way.
 - **Size:** small. No explosion, no blood, no police. Bigger ideas, such as spoiling a wedding, were thrown out (Game Developer, 2019-10-09).
 - **Serious face:** neither goose, people nor music know that it is funny.
-- **Harmless:** "safe to enjoy because no one gets hurt" (Game Developer, 2020-02-17). Players feel it as patient grandparents with a naughty child (P180).
+- **Harmless:** "safe to enjoy because no one gets hurt" (Game Developer, 2020-02-17). One player feels the villagers as the patient, indulgent elders of childhood, with the goose as their naughty child (P180).
 - **A little guilt is wanted:** "you're meant to feel at least a little bit bad" (Vice).
 
 ## 8. Where the tone breaks

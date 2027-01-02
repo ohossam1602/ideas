@@ -132,7 +132,7 @@ Shown after the end (question marks before that), but can be done at any time.
 | catch an object as it's thrown over the fence | Lay a thing from her garden far from the man, run round, stand where it lands | Careful |
 | get thrown over the fence | Drag the box from the pub to the tidy man's garden, sit in it, honk | Intrepid |
 | dress up the bust with things from outside the back gardens | Woolly hat, toothbrush, glasses | Pretty |
-| score a goal | Push the boy's football from the street to the goal beside the artist's garden (`100-football-goal-in-the-side-garden.jpg`) | Nimble |
+| score a goal | Push the boy's football (too big to carry) from the street into the tidy man's garden; he throws it over the fence to the artist's side; push it through the hole in her fence into the next garden and into the goal (GamesRadar; `100-football-goal-in-the-side-garden.jpg`). The way there is open only after she has used boards of her fence for her own "no goose" sign (PowerPyx) | Nimble |
 | sail the toy boat under a bridge | Drop it on the north side of the canal bridge | Lovely |
 | perform at the pub wearing a ribbon | Get the ribbon, leave by the man's side (the hole on her side strips it off), do the show | Elegant |
 | steal the old man's woolen hat | Stool joke, then take it off his head | Cheeky |

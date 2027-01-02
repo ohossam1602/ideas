@@ -129,7 +129,7 @@ Choose one or two players at the start, each with an own device; the same saved 
 
 ## 10. Difficulty
 
-No levels of difficulty and no hints. It rises by the number of people in one place (1 in the garden, 3 in the high street, 2 in the back gardens, 6 at the pub, so not in a straight line), by vaguer wording ("get dressed up with a ribbon"), more steps per joke and tighter ground. PowerPyx, a trophy guide, puts its "estimated trophy difficulty" at 3.5 of 10 (how hard the full set of trophies is, not the game itself); PC Gamer found "nothing that will have you stumped for hours". Players are split: many smooth evenings, but also people who gave up in the first garden. Steam achievement shares (2026-12-25): 44.6% completed the whole garden list, 38.4% the high street list, 27.4% the back gardens, 20.0% the pub, and 21.0% finished the game (more than the pub figure, because one job per list may stay open). So more than half of those Steam counts never completed the first list.
+No levels of difficulty and no hints. It rises by the number of people in one place (1 in the garden, 3 in the high street, 2 in the back gardens, 6 at the pub, so not in a straight line), by vaguer wording ("get dressed up with a ribbon"), more steps per joke and tighter ground. PowerPyx, a trophy guide, puts its "estimated trophy difficulty" at 3.5 of 10 (how hard the full set of trophies is, not the game itself); PC Gamer found "nothing that will have you stumped for hours". Players are split: many smooth evenings, but also people who gave up in the first garden. Steam achievement shares (2026-12-25): 44.6% completed the whole garden list, 38.4% the high street list, 27.4% the back gardens, 20.0% the pub, and 21.0% finished the game (more than the pub figure, because one job per list may stay open). So 55% of those Steam counts never completed the first list in full; how many of them got stuck there, these figures do not show.
 
 ## 11. The first 15 minutes (minutes are a guess)
 
@@ -162,7 +162,7 @@ No levels of difficulty and no hints. It rises by the number of people in one pl
 | Satisfaction | A vague line suddenly makes sense | "Get on t.v.": the open door, the red switch, your own beak on every screen |
 | Satisfaction | Paper strip, line crossed out | after every job |
 | Power | Same goose, tiny houses | Model village |
-| Closeness | The pit of bells; the groundskeeper gently puts on the crown | "most touching moment" for one player (P180) |
+| Closeness | The pit of bells; the groundskeeper gently puts on the crown | One player's telling: the goose carries the crown to him and bows its head, he puts it on and praises the goose (P180) |
 
 ## 13. Holes in the rules
 

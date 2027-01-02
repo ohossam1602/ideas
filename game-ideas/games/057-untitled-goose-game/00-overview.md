@@ -16,14 +16,14 @@
 | First shown | 4 October 2017, 90-second trailer, more than 2 million views on Twitter in the first week | Wikipedia "House House" |
 | Release | 20 September 2019 Windows, macOS, Nintendo Switch; 17 December 2019 PlayStation 4, Xbox One; 23 September 2020 Steam and itch.io together with the free two-player update; 29 September 2020 boxed version | Wikipedia, 2026-12-25 |
 | PC shop history | First year only on the Epic Games Store; the money let the four work full time | Wikipedia, 2026-12-25 |
-| Where sold today | Steam, itch.io, Epic (Windows and Mac), Switch, PlayStation 4. Not on the Xbox Store any more: House House took it down on 10 December 2026 as a political protest against Microsoft | goose.game/support; PC Gamer, Kotaku, December 2026 |
+| Where sold today | Steam, itch.io, Epic (Windows and Mac), Switch, PlayStation 4. Not on the Xbox Store any more: House House took it down on 10 December 2026 as a political protest against Microsoft. Not in Apple's store for the Mac: refused twice, then given up (the publisher in March 2023; Wikipedia) | goose.game/support; PC Gamer, Kotaku, December 2026 |
 | Price | 19.99 USD since launch (launch offer 14.99 euros until 4 October 2019); sales go down to 7.99 USD | Steam, PlayStation Store, 2026-12-25; entertainment.ie, 2019 |
 | Add-ons, purchases, ads | None. One payment, everything in it | PCGamingWiki, Steam, 2026-12-25 |
 | Genre | "Slapstick-stealth-sandbox" (makers); puzzle and stealth (press). Several players say: a puzzle game, not a sandbox | Steam; reviews |
 | Camera | Raised view from the side at a fixed angle, follows the goose, zoom in and out by button (hold or switch) | PCGamingWiki "bird's-eye view"; menus `074`, `076` |
 | Players | 1, or 2 together on one device; no online play of its own | Steam, goose.game/support |
 | Age | ESRB "E" (Everyone), no content notes; Common Sense Media says from 8, its parents and children say from 6. PEGI and ESRB pages could not be opened | Screen Rant; Common Sense Media, 2026-12-25 |
-| Length | First run 1.5 to 3 hours; everything from 2 to 4 hours up to 5 and more (guides differ) | First run: Destructoid (90 minutes), Kotaku (2.5 h), Polygon (3 h); entertainment.ie: 2 to 6 h for a normal playthrough, "depending on how many objectives you want to go through"; everything: Knoef Trophy Guides (2 to 4 h), PowerPyx (5 h and more) |
+| Length | First run 1.5 to 3 hours; everything from 2 to 4 hours up to 5 and more (guides differ) | First run: PC Gamer ("an hour or two"), Destructoid (90 minutes), Kotaku (2.5 h), Polygon (3 h); entertainment.ie: 2 to 6 h for a normal playthrough, "depending on how many objectives you want to go through"; everything: Knoef Trophy Guides (2 to 4 h), PowerPyx (5 h and more) |
 | Size | 830 MB on PC, 1.1 GB on Switch | Steam; nintendo.com, 2026-12-25 |
 | Minimum PC | Windows 7 SP1 64 bit, DirectX 10; Core i5-6600 or Ryzen 3 1300, 8 GB memory. macOS 10.12 | Steam; PCGamingWiki |
 | Languages | 14 on Steam; Turkish, Czech and Dutch only on PC and Mac | Steam; version history 1.1.4 |

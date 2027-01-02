@@ -102,7 +102,7 @@ Numbers are counts from our reading; "some", "few", "regular" and "now and then"
 **What exactly:** the tiny village, the bell, all people against you on the way home, the heap of older bells, later the crown.
 **How often:** about 30 of 999, but these are among the warmest texts.
 **Reason:** all places, people and short cuts return at once with a new meaning, and the last picture is a joke and a story in one.
-**In their words:** "The best ending sequence in video games history." (P703) One Chinese player calls the moment when the groundskeeper puts on the crown the most touching of all (P180, 72 found it helpful).
+**In their words:** "The best ending sequence in video games history." (P703) One Chinese player ends a warm text with the crown scene: the groundskeeper gently puts it on the lowered head, and the player hears "So good, well done!" (P180, translated, 72 found it helpful).
 **For a new game:** plant a question in the first minute, answer it in the last. End with everything the player knows, not with something new. Give a rest place on the way for the slower ones.
 
 ### 11. Villagers with quirks, love for detail

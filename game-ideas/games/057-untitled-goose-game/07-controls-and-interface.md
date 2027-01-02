@@ -128,7 +128,7 @@ Praised in a review by a visually impaired player, 9.3 of 10 (Can I Play That, 2
 
 ## 9. Clumsy things, in short
 
-1. No WASD at the start. 2. Zoom must be held; the switch forgets (N216). 3. Running can't turn. 4. The right angle for grabbing is hard to find, most of all at the rake: twenty minutes for N38, never for N89 and N158. 5. The first box trick with a big thing at a narrow hole is a fight with the corner (GamesRadar: the box at the fence). 6. A button for two geese on one keyboard does not exist. 7. In older versions some pads were not recognised (N195, N625). 8. On a few Macs keys did nothing (N764).
+1. No WASD at the start. 2. Zoom must be held; the switch forgets (N216). 3. Running can't turn. 4. The right angle for grabbing is hard to find, most of all at the rake: twenty minutes for N38, never for N89 and N158. 5. The first box trick with a big thing at a narrow hole is a fight with the corner (GamesRadar: the box at the fence). 6. A button for two geese on one keyboard does not exist. 7. Some pads are not recognised, or only in part (Steam, GameCube, one PS4 pad); these reports were written after the last patch of February 2021 (N195, N326, N625). 8. On a few Macs keys did nothing (N764).
 
 ## 10. What to take over
 

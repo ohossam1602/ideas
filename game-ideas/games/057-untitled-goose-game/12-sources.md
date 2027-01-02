@@ -136,5 +136,5 @@ The Steam address .../app/860950/ was opened by mistake as Neighbours back From 
 - The PlayStation 4 button layout, and the Switch buttons beyond the four actions named in `07-controls-and-interface.md`.
 - An official age rating from ESRB or PEGI (their pages were not open to us); the age figures come from Common Sense Media and the Screen Rant data box.
 - Sales figures after 2019 other than "over 1 million".
-- Which of the nine voice actors spoke which villager (the credits list the voices and the cast without pairing them).
+- Which of the nine voice actors spoke which villager, except for two: the sound designer Em Halberstadt says she did the shopkeeper and the messy neighbour, "Maybe a couple in the pub" (podcast on gameplay.co). The credits list the voices and the cast without pairing them.
 - Any post-release patch notes on Steam beyond the three announcements.

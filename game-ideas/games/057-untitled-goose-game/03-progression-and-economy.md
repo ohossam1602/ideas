@@ -31,7 +31,7 @@ Sources: GamesRadar, PowerPyx, Polygon guides, 2026-12-25.
 
 | Part | Time | Source |
 |---|---|---|
-| Whole main game, first time | 90 minutes (Destructoid), 2 h (The Outerhaven), 2.5 h (Kotaku), about 3 h (Polygon, Screen Rant) | September 2019 |
+| Whole main game, first time | "an hour or two" (PC Gamer), 90 minutes (Destructoid), 2 h (The Outerhaven), 2.5 h (Kotaku), about 3 h (Polygon, Screen Rant) | September 2019 |
 | Main game for two | about 3 h | player P872 |
 | Extra list | about 1 to 1.5 h | Kotaku; P872 |
 | Four timed challenges | about 1 h when it goes well, much more with bad luck (one player needed 12 tries for the back gardens) | P872, P827 |
@@ -41,7 +41,7 @@ Sources: GamesRadar, PowerPyx, Polygon guides, 2026-12-25.
 
 - **Rise and fall:** short safe start, one-person area, three-person area, comedy of two, fortress, rest in the model village, then the only real chase of the game. The rest before the finale is praised as the best moment of the game in a student paper for the Game Developers Conference (December 2019).
 - **Rewards in small coin:** paper strip with the job, pen stroke, a person's reaction. The real payment is the joke itself.
-- **Drop-off (Steam achievement shares, 2026-12-25):** 44.6% completed the whole garden list, 38.4% the high street, 27.4% the back gardens, 20.0% the pub; 21.0% finished the game, 2.3% beat the first clock, 1.7% got everything.
+- **Lists completed in full (Steam achievement shares, 2026-12-25):** 44.6% the garden, 38.4% the high street, 27.4% the back gardens, 20.0% the pub; 2.3% beat the first clock, 1.7% got everything. This is no drop-off: one job per list may stay open (GamesRadar), so players who moved on that way are missing. Only one of the figures says how far players came: 21.0% finished the game.
 
 ## 4. Grind and repetition
 
@@ -89,7 +89,7 @@ Sources: GamesRadar, PowerPyx, Polygon guides, 2026-12-25.
 
 1. A game like this can live without any inner economy: curiosity (how do I do that?) pulls hard enough for about three hours.
 2. It cannot pull much longer with the same verbs. To carry a longer game something must change: abilities, helpers, a village that remembers.
-3. Let people skip. One free line per list is a small rule with a big effect; a full skip after some time would help some of the 55% who never completed the first list.
+3. Let people skip. One free line per list is a small rule with a big effect; a full skip after some time would help those who are stuck (how many is not known: 55% never completed the first list in full, but players may move on with one job open).
 4. If a collection can be lost, save it. Nothing is more bitter than doing the same boring part twice.
 5. Give the clock to those who want it, and pay everybody else with other goals.
 6. Free play for two brought the game a second birth: Steam start and update fell on the same day.

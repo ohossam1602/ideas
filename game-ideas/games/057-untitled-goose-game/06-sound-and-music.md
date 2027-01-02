@@ -114,7 +114,7 @@ Without sound the game can still be solved: every important noise has a picture 
 
 **Less good**
 
-- Among 920 unhappy texts we noted only two against the music: one finds the silence between the pieces too long (N460), one calls the music annoying (N448). Several others praise it although they did not like the game (N235, N570, N638).
+- Among 920 unhappy texts we found only six against the music (word search in the main languages of the sample, every hit read): too much silence or hardly any music (N460, N763), annoying or tiring (N448, N181), strange and random (N839), no effect on the writer (N849). About 16 others praise it although they did not like the game (among them N235, N570, N638).
 - Only one instrument for a whole village: the areas sound more alike than they look (our view).
 
 ## 8. What to learn

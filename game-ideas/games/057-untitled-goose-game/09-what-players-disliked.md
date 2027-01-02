@@ -65,7 +65,7 @@ Numbers are counts from our reading; "some", "few", "regular" and "now and then"
 ### 5. Vague jobs, no hints
 
 **What exactly:** "get dressed up with a ribbon", "help the woman dress up the bust": many do not know what is wanted, or know it and do not find the one trigger. The game never helps.
-**How often:** about 86 of 920; about 40 friendly texts too. Only 44.6% on Steam have completed the whole garden list (achievement shares, 2026-12-25); two reviewers pointed at this already in September and October 2021: N249 gave 43.5%, N253 asked why not even half of the players had the first-level achievement.
+**How often:** about 86 of 920; about 40 friendly texts too. Only 44.6% on Steam have completed the whole garden list (achievement shares, 2026-12-25; players who moved on with one job open are missing there, so it does not show how many got stuck); two reviewers pointed at this already in September and October 2021: N249 gave 43.5%, N253 asked why not even half of the players had the first-level achievement.
 **Reason:** the list is charming because it is dry, but there is no second step between dry line and internet guide.
 **In their words:** "there is no help when you get stuck. Even a timed hint button would be helpful." (N626) "Too much of it required looking up the exact series of steps needed to complete each "To Do" list." (N907)
 **Press:** Polygon: "I'm not solving puzzles so much as I'm solving their creators".
@@ -108,7 +108,7 @@ Numbers are counts from our reading; "some", "few", "regular" and "now and then"
 
 ### 10. Challenges against the clock, football goal
 
-**What exactly:** four timed challenges, about 6 minutes each, needed for the crown and all achievements. The same time for areas of very different size; people do not always do their part. For "score a goal" a ball must be pushed through half the village and gets stuck.
+**What exactly:** four timed challenges, about 6 minutes each, needed for the crown and all achievements. The same time for areas of very different size; people do not always do their part. For "score a goal" a ball that can't be carried must be pushed through half the village, is thrown over a fence by the tidy man and must then go through a hole in the artist's fence (GamesRadar). Players curse the slopes on the way (N337, N631), where it rolls back (P571).
 **How often:** about 17 negative and, more telling, about 75 friendly texts.
 **Reason:** a calm toy suddenly asks for exact work with loose steering and luck.
 **In their words:** "speed run achievements is a great way to spoil your own product" (N763). "I don't think it should be the same 6 minute timer for every section." (N823)
@@ -132,7 +132,7 @@ Numbers are counts from our reading; "some", "few", "regular" and "now and then"
 | Gardener missing or not doing his round | N793, N826 |
 | Does not start, hangs in the menu (some time zones) | 2020 reviews; fixed in 1.1.2 |
 | Mac: keys do nothing, crashes, wants to read keystrokes | N764, N564, N364 |
-| Steam, GameCube and some PS4 pads not recognised | N195, N326, N625 |
+| Steam, GameCube and one PS4 pad not recognised, or only in part, also after the last patch | N195, N326, N625 |
 | Second pad moves both geese when streaming | N785 |
 | Last achievement not given | N834 |
 | Bell shut into the garage: one can't get it out | N597 |
@@ -176,7 +176,7 @@ Numbers are counts from our reading; "some", "few", "regular" and "now and then"
 
 | When | Why | Lost there |
 |---|---|---|
-| First 20 minutes | keyboard, no idea how to get into the garden, keys or hat | Most refunds; N38, N89, N199, N383 |
+| First 20 minutes | keyboard, no idea how to get into the garden, keys or hat | About a quarter of the refunds (36 of the 132 refunded texts were written at 0.3 hours or less, half of all 132 at 0.6 hours or less; our count in the sample): N199, N383. Not refunded, but stuck in the garden: N89 |
 | End of the garden | "just different people and different things to pick up" | N320 and many of point 1 |
 | Later areas | exact steps, second-guessing the makers, a guide needed | N235 and others of point 5 |
 | After the credits | clock challenges | friendly players of point 10 |
