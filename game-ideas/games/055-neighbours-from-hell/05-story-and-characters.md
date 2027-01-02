@@ -28,7 +28,7 @@ There are no talking scenes. Each episode shows a day of the neighbour, and the 
 Fans love this silent telling. One wrote that the cutting of episodes in the remaster broke a story: the pig is fed, then grilled, then its head hangs in the study (RC5).
 
 ### Part 2: the journey
-He flees from the pranks and books a cruise. Woody and the camera team go with him. On board he falls in love with Olga, a strong woman with a small son. Before the ship sails on from China, his mother joins. China, India, Mexico: everywhere he behaves badly, and everywhere he pays for it.
+He flees from the pranks and books a cruise. Woody and the camera team go with him. On board he falls in love with Olga, a strong woman with a small son (**not for ours**; clean replacement in section 7, point 8). Before the ship sails on from China, his mother joins. China, India, Mexico: everywhere he behaves badly, and everywhere he pays for it.
 
 ### The end (spoiler)
 In the last episode Woody makes the captain sleep and opens the lock of the ship's wheel. The neighbour takes the wheel and falls asleep (`089-neighbour-takes-the-wheel.jpg`, `091-ending-asleep-at-the-wheel.jpg`). An iceberg (`090-ending-iceberg.jpg`), the ship goes down. He rows a lifeboat, his mother shouts orders through a megaphone (`092-ending-lifeboat.jpg`), Woody is pulled behind in a rubber ring (`093-ending-woody-in-tow.jpg`). Then we see that all of it was a film: both men sit in the same cinema (`094-the-end-in-the-cinema.jpg`). In the remaster the dog is saved too (R96). According to Sector.sk the end pointed to a desert island as the place of a third part that was never made.
@@ -47,13 +47,13 @@ In the last episode Woody makes the captain sleep and opens the lock of the ship
 - **Look:** see 04: belly, vest, rolled trousers, pink slippers.
 - **Habits:** beer, TV, pie, piano, polishing the picture of his mother, sport that he cannot do, hobbies that he takes very seriously.
 - **Mean side:** kicks the children's ball back, breaks a child's sand lion, teases elephants, shouts at his dog, keeps a pig in a tiny cage, spies on women.
-- **Soft side:** loves his mother, is lonely, is proud of small things, wants to please Olga and is punished each time.
+- **Soft side:** loves his mother, is lonely, is proud of small things, wants to please Olga (the courtship is not for ours) and is punished each time.
 - **Never learns.** After each disaster he goes back to his round as if soap grew on the floor by itself (P273). Without that there would be no game.
 - **Fear:** when he hurts his mother or Olga, he shakes and bites his nails, because he knows what comes.
 - **Why he stays in the mind:** he has more inner life than the hero. A Chinese review with 272 votes lists his hobbies and ends: "At nine I laughed at him; at twenty-nine I ask: will I be like him at fifty-nine?" (P627, translated). Another (383 votes) is a small story: years later the old man watches the tapes and misses the boy; at the door stands a birthday cake, the candle explodes, and from the wardrobe comes a whisper: happy birthday, neighbour (P337, retold).
 
 ### His mother
-- **Look:** small, grey curls, red lips, hairy arms. First only a portrait and a statue with a rolling pin, later in person.
+- **Look:** small, grey curls, red lips, hairy arms, on holiday a checked two-piece (revealing, not for ours: bathrobe and bathing cap). First only a portrait and a statue with a rolling pin, later in person.
 - **Role:** second hunter and his ruler. She calls, he runs. She spanks him when he hurts her or her dog, and beats Woody at once.
 - **Joke:** the big bully is a small boy beside her (`054-mother-spanks-her-son.jpg`).
 - **His father** is never seen or named.
@@ -81,17 +81,29 @@ Friendly voice of the show, only in texts and training. Joe and Woody together s
 The death of the pets is black humour that not everybody likes. Our game can do it better: the animal leaves him and lives with us.
 
 ### Small parts
-Captain, cook, barman, balloon seller, rope charmer, gong player, bull rider. Each has one job and one weakness.
+Each stands at one spot with one job, and nearly all have one weak moment (Cyberly, StopGame; levels in 02, section 4). The mechanical bull has no rider of its own: the neighbour and Olga ride it.
+
+| Figure | Level | Job | Weak moment |
+|---|---|---|---|
+| Captain | 1 (only his hat), 14 | steers the ship, drinks from a mug on the bridge | puts the mug down and nods off; then the sleeping tablets go in |
+| Cook | 5 | fries at the snack stand, short-sighted | lays his glasses down for a moment |
+| Barman | 7 | serves at the hotel bar, his ice bucket on the counter | a bottle of whisky knocks him out, then the bucket is free |
+| Balloon seller | 8 | stands beside the temple door with a bowl of balloons | the bowl is open to everyone; he does not react to a missing balloon in the guide |
+| Rope charmer | 8 | his flute holds up the rope with the platform on which the neighbour rides | a balloon on the flute, the tune stops, the platform falls |
+| Fakir | 9 | sits behind the channel in the floor at the palace | none told; he only marks the spot for the fuel |
+| Man at the gong | 4 | stands at the gong for the tourists | takes the stick as it is, also when it has grown longer; the guide does not say who strikes |
 
 ## 4. Relations as a machine for jokes
 
 ```
-mother ---- rules and hits ----> neighbour ---- adores ----> Olga
+mother ---- rules and hits ----> neighbour --- courts (*) --> Olga
   |                                 |    <---- hits ----       |
 hunts                             bullies                   protects
   v                                 v                          v
 Woody ---- turns all their feelings into traps ----        her son
 ```
+
+(*) Not for ours: here a strict contest judge whom he wants to impress does the same job (section 7, point 8).
 
 This web is what part 2 adds. Every prank can pull one thread: insult Olga, wake the mother, enrage the elephant. It gives new results without new machines.
 
@@ -109,6 +121,7 @@ This web is what part 2 adds. Every prank can pull one thread: insult Olga, wake
 
 **Where it slips**
 - jokes about bodies of women, spying in showers, bikini tops as tools
+- a love story as the motor of part 2, and revealing swimwear on Olga, the mother and himself. Not for ours
 - holiday countries as clichés: great speaker with flag in China, holy cow, begging bowl, karate, siesta. Players from China took the speech as an insult (N48, RB59, RB88)
 - toilet jokes in nearly every episode; critics in 2003 called it crude
 - cruelty to pets
@@ -128,10 +141,10 @@ This web is what part 2 adds. Every prank can pull one thread: insult Olga, wake
 ## 7. What a new game should learn
 
 1. **Give a clear, light reason** in the first minute, best shown and playable: he takes something that is ours, and we want it back.
-2. **Let the victim be the star**, with hobbies, dreams, somebody he loves. Players remember him 20 years.
+2. **Let the victim be the star**, with hobbies, dreams, somebody whose praise he wants. Players remember him 20 years.
 3. **Use the pity.** So many players came to like him that the best ending would be a peace: the last prank is a birthday party for him. No old game had it.
 4. **Show the bad deed right before the prank.** Then the player feels just.
 5. **Give the hero a cost and a face.** He may hesitate, blush, be helped by the boy next door.
 6. **Keep all speech as invented sounds.** It saves translation and is funny.
 7. **Invent places.** No real states, leaders, faiths or peoples as jokes.
-8. **No woman as bait.** Olga works as a strong sports star or lifeguard just as well.
+8. **No woman as bait and no courtship.** Clean replacement: a strict contest judge (best garden, best holiday photo) in a sports suit whom he wants to impress. Each prank makes him look bad in front of the judge, who takes points off. All jokes of part 2 with Olga still work: he shows off, fails, and is told off.

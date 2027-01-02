@@ -2,7 +2,7 @@
 
 ## 1. The short verdict
 
-Two mouse buttons and no keyboard: that is why five-year-olds, parents and people without game experience could play it. "I was amazed at how quickly I was not only playing the game, but even understood what was going on" (WorthPlaying, 2003). The trouble starts where the game **forgets or misreads a click**, because a lost half second means a beating. Lost clicks are one of the two biggest technical complaints about the remaster (about 32 of 100 negative reviews in one sample).
+Two mouse buttons are enough; the keyboard only adds P for pause and the arrow keys for the view. That is why five-year-olds, parents and people without game experience could play it. "I was amazed at how quickly I was not only playing the game, but even understood what was going on" (WorthPlaying, 2003). The trouble starts where the game **forgets or misreads a click**, because a lost half second means a beating. Lost clicks are one of the two biggest technical complaints about the remaster (about 32 of 100 negative reviews in one sample).
 
 ## 2. Controls by version
 
@@ -11,14 +11,14 @@ Two mouse buttons and no keyboard: that is why five-year-olds, parents and peopl
 | Walk | left click | tap | left click or keyboard | left stick, direct | left stick, direct | touch pen (Gamepressure) |
 | Tiptoe | right click (part 1 only) | button with a crouching man, on or off | right click | second mode, details not found | exists, button not found | not found |
 | Use, search, hide, next room | click on the object or door | tap | click | walk near, press a button | same | touch |
-| Choose an item | click in the bar, then on the object | tap, tap | same; or hotkeys not found | shoulder buttons (guess) | not found | not found |
+| Choose an item | click in the bar, then on the object | tap, tap | click in the bar, then on the object; hotkeys: not found | shoulder buttons (guess) | not found | not found |
 | Move the view | mouse to the edge, arrow keys | swipe | mouse, WASD (R94) | right stick (guess) | not found | not found |
 | Zoom | none | none | button with four arrows | button | none | none |
 | Watch the neighbour | click on his portrait | not found | clapperboard button, "Neighbour TV" | button | none | none |
 | Pause | P | power button | pause button | menu button | menu button | not found |
 | Leave the episode | front door or green tick | green tick | chequered flag in the level | same | not found | not found |
 
-Players say the stick works well but the mouse is better (RH3). On console the cursor is missing, so finding small things is hard (NoobFeed). Mouse and stick cannot be used at the same time. No version lets you change keys (RH4, RH39).
+Players differ on the gamepad in the remaster: one calls it the only plus of this version (R47), one finds that the game plays much better with it (RC27), one advises the mouse "for the best experience" (RH3). On console the cursor is missing, so finding small things is hard (NoobFeed). Mouse and stick cannot be used at the same time. No version lets you change keys (RH4, RH39).
 
 ### The one-ahead rule
 In part 1 the next order can be given while the current one runs. Woody then works like a small robot with a memory of one step. Good players depend on it. In part 2 a new click cancels the running action. In the remaster a click after an action, on a door or on stairs was often thrown away; patch 1.0.4 (30 October 2020) repaired a part of it.
@@ -50,8 +50,8 @@ The control desk takes about 20 % of the height. N66 calls it "too large" (trans
 Picture: `047-preparing-the-diving-board.jpg`.
 - Left edge: the long gauge with the steam whistle.
 - Top: clock, row of grey coins that turn gold, statuette, lives beside Woody's face, "WOODY KAMERA" (`050-india-beach-with-mopeds.jpg`).
-- Bottom: two round portraits, blue for the neighbour, pink for his mother. A **green filling** in the portrait shows how long the present activity will last. It is the best single improvement of the whole series: "You can now at all times see how long the neighbour is busy" (P684).
-- Over sleepers: bar from 1 to 100 %.
+- Bottom: two round portraits, blue for the neighbour, pink for his mother. A **green filling** in the portrait shows how long the present activity will last (for the mother: sleep, a swim under water, the fitting room). It is the best single improvement of the whole series: "You can now at all times see how long the neighbour is busy" (P684).
+- Over a figure that is out of the way for a while: bar from 1 to 100 %. It counts sleep (80 % in `048-sleeping-mother-timer.jpg`), but also the mother's swim (24 % in `047`) and her time in the fitting room (35 % in `059-temple-yard-with-basket.jpg`).
 - Missing: the bar over Woody. You no longer see how long your own work takes.
 
 ## 5. On screen: remaster
@@ -109,7 +109,7 @@ Other screens of part 1 in the pictures: title menu `097-title-menu-part-1.jpg`,
 | Large text | no | display size only |
 | Sound shown as picture | mostly yes: "?!" for alarms | yes |
 | Hold instead of precise pulling (steady-hand task) | no; hard with a shaking hand, touch pad or high refresh rate | patched twice, still required |
-| Languages | seven and more; no spoken language to understand | 11 on Steam, among them Arabic and Japanese |
+| Languages | nine on Steam: English, French, German, Spanish, Italian, Hungarian, Polish, Russian, Simplified Chinese; no spoken language to understand | 11 on Steam, among them Arabic and Japanese |
 | Window mode, wide screen | only by editing a file (`gameoptions.xml`, `fullscreen="false"`); only 800 x 600 | yes |
 
 ## 11. Comfort

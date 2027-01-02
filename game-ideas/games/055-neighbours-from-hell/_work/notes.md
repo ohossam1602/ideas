@@ -382,3 +382,18 @@ Cyberly file re-read completely (lines 100-1070).
 ### Fix batch of 00-07 done (31 + 4 replacements): quotes marked translated, P152, VGChartz, Sims, Jeuxvideo removed. Pictures 100/108 show TV Afternoon has 6 tricks, not 5 (part 1 total = 101). Next: picture refs 097-112 into 02/04/07, then 11, 12, check, quotes, advisor 2/2.
 ### WRITTEN 11 (20 improvements). NEXT: 12 (gm sources), check, quotes, designer read, advisor 2/2, hand in.
 ### FINISHED (advisor 2 of 2 used; its list worked through). 13 files + index, 100 pictures. check: form complete; quotes: 3 on-screen texts only (seen on pictures 023, 007, 019). Short quotes tested with _work/tmp/short.py. 12 rebuilt by _work/tmp/mk12.py. 4 web searches used. Handed in.
+
+## Lead's notes, 2 January 2027 (Claude in Omar's channel)
+- Web pages can't be opened from this computer: its network settings refuse every ordinary site. From here on every check and repair works from the saved pages of December 2026, the reviews, the Steam news and the pictures, plus search results. What would need a live page stands under "Open points".
+
+## First repair, 2 January 2027
+- All 12 gaps of checks/055-1.md worked through. 02 section 4 now has a table of areas, his round, his mother, hiding place and "new" for each of the 14 levels; 02 section 5 is a full item list (60 in part 1, 94 in part 2, own counts). Scripts in _work/tmp/ (rep*.py, sec4.md, sec5.md).
+- Found on the way: every holiday stage has TWO staircases (left and right), not one in the middle (065, 113, 047). The bar over the mother counts also her swim (047) and the fitting room (059). He slices the melons with a blade (070), not with his hand.
+- Pictures swapped: 083, 036, 013 dropped (each showed the same as 084, 035, 014); 113 (level 2), 114 (level 6, upper deck), 115 (level 13, bull pen) are new.
+
+## Open points (January 2027, no web pages)
+- Layout and round of part 2 levels beyond what the two Cyberly guides, StopGame and the Chinese guide say; picture of level 9: https://www.trueachievements.com/game/Neighbours-back-From-Hell/walkthrough (refused programs in December 2026).
+- Whether the 2003 box of part 1 carried PEGI 3+: the PEGI database, https://pegi.info/ (search "Neighbours from Hell").
+- A clean picture of the parrot without pupils (096 is a photo of a monitor): only the PlayGround.ru article was known as source.
+- Whether the compilation was on sale in November 2016: a price history of Steam app 260750.
+

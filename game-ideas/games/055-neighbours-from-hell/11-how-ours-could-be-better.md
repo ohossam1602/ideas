@@ -23,6 +23,8 @@ A new game keeps the idea (set up, hide, watch) and builds everything else new: 
 |---|---|---|
 | Beer, wine, whisky, tequila, tobacco | not for ours; shown as normal or fun | juice, lemonade, sweets; a soap-bubble pipe |
 | Peeping, nude pictures, bikini tops as tools, a woman as bait | not for ours; offends and dates the game (09-11) | he spies on a neighbour's football match or birthday cake; a strong sports coach as the rival |
+| The love story (he courts Olga in part 2) | not for ours (romance) | a strict contest judge whom he wants to impress; each prank costs him points |
+| Revealing clothes: Olga's bikini, the mother's two-piece, his leopard trunks | not for ours | sports suit, flowered bathrobe with bathing cap, striped bathing suit with sleeves |
 | Real flags, leaders, holy figures, holy animals, alms bowl, red cross | offends (09-11); the cross is protected | invented countries and festivals, an invented first-aid sign |
 | The slot-machine search | gambling look, pure delay (09-14) | search by rummaging: three drawers, a sound tells which one |
 | Pork, caged pig, steroids, sleeping pills | not for ours | vegetable skewers, a goose that runs the house, a lullaby box |

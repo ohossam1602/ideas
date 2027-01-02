@@ -32,7 +32,7 @@ Woody has no weapon, cannot fight and cannot jump. In the PC games he cannot sha
 
 | | Part 1 | Part 2 | Remaster | Console version |
 |---|---|---|---|---|
-| To pass | reach the minimum viewer rating, 50 % to 75 % | reach a minimum number of coins (65 % of them in level 1) | do the pranks up to the chequered flag, for example 2 of 4, 5 of 8, 7 of 9, then walk to the exit | a set number of pranks, for example 20 of 26 in season 1 (RetroAchievements, seen only in a search result) |
+| To pass | reach the minimum viewer rating, 50 % to 75 % | reach a minimum number of coins (65 % of them in level 1) | do the pranks up to the chequered flag, for example 2 of 4, 5 of 8, 7 of 9 (list in 03, section 2), then walk to the exit | a set number of pranks, for example 20 of 26 in season 1 (RetroAchievements, seen only in a search result) |
 | Full marks | 100 % rating | all coins + statuette (gauge full at the end) | all pranks = statuette; points for speed, lives and fits of rage | not found |
 | Time | 5, 6, 7 or 10 minutes counting down; can be switched off in the options | clock counts up, no limit; time only gives points (P76, P684) | no limit, time gives points | not found |
 | Caught | beaten up, episode lost, start again | one of 3 lives lost, Woody is thrown into another area | as part 2, also in the house | 3 lives |
@@ -80,7 +80,7 @@ What the pictures show:
 ## 5. The neighbour
 
 ### His round
-He goes through a short fixed list of activities in a loop: watch TV, fetch a beer, sit on the toilet. The bubble shows the **next** object as a picture. In part 2 his portrait also shows how long he will still be busy (P684). After a prank the round can change for one loop (DTF): he runs to the toilet, repairs the antenna, washes his face. The round is the same after every restart: once you have learned his route, everything falls into place (P53, translated; RB20).
+He goes through a short fixed list of activities in a loop: watch TV, fetch a beer, sit on the toilet. The bubble shows the **next** object as a picture. In part 2 his portrait also shows how long he will still be busy (P684). After a prank the round can change for one loop (DTF): he runs to the toilet, repairs the antenna, washes his face. For part 2 the round of each level stands in 02, section 4. The round is the same after every restart: once you have learned his route, everything falls into place (P53, translated; RB20).
 
 ### His states
 
@@ -92,7 +92,7 @@ He goes through a short fixed list of activities in a loop: watch TV, fetch a be
 | Breakdown | face red, bubble with explosion and skull, scream, crack of the back | costs his time too: every breakdown lengthens your gap |
 | Alarmed | red "?!" in the bubble, he runs | a pet has barked or screamed; hide at once |
 | Has seen you | fist and Woody's face in the bubble | too late in part 1; in part 2 a life |
-| Asleep (bed, towel) | bar from 1 to 100 % over him | part 1: tiptoe; he wakes at once if you take things beside him too loudly |
+| Asleep (bed, towel, deck chair) | part 2: bar from 1 to 100 % over him | part 1: tiptoe; he wakes at once if you take things beside him too loudly |
 | Called | he drops everything and runs to his mother, the phone or the dog | the player's best tool for buying time |
 | Afraid | he shivers and bites his nails when he has hurt Olga or his mother | the next punishment comes by itself |
 
@@ -116,20 +116,20 @@ A fan-made "hardcore" version for the remaster shows what players imagine as the
 | Parrot | part 1, season 2, living room | screams if Woody walks normally through the room; tiptoe is safe |
 | Dog | part 1, season 3; living room, kitchen or bedroom | barks when it wakes; can be woken on purpose to call the neighbour; passing it loudly pulls him out of his activity |
 | Pig | One Little Piggy | locked in a small cage; setting it free is a prank |
-| Mother | part 2 from level 6; console version also at home | second hunter. Sleeps, shops, tries on clothes or bathes; her portrait fills green while she sleeps, a bar over her counts to 100 %. Beats Woody. Cannot be pranked for coins herself, but gets hurt by pranks and then beats her son |
-| Olga | part 2 | strong neighbour he is in love with. Never harms Woody in the PC game. Beats the neighbour when a prank makes him hurt or embarrass her or her boy |
+| Mother | part 2 from level 6; console version also at home | second hunter. Sleeps, shops, tries on clothes or bathes; her portrait fills green and a bar over her counts to 100 % while she is out of the way: asleep (`048-sleeping-mother-timer.jpg`), swimming with her head under water (`047-preparing-the-diving-board.jpg`) or in the fitting room (`059-temple-yard-with-basket.jpg`; Cyberly). At 100 % she is back. Her way in each level: 02, section 4. Beats Woody. Cannot be pranked for coins herself, but gets hurt by pranks and then beats her son |
+| Olga | part 2 | strong woman he is in love with (the courtship is not for ours: see 02, section 9). Never harms Woody in the PC game. Beats the neighbour when a prank makes him hurt or embarrass her or her boy |
 | Olga's boy | part 2 | gives or loses things; the neighbour bullies him first, so the prank feels just |
 | Mother's little dog | part 2 | tied up or asleep; a freed or fed dog takes part in the pranks |
 | Elephant, bull, cow, crabs, eels, parrot with a key | part 2 | tools: they do the hitting |
-| Cook, barman, captain | part 2 | wait for the right moment or give them something: the cook lays down his glasses, the barman gets drunk, the captain falls asleep; then an object is free |
+| Cook, barman, captain | part 2 | wait for the right moment or give them something: the cook lays down his glasses, the barman gets drunk, the captain falls asleep; then an object is free (all small figures: 05, "Small parts") |
 
 Players found the mother too passive: she "mostly spends her time either sleeping or shopping" (P9).
 
 ## 7. Hiding, sneaking, fleeing
 
-- **Hiding places are rare and fixed.** House: wardrobe in the hall, under the bed in the bedroom (from season 2). Part 2: one per level, such as a hooded beach chair, a big basket, an air pipe, a deck chair with a newspaper, a statue, a mine cart.
+- **Hiding places are rare and fixed.** House: wardrobe in the hall, under the bed in the bedroom (from season 2). Part 2: none named by the guides in levels 1 to 5, where they wait in an area he doesn't come to or on the stairs; one each in levels 6 to 11 and 14 (air pipe, hooded beach chair, big basket twice, dustbin, deck chair with a newspaper twice); two in levels 12 and 13 (statue and mine cart).
 - **The cheaper way is timing.** Two doors lead up from the hall, left to the living room, right to the kitchen. While he goes down one side, you go up the other.
-- **Stairs in part 2 are a safe place.** While Woody is on them, nobody else can enter. Walking up and down holds up the neighbour or his mother (RB28, Cyberly).
+- **Stairs in part 2 are a safe place.** Two staircases, one at each side, make a ring of the four areas, so there is mostly a second way out. While Woody is on them, nobody else can enter. Walking up and down holds up the neighbour or his mother (RB28, Cyberly).
 - **Sneaking** exists in part 1 only. The remaster added it to part 2 without changing the sleeping times, which made these levels harder and more restless (RH41; about 14 of the newest 100 negative reviews). On stairs a tiptoeing Woody has only about a quarter of his speed (RB35).
 - **The remaster's noise bar:** near a sleeper a bar fills while you walk normally and sinks when you tiptoe. Changing quickly between the two buttons gave silent running, a hole in the rules (RB5).
 
@@ -191,7 +191,7 @@ None. No object is simulated; every prank is a finished film with fixed start an
 
 What the makers turn up from level to level:
 
-1. the minimum rating (50, 55, 60 ... 75 % inside each season, then back to 60 %)
+1. the minimum rating: season 1 climbs 50, 55, 60, 65, 70, 75 %; season 2 starts at 75 %, drops to 60 and climbs again (75, 60, 70, 75); season 3 climbs 60, 65, 70, 75 (GRYOnline)
 2. the number of traps (4 in the first, 10 in the twelfth episode)
 3. the size of the house (4, 6, 8 rooms) and with it the ways
 4. zones where only tiptoeing is allowed
@@ -259,7 +259,7 @@ Part 2 starts directly on the ship with text boxes by the man from the TV, a gre
 
 ## 18. Multiplayer
 
-None. But it was played together all the same: 163 of 1,087 positive reviews (15 %, own word search) tell of brothers, sisters, parents, school classes or internet cafés round one screen, everybody shouting where to go. Two critics asked for a second player in 2005 and 2020 (RealGamer on Metacritic; NoobFeed).
+None. But it was played together all the same: about 100 of 1,087 positive reviews (own tally while reading) tell of brothers, sisters, parents, classmates or internet cafés round one screen; 163 contain such a word at all (word search, file 08, point 4). One remembers smaller boys crowding round the chair in a computer club, all shouting what to do next (P43). Two critics asked for a second player in 2005 and 2020 (RealGamer on Metacritic; NoobFeed).
 
 ## 19. What was not found
 

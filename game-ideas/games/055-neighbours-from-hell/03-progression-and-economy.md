@@ -20,11 +20,11 @@ The whole order is one straight line. No episode can be skipped and no side way 
 
 ### Part 2
 
-A world map with six stage sets: ship, China, ship, India, ship, Mexico, ship (`006-world-map-level-choice.jpg`). 14 episodes in one line. Each opens the next. Each has its own coins and its own statuette.
+A world map with seven legs: ship, China, ship, India, ship, Mexico, ship (`006-world-map-level-choice.jpg`). They use six stage sets: one ship, two places in China, two in India, one in Mexico (02, section 4). 14 episodes in one line. Each opens the next. Each has its own coins and its own statuette.
 
 ### Remaster
 
-Four seasons of about six episodes and a final one. The seasons open one after the other, but inside a season you may play the episodes in any order (GameSpew). A good change: who is stuck can go on. The picture of the first level shows that 2 of 4 pranks open the exit; later it is 5 of 8 or 7 of 9, that is 50 to 88 % of the pranks (screenshots 042, 010, 079 and others in `images/index.md`).
+Four seasons of about six episodes and a final one. The seasons open one after the other, but inside a season you may play the episodes in any order (GameSpew). A good change: who is stuck can go on. A flag over the row of coins marks the prank that opens the exit. Read from the pictures: First Trick 2 of 4 (`034-result-screen-collapse.jpg`), Neighbour Over Board! 5 of 8 (`040-remaster-play-view.jpg`), Don't Panic! 4 of 6 (`087-bridge-captain-and-sleeping-mother.jpg`), Action! 7 of 9 (`080-steady-hand-task.jpg`), Eat And Be Eaten 7 of 9 (`081-steady-hand-task-one-life-left.jpg`), Do It Yourself 7 of 8 (`033-remaster-on-the-phone.jpg`). That is 50 to 88 % of the pranks. The other 22 levels: not found.
 
 ### Console version
 
@@ -38,7 +38,7 @@ It does not. Woody walks, works and hides in the last episode as in the first. W
 |---|---|---|---|---|
 | Rooms or areas | 4 | 6 | 8 | 4 to 5 larger ones |
 | Pranks | 4 to 9 | 6 to 7 | 8 to 10 | 4 to 9 |
-| Places to hide | 1 | 2 | 2 | 1 to 2 |
+| Places to hide | 1 | 2 | 2 | none named in levels 1 to 5, then 1, in levels 12 and 13 2 |
 | Guards | none | parrot | dog | mother (from level 6) |
 | New tool | mobile phone (one episode) | none | dog whistle (one episode) | coin phone (one episode), trades with other figures |
 | Time | 5 to 6 min | 6 to 7 min | 10 min | open |
@@ -116,7 +116,7 @@ Repetition exists all the same, inside an episode: at every new start you collec
 
 **Sales.** More than 200,000 copies on PC by January 2005 (publisher's own number). In Russia, Poland, Hungary and China most early players had pirate copies, bargain discs or a school PC; they say so themselves, and many bought it 10 or 15 years later as thanks (see 08).
 
-**What sales do.** The compilation got 128 positive reviews in November 2016 alone, against 10 to 40 in a normal month (Steam review history). A deep sale of an old, cheap game works like a new launch.
+**What sales do.** The compilation got 128 positive reviews in November 2016 alone, against 6 to 27 in the other months of 2016 (Steam review history). The cause is not proven: the Steam news name no sale, but 3 of the 24 reviews of that month in our sample name a discount price of those days (P218, P222, P227). Guess: a deep sale of an old, cheap game works like a new launch.
 
 ## 8. What felt fair and unfair
 
