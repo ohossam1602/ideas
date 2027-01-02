@@ -36,7 +36,7 @@ There are no levels, points, skills, upgrades or money. Progress is: new areas, 
 | Entrance Hall | first hub | red growth blocks the way |
 | Laboratory | chemistry pot | memory capsule; the stair falls |
 | Archives | throwing to break walls; a timed lever puzzle | the first servant is glimpsed |
-| Wine Cellar | **laudanum** (not for ours); four chemicals | a door is thrown in |
+| Wine Cellar | **laudanum** (not for ours); four chemicals | a door bangs, nobody comes |
 | Refinery | acid, crank and pulley | first servant that hunts; closets |
 | Cellar Archives, Archive Tunnels | hollow needle; bait | invisible water monster; chase |
 | Back Hall | second hub | rest |
@@ -55,16 +55,16 @@ There are no levels, points, skills, upgrades or money. Progress is: new areas, 
 
 ## 3. The resource economy
 
-Supplies along one full route of guide W, counted by us (115 tinderboxes, 23 oil flasks and 7 barrels, 14 laudanum), and all tinderboxes on the maps (151, from a full list, GamePretty, 2021):
+Supplies along one full route of guide W, counted by us and counted again on 2027-01-02 (116 tinderboxes, 23 oil flasks and 7 barrels, 14 laudanum), and all tinderboxes on the maps (151, from a full list, GamePretty, 2021):
 
 | Part | Tinderboxes on the route | Tinderboxes in all | Oil (flasks + barrels) | Laudanum |
 |---|---|---|---|---|
-| 1: halls, laboratory, cellar, refinery | 29 | 45 | 10 | 2 |
-| 2: water, Back Hall, Study, Storage, Machine Room | 32 | 40 | 5 | 3 |
+| 1: halls, laboratory, cellar, refinery | 30 | 45 | 10 | 2 |
+| 2: water, Back Hall, Study, Storage, Machine Room | 33 | 40 | 5 | 3 |
 | 3: prison, water works, morgue, sewer | 26 | 27 | 11 | 6 |
-| 4: Nave, Choir, Transept, Cells, Sanctum | 28 | 39 | 4 | 3 |
+| 4: Nave, Choir, Transept, Cells, Sanctum | 27 | 39 | 4 | 3 |
 
-The route misses 36 of the 151, the number a player also gives for the achievement (P723). The totals per part come from the list's running count; two boxes in it have no stated place.
+The route misses 35 of the 151, the number a player also gives for the achievement (P723). The totals per part come from the list's running count. It does not say where two of its boxes lie; they are in the chest of the Back Hall (guide G, and a player's own count under the Steam map guide).
 
 **Rules that keep it fair**
 
@@ -75,7 +75,7 @@ The route misses 36 of the 151, the number a player also gives for the achieveme
 - A solved puzzle refills sanity: low sanity gets a big gift, high sanity a small one (see `01-gameplay.md`).
 - Hard Mode takes the slack away: fewer supplies, saving costs 4 tinderboxes, oil barrels give only 10.
 
-**Cut money system.** The files still hold "thalers", coins in bags of 10, 25 and 50 for special chests and oil barrels. It was removed during 2010, with level statistics and most items per map.
+**Cut money system.** The files still hold "thalers", coins in bags of 10, 25 and 50 for special chests and oil barrels. It was removed during 2010. Grip lists what else went in the same clean-up: the bar that showed how much of a level was done, and many of the things that lay about in each map (The Escapist, 2011).
 
 ## 4. Rewards
 
@@ -101,7 +101,7 @@ The route misses 36 of the 151, the number a player also gives for the achieveme
 | price | rarely complained about (about 4 of 1,037 negative reviews); many got it free |
 | supplies | Adventure Gamers: supplies "perfectly paces" so that they are scarce without trapping the player; P165: just enough oil and tinderboxes to stay tense but not too hard |
 | surplus | others finish with 40 or more boxes (N258) |
-| missable | the tinderboxes of the first Nave visit cannot be taken later (GamePretty) |
+| missable | what was not taken on the first visit to the Nave (11 tinderboxes) and the Chancel (3) cannot be taken later: these maps are replaced by broken ones (GamePretty) |
 | one box per candle | Bit-tech: odd that candles standing side by side cannot light each other |
 | death | free death is seen as fair by some and as pointless by others (see `08`, point 15, and `09`, point 8) |
 | hints | hints claim that looking at monsters or low sanity brings them nearer; the code has no such rule, so players played more carefully than needed |
