@@ -291,3 +291,7 @@ Base/High extras: I Am Toaster (PC; quest The Eucharist = piece of bread on the 
 - check: form complete, 27.7k words; quotes: only on-screen texts flagged. Now 2nd advisor call.
 - spot-checked 02 (forms, quests, achievements %, places, items); fixed several unsupported lines (zombie types, bodyguards, mafia, 36 eggs, minifun, Carter). Waiting for 2nd advisor turn.
 - DONE: advisor (2nd) points mended; check: form complete; quotes: only on-screen texts flagged. Handed back.
+
+### Taken over (2027-01-02)
+- This game was one of those kept for the Claudes without GitHub. It was taken from them at the owner's word of 2027-01-02. On GitHub there was no sign that somebody had already handed in work on it. If a result still comes in, compare it with this state first.
+- Work goes on from the first repair, on a Linux computer whose network settings refuse every outside website. So repairs and checks rest on the pages, reviews, Steam texts and pictures saved in `_work`.
