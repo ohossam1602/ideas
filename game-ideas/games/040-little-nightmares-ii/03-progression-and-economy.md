@@ -26,9 +26,9 @@ This is "gain by loss": each time the player feels safe with something (weapon, 
 
 - **Chapter length** in a perfect run: 24, 36, 33, 35 and 13 minutes (gamepretty). A first run takes about twice to two and a half times as long.
 - **Something new** comes all the time: 74 scenes in 142 minutes are one new situation about every 2 minutes in a perfect run, and every 4 to 5 minutes in a first run.
-- **Wave form inside a chapter:** quiet way in, small puzzles, first sight of the owner, hiding, separation, chase, short quiet end. Chapter 2 and 3 each have two long middle parts, which is probably where players feel repetition (guess).
+- **Wave form inside a chapter:** quiet way in, small puzzles, first sight of the owner, hiding, separation, chase, short quiet end. Chapter 2 and 3 each have two long middle parts. There players feel repetition first: one stopped in the wards because the same run with the torch, done again and again, had used up the fear (P850); another writes "Same situations again and again" (N621).
 - **Rest places:** the school yard, the walk over the beam in the rain, the vents. They are short, 10 to 60 seconds (guess).
-- **The end** is faster in story and slower in play: the last hour has slow walking near the Thin Man, a maze and four rounds with the giant Six. Some players call exactly this part drawn out.
+- **The end** is faster in story and slower in play: the last hour has slow walking near the Thin Man, a maze and four rounds with the giant Six. Some players call exactly this part drawn out (P754, P823, N860).
 
 ## Rewards
 
@@ -45,7 +45,7 @@ This is "gain by loss": each time the player feels safe with something (weapon, 
 ## Grind, repetition, replay
 
 - **No grind, no daily tasks, no waiting times, no energy, no online duty.**
-- **Second run:** under 3 hours (Cultured Vultures). Players replay to see the ending with other eyes. One sums it up: first run "Six, hands, hold hands, through the levels together", second run a curse and "don't come near me" (P353, translated from Chinese).
+- **Second run:** under 3 hours (Cultured Vultures). Players replay to see the ending with other eyes. One sums it up: first run "Six, hands, hold hands, through the levels together" (translated), second run a curse and "don't come near me" (P353, translated from Chinese).
 - **Chapter menu:** one can start any finished chapter from its beginning, but not a scene inside it. Who misses the last remain of a chapter plays up to 40 minutes again.
 - **Danger:** collected things are normally kept when one leaves a chapter (Cultured Vultures), but at least eight negative reviews report a counter that stayed too low or an achievement that did not come (N612, N655, N795, N816), or a saved game that jumped back or was gone after choosing an old chapter (N180, N439, N473, N924).
 - **Everything (100 %):** two and a half hours with a perfect guide, in practice two to three runs. Players call the list friendly: there is no prize for finishing without dying.

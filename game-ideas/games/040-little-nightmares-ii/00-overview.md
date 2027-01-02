@@ -58,7 +58,7 @@ Two things stand out. First, the highest peak (10,484) and the highest monthly a
 | IGN, VideoGamer | 7 of 10 |
 | Push Square | 6 of 10 |
 
-(Collected on Wikipedia and on the pages of the magazines, all first published in February and March 2021.)
+(Collected on Wikipedia, on Metacritic's own page for the Xbox One version and on the pages of the magazines, all first published in February and March 2021.)
 
 Prizes: the NAVGTR Awards for the year 2021 went to the game for character design and as best puzzle game; it was nominated at the Golden Joystick Awards 2021 for visual design and for audio (Wikipedia).
 

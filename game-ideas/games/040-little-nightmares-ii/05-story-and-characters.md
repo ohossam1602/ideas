@@ -94,7 +94,7 @@ That this question is open is probably the main reason why people still write ab
 - **Habits:** writes, collects jars, turns her head before her body, practises the piano alone. A piano player among the reviewers hears temper in it: the left hand hammers every triplet (P593).
 - **Role:** the warden of the whole school. She comes back in five scenes of one chapter (class room, glass store, library, laboratory, music room with air shaft; `02-content.md`, 2.8 to 2.18), each time with a new rule for the player, and a child she sees has the pupils after it as well (Cultured Vultures). PC Gamer finds her used too often.
 - **End:** none. She is simply left behind, which keeps her frightening.
-- **Memorable:** the monster that positive reviews name most: about 80 of 998 (word count, so rough).
+- **Memorable:** the monster that positive reviews name most: about 90 of 998 (word count, so rough).
 
 ### The Bullies (chapter 2)
 - **Looks:** pupils with porcelain heads, black hollow eyes, some cracked open like a cup (`006-porcelain-bullies-boy-and-girl.jpg`).
@@ -142,7 +142,7 @@ That this question is open is probably the main reason why people still write ab
 
 ### Small parts
 - **The Nome** (add-on): a shy tiny creature with a pointed hat, known from the first game.
-- **The Lady:** the ruler of the ship in the first game; here only a small statue in a flat that is entered from the roofs (`02-content.md`, "The 18 Glitching Remains", chapter 4, fourth remain).
+- **The Lady:** the ruler of the ship in the first game; here only a small statue in a flat that is entered from the roofs (`02-content.md`, table of the Glitching Remains, chapter 4, fourth remain).
 - **The Glitching Remains:** shadows of children who did not get through.
 
 **More of the story outside the game:** a podcast (2023), a comic, a novel and an earlier phone game tell of other children in the same world (Steam news). Some players say that comics and videos help to make sense of the end (P323, P702; N433 misses answers even at 100 %); one recommends the game just as much to players who know none of them (P67).

@@ -1,6 +1,6 @@
 # Little Nightmares II: sources
 
-Everything was read on 2026-12-25 with a tool that asks each site at most once a second, follows its rules for programs and stops where a site refuses. No sign-in, no paid page, no way round a block. Texts and pictures are for our own study only.
+Everything was read on 2026-12-25 with a tool that asks each site at most once a second, follows its rules for programs and stops where a site refuses. No sign-in, no paid page, no way round a block. Texts and pictures are for our own study only. The repair of January 2027 worked only from these saved pages, pictures and reviews; no new page could be opened then, and no search was made.
 
 ## Steam
 
@@ -10,6 +10,9 @@ Everything was read on 2026-12-25 with a tool that asks each site at most once a
 | https://store.steampowered.com/news/app/860510/ | 2026-12-25 | all 46 announcements and patch notes |
 | https://steamcommunity.com/achievements/860510 | 2026-12-25 | names of the achievements and the share of players who have the open ones |
 | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | the player reviews (Valve's documented interface; the older address was switched off on 2026-10-22) |
+| https://steamcommunity.com/stats/860510/achievements/ | 2026-12-25 | the 18 open achievements with their share; the 17 hidden ones stand there only as a number, without share (asked for a pause at the first try, opened later) |
+| https://store.steampowered.com/app/1282531/ | 2026-12-25 | the "Digital Content Bundle": what is in it, 9.99 USD, 4.99 on sale, 69 % good of 357 reviews |
+| https://steamcommunity.com/app/860510/discussions/0/3105765614228494692 | 2026-12-25 | question of February 2021 about button signs for a PlayStation pad; no working answer |
 | https://steamcommunity.com/app/860510/screenshots/ | 2026-12-25 | eight players' pictures; the single addresses are in `images/index.md` |
 
 **How the reviews were chosen and counted.** 1,000 negative and 1,000 positive ones were fetched, from ten equal periods between 10 February 2021 and 23 December 2026, the most helpful of each period, in 23 languages (English 715, Chinese 605, Russian 234, the rest in 20 other languages). 1,997 had a text, one of these was only a row of stars. **The other 1,996 were all read,** 998 negative and 998 positive. Per cent numbers in this manual are my own count over these texts. They were noted while reading and checked with a word search, so they are right to about two or three points in a hundred. The sample is not a picture of all buyers: helpful reviews are longer and more thoughtful than the average, and half of the sample is negative although only 7 % of all reviews are.
@@ -90,6 +93,8 @@ Everything was read on 2026-12-25 with a tool that asks each site at most once a
 | https://www.gamepressure.com/little-nightmares-ii/chapter-4-reaching-the-tower/z9e2aa | 2026-12-25 | 4 Glitching Remains |
 | https://www.gamepressure.com/little-nightmares-ii/beginners-guide/z3e284 | 2026-12-25 | tips for beginners |
 | https://www.gamepressure.com/little-nightmares-ii/controls-keybinds/zfe253 | 2026-12-25 | buttons |
+| https://gameskeys.net/little-nightmares-ii-controls-guide | 2026-12-25 | keys on the keyboard; the same as on the game's own page |
+| https://www.magicgameworld.com/?p=48106 | 2026-12-25 | buttons of the pad; the same as on the game's own page |
 | https://www.gamepressure.com/little-nightmares-ii/game-editions/z1e255 | 2026-12-25 | editions and first prices |
 | https://www.gamepressure.com/little-nightmares-ii/games-length/z2e256 | 2026-12-25 | length |
 | https://www.gamepressure.com/little-nightmares-ii/trophies-achievements/z1e29a | 2026-12-25 | all achievements with points |
@@ -115,6 +120,7 @@ Everything was read on 2026-12-25 with a tool that asks each site at most once a
 
 | Address | Read on | What came from it |
 |---|---|---|
+| https://www.metacritic.com/game/little-nightmares-ii/critic-reviews/?platform=xbox-one | 2026-12-25 | 79 on Xbox One from 26 tests: 17 good, 8 mixed, none bad (the page counts 25) |
 | https://www.pcgamer.com/little-nightmares-2-review/ | 2026-12-25 | 76: mood, Teacher, fights |
 | https://www.gamesradar.com/little-nightmares-2-review/ | 2026-12-25 | 4/5: camera, sound, dying to learn |
 | https://www.shacknews.com/article/122669/little-nightmares-2-review-terror-in-the-big-city | 2026-12-25 | 9: length, sound |
@@ -215,7 +221,6 @@ Several larger sites are closed to programs in general and were therefore not tr
 | https://www.nintendolife.com/reviews/nintendo-switch-2/little-nightmares-iii | 2026-12-25 | refused | test of part three |
 | https://www.fangoria.com/reanimal-review-little-nightmares-3/ | 2026-12-25 | refused | test of Reanimal |
 | https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=860510&format=json | 2026-12-25 | refused | rates of the 17 secret achievements, and with them the share of players who finish each chapter |
-| https://steamcommunity.com/stats/860510/achievements/ | 2026-12-25 | asked for a pause | rates of the 17 secret achievements, and with them the share of players who finish each chapter |
 | https://steamhunters.com/apps/860510/achievements | 2026-12-25 | refused | rates of the 17 secret achievements, and with them the share of players who finish each chapter |
 | https://www.trueachievements.com/game/Little-Nightmares-II/achievements | 2026-12-25 | refused | rates of the 17 secret achievements, and with them the share of players who finish each chapter |
 | https://completionist.me/steam/app/860510/achievements | 2026-12-25 | refused | rates of the 17 secret achievements, and with them the share of players who finish each chapter |
@@ -228,7 +233,10 @@ Several larger sites are closed to programs in general and were therefore not tr
 |---|---|
 | Exact size of the team for this game | Wikipedia (game and studio), four interviews, official site |
 | Copies sold of this game alone after the first month | Wikipedia, Bandai Namco news, Steam news |
-| Price of the add-on alone | Steam, gamepressure, press (one player review names 9.99) |
+| An offer of the add-on entirely by itself | Steam sells it only in the "Digital Content Bundle" for 9.99 USD (page 1282531); gamepressure and the player reviews name no other way (prices there: N34, N148, N392) |
+| Whether the pad shakes while one tunes a television | both walkthroughs, PCGamingWiki, the ten player reviews that name the shake |
+| Whether the Thin Man reacts to steps or to the call | both walkthroughs, player reviews |
+| Whether music plays while the hero falls at the end | walkthroughs, explanation of the ending, music review, player reviews |
 | Share of players who finish each chapter | Steam (the achievements for it are secret), six achievement sites (all closed) |
 | Pictures of main menu, chapter menu and pause menu | PCGamingWiki, gamepressure, Cultured Vultures, twelve press tests, two picture collections of menus (closed or not there) |
 | Button layout on Switch | gamepressure, PCGamingWiki, Switch tests |

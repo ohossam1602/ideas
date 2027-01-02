@@ -1,6 +1,6 @@
 # Little Nightmares II: sound and music
 
-I could not listen to the game itself. This file rests on the audio director's own words (Unreal Engine interview, May 2021), a music critic (gamemusic.net, 9 April 2021), 18 press reviews and 1,996 player reviews. Sound and music are praised in about 314 of the 998 positive reviews (31 %) and in many negative ones too. I found almost no complaint about them.
+I could not listen to the game itself. This file rests on the audio director's own words (Unreal Engine interview, May 2021), a music critic (gamemusic.net, 9 April 2021), 18 press reviews and 1,996 player reviews. Sound and music are praised in about 314 of the 998 positive reviews (31 %) and in many negative ones too. I found almost no complaint about them; one Chinese review misses catchy new tunes, since the good ones are mostly variations on the first game (P810).
 
 ## 1. Who and what
 
@@ -61,8 +61,9 @@ They start early, from drawings and rough play tests, not from finished levels.
 | **Grunts, heavy breath, creaking above** | Doctor | he is on the ceiling, look up |
 | **Shot** | Hunter | cover holds only one shot |
 | **White noise and warped speech** | televisions | a portal, a Viewer, or the Thin Man |
-| **His own theme** | Thin Man | he is coming; one player: it "really makes you panic" |
-| **Rain** | whole Pale City | outside or inside; under a roof it feels like shelter (guess) |
+| **A steady ticking** | the dream corridor with the eye door (Cultured Vultures, explanation of the ending) | time; a quiet hint that the story runs in a ring |
+| **His own theme** | Thin Man | he is coming; one player: it "really makes you panic" (P189). In his corridor chase there is only the hiss of a broken signal and one heavy heartbeat (P618) |
+| **Rain** | whole Pale City | outside or inside; one player praises the sound of this rain by itself (P307). Nintendo Everything names rain on the windows among the noises that fill the rooms |
 | **Growl of a stomach** | extra scene | hunger, the start of the first game |
 
 ## 5. How sound helps the play
@@ -72,24 +73,24 @@ They start early, from drawings and rough play tests, not from finished levels.
 3. **Sound replaces text.** The one call button says "come", "help", "look here".
 4. **Silence is a tool.** Shacknews and NME both praise that long parts are quiet; one waits for something.
 5. **Direction:** in the Enhanced Edition one hears from which side danger comes.
-6. **Being under water** makes the voice dull and hurried (player).
+6. **Being under water** makes the voice dull and more and more hurried until the hero comes up for air (P736).
 
 ## 6. What players say
 
-- "Atmosphere and sound design hit harder than any jump scare ever could." (355 people found this review helpful)
-- "In this game even silence sounds scary." (translated from Russian)
-- "Every booming footstep on a floor above you, the creak of a rotting floorboard, and the rasping breaths": one review with 62 helpful votes advises good headphones.
+- "Atmosphere and sound design hit harder than any jump scare ever could." (P778; 355 people found this review helpful)
+- "In this game even silence sounds scary." (P907, translated from Russian)
+- "Every booming footstep on a floor above you, the creak of a rotting floorboard, and the rasping breaths": one review with 62 helpful votes advises good headphones (P35).
 - "The rattle of the mannequins lurching through the dark is also going to take some time to fade." (GamesRadar+)
-- Fans hear the album outside the game. One names a track, *Lost in Transmission*, which rang in his head for a whole afternoon (translated from Chinese).
+- Fans hear the album outside the game. One names a track, *Lost in Transmission*, that kept ringing for a whole afternoon after the headphones were off (P287, translated from Chinese).
 
 ## 7. What is weak
 
 | Point | Why it matters |
 |---|---|
-| **The door maze in the tower can be solved only by ear.** | Deaf and hard-of-hearing players, or anybody without sound on a train, must guess. A wrong door means starting again. Two negative reviews in my sample name it; one says it must be especially frustrating for the hard of hearing |
+| **The door maze in the tower can be solved only by ear.** | Deaf and hard-of-hearing players, or anybody without sound on a train, must guess. A wrong door means starting again. Four negative reviews in my sample name exactly this: N523 (especially frustrating for the hard of hearing), N547 (people with hearing trouble had better not buy), N402 (the last level "impossible" without a guide if one cannot hear), N313 (a player whose computer has no sound). Two more were stuck there without naming the ear (N366, N860) |
 | Only one volume slider on PC | Heartbeat, screams and music cannot be set apart. The third game later got separate sliders for enemies and friends, and a night mode (Bandai Namco, 19 May 2026) |
 | No words or signs for sounds | No picture for "she stopped writing" |
-| The shake in the gamepad cannot be switched off | Reported by one player and by PCGamingWiki |
+| The shake in the gamepad cannot be switched off | Reported by one player, who also failed to switch it off in Steam (N506), and by PCGamingWiki |
 | Same scream at each repeated death | After ten tries the loudest sound becomes noise (guess, follows from complaints on repeated deaths) |
 
 ## 8. What to learn for our own game

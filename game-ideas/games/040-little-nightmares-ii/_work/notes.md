@@ -243,3 +243,18 @@ LN1 Enhanced Edition: "Additional helpers have been added for an overall better 
 - All 13 files and images/index.md done; gm check: form complete (31,285 words, 100 pictures). gm quotes: only 5 screen texts left.
 - Re-read 00-12 and mended unsupported claims about reviews, counts of other games, a co-op point (09-20). Next: gm advisor, then hand in.
 - After the advisor (2026-12-25): mended its list (peak/average in 00, two sources for developer, score ranges in 10, counts in 09-2 and 08-16, sources and pictures in 04, pupils' habits, small crown, wording in 01/03/05/07). Advisor used once. c166 not swapped for 080 (other hat, frame-rate counter in the corner).
+
+## First repair (January 2027), from checks/040-1.md
+- All 6 gaps and the 9 small rows mended, each looked up first; the checker was right in all of them.
+- The manual named only four review numbers (all in 07, all right). So every claim that rests on a player was looked up in the full texts and now carries its review number in 01, 03 to 09. All quotes and vote counts stand in the named reviews (script `_work/tmp/vid.py`).
+- Wrong or too low counts put right: door maze and hearing 4 reviews instead of 2 (N313, N402, N523, N547); "the game recommends a pad" 8 instead of 2; pad keys fixed 9 instead of 7; lost key changes 4; Enhanced Edition named in 42 reviews instead of 36; missing puzzle items counted again (toy/key 37, crank 17, chess top 19, lift 13, fuse 16, television/remote 10, hammer/axe/seat 6); Teacher about 90, mannequins about 70 of 998 positive texts; "brown" in 09-19 was a misreading (N828 says too dark).
+- Guesses replaced by sources: why things vanish (patch note of 17 March 2021: objects disappear "especially when the player died and respawned"), why Six fails (same note), tags (store page: "Popular user-defined tags"), Mokujin mask (P487), yellow coat draws the eye (N331, P962), why two play well (P737), shake (P12).
+- Brightness in 04 measured again with a named threshold (script `_work/tmp/col.py`, 12 % column). The older figures (45/44/61/62/36/32 %) could not be repeated with any threshold.
+- 09: points 6 (keyboard) and 7 (fighting) changed places, so that the order follows the share; 11 follows (09-6 = keyboard, 09-7 = fighting).
+- Small searches through all reviews: `_work/tmp/rv.py "REGEX" width max N|P`; single reviews in full: `_work/tmp/pr.py N53 P571`.
+
+## Problems and blockers
+- No web page could be opened in this repair (the network of the computer refuses websites) and no search was made. Asked for and not among the saved pages: a page on how the television is tuned that speaks of the shake of the pad (not found in the two walkthroughs, PCGamingWiki and the ten reviews on the shake: the claim was dropped and "not found" written).
+- Still not found: pictures of main menu, chapter menu and pause menu; layout of the Switch pad; size of the team; copies of this game alone after the first month; rates of the 17 hidden achievements; whether music plays under the fall; whether the Thin Man hears steps or the call; an offer of the add-on outside the bundle.
+- Two scenes in the table of the Glitching Remains (chapter 2 third, chapter 3 third) are placed by the order in the guide and the video only, and marked as guess.
+- Market prices are of 2026-12-25 (the sale ended on 4 January 2027).

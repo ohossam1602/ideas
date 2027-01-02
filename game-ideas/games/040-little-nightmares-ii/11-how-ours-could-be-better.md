@@ -29,10 +29,10 @@ Taken as principles, not as pictures, figures or scenes.
 |---|---|---|
 | Bending things with a power of the mind | not for ours | a home-made box with a dial and a wire: the child turns the wave, lamps hum, houses lean |
 | People stepping from a roof | not for ours | people who walk in a circle and do not notice that the wall is open |
-| Fights with a hammer | 09-6 | winning with the room (improvement 10) |
+| Fights with a hammer | 09-7 | winning with the room (improvement 10) |
 | One touch = death everywhere | 09-3 | one near miss per scene (improvement 3) |
 | A maze that only ears can solve | 09-16 | sound and light together (improvement 16) |
-| Three buttons held at once | 09-7 | switches and automatic grip |
+| Three buttons held at once | 09-6 | switches and automatic grip |
 | One single saving point | 09-2 | three, plus a *Set this room back* button |
 | Credits without a way out | 09-12 | hold a button |
 | A paid hat, or a hat only for early buyers | 09-18, 09-8 | everything can be found in the game |
@@ -59,7 +59,7 @@ Answers 09-1 and 09-3.
 Answers 09-3.
 - The first touch of a hunter in each scene leads to a short struggle of one second: a sleeve tears, a lamp falls, or the companion pulls him free. After that he runs on, louder and more frightened.
 - The second touch ends the scene.
-- So the player has "room to panic", which the first part gave and the second took away (review with 101 votes).
+- So the player has "room to panic", which the first part gave and the second took away (N369, 101 votes).
 - **Test:** more than half of the players survive a chase within three tries, and at least a third by a near miss.
 
 ### 4. No try is like the one before
@@ -73,7 +73,7 @@ Answers 09-2.
 - Each needed thing knows its room. If it falls through the floor or rolls behind a wall, it lies in its place again after three seconds, with a small sound.
 - *Set this room back* stands in the pause menu.
 - The last three saving points are kept, not one.
-- A machine plays every room through each night in many ways and reports what cannot be finished. Take the five known faults of this game (missing crank, missing chess top, burned toy without key, hanging lift, lost fuse) as the first test cases.
+- A machine plays every room through each night in many ways and reports what cannot be finished. Take the six known faults of this game (missing crank, missing chess top, burned toy without key, hanging lift, lost fuse, television that does not answer) as the first test cases.
 
 ### 6. What is solved stays solved
 Answers 09-11 and 09-14.
@@ -94,7 +94,7 @@ Answers 09-4, keeps 08-8.
 - Three scenes, three ideas: one figure in front, one behind, one that carries a lamp of its own. Then the lamp breaks.
 
 ### 9. A page of helps from the first day
-Answers 09-7, 09-13.
+Answers 09-6, 09-13.
 - All keys and pad buttons free, and they stay so after a restart. Two actions may lie on separate keys.
 - Switch or hold for run, crouch and grip. A setting "one hand only".
 - Outlines for hero, friend, danger and useful things, each on or off. Three filters for colour-blind people. Size of letters.
@@ -103,7 +103,7 @@ Answers 09-7, 09-13.
 - The third game got such a list years later. We bring it on day one and win the players who had to give up with sore fingers.
 
 ### 10. Win with the room, not with the hammer
-Answers 09-6.
+Answers 09-7.
 - The child never fights. It shuts a door on a hand, drops a shelf, spills soap, lures one foe into the trap of another, rings a bell at the other end of the corridor.
 - Each room with foes has at least three such things, two of them visible at once.
 - A victory is a joke and a relief at the same time, and it shows brains.
@@ -206,7 +206,7 @@ Answers 09-8, 09-2 and 09-18.
 - **Keys and mouse are full members.** Mouse moves the light freely in all directions. Space jumps, left button grips (hold or switch), right button aims the light. Shift by double tap or hold. No slide with two keys of the same finger: one key ducks, and in running the same key slides.
 - Smooth walking with keys: a short tap is a step, a longer press speeds up; on beams and planks the hero holds the middle by himself.
 - **Any screen:** 16:9, 16:10, 21:9, 32:9 with a stage curtain at the sides if a room is narrower; real HDR; 30 to 240 frames.
-- **Weak computers:** a picture setting for the graphics chips of cheap laptops. One player writes that this game ran fine even on a "worse than average potato laptop", as praise.
+- **Weak computers:** a picture setting for the graphics chips of cheap laptops. One player writes that this game ran fine even on a "worse than average potato laptop", as praise (P156).
 - **Handhelds:** letters at least 9 points high on seven inches, a Steam Deck profile from day one.
 - **No second account, no launcher, no question which version to start.**
 - A free part to try, about 30 minutes long, which ends directly before the first great fright and keeps the save for the full game.
