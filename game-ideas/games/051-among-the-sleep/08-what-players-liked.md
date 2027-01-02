@@ -65,7 +65,7 @@ On Steam 89 % of 8,508 reviews are positive (2026-12-25). Half of the positive w
 ### 8. Teddy, and the button to hug him
 
 - **What:** one key presses the bear to the chest; he glows and the fear gets smaller.
-- **How often:** 56 positive reviews use a word for hugging (word count); about 30 speak warmly of Teddy (rough).
+- **How often:** about 50 positive reviews use a word for hugging the bear (word search in fourteen languages, each hit looked at: 54 of 66 hits mean the bear; word list in 12, section 11); about 30 speak warmly of Teddy (rough).
 - **Why:** it is the only friendly verb in the genre, it fits the age, and it does something.
 - **Quotes:** "If things get too rough, hug your teddy" (2016). "its amazing that you can hug your teddy when you're scared" (2021)
 - **For a new game:** give comfort a key. But it must stay useful all the way (see 09-14).
@@ -89,7 +89,7 @@ On Steam 89 % of 8,508 reviews are positive (2026-12-25). Half of the positive w
 ### 11. Doing things with the hands
 
 - **What:** pulling, pushing, climbing, turning; crawling is quicker than walking and gets under everything; toys can be thrown, blocks can spell words.
-- **How often:** about 40 (rough); 84 positive reviews mention crawling (word count).
+- **How often:** about 40 (rough); 85 positive reviews use a word for crawling (word search, list in 12, section 11).
 - **Why:** simple tasks become an adventure; one feels strength and clumsiness at once.
 - **Quotes:** "The mechanics of your character's crawling is strangely nice. Unstoppable baby that can crawl over almost anything." (2017). "NOT a walking sim! It's a toddling sim." (2018)
 - **For a new game:** movement itself can be the toy. Even a player who disliked the game liked arranging letter blocks best (2016).
@@ -113,14 +113,14 @@ On Steam 89 % of 8,508 reviews are positive (2026-12-25). Half of the positive w
 ### 14. The museum and the open talk of the makers
 
 - **What:** a walk through models, sketches, cut ideas and the first ending; spoken comments in the levels.
-- **How often:** 40 positive reviews mention the museum (word count), nearly all with praise.
+- **How often:** 41 positive reviews mention the museum (word search, list in 12, section 11), nearly all with praise.
 - **Why:** it answers the questions one has after the end and shows honest mistakes.
 - **Quotes:** it adds "A LOT of depth and value" (2020). "Probably the only game where I did enjoy the museum." (2020)
 - **For a new game:** cheap, loved, and good for the studio's name. Do not hide it behind collecting.
 
 ### 15. Good will: free additions
 
-- **What:** Prologue, new edition, languages, all free.
+- **What:** Prologue, new edition, languages, all free. Two of these gifts, the Prologue and the spoken comments, were stretch goals of the Kickstarter campaign, so a promise kept rather than a pure gift (Steam news, 2014-10-31; Wikipedia).
 - **How often:** about 20 (rough).
 - **Why:** buyers of 2014 got more in 2017 without paying.
 - **Quote:** "I love when developers do this" (a Linux news site, 2017).

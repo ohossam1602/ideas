@@ -30,10 +30,10 @@ So the rule is: **heard first, seen late, shown shortly.** The good scares of th
 | The own body | quick, dry breath through nose and mouth, coos, a heartbeat | makes the player small. Joystiq praises the breath (2014-05-29); "I have never heard a heartbeat sound effect done so well and so subtly in ANY game" (player, 2022) |
 | The house | creaking and groaning boards, humming television, a washing machine that sounds like somebody crying for help, rain, thunder | everyday things become suspicious |
 | The unseen person | steps, a door handle that rattles, glass breaking (Engadget 2013; Mash Those Buttons 2013; players) | the question "who is that?" One tester hid in a closet for five minutes only because of steps |
-| The places | swamp water that "bubbles with a thick pop" (Joystiq), splashing at each step in the marsh, a river, creaking doors (player, 2023) | gives a fogged place a body |
+| The places | swamp water that "bubbles with a thick pop" (Joystiq), splashing at each step in the marsh, a river, creaking doors (player, 2023); crunching bones when the child goes into the water, as if something ate it (player, 2014) | gives a fogged place a body |
 | Monsters | a hummed lullaby for the woman; a rising grating and screeching noise when either monster is in view | a warning that one can hear before one sees, and a punishment for looking |
 | Music | low, dark tones, single notes of a music box, few melodies | mood; seldom noticed as music ("either it was forgettable or there wasn't any", player, 2020) |
-| Voices | Teddy, mother, father | story and aims |
+| Voices | Teddy, mother, father; the toys in the Prologue (Steam news, 2015-02-11) | story and aims |
 
 ## 4. The most important sounds
 
@@ -55,7 +55,7 @@ So the rule is: **heard first, seen late, shown shortly.** The good scares of th
 
 - **Teddy:** warm and slightly eerie at once: "comforting and unsettling at the same time. How he managed that, I can't even hazard a guess" (player, 2018). Many suspect him because of the voice. The actor recorded him in several versions, from evil to kind, as the role changed.
 - **Mother:** "loving, caring, and struggling to keep a straight face in front of the baby" (player, 2019). A minority finds her unconvincing (2022).
-- **Father:** a few sentences at the end; players hear Teddy in him.
+- **Father:** a few sentences at the end; players hear Teddy in him. In the memories one hears voices that belong to them (players, 2020 and 2025), once the mother shouting that she won't give the child up (Windows Central, 2016).
 - Between the talkers there is much silence. From the third level on Teddy hardly speaks. A player reports from the museum boards that the studio cut his chatter on purpose, because it weakened the fear (2025, translated).
 
 ## 7. Settings

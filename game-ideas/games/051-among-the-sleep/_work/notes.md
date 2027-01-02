@@ -392,3 +392,12 @@ TOTALS negative: 901 read (N1-N901).
 ### Taken over (2027-01-02)
 - This game was one of those kept for the Claudes without GitHub. It was taken from them at the owner's word of 2027-01-02. On GitHub there was no sign that somebody had already handed in work on it. If a result still comes in, compare it with this state first.
 - Work goes on from check round 2, on a Linux computer whose network settings refuse every outside website. So checks and repairs rest on the pages, reviews, Steam texts and pictures saved in `_work`.
+
+### Second repair (2027-01-02)
+- All 9 gaps of checks/051-2.md and its small things mended; every fact looked up in the saved reviews, pages, Steam news and pictures 007, 082, 118. No web call made.
+- Counts made again with `_work/tmp/r2_count.py` (word lists now in 12, section 11): hugging 54 of 66 hits, crawling 85, museum 41, headset complaints 21, games named in 10 now with Russian and Chinese spellings.
+
+## Problems and blockers
+- Every outside website is refused on this computer, so nothing new could be opened; all corrections rest on the saved material.
+- Not found in it: what lights the dark rooms of the Prologue (no Teddy there), what the toys of the Prologue say, the console's commands apart from `fov` (one review speaks of a code for floating through walls and doesn't name it), the full list of stretch goals, where the player of 2014 read the 32.8 %.
+- The names of the Prologue dolls, the content of the museum chest and the number of pyjamas stay open (12, section 10).

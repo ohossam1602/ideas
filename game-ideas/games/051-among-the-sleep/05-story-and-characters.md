@@ -6,7 +6,7 @@
 
 One ordinary family house in the 1990s (Wikipedia): two floors, striped and flowered wallpaper, a tube television, boxes from moving in the hallway. Mother and child live there alone. Beyond the house lie places that a small head builds out of what it knows: the playground, the mansion and forest of the picture book, the closet with the coats. All of them grow out of things that were shown in the first ten minutes.
 
-There are no years, names or addresses to read. Printed writing is gibberish (players and one press review); what can be read is a child's drawing with the word "MOM" (picture 099), letters on toy blocks and the glowing title. The player knows as much as a two-year-old: voices behind doors, faces from below, moods.
+There are no years, names or addresses to read. Printed writing is gibberish (players and one press review; a single German player of 2016 takes it for Norwegian); what can be read is a child's drawing with the word "MOM" (picture 099), letters on toy blocks and the glowing title. The player knows as much as a two-year-old: voices behind doors, faces from below, moods.
 
 **The rule of the story:** the child does not understand that its kind mother and the thing that shouts at night are the same person. So it makes two beings out of one. The whole game is this mistake, played through until it dissolves.
 
@@ -36,7 +36,7 @@ A slide drops them in front of a little crooked house on a rock in the void. Ins
 | Mansion in the forest | **storybook** | the picture book turned around: the friendly well, the forest path and the woman in the painting become a hunt. The hummed lullaby is about a troll mother |
 | Endless closets | **pink elephant** | hiding from noise at home. Bottles stand everywhere, and *a falling bottle brings the monster*. The child knows the cause without understanding it |
 
-The memories are warm: the mother puts on her pendant, winds the music box, reads, plays with the elephant. They stand against what hunts the child between them.
+The memories are warm: the mother puts on her pendant, winds the music box, reads, plays with the elephant. They also have voices (players, 2020 and 2025), and not only kind ones: in one flashback the mother shouts that she won't give the child up (Windows Central, 2016). They stand against what hunts the child between them.
 
 ### Torn
 
@@ -54,7 +54,7 @@ There is a knock. She does not react. The front door opens, white light, and a m
 
 ## 3. The Prologue
 
-Set earlier, in the father's house, in winter. Five dolls stand round a light that breaks. The child has to find them frozen in the rooms (one is a knitted rabbit, picture 114; one a rag doll with plaits, 115) and thaw them: shut the windows, put on music or the television. White figures of the parents quarrel around it: he works all day, she is alone with the child and has begun to drink; in one scene she falls and **he hits her**. In the cellar a furnace becomes a monster. The rabbit, one of the five, has dropped out of a window. The mother takes the child and leaves the house; the rabbit stays in the snow.
+Set earlier, in the father's house, in winter. The child has no Teddy yet and is alone (player, 2018). Five dolls stand round a light that breaks; they can speak (Steam news, 2015-02-11). The child has to find them frozen in the rooms (one is a knitted rabbit, picture 114; one a rag doll with plaits, 115) and thaw them: shut the windows, put on music or the television. White figures of the parents quarrel around it: he works all day, she is alone with the child and has begun to drink; in one scene she falls and **he hits her** (Wikipedia reads the blow as an attempt to protect the child from the drunken mother). In the cellar a furnace becomes a monster. The rabbit, one of the five, has dropped out of a window. The mother takes the child and leaves the house; the rabbit stays in the snow.
 
 What it changes: in the main story only the mother has a dark side; here both have. Some find this truer ("the father may not have been as innocent", player 2026). Others feel that the add-on "seems to go out of its way to attempt to undo the main controversy" (2015) or that the end now tastes bitter: why is the good bear the voice of a man who hit? (2023). A lesson: **a prologue written later can take the strength out of an ending.** Players also advise to play it after the story (2020, 2021).
 
@@ -101,7 +101,7 @@ Voice, knock, light; never seen in the main story (in the Prologue's flashbacks 
 
 ### Side figures
 
-The five dolls of the Prologue, the rabbit among them; the woman at the well, who lives only in a painting and walks off when one comes near.
+The five dolls of the Prologue, who can speak, the rabbit among them; the woman at the well, who lives only in a painting and walks off when one comes near.
 
 ## 6. How it is told
 
@@ -125,7 +125,7 @@ The subject is treated without blood, without hitting the child on screen and wi
 ## 8. Where the story is weak
 
 1. **Guessed early.** PC Gamer's critic knew the monster in the first hour; many players too: about 62 of 901 negative reviews call the story obvious, thin or heavy-handed (09, point 7).
-2. **Empty middle.** From the second place on nothing new is learned about the family until the last ten minutes. "They tell you everything in the last 5 minutes" (player, 2015, translated).
+2. **Empty middle.** From the second place on the family is only hinted at until the last ten minutes: a quarrel over who keeps the child, heard in a memory (Windows Central, 2016), blurred speech that sounds like a quarrel (the same), drawings of a small figure cowering before a tall one (the same), photos of the parents torn down the middle (player, 2018). Many players miss these hints (guess). "They tell you everything in the last 5 minutes" (player, 2015, translated).
 3. **No doubt.** The mother has no scene in which she gets something right as herself, only as a white picture.
 4. **The goal gets lost.** Why look for a mother who frightens? The game does not let the child hesitate.
 5. **Rescue from outside.** The father appears in the last second and solves it. Some ask whether the child is safe with him (2026).

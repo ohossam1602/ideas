@@ -11,7 +11,7 @@ All pages were read on 2026-12-25 (the "Read" column repeats it). Everything was
 | https://store.steampowered.com/app/250620/ (store data) | 2026-12-25 | developer, publisher, dates, price, languages, categories (full controller support, Steam Cloud), requirements, 10 achievements |
 | https://store.steampowered.com/app/250620/Among_the_Sleep__Enhanced_Edition/ | 2026-12-25 | tags, awards, what the Enhanced Edition adds, demo, points shop, bundle |
 | https://store.steampowered.com/app/1461610/ | 2026-12-25 | a second Steam page of the Enhanced Edition: release 2 November 2017, short description |
-| https://store.steampowered.com/news/app/250620/ | 2026-12-25 | 22 posts: patch notes 1.0.1 to 2.0.1, sales numbers, Prologue release, tenth anniversary |
+| https://store.steampowered.com/news/app/250620/ | 2026-12-25 | 22 posts: patch notes 1.0.1 to 2.0.1, sales numbers, Prologue release (a stretch goal), toys that speak in it, chapters unlocked by console, tenth anniversary |
 | https://steamcommunity.com/achievements/250620 | 2026-12-25 | achievement names and the share of players who have each (3 of 10 are hidden) |
 | https://steamspy.com/app/250620 | 2026-12-25 | owner estimate (marked out of date), playtime, players the day before |
 | https://games-stats.com/steam/game/among-the-sleep-enhanced-edition/ | 2026-12-25 | revenue and review estimate (used as estimate only) |
@@ -35,11 +35,11 @@ All pages were read on 2026-12-25 (the "Read" column repeats it). Everything was
 
 | Address | Read | What came from it |
 |---|---|---|
-| https://en.wikipedia.org/wiki/Among_the_Sleep | 2026-12-25 | plot, Prologue, cut ending, platforms and dates, funding, Kickstarter, scores |
+| https://en.wikipedia.org/wiki/Among_the_Sleep | 2026-12-25 | plot, Prologue, cut ending, platforms and dates, funding, Kickstarter and three of its stretch goals (marked there as lacking a source; the Steam news confirm the extra chapter), scores |
 | https://portforward.com/games/walkthroughs/Among-The-Sleep/ and its pages Text-Only-Guide.htm, Nightmare-Home.htm, The-Playground.htm, House-in-the-Forest.htm, Closet.htm, Torn.htm | 2026-12-25 | the whole route in 129 picture steps: levels, puzzles, keys; most gameplay pictures |
 | https://www.dtgre.com/2014/07/among-sleep-complete-guide-pc.html?m=1 | 2026-12-25 | second full guide (2014): scares, keys, well, cabin |
 | https://www.cheatcc.com/?p=90770 | 2026-12-25 | how the achievements are earned (Xbox list) |
-| https://www.pcgamingwiki.com/wiki/Among_the_Sleep | 2026-12-25 | engine build, field of view, sound and input options, save file, headset support; four screenshots of the option screens (July 2019, 526 pixels wide; pictures 116 to 119) |
+| https://www.pcgamingwiki.com/wiki/Among_the_Sleep | 2026-12-25 | engine build, field of view and how the console widens it, sound and input options, save file, headset support; four screenshots of the option screens (July 2019, 526 pixels wide; pictures 116 to 119) |
 | https://steamcommunity.com/app/250620/guides/ | 2026-12-25 | list of 29 player guides |
 | https://steamcommunity.com/sharedfiles/filedetails/?id=627097410 | 2026-12-25 | places of all 50 drawings (player guide of February 2016) and comments under it. One player's account |
 | https://steamcommunity.com/app/250620/discussions/0/1479856439043049946 | 2026-12-25 | players on the day of the Enhanced Edition: museum open from the start for one, pyjama designs, the "Use Joystick" switch changes the on-screen prompts |
@@ -65,10 +65,10 @@ All pages were read on 2026-12-25 (the "Read" column repeats it). Everything was
 | https://www.pcgamer.com/uk/among-the-sleep-review/ | 2026-12-25 | PC Gamer 60: puzzles, bugs, price |
 | https://www.gamesradar.com/au/among-sleep-review/ | 2026-12-25 | GamesRadar+ 3/5 (PS4): fetch quests, hitches |
 | https://www.slantmagazine.com/games/among-the-sleep/ | 2026-12-25 | hug as flashlight, predictable body |
-| https://www.windowscentral.com/not-quite-teddy-bears-picnic | 2026-12-25 | Xbox controls, sound, weak threat |
+| https://www.windowscentral.com/not-quite-teddy-bears-picnic | 2026-12-25 | Xbox controls, sound, weak threat, the quarrel over the child heard in a memory |
 | https://www.irishtimes.com/culture/games/game-reviews/among-the-sleep-1.1838229 | 2026-12-25 | praise, Irish age certificate |
 | https://gameinformer.com/games/among_the_sleep/b/pc/archive/2014/05/30/game-informer-review-among-the-sleep-pc | 2026-12-25 | Game Informer 7.75: pace, length, unreadable text |
-| https://www.commonsensemedia.org/game-reviews/among-the-sleep | 2026-12-25 | advice for parents, brightness, age |
+| https://www.commonsensemedia.org/game-reviews/among-the-sleep | 2026-12-25 | advice for parents, brightness question at the start, age |
 | https://www.nerdly.co.uk/?p=75136 | 2026-12-25 | Switch performance, stiff animation |
 | https://www.expertreviews.co.uk/technology/gaming/among-the-sleep-review | 2026-12-25 | 2/5: late and weak threat |
 | https://citizen.co.za/news/gaming-review-among-sleep | 2026-12-25 | the trade between light and speed |
@@ -119,7 +119,7 @@ The tool says REFUSED or MISSING; no other way in was tried.
 | mobygames.com | refused | full credits |
 | igdb.com, giantbomb.com | refused | database entries |
 | store.epicgames.com, play.google.com | refused | Epic and Android store data (price, ratings, the Epic giveaway that two reviews mention) |
-| kickstarter.com/projects/krillbite/among-the-sleep | refused | campaign text, stretch goals, backer updates |
+| kickstarter.com/projects/krillbite/among-the-sleep | refused | campaign text, backer updates, the full list of stretch goals (Wikipedia names three: commentary track, an extra chapter made with backers, Oculus Rift support) |
 | howlongtobeat.com | refused | playtime by style of play |
 | vgmdb.net/album/77578; krillbite.bandcamp.com/album/... (404) | refused / gone | full track list of the soundtrack |
 | gamespot.com, destructoid.com, rockpapershotgun.com, nintendolife.com, softpedia.com, gamezebo.com, bonusstage.co.uk, pushsquare.com, theguardian.com, escapistmagazine.com, thenerdstash.com, hothardware.com, pressreader.com, gematsu.com, legacy.prod.metacritic.com | refused | those reviews and news; scores of several are known only through OpenCritic and Wikipedia |
@@ -146,3 +146,16 @@ The tool says REFUSED or MISSING; no other way in was tried.
 - The full text of the museum boards.
 - Who first called the child "David" (two players use the name).
 - A "Story Mode (No Monsters)" switch on consoles that one review claims: no store page or press text confirms it.
+
+## 11. Word lists behind the word counts
+
+Searched in the collected review texts (998 positive, 901 negative with usable text), capitals ignored; each review counts once. `_work/tmp/r2_count.py` repeats a search. Counts called "rough" or "by hand" in 08 and 09 were made while reading and have no word list.
+
+| Count | Where used | Words or parts of words searched | Result |
+|---|---|---|---|
+| Hugging Teddy, positive reviews | 08-8, 11 | hug, hugs, hugged, hugging, cuddl, squeez, hold him / teddy / the bear / your; обним, обня, обнять, обій, прижать, прижим; 抱; 안아, 껴안; 抱き; sarıl; abraz, abraç; abbracc; umarm, kuschel, knuddel, drück; câlin, serrer; przytul; kram; ölel | 66 hits, 54 of them mean hugging the bear; left out: carrying or merely holding him, the mother's hug, "cuddly" as a word for the look, parts of other words |
+| Crawling, positive | 08-11 | crawl, ползат, ползан, ползти, ползаю, ползает, 爬行, emekl, gatea, gatinh, engatinh, krabb, ramper, rampant, raczk, gattona | 85; a few mean something else, such as shadows that crawl |
+| Museum, positive | 08-14 | museum, музе, 博物, müze, museo, museu, musée, muzeum | 41 |
+| Headset, negative | 09-13, 03, 11 | VR, oculus, DK1, DK2, rift, headset, virtual, vive, виртуальн, 虚拟现实 | 48 hits, each read: 21 complain about missing or cancelled support |
+| Games named, all reviews | 10 | amnesia, амнези, 失忆症; outlast, аутласт, 逃生; alice, алис (with Russian endings), 爱丽丝; slender, слендер; penumbra, пенумбр; papo; layers of fear, 层层恐惧; little nightmares, 小小梦魇; gone home; soma | as in 10; without the Russian and Chinese spellings Amnesia 81, Outlast 37, Alice 22, Slender 17, Penumbra 12, Layers of Fear 10 |
+| Sound, positive | 06, 08-4 | sound, music, voice, audio, lullaby; звук, музык, озвуч, голос; Musik, Geräusch, Stimme; musique, bande son, sons d'ambiance; sonido, música, voces; trilha, áudio, som; 声音, 音乐, 音效, 配音; müzik, seslendirme, sesler; dźwięk, muzyk | 218 hits; of 45 read by chance 38 praise the sound |

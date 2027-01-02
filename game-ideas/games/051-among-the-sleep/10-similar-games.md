@@ -2,7 +2,7 @@
 
 **Where this comes from.** Prices and ratings: Steam pages read on 2026-12-25 (base price in US dollars, share of positive reviews in English); Out of Sight from its Xbox and Metacritic pages. "MC" is the Metacritic number shown on the Steam page (Out of Sight: Metacritic, The Park: Wikipedia). How the games play: shop pages and Wikipedia; critics are quoted from Wikipedia and Metacritic. The games were not played for this manual; what is only our own opinion is marked **(own view)**. All addresses are in file 12.
 
-**Which games the players name themselves** (number of reviews among 1,899): Amnesia 81, Outlast 37, Alice (games or book) 22, Slender 17, Penumbra 12, Papo & Yo 11, Layers of Fear 10, Little Nightmares 9, Gone Home 8, SOMA 7.
+**Which games the players name themselves** (number of reviews among 1,899; word search with Russian and Chinese spellings, list in 12, section 11): Amnesia 85, Outlast 43, Alice (games or book) 24, Slender 18, Penumbra 14, Layers of Fear 13, Papo & Yo 11, Little Nightmares 9, Gone Home 8, SOMA 7.
 
 | Game | Maker, year | Price | Liked by | MC | Seen from | One plays | Main idea |
 |---|---|---|---|---|---|---|---|

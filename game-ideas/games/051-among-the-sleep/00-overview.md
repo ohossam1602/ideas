@@ -29,10 +29,11 @@ The lead's facts are right: Steam number 250620, today sold as "Among the Sleep 
 | Date | Version | What is different |
 |---|---|---|
 | 29 May 2014 | PC, Mac, Linux | the original story: birthday, night house, playground, forest house, closets, ending |
-| 6 November 2014 | free add-on "Prologue" | one extra chapter that plays earlier, in the father's winter house, with a furnace monster |
+| 6 November 2014 | free add-on "Prologue" | one extra chapter that plays earlier, in the father's winter house, without Teddy and with a furnace monster; promised to the backers as a stretch goal (Steam news, 2014-10-31) |
 | 10 December 2015 | PlayStation 4 (US store 8 December) | Prologue included |
 | 17 February 2016 | patch 2.0.0 | new engine version, faster, developer commentary, cloud saves; old saves stopped working |
 | 3 June 2016 | Xbox One | pyjamas can be chosen in the options |
+| 2014 to 2016 | small patches: 1.0.1 (31 May 2014), 1.1 (5 June 2014), 1.2.0 (23 July 2014), 1.2.1 (5 August 2014, Linux only), 1.3.1 (3 December 2014), 1.3.2 (11 February 2015), 2.0.1 (June 2016) | repairs above all. 1.1: dot can be hidden, crank and valve easier; 1.2.0: 5.1 sound, depth of field; 1.3.1: Czech and Hungarian; 1.3.2: Norwegian voices; 2.0.1: Arabic, Dutch, Brazilian Portuguese, Simplified Chinese, and the forest monster no longer falls through the ground (Steam news) |
 | 2 November 2017 | Enhanced Edition, free for PC owners (GOG 15 November) | better picture and speed, art book and soundtrack inside the game, choice of pyjamas, reworked puzzles, new lines of speech, museum level with cut material and the old ending |
 | 29 May 2019 | Enhanced Edition for Switch, PlayStation 4, Xbox One | same content; Switch runs at about 25 to 40 frames when docked (Nerdly 2019-05-31) |
 | 2 June 2026 | iPhone, iPad, Android | touch controls, graphics settings, 30 or 60 frames, controller support added after launch, 1.2 GB, last update seen 1.0.9 (8 July) |

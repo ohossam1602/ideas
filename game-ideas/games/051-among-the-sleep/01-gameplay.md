@@ -51,7 +51,7 @@ Physics is real for loose things: balls roll, bottles tip over, drawers can jam.
 | What he does | Where |
 |---|---|
 | Talks, gives the next goal in one line, warns ("I think we should keep quiet") | most of the first half, then less and less |
-| Gives light when hugged | everywhere |
+| Gives light when hugged | everywhere in the main story; in the Prologue the child does not have him yet |
 | Is pushed through a round hole and opens a door from inside | playhouse door, first visit (picture 029) |
 | Puts his paw into a slot at the round door | playhouse, first visit by hand, later by himself |
 | Plays, reads a story, hides an elephant | day room |
@@ -90,7 +90,7 @@ The chapters do not share one plan (details in 02).
 | 4 House in the forest | a hall with three pictures as doors, each a loop; by far the longest | three jigsaw pieces for the big painting, then the library | the woman hunts, above all on the ways back |
 | 5 Closets | one long winding line with a view back to the start | two shaped keys, bottles as alarms | the coat in the corridors |
 | 6 Torn | a grey plain, the playhouse, the house in the morning | follow the lamps; put the elephant into the machine and Teddy's arm into the slot | none |
-| Prologue | a house in snow with ground floor, upper floor and basement | five frozen dolls to thaw | the woman, the furnace monster |
+| Prologue | a house in snow with ground floor, upper floor and basement; the least linear chapter (player, 2016) | five frozen dolls to thaw | the woman, the furnace monster |
 
 What the three dream places (3 to 5) share: the slide behind the playhouse's round door drops the child in, with Teddy beside it; a memory waits at the end; touch it, go down the next pipe, back to the playhouse. In the playground and the forest the goal is shown early behind a block: across a gap (picture 105) or behind roots (051). In the forest a white rippling veil marks the way to the memory (070); there it is safe.
 
@@ -118,7 +118,7 @@ What the reviews add about their brains:
 
 The studio knows it: the monster scenes "were meant to be a much bigger part of the game", the search logic proved too stiff, so they became few (Bloody Disgusting, 2015-09-01). One player counts 30 minutes with monsters in 3 hours; the first real threat comes after about half of the game.
 
-**Prologue:** the woman walks through the frozen house, and in the cellar a furnace monster closes in slowly along an aisle while the child has to finish its task. A Spanish reviewer who dislikes the game calls the enemy of this add-on the best one (player, 2015).
+**Prologue:** the child is alone here, without Teddy and so without the hug (player, 2018); the woman walks through the frozen house, and in the cellar a furnace monster closes in slowly along an aisle while the child has to finish its task. A Spanish reviewer who dislikes the game calls the enemy of this add-on the best one (player, 2015).
 
 ## 9. The first 15 minutes, step by step
 
@@ -126,7 +126,7 @@ Order from the walkthrough, Wikipedia and reviews; the minute marks are a **gues
 
 | Minute | What happens | What it teaches or sets up |
 |---|---|---|
-| 0 | Dark, breathing, then light through the bottom of a drinking glass. The child sits in the high chair. An abacus and a ball can be touched | looking, touching; it is somebody small |
+| 0 | At the first start the game asks for the brightness (Common Sense Media; player, 2018). Dark, breathing, then light through the bottom of a drinking glass. The child sits in the high chair. An abacus and a ball can be touched | looking, touching; it is somebody small |
 | 1 | The mother comes from the kitchen with a cake | love, warm light; her orange pendant |
 | 2 | Before the cake can be eaten, a loud knock at the front door. Muffled voices, she gets loud, the picture blurs | fear is shown by the picture; the father is outside |
 | 3 | She comes back with a present, carries the child up (the title glows in the upstairs hall, picture 093), looks into the box with a dark face, the telephone rings, she leaves | something is wrong |

@@ -29,7 +29,7 @@ The child is as weak in the last minute as in the first. That is right for the s
 | Torn and end | 8 | 10 to 15 min | the emotional peak |
 | Prologue | - | 15 to 45 min | cold, unclear, best monster |
 
-Whole story: 2 to 5 hours in press reviews, mostly about 3. SteamSpy gives an average play time of 3 h 17 min and a middle value of 2 h 18 min (2026-12-25), so many owners stop before the end or play it only once.
+Whole story: 2 to 5 hours in press reviews, mostly about 3. SteamSpy gives an average play time of 3 h 17 min and a middle value of 2 h 18 min (2026-12-25), so many owners stop before the end or play it only once. The only figure found: a player noted in August 2014, ten weeks after release, that "only 32,8% of all players completed the game" (the review does not say where this was read; probably in Steam's achievement list, guess). Today Steam hides that share (02, section 6).
 
 The curve is upside down in the middle: the strongest idea comes at the start (own house at night), the strongest feeling at the end, and between them lie two levels in which tension falls. About 37 of the 901 negative reviews say exactly this, and it runs through the press too.
 
@@ -65,7 +65,7 @@ Steam sales of 75 to 80 % came several times a year from 2023 to 2025 (Steam new
 1. **Public money first.** Norwegian Film Institute: 1,645,000 kroner in four parts, 2011 to 2012 (own sum from Wikipedia).
 2. **Backers second.** Kickstarter, 248,358 USD, spring 2013, carried by a teaser film that spread by itself.
 3. **Own publishing on PC.** No publisher's share.
-4. **Free additions instead of paid ones.** Prologue, commentary, drawings, Norwegian voices, Enhanced Edition: all free for owners. The add-on page therefore earns nothing directly, but every one of them was a reason for news and a sale.
+4. **Free additions instead of paid ones.** Prologue, commentary, drawings, Norwegian voices, Enhanced Edition: all free for owners. Two of them were not pure gifts: the extra chapter and the commentary track were stretch goals of the Kickstarter campaign, so the backers had been promised them (Wikipedia; Steam news, 2014-10-31). The add-on page therefore earns nothing directly, but every one of them was a reason for news and a sale.
 5. **Let's plays.** Famous video makers played it in 2014; about 65 of the 998 positive reviews tell that the writer knew the game from such videos, often as a child, and bought it up to ten years later.
 6. **New shelves every few years.** PlayStation 2015, Xbox 2016, Switch and boxes 2019, phones 2026.
 7. **Bundles with relatives.** "Made in Norway", "Out of Sleep: Lost in Darkness" with Out of Sight, "Stories from the Dark" with Bramble, The Midnight Walk and Out of Sight (Steam news, 2025).
@@ -103,7 +103,7 @@ Reading of the table:
 | Fair | Unfair |
 |---|---|
 | no purchases in the game, free add-on, free new edition | 17 to 20 dollars for two to three hours without a reason to replay (about 167 of 901 negative reviews speak of the price, about 252 of the length) |
-| "At 2-3 hours, the length is perfect for this genre too" (player, 2022) | virtual reality support was named on the shop page, then cancelled in September 2015; 19 negative reviews are about this |
+| "At 2-3 hours, the length is perfect for this genre too" (player, 2022) | virtual reality support was named on the shop page, then cancelled in September 2015; 21 negative reviews are about this |
 | film comparison: "one movie ticket ... just as long as one movie" (player, 2019) | on phones the story stops at a pay wall; a 13-year-old calls it "pretty unfair" (App Store, July 2026) |
 | often on sale | full controller support is named; about 18 of 901 negative reviews complain about pad and keys |
 

@@ -8,9 +8,9 @@ Everything the game holds, as tables. Main sources: the 129-step picture walkthr
 |---|---|
 | Story chapters | 6 in the guides (birthday, night house, playground, forest house, closets, torn), plus the playhouse in between |
 | Extra chapters | 2: Prologue (free add-on of 2014) and Museum (Enhanced Edition) |
-| Memories to bring back | 4 |
+| Memories to bring back | 4; touching one shows the mother in white, and one hears a line of speech or voices (players, 2020 and 2025) |
 | Monsters | 2 in the story, 1 more in the Prologue |
-| Speaking characters | 3: Teddy, mother, father |
+| Speaking characters | 3 in the main story: Teddy, mother, father; in the Prologue the toys speak too (Steam news, 2015-02-11) |
 | Kinds of keys | 4 (triangle, square, moon, star) |
 | Drawings to collect | 50: 10 each in house, playground ("cave"), forest, closets, Prologue (player guide note, 2017) |
 | Achievements | 10 |
@@ -30,7 +30,7 @@ The chapter names differ: the guides invent their own; the achievements say Hous
 | 4 | House in the forest | old manor grown together with a swamp forest | 3 jigsaw pieces for the big painting, then through the library | paintings as gates, raft, well, shaped keys, real hunts, water that kills; memory 3 | the woman, long scenes | 049 to 070, 107 to 110 |
 | 5 | Closets | endless corridors of cupboards, purple and black, red bulbs | moon key, star key, way through the bottle corridors | throwing, bottles as alarm, long drawer; memory 4 | the coat | 071 to 082 |
 | 6 | Torn | grey-brown plain, playhouse, house in the morning | follow the lamps, open the round door alone, go down | everything without Teddy | none any more | 084 to 088, 111, 112 |
-| + | Prologue | the father's house in winter, snow indoors | thaw 5 frozen dolls: close windows, play music or television | cold as task, furnace monster, scenes of the parents as white figures | woman, furnace | 089, 090, 113 to 115 |
+| + | Prologue | the father's house in winter, snow indoors | thaw 5 frozen dolls: close windows, play music or television | cold as task, no Teddy, furnace monster, scenes of the parents as white figures | woman, furnace | 089, 090, 113 to 115 |
 | + | Museum | white halls, hidden rooms and tunnels | look, listen, find the chest | models, sketches, cut levels, cut ending | none | 091 |
 
 Some picture numbers are not used, so the ranges have gaps.
@@ -74,17 +74,17 @@ The coat grabs Teddy at the pipe; child and coat pull; the arm tears. A grey-bro
 
 ### Prologue
 
-One house in snow (113) with ground floor, upper floor and basement. A player's drawing guide names the child's bedroom with its closet, a second bedroom, an office, a dining room, hallways on both floors, a room reached through a grate upstairs and a basement with the furnace room. Five frozen dolls, the rabbit among them (Wikipedia); two can be seen in the pictures: a knitted brown rabbit with a blue neckerchief (114) and a rag doll with thick red-brown plaits, star collar and stitched eyes (115). For each: shut the open window, make warmth and sound (music, television), and it thaws. White figures of the parents quarrel in between. In the cellar the furnace monster closes in along an aisle. The rabbit doll has fallen out of a window and stays in the snow at the end. The names of the dolls were not found (looked in Wikipedia, both guides, reviews).
+One house in snow (113) with ground floor, upper floor and basement. The child is alone: Teddy has not been given yet, so there is no friend, no hug and none of his light (player, 2018); what gives light instead was not found (looked in the reviews, Wikipedia and the patch notes). It is the least linear chapter (player, 2016); one player was lost in it for 15 to 20 minutes (2019), and one could not get upstairs after doing things in the wrong order (2026). A player's drawing guide names the child's bedroom with its closet, a second bedroom, an office, a dining room, hallways on both floors, a room reached through a grate upstairs and a basement with the furnace room. Five frozen dolls, the rabbit among them (Wikipedia); two can be seen in the pictures: a knitted brown rabbit with a blue neckerchief (114) and a rag doll with thick red-brown plaits, star collar and stitched eyes (115). For each: shut the open window, make warmth and sound (music, television), and it thaws. White figures of the parents quarrel in between. In the cellar the furnace monster closes in along an aisle. The rabbit doll has fallen out of a window and stays in the snow at the end. The names of the dolls were not found (looked in Wikipedia, both guides, reviews).
 
 ### Museum
 
-Reached through the chapter choice. Players advise going there after the story; one forum user found it open before that (2 November 2017), and one player lost his place in the story by opening it in the middle of a chapter (2021). Several halls, side rooms and tunnels: models of the monsters and of some that never made it into the game (a black shadow with umbrella and boots), sketches, comments by the makers, meaning of the levels, a cut last level with climbing on drawers, the first ending with an evil Teddy. The chest on the upper floor opens only when all drawings are found; it holds a present (two players, 2020; one of them says it is only of use in another run; a third player, in 2021, could not open the chest; which object: not found).
+Reached through the chapter choice. Players advise going there after the story; one forum user found it open before that (2 November 2017), and one player lost his place in the story by opening it in the middle of a chapter (2021). By two players' accounts (2018, 2019) Teddy is the guide here: one follows him, and he tells what the makers thought. There are also texts to read and spoken comments of the makers (player, 2020), and ideas that were dropped (listed in section 8). Several halls, side rooms and tunnels: models of the monsters and of some that never made it into the game (a black shadow with umbrella and boots), sketches, comments by the makers, meaning of the levels, a cut last level with climbing on drawers, the first ending with an evil Teddy. The chest on the upper floor opens only when all drawings are found; it holds a present (two players, 2020; one of them says it is only of use in another run; a third player, in 2021, could not open the chest; which object: not found).
 
 ## 3. Things with a job
 
 | Thing | Where | What it does |
 |---|---|---|
-| Teddy | everywhere | light, talk, door from inside, paw slot |
+| Teddy | everywhere in the main story, not in the Prologue | light, talk, door from inside, paw slot |
 | Pendant (orange drop, dark metal) | mother's neck; cellar | memory 1 |
 | Music box (red with gold corners, blue lining, small figure on a disc, winding key) | bedside table; tower | memory 2; plays the lullaby |
 | Storybook (Teddy reads from it: "Five thirsty animals upon on a dry dry hill", the doubled word stands on screen, picture 012) | day room; pier | memory 3 |
@@ -118,7 +118,7 @@ On Xbox each is worth 100 points (cheatcc.com, 2016). The last column is the sha
 
 | Name | How | Remark | Share |
 |---|---|---|---|
-| Completed Among the Sleep | finish the story | - | hidden |
+| Completed Among the Sleep | finish the story | one player noted in August 2014 that 32.8 % had finished the game | hidden |
 | Strike | knock over all bowling pins in the child's room | chapter 1 | 37.6 % |
 | Baby Mozart | play all instruments | toy piano beside the television, wooden toy piano after the first pipe of the playground | hidden |
 | Bad Lullaby | find the second, broken music box | closets, first side cupboard after the first bridge, small yellow door | hidden |
@@ -155,7 +155,7 @@ From one player's guide on Steam (February 2016, so before the Enhanced Edition;
 | New game, continue, chapter choice | chapter choice also holds Prologue and Museum |
 | Developer commentary | spoken notes at marked points, since patch 2.0.0 |
 | Art book and soundtrack | inside the game, Enhanced Edition |
-| Pyjamas | chosen free in the options menu (Xbox One release and Enhanced Edition). Seen on players' screenshots: blue, pink and purple with yellow moons and stars, lilac with unicorns and rainbow cuffs, turquoise with an animal face on the belly; the total was not found |
+| Pyjamas | chosen free in the options menu (Xbox One release and Enhanced Edition). Seen on players' screenshots: blue, pink and purple with yellow moons and stars, lilac with unicorns and rainbow cuffs, turquoise with an animal face on the belly. On Xbox One there was also something "Xbox themed" (We Got This Covered, June 2016). The total was not found |
 | Languages | 18, see 00-overview.md |
 | Demo | free on Steam, chapter 1 (Steam news 2014) |
 | Trading cards | 6 on Steam |
@@ -168,7 +168,12 @@ From one player's guide on Steam (February 2016, so before the Enhanced Edition;
 | Teddy as an evil spirit that lures children and cooks them; its ending is in the museum | Wikipedia; Halloween Love interview 2016 |
 | "Adventure phase": Teddy with powers against enemies (holes in the ground, protective bubble); an early plan with a bear as a knight with sword and spells (**spells: not for ours**; clean replacement: a toy with one plain, physical skill such as a torch, a squeak or a string) | Bloody Disgusting 2015; player report on the museum |
 | Many more monster scenes and a free-roaming search | Bloody Disgusting 2015 |
-| Last level of drawers to climb | player reports on the museum, 2025 |
+| Last level of drawers to climb; cut because all the pulling was frustrating. The makers call it "a lesson in not getting too attached to the ideas we personally love" | player reports on the museum, 2025 |
+| Teddy fitted with different toys, each giving him a skill | player report on the museum, 2021 (Chinese) |
+| Forest level as two scenes, in two times or places, between which one switches | the same player, 2021 |
+| The drowned woman of the forest as a story of her own, about another child | the same player, 2021 |
+| A boss, in the player's words a "hill of garbage" | player report on the museum, 2019 |
+| The swamp as a place right behind the house; there was no time for it | the same player, 2019 |
 | Virtual reality version (promised, dropped in September 2015) | gamedeveloper.com 2015-09-22 |
 
 ## 9. What is missing in this inventory

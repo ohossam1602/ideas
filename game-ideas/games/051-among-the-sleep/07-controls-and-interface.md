@@ -18,9 +18,10 @@ The game shows almost nothing on the screen and gives almost everything to the h
 | Turn a held thing ("Rotate Object") | R | not found | not found |
 | Cover the eyes, pause | Esc | Start | not found |
 | Lean round a corner | Q left, E right | not found | - |
+| Developer console | **no key until one is set** ("Console: None") | - | not found |
 
 - **Changing keys:** a buyer of August 2015 could not change the movement keys (he is left-handed); a buyer of 2020 was "glad Among the Sleep allows the player to rebind the controls", and the controls screen of July 2019 lists a key field for each action, movement included (picture 118). So the movement keys probably became free with an update (guess: the patch notes name none; patch 1.0.1 of May 2014 only added the missing rebinding of "Throw Object" for pads).
-- **Trap: throwing has no key.** The controls screen reads "Throw Object: None" (picture 118), and the closets cannot be passed without throwing (02, Chapter 5); a player of 2025 complains of exactly this, and one of 2021 of a key the story needs that has none by default. One player (2019) found no keys assigned at all at his first start and advises setting the controls to default.
+- **Trap: throwing has no key.** The controls screen reads "Throw Object: None" (picture 118), and the closets cannot be passed without throwing (02, Chapter 5); a player of 2025 complains of exactly this, and one of 2021 of a key the story needs that has none by default. One player (2019) found no keys assigned at all at his first start and advises setting the controls to default. The other line without a key is "Console": with a key set and "Use Joystick" off, typing fov and a number gives a view wider than 90 (PCGamingWiki); it can unlock chapters (Steam news, 2016-02-17), and with a code one floats through walls, which spared one player a whole level (2026).
 - **Pad and mouse together:** a switch "Use Joystick" in the options decides which one moves the child; the menus always listen to the pad (PCGamingWiki). Whoever does not know the switch thinks the pad is broken. The same switch turns the on-screen hints from keyboard and mouse icons into Xbox ones (Steam forum, 2 November 2017). About 18 of 901 negative reviews complain about pad and keys, several that "full controller support" is not true (09, point 15).
 - **Vibration** cannot be turned off; one player with a painful wrist gave the game up for that reason (2019).
 - **Up and down swapped:** on PC a box "Invert Look Up/Down" (picture 118); not possible on the phone (Pocket Gamer, July 2026).
@@ -57,8 +58,8 @@ The **options** are four screens of thin white storybook letters on black (pictu
 
 | Group | What there is | Source |
 |---|---|---|
-| General | subtitles on or off, spoken comments of the makers, dot on or off, field of view (60 to 90), language, pyjamas with a small preview | picture 116; PCGamingWiki |
-| Video | resolution, quality level, full screen, gamma ("Adjust"), SSAO, FXAA edge smoothing, depth of field, V-Sync, dynamic light shafts | picture 117 |
+| General | subtitles on or off, spoken comments of the makers, dot on or off, field of view (60 to 90; more only through the console, see section 1), language, pyjamas with a small preview | picture 116; PCGamingWiki |
+| Video | resolution, quality level, full screen, gamma ("Adjust"; also asked at the first start), SSAO, FXAA edge smoothing, depth of field, V-Sync, dynamic light shafts | picture 117 |
 | Audio | master, effects, ambient and music volume, a 5.1 switch | picture 119 |
 | Controls | mouse speed and smoothing, up and down swapped, "Use Joystick", all keys | picture 118; reviews |
 | Phone | graphics from very low to high, 30 or 60 frames, pads since an update | Pocket Gamer, 2026-07-09 |
@@ -75,7 +76,7 @@ One line at the first use, then nothing more. The first room is a school without
 - One slot only. Choosing the museum in the middle of a chapter overwrites the place in the story (player, 2021).
 - Going back by chapter choice: a missed drawing means the whole chapter once more; some say that even this did not count (2014 to 2026).
 - Patch 2.0.0 (February 2016) made old saves useless (Steam news).
-- Saves live in one small file (`profile.json`); between computer systems they are not carried over (PCGamingWiki; players).
+- Saves live in one small file (`profile.json`); between computer systems they are not carried over (PCGamingWiki; players). A player of 2026 got the lost progress back by editing this file in a text editor: `reachedCheckpoints` shows how far one had come; `completedMainLevels`, `persistentCompletedMainLevels`, `lastCompletedMainLevel`, `currentLevel` and `currentCheckpoint` are then set to match. A second way out is the console, which unlocks chapters (section 1).
 
 ## 7. Reading, seeing, hearing: who is shut out
 
@@ -93,7 +94,7 @@ One line at the first use, then nothing more. The first room is a school without
 
 About 46 of 901 negative and 25 of 998 positive reviews report sickness, some after 15 to 20 minutes; one "threw up twice" (2018). Causes named: sway on every step, bob while crawling, narrow view, blur, tearing picture, falls and climbs that turn the camera.
 
-Tips by players: widen or narrow the field of view (one felt better at 10 less, another says it changes nothing), play in a window, lower the mouse speed, take breaks. The sway itself cannot be turned off (player, 2021).
+Tips by players: widen or narrow the field of view (one felt better at 10 less, another says it changes nothing; the slider ends at 90, more than 90 goes only through the console, see section 1), play in a window, lower the mouse speed, take breaks. The sway itself cannot be turned off (player, 2021).
 
 The makers know the reason. What makes one feel like a child in this game, "waggling" while walking, crawling, climbing, falling, is what makes people sick in virtual reality; so they gave up the headset version in September 2015 (gamedeveloper.com, 2015-09-22). Only the old first Oculus kit is supported. In 2026 a player reports a free fan-made version for headsets.
 

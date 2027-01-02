@@ -58,7 +58,7 @@ One thing first: many negative reviews begin with praise. "So why the negative r
 
 - **What:** bottles, quarrel, coat: some know the end after five minutes. Others find that the subject is only touched and then dropped.
 - **How often:** about 62 of 901.
-- **Why it hurts:** between start and end nothing new about the family is told; the whole weight lies on the last ten minutes.
+- **Why it hurts:** between start and end the family is only hinted at (drawings, torn photos, a quarrel heard in a memory); the whole weight lies on the last ten minutes.
 - **Quotes:** "a fairly predictable story and repetitive gameplay" (2019). A Russian player: the conflict is raised "and hangs in the air" (2024, translated).
 - **For a new game:** a second truth behind the first one; small steps of the story in every place.
 
@@ -105,7 +105,7 @@ One thing first: many negative reviews begin with praise. "So why the negative r
 ### 13. Headset support promised and cancelled
 
 - **What:** the campaign and the shop page named virtual reality; only the first development headset (Oculus DK1) ever worked, and on 22 September 2015 the studio gave the plan up.
-- **How often:** 19 of 901 (word search, each read). By date: 7 before 22 September 2015, 7 in the seven weeks after it, 5 in 2016 and 2017, so about a third came right after the news. Only four of the early ones surely came before it (February to June 2015: the newer DK2 did not work, the promise was still open). The other three (May 2014, January 2015) already speak of support dropped or removed; at least one of them was changed later, as a review keeps the date of its first version. The last is from May 2017.
+- **How often:** 21 of 901 (word search, each read). By date: 9 before 22 September 2015, 7 in the seven weeks after it, 5 in 2016 and 2017, so about a third came right after the news. Six of the early ones surely came before it (December 2014 to June 2015: the newer DK2 did not work); one of these already guesses that the DK2 plan was given up, and a later note in it, dated "4/5/15", calls it cancelled. The other three (May 2014, January 2015) already speak of support dropped or removed; at least one of them was changed later, as a review keeps the date of its first version. The last is from May 2017.
 - **Why it hurts:** people had paid for it and waited; the shop page still named it four days later.
 - **Quotes:** "The VR support promised during the Kickstarter campaign as well as on the store page was just canceled." (2015, 23 helpful). "If you advertise VR on the store page the game should already be VR." (2015)
 - **For a new game:** sell only what is there. Reasons, even good ones, do not repair a broken promise.
@@ -116,7 +116,7 @@ One thing first: many negative reviews begin with praise. "So why the negative r
 - **How often:** about 20 of 901, some more among the positive ones.
 - **Why it hurts:** one searches and falls instead of being afraid.
 - **Quotes:** "You have a source of light, but it doesn't really illuminate anything to be useful, and it blocks your vision if you're looking down" (2017). "Turn down the sound and up the gamma" (2021)
-- **For a new game:** a light that leads, a picture test at the start, and dark only where dark is the point.
+- **For a new game:** a light that leads, and dark only where dark is the point. A brightness question at the start is not enough: this game asks it (Common Sense Media; player, 2018), yet three players saw too little even with the setting turned up (2017, 2019, 2022), and for one the setting that looked good at the beginning later hid key items (2020).
 
 ### 15. Pad and keys
 

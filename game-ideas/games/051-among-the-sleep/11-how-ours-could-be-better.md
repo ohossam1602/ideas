@@ -10,7 +10,7 @@
 |---|---|---|
 | A body instead of a class | 396 of 998 positive reviews praise the child's eyes (08-2) | choose another body: see the end of this file |
 | The fear has a human reason, told last | 447 of 998 praise story and ending (08-1, 08-12) | write the last ten minutes first, then only monsters that come from them |
-| A friendly key | 56 positive reviews mention the hug (08-8) | a comfort that both sides need, not only the hero (improvement 6) |
+| A friendly key | about 50 positive reviews mention the hug (08-8) | a comfort that both sides need, not only the hero (improvement 6) |
 | Standard parts in the hero's language | covered eyes as pause, scribbles as writing (08-9) | list every menu, message and restart; ask of each *how would this hero do it?* |
 | Household things as threat | coat, washing machine, crack of light (08-3, 08-12) | five suspicious things per room before one creature |
 | Sound first | much praised, also by people who dislike the game (08-4) | sounds with a true source that one can find out |
@@ -19,7 +19,7 @@
 | One evening long | right for the story, wrong for the price (08-10) | three dense hours, priced as three hours |
 | Good to watch | videos sold copies ten years later (08-5) | one moment in each level that people want to show others |
 | Open workshop | museum and comments are loved (08-14) | free in the menu from the first start |
-| Free additions | the months they came had more and better reviews (08-15) | plan two small ones before release |
+| Free additions | the months they came had more and better reviews; two of them had been promised to the backers (08-15) | plan two small ones before release |
 
 ## Drop
 
@@ -112,7 +112,7 @@ Order: what would have saved the most bad reviews for the least work comes first
 
 *Look and comfort. Answers 09-14.*
 
-- **Build:** the light sits low and to the side; it can be put down, hung up and carried while both hands work. Usable things catch a little light by themselves. Brightness test with three pictures at the start. Real black only where darkness is the task.
+- **Build:** the light sits low and to the side; it can be put down, hung up and carried while both hands work. Usable things catch a little light by themselves. This game already asks for the brightness at the first start and is still too dark for many; ours tests it with three pictures from the darkest real places of the game, asks once more in the first dark room, and the test can be repeated in the pause menu. Real black only where darkness is the task.
 - **Test:** in a room with daylight, at half screen brightness, every tester finds every way out.
 
 ### 8. No sick stomachs
@@ -201,7 +201,7 @@ Order: what would have saved the most bad reviews for the least work comes first
 *Answers 09-13 and 09-15.*
 
 - **Build:** a feature may stand on the shop page only when it works in the version sold that day. Wishes go to a page called "We are trying". If something is dropped: say so within a week, change the page the same day, offer the money back.
-- **Why:** 19 of 901 bad reviews came from one cancelled plan, though the reasons were good.
+- **Why:** 21 of 901 bad reviews came from one cancelled plan, though the reasons were good.
 
 ### 20. A hero one can hear
 
